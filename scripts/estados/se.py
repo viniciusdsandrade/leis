@@ -116,6 +116,10 @@ MOTIVO_PENDENCIA = ("O texto do decreto veio da camada de OCR que a fonte pôs n
                     "de reconhecimento, inclusive nos números.")
 REGRA = ("scripts/estados/se.py: o decreto escaneado cujo OCR passa na trava entra com o texto e o aviso de OCR, e fica "
          "fora do progresso até ser conferido, como os atos de Goiás por OCR (go_ocr.py, piloto de 6/12/2026)")
+MOTIVO_DA_IMAGEM = ("O texto do decreto veio do OCR da imagem do PDF escaneado, sem revisão: pode ter erro de reconhecimento, "
+                    "inclusive nos números e nos nomes de quem assina.")
+REGRA_DA_IMAGEM = ("scripts/estados/se_ocr.py: o decreto cuja camada de OCR não se lê entra com a leitura dupla da imagem, se ela se lê e traz "
+                   "dois destes dados do índice (o número, a data e a ementa), e fica fora do progresso até ser conferido")
 
 
 class Recusa(RuntimeError):
@@ -152,6 +156,19 @@ def data_iso(texto, hoje=None):
     return data.isoformat() if 1890 <= data.year and data <= (hoje or dt.date.today()) else None
 
 
+# (número, data do ato no índice): a data certa. O texto do decreto e os de número vizinho a confirmam; a ficha repete o erro do índice.
+DATA_ERRADA = {
+    ("6846", "14/05/1985"): "1985-02-14", ("7630", "13/12/1986"): "1986-02-13", ("8020", "18/12/1986"): "1986-09-18",
+    ("8102", "17/02/1986"): "1986-10-17", ("8204", "04/05/1986"): "1986-12-04",
+    ("5897", "30/09/1893"): "1983-09-30", ("6511", "17/12/1984"): "1984-09-17", ("7029", "17/12/1985"): "1985-06-17",
+    ("7896", "04/01/1986"): "1986-07-04", ("10378", "07/10/1989"): "1989-04-07", ("13547", "19/09/1993"): "1993-03-19",
+    ("13625", "30/01/1993"): "1993-04-30", ("14864", "23/04/1994"): "1994-08-23", ("14866", "23/04/1994"): "1994-08-23",
+    ("14867", "23/04/1994"): "1994-08-23", ("30823", "21/09/1992"): "2017-09-21", ("30877", "19/10/2018"): "2017-10-19",
+    ("40675", "21/09/2021"): "2020-09-21",
+    ("29030", "05/02/2023"): "2013-02-05",  # o decreto escreve "5 de janeiro de 2013", mas os de número 29.028 a 29.031 são de 5 de fevereiro
+}
+
+
 def ler_indice(dados):
     """Os decretos do CSV do LegisOn (os bytes do arquivo), na ordem dele."""
     linhas = list(csv.reader(io.StringIO(dados.decode("utf-8-sig"), newline=""), delimiter="|", quotechar='"'))
@@ -166,7 +183,7 @@ def ler_indice(dados):
             raise RuntimeError(f"linha {n} do CSV do LegisOn com o tipo {tipo!r}")
         itens.append({
             "numero": numero, "ementa": " ".join(ementa.split()), "tags": [t.strip() for t in tags.split(",") if t.strip()],
-            "consolidado": consolidado == "SIM", "data_no_indice": data, "data": data_iso(data),
+            "consolidado": consolidado == "SIM", "data_no_indice": data, "data": DATA_ERRADA.get((numero, data)) or data_iso(data),
             "publicacao": data_iso(publicacao), "cadastro": data_iso(cadastro),
         })
     return itens
@@ -630,13 +647,13 @@ def caminho_manifesto():
     return os.path.join(RAIZ_ESTADUAIS, UF, "_ocr_sem_revisao.jsonl")
 
 
-def anotar_no_manifesto(md, it, arquivo, pdf, medidas):
-    """Anota o escaneado que ganha o texto por OCR. Vem antes de gravar o Markdown: o Markdown sem a anotação contaria
+def anotar_no_manifesto(md, it, arquivo, pdf, medidas, leitura="camada"):
+    """Anota o escaneado que ganha o texto por OCR: o da "camada" da fonte ou o da "imagem", lida pelo se_ocr.py. Vem antes de gravar o Markdown: o Markdown sem a anotação contaria
     no progresso, e a anotação sem o Markdown o registrar_pendencias() descarta."""
     linha = {"path": os.path.relpath(md, os.path.dirname(RAIZ_ESTADUAIS)).replace(os.sep, "/"),
              "fonte": PAGINA.format(numero=quote(it["numero"], safe="")), "arquivo": arquivo["caminho"].split("?")[0],
              "sha256_arquivo": hashlib.sha256(pdf).hexdigest(), "medidas": medidas,
-             "aplicado_em": dt.date.today().isoformat()}
+             "aplicado_em": dt.date.today().isoformat(), **({"leitura": leitura} if leitura != "camada" else {})}
     with _trava_manifesto:
         os.makedirs(os.path.dirname(caminho_manifesto()), exist_ok=True)
         with open(caminho_manifesto(), "a", encoding="utf-8") as f:
@@ -671,11 +688,15 @@ def registrar_pendencias(hoje=None):
     registro = [e for e in pendencias_integralidade.ler(raiz)
                 if not (e["path"].startswith(f"estaduais/{UF}/") and e["estado"] == ESTADO)]
     for p, x in manifesto.items():
+        da_imagem = x.get("leitura") == "imagem"
         registro.append({
-            "path": p, "sha256_md": sha256_de(os.path.join(raiz, p)), "estado": ESTADO, "motivo": MOTIVO_PENDENCIA,
+            "path": p, "sha256_md": sha256_de(os.path.join(raiz, p)), "estado": ESTADO,
+            "motivo": MOTIVO_DA_IMAGEM if da_imagem else MOTIVO_PENDENCIA,
             "evidencia": {"manifesto": relativo, "sha256_manifesto": sha_manifesto, "fonte": x["fonte"],
-                          "arquivo": x["arquivo"], "sha256_arquivo": x["sha256_arquivo"], "regra": REGRA,
-                          "detectado_por": f"camada de OCR do PDF, conferida por scripts/estados/se.py, {x['aplicado_em']}",
+                          "arquivo": x["arquivo"], "sha256_arquivo": x["sha256_arquivo"],
+                          "regra": REGRA_DA_IMAGEM if da_imagem else REGRA,
+                          "detectado_por": (f"leitura da imagem do PDF por scripts/estados/se_ocr.py, {x['aplicado_em']}" if da_imagem else
+                                            f"camada de OCR do PDF, conferida por scripts/estados/se.py, {x['aplicado_em']}"),
                           "trecho": {"medidas": x["medidas"]}}})
     pendencias_integralidade.gravar(raiz, registro, hoje or dt.date.today().isoformat())
     return len(manifesto)
@@ -695,7 +716,7 @@ def converter(it):
     if "_http" in bruto:
         return retencao(it, f"o LegisOn não tem o detalhe do decreto (HTTP {bruto['_http']})")
     det = bruto.get("data") or {}
-    if (det.get("numero") or "").strip() != it["numero"] or (det.get("dataAto") or "")[:10] != it["data"]:
+    if (det.get("numero") or "").strip() != it["numero"] or (det.get("dataAto") or "")[:10] != data_iso(it["data_no_indice"]):
         return retencao(it, f"a rota de detalhe devolve outro decreto com o mesmo número: o de "
                             f"{(det.get('dataAto') or '?')[:10]}, id {det.get('id')}", det)
     if not det.get("disponivel"):

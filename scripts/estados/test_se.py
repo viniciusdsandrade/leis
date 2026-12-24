@@ -120,6 +120,13 @@ class IndiceTests(unittest.TestCase):
         self.assertIsNone(itens[2]["data"])  # 11/06/0195
         self.assertEqual(itens[2]["data_no_indice"], "11/06/0195")
 
+    def test_a_data_errada_do_indice_e_corrigida(self):
+        with mock.patch.object(se, "DATA_ERRADA", {("391", "23/08/2023"): "2022-08-23"}):
+            certo = se.ler_indice(CSV)[1]
+        self.assertEqual((certo["data"], certo["data_no_indice"]), ("2022-08-23", "23/08/2023"))
+        for (_numero, no_indice), data in se.DATA_ERRADA.items():
+            self.assertNotEqual(se.data_iso(no_indice), data)
+
     def test_csv_de_outro_formato_para(self):
         with self.assertRaises(RuntimeError):
             se.ler_indice(CSV.replace("Data de Cadastro".encode(), b"Cadastro"))
