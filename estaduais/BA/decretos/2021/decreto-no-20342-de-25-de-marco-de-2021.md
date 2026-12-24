@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Bruta<br> 			MUNICÍPIO: Aracatu - Bahia<br> 			LOCALIDADE: Fazenda Monte Alegre, Rodovia Aracatu - Monte Alegre, Km 06.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>228.379,443 </p> 			</td> 			<td> 			<p>8.401.861,710 </p> 			</td> 			<td> 			<p>86º22'07,5749"</p> 			</td> 			<td> 			<p>69,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>228.448,896 </p> 			</td> 			<td> 			<p>8.401.866,117 </p> 			</td> 			<td> 			<p>153º37'08,2456"</p> 			</td> 			<td> 			<p>4,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>228.450,876 </p> 			</td> 			<td> 			<p>8.401.862,125 </p> 			</td> 			<td> 			<p>266º25'37,4262"</p> 			</td> 			<td> 			<p>74,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>228.376,956 </p> 			</td> 			<td> 			<p>8.401.857,510 </p> 			</td> 			<td> 			<p>30º38'04,6439"</p> 			</td> 			<td> 			<p>4,88</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 292,48m²<br> 			 Perímetro: 152,99m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Bruta<br>MUNICÍPIO: Aracatu - Bahia<br>LOCALIDADE: Fazenda Monte Alegre, Rodovia Aracatu - Monte Alegre, Km 06.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>228.379,443</td><td>8.401.861,710</td><td>86º22'07,5749"</td><td>69,59</td></tr>
+<tr><td>C2</td><td>C3</td><td>228.448,896</td><td>8.401.866,117</td><td>153º37'08,2456"</td><td>4,46</td></tr>
+<tr><td>C3</td><td>C4</td><td>228.450,876</td><td>8.401.862,125</td><td>266º25'37,4262"</td><td>74,06</td></tr>
+<tr><td>C4</td><td>C1</td><td>228.376,956</td><td>8.401.857,510</td><td>30º38'04,6439"</td><td>4,88</td></tr>
+<tr><td colspan="6">Área: 292,48m²<br>Perímetro: 152,99m</td></tr>
+</table>

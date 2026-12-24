@@ -22,7 +22,10 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro anexo , que integra o presente decreto, o Plano Especial de Aplicação do órgão em Regime Especial de Administração Direta abaixo indicado:
 
-<table>  <tr>   <td>   <p>CÓDIGO DENOMINAÇÃO</p>   </td>   <td>   <p>TOTAL (R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.50     Polícia   Militar da Bahia - PM / BA</p>   </td>   <td>   <p>15.346.486</p>   </td>  </tr>  <tr>   <td>   <p>TOTAL ACUMULADO DO ESTADO</p>   </td>   <td>   <p>150.718.839</p>   </td>  </tr> </table>
+| CÓDIGO DENOMINAÇÃO | TOTAL (R$ 1,00) |
+| --- | --- |
+| 20.50 Polícia Militar da Bahia - PM / BA | 15.346.486 |
+| TOTAL ACUMULADO DO ESTADO | 150.718.839 |
 
 **Art. 2º** - Este decreto entra em vigor na data da sua publicação.
 

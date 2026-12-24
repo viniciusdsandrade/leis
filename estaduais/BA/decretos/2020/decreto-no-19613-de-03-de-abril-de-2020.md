@@ -140,4 +140,53 @@ Secretário de Administração Penitenciária e Ressocialização
 
 **ANEXO ÚNICO**
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Salvador</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Feira de Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Porto Seguro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Prado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Lauro de Freitas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Simões Filho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Vera Cruz</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Itaparica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Itabuna</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Ilhéus</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Itacaré</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Camaçari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Luís Eduardo Magalhães</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Barreiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Bom Jesus da Lapa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Guanambi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Vitória da Conquista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Santa Maria da Vitória</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Correntina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Entre Rios</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Jequié</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>Brumado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>Conceição do Jacuípe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>Juazeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>Teixeira de Freitas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>Nova Soure</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>São Domingos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>Canarana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>Ipiaú</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>Itagibá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>Itamaraju</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>Itororó </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>Pojuca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>Dias d’Ávila</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>Alagoinhas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36</p> 			</td> 			<td> 			<p>Barra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>37</p> 			</td> 			<td> 			<p>Candeias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>38</p> 			</td> 			<td> 			<p>Coaraci</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>39</p> 			</td> 			<td> 			<p>Itajuípe </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>40</p> 			</td> 			<td> 			<p>Medeiros Neto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>41</p> 			</td> 			<td> 			<p>Santa Cruz Cabrália</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>42</p> 			</td> 			<td> 			<p>Barra do Rocha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>43</p> 			</td> 			<td> 			<p>Eunápolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44</p> 			</td> 			<td> 			<p>Belmonte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>45</p> 			</td> 			<td> 			<p>Conde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>46</p> 			</td> 			<td> 			<p>Uruçuca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>47</p> 			</td> 			<td> 			<p>Itapetinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>48</p> 			</td> 			<td> 			<p>Conceição do Coité</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>49</p> 			</td> 			<td> 			<p>Utinga</p> 			</td> 		</tr> 	</tbody> </table>
+| 1 | Salvador |
+| --- | --- |
+| 2 | Feira de Santana |
+| 3 | Porto Seguro |
+| 4 | Prado |
+| 5 | Lauro de Freitas |
+| 6 | Simões Filho |
+| 7 | Vera Cruz |
+| 8 | Itaparica |
+| 9 | Itabuna |
+| 10 | Ilhéus |
+| 11 | Itacaré |
+| 12 | Camaçari |
+| 13 | Luís Eduardo Magalhães |
+| 14 | Barreiras |
+| 15 | Bom Jesus da Lapa |
+| 16 | Guanambi |
+| 17 | Vitória da Conquista |
+| 18 | Santa Maria da Vitória |
+| 19 | Correntina |
+| 20 | Entre Rios |
+| 21 | Jequié |
+| 22 | Brumado |
+| 23 | Conceição do Jacuípe |
+| 24 | Juazeiro |
+| 25 | Teixeira de Freitas |
+| 26 | Nova Soure |
+| 27 | São Domingos |
+| 28 | Canarana |
+| 29 | Ipiaú |
+| 30 | Itagibá |
+| 31 | Itamaraju |
+| 32 | Itororó |
+| 33 | Pojuca |
+| 34 | Dias d’Ávila |
+| 35 | Alagoinhas |
+| 36 | Barra |
+| 37 | Candeias |
+| 38 | Coaraci |
+| 39 | Itajuípe |
+| 40 | Medeiros Neto |
+| 41 | Santa Cruz Cabrália |
+| 42 | Barra do Rocha |
+| 43 | Eunápolis |
+| 44 | Belmonte |
+| 45 | Conde |
+| 46 | Uruçuca |
+| 47 | Itapetinga |
+| 48 | Conceição do Coité |
+| 49 | Utinga |

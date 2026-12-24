@@ -47,4 +47,14 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 14.140,70m²<br> 			LOCALIDADE: Av. Eudaldo Mota, s/n<br> 			MUNICÍPIO: Filadélfia - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8812797,7646</p> 			</td> 			<td> 			<p>377030,5757</p> 			</td> 			<td> 			<p>244º05'14,13''</p> 			</td> 			<td> 			<p>31,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8812783,9200</p> 			</td> 			<td> 			<p>377002,0800</p> 			</td> 			<td> 			<p>154º05'14,35"</p> 			</td> 			<td> 			<p>98,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8812695,4906</p> 			</td> 			<td> 			<p>377045,0432</p> 			</td> 			<td> 			<p>63º11'37,19"</p> 			</td> 			<td> 			<p>85,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8812733,9000</p> 			</td> 			<td> 			<p>377121,0600</p> 			</td> 			<td> 			<p>1º27'0,60"</p> 			</td> 			<td> 			<p>143,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8812877,2900</p> 			</td> 			<td> 			<p>377124,6900</p> 			</td> 			<td> 			<p>244º05'14,37"</p> 			</td> 			<td> 			<p>119,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8812825,1100</p> 			</td> 			<td> 			<p>377017,2900</p> 			</td> 			<td> 			<p>154º05'14,30''</p> 			</td> 			<td> 			<p>30,40</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 508,40m<br> 			Área Total: 14.140,70m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 14.140,70m²<br>LOCALIDADE: Av. Eudaldo Mota, s/n<br>MUNICÍPIO: Filadélfia - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8812797,7646</td><td>377030,5757</td><td>244º05'14,13''</td><td>31,68</td></tr>
+<tr><td>P-02</td><td>8812783,9200</td><td>377002,0800</td><td>154º05'14,35"</td><td>98,31</td></tr>
+<tr><td>P-03</td><td>8812695,4906</td><td>377045,0432</td><td>63º11'37,19"</td><td>85,17</td></tr>
+<tr><td>P-04</td><td>8812733,9000</td><td>377121,0600</td><td>1º27'0,60"</td><td>143,44</td></tr>
+<tr><td>P-05</td><td>8812877,2900</td><td>377124,6900</td><td>244º05'14,37"</td><td>119,40</td></tr>
+<tr><td>P-06</td><td>8812825,1100</td><td>377017,2900</td><td>154º05'14,30''</td><td>30,40</td></tr>
+<tr><td colspan="5">Perímetro: 508,40m<br>Área Total: 14.140,70m²</td></tr>
+</table>

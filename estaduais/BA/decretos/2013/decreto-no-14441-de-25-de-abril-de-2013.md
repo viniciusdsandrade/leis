@@ -42,4 +42,17 @@ Cícero de Carvalho Monteiro
 
 Secretário de Desenvolvimento Urbano
 
-<table> <tbody> <tr> <td colspan="4"> <p>ANEXO ÚNICO</p> </td> </tr> <tr> <td colspan="4"> <p>Poligonal utilidade Pública - SAD 69</p> </td> </tr> <tr> <td colspan="4"> <p>2ª Travessa Barletta </p> </td> </tr> <tr> <td> <p>Pontos</p> </td> <td colspan="2"> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>Ponto 01</p> </td> <td colspan="2"> <p>554930,12</p> </td> <td> <p>8566649,95</p> </td> </tr> <tr> <td> <p>Ponto 02</p> </td> <td colspan="2"> <p>554899,21</p> </td> <td> <p>8566713,59</p> </td> </tr> <tr> <td> <p>Ponto 03</p> </td> <td colspan="2"> <p>554935,12</p> </td> <td> <p>8566730,80</p> </td> </tr> <tr> <td> <p>Ponto 04</p> </td> <td colspan="2"> <p>554956,17</p> </td> <td> <p>8566687,97</p> </td> </tr> <tr> <td> <p>Ponto 05</p> </td> <td colspan="2"> <p>554966,07</p> </td> <td> <p>8566667,86</p> </td> </tr> <tr> <td colspan="4"> <p> </p> </td> </tr> <tr> <td colspan="2"> <p>Área da Poligonal :</p> </td> <td colspan="2"> <p>3.199,53 m²</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">ANEXO ÚNICO</td></tr>
+<tr><td colspan="4">Poligonal utilidade Pública - SAD 69</td></tr>
+<tr><td colspan="4">2ª Travessa Barletta</td></tr>
+<tr><td>Pontos</td><td colspan="2">X</td><td>Y</td></tr>
+<tr><td>Ponto 01</td><td colspan="2">554930,12</td><td>8566649,95</td></tr>
+<tr><td>Ponto 02</td><td colspan="2">554899,21</td><td>8566713,59</td></tr>
+<tr><td>Ponto 03</td><td colspan="2">554935,12</td><td>8566730,80</td></tr>
+<tr><td>Ponto 04</td><td colspan="2">554956,17</td><td>8566687,97</td></tr>
+<tr><td>Ponto 05</td><td colspan="2">554966,07</td><td>8566667,86</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="2">Área da Poligonal :</td><td colspan="2">3.199,53 m²</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>

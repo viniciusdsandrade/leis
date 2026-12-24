@@ -22,15 +22,21 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, no Orçamento Fiscal, nos Encargos Gerais do Estado/DEPAT/Outros Encargos, o crédito suplementar no valor de R$ 5.000.000,00 (cinco milhões de reais), a ser consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>22.05</p>   </td>   <td>   <p>03080351.939</p>   </td>   <td>   <p>4.6.00.00</p>   </td>   <td>   <p>5.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 22.05 | 03080351.939 | 4.6.00.00 | 5.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>22.05</p>   </td>   <td>   <p>03080351.939</p>   </td>   <td>   <p>4.6.90.65</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 22.05 | 03080351.939 | 4.6.90.65 | 00 | 5.000.000 |
 
 Art. 2º- As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, ao projeto a seguir mencionado:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>22.05</p>   </td>   <td>   <p>03091831.943</p>   </td>   <td>   <p>4.9.12.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 22.05 | 03091831.943 | 4.9.12.41 | 00 | 5.000.000 |
 
 Art. 3º- Este decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 05 de maio do corrente ano.
 

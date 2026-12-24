@@ -28,7 +28,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Antônio Cardoso</p>   </td>   <td>   <p>213, de 04 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Canudos</p>   </td>   <td>   <p>244, de 01 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Feira de Santana</p>   </td>   <td>   <p>6.624, de 04 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Ribeirão do Largo</p>   </td>   <td>   <p>004, de 23 de agosto de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Pindobaçu</p>   </td>   <td>   <p>071, de 07 de novembro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Antônio Cardoso | 213, de 04 de novembro de 2002 |
+| Canudos | 244, de 01 de novembro de 2002 |
+| Feira de Santana | 6.624, de 04 de novembro de 2002 |
+| Ribeirão do Largo | 004, de 23 de agosto de 2002 |
+| Pindobaçu | 071, de 07 de novembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

@@ -50,4 +50,9 @@ QUEIMADAS - LAGOA DAS CAMARADAS
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>388737,5</p>   </td>   <td>   <p>8789680,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>388730,5</p>   </td>   <td>   <p>8789680,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>388730,5</p>   </td>   <td>   <p>8789673,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>388737,5</p>   </td>   <td>   <p>8789673,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 388737,5 | 8789680,5 | 7,00m | 90º |
+| M 02 | 388730,5 | 8789680,5 | 7,00m | 180º |
+| M 03 | 388730,5 | 8789673,5 | 7,00m | 270º |
+| M 04 | 388737,5 | 8789673,5 | 7,00m | 360º |

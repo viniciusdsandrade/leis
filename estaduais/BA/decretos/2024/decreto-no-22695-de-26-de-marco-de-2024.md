@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas Geográficas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO / CAIXA DE QUEBRA PRESSÃO<br> 			Município: MUCUGÊ<br> 			Localidade: SEDE MUNICIPAL                                   UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39[º]WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8559440,49</p> 			</td> 			<td> 			<p>237830,11</p> 			</td> 			<td> 			<p>121[º]37'16"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8559434,20</p> 			</td> 			<td> 			<p>237840,33</p> 			</td> 			<td> 			<p>211[º]37'16"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8559423,98</p> 			</td> 			<td> 			<p>237834,04</p> 			</td> 			<td> 			<p>301[º]37'16"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8559430,28</p> 			</td> 			<td> 			<p>237823,82</p> 			</td> 			<td> 			<p>31[º]37'16"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 48,00m</p>  			<p>Área Total: 144,00m2 - 0,0144ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas Geográficas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO / CAIXA DE QUEBRA PRESSÃO<br>Município: MUCUGÊ<br>Localidade: SEDE MUNICIPAL UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39[º]WGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8559440,49</td><td>237830,11</td><td>121[º]37'16"</td><td>12,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8559434,20</td><td>237840,33</td><td>211[º]37'16"</td><td>12,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8559423,98</td><td>237834,04</td><td>301[º]37'16"</td><td>12,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8559430,28</td><td>237823,82</td><td>31[º]37'16"</td><td>12,00</td></tr>
+<tr><td colspan="6">Perímetro: 48,00m<br>Área Total: 144,00m2 - 0,0144ha</td></tr>
+</table>

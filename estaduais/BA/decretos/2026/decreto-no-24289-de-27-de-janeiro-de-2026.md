@@ -43,4 +43,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br> MUNICÍPIO: Salvador - Bahia<br> ÁREA: 10.166,44m²<br> PERÍMETRO: 449,95m</p> </td> </tr> <tr> <td> <p>Vértice</p> </td> <td> <p>E (m)</p> </td> <td> <p>N (m)</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.504,38</p> </td> <td> <p>8.572.472,22</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.563,00</p> </td> <td> <p>8.572.611,63</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.610,91</p> </td> <td> <p>8.572.598,43</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.573,27</p> </td> <td> <p>8.572.432,94</p> </td> </tr> <tr> <td colspan="3"> <p>Referenciado ao SIRGAS2000, Fuso 24</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br>MUNICÍPIO: Salvador - Bahia<br>ÁREA: 10.166,44m²<br>PERÍMETRO: 449,95m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>556.504,38</td><td>8.572.472,22</td></tr>
+<tr><td>2</td><td>556.563,00</td><td>8.572.611,63</td></tr>
+<tr><td>3</td><td>556.610,91</td><td>8.572.598,43</td></tr>
+<tr><td>4</td><td>556.573,27</td><td>8.572.432,94</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

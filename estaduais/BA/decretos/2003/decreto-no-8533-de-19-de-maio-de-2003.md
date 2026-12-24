@@ -28,7 +28,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Ibipitanga</p>   </td>   <td>   <p>22, de 12 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Seabra</p>   </td>   <td>   <p>026, de 08 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Várzea Nova</p>   </td>   <td>   <p>22, de 25 de abril de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Ibipitanga | 22, de 12 de maio de 2003 |
+| Seabra | 026, de 08 de maio de 2003 |
+| Várzea Nova | 22, de 25 de abril de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

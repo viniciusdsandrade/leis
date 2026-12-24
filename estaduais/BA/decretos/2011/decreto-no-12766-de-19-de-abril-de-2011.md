@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>Prado - Assentamento São Francisco   Área 49,00m²   Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>453684,5</p>   </td>   <td>   <p>8099733,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>453677,5</p>   </td>   <td>   <p>8099733,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>453677,5</p>   </td>   <td>   <p>8099726,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>453684,5</p>   </td>   <td>   <p>8099726,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Prado - Assentamento São Francisco Área 49,00m² Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>453684,5</td><td>8099733,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>453677,5</td><td>8099733,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>453677,5</td><td>8099726,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>453684,5</td><td>8099726,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>Prado - Assentamento São Francisco   Área 49,00m²   Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>453678,5</p>   </td>   <td>   <p>8099755,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>453671,5</p>   </td>   <td>   <p>8099755,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>453671,5</p>   </td>   <td>   <p>8099748,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>453678,5</p>   </td>   <td>   <p>8099748,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Prado - Assentamento São Francisco Área 49,00m² Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>453678,5</td><td>8099755,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>453671,5</td><td>8099755,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>453671,5</td><td>8099748,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>453678,5</td><td>8099748,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

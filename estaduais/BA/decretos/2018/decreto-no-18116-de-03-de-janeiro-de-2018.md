@@ -38,7 +38,8 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 03 de janeiro de 2018.
 
 *Governador*
 
-<table> <tbody> <tr> <td> <p>Bruno Dauster</p>  <p>Secretário da Casa Civil </p> </td> <td> <p>Fábio Vilas-Boas Pinto</p>  <p>Secretário da Saúde</p> </td> </tr> </tbody> </table>
+| Bruno Dauster<br>Secretário da Casa Civil | Fábio Vilas-Boas Pinto<br>Secretário da Saúde |
+| --- | --- |
 
 **ANEXO ÚNICO**
 

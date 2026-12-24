@@ -47,4 +47,13 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Distância e Coordenadas Latitude e Longitude<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 4.263,49m²<br> 			LOCALIDADE: Avenida Lomanto Junior nº 01, Centro<br> 			MUNICÍPIO: Itaju do Colônia - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8326147,27</p> 			</td> 			<td> 			<p>422360,48</p> 			</td> 			<td> 			<p>84,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>8326217,06</p> 			</td> 			<td> 			<p>422407,24</p> 			</td> 			<td> 			<p>57,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>8326249,27</p> 			</td> 			<td> 			<p>422359,18</p> 			</td> 			<td> 			<p>66,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8326194,04</p> 			</td> 			<td> 			<p>422322,18</p> 			</td> 			<td> 			<p>45,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8326160,80</p> 			</td> 			<td> 			<p>422352,91</p> 			</td> 			<td> 			<p>15,31</p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>Perímetro: 268,93m<br> 			Área total: 4.263,49m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">ANEXO ÚNICO<br>Cálculo de Área, Distância e Coordenadas Latitude e Longitude<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 4.263,49m²<br>LOCALIDADE: Avenida Lomanto Junior nº 01, Centro<br>MUNICÍPIO: Itaju do Colônia - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Distância(m)</td></tr>
+<tr><td>2</td><td>8326147,27</td><td>422360,48</td><td>84,01</td></tr>
+<tr><td>A</td><td>8326217,06</td><td>422407,24</td><td>57,85</td></tr>
+<tr><td>B</td><td>8326249,27</td><td>422359,18</td><td>66,48</td></tr>
+<tr><td>4</td><td>8326194,04</td><td>422322,18</td><td>45,28</td></tr>
+<tr><td>3</td><td>8326160,80</td><td>422352,91</td><td>15,31</td></tr>
+<tr><td colspan="4">Perímetro: 268,93m<br>Área total: 4.263,49m²</td></tr>
+</table>

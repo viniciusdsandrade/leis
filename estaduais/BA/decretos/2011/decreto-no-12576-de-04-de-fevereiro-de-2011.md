@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Camamu/Barcelos do Sul</p>   <p>Área - 16,568m²</p>   <p>Captação</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>499.648,3643</p>   </td>   <td>   <p>8.446.375,5900</p>   </td>   <td>   <p>4,0882m</p>   </td>   <td>   <p>248º08'01"</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>499.644,5703</p>   </td>   <td>   <p>8.446.374,0674</p>   </td>   <td>   <p>4,0535m</p>   </td>   <td>   <p>336º58'39"</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>499.642,9850</p>   </td>   <td>   <p>8.446.377,7981</p>   </td>   <td>   <p>4,0882m</p>   </td>   <td>   <p>68º07'56"</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>499.646,7790</p>   </td>   <td>   <p>8.446.379,3208</p>   </td>   <td>   <p>4,0536m</p>   </td>   <td>   <p>156º58'39"</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Camamu/Barcelos do Sul<br>Área - 16,568m²<br>Captação</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>499.648,3643</td><td>8.446.375,5900</td><td>4,0882m</td><td>248º08'01"</td></tr>
+<tr><td>M 02</td><td></td><td>499.644,5703</td><td>8.446.374,0674</td><td>4,0535m</td><td>336º58'39"</td></tr>
+<tr><td>M 03</td><td></td><td>499.642,9850</td><td>8.446.377,7981</td><td>4,0882m</td><td>68º07'56"</td></tr>
+<tr><td>M 04</td><td></td><td>499.646,7790</td><td>8.446.379,3208</td><td>4,0536m</td><td>156º58'39"</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Camamu/Barcelos do Sul</p>   <p>Área - 419,739m²</p>   <p>ETA e RED de 150m³</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>498.957,3670</p>   </td>   <td>   <p>8.447.030,6445</p>   </td>   <td>   <p>21,9569m</p>   </td>   <td>   <p>270º04'37"</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>498.935,4100</p>   </td>   <td>   <p>8.447.030,6740</p>   </td>   <td>   <p>18,9009m</p>   </td>   <td>   <p>1º49'22"</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>498.936,0113</p>   </td>   <td>   <p>8.447.049,5653</p>   </td>   <td>   <p>20,8151m</p>   </td>   <td>   <p>85º53'34"</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>498.956,7729</p>   </td>   <td>   <p>8.447.051,0562</p>   </td>   <td>   <p>20,4203m</p>   </td>   <td>   <p>178º19'58"</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Camamu/Barcelos do Sul<br>Área - 419,739m²<br>ETA e RED de 150m³</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>498.957,3670</td><td>8.447.030,6445</td><td>21,9569m</td><td>270º04'37"</td></tr>
+<tr><td>M 02</td><td></td><td>498.935,4100</td><td>8.447.030,6740</td><td>18,9009m</td><td>1º49'22"</td></tr>
+<tr><td>M 03</td><td></td><td>498.936,0113</td><td>8.447.049,5653</td><td>20,8151m</td><td>85º53'34"</td></tr>
+<tr><td>M 04</td><td></td><td>498.956,7729</td><td>8.447.051,0562</td><td>20,4203m</td><td>178º19'58"</td></tr>
+</table>

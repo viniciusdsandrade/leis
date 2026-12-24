@@ -44,4 +44,10 @@ DEPARTAMENTO ESTADUAL DE TRÂNSITO
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td> <p>ANEXO I ÁREA DE ATUAÇÃO DA 22ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM</p> </td> </tr> <tr> <td> <p>22ª Circunscrição Regional de Trânsito - 22ª CIRETRAN SEDE: Cidade de Eunápolis</p> </td> </tr> <tr> <td> <p>1ª Região de Trânsito - RETRAN 01/22 SEDE: Cidade de Eunápolis MUNICÍPIOS DE: Guaratinga                                  Itagimirim                                  Itapebi                                  Itabela</p> </td> </tr> <tr> <td> <p>2ª Região de Trânsito - RETRAN 02/22 SEDE: Cidade de Porto Seguro MUNICÍPIOS DE: Santa Cruz de Cabrália                                  Belmonte                                 </p> </td> </tr> </tbody> </table>
+ANEXO I ÁREA DE ATUAÇÃO DA 22ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
+
+22ª Circunscrição Regional de Trânsito - 22ª CIRETRAN SEDE: Cidade de Eunápolis
+
+1ª Região de Trânsito - RETRAN 01/22 SEDE: Cidade de Eunápolis MUNICÍPIOS DE: Guaratinga Itagimirim Itapebi Itabela
+
+2ª Região de Trânsito - RETRAN 02/22 SEDE: Cidade de Porto Seguro MUNICÍPIOS DE: Santa Cruz de Cabrália Belmonte

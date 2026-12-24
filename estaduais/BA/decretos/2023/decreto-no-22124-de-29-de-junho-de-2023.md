@@ -43,4 +43,23 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Município: Mutuípe - Bahia<br> 			Poligonal: Rua Maracás<br> 			Área: 26.059,63m²<br> 			Perímetro: 824,37m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>445.103,72</p> 			</td> 			<td> 			<p>8.537.391,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>445.137,58</p> 			</td> 			<td> 			<p>8.537.368,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>445.078,26</p> 			</td> 			<td> 			<p>8.537.285,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>445.014,64</p> 			</td> 			<td> 			<p>8.537.312,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>444.966,96</p> 			</td> 			<td> 			<p>8.537.316,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>444.909,37</p> 			</td> 			<td> 			<p>8.537.384,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>444.939,50</p> 			</td> 			<td> 			<p>8.537.396,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>444.984,61</p> 			</td> 			<td> 			<p>8.537.457,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>445.012,77</p> 			</td> 			<td> 			<p>8.537.435,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>445.036,43</p> 			</td> 			<td> 			<p>8.537.419,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>445.067,80</p> 			</td> 			<td> 			<p>8.537.423,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>445.120,63</p> 			</td> 			<td> 			<p>8.537.493,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>445.147,08</p> 			</td> 			<td> 			<p>8.537.511,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>445.169,11</p> 			</td> 			<td> 			<p>8.537.497,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>445.150,45</p> 			</td> 			<td> 			<p>8.537.458,50</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Município: Mutuípe - Bahia<br>Poligonal: Rua Maracás<br>Área: 26.059,63m²<br>Perímetro: 824,37m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>445.103,72</td><td>8.537.391,19</td></tr>
+<tr><td>2</td><td>445.137,58</td><td>8.537.368,59</td></tr>
+<tr><td>3</td><td>445.078,26</td><td>8.537.285,06</td></tr>
+<tr><td>4</td><td>445.014,64</td><td>8.537.312,47</td></tr>
+<tr><td>5</td><td>444.966,96</td><td>8.537.316,83</td></tr>
+<tr><td>6</td><td>444.909,37</td><td>8.537.384,74</td></tr>
+<tr><td>7</td><td>444.939,50</td><td>8.537.396,54</td></tr>
+<tr><td>8</td><td>444.984,61</td><td>8.537.457,36</td></tr>
+<tr><td>9</td><td>445.012,77</td><td>8.537.435,15</td></tr>
+<tr><td>10</td><td>445.036,43</td><td>8.537.419,00</td></tr>
+<tr><td>11</td><td>445.067,80</td><td>8.537.423,92</td></tr>
+<tr><td>12</td><td>445.120,63</td><td>8.537.493,66</td></tr>
+<tr><td>13</td><td>445.147,08</td><td>8.537.511,53</td></tr>
+<tr><td>14</td><td>445.169,11</td><td>8.537.497,40</td></tr>
+<tr><td>15</td><td>445.150,45</td><td>8.537.458,50</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

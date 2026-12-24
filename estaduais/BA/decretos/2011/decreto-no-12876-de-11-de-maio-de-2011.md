@@ -44,32 +44,88 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>Crisópolis - Baixa Do Tanque   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>594462,5</p>   </td>   <td>   <p>8730941,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>594455,5</p>   </td>   <td>   <p>8730941,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>594455,5</p>   </td>   <td>   <p>8730934,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>594462,5</p>   </td>   <td>   <p>8730934,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Crisópolis - Baixa Do Tanque Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>594462,5</td><td>8730941,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>594455,5</td><td>8730941,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>594455,5</td><td>8730934,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>594462,5</td><td>8730934,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>Crisópolis - Baixa do Tanque   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>594511,5</p>   </td>   <td>   <p>8730937,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>594504,5</p>   </td>   <td>   <p>8730937,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>594504,5</p>   </td>   <td>   <p>8730930,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>594511,5</p>   </td>   <td>   <p>8730930,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Crisópolis - Baixa do Tanque Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>594511,5</td><td>8730937,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>594504,5</td><td>8730937,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>594504,5</td><td>8730930,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>594511,5</td><td>8730930,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>Crisópolis - Gangu   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>600692,5</p>   </td>   <td>   <p>8719924,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>600685,5</p>   </td>   <td>   <p>8719924,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>600685,5</p>   </td>   <td>   <p>8719917,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>600692,5</p>   </td>   <td>   <p>8719917,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Crisópolis - Gangu Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>600692,5</td><td>8719924,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>600685,5</td><td>8719924,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>600685,5</td><td>8719917,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>600692,5</td><td>8719917,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>Crisópolis - Gangu   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>599834,5</p>   </td>   <td>   <p>8718538,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>599827,5</p>   </td>   <td>   <p>8718538,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>599827,5</p>   </td>   <td>   <p>8718531,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>599834,5</p>   </td>   <td>   <p>8718531,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Crisópolis - Gangu Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>599834,5</td><td>8718538,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>599827,5</td><td>8718538,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>599827,5</td><td>8718531,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>599834,5</td><td>8718531,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="5">   <p>Crisópolis - Igrejinha   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>587393,5</p>   </td>   <td>   <p>8724102,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>587386,5</p>   </td>   <td>   <p>8724102,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>587386,5</p>   </td>   <td>   <p>8724095,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>587393,5</p>   </td>   <td>   <p>8724095,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Crisópolis - Igrejinha Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>587393,5</td><td>8724102,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>587386,5</td><td>8724102,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>587386,5</td><td>8724095,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>587393,5</td><td>8724095,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="5">   <p>Crisópolis - Igrejinha   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>587477,5</p>   </td>   <td>   <p>8717608,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>587470,5</p>   </td>   <td>   <p>8717608,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>587470,5</p>   </td>   <td>   <p>8717601,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>587477,5</p>   </td>   <td>   <p>8717601,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Crisópolis - Igrejinha Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>587477,5</td><td>8717608,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>587470,5</td><td>8717608,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>587470,5</td><td>8717601,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>587477,5</td><td>8717601,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table>  <tr>   <td colspan="5">   <p>Crisópolis - Estreito   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>579886,5</p>   </td>   <td>   <p>8715791,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>579879,5</p>   </td>   <td>   <p>8715791,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>579879,5</p>   </td>   <td>   <p>8715784,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>579886,5</p>   </td>   <td>   <p>8715784,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Crisópolis - Estreito Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>579886,5</td><td>8715791,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>579879,5</td><td>8715791,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>579879,5</td><td>8715784,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>579886,5</td><td>8715784,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table>  <tr>   <td colspan="5">   <p>Crisópolis - Estreito   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>579183,5</p>   </td>   <td>   <p>8715710,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>579176,5</p>   </td>   <td>   <p>8715710,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>579176,5</p>   </td>   <td>   <p>8715703,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>579183,5</p>   </td>   <td>   <p>8715703,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Crisópolis - Estreito Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>579183,5</td><td>8715710,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>579176,5</td><td>8715710,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>579176,5</td><td>8715703,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>579183,5</td><td>8715703,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

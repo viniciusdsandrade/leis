@@ -72,4 +72,21 @@ ANEXO ÚNICO
 
 Redação do anexo único de acordo com o art. 1º do Decreto nº 7.804, de 16 de maio de 2000 .
 
-<table>  <tr>   <td>   <p>NÚCLEO DE    TECNOLOGIA EDUCACIONAL</p>   </td>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>ENDEREÇO </p>   </td>  </tr>  <tr>   <td>   <p>NTE 01</p>   </td>   <td>   <p>Salvador</p>   </td>   <td>   <p>Instituto Anísio Teixeira - Estrada das Muriçocas, s/nº   - Paralela</p>   </td>  </tr>  <tr>   <td>   <p>NTE 02</p>   </td>   <td>   <p>Salvador</p>   </td>   <td>   <p>Av. da França, 2º andar - Comércio (prédio do extinto   Instituto do Cacau)</p>   </td>  </tr>  <tr>   <td>   <p>NTE 03</p>   </td>   <td>   <p>Feira de Santana</p>   </td>   <td>   <p>Av. Presidente Dutra, s/nº - Centro</p>   </td>  </tr>  <tr>   <td>   <p>NTE 04</p>   </td>   <td>   <p>Santo Antonio de Jesus</p>   </td>   <td>   <p>Loteamento Jardim Bahia - Centro</p>   </td>  </tr>  <tr>   <td>   <p>NTE 05</p>   </td>   <td>   <p>Itabuna </p>   </td>   <td>   <p>Av. Manoel Chaves, s/nº - São Caetano</p>   </td>  </tr>  <tr>   <td>   <p>NTE 06</p>   </td>   <td>   <p>Jequié</p>   </td>   <td>   <p>Rua Augusto Marques, s/nº - Jequiezinho</p>   </td>  </tr>  <tr>   <td>   <p>NTE 07</p>   </td>   <td>   <p>Juazeiro</p>   </td>   <td>   <p>Av. Antonio Carlos Magalhães, s/nº - Santo Antonio</p>   </td>  </tr>  <tr>   <td>   <p>NTE 08</p>   </td>   <td>   <p>Barreiras</p>   </td>   <td>   <p>Rua Coronel Magno nº 533 - Centro</p>   </td>  </tr>  <tr>   <td>   <p>NTE 09</p>   </td>   <td>   <p>Teixeira de Freitas</p>   </td>   <td>   <p>Av. São Paulo nº 920 - Jardim Caraípe</p>   </td>  </tr>  <tr>   <td>   <p>NTE 10</p>   </td>   <td>   <p>Alagoinhas </p>   </td>   <td>   <p>Centro Integrado Navarro de Brito - Rua Maria Feijó,   s/nº</p>   </td>  </tr>  <tr>   <td>   <p>NTE 11</p>   </td>   <td>   <p>Paulo Afonso </p>   </td>   <td>   <p>Centro Integrado de Educação Dr. Luís Viana Filho - Av.   dos Estudantes, s/nº</p>   </td>  </tr>  <tr>   <td>   <p>NTE 12</p>   </td>   <td>   <p>Guanambi </p>   </td>   <td>   <p>Grupo Escolar Gercino Coelho - Rua Osvaldo Aranha, nº   134 - Vila Nova</p>   </td>  </tr>  <tr>   <td>   <p>NTE 13</p>   </td>   <td>   <p>Itaberaba </p>   </td>   <td>   <p>Rua Rubens Ribeiro, nº 253, 1º andar- Edifício Tropical   Center - Centro</p>   </td>  </tr>  <tr>   <td>   <p>NTE 14</p>   </td>   <td>   <p>Jacobina </p>   </td>   <td>   <p>Rua Senador    Pedro Lago, nº 70 - Centro</p>   </td>  </tr>  <tr>   <td>   <p>NTE 15</p>   </td>   <td>   <p>Salvador</p>   </td>   <td>   <p>Colégio Estadual Odorico Tavares - Vale do Canela</p>   </td>  </tr>  <tr>   <td>   <p>NTE 16</p>   </td>   <td>   <p>Vitória da Conquista</p>   </td>   <td>   <p>Colégio Estadual Adélia Teixeira - Rua Jorge Teixeira,   s/nº</p>   </td>  </tr> </table>
+| NÚCLEO DE TECNOLOGIA EDUCACIONAL | MUNICÍPIO | ENDEREÇO |
+| --- | --- | --- |
+| NTE 01 | Salvador | Instituto Anísio Teixeira - Estrada das Muriçocas, s/nº - Paralela |
+| NTE 02 | Salvador | Av. da França, 2º andar - Comércio (prédio do extinto Instituto do Cacau) |
+| NTE 03 | Feira de Santana | Av. Presidente Dutra, s/nº - Centro |
+| NTE 04 | Santo Antonio de Jesus | Loteamento Jardim Bahia - Centro |
+| NTE 05 | Itabuna | Av. Manoel Chaves, s/nº - São Caetano |
+| NTE 06 | Jequié | Rua Augusto Marques, s/nº - Jequiezinho |
+| NTE 07 | Juazeiro | Av. Antonio Carlos Magalhães, s/nº - Santo Antonio |
+| NTE 08 | Barreiras | Rua Coronel Magno nº 533 - Centro |
+| NTE 09 | Teixeira de Freitas | Av. São Paulo nº 920 - Jardim Caraípe |
+| NTE 10 | Alagoinhas | Centro Integrado Navarro de Brito - Rua Maria Feijó, s/nº |
+| NTE 11 | Paulo Afonso | Centro Integrado de Educação Dr. Luís Viana Filho - Av. dos Estudantes, s/nº |
+| NTE 12 | Guanambi | Grupo Escolar Gercino Coelho - Rua Osvaldo Aranha, nº 134 - Vila Nova |
+| NTE 13 | Itaberaba | Rua Rubens Ribeiro, nº 253, 1º andar- Edifício Tropical Center - Centro |
+| NTE 14 | Jacobina | Rua Senador Pedro Lago, nº 70 - Centro |
+| NTE 15 | Salvador | Colégio Estadual Odorico Tavares - Vale do Canela |
+| NTE 16 | Vitória da Conquista | Colégio Estadual Adélia Teixeira - Rua Jorge Teixeira, s/nº |

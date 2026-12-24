@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Bruta II - EEAB-II<br> 			MUNICÍPIO: Macaúbas - Bahia<br> 			LOCALIDADE: Povoado de Açude</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>8.561.089,956</p> 			</td> 			<td> 			<p>773.085,792</p> 			</td> 			<td> 			<p>77°7'51,0214"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>8.561.093,297</p> 			</td> 			<td> 			<p>773.100,415</p> 			</td> 			<td> 			<p>167°17'34,4953"</p> 			</td> 			<td> 			<p>15,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>8.561.078,481</p> 			</td> 			<td> 			<p>773.103,756</p> 			</td> 			<td> 			<p>257°51'13,4162"</p> 			</td> 			<td> 			<p>14,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>8.561.075,333</p> 			</td> 			<td> 			<p>773.089,130</p> 			</td> 			<td> 			<p>347°8'26,9117"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 226,11m²<br> 			Perímetro: 60,15m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Bruta II - EEAB-II<br>MUNICÍPIO: Macaúbas - Bahia<br>LOCALIDADE: Povoado de Açude</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.561.089,956</td><td>773.085,792</td><td>77°7'51,0214"</td><td>15,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.561.093,297</td><td>773.100,415</td><td>167°17'34,4953"</td><td>15,19</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.561.078,481</td><td>773.103,756</td><td>257°51'13,4162"</td><td>14,96</td></tr>
+<tr><td>C4</td><td>C1</td><td>8.561.075,333</td><td>773.089,130</td><td>347°8'26,9117"</td><td>15,00</td></tr>
+<tr><td colspan="6">Área: 226,11m²<br>Perímetro: 60,15m</td></tr>
+</table>

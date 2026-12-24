@@ -32,6 +32,13 @@ ANEXO ÚNICO
 
 DO DECRETO Nº 27.072, DE 29 DE NOVEMBRO DE 1979
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Denominação</p> 			</td> 			<td> 			<p>Nível de Formação (Habilitação)</p> 			</td> 			<td> 			<p>Nível</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Professor</p> 			</td> 			<td> 			<p>2º Grau - 03 anos</p> 			</td> 			<td> 			<p>E-l</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Professor</p> 			</td> 			<td> 			<p>2º Grau - 04 anos ou 03 mais estudos adicionais</p> 			</td> 			<td> 			<p>E-2 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Professor, Supervisor e Orientador Educacional</p> 			</td> 			<td> 			<p>Licenciatura de curta duração</p> 			</td> 			<td> 			<p>E-3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Professor, Supervisor e Orientador Educacional</p> 			</td> 			<td> 			<p>Licenciatura de curta duração mais estudos adicionais</p> 			</td> 			<td> 			<p>E-4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Professor, Supervisor e Orientador Educacional</p> 			</td> 			<td> 			<p>Licenciatura de plena duração</p> 			</td> 			<td> 			<p> E-5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Professor, Supervisor e Orientador Educacional</p> 			</td> 			<td> 			<p>Pós-graduação</p> 			</td> 			<td> 			<p>E-6</p> 			</td> 		</tr> 	</tbody> </table>
+| Denominação | Nível de Formação (Habilitação) | Nível |
+| --- | --- | --- |
+| Professor | 2º Grau - 03 anos | E-l |
+| Professor | 2º Grau - 04 anos ou 03 mais estudos adicionais | E-2 |
+| Professor, Supervisor e Orientador Educacional | Licenciatura de curta duração | E-3 |
+| Professor, Supervisor e Orientador Educacional | Licenciatura de curta duração mais estudos adicionais | E-4 |
+| Professor, Supervisor e Orientador Educacional | Licenciatura de plena duração | E-5 |
+| Professor, Supervisor e Orientador Educacional | Pós-graduação | E-6 |
 
 PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 29 de novembro de 1979.

@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>MALHADA - BOIADAS   ÁREA 49,00m²   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>621815,5</p>   </td>   <td>   <p>8381900,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>621808,5</p>   </td>   <td>   <p>8381900,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>621808,5</p>   </td>   <td>   <p>8381893,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>621815,5</p>   </td>   <td>   <p>8381893,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">MALHADA - BOIADAS ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>621815,5</td><td>8381900,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>621808,5</td><td>8381900,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>621808,5</td><td>8381893,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>621815,5</td><td>8381893,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>MALHADA - BOIADAS   ÁREA 49,00m²   RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>622060,5</p>   </td>   <td>   <p>8381872,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>622053,5</p>   </td>   <td>   <p>8381872,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>622053,5</p>   </td>   <td>   <p>8381865,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>622060,5</p>   </td>   <td>   <p>8381865,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">MALHADA - BOIADAS ÁREA 49,00m² RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>622060,5</td><td>8381872,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>622053,5</td><td>8381872,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>622053,5</td><td>8381865,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>622060,5</td><td>8381865,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>MALHADA - BREDO   ÁREA 49,00m²   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>664454,5</p>   </td>   <td>   <p>8469555,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>664447,5</p>   </td>   <td>   <p>8469555,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>664447,5</p>   </td>   <td>   <p>8469548,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>664454,5</p>   </td>   <td>   <p>8469548,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">MALHADA - BREDO ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>664454,5</td><td>8469555,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>664447,5</td><td>8469555,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>664447,5</td><td>8469548,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>664454,5</td><td>8469548,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>MALHADA - BOIADAS   ÁREA 49,00m²   RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>657372,5</p>   </td>   <td>   <p>8458370,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>657365,5</p>   </td>   <td>   <p>8458370,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>657365,5</p>   </td>   <td>   <p>8458363,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>657372,5</p>   </td>   <td>   <p>8458363,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">MALHADA - BOIADAS ÁREA 49,00m² RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>657372,5</td><td>8458370,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>657365,5</td><td>8458370,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>657365,5</td><td>8458363,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>657372,5</td><td>8458363,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

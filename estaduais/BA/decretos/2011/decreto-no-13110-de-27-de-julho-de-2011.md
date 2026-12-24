@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>725024,5</p>   </td>   <td>   <p>8489880,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>725017,5</p>   </td>   <td>   <p>8489880,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>725017,5</p>   </td>   <td>   <p>8489873,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>725024,5</p>   </td>   <td>   <p>8489873,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 725024,5 | 8489880,5 | 7,00m | 90º |
+| M 02 | 725017,5 | 8489880,5 | 7,00m | 180º |
+| M 03 | 725017,5 | 8489873,5 | 7,00m | 270º |
+| M 04 | 725024,5 | 8489873,5 | 7,00m | 360º |
 
 ## ANEXO II — RIACHO DE SANTANA / CHARCO
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>711143,5</p>   </td>   <td>   <p>8524424,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>711136,5</p>   </td>   <td>   <p>8524424,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>711136,5</p>   </td>   <td>   <p>8524417,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>711143,5</p>   </td>   <td>   <p>8524417,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 711143,5 | 8524424,5 | 7,00m | 90º |
+| M 02 | 711136,5 | 8524424,5 | 7,00m | 180º |
+| M 03 | 711136,5 | 8524417,5 | 7,00m | 270º |
+| M 04 | 711143,5 | 8524417,5 | 7,00m | 360º |
 
 ## ANEXO III — RIACHO DE SANTANA / LAVA PÉ DE BOTUQUARA
 
@@ -64,4 +74,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>733255,5</p>   </td>   <td>   <p>8487425,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>733248,5</p>   </td>   <td>   <p>8487425,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>733248,5</p>   </td>   <td>   <p>8487418,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>733255,5</p>   </td>   <td>   <p>8487418,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 733255,5 | 8487425,5 | 7,00m | 90º |
+| M 02 | 733248,5 | 8487425,5 | 7,00m | 180º |
+| M 03 | 733248,5 | 8487418,5 | 7,00m | 270º |
+| M 04 | 733255,5 | 8487418,5 | 7,00m | 360º |

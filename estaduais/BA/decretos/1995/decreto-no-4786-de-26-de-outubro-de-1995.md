@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro em anexo , que integra o presente Decreto, o 4º Plano Trimestral de Aplicação da Secretaria abaixo indicada:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 4º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>18.00</p>   </td>   <td>   <p>RECURSOS HÍDRICOS,SANEAMENTO E HABITAÇÃO</p>   </td>   <td>   <p>                    3.954.000</p>   </td>   <td>   <p>                     221.517</p>   </td>   <td>   <p>           4.175.517</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p> 38.826.000</p>   </td>   <td>   <p>4.240.482</p>   </td>   <td>   <p>43.066.482</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td></td><td></td><td>(R$1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 4º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>18.00</td><td>RECURSOS HÍDRICOS,SANEAMENTO E HABITAÇÃO</td><td>3.954.000</td><td>221.517</td><td>4.175.517</td></tr>
+<tr><td colspan="2">ACUMULADO DO ESTADO</td><td>38.826.000</td><td>4.240.482</td><td>43.066.482</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

@@ -42,6 +42,32 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>  <th> ANEXO I Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM </th>   </tr>  <tr>  <td> IMÓVEL: LOCAÇÃO DA ELEVATÓRIA </td>   </tr>  <tr>  <td> MUNICÍPIO: TANQUE NOVO </td>   </tr>  <tr>  <td> LOCALIDADE: LAGOA DO ZUZA </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 45°00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8509843,5 </td>   <td> 776394,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8509843,5 </td>   <td> 776401,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8509836,5 </td>   <td> 776401,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8509836,5 </td>   <td> 776394,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Área total = 49.00m² - 0.00490ha </td>   <td>  </td>   <td>  </td>   </tr>  </table>
+| ANEXO I Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| IMÓVEL: LOCAÇÃO DA ELEVATÓRIA |  |  |  |  |  |
+| MUNICÍPIO: TANQUE NOVO |  |  |  |  |  |
+| LOCALIDADE: LAGOA DO ZUZA |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 45°00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8509843,5 | 776394,5 | 90º 00' 00" | 7.00 m |
+| M02 | M03 | 8509843,5 | 776401,5 | 180º 00' 00" | 7.00 m |
+| M03 | M04 | 8509836,5 | 776401,5 | 270º 00' 00" | 7.00 m |
+| M04 | M01 | 8509836,5 | 776394,5 | 360º 00' 00" | 7.00 m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |
 
-<table>  <tr>  <th> ANEXO II  Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM </th>   </tr>  <tr>  <td> IMÓVEL: LOCAÇÃO DO RESERVATÓRIO </td>   </tr>  <tr>  <td> MUNICÍPIO: TANQUE NOVO </td>   </tr>  <tr>  <td> LOCALIDADE: LAGOA DO ZUZA </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 45°00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8509310,5 </td>   <td> 776554,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8509310,5 </td>   <td> 776561,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8509303,5 </td>   <td> 776561,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8509303,5 </td>   <td> 776554,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   <td>  </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  <tr>  <td> Área total = 49.00m² - 0.00490ha </td>   <td>  </td>   <td>  </td>   <td>  </td>   </tr>  </table>
+| ANEXO II Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| IMÓVEL: LOCAÇÃO DO RESERVATÓRIO |  |  |  |  |  |
+| MUNICÍPIO: TANQUE NOVO |  |  |  |  |  |
+| LOCALIDADE: LAGOA DO ZUZA |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 45°00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8509310,5 | 776554,5 | 90º 00' 00" | 7.00 m |
+| M02 | M03 | 8509310,5 | 776561,5 | 180º 00' 00" | 7.00 m |
+| M03 | M04 | 8509303,5 | 776561,5 | 270º 00' 00" | 7.00 m |
+| M04 | M01 | 8509303,5 | 776554,5 | 360º 00' 00" | 7.00 m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |

@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Rede Coletora de Esgoto C16 A<br> 			MUNICÍPIO: Riachão do Jacuípe - Bahia<br> 			LOCALIDADE: Rua São Geraldo e Rua Jânio Quadros, s/n, Bela Vista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>457.584,5790</p> 			</td> 			<td> 			<p>8.695.089,6155</p> 			</td> 			<td> 			<p>135°02'12"</p> 			</td> 			<td> 			<p>57,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>457.625,3978</p> 			</td> 			<td> 			<p>8.695.048,7444</p> 			</td> 			<td> 			<p>307°55'44"</p> 			</td> 			<td> 			<p>37,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>457.595,6789</p> 			</td> 			<td> 			<p>8.695.071,9040</p> 			</td> 			<td> 			<p>315°04'09"</p> 			</td> 			<td> 			<p>18,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>457.582,5836</p> 			</td> 			<td> 			<p>8.695.085,0309</p> 			</td> 			<td> 			<p>  23°31'14"</p> 			</td> 			<td> 			<p>  5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 177,76m²<br> 			Perímetro: 118,98m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Rede Coletora de Esgoto C16 A<br>MUNICÍPIO: Riachão do Jacuípe - Bahia<br>LOCALIDADE: Rua São Geraldo e Rua Jânio Quadros, s/n, Bela Vista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>457.584,5790</td><td>8.695.089,6155</td><td>135°02'12"</td><td>57,76</td></tr>
+<tr><td>V2</td><td>V3</td><td>457.625,3978</td><td>8.695.048,7444</td><td>307°55'44"</td><td>37,68</td></tr>
+<tr><td>V3</td><td>V4</td><td>457.595,6789</td><td>8.695.071,9040</td><td>315°04'09"</td><td>18,54</td></tr>
+<tr><td>V4</td><td>V1</td><td>457.582,5836</td><td>8.695.085,0309</td><td>23°31'14"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 177,76m²<br>Perímetro: 118,98m</td></tr>
+</table>

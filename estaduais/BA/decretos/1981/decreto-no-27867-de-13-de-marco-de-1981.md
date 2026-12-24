@@ -44,7 +44,30 @@ REGIÃO DE FEIRA DE SANTANA
 
 . Tapiramutá
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>REGIÃO DE ITABERABA</p> 			</td> 			<td> 			<p>REGIÃO DE SALVADOR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Iaçú</p> 			</td> 			<td> 			<p>. Cachoeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Ipupiara</p> 			</td> 			<td> 			<p>. São Felix</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Itaetê</p> 			</td> 			<td> 			<p>. Muritiba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Mucugê<br> 			. Utinga<br> 			. Lençóis</p> 			</td> 			<td> 			<p>. Teodoro Sampaio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>REGIÃO DE JACOBINA</p> 			</td> 			<td> 			<p>REGIÃO DE VITORIA DA CONQUISTA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Várzea do Poço</p> 			</td> 			<td> 			<p>. Água Quente</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Barra da Estiva</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>REGIÃO DE ALAGOINHAS</p> 			</td> 			<td> 			<p>. Jussiape</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Aporá</p> 			</td> 			<td> 			<p>. Paramirim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>REGIÃO DE BARREIRAS</p>  			<p>. Baianõpolis</p> 			</td> 			<td> 			<p>. Abaíra</p>  			<p>. Vitoria da Conquista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Tabocas do Brejo Velho</p> 			</td> 			<td> 			<p>REGIÃO DE SANTA MA. DA VITORIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Santa Rita de Cãssia</p> 			</td> 			<td> 			<p>. Canápolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Riachão das Neves</p> 			</td> 			<td> 			<p>. Correntina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>REGIÃO DE CAETITÊ</p> 			</td> 			<td> 			<p>REGIÃO DE JEQUIÍ</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Caetité</p> 			</td> 			<td> 			<p>. Jequié</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Riacho de Santana</p> 			</td> 			<td> 			<p>. Lafaiete Coutinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Palma do Monte Alto</p> 			</td> 			<td> 			<p>. Santa Inês</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Ibiassucê</p> 			</td> 			<td> 			<p>. Cravolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Sebastião Laranjeiras</p> 			</td> 			<td> 			<p>. Jaguaquara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Rio do Antonio</p> 			</td> 			<td> 			<p>. Maracás</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Guanambi</p> 			</td> 			<td> 			<p>. Manoel Vitorino</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>. Candiba</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| REGIÃO DE ITABERABA | REGIÃO DE SALVADOR |
+| --- | --- |
+| . Iaçú | . Cachoeira |
+| . Ipupiara | . São Felix |
+| . Itaetê | . Muritiba |
+| . Mucugê<br>. Utinga<br>. Lençóis | . Teodoro Sampaio |
+| REGIÃO DE JACOBINA | REGIÃO DE VITORIA DA CONQUISTA |
+| . Várzea do Poço | . Água Quente |
+|  | Barra da Estiva |
+| REGIÃO DE ALAGOINHAS | . Jussiape |
+| . Aporá | . Paramirim |
+| REGIÃO DE BARREIRAS<br>. Baianõpolis | . Abaíra<br>. Vitoria da Conquista |
+| . Tabocas do Brejo Velho | REGIÃO DE SANTA MA. DA VITORIA |
+| . Santa Rita de Cãssia | . Canápolis |
+| . Riachão das Neves | . Correntina |
+| REGIÃO DE CAETITÊ | REGIÃO DE JEQUIÍ |
+| . Caetité | . Jequié |
+| . Riacho de Santana | . Lafaiete Coutinho |
+| . Palma do Monte Alto | . Santa Inês |
+| . Ibiassucê | . Cravolândia |
+| . Sebastião Laranjeiras | . Jaguaquara |
+| . Rio do Antonio | . Maracás |
+| . Guanambi | . Manoel Vitorino |
+| . Candiba |  |
 
 D E C R E T A
 

@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Tanque Unidirecional Simplificado - TUS<br> 			MUNICÍPIO: Licínio de Almeida - Bahia<br> 			LOCALIDADE: Fazenda Taylan</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>775.979,7938</p> 			</td> 			<td> 			<p>8.397.726,5938</p> 			</td> 			<td> 			<p>16°02'60"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>775.980,8997</p> 			</td> 			<td> 			<p>8.397.730,4379</p> 			</td> 			<td> 			<p>106°02'57"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>775.985,7048</p> 			</td> 			<td> 			<p>8.397.729,0556</p> 			</td> 			<td> 			<p>196°02'60"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>775.984,5989</p> 			</td> 			<td> 			<p>8.397.725,2115</p> 			</td> 			<td> 			<p>286°02'57"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 20,00m²<br> 			Perímetro: 18,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Tanque Unidirecional Simplificado - TUS<br>MUNICÍPIO: Licínio de Almeida - Bahia<br>LOCALIDADE: Fazenda Taylan</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>775.979,7938</td><td>8.397.726,5938</td><td>16°02'60"</td><td>4,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>775.980,8997</td><td>8.397.730,4379</td><td>106°02'57"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>775.985,7048</td><td>8.397.729,0556</td><td>196°02'60"</td><td>4,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>775.984,5989</td><td>8.397.725,2115</td><td>286°02'57"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 20,00m²<br>Perímetro: 18,00m</td></tr>
+</table>

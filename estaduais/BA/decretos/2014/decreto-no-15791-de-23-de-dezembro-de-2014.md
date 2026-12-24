@@ -42,4 +42,13 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO ÚNICO</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p> <p>IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: SEABRA                                  </p> <p>LOCALIDADE: MATA CACHORRO</p> <p>AREA: 254,17m²                                             </p> <p>PERÍMETRO: 256.174m</p> </td> </tr> <tr> <td> <p>SEG</p> </td> <td> <p>UTM X1</p> </td> <td> <p>UTM Y1</p> </td> <td> <p>UTM X2</p> </td> <td> <p>UTM Y2</p> </td> <td> <p>Distância</p> </td> <td> <p>Azimute</p> </td> </tr> <tr> <td> <p>01--02</p> </td> <td> <p>195658,55</p> </td> <td> <p>8642058,83</p> </td> <td> <p>195730,94</p> </td> <td> <p>8642010,84</p> </td> <td> <p>86,85</p> </td> <td> <p>12332"29'</p> </td> </tr> <tr> <td> <p>02--03</p> </td> <td> <p>195730,94</p> </td> <td> <p>8642010,84</p> </td> <td> <p>195765,23</p> </td> <td> <p>8641989,85</p> </td> <td> <p>40,2</p> </td> <td> <p>12128"45'</p> </td> </tr> <tr> <td> <p>03--04</p> </td> <td> <p>195765,23</p> </td> <td> <p>8641989,85</p> </td> <td> <p>195764,18</p> </td> <td> <p>8641988,15</p> </td> <td> <p>2</p> </td> <td> <p>21128"45'</p> </td> </tr> <tr> <td> <p>04--05</p> </td> <td> <p>195764,18</p> </td> <td> <p>8641988,15</p> </td> <td> <p>195729,87</p> </td> <td> <p>8642009,16</p> </td> <td> <p>40,23</p> </td> <td> <p>30128"45'</p> </td> </tr> <tr> <td> <p>05--06</p> </td> <td> <p>195729,87</p> </td> <td> <p>8642009,16</p> </td> <td> <p>195657,45</p> </td> <td> <p>8642057,17</p> </td> <td> <p>86,89</p> </td> <td> <p>30332"29'</p> </td> </tr> <tr> <td> <p>06--01</p> </td> <td> <p>195657,45</p> </td> <td> <p>8642057,17</p> </td> <td> <p>195658,55</p> </td> <td> <p>8642058,83</p> </td> <td> <p>2</p> </td> <td> <p>3332"29'</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br>MUNICÍPIO: SEABRA<br>LOCALIDADE: MATA CACHORRO<br>AREA: 254,17m²<br>PERÍMETRO: 256.174m</td></tr>
+<tr><td>SEG</td><td>UTM X1</td><td>UTM Y1</td><td>UTM X2</td><td>UTM Y2</td><td>Distância</td><td>Azimute</td></tr>
+<tr><td>01--02</td><td>195658,55</td><td>8642058,83</td><td>195730,94</td><td>8642010,84</td><td>86,85</td><td>12332"29'</td></tr>
+<tr><td>02--03</td><td>195730,94</td><td>8642010,84</td><td>195765,23</td><td>8641989,85</td><td>40,2</td><td>12128"45'</td></tr>
+<tr><td>03--04</td><td>195765,23</td><td>8641989,85</td><td>195764,18</td><td>8641988,15</td><td>2</td><td>21128"45'</td></tr>
+<tr><td>04--05</td><td>195764,18</td><td>8641988,15</td><td>195729,87</td><td>8642009,16</td><td>40,23</td><td>30128"45'</td></tr>
+<tr><td>05--06</td><td>195729,87</td><td>8642009,16</td><td>195657,45</td><td>8642057,17</td><td>86,89</td><td>30332"29'</td></tr>
+<tr><td>06--01</td><td>195657,45</td><td>8642057,17</td><td>195658,55</td><td>8642058,83</td><td>2</td><td>3332"29'</td></tr>
+</table>

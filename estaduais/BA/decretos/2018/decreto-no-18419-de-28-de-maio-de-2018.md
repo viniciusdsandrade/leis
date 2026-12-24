@@ -42,6 +42,22 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: ADUTORA DE ÁGUA BRUTA<br> MUNICÍPIO: DIAS D’ÁVILA<br> LOCALIDADE: VIA DE LIGAÇÃO, LOTEAMENTO SÃO JOSÉ, PARQUE PETRÓPOLIS</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.604.294,9730</p> </td> <td> <p>576.067,5180</p> </td> <td> <p>84°43'45''</p> </td> <td> <p>  6,03</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.604.289,6380</p> </td> <td> <p>576.064,7300</p> </td> <td> <p>95°16'15''</p> </td> <td> <p>76,17</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.604.318,6480</p> </td> <td> <p>575.994,2130</p> </td> <td> <p>90°44'22''</p> </td> <td> <p>  6,03</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.604.323,9860</p> </td> <td> <p>575.997,0090</p> </td> <td> <p>95°01'02''</p> </td> <td> <p>76,23</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total = 458,904m²<br> Perímetro = 164,46m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: ADUTORA DE ÁGUA BRUTA<br>MUNICÍPIO: DIAS D’ÁVILA<br>LOCALIDADE: VIA DE LIGAÇÃO, LOTEAMENTO SÃO JOSÉ, PARQUE PETRÓPOLIS</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.604.294,9730</td><td>576.067,5180</td><td>84°43'45''</td><td>6,03</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.604.289,6380</td><td>576.064,7300</td><td>95°16'15''</td><td>76,17</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.604.318,6480</td><td>575.994,2130</td><td>90°44'22''</td><td>6,03</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.604.323,9860</td><td>575.997,0090</td><td>95°01'02''</td><td>76,23</td></tr>
+<tr><td colspan="6">Área Total = 458,904m²<br>Perímetro = 164,46m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong><br> IMÓVEL: ADUTORA DE ÁGUA BRUTA<br> MUNICÍPIO: DIAS D’ÁVILA<br> LOCALIDADE: VIA DE LIGAÇÃO, LOTEAMENTO SÃO JOSÉ, PARQUE PETRÓPOLIS</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.604.323,9860</p> </td> <td> <p>575.997,0090</p> </td> <td> <p>84°43'31''</p> </td> <td> <p>  6,03</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V7</p> </td> <td> <p>8.604.318,6480</p> </td> <td> <p>575.994,2130</p> </td> <td> <p>95°16'30''</p> </td> <td> <p>56,45</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.604.340,0620</p> </td> <td> <p>575.942,1400</p> </td> <td> <p>90°44'22''</p> </td> <td> <p>  6,00</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V5</p> </td> <td> <p>8.604.345,6430</p> </td> <td> <p>575.944,3520</p> </td> <td> <p>89°15'38''</p> </td> <td> <p>56,98</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total = 338,055m²<br> Perímetro = 125,46m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>IMÓVEL: ADUTORA DE ÁGUA BRUTA<br>MUNICÍPIO: DIAS D’ÁVILA<br>LOCALIDADE: VIA DE LIGAÇÃO, LOTEAMENTO SÃO JOSÉ, PARQUE PETRÓPOLIS</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.604.323,9860</td><td>575.997,0090</td><td>84°43'31''</td><td>6,03</td></tr>
+<tr><td>V6</td><td>V7</td><td>8.604.318,6480</td><td>575.994,2130</td><td>95°16'30''</td><td>56,45</td></tr>
+<tr><td>V7</td><td>V8</td><td>8.604.340,0620</td><td>575.942,1400</td><td>90°44'22''</td><td>6,00</td></tr>
+<tr><td>V8</td><td>V5</td><td>8.604.345,6430</td><td>575.944,3520</td><td>89°15'38''</td><td>56,98</td></tr>
+<tr><td colspan="6">Área Total = 338,055m²<br>Perímetro = 125,46m</td></tr>
+</table>

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado de Distribuição - RED 200m³<br> 			MUNICÍPIO: Conceição do Jacuípe - Bahia <br> 			LOCALIDADE: Granja São Luiz</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>520.514,4012</p> 			</td> 			<td> 			<p>8.631.491,2260</p> 			</td> 			<td> 			<p>5[º]50'03"</p> 			</td> 			<td> 			<p>14,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>520.515,8314</p> 			</td> 			<td> 			<p>8.631.505,2226</p> 			</td> 			<td> 			<p>96[º]28'02"</p> 			</td> 			<td> 			<p>22,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>520.538,0877</p> 			</td> 			<td> 			<p>8.631.502,6997</p> 			</td> 			<td> 			<p>178[º]33'18"</p> 			</td> 			<td> 			<p>14,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>520.538,4412</p> 			</td> 			<td> 			<p>8.631.488,6870</p> 			</td> 			<td> 			<p>276[º]01'44"</p> 			</td> 			<td> 			<p>24,17</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 325,54m²<br> 			Perímetro: 74,66m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de Distribuição - RED 200m³<br>MUNICÍPIO: Conceição do Jacuípe - Bahia<br>LOCALIDADE: Granja São Luiz</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>520.514,4012</td><td>8.631.491,2260</td><td>5[º]50'03"</td><td>14,07</td></tr>
+<tr><td>V2</td><td>V3</td><td>520.515,8314</td><td>8.631.505,2226</td><td>96[º]28'02"</td><td>22,40</td></tr>
+<tr><td>V3</td><td>V4</td><td>520.538,0877</td><td>8.631.502,6997</td><td>178[º]33'18"</td><td>14,02</td></tr>
+<tr><td>V4</td><td>V1</td><td>520.538,4412</td><td>8.631.488,6870</td><td>276[º]01'44"</td><td>24,17</td></tr>
+<tr><td colspan="6">Área: 325,54m²<br>Perímetro: 74,66m</td></tr>
+</table>

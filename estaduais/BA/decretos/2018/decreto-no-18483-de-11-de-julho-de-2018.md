@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Ângulos Internos. Coordenadas UTM<br> IMÓVEL: Estação Elevatória de Esgoto IJK<br> MUNICÍPIO: Salvador - Bahia<br> LOCALIDADE: Avenida Expressa Paralela Barradão</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Ângulo Interno</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.570.915,8371</p> </td> <td> <p>563.825,7252</p> </td> <td> <p>  90°00'00"  </p> </td> <td> <p>16,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.570.904,1959</p> </td> <td> <p>563.836,7017</p> </td> <td> <p>  90°00'00"</p> </td> <td> <p>39,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.570.930,9512</p> </td> <td> <p>563.865,0770</p> </td> <td> <p>  90°00'00"</p> </td> <td> <p>16,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.570.942,5999</p> </td> <td> <p>563.854,1005</p> </td> <td> <p>  90°00'00"  </p> </td> <td> <p>39,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 624,15m²<br> Perímetro: 110,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Ângulos Internos. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto IJK<br>MUNICÍPIO: Salvador - Bahia<br>LOCALIDADE: Avenida Expressa Paralela Barradão</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Ângulo Interno</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.570.915,8371</td><td>563.825,7252</td><td>90°00'00"</td><td>16,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.570.904,1959</td><td>563.836,7017</td><td>90°00'00"</td><td>39,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.570.930,9512</td><td>563.865,0770</td><td>90°00'00"</td><td>16,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.570.942,5999</td><td>563.854,1005</td><td>90°00'00"</td><td>39,00</td></tr>
+<tr><td colspan="6">Área Total: 624,15m²<br>Perímetro: 110,00m</td></tr>
+</table>

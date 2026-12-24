@@ -58,4 +58,148 @@ Secretário da Casa Civil em exercício
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>1.  Abaíra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2. Andaraí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3. Angical</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4. Baianópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5. Barra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6. Barra da Estiva</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7. Barreiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8. Bom Jesus da Lapa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9. Boninal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10. Bonito</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11.Boquira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12.Botuporã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13.Brejolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14.Brotas de Macaúbas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15.Buritirama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16.Canápolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17.Carinhanha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18.Catolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19.Caturama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20.Cocos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21.Coribe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22.Corretina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23.Cotegipe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24.Cristópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25.Érico Cardoso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26.Feira da Mata</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27.Formosa do Rio Preto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28.Ibicoara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29.Ibipitanga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30.Ibitiara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31.Ibotirama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32.Igaporã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33.Iramaia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34.Iraquara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35.Itaetê</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36.Jaborandi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>37.Jussiape</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>38.Lençóis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>39.Luís Eduardo Magalhães</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>40.Macaúbas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>41.Malhada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>42.Mansidão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>43.Marcionílio Souza</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44.Matina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>45.Morpará</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>46.Morro do Chapéu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>47.Mucugê</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>48. Muquém de São Francisco</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>49.Nova Redenção</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>50. Novo Horizonte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>51.Oliveira dos Brejinhos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>52.Palmeiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>53. Paramirim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>54. Paratinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>55. Piatã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>56.Riachão das Neves</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>57. Riacho de Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>58. Rio de Contas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>59. Rio do Pires</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>60.Santa Maria da Vitória</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>61. Santa Rita de Cássia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>62. Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>63.São Desidério</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>64. São Félix do Coribe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>65.Seabra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>66.Serra do Ramalho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>67.Serra Dourada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>68.Sítio do Mato</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>69.Souto Soares</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>70. Tabocas do Brejo Velho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>71.Utinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>72.Wagner</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>73.Wanderley</p> 			</td> 		</tr> 	</tbody> </table>
+1. Abaíra
+
+2. Andaraí
+
+3. Angical
+
+4. Baianópolis
+
+5. Barra
+
+6. Barra da Estiva
+
+7. Barreiras
+
+8. Bom Jesus da Lapa
+
+9. Boninal
+
+10. Bonito
+
+11.Boquira
+
+12.Botuporã
+
+13.Brejolândia
+
+14.Brotas de Macaúbas
+
+15.Buritirama
+
+16.Canápolis
+
+17.Carinhanha
+
+18.Catolândia
+
+19.Caturama
+
+20.Cocos
+
+21.Coribe
+
+22.Corretina
+
+23.Cotegipe
+
+24.Cristópolis
+
+25.Érico Cardoso
+
+26.Feira da Mata
+
+27.Formosa do Rio Preto
+
+28.Ibicoara
+
+29.Ibipitanga
+
+30.Ibitiara
+
+31.Ibotirama
+
+32.Igaporã
+
+33.Iramaia
+
+34.Iraquara
+
+35.Itaetê
+
+36.Jaborandi
+
+37.Jussiape
+
+38.Lençóis
+
+39.Luís Eduardo Magalhães
+
+40.Macaúbas
+
+41.Malhada
+
+42.Mansidão
+
+43.Marcionílio Souza
+
+44.Matina
+
+45.Morpará
+
+46.Morro do Chapéu
+
+47.Mucugê
+
+48. Muquém de São Francisco
+
+49.Nova Redenção
+
+50. Novo Horizonte
+
+51.Oliveira dos Brejinhos
+
+52.Palmeiras
+
+53. Paramirim
+
+54. Paratinga
+
+55. Piatã
+
+56.Riachão das Neves
+
+57. Riacho de Santana
+
+58. Rio de Contas
+
+59. Rio do Pires
+
+60.Santa Maria da Vitória
+
+61. Santa Rita de Cássia
+
+62. Santana
+
+63.São Desidério
+
+64. São Félix do Coribe
+
+65.Seabra
+
+66.Serra do Ramalho
+
+67.Serra Dourada
+
+68.Sítio do Mato
+
+69.Souto Soares
+
+70. Tabocas do Brejo Velho
+
+71.Utinga
+
+72.Wagner
+
+73.Wanderley

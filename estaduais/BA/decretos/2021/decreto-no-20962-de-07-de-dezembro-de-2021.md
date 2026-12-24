@@ -47,4 +47,12 @@ Eures Ribeiro Pereira
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 4.800,00m²<br> 			LOCALIDADE: Estrada Velha Teixeira de Freitas<br> 			MUNICÍPIO: Alcobaça - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 			<td> 			<p>Coord.Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E1</p> 			</td> 			<td> 			<p>8064227,41</p> 			</td> 			<td> 			<p>478092,96</p> 			</td> 			<td> 			<p>85º38'10,42''</p> 			</td> 			<td> 			<p>96,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E2</p> 			</td> 			<td> 			<p>8064220,04</p> 			</td> 			<td> 			<p>477996,38</p> 			</td> 			<td> 			<p>178º47'15,00''</p> 			</td> 			<td> 			<p>51,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E3</p> 			</td> 			<td> 			<p>8064271,54</p> 			</td> 			<td> 			<p>477995,29</p> 			</td> 			<td> 			<p>88º54'58,16''</p> 			</td> 			<td> 			<p>99,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E4</p> 			</td> 			<td> 			<p>8064273,43</p> 			</td> 			<td> 			<p>478095,19</p> 			</td> 			<td> 			<p>2º46'27,2''</p> 			</td> 			<td> 			<p>46,07</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 292,51m<br> 			Área Total: 4.800,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 4.800,00m²<br>LOCALIDADE: Estrada Velha Teixeira de Freitas<br>MUNICÍPIO: Alcobaça - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte(m)</td><td>Coord.Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>E1</td><td>8064227,41</td><td>478092,96</td><td>85º38'10,42''</td><td>96,86</td></tr>
+<tr><td>E2</td><td>8064220,04</td><td>477996,38</td><td>178º47'15,00''</td><td>51,51</td></tr>
+<tr><td>E3</td><td>8064271,54</td><td>477995,29</td><td>88º54'58,16''</td><td>99,91</td></tr>
+<tr><td>E4</td><td>8064273,43</td><td>478095,19</td><td>2º46'27,2''</td><td>46,07</td></tr>
+<tr><td colspan="5">Perímetro: 292,51m<br>Área Total: 4.800,00m²</td></tr>
+</table>

@@ -47,6 +47,24 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO I<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 1.275,91m²<br> 			LOCALIDADE: Rua Cinquenta e Oito, s/n<br> 			MUNICÍPIO: Feira de Santana - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8641992,77</p> 			</td> 			<td> 			<p>501138,77</p> 			</td> 			<td> 			<p>96º12’43”</p> 			</td> 			<td> 			<p>11,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8641991,49</p> 			</td> 			<td> 			<p>501150,53</p> 			</td> 			<td> 			<p>186º10’51”</p> 			</td> 			<td> 			<p>109,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8641882,90</p> 			</td> 			<td> 			<p>501138,77</p> 			</td> 			<td> 			<p>277º47’39”</p> 			</td> 			<td> 			<p>11,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8641884,47</p> 			</td> 			<td> 			<p>501127,30</p> 			</td> 			<td> 			<p>6º02’44”</p> 			</td> 			<td> 			<p>108,91</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 241,54m<br> 			Área Total: 1.275,91m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO I<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 1.275,91m²<br>LOCALIDADE: Rua Cinquenta e Oito, s/n<br>MUNICÍPIO: Feira de Santana - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8641992,77</td><td>501138,77</td><td>96º12’43”</td><td>11,83</td></tr>
+<tr><td>P-02</td><td>8641991,49</td><td>501150,53</td><td>186º10’51”</td><td>109,22</td></tr>
+<tr><td>P-03</td><td>8641882,90</td><td>501138,77</td><td>277º47’39”</td><td>11,58</td></tr>
+<tr><td>P-04</td><td>8641884,47</td><td>501127,30</td><td>6º02’44”</td><td>108,91</td></tr>
+<tr><td colspan="5">Perímetro: 241,54m<br>Área Total: 1.275,91m²</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO II<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 2.269,12m²<br> 			LOCALIDADE: Rua Cinquenta e Oito, s/n<br> 			MUNICÍPIO: Feira de Santana - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8641956,85</p> 			</td> 			<td> 			<p>501067,63</p> 			</td> 			<td> 			<p>94º51’47”</p> 			</td> 			<td> 			<p>40,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8641953,40</p> 			</td> 			<td> 			<p>501108,18</p> 			</td> 			<td> 			<p>183º45’48”</p> 			</td> 			<td> 			<p>66,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8641886,81</p> 			</td> 			<td> 			<p>501103,80</p> 			</td> 			<td> 			<p>280º16’15”</p> 			</td> 			<td> 			<p>31,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8641892,46</p> 			</td> 			<td> 			<p>501072,62</p> 			</td> 			<td> 			<p>5º10’41”</p> 			</td> 			<td> 			<p>38,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8641930,31</p> 			</td> 			<td> 			<p>501076,05</p> 			</td> 			<td> 			<p>279º17’14”</p> 			</td> 			<td> 			<p>10,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8641931,96</p> 			</td> 			<td> 			<p>501065,96</p> 			</td> 			<td> 			<p>3º50’19”</p> 			</td> 			<td> 			<p>24,95</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 212,28m<br> 			Área Total: 2.269,12m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO II<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 2.269,12m²<br>LOCALIDADE: Rua Cinquenta e Oito, s/n<br>MUNICÍPIO: Feira de Santana - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8641956,85</td><td>501067,63</td><td>94º51’47”</td><td>40,70</td></tr>
+<tr><td>P-02</td><td>8641953,40</td><td>501108,18</td><td>183º45’48”</td><td>66,73</td></tr>
+<tr><td>P-03</td><td>8641886,81</td><td>501103,80</td><td>280º16’15”</td><td>31,69</td></tr>
+<tr><td>P-04</td><td>8641892,46</td><td>501072,62</td><td>5º10’41”</td><td>38,01</td></tr>
+<tr><td>P-05</td><td>8641930,31</td><td>501076,05</td><td>279º17’14”</td><td>10,22</td></tr>
+<tr><td>P-06</td><td>8641931,96</td><td>501065,96</td><td>3º50’19”</td><td>24,95</td></tr>
+<tr><td colspan="5">Perímetro: 212,28m<br>Área Total: 2.269,12m²</td></tr>
+</table>

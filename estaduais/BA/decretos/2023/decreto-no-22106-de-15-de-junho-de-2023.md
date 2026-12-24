@@ -42,4 +42,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Chorrochó - Bahia<br> 			LOCALIDADE: Fazenda Riacho do João</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>489.546,2590</p> 			</td> 			<td> 			<p>9.007.263,8340</p> 			</td> 			<td> 			<p>07º56'29"</p> 			</td> 			<td> 			<p>35,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>489.551,1900</p> 			</td> 			<td> 			<p>9.007.299,1820</p> 			</td> 			<td> 			<p>91º50'34"</p> 			</td> 			<td> 			<p>3,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>489.554,2050</p> 			</td> 			<td> 			<p>9.007.299,0850</p> 			</td> 			<td> 			<p>187º56'30"</p> 			</td> 			<td> 			<p>36,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>489.549,1650</p> 			</td> 			<td> 			<p>9.007.262,9570</p> 			</td> 			<td> 			<p>286º47'36"</p> 			</td> 			<td> 			<p>3,04</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 108,23m²<br> 			Perímetro: 78,23m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Chorrochó - Bahia<br>LOCALIDADE: Fazenda Riacho do João</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>489.546,2590</td><td>9.007.263,8340</td><td>07º56'29"</td><td>35,69</td></tr>
+<tr><td>V2</td><td>V3</td><td>489.551,1900</td><td>9.007.299,1820</td><td>91º50'34"</td><td>3,02</td></tr>
+<tr><td>V3</td><td>V4</td><td>489.554,2050</td><td>9.007.299,0850</td><td>187º56'30"</td><td>36,48</td></tr>
+<tr><td>V4</td><td>V1</td><td>489.549,1650</td><td>9.007.262,9570</td><td>286º47'36"</td><td>3,04</td></tr>
+<tr><td colspan="6">Área: 108,23m²<br>Perímetro: 78,23m</td></tr>
+</table>

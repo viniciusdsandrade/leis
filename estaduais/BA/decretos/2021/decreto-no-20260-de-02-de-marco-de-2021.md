@@ -164,4 +164,19 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Camaçari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Candeias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Dias D’Ávila</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Itaparica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Lauro de Freitas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Madre de Deus</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Mata de São João</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Pojuca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Salvador</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>São Francisco do Conde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>São Sebastião do Passé </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Simões Filho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Vera Cruz</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>1</td><td>Camaçari</td></tr>
+<tr><td>2</td><td>Candeias</td></tr>
+<tr><td>3</td><td>Dias D’Ávila</td></tr>
+<tr><td>4</td><td>Itaparica</td></tr>
+<tr><td>5</td><td>Lauro de Freitas</td></tr>
+<tr><td>6</td><td>Madre de Deus</td></tr>
+<tr><td>7</td><td>Mata de São João</td></tr>
+<tr><td>8</td><td>Pojuca</td></tr>
+<tr><td>9</td><td>Salvador</td></tr>
+<tr><td>10</td><td>São Francisco do Conde</td></tr>
+<tr><td>11</td><td>São Sebastião do Passé</td></tr>
+<tr><td>12</td><td>Simões Filho</td></tr>
+<tr><td>13</td><td>Vera Cruz</td></tr>
+</table>

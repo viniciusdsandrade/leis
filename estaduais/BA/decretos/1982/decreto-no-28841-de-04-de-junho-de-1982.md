@@ -78,4 +78,10 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 04 de junho de 1982.
 
 ANEXO- I
 
-<table> <tbody> <tr> <td colspan="6"> <p>QUADRO DE FUNÇÕES GRATIFICADAS</p> </td> </tr> <tr> <td> <p>Órgão</p> </td> <td> <p>Unidade</p> </td> <td> <p>Seções</p> </td> <td> <p>Função</p> </td> <td> <p>Símbolo</p> </td> <td> <p>Quantidade</p> </td> </tr> <tr> <td> <p>01. Gabinete do Secretário</p> </td> <td> <p>Serviço de Telecomunicações</p> </td> <td> <p>Seção de Expediente</p> </td> <td> <p>Chefe</p> </td> <td> <p>3.F.</p> </td> <td> <p>1</p> </td> </tr> <tr> <td>  </td> <td>  </td> <td> <p>Seção de Montagem e Instalação</p> </td> <td> <p>Chefe</p> </td> <td> <p>5.F.</p> </td> <td> <p>1</p> </td> </tr> <tr> <td>  </td> <td>  </td> <td> <p>Seção de Manutenção</p> </td> <td> <p>Chefe</p> </td> <td> <p>5.F.</p> </td> <td> <p>1</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">QUADRO DE FUNÇÕES GRATIFICADAS</td></tr>
+<tr><td>Órgão</td><td>Unidade</td><td>Seções</td><td>Função</td><td>Símbolo</td><td>Quantidade</td></tr>
+<tr><td>01. Gabinete do Secretário</td><td>Serviço de Telecomunicações</td><td>Seção de Expediente</td><td>Chefe</td><td>3.F.</td><td>1</td></tr>
+<tr><td></td><td></td><td>Seção de Montagem e Instalação</td><td>Chefe</td><td>5.F.</td><td>1</td></tr>
+<tr><td></td><td></td><td>Seção de Manutenção</td><td>Chefe</td><td>5.F.</td><td>1</td></tr>
+</table>

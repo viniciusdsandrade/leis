@@ -22,15 +22,46 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento da Seguridade, na Secretaria do Trabalho e Ação Social, o crédito suplementar no valor de R$597.000,00 (quinhentos e noventa e sete mil reais), a ser consignado aos seguintes projetos e atividades:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15814836.807</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>314.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814835.919</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>10.800</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>14070212.911</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>5.400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>14070212.928</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>2.600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814836.803</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>19.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814836.808</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814836.809</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>156.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814871.827</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>85.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>597.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 21.02 | 15814836.807 | 3.4.00.00 | 314.100 |
+|  | 15814835.919 | 3.4.00.00 | 10.800 |
+|  | 14070212.911 | 3.4.00.00 | 5.400 |
+|  | 14070212.928 | 3.4.00.00 | 2.600 |
+|  | 15814836.803 | 3.4.00.00 | 19.100 |
+|  | 15814836.808 | 3.4.00.00 | 4.000 |
+|  | 15814836.809 | 3.4.00.00 | 156.000 |
+|  | 15814871.827 | 4.5.00.00 | 85.000 |
+|  |  | TOTAL | 597.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15814836.807</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>314.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814835.919</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.800</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>14070212.911</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>14070212.928</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814836.803</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>19.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814836.808</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814836.809</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>156.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814871.827</p>   </td>   <td>   <p>4.5.40.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>85.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>597.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.02 | 15814836.807 | 3.4.11.41 | 00 | 314.100 |
+|  | 15814835.919 | 3.4.11.41 | 00 | 10.800 |
+|  | 14070212.911 | 3.4.90.39 | 00 | 5.400 |
+|  | 14070212.928 | 3.4.90.39 | 00 | 2.600 |
+|  | 15814836.803 | 3.4.11.41 | 00 | 19.100 |
+|  | 15814836.808 | 3.4.11.41 | 00 | 4.000 |
+|  | 15814836.809 | 3.4.11.41 | 00 | 156.000 |
+|  | 15814871.827 | 4.5.40.42 | 00 | 85.000 |
+|  |  |  | TOTAL | 597.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo aos seguintes projetos e atividades:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15774577.463</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814835.917</p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.800</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08411852.929</p>   </td>   <td>   <p>3.4.50.43</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>14784772.927</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633536.851</p>   </td>   <td>   <p>4.6.11.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>19.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633536.814</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633535.918</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633535.928</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.100</p>   </td>  </tr>  <tr>   <td>   <p>18.02</p>   </td>   <td>   <p>13764485.626</p>   </td>   <td>   <p>4.5.14.42</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>85.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>597.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.02 | 15774577.463 | 4.5.90.99 | 00 | 400.000 |
+|  | 15814835.917 | 4.5.11.42 | 00 | 10.800 |
+|  | 08411852.929 | 3.4.50.43 | 00 | 5.400 |
+|  | 14784772.927 | 4.5.90.52 | 00 | 2.600 |
+|  | 11633536.851 | 4.6.11.42 | 00 | 19.100 |
+|  | 11633536.814 | 3.4.11.41 | 00 | 4.000 |
+|  | 11633535.918 | 3.4.11.41 | 00 | 20.000 |
+|  | 11633535.928 | 3.4.11.41 | 00 | 50.100 |
+| 18.02 | 13764485.626 | 4.5.14.42 | 01 | 85.000 |
+|  |  |  | TOTAL | 597.000 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

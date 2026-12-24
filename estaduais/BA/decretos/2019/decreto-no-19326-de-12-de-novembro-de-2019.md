@@ -42,4 +42,15 @@ Fábio Vilas-Boas Pinto
 
 Secretário da Saúde
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Descrição<br> 			Poligonal com 1.153,00m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértices</p> 			</td> 			<td> 			<p>X</p> 			</td> 			<td> 			<p>Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>-12,990548</p> 			</td> 			<td> 			<p>-38,485029</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>-12,990729</p> 			</td> 			<td> 			<p>-38.484847</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>-12,990757</p> 			</td> 			<td> 			<p>-38,484878</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>-12,990921</p> 			</td> 			<td> 			<p>-38,484760</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>-12,991112</p> 			</td> 			<td> 			<p>-38,484683</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P6</p> 			</td> 			<td> 			<p>-12,991117</p> 			</td> 			<td> 			<p>-38,484809</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P7</p> 			</td> 			<td> 			<p>-12,990865</p> 			</td> 			<td> 			<p>-38,484945</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P8</p> 			</td> 			<td> 			<p>-12,990704</p> 			</td> 			<td> 			<p>-38,485057</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Descrição<br>Poligonal com 1.153,00m²</td></tr>
+<tr><td>Vértices</td><td>X</td><td>Y</td></tr>
+<tr><td>P1</td><td>-12,990548</td><td>-38,485029</td></tr>
+<tr><td>P2</td><td>-12,990729</td><td>-38.484847</td></tr>
+<tr><td>P3</td><td>-12,990757</td><td>-38,484878</td></tr>
+<tr><td>P4</td><td>-12,990921</td><td>-38,484760</td></tr>
+<tr><td>P5</td><td>-12,991112</td><td>-38,484683</td></tr>
+<tr><td>P6</td><td>-12,991117</td><td>-38,484809</td></tr>
+<tr><td>P7</td><td>-12,990865</td><td>-38,484945</td></tr>
+<tr><td>P8</td><td>-12,990704</td><td>-38,485057</td></tr>
+</table>

@@ -47,4 +47,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 8.257,53m²<br> 			LOCALIDADE: Rodovia BA-639, s/n, Distrito de Inhobim<br> 			MUNICÍPIO: Vitoria da Conquista - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8311291,69</p> 			</td> 			<td> 			<p>289825,49</p> 			</td> 			<td> 			<p>131°49'6''</p> 			</td> 			<td> 			<p>84,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8311235,37</p> 			</td> 			<td> 			<p>289888,44</p> 			</td> 			<td> 			<p>211°35'45''</p> 			</td> 			<td> 			<p>96,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8311153,27</p> 			</td> 			<td> 			<p>289837,94</p> 			</td> 			<td> 			<p>321°47'58''</p> 			</td> 			<td> 			<p>7,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8311159,09</p> 			</td> 			<td> 			<p>289833,36</p> 			</td> 			<td> 			<p>311°43'3''</p> 			</td> 			<td> 			<p>54,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8311195,66</p> 			</td> 			<td> 			<p>289792,34</p> 			</td> 			<td> 			<p>309°57'55''</p> 			</td> 			<td> 			<p>29,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8311214,55</p> 			</td> 			<td> 			<p>289769,80</p> 			</td> 			<td> 			<p>35°49'36''</p> 			</td> 			<td> 			<p>95,14</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área: 8.257,53m²<br> 			Perímetro: 367,75m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 8.257,53m²<br>LOCALIDADE: Rodovia BA-639, s/n, Distrito de Inhobim<br>MUNICÍPIO: Vitoria da Conquista - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8311291,69</td><td>289825,49</td><td>131°49'6''</td><td>84,47</td></tr>
+<tr><td>P-02</td><td>8311235,37</td><td>289888,44</td><td>211°35'45''</td><td>96,39</td></tr>
+<tr><td>P-03</td><td>8311153,27</td><td>289837,94</td><td>321°47'58''</td><td>7,41</td></tr>
+<tr><td>P-04</td><td>8311159,09</td><td>289833,36</td><td>311°43'3''</td><td>54,95</td></tr>
+<tr><td>P-05</td><td>8311195,66</td><td>289792,34</td><td>309°57'55''</td><td>29,41</td></tr>
+<tr><td>P-06</td><td>8311214,55</td><td>289769,80</td><td>35°49'36''</td><td>95,14</td></tr>
+<tr><td colspan="5">Área: 8.257,53m²<br>Perímetro: 367,75m</td></tr>
+</table>

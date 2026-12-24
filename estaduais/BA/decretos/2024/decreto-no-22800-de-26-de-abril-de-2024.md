@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 4.504,10m²<br> 			LOCALIDADE: Rua São José, s/n, Distrito de Gameleira do Jacaré<br> 			MUNICÍPIO: São Gabriel - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8775423,07</p> 			</td> 			<td> 			<p>206239,69</p> 			</td> 			<td> 			<p>179º59'22''</p> 			</td> 			<td> 			<p>54,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8775368,51</p> 			</td> 			<td> 			<p>206239,70</p> 			</td> 			<td> 			<p>262º52'33''</p> 			</td> 			<td> 			<p>80,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8775358,58</p> 			</td> 			<td> 			<p>206160,25</p> 			</td> 			<td> 			<p>357º28'9''</p> 			</td> 			<td> 			<p>56,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8775415,37</p> 			</td> 			<td> 			<p>206157,74</p> 			</td> 			<td> 			<p>84º37'56''</p> 			</td> 			<td> 			<p>82,31</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 4.504,10m²<br> 			Perímetro: 273,78m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 4.504,10m²<br>LOCALIDADE: Rua São José, s/n, Distrito de Gameleira do Jacaré<br>MUNICÍPIO: São Gabriel - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8775423,07</td><td>206239,69</td><td>179º59'22''</td><td>54,56</td></tr>
+<tr><td>P-02</td><td>8775368,51</td><td>206239,70</td><td>262º52'33''</td><td>80,07</td></tr>
+<tr><td>P-03</td><td>8775358,58</td><td>206160,25</td><td>357º28'9''</td><td>56,85</td></tr>
+<tr><td>P-04</td><td>8775415,37</td><td>206157,74</td><td>84º37'56''</td><td>82,31</td></tr>
+<tr><td colspan="5">Área Total: 4.504,10m²<br>Perímetro: 273,78m</td></tr>
+</table>

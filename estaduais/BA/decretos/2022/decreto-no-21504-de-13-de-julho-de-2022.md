@@ -50,4 +50,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO(Alterado pelo Decreto 21.674 de 20 de outubro de 2022.)<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 14.800,52m²<br> 			LOCALIDADE: Estrada para Bacalhau, s/n<br> 			MUNICÍPIO: Canápolis - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8555859,5300</p> 			</td> 			<td> 			<p>586545,0000</p> 			</td> 			<td> 			<p>171º56'53,68''</p> 			</td> 			<td> 			<p>97,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8555763,2618</p> 			</td> 			<td> 			<p>586558,6183</p> 			</td> 			<td> 			<p>262º34'18,98''</p> 			</td> 			<td> 			<p>153,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8555743,3970</p> 			</td> 			<td> 			<p>586406,2521</p> 			</td> 			<td> 			<p>353º45'39,99''</p> 			</td> 			<td> 			<p>97,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8555840,2150</p> 			</td> 			<td> 			<p>586395,6678</p> 			</td> 			<td> 			<p>82º37'48,49''</p> 			</td> 			<td> 			<p>150,58</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 498,85m<br> 			Área Total: 14.800,52m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO(Alterado pelo Decreto 21.674 de 20 de outubro de 2022.)<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 14.800,52m²<br>LOCALIDADE: Estrada para Bacalhau, s/n<br>MUNICÍPIO: Canápolis - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8555859,5300</td><td>586545,0000</td><td>171º56'53,68''</td><td>97,23</td></tr>
+<tr><td>P-02</td><td>8555763,2618</td><td>586558,6183</td><td>262º34'18,98''</td><td>153,66</td></tr>
+<tr><td>P-03</td><td>8555743,3970</td><td>586406,2521</td><td>353º45'39,99''</td><td>97,39</td></tr>
+<tr><td>P-04</td><td>8555840,2150</td><td>586395,6678</td><td>82º37'48,49''</td><td>150,58</td></tr>
+<tr><td colspan="5">Perímetro: 498,85m<br>Área Total: 14.800,52m²</td></tr>
+</table>

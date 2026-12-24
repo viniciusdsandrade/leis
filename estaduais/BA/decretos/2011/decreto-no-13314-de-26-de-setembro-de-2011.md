@@ -44,20 +44,55 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="5"> <p>Rio de Contas-Mato Grosso</p> <p>Área 114,0951m²</p> <p>Estação Elevatória de Água Bruta 2</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>192416,51</p> </td> <td> <p>8513300,33</p> </td> <td> <p>13,24m</p> </td> <td> <p>167º45'05</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>192419,32</p> </td> <td> <p>8513287,39</p> </td> <td> <p>8,72m</p> </td> <td> <p>258º08'05</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>192410,79</p> </td> <td> <p>8513285,60</p> </td> <td> <p>13,42m</p> </td> <td> <p>349º05'18</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>192408,25</p> </td> <td> <p>8513298,77</p> </td> <td> <p>8,41m</p> </td> <td> <p>79º19'18</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">Rio de Contas-Mato Grosso<br>Área 114,0951m²<br>Estação Elevatória de Água Bruta 2</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>192416,51</td><td>8513300,33</td><td>13,24m</td><td>167º45'05</td></tr>
+<tr><td>M 02</td><td>192419,32</td><td>8513287,39</td><td>8,72m</td><td>258º08'05</td></tr>
+<tr><td>M 03</td><td>192410,79</td><td>8513285,60</td><td>13,42m</td><td>349º05'18</td></tr>
+<tr><td>M 04</td><td>192408,25</td><td>8513298,77</td><td>8,41m</td><td>79º19'18</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="5"> <p>Rio de Contas-Mato Grosso</p> <p>Área 105,1607m²</p> <p>Estação Elevatória de Água Bruta 3</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>192469,81</p> </td> <td> <p>8512426,63</p> </td> <td> <p>12,87m</p> </td> <td> <p>148º09'01</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>192476,60</p> </td> <td> <p>8512415,70</p> </td> <td> <p>8,36m</p> </td> <td> <p>239º50'50</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>192469,37</p> </td> <td> <p>8512411,50</p> </td> <td> <p>12,86m</p> </td> <td> <p>329º47'07</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>192462,90</p> </td> <td> <p>8512422,61</p> </td> <td> <p>7,99m</p> </td> <td> <p>59º48'38</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">Rio de Contas-Mato Grosso<br>Área 105,1607m²<br>Estação Elevatória de Água Bruta 3</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>192469,81</td><td>8512426,63</td><td>12,87m</td><td>148º09'01</td></tr>
+<tr><td>M 02</td><td>192476,60</td><td>8512415,70</td><td>8,36m</td><td>239º50'50</td></tr>
+<tr><td>M 03</td><td>192469,37</td><td>8512411,50</td><td>12,86m</td><td>329º47'07</td></tr>
+<tr><td>M 04</td><td>192462,90</td><td>8512422,61</td><td>7,99m</td><td>59º48'38</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="5"> <p>Rio de Contas-Mato Grosso</p> <p>Área 468,1792m²</p> <p>Estação de Tratamento de Água</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>192757,67</p> </td> <td> <p>8510603,13</p> </td> <td> <p>26,01m</p> </td> <td> <p>145º30'35</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>192772,40</p> </td> <td> <p>8510581,70</p> </td> <td> <p>18,00m</p> </td> <td> <p>235º30'35</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>192757,56</p> </td> <td> <p>8510571,51</p> </td> <td> <p>26,01m</p> </td> <td> <p>325º30'35</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>192742,84</p> </td> <td> <p>8510592,94</p> </td> <td> <p>18,00m</p> </td> <td> <p>55º30'35</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">Rio de Contas-Mato Grosso<br>Área 468,1792m²<br>Estação de Tratamento de Água</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M01</td><td>192757,67</td><td>8510603,13</td><td>26,01m</td><td>145º30'35</td></tr>
+<tr><td>M02</td><td>192772,40</td><td>8510581,70</td><td>18,00m</td><td>235º30'35</td></tr>
+<tr><td>M03</td><td>192757,56</td><td>8510571,51</td><td>26,01m</td><td>325º30'35</td></tr>
+<tr><td>M04</td><td>192742,84</td><td>8510592,94</td><td>18,00m</td><td>55º30'35</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> <tbody> <tr> <td colspan="5"> <p>Rio de Contas-Mato Grosso</p> <p>Área 126,1487m²</p> <p>Stand Pipe</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>192586,46</p> </td> <td> <p>8511782,11</p> </td> <td> <p>11,79m</p> </td> <td> <p>92º21'56</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>192598,25</p> </td> <td> <p>8511781,62</p> </td> <td> <p>11,07m</p> </td> <td> <p>187º43'22</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>192596,76</p> </td> <td> <p>8511770,65</p> </td> <td> <p>10,67m</p> </td> <td> <p>270º00'00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>192586,09</p> </td> <td> <p>8511770,65</p> </td> <td> <p>11,46m</p> </td> <td> <p>1º53'38</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">Rio de Contas-Mato Grosso<br>Área 126,1487m²<br>Stand Pipe</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M01</td><td>192586,46</td><td>8511782,11</td><td>11,79m</td><td>92º21'56</td></tr>
+<tr><td>M02</td><td>192598,25</td><td>8511781,62</td><td>11,07m</td><td>187º43'22</td></tr>
+<tr><td>M03</td><td>192596,76</td><td>8511770,65</td><td>10,67m</td><td>270º00'00</td></tr>
+<tr><td>M04</td><td>192586,09</td><td>8511770,65</td><td>11,46m</td><td>1º53'38</td></tr>
+</table>
 
 ## ANEXO V
 
-<table> <tbody> <tr> <td colspan="5"> <p>Rio de Contas-Mato Grosso</p> <p>Área 400,00m²</p> <p>Reservatório Elevado de Distribuição</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>193044,69</p> </td> <td> <p>8509724,64</p> </td> <td> <p>20,00m</p> </td> <td> <p>169º36'15</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>193048,30</p> </td> <td> <p>8509704,97</p> </td> <td> <p>20,00m</p> </td> <td> <p>259º36'15</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>193028,62</p> </td> <td> <p>8509701,36</p> </td> <td> <p>20,00m</p> </td> <td> <p>349º36'15</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>193025,01</p> </td> <td> <p>8509721,03</p> </td> <td> <p>20,00m</p> </td> <td> <p>79º36'15</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">Rio de Contas-Mato Grosso<br>Área 400,00m²<br>Reservatório Elevado de Distribuição</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M01</td><td>193044,69</td><td>8509724,64</td><td>20,00m</td><td>169º36'15</td></tr>
+<tr><td>M02</td><td>193048,30</td><td>8509704,97</td><td>20,00m</td><td>259º36'15</td></tr>
+<tr><td>M03</td><td>193028,62</td><td>8509701,36</td><td>20,00m</td><td>349º36'15</td></tr>
+<tr><td>M04</td><td>193025,01</td><td>8509721,03</td><td>20,00m</td><td>79º36'15</td></tr>
+</table>

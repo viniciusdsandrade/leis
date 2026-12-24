@@ -46,4 +46,34 @@ CARLOS CÉSAR MEIRELLES VIEIRA
 
 SERGIO MAURÍCIO BRITO GAUDENZI
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO II<br> QUADRO DE FUNÇÕES GRATIFICADAS DA CASA MILITAR DO GABINETE DO GOVERNADOR DO ESTADO</p> </td> </tr> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td colspan="3"> <p>SERVIÇO DE COMUNICAÇÕES</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Operação</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Apoio Técnico</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>SERVIÇO DE TRANSPORTES</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Garagem</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Manutenção de Autos</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>Chefe da Seção de Supervisão e Controle de</p> </td> </tr> <tr> <td> <p>Aeronaves</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Manutenção de Aeronaves</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>SERVIÇO DE SEGURANÇA</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Segurança Pessoal</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Segurança de Instalações</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da 1º Subseção de Segurança</p> </td> <td> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da 2º Subseção de Segurança</p> </td> <td> <p>NH-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>SERVIÇO DE LIGAÇÃO</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Ajudância de Ordens</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Apoio e Representação</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Ajudante de Ordens</p> </td> <td> <p>NH-5</p> </td> <td> <p>06</p> </td> </tr> <tr> <td colspan="3"> <p>SERVIÇO DE APOIO ADMINISTRATIVO</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Pessoal</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Expediente</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Patrimônio e Material</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Programação e Orçamento</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Pagamentos e Encargos</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Contabilidade e Liquidação</p> </td> <td> <p>NH-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador de Grupo de Trabalho</p> </td> <td> <p>NH-5</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Auxiliar de Seção</p> </td> <td> <p>NH-7</p> </td> <td> <p>16</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO II<br>QUADRO DE FUNÇÕES GRATIFICADAS DA CASA MILITAR DO GABINETE DO GOVERNADOR DO ESTADO</td></tr>
+<tr><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td colspan="3">SERVIÇO DE COMUNICAÇÕES</td></tr>
+<tr><td>Chefe da Seção de Operação</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Apoio Técnico</td><td>NH-5</td><td>01</td></tr>
+<tr><td colspan="3">SERVIÇO DE TRANSPORTES</td></tr>
+<tr><td>Chefe da Seção de Garagem</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Manutenção de Autos</td><td>NH-5</td><td>01</td></tr>
+<tr><td colspan="3">Chefe da Seção de Supervisão e Controle de</td></tr>
+<tr><td>Aeronaves</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Manutenção de Aeronaves</td><td>NH-5</td><td>01</td></tr>
+<tr><td colspan="3">SERVIÇO DE SEGURANÇA</td></tr>
+<tr><td>Chefe da Seção de Segurança Pessoal</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Segurança de Instalações</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da 1º Subseção de Segurança</td><td>NH-6</td><td>01</td></tr>
+<tr><td>Chefe da 2º Subseção de Segurança</td><td>NH-6</td><td>01</td></tr>
+<tr><td colspan="3">SERVIÇO DE LIGAÇÃO</td></tr>
+<tr><td>Chefe da Seção de Ajudância de Ordens</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Apoio e Representação</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Ajudante de Ordens</td><td>NH-5</td><td>06</td></tr>
+<tr><td colspan="3">SERVIÇO DE APOIO ADMINISTRATIVO</td></tr>
+<tr><td>Chefe da Seção de Pessoal</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Expediente</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Patrimônio e Material</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Programação e Orçamento</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Pagamentos e Encargos</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Contabilidade e Liquidação</td><td>NH-5</td><td>01</td></tr>
+<tr><td>Coordenador de Grupo de Trabalho</td><td>NH-5</td><td>08</td></tr>
+<tr><td>Auxiliar de Seção</td><td>NH-7</td><td>16</td></tr>
+</table>

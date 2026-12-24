@@ -17,7 +17,9 @@ PORTARIA Nº 00624489 DE 25 DE ABRIL DE 2023
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL**, no uso de suas atribuições legais, resolve nomear o(s) listado(s) abaixo para o cargo em comissão:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 			<td> 			<p>Lotação</p> 			</td> 			<td> 			<p>Data início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CLECIA DA SILVA OLIVEIRA</p> 			</td> 			<td> 			<p>Assistente IV</p> 			</td> 			<td> 			<p>DAI-5</p> 			</td> 			<td> 			<p>SERV DE ADM DE PALACIOS</p> 			</td> 			<td> 			<p>25 de Abril de 2023</p> 			</td> 		</tr> 	</tbody> </table>
+| Nome | Cargo | Símbolo | Lotação | Data início |
+| --- | --- | --- | --- | --- |
+| CLECIA DA SILVA OLIVEIRA | Assistente IV | DAI-5 | SERV DE ADM DE PALACIOS | 25 de Abril de 2023 |
 
 AFONSO BANDEIRA FLORENCE
 

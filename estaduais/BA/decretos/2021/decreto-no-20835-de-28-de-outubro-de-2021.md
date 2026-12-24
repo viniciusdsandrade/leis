@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Coletor Tronco - Trecho 04.02<br> 			MUNICÍPIO: Capim Grosso - Bahia<br> 			LOCALIDADE: Estrada para o Pereira, s/n, acesso pela Avenida Ayrton Senna</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>390.286,802</p> 			</td> 			<td> 			<p>8.742.768,633</p> 			</td> 			<td> 			<p>109º04'31"</p> 			</td> 			<td> 			<p>134,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>390.414,030</p> 			</td> 			<td> 			<p>8.742.724,638</p> 			</td> 			<td> 			<p>203º14'35"</p> 			</td> 			<td> 			<p>3,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>390.412,827</p> 			</td> 			<td> 			<p>8.742.721,837</p> 			</td> 			<td> 			<p>289º04'30"</p> 			</td> 			<td> 			<p>134,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>390.285,808</p> 			</td> 			<td> 			<p>8.742.765,759</p> 			</td> 			<td> 			<p>19º04'42"</p> 			</td> 			<td> 			<p>3,04</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 409,00m²<br> 			Perímetro: 275,11m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Coletor Tronco - Trecho 04.02<br>MUNICÍPIO: Capim Grosso - Bahia<br>LOCALIDADE: Estrada para o Pereira, s/n, acesso pela Avenida Ayrton Senna</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>390.286,802</td><td>8.742.768,633</td><td>109º04'31"</td><td>134,62</td></tr>
+<tr><td>V2</td><td>V3</td><td>390.414,030</td><td>8.742.724,638</td><td>203º14'35"</td><td>3,05</td></tr>
+<tr><td>V3</td><td>V4</td><td>390.412,827</td><td>8.742.721,837</td><td>289º04'30"</td><td>134,40</td></tr>
+<tr><td>V4</td><td>V1</td><td>390.285,808</td><td>8.742.765,759</td><td>19º04'42"</td><td>3,04</td></tr>
+<tr><td colspan="6">Área: 409,00m²<br>Perímetro: 275,11m</td></tr>
+</table>

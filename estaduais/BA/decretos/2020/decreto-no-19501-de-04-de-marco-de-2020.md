@@ -42,4 +42,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> 			IMÓVEL: Interceptor de Esgoto 2<br> 			MUNICÍPIO: Ilhéus - Bahia<br> 			LOCALIDADE: Caminho 27, Bairro Ilhéus II </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.359.950,0120</p> 			</td> 			<td> 			<p>496.212,2500</p> 			</td> 			<td> 			<p>48[º]41'45"</p> 			</td> 			<td> 			<p>7,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.359.954,7330</p> 			</td> 			<td> 			<p>496.217,6230</p> 			</td> 			<td> 			<p>130[º]00'31"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.359.947,0210</p> 			</td> 			<td> 			<p>496.226,8110</p> 			</td> 			<td> 			<p>212[º]33'33"</p> 			</td> 			<td> 			<p>10,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>8.359.938,3040</p> 			</td> 			<td> 			<p>496.221,2450</p> 			</td> 			<td> 			<p>315[º]27'01"</p> 			</td> 			<td> 			<p>8,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.359.944,5540</p> 			</td> 			<td> 			<p>496.215,0930</p> 			</td> 			<td> 			<p>332[º]29'08"</p> 			</td> 			<td> 			<p>6,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 122,10m²<br> 			Perímetro: 44,41m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Interceptor de Esgoto 2<br>MUNICÍPIO: Ilhéus - Bahia<br>LOCALIDADE: Caminho 27, Bairro Ilhéus II</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.359.950,0120</td><td>496.212,2500</td><td>48[º]41'45"</td><td>7,15</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.359.954,7330</td><td>496.217,6230</td><td>130[º]00'31"</td><td>12,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.359.947,0210</td><td>496.226,8110</td><td>212[º]33'33"</td><td>10,34</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.359.938,3040</td><td>496.221,2450</td><td>315[º]27'01"</td><td>8,77</td></tr>
+<tr><td>V5</td><td>V1</td><td>8.359.944,5540</td><td>496.215,0930</td><td>332[º]29'08"</td><td>6,15</td></tr>
+<tr><td colspan="6">Área: 122,10m²<br>Perímetro: 44,41m</td></tr>
+</table>

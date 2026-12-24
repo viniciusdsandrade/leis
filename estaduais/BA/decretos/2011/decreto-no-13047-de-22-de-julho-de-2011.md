@@ -44,12 +44,27 @@ Secretário do Meio Ambiente
 
 ## ANEXO I — CASTRO ALVES - CAJUEIRO ÁREA 49,00m² POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>459072,5</p>   </td>   <td>   <p>8583275,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>459065,5</p>   </td>   <td>   <p>8583275,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>459065,5</p>   </td>   <td>   <p>8583268,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>459072,5</p>   </td>   <td>   <p>8583268,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 459072,5 | 8583275,5 | 7,00m | 90º |
+| M 02 | 459065,5 | 8583275,5 | 7,00m | 180º |
+| M 03 | 459065,5 | 8583268,5 | 7,00m | 270º |
+| M 04 | 459072,5 | 8583268,5 | 7,00m | 360º |
 
 ## ANEXO II — CASTRO ALVES - CARDEAIS ÁREA 49,00m² POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>473066,5</p>   </td>   <td>   <p>8583010,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>473059,5</p>   </td>   <td>   <p>8583010,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>473059,5</p>   </td>   <td>   <p>8583003,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>473066,5</p>   </td>   <td>   <p>8583003,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 473066,5 | 8583010,5 | 7,00m | 90º |
+| M 02 | 473059,5 | 8583010,5 | 7,00m | 180º |
+| M 03 | 473059,5 | 8583003,5 | 7,00m | 270º |
+| M 04 | 473066,5 | 8583003,5 | 7,00m | 360º |
 
 ## ANEXO III — CASTRO ALVES - RODÃO ÁREA 49,00m² POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>462054,5</p>   </td>   <td>   <p>8580414,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>462047,5</p>   </td>   <td>   <p>8580414,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>462047,5</p>   </td>   <td>   <p>8580407,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>462054,5</p>   </td>   <td>   <p>8580407,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 462054,5 | 8580414,5 | 7,00m | 90º |
+| M 02 | 462047,5 | 8580414,5 | 7,00m | 180º |
+| M 03 | 462047,5 | 8580407,5 | 7,00m | 270º |
+| M 04 | 462054,5 | 8580407,5 | 7,00m | 360º |

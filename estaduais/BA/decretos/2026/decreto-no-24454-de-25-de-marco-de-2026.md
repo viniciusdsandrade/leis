@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE 04<br> 			MUNICÍPIO: Brumado - Bahia<br> 			LOCALIDADE: Travessa Leopoldino Lima, nº 136, Bairro Dr. Juracy Pires Gomes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>211.700,8530</p> 			</td> 			<td> 			<p>8.426.817,9700</p> 			</td> 			<td> 			<p>139°14'12''</p> 			</td> 			<td> 			<p>23,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>211.715,9146</p> 			</td> 			<td> 			<p>8.426.800,4984</p> 			</td> 			<td> 			<p>224°29'36''</p> 			</td> 			<td> 			<p>14,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>211.706,0572</p> 			</td> 			<td> 			<p>8.426.790,4651</p> 			</td> 			<td> 			<p>319°24'53"</p> 			</td> 			<td> 			<p>23,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>211.691,0939</p> 			</td> 			<td> 			<p>8.426.807,9321</p> 			</td> 			<td> 			<p>44°11'35"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 322,00m²<br> 			Perímetro: 74,14m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE 04<br>MUNICÍPIO: Brumado - Bahia<br>LOCALIDADE: Travessa Leopoldino Lima, nº 136, Bairro Dr. Juracy Pires Gomes</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>211.700,8530</td><td>8.426.817,9700</td><td>139°14'12''</td><td>23,07</td></tr>
+<tr><td>V2</td><td>V3</td><td>211.715,9146</td><td>8.426.800,4984</td><td>224°29'36''</td><td>14,07</td></tr>
+<tr><td>V3</td><td>V4</td><td>211.706,0572</td><td>8.426.790,4651</td><td>319°24'53"</td><td>23,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>211.691,0939</td><td>8.426.807,9321</td><td>44°11'35"</td><td>14,00</td></tr>
+<tr><td colspan="6">Área: 322,00m²<br>Perímetro: 74,14m</td></tr>
+</table>

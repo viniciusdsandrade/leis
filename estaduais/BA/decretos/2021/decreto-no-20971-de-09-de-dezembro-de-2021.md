@@ -48,4 +48,48 @@ Carlos Mello
 
 Secretário da Casa Civil em exercício
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.Alcobaça</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.Belmonte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.Caravelas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4.Guaratinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5.Ibirapuã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.Ilhéus</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7.Itabela</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8.Itagimirim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9.Itamaraju</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10.Itanhém</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11.Itapebi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12.Jucuruçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13.Lajedão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14.Macarani</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15.Medeiros Neto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16.Mucuri</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17.Nova Viçosa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18.Porto Seguro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19.Prado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20.Santa Cruz Cabrália</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21.Teixeira de Freitas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22.Vereda</p> 			</td> 		</tr> 	</tbody> </table>
+ANEXO ÚNICO
+
+1.Alcobaça
+
+2.Belmonte
+
+3.Caravelas
+
+4.Guaratinga
+
+5.Ibirapuã
+
+6.Ilhéus
+
+7.Itabela
+
+8.Itagimirim
+
+9.Itamaraju
+
+10.Itanhém
+
+11.Itapebi
+
+12.Jucuruçu
+
+13.Lajedão
+
+14.Macarani
+
+15.Medeiros Neto
+
+16.Mucuri
+
+17.Nova Viçosa
+
+18.Porto Seguro
+
+19.Prado
+
+20.Santa Cruz Cabrália
+
+21.Teixeira de Freitas
+
+22.Vereda

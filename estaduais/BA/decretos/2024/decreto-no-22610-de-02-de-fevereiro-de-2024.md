@@ -43,4 +43,30 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Município: Palmeiras - Bahia<br> 			Área: 393,13m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTOS</p> 			</td> 			<td> 			<p>X</p> 			</td> 			<td> 			<p>Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>219958,4088</p> 			</td> 			<td> 			<p>8615029,9092</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>219958,0562</p> 			</td> 			<td> 			<p>8615016,6724</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>219958,4731</p> 			</td> 			<td> 			<p>8615016,6418</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>219958,3490</p> 			</td> 			<td> 			<p>8615014,2484</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>219958,2174</p> 			</td> 			<td> 			<p>8615010,0706</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>219957,7697</p> 			</td> 			<td> 			<p>8615010,0925</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>219954,4465</p> 			</td> 			<td> 			<p>8615010,1983</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>219951,5670</p> 			</td> 			<td> 			<p>8615009,7707</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>219950,5791</p> 			</td> 			<td> 			<p>8615009,7772</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>219949,5159</p> 			</td> 			<td> 			<p>8615009,7842</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>219947,2499</p> 			</td> 			<td> 			<p>8615010,0502</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>219944,3712</p> 			</td> 			<td> 			<p>8615010,8545</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>219943,5025</p> 			</td> 			<td> 			<p>8615011,1009</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>219942,3278</p> 			</td> 			<td> 			<p>8615011,2279</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>219941,0736</p> 			</td> 			<td> 			<p>8615011,6089</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>219940,1211</p> 			</td> 			<td> 			<p>8615012,0216</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>219940,5808</p> 			</td> 			<td> 			<p>8615019,8632</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>219937,1942</p> 			</td> 			<td> 			<p>8615020,2072</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>219937,2735</p> 			</td> 			<td> 			<p>8615030,8170</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>219945,1674</p> 			</td> 			<td> 			<p>8615030,6450</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>219951,1834</p> 			</td> 			<td> 			<p>8615030,4225</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>219951,5096</p> 			</td> 			<td> 			<p>8615030,3993</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciadas ao SIRGAS 2000</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Município: Palmeiras - Bahia<br>Área: 393,13m²</td></tr>
+<tr><td>PONTOS</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>219958,4088</td><td>8615029,9092</td></tr>
+<tr><td>2</td><td>219958,0562</td><td>8615016,6724</td></tr>
+<tr><td>3</td><td>219958,4731</td><td>8615016,6418</td></tr>
+<tr><td>4</td><td>219958,3490</td><td>8615014,2484</td></tr>
+<tr><td>5</td><td>219958,2174</td><td>8615010,0706</td></tr>
+<tr><td>6</td><td>219957,7697</td><td>8615010,0925</td></tr>
+<tr><td>7</td><td>219954,4465</td><td>8615010,1983</td></tr>
+<tr><td>8</td><td>219951,5670</td><td>8615009,7707</td></tr>
+<tr><td>9</td><td>219950,5791</td><td>8615009,7772</td></tr>
+<tr><td>10</td><td>219949,5159</td><td>8615009,7842</td></tr>
+<tr><td>11</td><td>219947,2499</td><td>8615010,0502</td></tr>
+<tr><td>12</td><td>219944,3712</td><td>8615010,8545</td></tr>
+<tr><td>13</td><td>219943,5025</td><td>8615011,1009</td></tr>
+<tr><td>14</td><td>219942,3278</td><td>8615011,2279</td></tr>
+<tr><td>15</td><td>219941,0736</td><td>8615011,6089</td></tr>
+<tr><td>16</td><td>219940,1211</td><td>8615012,0216</td></tr>
+<tr><td>17</td><td>219940,5808</td><td>8615019,8632</td></tr>
+<tr><td>18</td><td>219937,1942</td><td>8615020,2072</td></tr>
+<tr><td>19</td><td>219937,2735</td><td>8615030,8170</td></tr>
+<tr><td>20</td><td>219945,1674</td><td>8615030,6450</td></tr>
+<tr><td>21</td><td>219951,1834</td><td>8615030,4225</td></tr>
+<tr><td>22</td><td>219951,5096</td><td>8615030,3993</td></tr>
+<tr><td colspan="3">Referenciadas ao SIRGAS 2000</td></tr>
+</table>

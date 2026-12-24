@@ -22,27 +22,39 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria de Energia, Transportes e Comunicações, o crédito suplementar no valor de CR$140.000.000,00 (cento e quarenta milhões de cruzeiros reais), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE       ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                    (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>12.02</p>   </td>   <td>   <p>16885376.305</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>140.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 12.02 | 16885376.305 | 3.1.00.00 | 140.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNID.                  ORÇ.</p>   </td>   <td>   <p>PROJETO/     ATIVIDADE</p>   </td>   <td>   <p>NAT. DA     DESPESA</p>   </td>   <td>   <p>FONTE DE     RECURSOS</p>   </td>   <td>   <p>VALOR                 (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>12.02</p>   </td>   <td>   <p>16885376.305</p>   </td>   <td>   <p>3.1.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>140.000.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 12.02 | 16885376.305 | 3.1.11.41 | 00 | 140.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.                 ORÇ.</p>   </td>   <td>   <p>PROJETO/    ATIVIDADE</p>   </td>   <td>   <p>NAT. DA  DESPESA</p>   </td>   <td>   <p>FONTE DE    RECURSOS</p>   </td>   <td>   <p>VALOR              (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>12.02</p>   </td>   <td>   <p>16885376.305</p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>140.000.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 12.02 | 16885376.305 | 4.5.11.42 | 00 | 140.000.000,00 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento Analítico vigente no Departamento de Estradas de Rodagem da Bahia - DERBA, o crédito suplementar que será consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE     DESPESA</p>   </td>   <td>   <p>VALOR                     (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>12.60</p>   </td>   <td>   <p>16880214.006</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>140.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 12.60 | 16880214.006 | 3.1.00.00 | 140.000.000,00 |
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/         ATIVIDADE</p>   </td>   <td>   <p>NAT. DA      DESPESA</p>   </td>   <td>   <p>FONTE DE      RECURSOS</p>   </td>   <td>   <p>VALOR                 (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>12.60</p>   </td>   <td>   <p>16880214.006</p>   </td>   <td>   <p>3.1.90.91</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>140.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 12.60 | 16880214.006 | 3.1.90.91 | 00 | 140.000.000,00 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade, à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/    ATIVIDADE</p>   </td>   <td>   <p>NAT. DA  DESPESA</p>   </td>   <td>   <p>FONTE DE    RECURSOS</p>   </td>   <td>   <p>VALOR                (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>12.60</p>   </td>   <td>   <p>16880214.006</p>   </td>   <td>   <p>4.5.90.91</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>140.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 12.60 | 16880214.006 | 4.5.90.91 | 00 | 140.000.000,00 |
 
 **Art. 4º** - Este Decreto entra em vigor na data da sua publicação.
 

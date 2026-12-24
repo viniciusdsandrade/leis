@@ -43,4 +43,16 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br> 			MUNICÍPIO: Gandu - Bahia<br> 			ÁREA: 24.822,67m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>447489,54</p> 			</td> 			<td> 			<p>8480946,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>447553,63</p> 			</td> 			<td> 			<p>8480913,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>447584,83</p> 			</td> 			<td> 			<p>8480895,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>447609,35</p> 			</td> 			<td> 			<p>8480864,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>447591,38</p> 			</td> 			<td> 			<p>8480811,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>447564,05</p> 			</td> 			<td> 			<p>8480752,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>447547,28</p> 			</td> 			<td> 			<p>8480714,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>447420,79</p> 			</td> 			<td> 			<p>8480802,42</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br>MUNICÍPIO: Gandu - Bahia<br>ÁREA: 24.822,67m²</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>447489,54</td><td>8480946,31</td></tr>
+<tr><td>2</td><td>447553,63</td><td>8480913,28</td></tr>
+<tr><td>3</td><td>447584,83</td><td>8480895,27</td></tr>
+<tr><td>4</td><td>447609,35</td><td>8480864,94</td></tr>
+<tr><td>5</td><td>447591,38</td><td>8480811,48</td></tr>
+<tr><td>6</td><td>447564,05</td><td>8480752,99</td></tr>
+<tr><td>7</td><td>447547,28</td><td>8480714,37</td></tr>
+<tr><td>8</td><td>447420,79</td><td>8480802,42</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

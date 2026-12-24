@@ -66,7 +66,9 @@ IX - a alínea "c" do inciso II do § 3º do art. 824-B:
 
 X - descrição do código "NCM 8471" do Anexo 5-A:
 
-<table>  <tr>   <td>   <p>Código NCM</p>   </td>   <td>   <p>DESCRIÇÃO</p>   </td>  </tr>  <tr>   <td>   <p>8471</p>   </td>   <td>   <p>Máquinas automáticas para processamento de dados e suas   unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em   suporte sob forma codificada e máquinas para processamento desses dados, não   especificadas nem compreendidas em outras posições, exceto computador de mesa   (desktop), computador portátil (notebook e tablet).</p>   </td>  </tr> </table>
+| Código NCM | DESCRIÇÃO |
+| --- | --- |
+| 8471 | Máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada e máquinas para processamento desses dados, não especificadas nem compreendidas em outras posições, exceto computador de mesa (desktop), computador portátil (notebook e tablet). |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, os seguintes dispositivos:
 

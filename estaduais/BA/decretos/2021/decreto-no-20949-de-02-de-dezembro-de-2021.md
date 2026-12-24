@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Tratada<br> 			MUNICÍPIO: São Gonçalo dos Campos - Bahia<br> 			LOCALIDADE: Sítio Jacaré, Rodovia BA-502, km 13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>504.819,1027</p> 			</td> 			<td> 			<p>8.630.003,7931</p> 			</td> 			<td> 			<p>180º21'52"</p> 			</td> 			<td> 			<p>5,28 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>504.819,0691</p> 			</td> 			<td> 			<p>8.629.998,5112</p> 			</td> 			<td> 			<p>209º29'01"</p> 			</td> 			<td> 			<p>70,16 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>504.784,5369</p> 			</td> 			<td> 			<p>8.629.937,4353</p> 			</td> 			<td> 			<p>301º14'41"</p> 			</td> 			<td> 			<p>3,01 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>504.781,9654</p> 			</td> 			<td> 			<p>8.629.938,9954</p> 			</td> 			<td> 			<p>29º49'05"</p> 			</td> 			<td> 			<p>74,69 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 204,45m²<br> 			Perímetro: 153,14m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Tratada<br>MUNICÍPIO: São Gonçalo dos Campos - Bahia<br>LOCALIDADE: Sítio Jacaré, Rodovia BA-502, km 13</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>504.819,1027</td><td>8.630.003,7931</td><td>180º21'52"</td><td>5,28</td></tr>
+<tr><td>V2</td><td>V3</td><td>504.819,0691</td><td>8.629.998,5112</td><td>209º29'01"</td><td>70,16</td></tr>
+<tr><td>V3</td><td>V4</td><td>504.784,5369</td><td>8.629.937,4353</td><td>301º14'41"</td><td>3,01</td></tr>
+<tr><td>V4</td><td>V1</td><td>504.781,9654</td><td>8.629.938,9954</td><td>29º49'05"</td><td>74,69</td></tr>
+<tr><td colspan="6">Área: 204,45m²<br>Perímetro: 153,14m</td></tr>
+</table>

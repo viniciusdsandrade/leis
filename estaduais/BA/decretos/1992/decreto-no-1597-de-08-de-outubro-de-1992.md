@@ -22,11 +22,33 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Instituto Visconde de Mauá - MAUÁ, o crédito suplementar no valor de Cr$135.000.000,00 (cento e trinta e cinco milhões de cruzeiros), a ser consignado aos seguintes projetos e atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td rowspan="5">   <p>21.61</p>   </td>   <td>   <p>11633533.987</p>   </td>   <td>   <p>4.6.00.00</p>   </td>   <td>   <p>60.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>11633533986</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>32.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>8.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>11630214.007</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>32.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>11630214.001</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>TOTAL</p>   </td>   <td>   <p>135.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO DE<br>DESPESA</td><td>VALOR<br>(Cr$)</td></tr>
+<tr><td rowspan="5">21.61</td><td>11633533.987</td><td>4.6.00.00</td><td>60.000.000,00</td></tr>
+<tr><td rowspan="2">11633533986</td><td>3.4.00.00</td><td>32.000.000,00</td></tr>
+<tr><td>4.5.00.00</td><td>8.000.000,00</td></tr>
+<tr><td>11630214.007</td><td>3.4.00.00</td><td>32.000.000,00</td></tr>
+<tr><td>11630214.001</td><td>3.1.00.00</td><td>3.000.000,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>135.000.000,00</td></tr>
+</table>
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA </p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE </p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td rowspan="11">   <p>21.61</p>   </td>   <td>   <p>11633533.987</p>   </td>   <td>   <p>4.6.90.62</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>60.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="5">   <p>11633533.986</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>8.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>8.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>8.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>8.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>8.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>11630214.007</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>8.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>8.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>8.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>8.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>11630214.001</p>   </td>   <td>   <p>3.4.90.14</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>135.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(Cr$)</td></tr>
+<tr><td rowspan="11">21.61</td><td>11633533.987</td><td>4.6.90.62</td><td>40</td><td>60.000.000,00</td></tr>
+<tr><td rowspan="5">11633533.986</td><td>3.4.90.30</td><td>40</td><td>8.000.000,00</td></tr>
+<tr><td>3.4.90.33</td><td>40</td><td>8.000.000,00</td></tr>
+<tr><td>3.4.90.36</td><td>40</td><td>8.000.000,00</td></tr>
+<tr><td>3.4.90.39</td><td>40</td><td>8.000.000,00</td></tr>
+<tr><td>4.5.90.52</td><td>40</td><td>8.000.000,00</td></tr>
+<tr><td rowspan="4">11630214.007</td><td>3.4.90.30</td><td>40</td><td>8.000.000,00</td></tr>
+<tr><td>3.4.90.33</td><td>40</td><td>8.000.000,00</td></tr>
+<tr><td>3.4.90.36</td><td>40</td><td>8.000.000,00</td></tr>
+<tr><td>3.4.90.39</td><td>40</td><td>8.000.000,00</td></tr>
+<tr><td>11630214.001</td><td>3.4.90.14</td><td>40</td><td>3.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>135.000.000,00</td></tr>
+</table>
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do processo nº 26470/92 - SEPLANTEC.
 

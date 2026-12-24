@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Booster<br> MUNICÍPIO: Ipirá - Bahia<br> LOCALIDADE: Propriedade Guadalajara</p> </td> </tr> <tr> <td> <p>Vértice</p> </td> <td> <p>Vértice</p> </td> <td> <p>E metros</p> </td> <td> <p>N metros</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>419689,5763</p> </td> <td> <p>8654199,2183</p> </td> <td> <p>258°31'19"</p> </td> <td> <p>23,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>419667,0362</p> </td> <td> <p>8654194,6415</p> </td> <td> <p>      348°31'19"               </p> </td> <td> <p>18,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>419663,4543</p> </td> <td> <p>8654212,2815</p> </td> <td> <p>78°31'19"</p> </td> <td> <p>23,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>419685,9944</p> </td> <td> <p>8654216,8584</p> </td> <td> <p>168°31'19"</p> </td> <td> <p>18,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 414,00m²<br> Perímetro: 82,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Booster<br>MUNICÍPIO: Ipirá - Bahia<br>LOCALIDADE: Propriedade Guadalajara</td></tr>
+<tr><td>Vértice</td><td>Vértice</td><td>E metros</td><td>N metros</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>419689,5763</td><td>8654199,2183</td><td>258°31'19"</td><td>23,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>419667,0362</td><td>8654194,6415</td><td>348°31'19"</td><td>18,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>419663,4543</td><td>8654212,2815</td><td>78°31'19"</td><td>23,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>419685,9944</td><td>8654216,8584</td><td>168°31'19"</td><td>18,00</td></tr>
+<tr><td colspan="6">Área Total: 414,00m²<br>Perímetro: 82,00m</td></tr>
+</table>

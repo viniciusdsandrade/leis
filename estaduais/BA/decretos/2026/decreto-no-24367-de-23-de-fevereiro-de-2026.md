@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br> 			IMÓVEL: Rede Coletora de Esgoto - C21<br> 			MUNICÍPIO: Riachão do Jacuípe - Bahia<br> 			LOCALIDADE: Perímetro Urbano, proximidade do Bairro Bela Vista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>456.817,0055</p> 			</td> 			<td> 			<p>8.694.864,8423</p> 			</td> 			<td> 			<p>144°10'30''</p> 			</td> 			<td> 			<p>36,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>456.838,5143</p> 			</td> 			<td> 			<p>8.694.835,0469</p> 			</td> 			<td> 			<p>246°07'50''</p> 			</td> 			<td> 			<p>5,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>456.833,8427</p> 			</td> 			<td> 			<p>8.694.832,9797</p> 			</td> 			<td> 			<p>324°10'18"</p> 			</td> 			<td> 			<p>35,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>456.812,9517</p> 			</td> 			<td> 			<p>8.694.861,9155</p> 			</td> 			<td> 			<p>54°10'16"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 181,05m²<br> 			Perímetro: 82,55m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br>IMÓVEL: Rede Coletora de Esgoto - C21<br>MUNICÍPIO: Riachão do Jacuípe - Bahia<br>LOCALIDADE: Perímetro Urbano, proximidade do Bairro Bela Vista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>456.817,0055</td><td>8.694.864,8423</td><td>144°10'30''</td><td>36,75</td></tr>
+<tr><td>V2</td><td>V3</td><td>456.838,5143</td><td>8.694.835,0469</td><td>246°07'50''</td><td>5,11</td></tr>
+<tr><td>V3</td><td>V4</td><td>456.833,8427</td><td>8.694.832,9797</td><td>324°10'18"</td><td>35,69</td></tr>
+<tr><td>V4</td><td>V1</td><td>456.812,9517</td><td>8.694.861,9155</td><td>54°10'16"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 181,05m²<br>Perímetro: 82,55m</td></tr>
+</table>

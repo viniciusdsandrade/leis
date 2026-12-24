@@ -42,4 +42,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> IMÓVEL: Reservatório RZB-II, Área 03<br> MUNICÍPIO: Candeias<br> LOCALIDADE: Fazenda Pitanga, adjacente à Unidade Regional de Candeias, Rodovia BA-522, Bairro Dom Avelar.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V18</p> </td> <td> <p>V22</p> </td> <td> <p>550.862,4450</p> </td> <td> <p>8.600.267,4560</p> </td> <td> <p>253°16'16"</p> </td> <td> <p>    17,25 </p> </td> </tr> <tr> <td> <p>V22</p> </td> <td> <p>V23</p> </td> <td> <p>550.845,9260</p> </td> <td> <p>8.600.262,4910</p> </td> <td> <p>251°01'08"</p> </td> <td> <p>    28,47 </p> </td> </tr> <tr> <td> <p>V23</p> </td> <td> <p>V30</p> </td> <td> <p>550.819,0070</p> </td> <td> <p>8.600.253,2320</p> </td> <td> <p>24°52'13"</p> </td> <td> <p>    60,46 </p> </td> </tr> <tr> <td> <p>V30</p> </td> <td> <p>V35</p> </td> <td> <p>550.844,4340</p> </td> <td> <p>8.600.308,0840</p> </td> <td> <p>127°31'49"</p> </td> <td> <p>    46,43 </p> </td> </tr> <tr> <td> <p>V35</p> </td> <td> <p>V18</p> </td> <td> <p>550.881,2530</p> </td> <td> <p>8.600.279,8010</p> </td> <td> <p>236°43'13"</p> </td> <td> <p>    22,50 </p> </td> </tr> <tr> <td colspan="6"> <p>Área: 1.494,08m²<br> Perímetro: 175,10m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Reservatório RZB-II, Área 03<br>MUNICÍPIO: Candeias<br>LOCALIDADE: Fazenda Pitanga, adjacente à Unidade Regional de Candeias, Rodovia BA-522, Bairro Dom Avelar.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V18</td><td>V22</td><td>550.862,4450</td><td>8.600.267,4560</td><td>253°16'16"</td><td>17,25</td></tr>
+<tr><td>V22</td><td>V23</td><td>550.845,9260</td><td>8.600.262,4910</td><td>251°01'08"</td><td>28,47</td></tr>
+<tr><td>V23</td><td>V30</td><td>550.819,0070</td><td>8.600.253,2320</td><td>24°52'13"</td><td>60,46</td></tr>
+<tr><td>V30</td><td>V35</td><td>550.844,4340</td><td>8.600.308,0840</td><td>127°31'49"</td><td>46,43</td></tr>
+<tr><td>V35</td><td>V18</td><td>550.881,2530</td><td>8.600.279,8010</td><td>236°43'13"</td><td>22,50</td></tr>
+<tr><td colspan="6">Área: 1.494,08m²<br>Perímetro: 175,10m</td></tr>
+</table>

@@ -49,4 +49,12 @@ Eures Ribeiro Pereira
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 4.545,00m²<br> 			LOCALIDADE: Rua Vicente Gouveia, s/n<br> 			MUNICÍPIO: Banzaê - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Sul</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E1</p> 			</td> 			<td> 			<p>8.829.853,45</p> 			</td> 			<td> 			<p>542.182,05</p> 			</td> 			<td> 			<p>4°34'48"</p> 			</td> 			<td> 			<p>90,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E2</p> 			</td> 			<td> 			<p>8.829.938,14</p> 			</td> 			<td> 			<p>542.185,13</p> 			</td> 			<td> 			<p>259°50'24"</p> 			</td> 			<td> 			<p>50,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E3</p> 			</td> 			<td> 			<p>8.829.943,75</p> 			</td> 			<td> 			<p>542.133,39</p> 			</td> 			<td> 			<p>178°0'0"</p> 			</td> 			<td> 			<p>90,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E4</p> 			</td> 			<td> 			<p>8.829.851,14</p> 			</td> 			<td> 			<p>542.131,05</p> 			</td> 			<td> 			<p>90°0'0"</p> 			</td> 			<td> 			<p>50,5</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 281,00m<br> 			Área Total: 4.545,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 4.545,00m²<br>LOCALIDADE: Rua Vicente Gouveia, s/n<br>MUNICÍPIO: Banzaê - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Sul</strong><br><strong>(m)</strong></td><td><strong>Coord. Leste</strong><br><strong>(m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>E1</td><td>8.829.853,45</td><td>542.182,05</td><td>4°34'48"</td><td>90,0</td></tr>
+<tr><td>E2</td><td>8.829.938,14</td><td>542.185,13</td><td>259°50'24"</td><td>50,5</td></tr>
+<tr><td>E3</td><td>8.829.943,75</td><td>542.133,39</td><td>178°0'0"</td><td>90,0</td></tr>
+<tr><td>E4</td><td>8.829.851,14</td><td>542.131,05</td><td>90°0'0"</td><td>50,5</td></tr>
+<tr><td colspan="5">Perímetro: 281,00m<br>Área Total: 4.545,00m²</td></tr>
+</table>

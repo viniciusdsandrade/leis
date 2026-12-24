@@ -43,4 +43,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço 16<br> 			MUNICÍPIO: Biritinga - Bahia<br> 			LOCALIDADE: Fazenda Roça do Mato</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>523.867,2194</p> 			</td> 			<td> 			<p>8.715.564,6112</p> 			</td> 			<td> 			<p>36°06'35''</p> 			</td> 			<td> 			<p>23,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>523.880,9072</p> 			</td> 			<td> 			<p>8.715.583,3759</p> 			</td> 			<td> 			<p>121°51'41"</p> 			</td> 			<td> 			<p>113,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>523.976,8835</p> 			</td> 			<td> 			<p>8.715.523,1136</p> 			</td> 			<td> 			<p>223°25'39"</p> 			</td> 			<td> 			<p>05,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>523.972,7992</p> 			</td> 			<td> 			<p>8.715.518,7986</p> 			</td> 			<td> 			<p>302°19'24"</p> 			</td> 			<td> 			<p>71,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>523.912,8009</p> 			</td> 			<td> 			<p>8.715.556,7627</p> 			</td> 			<td> 			<p>225°00'33"</p> 			</td> 			<td> 			<p>20,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>523.897,7663</p> 			</td> 			<td> 			<p>8.715.542,2509</p> 			</td> 			<td> 			<p>304°56'52"</p> 			</td> 			<td> 			<p>37,86</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.394,22m²<br> 			Perímetro: 272,25m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 16<br>MUNICÍPIO: Biritinga - Bahia<br>LOCALIDADE: Fazenda Roça do Mato</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>523.867,2194</td><td>8.715.564,6112</td><td>36°06'35''</td><td>23,23</td></tr>
+<tr><td>V2</td><td>V3</td><td>523.880,9072</td><td>8.715.583,3759</td><td>121°51'41"</td><td>113,33</td></tr>
+<tr><td>V3</td><td>V4</td><td>523.976,8835</td><td>8.715.523,1136</td><td>223°25'39"</td><td>05,94</td></tr>
+<tr><td>V4</td><td>V5</td><td>523.972,7992</td><td>8.715.518,7986</td><td>302°19'24"</td><td>71,00</td></tr>
+<tr><td>V5</td><td>V6</td><td>523.912,8009</td><td>8.715.556,7627</td><td>225°00'33"</td><td>20,90</td></tr>
+<tr><td>V6</td><td>V1</td><td>523.897,7663</td><td>8.715.542,2509</td><td>304°56'52"</td><td>37,86</td></tr>
+<tr><td colspan="6">Área: 1.394,22m²<br>Perímetro: 272,25m</td></tr>
+</table>

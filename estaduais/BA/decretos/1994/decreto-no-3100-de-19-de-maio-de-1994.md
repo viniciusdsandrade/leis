@@ -22,23 +22,33 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Tribunal de Justiça, o crédito suplementar no valor de CR$60.000.000,00 (sessenta milhões de cruzeiros reais), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE         ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/     ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE       DESPESA</p>   </td>   <td>   <p>VALOR                      (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>04.01</p>   </td>   <td>   <p>15814866.030</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>60.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 04.01 | 15814866.030 | 3.4.00.00 | 60.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico do Poder Judiciário da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNID.                 ORÇ.</p>   </td>   <td>   <p>PROJETO/      ATIVIDADE</p>   </td>   <td>   <p>NAT. DA     DESPESA</p>   </td>   <td>   <p>FONTE DE      RECURSOS</p>   </td>   <td>   <p>VALOR                   (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>04.01</p>   </td>   <td>   <p>15814866.030</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>60.000.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 04.01 | 15814866.030 | 3.4.11.41 | 00 | 60.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNID.                   ORÇ.</p>   </td>   <td>   <p>PROJETO/       ATIVIDADE</p>   </td>   <td>   <p>NAT. DA      DESPESA</p>   </td>   <td>   <p>FONTE DE      RECURSOS</p>   </td>   <td>   <p>VALOR                (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>22.05</p>   </td>   <td>   <p>03080351.939</p>   </td>   <td>   <p>4.6.90.65</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>60.000.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 22.05 | 03080351.939 | 4.6.90.65 | 00 | 60.000.000,00 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente no Instituto Pedro Ribeiro de Administração Judiciária - IPRAJ, o crédito suplementar que será consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/     ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE      DESPESA</p>   </td>   <td>   <p>FONTE DE   RECURSOS</p>   </td>   <td>   <p>VALOR                 (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>04.60</p>   </td>   <td>   <p>15814864.060</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>60.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 04.60 | 15814864.060 | 3.4.00.00 | 00 | 60.000.000,00 |
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/        ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE      RECURSOS</p>   </td>   <td>   <p>VALOR                 (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>04.60</p>   </td>   <td>   <p>15814864.060</p>   </td>   <td>   <p>3.4.50.43</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>60.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 04.60 | 15814864.060 | 3.4.50.43 | 00 | 60.000.000,00 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício conforme consta do processo nº 11.622/94 - SEPLANTEC.
 

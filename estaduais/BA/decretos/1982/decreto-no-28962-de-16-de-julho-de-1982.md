@@ -32,4 +32,9 @@ FORMULÁRIO 1. ENQUADRAMENTO COM IDENTIDADE DE NOMENCLATURA
 
 RELAÇÃO DE EMPREGADOS DAS EXTINTAS ENTIDADES VINCULADAS SOB O REGIME ESTATUTÁRIO
 
-<table> <tbody> <tr> <td colspan="10"> <p>SECRETARIA DA EDUCAÇÃO E CULTURA          ÓRGÃO: UNIVERSIDADE DO SUDOESTE - FACULDADE DE FORMAÇÃO DE PROFESSORES DE JEQUIÉ</p> </td> </tr> <tr> <td> <p>Nº DE ORD.</p> </td> <td> <p>NOME DO EMPREGADO</p> </td> <td> <p>EMPREGO ANTERIOR</p> </td> <td> <p>SALÁRIO BÁSICO (A)</p> </td> <td> <p>CARGO ESTATUTÁRIO ATUAL</p> </td> <td> <p>NÍVEL</p> </td> <td> <p>CLASSE</p> </td> <td> <p>GRUPO OCUPACIONAL</p> </td> <td> <p>VENCIMENTO DO CARGO PROPOSTO (B)</p> </td> <td> <p>VANTAGEM PESSOAL (A-B)</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>NELSON RODRIGUES PORTO</p> </td> <td> <p>VICIA</p> </td> <td> <p>4.795,20</p> </td> <td> <p>AGENTE DE PORTARIA</p> </td> <td> <p>2</p> </td> <td> <p>A</p> </td> <td> <p>TRANSPORTE OPICIAL E PORTARIA</p> </td> <td> <p>4.795,20</p> </td> <td> <p>-</p> </td> </tr> <tr> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> <td>  </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="10">SECRETARIA DA EDUCAÇÃO E CULTURA ÓRGÃO: UNIVERSIDADE DO SUDOESTE - FACULDADE DE FORMAÇÃO DE PROFESSORES DE JEQUIÉ</td></tr>
+<tr><td>Nº DE ORD.</td><td>NOME DO EMPREGADO</td><td>EMPREGO ANTERIOR</td><td>SALÁRIO BÁSICO (A)</td><td>CARGO ESTATUTÁRIO ATUAL</td><td>NÍVEL</td><td>CLASSE</td><td>GRUPO OCUPACIONAL</td><td>VENCIMENTO DO CARGO PROPOSTO (B)</td><td>VANTAGEM PESSOAL (A-B)</td></tr>
+<tr><td>01</td><td>NELSON RODRIGUES PORTO</td><td>VICIA</td><td>4.795,20</td><td>AGENTE DE PORTARIA</td><td>2</td><td>A</td><td>TRANSPORTE OPICIAL E PORTARIA</td><td>4.795,20</td><td>-</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

@@ -17,7 +17,9 @@ PORTARIA Nº 01134319 DE 23 DE OUTUBRO DE 2026
 
 **O(A) Chefe de Gabinete do Governador do(a) GABINETE DO GOVERNADOR - GAB GOV**, no uso de suas atribuições legais, resolve nomear o(s) listado(s) abaixo para o cargo em comissão:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 			<td> 			<p>Lotação</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ALEXANDRE LEITE DA CRUZ BORGES</p> 			</td> 			<td> 			<p>Secretário Administrativo I</p> 			</td> 			<td> 			<p>DAI-5</p> 			</td> 			<td> 			<p>CHEFIA DO GABINETE</p> 			</td> 			<td> 			<p>21 de Outubro de 2026</p> 			</td> 		</tr> 	</tbody> </table>
+| Nome | Cargo | Símbolo | Lotação | Data Início |
+| --- | --- | --- | --- | --- |
+| ALEXANDRE LEITE DA CRUZ BORGES | Secretário Administrativo I | DAI-5 | CHEFIA DO GABINETE | 21 de Outubro de 2026 |
 
 MAURICIO WEIDGENANT
 

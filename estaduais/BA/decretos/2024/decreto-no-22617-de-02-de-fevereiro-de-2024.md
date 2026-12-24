@@ -45,4 +45,25 @@ Secretário da Casa Civil
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>1.</p> 			</td> 			<td> 			<p>Anagé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.</p> 			</td> 			<td> 			<p>Cansanção</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.</p> 			</td> 			<td> 			<p>Cícero Dantas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4.</p> 			</td> 			<td> 			<p>Contendas do Sincorá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5.</p> 			</td> 			<td> 			<p>Cotegipe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.</p> 			</td> 			<td> 			<p>Cravolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7.</p> 			</td> 			<td> 			<p>Dário Meira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8.</p> 			</td> 			<td> 			<p>Ibicuí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9.</p> 			</td> 			<td> 			<p>Iguaí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Itaju do Colônia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Lagoa Real</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Medeiros Neto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Monte Santo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Muquém de São Francisco</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Mutuípe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Nova Canaã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Quijingue</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>São Miguel das Matas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Saúbara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Ubaíra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Wanderley</p> 			</td> 		</tr> 	</tbody> </table>
+| 1. | Anagé |
+| --- | --- |
+| 2. | Cansanção |
+| 3. | Cícero Dantas |
+| 4. | Contendas do Sincorá |
+| 5. | Cotegipe |
+| 6. | Cravolândia |
+| 7. | Dário Meira |
+| 8. | Ibicuí |
+| 9. | Iguaí |
+| 10 | Itaju do Colônia |
+| 11 | Lagoa Real |
+| 12 | Medeiros Neto |
+| 13 | Monte Santo |
+| 14 | Muquém de São Francisco |
+| 15 | Mutuípe |
+| 16 | Nova Canaã |
+| 17 | Quijingue |
+| 18 | São Miguel das Matas |
+| 19 | Saúbara |
+| 20 | Ubaíra |
+| 21 | Wanderley |

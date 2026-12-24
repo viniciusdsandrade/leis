@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - João Romão<br> 			MUNICÍPIO: Mutuípe - Bahia<br> 			LOCALIDADE: Fazenda Boa Vista, Traíras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>444.381,9950</p> 			</td> 			<td> 			<p>8.538.148,2102</p> 			</td> 			<td> 			<p>269°52'02"</p> 			</td> 			<td> 			<p>43,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>444.338,5153</p> 			</td> 			<td> 			<p>8.538.148,1095</p> 			</td> 			<td> 			<p>22°54'09"</p> 			</td> 			<td> 			<p>21,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>444.347,0072</p> 			</td> 			<td> 			<p>8.538.168,2102</p> 			</td> 			<td> 			<p>90°00'01"</p> 			</td> 			<td> 			<p>35,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>444.382,0071</p> 			</td> 			<td> 			<p>8.538.168,2101</p> 			</td> 			<td> 			<p>180°02'05"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 786,56m²<br> 			Perímetro: 120,30m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - João Romão<br>MUNICÍPIO: Mutuípe - Bahia<br>LOCALIDADE: Fazenda Boa Vista, Traíras</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>444.381,9950</td><td>8.538.148,2102</td><td>269°52'02"</td><td>43,48</td></tr>
+<tr><td>V2</td><td>V3</td><td>444.338,5153</td><td>8.538.148,1095</td><td>22°54'09"</td><td>21,82</td></tr>
+<tr><td>V3</td><td>V4</td><td>444.347,0072</td><td>8.538.168,2102</td><td>90°00'01"</td><td>35,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>444.382,0071</td><td>8.538.168,2101</td><td>180°02'05"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 786,56m²<br>Perímetro: 120,30m</td></tr>
+</table>

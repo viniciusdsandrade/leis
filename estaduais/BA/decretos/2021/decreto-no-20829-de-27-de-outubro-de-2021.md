@@ -47,4 +47,14 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo de Área, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.085,4378m²<br> 			LOCALIDADE: Sede do Município de Ipirá, em frente ao estádio de futebol<br> 			MUNICÍPIO: Ipirá - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.657.297,510</p> 			</td> 			<td> 			<p> 418.721,950</p> 			</td> 			<td> 			<p>133°57'31"</p> 			</td> 			<td> 			<p>119,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.657.214,752</p> 			</td> 			<td> 			<p>418.807,772</p> 			</td> 			<td> 			<p>206°17'17"</p> 			</td> 			<td> 			<p>37,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.657.180,843</p> 			</td> 			<td> 			<p>418.791,022</p> 			</td> 			<td> 			<p>204°47'18"</p> 			</td> 			<td> 			<p>7,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.657.173,641</p> 			</td> 			<td> 			<p>418.787,696</p> 			</td> 			<td> 			<p>206°41'28"</p> 			</td> 			<td> 			<p>77,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.657.104,420</p> 			</td> 			<td> 			<p>418.752,895</p> 			</td> 			<td> 			<p>305°04'38"</p> 			</td> 			<td> 			<p>115,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.657.170,508</p> 			</td> 			<td> 			<p>418.658,782</p> 			</td> 			<td> 			<p>26°26'41"</p> 			</td> 			<td> 			<p>141,84</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 499,30m<br> 			Área Total: 15.085,4378m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.085,4378m²<br>LOCALIDADE: Sede do Município de Ipirá, em frente ao estádio de futebol<br>MUNICÍPIO: Ipirá - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte (m)</strong></td><td><strong>Coord.Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>6</td><td>8.657.297,510</td><td>418.721,950</td><td>133°57'31"</td><td>119,22</td></tr>
+<tr><td>1</td><td>8.657.214,752</td><td>418.807,772</td><td>206°17'17"</td><td>37,82</td></tr>
+<tr><td>2</td><td>8.657.180,843</td><td>418.791,022</td><td>204°47'18"</td><td>7,93</td></tr>
+<tr><td>3</td><td>8.657.173,641</td><td>418.787,696</td><td>206°41'28"</td><td>77,48</td></tr>
+<tr><td>4</td><td>8.657.104,420</td><td>418.752,895</td><td>305°04'38"</td><td>115,00</td></tr>
+<tr><td>5</td><td>8.657.170,508</td><td>418.658,782</td><td>26°26'41"</td><td>141,84</td></tr>
+<tr><td colspan="5">Perímetro: 499,30m<br>Área Total: 15.085,4378m²</td></tr>
+</table>

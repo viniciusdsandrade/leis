@@ -43,4 +43,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			Objeto: Execução de Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			Município: Ipiaú - Bahia<br> 			Área:5.977,46 m²<br> 			Perímetro: 319,22m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>419.910,65</p> 			</td> 			<td> 			<p>8.438.067,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>419.944,51</p> 			</td> 			<td> 			<p>8.438.118,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>420.027,09</p> 			</td> 			<td> 			<p>8.438.064,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>419.996,64</p> 			</td> 			<td> 			<p>8.438.015,07</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>Objeto: Execução de Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>Município: Ipiaú - Bahia<br>Área:5.977,46 m²<br>Perímetro: 319,22m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>419.910,65</td><td>8.438.067,18</td></tr>
+<tr><td>2</td><td>419.944,51</td><td>8.438.118,73</td></tr>
+<tr><td>3</td><td>420.027,09</td><td>8.438.064,97</td></tr>
+<tr><td>4</td><td>419.996,64</td><td>8.438.015,07</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, Fuso 24</td></tr>
+</table>

@@ -142,7 +142,11 @@ g) participação não remunerada em Assembleias Gerais e Conselhos, na qualidad
 
 **§ 1º** - Na atribuição de pontos segundo este critério, até o limite máximo de 40 (quarenta), observar-se-á a seguinte pontuação:
 
-<table> <tbody> <tr> <td> </td> <td> <p>Tese aprovada</p> </td> <td> <p>Palestra</p> </td> <td> <p>Tese apresentada não submetida à aprovação</p> </td> <td> <p>Atuação como debatedor convidado</p> </td> </tr> <tr> <td> <p>Congressos e seminários de âmbito internacional ou Congresso Nacional de Procuradores do Estado.</p> </td> <td> <p>3,0</p> </td> <td> <p>2,0</p> </td> <td> <p>1,5</p> </td> <td> <p>1,5</p> </td> </tr> <tr> <td> <p>Congressos e seminários de âmbito nacional.</p> </td> <td> <p>2,5</p> </td> <td> <p>1,5</p> </td> <td> <p>1,0</p> </td> <td> <p>1,0</p> </td> </tr> <tr> <td> <p>Congressos e seminários de âmbito regional, estadual ou local.</p> </td> <td> <p>2,0</p> </td> <td> <p>1,0</p> </td> <td> <p>0,5</p> </td> <td> <p>0,5</p> </td> </tr> </tbody> </table>
+|  | Tese aprovada | Palestra | Tese apresentada não submetida à aprovação | Atuação como debatedor convidado |
+| --- | --- | --- | --- | --- |
+| Congressos e seminários de âmbito internacional ou Congresso Nacional de Procuradores do Estado. | 3,0 | 2,0 | 1,5 | 1,5 |
+| Congressos e seminários de âmbito nacional. | 2,5 | 1,5 | 1,0 | 1,0 |
+| Congressos e seminários de âmbito regional, estadual ou local. | 2,0 | 1,0 | 0,5 | 0,5 |
 
 **§ 2º** - A realização de palestra será comprovada mediante certificado expedido pela entidade promotora do evento, juntamente com o respectivo texto ou sinopse.
 
@@ -154,7 +158,14 @@ g) participação não remunerada em Assembleias Gerais e Conselhos, na qualidad
 
 **§ 1º** - Na atribuição de pontos segundo este critério, até o limite máximo de 30 (trinta), observar-se-á a seguinte pontuação:
 
-<table> <tbody> <tr> <td> <p>TABELA 2:</p> </td> <td> <p>Autor Único</p> </td> <td> <p>Coautoria</p> </td> </tr> <tr> <td> <p>Livros jurídicos publicados.</p> </td> <td> <p> 10,0</p> </td> <td> <p>8,0</p> </td> </tr> <tr> <td> <p>Artigos, peças processuais ou pareceres jurídicos publicados em revista especializada de veiculação internacional.</p> </td> <td> <p>  6,0</p> </td> <td> <p>4,0</p> </td> </tr> <tr> <td> <p>Artigos, peças processuais ou pareceres jurídicos publicados em revista especializada de veiculação nacional, na revista da Procuradoria Geral do Estado da Bahia ou em livro.</p> </td> <td> <p>  3,0</p> </td> <td> <p>2,0</p> </td> </tr> <tr> <td> <p>Artigos, peças processuais ou pareceres jurídicos publicados nas demais revistas especializadas.</p> </td> <td> <p>  2,0</p> </td> <td> <p>1,0</p> </td> </tr> <tr> <td> <p>Artigos jurídicos publicados pelo Centro de Estudos e Aperfeiçoamento da Procuradoria Geral do Estado da Bahia, Secretarias de Estado, jornais especializados e sítios eletrônicos jurídicos que contém com comissão editorial.</p> </td> <td> <p>  1,0</p> </td> <td> <p>0,5</p> </td> </tr> <tr> <td> <p>Artigos jurídicos publicados em jornais ou revistas não especializadas.</p> </td> <td> <p>  0,5</p> </td> <td> <p>0,0</p> </td> </tr> </tbody> </table>
+| TABELA 2: | Autor Único | Coautoria |
+| --- | --- | --- |
+| Livros jurídicos publicados. | 10,0 | 8,0 |
+| Artigos, peças processuais ou pareceres jurídicos publicados em revista especializada de veiculação internacional. | 6,0 | 4,0 |
+| Artigos, peças processuais ou pareceres jurídicos publicados em revista especializada de veiculação nacional, na revista da Procuradoria Geral do Estado da Bahia ou em livro. | 3,0 | 2,0 |
+| Artigos, peças processuais ou pareceres jurídicos publicados nas demais revistas especializadas. | 2,0 | 1,0 |
+| Artigos jurídicos publicados pelo Centro de Estudos e Aperfeiçoamento da Procuradoria Geral do Estado da Bahia, Secretarias de Estado, jornais especializados e sítios eletrônicos jurídicos que contém com comissão editorial. | 1,0 | 0,5 |
+| Artigos jurídicos publicados em jornais ou revistas não especializadas. | 0,5 | 0,0 |
 
 **§ 2** º - Cada um dos trabalhos apresentados será pontuado uma única vez, ainda que publicado em mais de um veículo, devendo ser considerado, neste caso, o meio de maior pontuação.
 

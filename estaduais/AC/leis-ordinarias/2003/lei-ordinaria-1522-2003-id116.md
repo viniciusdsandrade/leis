@@ -33,7 +33,19 @@ baixado_em: 2026-10-13
 
 **Art. 3°** A Receita estimada decorrerá da arrecadação de tributos, outras receitas correntes e de capital, na forma da legislação vigente, discriminada nos quadros anexos a esta lei e apresenta o seguinte desdobramento:
 
-<table> <tbody> <tr> <td>   <p>1 - ESTIMATIVA DA RECEITA</p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Em R$ 1,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>1.1 - Receita Corrente</p> </td> <td>   <p><br></p> </td> <td>   <p>1.214.126.195,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Receita Tributária</p> </td> <td>   <p>281.307.110,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Receita de Contribuições</p> </td> <td>   <p>42.824.207,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Receita Patrimonial</p> </td> <td>   <p>5.900.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Receita de Serviços</p> </td> <td>   <p>35.751.763,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Transferências Correntes</p> </td> <td>   <p>845.843.115,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Outras Receitas Correntes</p> </td> <td>   <p>2.500.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>1.2 - Receita de Capital</p> </td> <td>   <p><br></p> </td> <td>   <p>143.631.488,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Operações de Crédito</p> </td> <td>   <p>86.567.153,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Transferências de Capital</p> </td> <td>   <p>57.064.335,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>TOTAL</p> </td> <td>   <p>1.357.757.683,00</p> </td> </tr> </tbody> </table>
+| 1 - ESTIMATIVA DA RECEITA |  |  | Em R$ 1,00 |
+| --- | --- | --- | --- |
+|  | 1.1 - Receita Corrente |  | 1.214.126.195,00 |
+|  |  | Receita Tributária | 281.307.110,00 |
+|  |  | Receita de Contribuições | 42.824.207,00 |
+|  |  | Receita Patrimonial | 5.900.000,00 |
+|  |  | Receita de Serviços | 35.751.763,00 |
+|  |  | Transferências Correntes | 845.843.115,00 |
+|  |  | Outras Receitas Correntes | 2.500.000,00 |
+|  | 1.2 - Receita de Capital |  | 143.631.488,00 |
+|  |  | Operações de Crédito | 86.567.153,00 |
+|  |  | Transferências de Capital | 57.064.335,00 |
+|  |  | TOTAL | 1.357.757.683,00 |
 
 **Art. 4°** A Despesa Total, do mesmo valor da Receita Total, é fixada da seguinte maneira:
 
@@ -45,23 +57,155 @@ baixado_em: 2026-10-13
 
 **Art. 5°** A despesa fixada à conta dos recursos previstos observará a programação constante dos quadros anexos a esta lei e apresenta, por função, os seguintes desdobramentos:
 
-<table> <tbody> <tr> <td colspan="2">   <p>1 – DESPESA POR FUNÇÃO</p> </td> <td>   <p>Em R$ 1,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Legislativa</p> </td> <td>   <p>51.404.911,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Judiciária</p> </td> <td>   <p>60.346.394,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Essencial a Justiça</p> </td> <td>   <p>17.863.928,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Administração</p> </td> <td>   <p>223.335.539,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Segurança Pública</p> </td> <td>   <p>123.764.403,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Relações Exteriores</p> </td> <td>   <p>5.020,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Assistência Social</p> </td> <td>   <p>17.289.326,67</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Previdência Social</p> </td> <td>   <p>15,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Saúde</p> </td> <td>   <p>170.588.350,33</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Trabalho</p> </td> <td>   <p>1.640.722,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Educação</p> </td> <td>   <p>289.024.658,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Cultura</p> </td> <td>   <p>7.844.518,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Direitos da Cidadania</p> </td> <td>   <p>10.998.982,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Urbanismo</p> </td> <td>   <p>15.966.793,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Habitação</p> </td> <td>   <p>15.070.347,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Saneamento</p> </td> <td>   <p>26.375.333,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Gestão Ambiental</p> </td> <td>   <p>22.136.392,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Ciência e Tecnologia</p> </td> <td>   <p>9.021.605,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Agricultura</p> </td> <td>   <p>31.709.558,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Organização Agrária</p> </td> <td>   <p>1.295.360,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Indústria</p> </td> <td>   <p>7.360.378,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Comércio e Serviços</p> </td> <td>   <p>3.717.553,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Comunicações</p> </td> <td>   <p>8.327.008,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Energia</p> </td> <td>   <p>1.770.400,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Transporte</p> </td> <td>   <p>55.715.200,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Desporto e Lazer</p> </td> <td>   <p>4.685.039,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Encargos Especiais</p> </td> <td>   <p>175.699.950,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Reserva de Contingência</p> </td> <td>   <p>4.800.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>TOTAL</p> </td> <td>   <p>1.357.757.683,00</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">1 – DESPESA POR FUNÇÃO</td><td>Em R$ 1,00</td></tr>
+<tr><td></td><td>Legislativa</td><td>51.404.911,00</td></tr>
+<tr><td></td><td>Judiciária</td><td>60.346.394,00</td></tr>
+<tr><td></td><td>Essencial a Justiça</td><td>17.863.928,00</td></tr>
+<tr><td></td><td>Administração</td><td>223.335.539,00</td></tr>
+<tr><td></td><td>Segurança Pública</td><td>123.764.403,00</td></tr>
+<tr><td></td><td>Relações Exteriores</td><td>5.020,00</td></tr>
+<tr><td></td><td>Assistência Social</td><td>17.289.326,67</td></tr>
+<tr><td></td><td>Previdência Social</td><td>15,00</td></tr>
+<tr><td></td><td>Saúde</td><td>170.588.350,33</td></tr>
+<tr><td></td><td>Trabalho</td><td>1.640.722,00</td></tr>
+<tr><td></td><td>Educação</td><td>289.024.658,00</td></tr>
+<tr><td></td><td>Cultura</td><td>7.844.518,00</td></tr>
+<tr><td></td><td>Direitos da Cidadania</td><td>10.998.982,00</td></tr>
+<tr><td></td><td>Urbanismo</td><td>15.966.793,00</td></tr>
+<tr><td></td><td>Habitação</td><td>15.070.347,00</td></tr>
+<tr><td></td><td>Saneamento</td><td>26.375.333,00</td></tr>
+<tr><td></td><td>Gestão Ambiental</td><td>22.136.392,00</td></tr>
+<tr><td></td><td>Ciência e Tecnologia</td><td>9.021.605,00</td></tr>
+<tr><td></td><td>Agricultura</td><td>31.709.558,00</td></tr>
+<tr><td></td><td>Organização Agrária</td><td>1.295.360,00</td></tr>
+<tr><td></td><td>Indústria</td><td>7.360.378,00</td></tr>
+<tr><td></td><td>Comércio e Serviços</td><td>3.717.553,00</td></tr>
+<tr><td></td><td>Comunicações</td><td>8.327.008,00</td></tr>
+<tr><td></td><td>Energia</td><td>1.770.400,00</td></tr>
+<tr><td></td><td>Transporte</td><td>55.715.200,00</td></tr>
+<tr><td></td><td>Desporto e Lazer</td><td>4.685.039,00</td></tr>
+<tr><td></td><td>Encargos Especiais</td><td>175.699.950,00</td></tr>
+<tr><td></td><td>Reserva de Contingência</td><td>4.800.000,00</td></tr>
+<tr><td></td><td>TOTAL</td><td>1.357.757.683,00</td></tr>
+</table>
 
 **Art. 6°** A Despesa fixada à conta de Recursos Próprios do Tesouro, Convênios e Operações de Crédito e recursos arrecadados pelos próprios órgãos observará a programação dos quadros anexos a esta lei e apresenta os seguintes desdobramentos:
 
-<table> <tbody> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Recursos Próprios do Tesouro</p> </td> </tr> <tr> <td>   <p>1 - DESPESA POR ÓRGÃO</p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Em R$ 1,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>1.1 - PODER LEGISLATIVO</p> </td> <td>   <p><br></p> </td> <td>   <p>51.404.911,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Assembléia Legislativa</p> </td> <td>   <p>37.839.726,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Tribunal de Contas</p> </td> <td>   <p>13.565.185,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>1.2 - PODER JUDICIARIO</p> </td> <td>   <p><br></p> </td> <td>   <p>59.771.068,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Tribunal de Justiça</p> </td> <td>   <p>59.771.068,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>1.3 - PODER EXECUTIVO</p> </td> <td>   <p><br></p> </td> <td>   <p>885.288.101,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>1.3.1 - Administração Direta</p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Ministério Público</p> </td> <td>   <p>17.848.928,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Gabinete do Governador</p> </td> <td>   <p>2.568.704,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Gabinete Militar</p> </td> <td>   <p>525.154,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Procuradoria Geral do Estado</p> </td> <td>   <p>503.326,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Gabinete do Vice-Governador</p> </td> <td>   <p>500.520,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Defensoria Pública do Estado</p> </td> <td>   <p>893.374,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado Extraordinária de Gestão Governamental</p> </td> <td>   <p>1.091.088,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Policia Militar</p> </td> <td>   <p>2.399.458,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Corpo de Bombeiros Militar</p> </td> <td>   <p>800.151,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado de Justiça e Segurança Pública</p> </td> <td>   <p>10.541.538,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado de Planejamento e Desenvolvimento Econômico Sustentável</p> </td> <td>   <p>14.048.384,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Secretaria de Meio Ambiente e Recursos Naturais</p> </td> <td>   <p>1.617.449,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Secretaria de Floresta</p> </td> <td>   <p>4.163.400,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Secretaria de Extrativismo e Produção Familiar</p> </td> <td>   <p>2.297.389,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Secretaria de Agropecuária</p> </td> <td>   <p>500.577,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Secretaria de Turismo</p> </td> <td>   <p>500.571,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Secretaria de Assistencia Técnica e Extensão Rural Agroflorestal</p> </td> <td>   <p>11.304.120,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado do Servidor e do Patrimônio Publico</p> </td> <td>   <p>376.611.145,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>(Incluindo Folha de Pagamento de todos os órgãos , exceto do Ministério Público, da Secretaria de Estado da Educação e das Empresas Públicas)</p> </td> <td>   <p><br></p> </td> </tr> </tbody> </table>
+|  |  |  | Recursos Próprios do Tesouro |
+| --- | --- | --- | --- |
+| 1 - DESPESA POR ÓRGÃO |  |  | Em R$ 1,00 |
+|  | 1.1 - PODER LEGISLATIVO |  | 51.404.911,00 |
+|  |  | Assembléia Legislativa | 37.839.726,00 |
+|  |  | Tribunal de Contas | 13.565.185,00 |
+|  | 1.2 - PODER JUDICIARIO |  | 59.771.068,00 |
+|  |  | Tribunal de Justiça | 59.771.068,00 |
+|  | 1.3 - PODER EXECUTIVO |  | 885.288.101,00 |
+|  | 1.3.1 - Administração Direta |  |  |
+|  |  | Ministério Público | 17.848.928,00 |
+|  |  | Gabinete do Governador | 2.568.704,00 |
+|  |  | Gabinete Militar | 525.154,00 |
+|  |  | Procuradoria Geral do Estado | 503.326,00 |
+|  |  | Gabinete do Vice-Governador | 500.520,00 |
+|  |  | Defensoria Pública do Estado | 893.374,00 |
+|  |  | Secretaria de Estado Extraordinária de Gestão Governamental | 1.091.088,00 |
+|  |  | Policia Militar | 2.399.458,00 |
+|  |  | Corpo de Bombeiros Militar | 800.151,00 |
+|  |  | Secretaria de Estado de Justiça e Segurança Pública | 10.541.538,00 |
+|  |  | Secretaria de Estado de Planejamento e Desenvolvimento Econômico Sustentável | 14.048.384,00 |
+|  |  | Secretaria de Meio Ambiente e Recursos Naturais | 1.617.449,00 |
+|  |  | Secretaria de Floresta | 4.163.400,00 |
+|  |  | Secretaria de Extrativismo e Produção Familiar | 2.297.389,00 |
+|  |  | Secretaria de Agropecuária | 500.577,00 |
+|  |  | Secretaria de Turismo | 500.571,00 |
+|  |  | Secretaria de Assistencia Técnica e Extensão Rural Agroflorestal | 11.304.120,00 |
+|  |  | Secretaria de Estado do Servidor e do Patrimônio Publico | 376.611.145,00 |
+|  |  | (Incluindo Folha de Pagamento de todos os órgãos , exceto do Ministério Público, da Secretaria de Estado da Educação e das Empresas Públicas) |  |
 
-<table> <tbody> <tr> <td>   <p><br></p> </td> <td>   <p>Recursos Próprios do Tesouro</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Em R$ 1,00</p> </td> </tr> <tr> <td>   <p>Secretaria de Estado de Fazenda e Gestão Pública</p> </td> <td>   <p>201.468.981,00</p> </td> </tr> <tr> <td>   <p>Secretaria de Estado de Modernização e Tecnologia da Informação</p> </td> <td>   <p>1.520.704,00</p> </td> </tr> <tr> <td>   <p>Secretaria de Estado de Comunicação</p> </td> <td>   <p>6.572.008,00</p> </td> </tr> <tr> <td>   <p>Secretaria de Estado de Educação</p> </td> <td>   <p>134.400.612,00</p> </td> </tr> <tr> <td>   <p>Secretaria de Estado de Saúde</p> </td> <td>   <p>12.785.007,33</p> </td> </tr> <tr> <td>   <p>Secretaria de Estado de Cidadania e Assistência Social</p> </td> <td>   <p>2.818.311,67</p> </td> </tr> <tr> <td>   <p>Secretaria de Estado de Desenvolvimento Humano e Inclusão Social</p> </td> <td>   <p>2.175.101,00</p> </td> </tr> <tr> <td>   <p>Secretaria Extraordinária da Juventude</p> </td> <td>   <p>520.285,00</p> </td> </tr> <tr> <td>   <p>Secretaria Extraordinária da Mulher</p> </td> <td>   <p>530.700,00</p> </td> </tr> <tr> <td>   <p>Secretaria Extraordinária dos Povos Indigenas</p> </td> <td>   <p>500.060,00</p> </td> </tr> <tr> <td>   <p>Secretaria Extraordinária do Esporte</p> </td> <td>   <p>750.039,00</p> </td> </tr> <tr> <td>   <p>Secretaria de Estado de Infra-Estrutura e Integração</p> </td> <td>   <p>31.318.060,00</p> </td> </tr> <tr> <td>   <p>Secretaria de Estado de Obras Públicas</p> </td> <td>   <p>13.940.000,00</p> </td> </tr> <tr> <td>   <p>Secretaria de Estado Ext. de Des.das Cidades e Habitação</p> </td> <td>   <p>2.914.083,00</p> </td> </tr> <tr> <td>   <p>Reserva de Contingência</p> </td> <td>   <p>4.800.000,00</p> </td> </tr> </tbody> </table>
+|  | Recursos Próprios do Tesouro |
+| --- | --- |
+|  | Em R$ 1,00 |
+| Secretaria de Estado de Fazenda e Gestão Pública | 201.468.981,00 |
+| Secretaria de Estado de Modernização e Tecnologia da Informação | 1.520.704,00 |
+| Secretaria de Estado de Comunicação | 6.572.008,00 |
+| Secretaria de Estado de Educação | 134.400.612,00 |
+| Secretaria de Estado de Saúde | 12.785.007,33 |
+| Secretaria de Estado de Cidadania e Assistência Social | 2.818.311,67 |
+| Secretaria de Estado de Desenvolvimento Humano e Inclusão Social | 2.175.101,00 |
+| Secretaria Extraordinária da Juventude | 520.285,00 |
+| Secretaria Extraordinária da Mulher | 530.700,00 |
+| Secretaria Extraordinária dos Povos Indigenas | 500.060,00 |
+| Secretaria Extraordinária do Esporte | 750.039,00 |
+| Secretaria de Estado de Infra-Estrutura e Integração | 31.318.060,00 |
+| Secretaria de Estado de Obras Públicas | 13.940.000,00 |
+| Secretaria de Estado Ext. de Des.das Cidades e Habitação | 2.914.083,00 |
+| Reserva de Contingência | 4.800.000,00 |
 
-<table> <tbody> <tr> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>Recursos Próprios dos Órgãos</p> </td> </tr> <tr> <td colspan="2">   <p>1.3.2 - Administração Direta</p> </td> <td>   <p>Em R$ 1,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Fundo Orçamentário Especial - CEJUR</p> </td> <td>   <p>10.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Fundo de Des. Cientifico e Tecnológico - FDCT</p> </td> <td>   <p>10,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Fundo Especial do Meio Ambiente - FEMAC</p> </td> <td>   <p>207.100,00</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td></td><td></td><td>Recursos Próprios dos Órgãos</td></tr>
+<tr><td colspan="2">1.3.2 - Administração Direta</td><td>Em R$ 1,00</td></tr>
+<tr><td></td><td>Fundo Orçamentário Especial - CEJUR</td><td>10.000,00</td></tr>
+<tr><td></td><td>Fundo de Des. Cientifico e Tecnológico - FDCT</td><td>10,00</td></tr>
+<tr><td></td><td>Fundo Especial do Meio Ambiente - FEMAC</td><td>207.100,00</td></tr>
+</table>
 
-<table> <tbody> <tr> <td>   <p>1.3.3 - Administração Indireta</p> </td> <td>   <p><br></p> </td> <td>   <p>Em R$ 1,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Departamento Estadual de Trânsito - DETRAN</p> </td> <td>   <p>6.300.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Departamento de Administração Penitenciária - DAP</p> </td> <td>   <p>40.320,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Fundação de Tecnologia do Acre - FUNTAC</p> </td> <td>   <p>180.920,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Agência de Negócios do Acre - ANAC</p> </td> <td>   <p>300.500,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Companhia de Armazenamento Gerais e Entrepostos do Acre - CAGEACRE</p> </td> <td>   <p>180.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Empresa de Assistencia Técnica e Extensão Rural - EMATER</p> </td> <td>   <p>300.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Junta Comercial do Acre - JUCEAC</p> </td> <td>   <p>596.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Companhia de Desenvolvimento Industrial do Acre - CODISACRE</p> </td> <td>   <p>3,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Companhia de Colonização do Acre - COLONACRE (em Liq.)</p> </td> <td>   <p>113.800,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Companhia de Habitação do Estado do Acre - COHAB</p> </td> <td>   <p>1.395.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Empresa de Processamento de Dados - ACREDATA</p> </td> <td>   <p>120.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Fundação de Cultura e Comunicação Elias Mansour</p> </td> <td>   <p>50.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Departamento de Estradas e Rodagens do Acre - DERACRE</p> </td> <td>   <p>73.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Fundação Hospital do Estado do Acre - FUNDHACRE</p> </td> <td>   <p>5.760.030,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Fundação do Bem Estar Social do Acre - FUNBESA</p> </td> <td>   <p>200.600,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Departamento Estadual de Águas e Saneamento - DEAS</p> </td> <td>   <p>3.719.590,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Agência Reguladora dos Serviços Públicos do Estado do Acre - AGEAC</p> </td> <td>   <p>2.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Departamento Estadual de Des. das Cidades e Habitação</p> </td> <td>   <p>10.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>SUB-TOTAL</p> </td> <td>   <p>996.464.080,00</p> </td> </tr> </tbody> </table>
+| 1.3.3 - Administração Indireta |  | Em R$ 1,00 |
+| --- | --- | --- |
+|  | Departamento Estadual de Trânsito - DETRAN | 6.300.000,00 |
+|  | Departamento de Administração Penitenciária - DAP | 40.320,00 |
+|  | Fundação de Tecnologia do Acre - FUNTAC | 180.920,00 |
+|  | Agência de Negócios do Acre - ANAC | 300.500,00 |
+|  | Companhia de Armazenamento Gerais e Entrepostos do Acre - CAGEACRE | 180.000,00 |
+|  | Empresa de Assistencia Técnica e Extensão Rural - EMATER | 300.000,00 |
+|  | Junta Comercial do Acre - JUCEAC | 596.000,00 |
+|  | Companhia de Desenvolvimento Industrial do Acre - CODISACRE | 3,00 |
+|  | Companhia de Colonização do Acre - COLONACRE (em Liq.) | 113.800,00 |
+|  | Companhia de Habitação do Estado do Acre - COHAB | 1.395.000,00 |
+|  | Empresa de Processamento de Dados - ACREDATA | 120.000,00 |
+|  | Fundação de Cultura e Comunicação Elias Mansour | 50.000,00 |
+|  | Departamento de Estradas e Rodagens do Acre - DERACRE | 73.000,00 |
+|  | Fundação Hospital do Estado do Acre - FUNDHACRE | 5.760.030,00 |
+|  | Fundação do Bem Estar Social do Acre - FUNBESA | 200.600,00 |
+|  | Departamento Estadual de Águas e Saneamento - DEAS | 3.719.590,00 |
+|  | Agência Reguladora dos Serviços Públicos do Estado do Acre - AGEAC | 2.000,00 |
+|  | Departamento Estadual de Des. das Cidades e Habitação | 10.000,00 |
+|  | SUB-TOTAL | 996.464.080,00 |
 
 Recursos de Outras Fontes
 
 (Convênios e Operações de Créditos)
 
-<table> <tbody> <tr> <td>   <p>1 - DESPESA POR ORGÃO</p> </td> <td>   <p><br></p> </td> <td>   <p>Em R$ 1,00</p> </td> </tr> <tr> <td>   <p>1.1 - PODER EXECUTIVO</p> </td> <td>   <p><br></p> </td> <td>   <p>361.293.603,00</p> </td> </tr> <tr> <td>   <p>1.1.1</p> </td> <td>   <p>Administração Direta</p> </td> <td>   <p><br></p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Gabinete do Governador</p> </td> <td>   <p>40.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Procuradoria Geral do Estado</p> </td> <td>   <p>80.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Defensoria Geral do Estado</p> </td> <td>   <p>421.200,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Policia Militar</p> </td> <td>   <p>800.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Corpo de Bombeiros Militar</p> </td> <td>   <p>1.062.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado de Justiça e Seg. Pública</p> </td> <td>   <p>17.124.577,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado de Planejamento e Desenvolvimento Econômico Sustentável</p> </td> <td>   <p>48.254.903,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Meio Ambiente e Recursos Naturais</p> </td> <td>   <p>3.491.375,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Floresta</p> </td> <td>   <p>6.391.120,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Extrativismo e Produção Familiar</p> </td> <td>   <p>9.989.450,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Agropecuária</p> </td> <td>   <p>800.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Turismo</p> </td> <td>   <p>1.455.290,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Assitencia Técnica e Extesão Agroflorestal</p> </td> <td>   <p>1.458.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado de Fazenda e Gestão Pública</p> </td> <td>   <p>2.870.095,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado de Modernização e Tecnologia da Informação</p> </td> <td>   <p>700.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado de Educação</p> </td> <td>   <p>128.083.010,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado de Saúde</p> </td> <td>   <p>35.856.017,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Est. de Cid. e Assist. Social</p> </td> <td>   <p>7.739.066,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Est. de Des. Hum. E Inc. Social</p> </td> <td>   <p>4.826.500,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria Extraórdinaria da Juventude</p> </td> <td>   <p>600.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria Extraórdinaria da Mulher</p> </td> <td>   <p>589.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria Extraordinária dos Povos Indígenas</p> </td> <td>   <p>557.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria Extraordinária do Esporte</p> </td> <td>   <p>835.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado de Infra Estrutura e Integração</p> </td> <td>   <p>73.142.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado de Obras Públicas</p> </td> <td>   <p>7.253.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>Secretaria de Estado Extraordinária de Desenvolvimento das Cidades e Habitação</p> </td> <td>   <p>6.875.000,00</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>TOTAL GERAL</p> </td> <td>   <p>1.357.757.683,00</p> </td> </tr> </tbody> </table>
+| 1 - DESPESA POR ORGÃO |  | Em R$ 1,00 |
+| --- | --- | --- |
+| 1.1 - PODER EXECUTIVO |  | 361.293.603,00 |
+| 1.1.1 | Administração Direta |  |
+|  | Gabinete do Governador | 40.000,00 |
+|  | Procuradoria Geral do Estado | 80.000,00 |
+|  | Defensoria Geral do Estado | 421.200,00 |
+|  | Policia Militar | 800.000,00 |
+|  | Corpo de Bombeiros Militar | 1.062.000,00 |
+|  | Secretaria de Estado de Justiça e Seg. Pública | 17.124.577,00 |
+|  | Secretaria de Estado de Planejamento e Desenvolvimento Econômico Sustentável | 48.254.903,00 |
+|  | Secretaria de Meio Ambiente e Recursos Naturais | 3.491.375,00 |
+|  | Secretaria de Floresta | 6.391.120,00 |
+|  | Secretaria de Extrativismo e Produção Familiar | 9.989.450,00 |
+|  | Secretaria de Agropecuária | 800.000,00 |
+|  | Secretaria de Turismo | 1.455.290,00 |
+|  | Secretaria de Assitencia Técnica e Extesão Agroflorestal | 1.458.000,00 |
+|  | Secretaria de Estado de Fazenda e Gestão Pública | 2.870.095,00 |
+|  | Secretaria de Estado de Modernização e Tecnologia da Informação | 700.000,00 |
+|  | Secretaria de Estado de Educação | 128.083.010,00 |
+|  | Secretaria de Estado de Saúde | 35.856.017,00 |
+|  | Secretaria de Est. de Cid. e Assist. Social | 7.739.066,00 |
+|  | Secretaria de Est. de Des. Hum. E Inc. Social | 4.826.500,00 |
+|  | Secretaria Extraórdinaria da Juventude | 600.000,00 |
+|  | Secretaria Extraórdinaria da Mulher | 589.000,00 |
+|  | Secretaria Extraordinária dos Povos Indígenas | 557.000,00 |
+|  | Secretaria Extraordinária do Esporte | 835.000,00 |
+|  | Secretaria de Estado de Infra Estrutura e Integração | 73.142.000,00 |
+|  | Secretaria de Estado de Obras Públicas | 7.253.000,00 |
+|  | Secretaria de Estado Extraordinária de Desenvolvimento das Cidades e Habitação | 6.875.000,00 |
+|  | TOTAL GERAL | 1.357.757.683,00 |
 
 **Art. 7°** A despesa do Orçamento de Investimento, observada a programação em anexo a esta lei, é fixada em R$ 14.000,00 (quatorze mil reais), com a seguinte distribuição:
 

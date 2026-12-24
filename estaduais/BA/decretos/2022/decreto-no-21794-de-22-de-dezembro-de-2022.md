@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto - Trecho 08<br> 			MUNICÍPIO: Barra do Choça - Bahia<br> 			LOCALIDADE: Av. João Antônio Amorim, nº 855</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>329.798,7500</p> 			</td> 			<td> 			<p>8.355.920,6100</p> 			</td> 			<td> 			<p>13°02'11"</p> 			</td> 			<td> 			<p>14,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>329.802,0100</p> 			</td> 			<td> 			<p>8.355.934,6900</p> 			</td> 			<td> 			<p>276°54'41"</p> 			</td> 			<td> 			<p>6,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>329.795,0800</p> 			</td> 			<td> 			<p>8.355.935,5300</p> 			</td> 			<td> 			<p>192°43'32"</p> 			</td> 			<td> 			<p>14,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>329.791,8800</p> 			</td> 			<td> 			<p>8.355.921,3600</p> 			</td> 			<td> 			<p>96°13'49"</p> 			</td> 			<td> 			<p>6,91</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 100,03m²<br> 			Perímetro: 42,87m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto - Trecho 08<br>MUNICÍPIO: Barra do Choça - Bahia<br>LOCALIDADE: Av. João Antônio Amorim, nº 855</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>329.798,7500</td><td>8.355.920,6100</td><td>13°02'11"</td><td>14,45</td></tr>
+<tr><td>V2</td><td>V3</td><td>329.802,0100</td><td>8.355.934,6900</td><td>276°54'41"</td><td>6,98</td></tr>
+<tr><td>V3</td><td>V4</td><td>329.795,0800</td><td>8.355.935,5300</td><td>192°43'32"</td><td>14,53</td></tr>
+<tr><td>V4</td><td>V1</td><td>329.791,8800</td><td>8.355.921,3600</td><td>96°13'49"</td><td>6,91</td></tr>
+<tr><td colspan="6">Área: 100,03m²<br>Perímetro: 42,87m</td></tr>
+</table>

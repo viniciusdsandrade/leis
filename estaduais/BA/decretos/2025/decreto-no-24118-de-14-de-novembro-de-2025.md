@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado - RED01<br> 			MUNICÍPIO: Boa Nova - Bahia<br> 			LOCALIDADE: Fazenda Cotermaia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>365.358,120</p> 			</td> 			<td> 			<p>8.410.819,636</p> 			</td> 			<td> 			<p>233°46'57"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>365.346,018</p> 			</td> 			<td> 			<p>8.410.810,773</p> 			</td> 			<td> 			<p>323°46'57"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>365.337,746</p> 			</td> 			<td> 			<p>8.410.822,068</p> 			</td> 			<td> 			<p>53°47'08"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>365.349,848</p> 			</td> 			<td> 			<p>8.410.830,930</p> 			</td> 			<td> 			<p>143°46'48"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 210,00m²<br> 			Perímetro: 58,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado - RED01<br>MUNICÍPIO: Boa Nova - Bahia<br>LOCALIDADE: Fazenda Cotermaia</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>365.358,120</td><td>8.410.819,636</td><td>233°46'57"</td><td>15,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>365.346,018</td><td>8.410.810,773</td><td>323°46'57"</td><td>14,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>365.337,746</td><td>8.410.822,068</td><td>53°47'08"</td><td>15,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>365.349,848</td><td>8.410.830,930</td><td>143°46'48"</td><td>14,00</td></tr>
+<tr><td colspan="6">Área: 210,00m²<br>Perímetro: 58,00m</td></tr>
+</table>

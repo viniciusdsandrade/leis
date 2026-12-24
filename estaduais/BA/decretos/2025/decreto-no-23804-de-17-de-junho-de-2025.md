@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto - Bacia K<br> 			MUNICÍPIO: Ilhéus – Bahia<br> 			LOCALIDADE: Rua Caminho 06, s/n, Bairro Ilhéus II</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>496.212,8120</p> 			</td> 			<td> 			<p>8.359.687,3790</p> 			</td> 			<td> 			<p>112°14'35"</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>496.214,6630</p> 			</td> 			<td> 			<p>8.359.686,6220</p> 			</td> 			<td> 			<p>232°17'43"</p> 			</td> 			<td> 			<p>16,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>496.201,5560</p> 			</td> 			<td> 			<p>8.359.676,4900</p> 			</td> 			<td> 			<p>286°44'25"</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>496.199,6410</p> 			</td> 			<td> 			<p>8.359.677,0660</p> 			</td> 			<td> 			<p>51°56'20"</p> 			</td> 			<td> 			<p>16,73</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 28,01m²<br> 			Perímetro: 37,30m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto - Bacia K<br>MUNICÍPIO: Ilhéus – Bahia<br>LOCALIDADE: Rua Caminho 06, s/n, Bairro Ilhéus II</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>496.212,8120</td><td>8.359.687,3790</td><td>112°14'35"</td><td>2,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>496.214,6630</td><td>8.359.686,6220</td><td>232°17'43"</td><td>16,57</td></tr>
+<tr><td>V3</td><td>V4</td><td>496.201,5560</td><td>8.359.676,4900</td><td>286°44'25"</td><td>2,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>496.199,6410</td><td>8.359.677,0660</td><td>51°56'20"</td><td>16,73</td></tr>
+<tr><td colspan="6">Área: 28,01m²<br>Perímetro: 37,30m</td></tr>
+</table>

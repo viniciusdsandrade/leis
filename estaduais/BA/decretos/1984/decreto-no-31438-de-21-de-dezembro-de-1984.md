@@ -484,8 +484,41 @@ Secretário do Planejamento, Ciência e Tecnologia
 
 ## ANEXO I — QUADRO DE CARGOS EM COMISSÃO DO ARQUIVO PÚBLICO DO ESTADO DA BAHIA - APEB
 
-<table> <tbody> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Gerente</p> </td> <td> <p>DAS-4</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Chefe de Serviço</p> </td> <td> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> </tbody> </table>
+| DENOMINAÇÃO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| Diretor | DAS-5 | 01 |
+| Gerente | DAS-4 | 03 |
+| Chefe de Serviço | DAS-3 | 02 |
 
 ## ANEXO II — QUADRO DE FUNÇÕES GRATIFICADAS DO ARQUIVO PÚBLICO DO ESTADO DA BAHIA - APEB
 
-<table> <tbody> <tr> <td> <p>D E N O M I N A Ç Ã O</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td colspan="3"> <p>GABINETE DO DIRETOR</p> </td> </tr> <tr> <td> <p>Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>COORDENAÇÃO DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>GERÊNCIA ADMINISTRATIVA E FINANCEIRA</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Comunicação e Informação</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Material e Patrimônio</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Encargos Auxiliares</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Execução Orçamentária</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Contabilidade</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>SERVIÇO DE ARQUIVO INTERMEDIÁRIO</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Registro e Cadastro</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Depósito e Transferência</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>GERÊNCIA TÉCNICO-CULTURAL</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Reprografia</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Restauração e Preservação</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Pesquisa</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Biblioteca, Hemeroteca e Mapoteca</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>GERÊNCIA DE ARQUIVO PERMANENTE</p>  <p>Chefe da Seção de Arquivo Colonial e Provincial</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Arquivo Republicano</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Registro Documentais Não-Convencionais e de Arquivos Privados</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe da Seção de Arquivos Regionais</p> </td> <td> <p>3-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador de Grupo de Trabalho</p> </td> <td> <p>3-F</p> </td> <td> <p>04</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>D E N O M I N A Ç Ã O</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td colspan="3">GABINETE DO DIRETOR</td></tr>
+<tr><td>Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td colspan="3">COORDENAÇÃO DE PLANEJAMENTO</td></tr>
+<tr><td>Secretário-Assistente</td><td>1-F</td><td>01</td></tr>
+<tr><td colspan="3">GERÊNCIA ADMINISTRATIVA E FINANCEIRA</td></tr>
+<tr><td>Chefe da Seção de Comunicação e Informação</td><td>2-F</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Material e Patrimônio</td><td>2-F</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Encargos Auxiliares</td><td>2-F</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Execução Orçamentária</td><td>2-F</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Contabilidade</td><td>2-F</td><td>01</td></tr>
+<tr><td>Secretário-Assistente</td><td>1-F</td><td>01</td></tr>
+<tr><td colspan="3">SERVIÇO DE ARQUIVO INTERMEDIÁRIO</td></tr>
+<tr><td>Chefe da Seção de Registro e Cadastro</td><td>2-F</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Depósito e Transferência</td><td>2-F</td><td>01</td></tr>
+<tr><td>Secretário-Assistente</td><td>1-F</td><td>01</td></tr>
+<tr><td colspan="3">GERÊNCIA TÉCNICO-CULTURAL</td></tr>
+<tr><td>Chefe da Seção de Reprografia</td><td>3-F</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Restauração e Preservação</td><td>3-F</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Pesquisa</td><td>3-F</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Biblioteca, Hemeroteca e Mapoteca</td><td>3-F</td><td>01</td></tr>
+<tr><td>Secretário-Assistente</td><td>1-F</td><td>01</td></tr>
+<tr><td>GERÊNCIA DE ARQUIVO PERMANENTE<br>Chefe da Seção de Arquivo Colonial e Provincial</td><td>3-F</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Arquivo Republicano</td><td>3-F</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Registro Documentais Não-Convencionais e de Arquivos Privados</td><td>3-F</td><td>01</td></tr>
+<tr><td>Chefe da Seção de Arquivos Regionais</td><td>3-F</td><td>01</td></tr>
+<tr><td>Secretário-Assistente</td><td>1-F</td><td>01</td></tr>
+<tr><td>Coordenador de Grupo de Trabalho</td><td>3-F</td><td>04</td></tr>
+</table>

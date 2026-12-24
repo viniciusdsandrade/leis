@@ -42,6 +42,22 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: URANDI</p> <p>LOCALIDADE: BOA SORTE</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8380973,11</p> </td> <td> <p>752734,9</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8380973,11</p> </td> <td> <p>752741,9</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8380966,11</p> </td> <td> <p>752741,9</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8380966,11</p> </td> <td> <p>752734,9</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m</p> <p>Área total = 49,00m²    - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: URANDI<br>LOCALIDADE: BOA SORTE<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8380973,11</td><td>752734,9</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8380973,11</td><td>752741,9</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8380966,11</td><td>752741,9</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8380966,11</td><td>752734,9</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: URANDI</p> <p>LOCALIDADE: BOA SORTE</p> <p>DATUM : WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8380195,92</p> </td> <td> <p>752960,38</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8380195,92</p> </td> <td> <p>752967,38</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8380188,92</p> </td> <td> <p>752967,38</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8380188,92</p> </td> <td> <p>752960,38</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m</p> <p>Área total = 49,00m²    - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: URANDI<br>LOCALIDADE: BOA SORTE<br>DATUM : WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8380195,92</td><td>752960,38</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8380195,92</td><td>752967,38</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8380188,92</td><td>752967,38</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8380188,92</td><td>752960,38</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0.00490ha</td></tr>
+</table>

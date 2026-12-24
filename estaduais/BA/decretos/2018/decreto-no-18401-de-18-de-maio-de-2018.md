@@ -42,6 +42,22 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I<br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br> MUNICÍPIO: MALHADA DE PEDRAS<br> LOCALIDADE: BARRA DA CERQUINHA<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39[º]00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8407635,79</p> </td> <td> <p>195768,34</p> </td> <td> <p>90[º]00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8407635,79</p> </td> <td> <p>195775,34</p> </td> <td> <p>180[º]00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8407628,79</p> </td> <td> <p>195775,34</p> </td> <td> <p>270[º]00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8407628,79</p> </td> <td> <p>195768,34</p> </td> <td> <p>360[º]00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0,00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: MALHADA DE PEDRAS<br>LOCALIDADE: BARRA DA CERQUINHA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39[º]00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8407635,79</td><td>195768,34</td><td>90[º]00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8407635,79</td><td>195775,34</td><td>180[º]00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8407628,79</td><td>195775,34</td><td>270[º]00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8407628,79</td><td>195768,34</td><td>360[º]00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II<br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br> MUNICÍPIO: MALHADA DE PEDRAS<br> LOCALIDADE: BARRA DA CERQUINHA<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39[º]00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8407857,28</p> </td> <td> <p>195013,34</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8407857,28</p> </td> <td> <p>195020,34</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8407850,28</p> </td> <td> <p>195020,34</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8407850,28</p> </td> <td> <p>195013,34</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28,00m<br> Área total = 49,00m² - 0,00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: MALHADA DE PEDRAS<br>LOCALIDADE: BARRA DA CERQUINHA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39[º]00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8407857,28</td><td>195013,34</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8407857,28</td><td>195020,34</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8407850,28</td><td>195020,34</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8407850,28</td><td>195013,34</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td></tr>
+</table>

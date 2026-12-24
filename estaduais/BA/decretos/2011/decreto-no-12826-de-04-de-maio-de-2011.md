@@ -44,36 +44,99 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>SANTA RITA DE CÁSSIA/SÍTIO DO MEIO</p>   <p>ÁREA - 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>587639,5</p>   </td>   <td>   <p>8820145,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>587632,5</p>   </td>   <td>   <p>8820145,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>587632,5</p>   </td>   <td>   <p>8820138,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>587639,5</p>   </td>   <td>   <p>8820138,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA/SÍTIO DO MEIO<br>ÁREA - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>587639,5</td><td>8820145,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>587632,5</td><td>8820145,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>587632,5</td><td>8820138,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>587639,5</td><td>8820138,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>SANTA RITA DE CÁSSIA/SÍTIO DO MEIO</p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>587470,5</p>   </td>   <td>   <p>8820382,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>587463,5</p>   </td>   <td>   <p>8820382,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>587463,5</p>   </td>   <td>   <p>8820375,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>587470,5</p>   </td>   <td>   <p>8820375,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA/SÍTIO DO MEIO<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>587470,5</td><td>8820382,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>587463,5</td><td>8820382,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>587463,5</td><td>8820375,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>587470,5</td><td>8820375,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>SANTA RITA DE CÁSSIA/MORENOS</p>   <p>ÁREA - 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>559299,5</p>   </td>   <td>   <p>8816140,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>559292,5</p>   </td>   <td>   <p>8816140,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>559292,5</p>   </td>   <td>   <p>8816133,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>559299,5</p>   </td>   <td>   <p>8816133,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA/MORENOS<br>ÁREA - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>559299,5</td><td>8816140,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>559292,5</td><td>8816140,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>559292,5</td><td>8816133,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>559299,5</td><td>8816133,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>SANTA RITA DE CÁSSIA/MORENOS</p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>559728,5</p>   </td>   <td>   <p>8816667,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>559721,5</p>   </td>   <td>   <p>8816667,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>559721,5</p>   </td>   <td>   <p>8816660,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>559728,5</p>   </td>   <td>   <p>8816660,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA/MORENOS<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>559728,5</td><td>8816667,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>559721,5</td><td>8816667,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>559721,5</td><td>8816660,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>559728,5</td><td>8816660,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="5">   <p>SANTA RITA DE CÁSSIA/SAQUINHO</p>   <p>ÁREA - 49,00m²</p>   <p>POÇO/RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>537123,5</p>   </td>   <td>   <p>8792675,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>537116,5</p>   </td>   <td>   <p>8792675,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>537116,5</p>   </td>   <td>   <p>8792668,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>537123,5</p>   </td>   <td>   <p>8792668,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA/SAQUINHO<br>ÁREA - 49,00m²<br>POÇO/RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>537123,5</td><td>8792675,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>537116,5</td><td>8792675,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>537116,5</td><td>8792668,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>537123,5</td><td>8792668,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="5">   <p>SANTA RITA DE CÁSSIA/CUMBRE</p>   <p>ÁREA - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>552422,5</p>   </td>   <td>   <p>8810868,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>552415,5</p>   </td>   <td>   <p>8810868,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>552415,5</p>   </td>   <td>   <p>8810861,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>552422,5</p>   </td>   <td>   <p>8810861,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA/CUMBRE<br>ÁREA - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>552422,5</td><td>8810868,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>552415,5</td><td>8810868,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>552415,5</td><td>8810861,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>552422,5</td><td>8810861,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table>  <tr>   <td colspan="5">   <p>SANTA RITA DE CÁSSIA/CUMBRE</p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>552553,5</p>   </td>   <td>   <p>8810887,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>552546,5</p>   </td>   <td>   <p>8810887,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>552546,5</p>   </td>   <td>   <p>8810880,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>552553,5</p>   </td>   <td>   <p>8810880,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA/CUMBRE<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>552553,5</td><td>8810887,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>552546,5</td><td>8810887,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>552546,5</td><td>8810880,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>552553,5</td><td>8810880,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table>  <tr>   <td colspan="5">   <p>SANTA RITA DE CÁSSIA/ASSENTAMENTO NOVA BELMONTE</p>   <p>ÁREA - 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>530344,5</p>   </td>   <td>   <p>8785464,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>530337,5</p>   </td>   <td>   <p>8785464,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>530337,5</p>   </td>   <td>   <p>8785457,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>530344,5</p>   </td>   <td>   <p>8785457,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA/ASSENTAMENTO NOVA BELMONTE<br>ÁREA - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>530344,5</td><td>8785464,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>530337,5</td><td>8785464,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>530337,5</td><td>8785457,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>530344,5</td><td>8785457,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO IX
 
-<table>  <tr>   <td colspan="5">   <p>SANTA RITA DE CÁSSIA/ASSENTAMENTO NOVA BELMONTE</p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>530591,5</p>   </td>   <td>   <p>8786315,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>530584,5</p>   </td>   <td>   <p>8786315,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>530584,5</p>   </td>   <td>   <p>8786308,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>530591,5</p>   </td>   <td>   <p>8786308,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">SANTA RITA DE CÁSSIA/ASSENTAMENTO NOVA BELMONTE<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>530591,5</td><td>8786315,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>530584,5</td><td>8786315,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>530584,5</td><td>8786308,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>530591,5</td><td>8786308,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>

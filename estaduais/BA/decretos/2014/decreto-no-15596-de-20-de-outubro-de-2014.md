@@ -42,4 +42,13 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br> MUNICÍPIO: GENTIO DO OURO<br> LOCALIDADE: MUCAMBO<br> ÁREA: 1.200,94m²<br> PERÍMETRO: 1202.938m</p> </td> </tr> <tr> <td> <p>SEG</p> </td> <td> <p>UTM X1</p> </td> <td> <p>UTM Y1</p> </td> <td> <p>UTM X2</p> </td> <td> <p>UTM Y2</p> </td> <td> <p>Distância</p> </td> <td> <p>Azimute</p> </td> </tr> <tr> <td> <p>01--02</p> </td> <td> <p>775329,19</p> </td> <td> <p>8735853,42</p> </td> <td> <p>775044,3</p> </td> <td> <p>8736252,26</p> </td> <td> <p>490,14</p> </td> <td> <p>32427"44'</p> </td> </tr> <tr> <td> <p>02--03</p> </td> <td> <p>775044,3</p> </td> <td> <p>8736252,26</p> </td> <td> <p>774951,46</p> </td> <td> <p>8736311,16</p> </td> <td> <p>109,94</p> </td> <td> <p>30223"29'</p> </td> </tr> <tr> <td> <p>03--04</p> </td> <td> <p>774951,46</p> </td> <td> <p>8736311,16</p> </td> <td> <p>774952,54</p> </td> <td> <p>8736312,84</p> </td> <td> <p>2</p> </td> <td> <p>3223"29'</p> </td> </tr> <tr> <td> <p>04--05</p> </td> <td> <p>774952,54</p> </td> <td> <p>8736312,84</p> </td> <td> <p>775045,7</p> </td> <td> <p>8736253,74</p> </td> <td> <p>110,33</p> </td> <td> <p>12223"29'</p> </td> </tr> <tr> <td> <p>05--06</p> </td> <td> <p>775045,7</p> </td> <td> <p>8736253,74</p> </td> <td> <p>775330,81</p> </td> <td> <p>8735854,58</p> </td> <td> <p>490,53</p> </td> <td> <p>14427"44'</p> </td> </tr> <tr> <td> <p>06--01</p> </td> <td> <p>775330,81</p> </td> <td> <p>8735854,58</p> </td> <td> <p>775329,19</p> </td> <td> <p>8735853,42</p> </td> <td> <p>2</p> </td> <td> <p>23427"44'</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br>MUNICÍPIO: GENTIO DO OURO<br>LOCALIDADE: MUCAMBO<br>ÁREA: 1.200,94m²<br>PERÍMETRO: 1202.938m</td></tr>
+<tr><td>SEG</td><td>UTM X1</td><td>UTM Y1</td><td>UTM X2</td><td>UTM Y2</td><td>Distância</td><td>Azimute</td></tr>
+<tr><td>01--02</td><td>775329,19</td><td>8735853,42</td><td>775044,3</td><td>8736252,26</td><td>490,14</td><td>32427"44'</td></tr>
+<tr><td>02--03</td><td>775044,3</td><td>8736252,26</td><td>774951,46</td><td>8736311,16</td><td>109,94</td><td>30223"29'</td></tr>
+<tr><td>03--04</td><td>774951,46</td><td>8736311,16</td><td>774952,54</td><td>8736312,84</td><td>2</td><td>3223"29'</td></tr>
+<tr><td>04--05</td><td>774952,54</td><td>8736312,84</td><td>775045,7</td><td>8736253,74</td><td>110,33</td><td>12223"29'</td></tr>
+<tr><td>05--06</td><td>775045,7</td><td>8736253,74</td><td>775330,81</td><td>8735854,58</td><td>490,53</td><td>14427"44'</td></tr>
+<tr><td>06--01</td><td>775330,81</td><td>8735854,58</td><td>775329,19</td><td>8735853,42</td><td>2</td><td>23427"44'</td></tr>
+</table>

@@ -47,4 +47,11 @@ Sérgio Luís Lacerda Brito
 
 Secretário de Infraestrutura
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p><strong>ANEXO ÚNICO</strong><br><strong> 			Memorial Descritivo - Declaração de Utilidade Pública para fins de Desapropriação</strong><br><strong> 			POLIGONAL 15</strong><br> 			Empreendimento: PONTE SALVADOR - ILHA DE ITAPARICA<br> 			Destinação: OBRA<br> 			Município: SALVADOR - BAHIA<br> 			Sistema de Referência (Datum): SIRGAS 2000<br> 			Área: 1.790,760m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FUSO (S/N)</p> 			</td> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>Coordenada E (m)</p> 			</td> 			<td> 			<p>Coordenada N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UTM 24S (MER-39)</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>554036,148</p> 			</td> 			<td> 			<p>8567912,913</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UTM 24S (MER-39)</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>554070,692</p> 			</td> 			<td> 			<p>8567902,290</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UTM 24S (MER-39)</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>554058,536</p> 			</td> 			<td> 			<p>8567855,964</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UTM 24S (MER-39)</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>554021,829</p> 			</td> 			<td> 			<p>8567866,609</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4"><strong>ANEXO ÚNICO</strong><br><strong>Memorial Descritivo - Declaração de Utilidade Pública para fins de Desapropriação</strong><br><strong>POLIGONAL 15</strong><br>Empreendimento: PONTE SALVADOR - ILHA DE ITAPARICA<br>Destinação: OBRA<br>Município: SALVADOR - BAHIA<br>Sistema de Referência (Datum): SIRGAS 2000<br>Área: 1.790,760m²</td></tr>
+<tr><td>FUSO (S/N)</td><td>Vértice</td><td>Coordenada E (m)</td><td>Coordenada N (m)</td></tr>
+<tr><td>UTM 24S (MER-39)</td><td>1</td><td>554036,148</td><td>8567912,913</td></tr>
+<tr><td>UTM 24S (MER-39)</td><td>2</td><td>554070,692</td><td>8567902,290</td></tr>
+<tr><td>UTM 24S (MER-39)</td><td>3</td><td>554058,536</td><td>8567855,964</td></tr>
+<tr><td>UTM 24S (MER-39)</td><td>4</td><td>554021,829</td><td>8567866,609</td></tr>
+</table>

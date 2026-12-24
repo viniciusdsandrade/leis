@@ -32,4 +32,26 @@ Fernando Daltro
 
 A N E X O II
 
-<table> <tbody> <tr> <td> <p>Omissis</p> </td> </tr> <tr> <td> <p>21ª Circunscrição Regional de Trânsito - 21º CIRETRAN</p> </td> </tr> <tr> <td> <p>Sede: Ipirá</p> </td> </tr> <tr> <td> <p>1ª Região de Trânsito - RETRAN 21/01</p> </td> </tr> <tr> <td> <p>Sede: Ipirá</p> </td> </tr> <tr> <td> <p>Municípios: Ipecaetã</p> </td> </tr> <tr> <td> <p>Pintadas</p> </td> </tr> <tr> <td> <p>Serra Preta</p> </td> </tr> <tr> <td> <p>Omissis</p> </td> </tr> <tr> <td> <p>4ª Região de Trânsito - RETRAN 21/04</p> </td> </tr> <tr> <td> <p>Sede: Baixa Grande</p> </td> </tr> <tr> <td> <p>Município de: Macajuba</p> </td> </tr> </tbody> </table>
+Omissis
+
+21ª Circunscrição Regional de Trânsito - 21º CIRETRAN
+
+Sede: Ipirá
+
+1ª Região de Trânsito - RETRAN 21/01
+
+Sede: Ipirá
+
+Municípios: Ipecaetã
+
+Pintadas
+
+Serra Preta
+
+Omissis
+
+4ª Região de Trânsito - RETRAN 21/04
+
+Sede: Baixa Grande
+
+Município de: Macajuba

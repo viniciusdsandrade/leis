@@ -25,7 +25,11 @@ DECRETA
 
 **Art. 2º** - A remuneração dos dirigentes não poderá exceder aos seguintes percentuais, calculados sobre a remuneração atribuída aos Secretários de Estado:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Grupo de Entidades</p> 			</td> 			<td> 			<p>Dirigente Máximo</p> 			</td> 			<td> 			<p>Demais Diretores</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>95%</p> 			</td> 			<td> 			<p>90%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>90%</p> 			</td> 			<td> 			<p>85%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>85%</p> 			</td> 			<td> 			<p>80%</p> 			</td> 		</tr> 	</tbody> </table>
+| Grupo de Entidades | Dirigente Máximo | Demais Diretores |
+| --- | --- | --- |
+| A | 95% | 90% |
+| B | 90% | 85% |
+| C | 85% | 80% |
 
 **Art. 3º** - Compete à Procuradoria Geral do Estado, nos termos do inciso XIII do art. 2º da Lei Complementar nº 34, de 06 de fevereiro de 2009, fazer cumprir o disposto neste Decreto.
 
@@ -137,4 +141,12 @@ José Antônio Maia Gonçalves
 
 Secretário de Administração Penitenciária e Ressocialização
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>GRUPO A</strong></p> 			</td> 			<td> 			<p><strong>GRUPO B</strong></p> 			</td> 			<td> 			<p><strong>GRUPO C</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. Empresa Baiana de Águas e Saneamento S/A - EMBASA</p> 			</td> 			<td> 			<p>1. Companhia Baiana de Pesquisa Mineral - CBPM</p> 			</td> 			<td> 			<p>1. BAHIA PESCA S/A - BAHIAPESCA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2. Agência de Fomento do Estado da Bahia S/A - DESENBAHIA</p> 			</td> 			<td> 			<p>2. Companhia de Desenvolvimento e Ação Regional - CAR</p> 			</td> 			<td> 			<p>2. Companhia de Transportes do Estado da Bahia - CTB</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3. Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER</p> 			</td> 			<td> 			<p>3. Companhia de Engenharia Hídrica e de Saneamento da Bahia - CERB</p> 			</td> 			<td> 			<p>3. BAHIAINVESTE - Empresa Baiana de Ativos S/A </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4. Companhia de Gás da Bahia - BAHIAGÁS</p> 			</td> 			<td> 			<p>4. Companhia de Processamento de Dados do Estado da Bahia - PRODEB</p> 			</td> 			<td> 			<p>4. Habitação e Urbanização da Bahia S/A - URBIS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>*</p> 			</td> 			<td> 			<p>5. Empresa Gráfica da Bahia - EGBA</p> 			</td> 			<td> 			<p>*</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td><strong>GRUPO A</strong></td><td><strong>GRUPO B</strong></td><td><strong>GRUPO C</strong></td></tr>
+<tr><td>1. Empresa Baiana de Águas e Saneamento S/A - EMBASA</td><td>1. Companhia Baiana de Pesquisa Mineral - CBPM</td><td>1. BAHIA PESCA S/A - BAHIAPESCA</td></tr>
+<tr><td>2. Agência de Fomento do Estado da Bahia S/A - DESENBAHIA</td><td>2. Companhia de Desenvolvimento e Ação Regional - CAR</td><td>2. Companhia de Transportes do Estado da Bahia - CTB</td></tr>
+<tr><td>3. Companhia de Desenvolvimento Urbano do Estado da Bahia - CONDER</td><td>3. Companhia de Engenharia Hídrica e de Saneamento da Bahia - CERB</td><td>3. BAHIAINVESTE - Empresa Baiana de Ativos S/A</td></tr>
+<tr><td>4. Companhia de Gás da Bahia - BAHIAGÁS</td><td>4. Companhia de Processamento de Dados do Estado da Bahia - PRODEB</td><td>4. Habitação e Urbanização da Bahia S/A - URBIS</td></tr>
+<tr><td>*</td><td>5. Empresa Gráfica da Bahia - EGBA</td><td>*</td></tr>
+</table>

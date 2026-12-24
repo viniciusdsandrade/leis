@@ -43,4 +43,20 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p>  			<p>OBJETO: Construção de Via Pública</p>  			<p>ÁREA: 2.540,84m²</p>  			<p>LOCALIDADE: Avenida Tiradentes, s/n</p>  			<p>MUNICÍPIO: Camaçari - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Este</p> 			</td> 			<td> 			<p>Coord.Norte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>580177,07</p> 			</td> 			<td> 			<p>8581685,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>580211,67 </p> 			</td> 			<td> 			<p>8581650,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>580222,44 </p> 			</td> 			<td> 			<p>8581645,90 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>580225,65 </p> 			</td> 			<td> 			<p>8581643,95 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>580228,44 </p> 			</td> 			<td> 			<p>8581640,40 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>580229,65 </p> 			</td> 			<td> 			<p>8581636,92 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>580292,43 </p> 			</td> 			<td> 			<p>8581531,40 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>580280,77 </p> 			</td> 			<td> 			<p>8581525,47 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>580211,62 </p> 			</td> 			<td> 			<p>8581637,79 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>580203,47 </p> 			</td> 			<td> 			<p>8581642,65 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>580168,22 </p> 			</td> 			<td> 			<p>8581679,27 </p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Perímetro:412,49m</p>  			<p>Área total:2.540,84m² </p>  			<p>SIRGAS 2000</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>OBJETO: Construção de Via Pública<br>ÁREA: 2.540,84m²<br>LOCALIDADE: Avenida Tiradentes, s/n<br>MUNICÍPIO: Camaçari - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Este</td><td>Coord.Norte</td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td></tr>
+<tr><td>1</td><td>580177,07</td><td>8581685,91</td></tr>
+<tr><td>2</td><td>580211,67</td><td>8581650,00</td></tr>
+<tr><td>3</td><td>580222,44</td><td>8581645,90</td></tr>
+<tr><td>4</td><td>580225,65</td><td>8581643,95</td></tr>
+<tr><td>5</td><td>580228,44</td><td>8581640,40</td></tr>
+<tr><td>6</td><td>580229,65</td><td>8581636,92</td></tr>
+<tr><td>7</td><td>580292,43</td><td>8581531,40</td></tr>
+<tr><td>8</td><td>580280,77</td><td>8581525,47</td></tr>
+<tr><td>9</td><td>580211,62</td><td>8581637,79</td></tr>
+<tr><td>10</td><td>580203,47</td><td>8581642,65</td></tr>
+<tr><td>11</td><td>580168,22</td><td>8581679,27</td></tr>
+<tr><td colspan="3">Perímetro:412,49m<br>Área total:2.540,84m²<br>SIRGAS 2000</td></tr>
+</table>

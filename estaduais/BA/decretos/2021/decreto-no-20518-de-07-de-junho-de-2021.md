@@ -122,4 +122,19 @@ Secretário da Segurança Pública
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Adustina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Antas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Banzaê</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Cícero Dantas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Cipó</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Coronel João Sá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Fátima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Heliópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Nova Soure</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Novo Triunfo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Olindina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Paripiranga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Ribeira do Amparo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Ribeira do Pombal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Sítio do Quinto</p> 			</td> 		</tr> 	</tbody> </table>
+| 1 | Adustina |
+| --- | --- |
+| 2 | Antas |
+| 3 | Banzaê |
+| 4 | Cícero Dantas |
+| 5 | Cipó |
+| 6 | Coronel João Sá |
+| 7 | Fátima |
+| 8 | Heliópolis |
+| 9 | Nova Soure |
+| 10 | Novo Triunfo |
+| 11 | Olindina |
+| 12 | Paripiranga |
+| 13 | Ribeira do Amparo |
+| 14 | Ribeira do Pombal |
+| 15 | Sítio do Quinto |

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto<br> 			MUNICÍPIO: Salvador - Bahia<br> 			LOCALIDADE: Rua Tancredo Neves da Ceasa, Jardim das Margaridas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>569.672,6126</p> 			</td> 			<td> 			<p>8.574.651,7595</p> 			</td> 			<td> 			<p>334[º]20'01"</p> 			</td> 			<td> 			<p>19,15 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>569.664,3171</p> 			</td> 			<td> 			<p>8.574.669,0222</p> 			</td> 			<td> 			<p>59[º]55'56"</p> 			</td> 			<td> 			<p>31,33 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>569.691,4312</p> 			</td> 			<td> 			<p>8.574.684,7194</p> 			</td> 			<td> 			<p>149[º]55'56"</p> 			</td> 			<td> 			<p>17,91 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>569.700,4040</p> 			</td> 			<td> 			<p>8.574.669,2205</p> 			</td> 			<td> 			<p>237[º]51'34"</p> 			</td> 			<td> 			<p>32,82 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 592,84m²<br> 			Perímetro: 101,21m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto<br>MUNICÍPIO: Salvador - Bahia<br>LOCALIDADE: Rua Tancredo Neves da Ceasa, Jardim das Margaridas</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>569.672,6126</td><td>8.574.651,7595</td><td>334[º]20'01"</td><td>19,15</td></tr>
+<tr><td>V2</td><td>V3</td><td>569.664,3171</td><td>8.574.669,0222</td><td>59[º]55'56"</td><td>31,33</td></tr>
+<tr><td>V3</td><td>V4</td><td>569.691,4312</td><td>8.574.684,7194</td><td>149[º]55'56"</td><td>17,91</td></tr>
+<tr><td>V4</td><td>V1</td><td>569.700,4040</td><td>8.574.669,2205</td><td>237[º]51'34"</td><td>32,82</td></tr>
+<tr><td colspan="6">Área: 592,84m²<br>Perímetro: 101,21m</td></tr>
+</table>

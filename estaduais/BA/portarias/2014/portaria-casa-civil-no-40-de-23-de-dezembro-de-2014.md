@@ -21,7 +21,11 @@ R E S O L V E
 
 alterar a Portaria nº 18 de 03 de junho de 2014, designando a servidora respectivamente indicada, para substituir o titular do cargo da Diretoria Geral, abaixo relacionado, em suas ausências e impedimentos eventuais:
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>TITULAR</strong></p> 			</td> 			<td colspan="2"> 			<p><strong>SUBSTITUTO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CARLA ANDRÉA BRITO NASCIMENTO SANTOS</p> 			</td> 			<td> 			<p>Coordenador do Núcleo de Licitações, Contratos e Convênios</p> 			</td> 			<td> 			<p>MARIANA PASSOS DE ALMEIDA VIANA</p> 			</td> 			<td> 			<p>Assessor Técnico</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>TITULAR</strong></td><td colspan="2"><strong>SUBSTITUTO</strong></td></tr>
+<tr><td><strong>Nome</strong></td><td><strong>Cargo</strong></td><td><strong>Nome</strong></td><td><strong>Cargo</strong></td></tr>
+<tr><td>CARLA ANDRÉA BRITO NASCIMENTO SANTOS</td><td>Coordenador do Núcleo de Licitações, Contratos e Convênios</td><td>MARIANA PASSOS DE ALMEIDA VIANA</td><td>Assessor Técnico</td></tr>
+</table>
 
 GABINETE DO SECRETÁRIO, em de de 2014.
 

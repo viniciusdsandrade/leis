@@ -22,23 +22,33 @@ D E C R E T A
 
 **Art. 1.º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Indústria, Comércio e Mineração, o crédito suplementar no valor de R$ 12.000,00 (doze mil reais), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11623466.426</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>12.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 15.02 | 11623466.426 | 3.1.00.00 | 12.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11623466.426</p>   </td>   <td>   <p>3.1.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 15.02 | 11623466.426 | 3.1.11.41 | 00 | 12.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>22.01</p>   </td>   <td>   <p>03091831.951</p>   </td>   <td>   <p>4.9.12.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 22.01 | 03091831.951 | 4.9.12.41 | 00 | 12.000 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1.º, fica aberto ao Orçamento vigente do Centro Industrial de Subaé - CIS, o crédito suplementar que será consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>15.63</p>   </td>   <td>   <p>11620214.001</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>12.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 15.63 | 11620214.001 | 3.1.00.00 | 12.000 |
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>15.63</p>   </td>   <td>   <p>11620214.001</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 15.63 | 11620214.001 | 3.1.90.11 | 00 | 12.000 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do Processo n.º 32.067/95 - SEPLANTEC.
 

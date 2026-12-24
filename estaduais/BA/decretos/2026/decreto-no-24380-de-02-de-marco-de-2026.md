@@ -43,4 +43,19 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			MUNICÍPIO: Salvador - Bahia<br> 			ÁREA: 1.283,35m²<br> 			PERÍMETRO: 142,59m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>557.480,24</p> 			</td> 			<td> 			<p>8.571.373,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>557.482,72</p> 			</td> 			<td> 			<p>8.571.378,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>557.491,60</p> 			</td> 			<td> 			<p>8.571.399,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>557.506,43</p> 			</td> 			<td> 			<p>8.571.394,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>557.530,67</p> 			</td> 			<td> 			<p>8.571.384,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>557.526,18</p> 			</td> 			<td> 			<p>8.571.371,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>557.524,10</p> 			</td> 			<td> 			<p>8.571.367,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>557.520,79</p> 			</td> 			<td> 			<p>8.571.358,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>557.515,74</p> 			</td> 			<td> 			<p>8.571.359,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>557.502,47</p> 			</td> 			<td> 			<p>8.571.362,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>557.498,12</p> 			</td> 			<td> 			<p>8.571.364,16</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>MUNICÍPIO: Salvador - Bahia<br>ÁREA: 1.283,35m²<br>PERÍMETRO: 142,59m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>557.480,24</td><td>8.571.373,95</td></tr>
+<tr><td>2</td><td>557.482,72</td><td>8.571.378,55</td></tr>
+<tr><td>3</td><td>557.491,60</td><td>8.571.399,94</td></tr>
+<tr><td>4</td><td>557.506,43</td><td>8.571.394,62</td></tr>
+<tr><td>5</td><td>557.530,67</td><td>8.571.384,56</td></tr>
+<tr><td>6</td><td>557.526,18</td><td>8.571.371,84</td></tr>
+<tr><td>7</td><td>557.524,10</td><td>8.571.367,21</td></tr>
+<tr><td>8</td><td>557.520,79</td><td>8.571.358,07</td></tr>
+<tr><td>9</td><td>557.515,74</td><td>8.571.359,01</td></tr>
+<tr><td>10</td><td>557.502,47</td><td>8.571.362,21</td></tr>
+<tr><td>11</td><td>557.498,12</td><td>8.571.364,16</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

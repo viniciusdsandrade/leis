@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 16.099,84m²<br> 			LOCALIDADE: Margens da BA-156, Km 01, s/n, Centro<br> 			MUNICÍPIO: Tanque Novo - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.499.691,226</p> 			</td> 			<td> 			<p>771.475,573</p> 			</td> 			<td> 			<p>73°16'13"</p> 			</td> 			<td> 			<p>171,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.499.740,499</p> 			</td> 			<td> 			<p>771.639,500</p> 			</td> 			<td> 			<p>163°16'13"</p> 			</td> 			<td> 			<p>100,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.499.644,732</p> 			</td> 			<td> 			<p>771.668,286</p> 			</td> 			<td> 			<p>253°16'13"</p> 			</td> 			<td> 			<p>150,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.499.601,316</p> 			</td> 			<td> 			<p>771.523,846</p> 			</td> 			<td> 			<p>331°46'07"</p> 			</td> 			<td> 			<p>102,05</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro:  524,04m<br> 			Área Total: 16.099,84m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 16.099,84m²<br>LOCALIDADE: Margens da BA-156, Km 01, s/n, Centro<br>MUNICÍPIO: Tanque Novo - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>1</td><td>8.499.691,226</td><td>771.475,573</td><td>73°16'13"</td><td>171,17</td></tr>
+<tr><td>2</td><td>8.499.740,499</td><td>771.639,500</td><td>163°16'13"</td><td>100,00</td></tr>
+<tr><td>3</td><td>8.499.644,732</td><td>771.668,286</td><td>253°16'13"</td><td>150,82</td></tr>
+<tr><td>4</td><td>8.499.601,316</td><td>771.523,846</td><td>331°46'07"</td><td>102,05</td></tr>
+<tr><td colspan="5">Perímetro: 524,04m<br>Área Total: 16.099,84m²</td></tr>
+</table>

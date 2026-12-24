@@ -43,4 +43,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Ampliação da Área da Estação de Tratamento de Esgoto<br> 			MUNICÍPIO: Canarana - Bahia<br> 			LOCALIDADE: Fazenda Boa Vista, BA-046</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>199.180,452</p> 			</td> 			<td> 			<p>8.707.618,022</p> 			</td> 			<td> 			<p>150º01'53''</p> 			</td> 			<td> 			<p>374,300</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>199.367,424</p> 			</td> 			<td> 			<p>8.707.293,765</p> 			</td> 			<td> 			<p>243º00'55''</p> 			</td> 			<td> 			<p>54,118</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>199.319,198</p> 			</td> 			<td> 			<p>8.707.269,209</p> 			</td> 			<td> 			<p>328º14'51''</p> 			</td> 			<td> 			<p>343,322</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>199.138,525</p> 			</td> 			<td> 			<p>8.707.561,146</p> 			</td> 			<td> 			<p>45º31'15''</p> 			</td> 			<td> 			<p>11,980</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>199.147,073</p> 			</td> 			<td> 			<p>8.707.569,540</p> 			</td> 			<td> 			<p>34º32'48''</p> 			</td> 			<td> 			<p>58,861</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 21.305,33m2<br> 			Perímetro: 842,58m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Ampliação da Área da Estação de Tratamento de Esgoto<br>MUNICÍPIO: Canarana - Bahia<br>LOCALIDADE: Fazenda Boa Vista, BA-046</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>199.180,452</td><td>8.707.618,022</td><td>150º01'53''</td><td>374,300</td></tr>
+<tr><td>V2</td><td>V3</td><td>199.367,424</td><td>8.707.293,765</td><td>243º00'55''</td><td>54,118</td></tr>
+<tr><td>V3</td><td>V4</td><td>199.319,198</td><td>8.707.269,209</td><td>328º14'51''</td><td>343,322</td></tr>
+<tr><td>V4</td><td>V5</td><td>199.138,525</td><td>8.707.561,146</td><td>45º31'15''</td><td>11,980</td></tr>
+<tr><td>V5</td><td>V1</td><td>199.147,073</td><td>8.707.569,540</td><td>34º32'48''</td><td>58,861</td></tr>
+<tr><td colspan="6">Área: 21.305,33m2<br>Perímetro: 842,58m</td></tr>
+</table>

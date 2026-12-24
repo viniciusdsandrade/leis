@@ -28,7 +28,11 @@ XIX - das operações internas com óleo diesel em 40% (quarenta por cento), de 
 
 II as seguintes margens de valor agregado constante no inciso II do art. 512-B:
 
-<table>  <tr>   <td colspan="2">   <p>Óleo Diesel</p>   </td>  </tr>  <tr>   <td>   <p>Internas</p>   </td>   <td>   <p>Interestaduais</p>   </td>  </tr>  <tr>   <td>   <p>27,84%</p>   </td>   <td>   <p>50,40%</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="2">Óleo Diesel</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>27,84%</td><td>50,40%</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

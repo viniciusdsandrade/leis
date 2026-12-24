@@ -45,4 +45,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-CJBI<br> 			MUNICÍPIO: Lauro de Freitas - Bahia<br> 			LOCALIDADE: Rua Valdomiro R. Filho, s/n</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>573.835,650</p> 			</td> 			<td> 			<p>8.575.664,850</p> 			</td> 			<td> 			<p>283°42'28"</p> 			</td> 			<td> 			<p>28,78 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>573.807,690</p> 			</td> 			<td> 			<p>8.575.671,670</p> 			</td> 			<td> 			<p>354°57'47"</p> 			</td> 			<td> 			<p>37,24 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>573.804,420</p> 			</td> 			<td> 			<p>8.575.708,770</p> 			</td> 			<td> 			<p>95°50'18"</p> 			</td> 			<td> 			<p>35,29 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>573.839,530</p> 			</td> 			<td> 			<p>8.575.705,180</p> 			</td> 			<td> 			<p>185°29'43"</p> 			</td> 			<td> 			<p> 40,52 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.222,47m²<br> 			Perímetro: 141,83m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-CJBI<br>MUNICÍPIO: Lauro de Freitas - Bahia<br>LOCALIDADE: Rua Valdomiro R. Filho, s/n</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>573.835,650</td><td>8.575.664,850</td><td>283°42'28"</td><td>28,78</td></tr>
+<tr><td>V2</td><td>V3</td><td>573.807,690</td><td>8.575.671,670</td><td>354°57'47"</td><td>37,24</td></tr>
+<tr><td>V3</td><td>V4</td><td>573.804,420</td><td>8.575.708,770</td><td>95°50'18"</td><td>35,29</td></tr>
+<tr><td>V4</td><td>V1</td><td>573.839,530</td><td>8.575.705,180</td><td>185°29'43"</td><td>40,52</td></tr>
+<tr><td colspan="6">Área: 1.222,47m²<br>Perímetro: 141,83m</td></tr>
+</table>

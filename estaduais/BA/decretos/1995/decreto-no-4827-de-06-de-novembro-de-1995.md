@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 4.º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ÒRDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>09.00</p>   </td>   <td>   <p>ADMINISTRAÇÃO</p>   </td>   <td>   <p>6.012.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>6.012.000</p>   </td>  </tr>  <tr>   <td>   <p>12.00</p>   </td>   <td>   <p>ENERGIA, TRANSPORTES E COMUNICAÇÕES</p>   </td>   <td>   <p>                        16.270.000</p>   </td>   <td>   <p>                     13.771.481</p>   </td>   <td>   <p>                  30.041.481</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>78.439.145</p>   </td>   <td>   <p>21.971.643</p>   </td>   <td>   <p>100.410.788</p>   </td>  </tr> </table>
+|  |  |  |  | (R$1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA/ÓRGÃO | RECURSOS | ACUMULADOS | DO 4.º PTA |
+|  |  | ÒRDINÁRIOS | VINCULADOS | TOTAL |
+| 09.00 | ADMINISTRAÇÃO | 6.012.000 |  | 6.012.000 |
+| 12.00 | ENERGIA, TRANSPORTES E COMUNICAÇÕES | 16.270.000 | 13.771.481 | 30.041.481 |
+|  | ACUMULADO DO ESTADO | 78.439.145 | 21.971.643 | 100.410.788 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

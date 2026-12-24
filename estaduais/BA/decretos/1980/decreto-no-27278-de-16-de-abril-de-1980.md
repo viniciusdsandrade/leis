@@ -30,4 +30,19 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 16 de abril de 1980.
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>CATEGORIA</p> 			</td> 			<td> 			<p>VALOR CR$</p> 			</td> 			<td> 			<p>UNIDADE DE REMUNERAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. Professor de 1º Grau</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nível 1</p> 			</td> 			<td> 			<p>4.000,00</p> 			</td> 			<td> 			<p>Salário Mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2. Professor não Licenciado</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1º Grau</p> 			</td> 			<td> 			<p>51,62</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3. Professor não licenciado</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2º Grau</p> 			</td> 			<td> 			<p>78,62</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4. Professor com Licenciatura</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Curta</p> 			</td> 			<td> 			<p>58,75</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5. Professor com Licenciatura</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Plena</p> 			</td> 			<td> 			<p>102,00</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6. Supervisor e Orientador Educacional com Licenciatura Plena</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>a) Regime de 40 horas semanais</p> 			</td> 			<td> 			<p>18.360.00</p> 			</td> 			<td> 			<p>Salário Mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>b) Regime de 20 horas semanais</p> 			</td> 			<td> 			<p>9.180,00</p> 			</td> 			<td> 			<p>Salário Mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7. Professor de 3º Grau</p> 			</td> 			<td> 			<p>145,62</p> 			</td> 			<td> 			<p>Hora/Aula</p> 			</td> 		</tr> 	</tbody> </table>
+| CATEGORIA | VALOR CR$ | UNIDADE DE REMUNERAÇÃO |
+| --- | --- | --- |
+| 1. Professor de 1º Grau |  |  |
+| Nível 1 | 4.000,00 | Salário Mensal |
+| 2. Professor não Licenciado |  |  |
+| 1º Grau | 51,62 | Hora/Aula |
+| 3. Professor não licenciado |  |  |
+| 2º Grau | 78,62 | Hora/Aula |
+| 4. Professor com Licenciatura |  |  |
+| Curta | 58,75 | Hora/Aula |
+| 5. Professor com Licenciatura |  |  |
+| Plena | 102,00 | Hora/Aula |
+| 6. Supervisor e Orientador Educacional com Licenciatura Plena |  |  |
+| a) Regime de 40 horas semanais | 18.360.00 | Salário Mensal |
+| b) Regime de 20 horas semanais | 9.180,00 | Salário Mensal |
+| 7. Professor de 3º Grau | 145,62 | Hora/Aula |

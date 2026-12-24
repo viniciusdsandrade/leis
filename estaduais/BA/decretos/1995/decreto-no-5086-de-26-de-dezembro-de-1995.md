@@ -22,7 +22,18 @@ DECRETA
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias e órgãos abaixo indicados:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 4º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>06.00</p>   </td>   <td>   <p>PROCURADORIA GERAL DO ESTADO</p>   </td>   <td>   <p>                       154.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                     154.000</p>   </td>  </tr>  <tr>   <td>   <p>09.00</p>   </td>   <td>   <p>ADMINISTRAÇÃO</p>   </td>   <td>   <p>7.250.400</p>   </td>   <td>   <p></p>   </td>   <td>   <p>7.250.400</p>   </td>  </tr>  <tr>   <td>   <p>10.00</p>   </td>   <td>   <p>AGRICULTURA, IRRIGAÇÃO E REFORMA AGRÁRIA</p>   </td>   <td>   <p>                    5.508.750</p>   </td>   <td>   <p>                         174.000</p>   </td>   <td>   <p>                    5.682.750</p>   </td>  </tr>  <tr>   <td>   <p>13.00</p>   </td>   <td>   <p>FAZENDA</p>   </td>   <td>   <p>10.212.570</p>   </td>   <td>   <p></p>   </td>   <td>   <p>10.212.570</p>   </td>  </tr>  <tr>   <td>   <p>15.00</p>   </td>   <td>   <p>INDÚSTRIA, COMÉRCIO E MINERAÇÃO</p>   </td>   <td>   <p>                     3.916.000</p>   </td>   <td>   <p>                       1.646.904</p>   </td>   <td>   <p>                 5.562.904</p>   </td>  </tr>  <tr>   <td>   <p>20.00</p>   </td>   <td>   <p>SEGURANÇA PÚBLICA</p>   </td>   <td>   <p>8.773.000</p>   </td>   <td>   <p>237.680</p>   </td>   <td>   <p>9.010.680</p>   </td>  </tr>  <tr>   <td>   <p>23.00</p>   </td>   <td>   <p>CULTURA E TURISMO</p>   </td>   <td>   <p>7.655.000</p>   </td>   <td>   <p>3.050.00</p>   </td>   <td>   <p>10.705.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>144.143.507</p>   </td>   <td>   <p>109.311.453</p>   </td>   <td>   <p>253.454.960</p>   </td>  </tr> </table>
+|  |  |  |  | (R$1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA/ÓRGÃO | RECURSOS | ACUMULADOS | DO 4º PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 06.00 | PROCURADORIA GERAL DO ESTADO | 154.000 |  | 154.000 |
+| 09.00 | ADMINISTRAÇÃO | 7.250.400 |  | 7.250.400 |
+| 10.00 | AGRICULTURA, IRRIGAÇÃO E REFORMA AGRÁRIA | 5.508.750 | 174.000 | 5.682.750 |
+| 13.00 | FAZENDA | 10.212.570 |  | 10.212.570 |
+| 15.00 | INDÚSTRIA, COMÉRCIO E MINERAÇÃO | 3.916.000 | 1.646.904 | 5.562.904 |
+| 20.00 | SEGURANÇA PÚBLICA | 8.773.000 | 237.680 | 9.010.680 |
+| 23.00 | CULTURA E TURISMO | 7.655.000 | 3.050.00 | 10.705.000 |
+|  | ACUMULADO DO ESTADO | 144.143.507 | 109.311.453 | 253.454.960 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

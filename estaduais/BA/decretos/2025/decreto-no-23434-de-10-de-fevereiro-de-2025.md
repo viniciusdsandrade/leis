@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 12.198,80m²<br> 			LOCALIDADE: Avenida Brasil, s/n, Distrito de Itabatã<br> 			MUNICÍPIO: Mucuri - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8010021,70</p> 			</td> 			<td> 			<p>408944,44</p> 			</td> 			<td> 			<p>94°15'3''</p> 			</td> 			<td> 			<p>80,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8010015,77</p> 			</td> 			<td> 			<p>409024,22</p> 			</td> 			<td> 			<p>184°14'47''</p> 			</td> 			<td> 			<p>135,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8009880,95</p> 			</td> 			<td> 			<p>409014,21</p> 			</td> 			<td> 			<p>250°52'37''</p> 			</td> 			<td> 			<p>87,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8009852,40</p> 			</td> 			<td> 			<p>408931,87</p> 			</td> 			<td> 			<p>4°14'46''</p> 			</td> 			<td> 			<p>169,77</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 12.198,80m²<br> 			Perímetro: 472,12m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 12.198,80m²<br>LOCALIDADE: Avenida Brasil, s/n, Distrito de Itabatã<br>MUNICÍPIO: Mucuri - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8010021,70</td><td>408944,44</td><td>94°15'3''</td><td>80,00</td></tr>
+<tr><td>P-02</td><td>8010015,77</td><td>409024,22</td><td>184°14'47''</td><td>135,19</td></tr>
+<tr><td>P-03</td><td>8009880,95</td><td>409014,21</td><td>250°52'37''</td><td>87,15</td></tr>
+<tr><td>P-04</td><td>8009852,40</td><td>408931,87</td><td>4°14'46''</td><td>169,77</td></tr>
+<tr><td colspan="5">Área Total: 12.198,80m²<br>Perímetro: 472,12m</td></tr>
+</table>

@@ -22,15 +22,25 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Indústria, Comércio e Turismo, o crédito suplementar no valor de CR$1.420.000.000,00 (hum bilhão, quatrocentos e vinte milhões de cruzeiros reais), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                   (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11653636.430</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>1.100.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>09532896.427</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>320.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.420.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 15.02 | 11653636.430 | 3.1.00.00 | 1.100.000.000,00 |
+|  | 09532896.427 | 3.1.00.00 | 320.000.000,00 |
+|  |  | TOTAL | 1.420.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR                (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11653636.430</p>   </td>   <td>   <p>3.1.14.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.100.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>09532896.427</p>   </td>   <td>   <p>3.1.13.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>320.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.420.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 15.02 | 11653636.430 | 3.1.14.44 | 00 | 1.100.000.000,00 |
+|  | 09532896.427 | 3.1.13.44 | 00 | 320.000.000,00 |
+|  |  |  | TOTAL | 1.420.000.000,00 |
 
 **Art. 2º** -As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao projeto a seguir mencionado:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR              (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>22.01</p>   </td>   <td>   <p>03091831.952</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.420.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 22.01 | 03091831.952 | 4.5.90.99 | 00 | 1.420.000.000,00 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

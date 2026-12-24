@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço 6<br> 			MUNICÍPIO: Bonito - Bahia<br> 			LOCALIDADE: Sítio Limeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>255.992,8750 </p> 			</td> 			<td> 			<p>8.676.333,6599 </p> 			</td> 			<td> 			<p>17º53'45"</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>255.995,9479 </p> 			</td> 			<td> 			<p>8.676.343,1761 </p> 			</td> 			<td> 			<p>107º53'45"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>256.005,4641 </p> 			</td> 			<td> 			<p>8.676.340,1032 </p> 			</td> 			<td> 			<p>197º53'45"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>256.002,3912</p> 			</td> 			<td> 			<p>8.676.330,5870</p> 			</td> 			<td> 			<p>287º53'45"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 100,00m²<br> 			Perímetro: 40,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço 6<br>MUNICÍPIO: Bonito - Bahia<br>LOCALIDADE: Sítio Limeira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>255.992,8750</td><td>8.676.333,6599</td><td>17º53'45"</td><td></td></tr>
+<tr><td>V2</td><td>V3</td><td>255.995,9479</td><td>8.676.343,1761</td><td>107º53'45"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>256.005,4641</td><td>8.676.340,1032</td><td>197º53'45"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>256.002,3912</td><td>8.676.330,5870</td><td>287º53'45"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área: 100,00m²<br>Perímetro: 40,00m</td></tr>
+</table>

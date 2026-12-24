@@ -43,4 +43,15 @@ Tereza Cristina Paim Xavier Carvalho
 
 Secretária da Saúde em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO (De acordo com o Decreto nº </strong><strong>21.236</strong><strong> de 15 de março de 2022)</strong><br> 			Descrição<br> 			Poligonal com 17.532,93m²<br> 			COORDENADAS </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> Vértice</p> 			</td> 			<td> 			<p>E</p> 			</td> 			<td> 			<p>N</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>490629,17</p> 			</td> 			<td> 			<p>8364194,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>490601,94</p> 			</td> 			<td> 			<p>8364201,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>490558,8</p> 			</td> 			<td> 			<p>8364219,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>490576,7</p> 			</td> 			<td> 			<p>8364266,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>490567,21</p> 			</td> 			<td> 			<p>8364274,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P6</p> 			</td> 			<td> 			<p>490581,95</p> 			</td> 			<td> 			<p>8364383,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P7</p> 			</td> 			<td> 			<p>490669,35</p> 			</td> 			<td> 			<p>8364369,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P8</p> 			</td> 			<td> 			<p>490645,03</p> 			</td> 			<td> 			<p>8364192,61</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO (De acordo com o Decreto nº 21.236 de 15 de março de 2022)</strong><br>Descrição<br>Poligonal com 17.532,93m²<br>COORDENADAS</td></tr>
+<tr><td>Vértice</td><td>E</td><td>N</td></tr>
+<tr><td>P1</td><td>490629,17</td><td>8364194,92</td></tr>
+<tr><td>P2</td><td>490601,94</td><td>8364201,02</td></tr>
+<tr><td>P3</td><td>490558,8</td><td>8364219,83</td></tr>
+<tr><td>P4</td><td>490576,7</td><td>8364266,69</td></tr>
+<tr><td>P5</td><td>490567,21</td><td>8364274,32</td></tr>
+<tr><td>P6</td><td>490581,95</td><td>8364383,06</td></tr>
+<tr><td>P7</td><td>490669,35</td><td>8364369,41</td></tr>
+<tr><td>P8</td><td>490645,03</td><td>8364192,61</td></tr>
+</table>

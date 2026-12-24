@@ -261,8 +261,27 @@ Secretário do Planejamento, Ciência e Tecnologia
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p> </p> </td> <td colspan="2"> <p>GRUPO OCUPACIONAL</p> </td> <td colspan="2"> <p>CATEGORIA FUNCIONAL</p> </td> <td colspan="2"> <p>TOTAL</p> </td> </tr> <tr> <td> <p> </p> </td> <td colspan="2"> <p>Serviços Administrativos</p> </td> <td colspan="2"> <p>Agente Administrativo</p> </td> <td colspan="2"> <p>13</p> </td> </tr> <tr> <td> <p> </p> </td> <td colspan="2">  </td> <td colspan="2"> <p>Ag. Administrativo Auxiliar</p> </td> <td colspan="2"> <p>05</p> </td> </tr> <tr> <td> <p> </p> </td> <td colspan="2">  </td> <td colspan="2"> <p>Datilógrafo</p> </td> <td colspan="2"> <p>03</p> </td> </tr> <tr> <td> <p> </p> </td> <td colspan="2"> <p>TRANSPORTE OFICIAL E PORTARIA</p> </td> <td colspan="2"> <p>AGENTE DE PORTARIA</p> </td> <td colspan="2"> <p>03</p> </td> </tr> <tr> <td colspan="2"> <p>OUTRAS ATIVIDADES DE NÍVEL SUPERIOR</p> </td> <td colspan="2"> <p>Engenheiro Agrônomo</p> </td> <td colspan="2"> <p>01</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="2">  </td> <td colspan="2"> <p>Economista</p> </td> <td colspan="2"> <p>01</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="2">  </td> <td colspan="2"> <p>Assistente Social</p> </td> <td colspan="2"> <p>03</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="2">  </td> <td colspan="2"> <p>Sociólogo</p> </td> <td colspan="2"> <p>03</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="2">  </td> <td colspan="2"> <p>Técnico em Planejamento</p> </td> <td colspan="2"> <p>02</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="2">  </td> <td colspan="2"> <p>Contador</p> </td> <td colspan="2"> <p>01</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="2">  </td> <td colspan="2"> <p>Bibliotecário</p> </td> <td colspan="2"> <p>01</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="2">  </td> <td colspan="2"> <p>Estatístico</p> </td> <td colspan="2"> <p>01</p> </td> <td> <p> </p> </td> </tr> <tr>        </tr> </tbody> </table>
+<table>
+<tr><td></td><td colspan="2">GRUPO OCUPACIONAL</td><td colspan="2">CATEGORIA FUNCIONAL</td><td colspan="2">TOTAL</td></tr>
+<tr><td></td><td colspan="2">Serviços Administrativos</td><td colspan="2">Agente Administrativo</td><td colspan="2">13</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2">Ag. Administrativo Auxiliar</td><td colspan="2">05</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2">Datilógrafo</td><td colspan="2">03</td></tr>
+<tr><td></td><td colspan="2">TRANSPORTE OFICIAL E PORTARIA</td><td colspan="2">AGENTE DE PORTARIA</td><td colspan="2">03</td></tr>
+<tr><td colspan="2">OUTRAS ATIVIDADES DE NÍVEL SUPERIOR</td><td colspan="2">Engenheiro Agrônomo</td><td colspan="2">01</td><td></td></tr>
+<tr><td colspan="2"></td><td colspan="2">Economista</td><td colspan="2">01</td><td></td></tr>
+<tr><td colspan="2"></td><td colspan="2">Assistente Social</td><td colspan="2">03</td><td></td></tr>
+<tr><td colspan="2"></td><td colspan="2">Sociólogo</td><td colspan="2">03</td><td></td></tr>
+<tr><td colspan="2"></td><td colspan="2">Técnico em Planejamento</td><td colspan="2">02</td><td></td></tr>
+<tr><td colspan="2"></td><td colspan="2">Contador</td><td colspan="2">01</td><td></td></tr>
+<tr><td colspan="2"></td><td colspan="2">Bibliotecário</td><td colspan="2">01</td><td></td></tr>
+<tr><td colspan="2"></td><td colspan="2">Estatístico</td><td colspan="2">01</td><td></td></tr>
+<tr></tr>
+</table>
 
 QUADRO DE FUNÇÕES GRATIFICADAS
 
-<table> <tbody> <tr> <td> <p>Denominação</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Chefe de Setor</p> </td> <td> <p>F-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Inspetor de Programas Emergenciais</p> </td> <td> <p>F-3</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Secretário Assistente</p> </td> <td> <p>F-2</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+| Denominação | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| Chefe de Setor | F-3 | 02 |
+| Inspetor de Programas Emergenciais | F-3 | 04 |
+| Secretário Assistente | F-2 | 01 |

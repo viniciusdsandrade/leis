@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>RIACHÃO DAS NEVES - BAIXA GRANDE   ÁREA 49,00m²   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519170,50</p>   </td>   <td>   <p>8704477,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519163,50</p>   </td>   <td>   <p>8704477,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519163,50</p>   </td>   <td>   <p>8704470,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519170,50</p>   </td>   <td>   <p>8704470,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">RIACHÃO DAS NEVES - BAIXA GRANDE ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>519170,50</td><td>8704477,50</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>519163,50</td><td>8704477,50</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>519163,50</td><td>8704470,50</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>519170,50</td><td>8704470,50</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>RIACHÃO DAS NEVES - BAIXA GRANDE   ÁREA 49,00m²   RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>518882,50</p>   </td>   <td>   <p>8703756,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>518875,50</p>   </td>   <td>   <p>8703756,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>518875,50</p>   </td>   <td>   <p>8703749,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>518882,50</p>   </td>   <td>   <p>8703749,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">RIACHÃO DAS NEVES - BAIXA GRANDE ÁREA 49,00m² RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>518882,50</td><td>8703756,50</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>518875,50</td><td>8703756,50</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>518875,50</td><td>8703749,50</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>518882,50</td><td>8703749,50</td><td>7,00m</td><td>360º</td></tr>
+</table>

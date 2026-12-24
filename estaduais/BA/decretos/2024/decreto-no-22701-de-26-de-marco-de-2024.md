@@ -50,4 +50,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO (Alterado pelo Decreto nº 22.842 de 24 de maio de 2024.)<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas Geográficas UTM<br> 			IMÓVEL: Construção de Unidade Escolar<br> 			ÁREA: 4.333,49m²<br> 			MUNICÍPIO: Nova Itarana - Bahia<br> 			LOCALIDADE: Avenida Valdomira Braga, s/n</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p>  			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8560465,14</p> 			</td> 			<td> 			<p>384565,26</p> 			</td> 			<td> 			<p>127°11'31''</p> 			</td> 			<td> 			<p>104,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8560401,90</p> 			</td> 			<td> 			<p>384648,60</p> 			</td> 			<td> 			<p>216°36'44''</p> 			</td> 			<td> 			<p>40,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8560369,76</p> 			</td> 			<td> 			<p>384624,72</p> 			</td> 			<td> 			<p>305°41'3''</p> 			</td> 			<td> 			<p>104,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8560430,81</p> 			</td> 			<td> 			<p>384539,71</p> 			</td> 			<td> 			<p>36°39'30''</p> 			</td> 			<td> 			<p>42,79</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 4.333,49m²<br> 			Perímetro: 292,11m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO (Alterado pelo Decreto nº 22.842 de 24 de maio de 2024.)<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas Geográficas UTM<br>IMÓVEL: Construção de Unidade Escolar<br>ÁREA: 4.333,49m²<br>MUNICÍPIO: Nova Itarana - Bahia<br>LOCALIDADE: Avenida Valdomira Braga, s/n</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8560465,14</td><td>384565,26</td><td>127°11'31''</td><td>104,62</td></tr>
+<tr><td>P-02</td><td>8560401,90</td><td>384648,60</td><td>216°36'44''</td><td>40,04</td></tr>
+<tr><td>P-03</td><td>8560369,76</td><td>384624,72</td><td>305°41'3''</td><td>104,66</td></tr>
+<tr><td>P-04</td><td>8560430,81</td><td>384539,71</td><td>36°39'30''</td><td>42,79</td></tr>
+<tr><td colspan="5">Área Total: 4.333,49m²<br>Perímetro: 292,11m</td></tr>
+</table>

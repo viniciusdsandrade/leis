@@ -42,34 +42,155 @@ Ademilton Barbosa Dos Santos
 
 Secretário de Desenvolvimento Urbano
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO I</strong><br><strong> Poligonal Lote 01 - Área 141,59m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.182,096</p> </td> <td> <p>8.571.255,927</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.185,821</p> </td> <td> <p>8.571.263,377</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.200,735</p> </td> <td> <p>8.571.259,005</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.197,362</p> </td> <td> <p>8.571.250,090</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO I</strong><br><strong>Poligonal Lote 01 - Área 141,59m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556.182,096</td><td>8.571.255,927</td></tr>
+<tr><td>2</td><td>556.185,821</td><td>8.571.263,377</td></tr>
+<tr><td>3</td><td>556.200,735</td><td>8.571.259,005</td></tr>
+<tr><td>4</td><td>556.197,362</td><td>8.571.250,090</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO II</strong><br><strong> Poligonal Lote 02 - Área 52,81m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.128,564</p> </td> <td> <p>8.571.189,106</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.132,457</p> </td> <td> <p>8.571.197,493</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.137,735</p> </td> <td> <p>8.571.195,014</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.133,135</p> </td> <td> <p>8.571.186,412</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO II</strong><br><strong>Poligonal Lote 02 - Área 52,81m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556.128,564</td><td>8.571.189,106</td></tr>
+<tr><td>2</td><td>556.132,457</td><td>8.571.197,493</td></tr>
+<tr><td>3</td><td>556.137,735</td><td>8.571.195,014</td></tr>
+<tr><td>4</td><td>556.133,135</td><td>8.571.186,412</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO III</strong><br><strong> Poligonal Lote 03 - Área 47,02m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.121,474</p> </td> <td> <p>8.571.178,311</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.126,322</p> </td> <td> <p>8.571.185,422</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.131,296</p> </td> <td> <p>8.571.183,200</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.127,211</p> </td> <td> <p>8.571.176,291</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO III</strong><br><strong>Poligonal Lote 03 - Área 47,02m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556.121,474</td><td>8.571.178,311</td></tr>
+<tr><td>2</td><td>556.126,322</td><td>8.571.185,422</td></tr>
+<tr><td>3</td><td>556.131,296</td><td>8.571.183,200</td></tr>
+<tr><td>4</td><td>556.127,211</td><td>8.571.176,291</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO IV</strong><br><strong> Poligonal Lote 04 - Área 78,86m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.121,474</p> </td> <td> <p>8.571.178,311</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.116,483</p> </td> <td> <p>8.571.170,533</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.123,418</p> </td> <td> <p>8.571.166,692</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.129,107</p> </td> <td> <p>8.571.175,318</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556.127,211</p> </td> <td> <p>8.571.176,291</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO IV</strong><br><strong>Poligonal Lote 04 - Área 78,86m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556.121,474</td><td>8.571.178,311</td></tr>
+<tr><td>2</td><td>556.116,483</td><td>8.571.170,533</td></tr>
+<tr><td>3</td><td>556.123,418</td><td>8.571.166,692</td></tr>
+<tr><td>4</td><td>556.129,107</td><td>8.571.175,318</td></tr>
+<tr><td>5</td><td>556.127,211</td><td>8.571.176,291</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO V</strong><br><strong> Poligonal Lote 05 - Área 32,00m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.116,484</p> </td> <td> <p>8.571.170,534</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.114,322</p> </td> <td> <p>8.571.167,244</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.121,580</p> </td> <td> <p>8.571.163,188</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.123,418</p> </td> <td> <p>8.571.166,692</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO V</strong><br><strong>Poligonal Lote 05 - Área 32,00m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556.116,484</td><td>8.571.170,534</td></tr>
+<tr><td>2</td><td>556.114,322</td><td>8.571.167,244</td></tr>
+<tr><td>3</td><td>556.121,580</td><td>8.571.163,188</td></tr>
+<tr><td>4</td><td>556.123,418</td><td>8.571.166,692</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO VI</strong><br><strong> Poligonal Lote 06 - Área 43,58m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.114,322</p> </td> <td> <p>8.571.167,244</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.111,838</p> </td> <td> <p>8.571.162,902</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.118,959</p> </td> <td> <p>8.571.159,038</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.120,066</p> </td> <td> <p>8.571.161,014</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556.121,544</p> </td> <td> <p>8.571.160,153</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>556.122,653</p> </td> <td> <p>8.571.161,863</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>556.120,998</p> </td> <td> <p>8.571.162,635</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>556.121,580</p> </td> <td> <p>8.571.163,188</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO VI</strong><br><strong>Poligonal Lote 06 - Área 43,58m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556.114,322</td><td>8.571.167,244</td></tr>
+<tr><td>2</td><td>556.111,838</td><td>8.571.162,902</td></tr>
+<tr><td>3</td><td>556.118,959</td><td>8.571.159,038</td></tr>
+<tr><td>4</td><td>556.120,066</td><td>8.571.161,014</td></tr>
+<tr><td>5</td><td>556.121,544</td><td>8.571.160,153</td></tr>
+<tr><td>6</td><td>556.122,653</td><td>8.571.161,863</td></tr>
+<tr><td>7</td><td>556.120,998</td><td>8.571.162,635</td></tr>
+<tr><td>8</td><td>556.121,580</td><td>8.571.163,188</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO VII</strong><br><strong> Poligonal Lote 07 - Área 62,69m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.111,838</p> </td> <td> <p>8.571.162,902</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.108,562</p> </td> <td> <p>8.571.157,250</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.116,972</p> </td> <td> <p>8.571.152,761</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.120,419</p> </td> <td> <p>8.571.158,230</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556.118,959</p> </td> <td> <p>8.571.159,038</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO VII</strong><br><strong>Poligonal Lote 07 - Área 62,69m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556.111,838</td><td>8.571.162,902</td></tr>
+<tr><td>2</td><td>556.108,562</td><td>8.571.157,250</td></tr>
+<tr><td>3</td><td>556.116,972</td><td>8.571.152,761</td></tr>
+<tr><td>4</td><td>556.120,419</td><td>8.571.158,230</td></tr>
+<tr><td>5</td><td>556.118,959</td><td>8.571.159,038</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO VIII</strong><br><strong> Poligonal Lote 08 - Área 48,91m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.104,593</p> </td> <td> <p>8.571.112,430</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.108,421</p> </td> <td> <p>8.571.109,706</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.101,687</p> </td> <td> <p>8.571.101,521</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.097,911</p> </td> <td> <p>8.571.103,913</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO VIII</strong><br><strong>Poligonal Lote 08 - Área 48,91m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556.104,593</td><td>8.571.112,430</td></tr>
+<tr><td>2</td><td>556.108,421</td><td>8.571.109,706</td></tr>
+<tr><td>3</td><td>556.101,687</td><td>8.571.101,521</td></tr>
+<tr><td>4</td><td>556.097,911</td><td>8.571.103,913</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO IX</strong><br><strong> Poligonal Lote 09 - Área 18,27m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.079,987</p> </td> <td> <p>8.571.170,479</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.082,104</p> </td> <td> <p>8.571.172,596</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.086,800</p> </td> <td> <p>8.571.169,272</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.084,784</p> </td> <td> <p>8.571.166,759</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO IX</strong><br><strong>Poligonal Lote 09 - Área 18,27m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556.079,987</td><td>8.571.170,479</td></tr>
+<tr><td>2</td><td>556.082,104</td><td>8.571.172,596</td></tr>
+<tr><td>3</td><td>556.086,800</td><td>8.571.169,272</td></tr>
+<tr><td>4</td><td>556.084,784</td><td>8.571.166,759</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO X<br> Poligonal Lote 10 - Área 80,55m²</p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.062,247</p> </td> <td> <p>8.571.136,837</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.067,406</p> </td> <td> <p>8.571.142,063</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.069,920</p> </td> <td> <p>8.571.146,693</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.073,954</p> </td> <td> <p>8.571.144,444</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556.068,067</p> </td> <td> <p>8.571.131,215</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>556.064,760</p> </td> <td> <p>8.571.133,596</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO X<br>Poligonal Lote 10 - Área 80,55m²</td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556.062,247</td><td>8.571.136,837</td></tr>
+<tr><td>2</td><td>556.067,406</td><td>8.571.142,063</td></tr>
+<tr><td>3</td><td>556.069,920</td><td>8.571.146,693</td></tr>
+<tr><td>4</td><td>556.073,954</td><td>8.571.144,444</td></tr>
+<tr><td>5</td><td>556.068,067</td><td>8.571.131,215</td></tr>
+<tr><td>6</td><td>556.064,760</td><td>8.571.133,596</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO XI</strong><br><strong> Poligonal Lote 11 - Área 35,83m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.056,757</p> </td> <td> <p>8.571.116,994</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.061,942</p> </td> <td> <p>8.571.124,190</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.062,683</p> </td> <td> <p>8.571.126,519</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.065,012</p> </td> <td> <p>8.571.126,095</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556.060,355</p> </td> <td> <p>8.571.114,454</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO XI</strong><br><strong>Poligonal Lote 11 - Área 35,83m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556.056,757</td><td>8.571.116,994</td></tr>
+<tr><td>2</td><td>556.061,942</td><td>8.571.124,190</td></tr>
+<tr><td>3</td><td>556.062,683</td><td>8.571.126,519</td></tr>
+<tr><td>4</td><td>556.065,012</td><td>8.571.126,095</td></tr>
+<tr><td>5</td><td>556.060,355</td><td>8.571.114,454</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO XII</strong><br><strong> Poligonal Lote 12 - Área 50,71m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556.032,468</p> </td> <td> <p>8.571.083,392</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556.035,431</p> </td> <td> <p>8.571.087,413</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.042,522</p> </td> <td> <p>8.571.079,841</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.038,500</p> </td> <td> <p>8.571.076,242</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO XII</strong><br><strong>Poligonal Lote 12 - Área 50,71m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556.032,468</td><td>8.571.083,392</td></tr>
+<tr><td>2</td><td>556.035,431</td><td>8.571.087,413</td></tr>
+<tr><td>3</td><td>556.042,522</td><td>8.571.079,841</td></tr>
+<tr><td>4</td><td>556.038,500</td><td>8.571.076,242</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO XIII</strong><br><strong> Poligonal Lote 13 - Área 43,26m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>555.996,586</p> </td> <td> <p>8.571.039,545</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>555.999,183</p> </td> <td> <p>8.571.042,699</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.007,643</p> </td> <td> <p>8.571.035,707</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556.005,255</p> </td> <td> <p>8.571.032,767</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO XIII</strong><br><strong>Poligonal Lote 13 - Área 43,26m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>555.996,586</td><td>8.571.039,545</td></tr>
+<tr><td>2</td><td>555.999,183</td><td>8.571.042,699</td></tr>
+<tr><td>3</td><td>556.007,643</td><td>8.571.035,707</td></tr>
+<tr><td>4</td><td>556.005,255</td><td>8.571.032,767</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO XIV</strong><br><strong> Poligonal Lote 14 - Área 53,37m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>555.991,462</p> </td> <td> <p>8.571.031,544</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>555.995,373</p> </td> <td> <p>8.571.036,349</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556.001,781</p> </td> <td> <p>8.571.031,413</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>555.997,869</p> </td> <td> <p>8.571.025,973</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO XIV</strong><br><strong>Poligonal Lote 14 - Área 53,37m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>555.991,462</td><td>8.571.031,544</td></tr>
+<tr><td>2</td><td>555.995,373</td><td>8.571.036,349</td></tr>
+<tr><td>3</td><td>556.001,781</td><td>8.571.031,413</td></tr>
+<tr><td>4</td><td>555.997,869</td><td>8.571.025,973</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO XV</strong><br><strong> Poligonal Lote 15 - Área 46,14m²</strong></p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>555.982,938</p> </td> <td> <p>8.571.019,257</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>555.985,464</p> </td> <td> <p>8.571.023,588</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>555.992,526</p> </td> <td> <p>8.571.019,851</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>555.990,105</p> </td> <td> <p>8.571.014,250</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO XV</strong><br><strong>Poligonal Lote 15 - Área 46,14m²</strong></td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>555.982,938</td><td>8.571.019,257</td></tr>
+<tr><td>2</td><td>555.985,464</td><td>8.571.023,588</td></tr>
+<tr><td>3</td><td>555.992,526</td><td>8.571.019,851</td></tr>
+<tr><td>4</td><td>555.990,105</td><td>8.571.014,250</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO XVI</strong><br><strong> Poligonal Lote 16 - Área 33,64m</strong>²</p> </td> </tr> <tr> <td> <p><strong>PONTO</strong></p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>555.979,176</p> </td> <td> <p>8.571.014,259</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>555.982,038</p> </td> <td> <p>8.571.017,722</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>555.987,449</p> </td> <td> <p>8.571.013,255</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>555.985,211</p> </td> <td> <p>8.571.009,194</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO XVI</strong><br><strong>Poligonal Lote 16 - Área 33,64m</strong>²</td></tr>
+<tr><td><strong>PONTO</strong></td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>555.979,176</td><td>8.571.014,259</td></tr>
+<tr><td>2</td><td>555.982,038</td><td>8.571.017,722</td></tr>
+<tr><td>3</td><td>555.987,449</td><td>8.571.013,255</td></tr>
+<tr><td>4</td><td>555.985,211</td><td>8.571.009,194</td></tr>
+</table>

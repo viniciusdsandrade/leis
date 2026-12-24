@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			PROJETO: ESTAÇÃO DE TRATAMENTO DE ÁGUA<br> 			MUNICÍPIO: ABAÍRA<br> 			LOCALIDADE: OURO VERDE                        UF: BAHIA<br> 			DATUM: SIRGAS 2000<br> 			MERIDIANO CENTRAL: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8525573,83</p> 			</td> 			<td> 			<p>200808,12</p> 			</td> 			<td> 			<p>144°07'46"</p> 			</td> 			<td> 			<p>25,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8525553,57</p> 			</td> 			<td> 			<p>200822,77</p> 			</td> 			<td> 			<p>234°08'18"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8525544,78</p> 			</td> 			<td> 			<p>200810,61</p> 			</td> 			<td> 			<p>324°08'52"</p> 			</td> 			<td> 			<p>25,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8525565,04</p> 			</td> 			<td> 			<p>200795,97</p> 			</td> 			<td> 			<p>54°06'57"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 80,00m<br> 			Área Total: 375,00m2 - 0,0375ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>PROJETO: ESTAÇÃO DE TRATAMENTO DE ÁGUA<br>MUNICÍPIO: ABAÍRA<br>LOCALIDADE: OURO VERDE UF: BAHIA<br>DATUM: SIRGAS 2000<br>MERIDIANO CENTRAL: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8525573,83</td><td>200808,12</td><td>144°07'46"</td><td>25,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8525553,57</td><td>200822,77</td><td>234°08'18"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8525544,78</td><td>200810,61</td><td>324°08'52"</td><td>25,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8525565,04</td><td>200795,97</td><td>54°06'57"</td><td>15,00</td></tr>
+<tr><td colspan="6">Perímetro: 80,00m<br>Área Total: 375,00m2 - 0,0375ha</td></tr>
+</table>

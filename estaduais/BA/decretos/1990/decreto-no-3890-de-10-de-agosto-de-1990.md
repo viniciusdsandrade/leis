@@ -42,4 +42,23 @@ Nei da Rocha Bandeira Júnior
 
 \*Republicado por haver saído com incorreção.
 
-<table>  <tr>   <td colspan="5">   <p>ANEXO ÚNICO</p>   <p>QUADRO DE CARGOS DE PROVIMENTO TEMPORÁRIO DA SESAB, </p>   <p>DESTINADO AOS HOSPITAIS OCTÁVIO MANGABEIRA E ERNESTO   SIMÕES</p>   </td>  </tr>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>TIPO</p>   </td>   <td>   <p>DENOMINAÇÃO</p>   </td>   <td>   <p>SÍMBOLO</p>   </td>   <td>   <p>QUANT.</p>   </td>  </tr>  <tr>   <td>   <p>HOSPITAL OCTÁVIO MANGABEIRA</p>   </td>   <td>   <p>A</p>   </td>   <td>   <p>Diretor</p>   </td>   <td>   <p>NH-2D</p>   </td>   <td>   <p>01</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Diretor Adjunto</p>   </td>   <td>   <p>NH-3</p>   </td>   <td>   <p>03</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Diretor de Unidade</p>   </td>   <td>   <p>NH-4</p>   </td>   <td>   <p>03</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Subgerente</p>   </td>   <td>   <p>NH-4</p>   </td>   <td>   <p>07</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Chefe de Seção</p>   </td>   <td>   <p>NH-5</p>   </td>   <td>   <p>12</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Chefe de Setor I</p>   </td>   <td>   <p>NH-6</p>   </td>   <td>   <p>13</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Sec. Administrativo II</p>   </td>   <td>   <p>NH-6</p>   </td>   <td>   <p>03</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Subtotal</p>   </td>   <td>   <p>42</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>HOSPITAL ERNESTO  SIMÕES FILHO</p>   </td>   <td>   <p>B</p>   </td>   <td>   <p>Diretor de Hospital</p>   </td>   <td>   <p>NH-3</p>   </td>   <td>   <p>01</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Vice-Diretor</p>   </td>   <td>   <p>N-4</p>   </td>   <td>   <p>03</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Chefe de Seção</p>   </td>   <td>   <p>NH-5</p>   </td>   <td>   <p>10</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Chefe de Setor I </p>   </td>   <td>   <p>NH-6</p>   </td>   <td>   <p>11</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Sec. Administrativo I</p>   </td>   <td>   <p>NH-6</p>   </td>   <td>   <p>01</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>Subtotal</p>   </td>   <td>   <p>26</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>68</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>QUADRO DE CARGOS DE PROVIMENTO TEMPORÁRIO DA SESAB,<br>DESTINADO AOS HOSPITAIS OCTÁVIO MANGABEIRA E ERNESTO SIMÕES</td></tr>
+<tr><td>UNIDADE</td><td>TIPO</td><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANT.</td></tr>
+<tr><td>HOSPITAL OCTÁVIO MANGABEIRA</td><td>A</td><td>Diretor</td><td>NH-2D</td><td>01</td></tr>
+<tr><td></td><td></td><td>Diretor Adjunto</td><td>NH-3</td><td>03</td></tr>
+<tr><td></td><td></td><td>Diretor de Unidade</td><td>NH-4</td><td>03</td></tr>
+<tr><td></td><td></td><td>Subgerente</td><td>NH-4</td><td>07</td></tr>
+<tr><td></td><td></td><td>Chefe de Seção</td><td>NH-5</td><td>12</td></tr>
+<tr><td></td><td></td><td>Chefe de Setor I</td><td>NH-6</td><td>13</td></tr>
+<tr><td></td><td></td><td>Sec. Administrativo II</td><td>NH-6</td><td>03</td></tr>
+<tr><td></td><td></td><td></td><td>Subtotal</td><td>42</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>HOSPITAL ERNESTO SIMÕES FILHO</td><td>B</td><td>Diretor de Hospital</td><td>NH-3</td><td>01</td></tr>
+<tr><td></td><td></td><td>Vice-Diretor</td><td>N-4</td><td>03</td></tr>
+<tr><td></td><td></td><td>Chefe de Seção</td><td>NH-5</td><td>10</td></tr>
+<tr><td></td><td></td><td>Chefe de Setor I</td><td>NH-6</td><td>11</td></tr>
+<tr><td></td><td></td><td>Sec. Administrativo I</td><td>NH-6</td><td>01</td></tr>
+<tr><td></td><td></td><td></td><td>Subtotal</td><td>26</td></tr>
+<tr><td colspan="4">TOTAL</td><td>68</td></tr>
+</table>

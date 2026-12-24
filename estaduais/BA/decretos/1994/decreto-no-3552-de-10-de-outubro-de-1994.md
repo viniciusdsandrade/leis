@@ -22,7 +22,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria da Educação e Cultura, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNI. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$1,00</p>   </td>   <td>   <p>VALOR DA    REDUÇÃO  R$1,00</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08421882.350</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>13.825</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>57.925</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>71.750</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>71.750</p>   </td>   <td>   <p>71.750</p>   </td>  </tr> </table>
+| UNI. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$1,00 | VALOR DA REDUÇÃO R$1,00 |
+| --- | --- | --- | --- | --- | --- |
+| 11.02 | 08421882.350 | 3.4.90.30 | 00 | 13.825 |  |
+|  |  | 3.4.90.36 | 00 | 57.925 |  |
+|  |  | 3.4.90.39 | 00 |  | 71.750 |
+|  |  |  | TOTAL | 71.750 | 71.750 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 25 de agosto do ano em curso.
 

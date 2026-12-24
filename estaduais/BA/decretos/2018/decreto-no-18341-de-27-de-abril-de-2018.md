@@ -42,4 +42,14 @@ Wilson Alves de Brito Filho
 
 Secretário de Infraestrutura Hídrica e Saneamento em exercício
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong></p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: Rede Coletora de Esgoto</p>  <p>MUNICÍPIO: Mata de São João - Bahia</p>  <p>LOCALIDADE: Várgea, Distrito de Açu da Torre</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1 </p> </td> <td> <p>V2 </p> </td> <td> <p>8.611.762,3100</p> </td> <td> <p>606.937,2660</p> </td> <td> <p>323°14'29,3"</p> </td> <td> <p>13,59</p> </td> </tr> <tr> <td> <p>V2 </p> </td> <td> <p>V3 </p> </td> <td> <p>8.611.773,2000</p> </td> <td> <p>606.929,1320</p> </td> <td> <p>7°2'27,5"</p> </td> <td> <p>4,65</p> </td> </tr> <tr> <td> <p>V3 </p> </td> <td> <p>V4 </p> </td> <td> <p>8.611.777,8200</p> </td> <td> <p>606.929,7030</p> </td> <td> <p>97°23'3,1"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V5 </p> </td> <td> <p>8.611.777,6900</p> </td> <td> <p>606.930,6940</p> </td> <td> <p>188°1'18,3"</p> </td> <td> <p>4,28</p> </td> </tr> <tr> <td> <p>V5 </p> </td> <td> <p>V6 </p> </td> <td> <p>8.611.773,4400</p> </td> <td> <p>606.930,1310</p> </td> <td> <p>142°55'43,3"</p> </td> <td> <p>13,22</p> </td> </tr> <tr> <td> <p>V6 </p> </td> <td> <p>V1 </p> </td> <td> <p>8.611.762,9100</p> </td> <td> <p>606.938,0690</p> </td> <td> <p>233°24'16,9"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 17,21m²</p>  <p>Perímetro: 37,74m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Várgea, Distrito de Açu da Torre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.611.762,3100</td><td>606.937,2660</td><td>323°14'29,3"</td><td>13,59</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.611.773,2000</td><td>606.929,1320</td><td>7°2'27,5"</td><td>4,65</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.611.777,8200</td><td>606.929,7030</td><td>97°23'3,1"</td><td>1,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.611.777,6900</td><td>606.930,6940</td><td>188°1'18,3"</td><td>4,28</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.611.773,4400</td><td>606.930,1310</td><td>142°55'43,3"</td><td>13,22</td></tr>
+<tr><td>V6</td><td>V1</td><td>8.611.762,9100</td><td>606.938,0690</td><td>233°24'16,9"</td><td>1,00</td></tr>
+<tr><td colspan="6">Área Total: 17,21m²<br>Perímetro: 37,74m</td></tr>
+</table>

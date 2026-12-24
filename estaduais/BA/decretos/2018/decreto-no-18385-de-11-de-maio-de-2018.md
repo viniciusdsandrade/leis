@@ -42,4 +42,17 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Poço e acesso<br> MUNICÍPIO: Morro do Chapéu - Bahia<br> LOCALIDADE: Distrito de Fedegosos</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Ângulos Internos</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.728.589,5505</p> </td> <td> <p>950.971,3586</p> </td> <td> <p>93°37'12"</p> </td> <td> <p>3,0700</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.728.587,6479</p> </td> <td> <p>950.973,7622</p> </td> <td> <p>86°54'14"</p> </td> <td> <p>50,7700</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.728.625,5930</p> </td> <td> <p>951.007,4970</p> </td> <td> <p>90°54'24"</p> </td> <td> <p>43,3600</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.728.654,4426</p> </td> <td> <p>950.975,1322</p> </td> <td> <p>90°42'39"</p> </td> <td> <p>10,6300</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.728.661,4426</p> </td> <td> <p>950.967,1322</p> </td> <td> <p>90°02'24"</p> </td> <td> <p>10,6300</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V7</p> </td> <td> <p>8.728.653,4426</p> </td> <td> <p>950.960,1322</p> </td> <td> <p>90°01'20"</p> </td> <td> <p>10,6301</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.728.646,4426</p> </td> <td> <p>950.968,1322</p> </td> <td> <p>89°59'22"</p> </td> <td> <p>7,4915</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V9</p> </td> <td> <p>8.728.652,0509</p> </td> <td> <p>950.973,0991</p> </td> <td> <p>88°49'43"</p> </td> <td> <p>40,0837</p> </td> </tr> <tr> <td> <p>V9</p> </td> <td> <p>V1</p> </td> <td> <p>8.728.625,0337</p> </td> <td> <p>951.002,7095</p> </td> <td> <p>91°04'34"</p> </td> <td> <p>47,3491</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 408,04m²<br> Perímetro: 224,01m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço e acesso<br>MUNICÍPIO: Morro do Chapéu - Bahia<br>LOCALIDADE: Distrito de Fedegosos</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Ângulos Internos</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.728.589,5505</td><td>950.971,3586</td><td>93°37'12"</td><td>3,0700</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.728.587,6479</td><td>950.973,7622</td><td>86°54'14"</td><td>50,7700</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.728.625,5930</td><td>951.007,4970</td><td>90°54'24"</td><td>43,3600</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.728.654,4426</td><td>950.975,1322</td><td>90°42'39"</td><td>10,6300</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.728.661,4426</td><td>950.967,1322</td><td>90°02'24"</td><td>10,6300</td></tr>
+<tr><td>V6</td><td>V7</td><td>8.728.653,4426</td><td>950.960,1322</td><td>90°01'20"</td><td>10,6301</td></tr>
+<tr><td>V7</td><td>V8</td><td>8.728.646,4426</td><td>950.968,1322</td><td>89°59'22"</td><td>7,4915</td></tr>
+<tr><td>V8</td><td>V9</td><td>8.728.652,0509</td><td>950.973,0991</td><td>88°49'43"</td><td>40,0837</td></tr>
+<tr><td>V9</td><td>V1</td><td>8.728.625,0337</td><td>951.002,7095</td><td>91°04'34"</td><td>47,3491</td></tr>
+<tr><td colspan="6">Área Total: 408,04m²<br>Perímetro: 224,01m</td></tr>
+</table>

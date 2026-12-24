@@ -46,4 +46,16 @@ Governador
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td> <p>Nº DE<br> ORDEM</p> </td> <td> <p>ÓRGÃO</p> </td> <td> <p>FUNÇÃO</p> </td> <td> <p>QUANTIDADE</p> </td> <td> <p>SÍMBOLO</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>Departamento de Administração Tributária</p> </td> <td> <p>Secretário Assistente: no GAB/DAT</p> </td> <td> <p>1</p> </td> <td> <p>3 F</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>na GAB/COFIS/CODAR/COTRI</p> </td> <td> <p>3</p> </td> <td> <p>2 F</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>DELEGADOS</p> </td> <td> <p>13</p> </td> <td> <p>2 F</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>Delegado Regional da Fazenda</p> </td> <td> <p>13</p> </td> <td> <p>10 F</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>Chefe de Seção</p> </td> <td> <p>11</p> </td> <td> <p>5 F</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>Chefe da Seção de Administração Geral</p> </td> <td> <p>1</p> </td> <td> <p>4 F</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>Chefe de Serviço</p> </td> <td> <p>50</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>Chefe da Seção Regional de Administração Geral</p> </td> <td> <p>13</p> </td> <td> <p>3 F</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>Inspetoria Fazendária</p> </td> <td> <p>40</p> </td> <td> <p>5 F</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>Chefe de Setor</p> </td> <td> <p>74</p> </td> <td> <p>3 V</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>Chefe de Agência Fazendária</p> </td> <td> <p>55</p> </td> <td> <p>2 F</p> </td> </tr> </tbody> </table>
+| Nº DE<br>ORDEM | ÓRGÃO | FUNÇÃO | QUANTIDADE | SÍMBOLO |
+| --- | --- | --- | --- | --- |
+| 08 | Departamento de Administração Tributária | Secretário Assistente: no GAB/DAT | 1 | 3 F |
+|  |  | na GAB/COFIS/CODAR/COTRI | 3 | 2 F |
+|  |  | DELEGADOS | 13 | 2 F |
+|  |  | Delegado Regional da Fazenda | 13 | 10 F |
+|  |  | Chefe de Seção | 11 | 5 F |
+|  |  | Chefe da Seção de Administração Geral | 1 | 4 F |
+|  |  | Chefe de Serviço | 50 |  |
+|  |  | Chefe da Seção Regional de Administração Geral | 13 | 3 F |
+|  |  | Inspetoria Fazendária | 40 | 5 F |
+|  |  | Chefe de Setor | 74 | 3 V |
+|  |  | Chefe de Agência Fazendária | 55 | 2 F |

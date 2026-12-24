@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Chorrochó - Bahia<br> 			LOCALIDADE: Rua Coronel João Sá  </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>489.541,0129</p> 			</td> 			<td> 			<p>9.007.316,8126</p> 			</td> 			<td> 			<p>02°44'58"</p> 			</td> 			<td> 			<p>3,27 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>489.541,1700</p> 			</td> 			<td> 			<p>9.007.320,0836</p> 			</td> 			<td> 			<p>69°07'09"</p> 			</td> 			<td> 			<p>10,44 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>489.550,9234</p> 			</td> 			<td> 			<p>9.007.323,8043</p> 			</td> 			<td> 			<p>179°24'45"</p> 			</td> 			<td> 			<p>3,20 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>489.550,9562</p> 			</td> 			<td> 			<p>9.007.320,6057</p> 			</td> 			<td> 			<p>249°07'10"</p> 			</td> 			<td> 			<p>10,64 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 31,62m²<br> 			Perímetro: 27,55m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Chorrochó - Bahia<br>LOCALIDADE: Rua Coronel João Sá</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>489.541,0129</td><td>9.007.316,8126</td><td>02°44'58"</td><td>3,27</td></tr>
+<tr><td>V2</td><td>V3</td><td>489.541,1700</td><td>9.007.320,0836</td><td>69°07'09"</td><td>10,44</td></tr>
+<tr><td>V3</td><td>V4</td><td>489.550,9234</td><td>9.007.323,8043</td><td>179°24'45"</td><td>3,20</td></tr>
+<tr><td>V4</td><td>V1</td><td>489.550,9562</td><td>9.007.320,6057</td><td>249°07'10"</td><td>10,64</td></tr>
+<tr><td colspan="6">Área: 31,62m²<br>Perímetro: 27,55m</td></tr>
+</table>

@@ -22,15 +22,26 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria do Planejamento, Ciência e Tecnologia, o crédito suplementar no valor de CR$350.000.000,00 (trezentos e cinquenta milhões de cruzeiros reais ), a ser consignado ao projeto a seguir mencionado:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR </p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>07401835.544</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>350.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(CR$) |
+| --- | --- | --- | --- |
+| 17.02 | 07401835.544 | 4.5.00.00 | 350.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA </p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>07401835.544</p>   </td>   <td>   <p>4.5.14.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>350.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(CR$) |
+| --- | --- | --- | --- | --- |
+| 17.02 | 07401835.544 | 4.5.14.42 | 00 | 350.000.000,00 |
 
 Art. 2º- As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo aos projetos a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA </p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>18.02</p>   </td>   <td>   <p>13764471.662</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>13764475.627</p>   </td>   <td>   <p>4.5.13.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>100.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>13764475.630</p>   </td>   <td>   <p>4.5.13.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>100.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>13764475.637</p>   </td>   <td>   <p>4.5.14.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>100.000.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>350.000.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNIDADE<br>ORÇAMENTÁRIA</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td rowspan="4">18.02</td><td>13764471.662</td><td>3.4.90.39</td><td>00</td><td>50.000.000,00</td></tr>
+<tr><td>13764475.627</td><td>4.5.13.42</td><td>00</td><td>100.000.000,00</td></tr>
+<tr><td>13764475.630</td><td>4.5.13.42</td><td>00</td><td>100.000.000,00</td></tr>
+<tr><td>13764475.637</td><td>4.5.14.42</td><td>00</td><td>100.000.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>350.000.000,00</td></tr>
+</table>
 
 Art. 3º- Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 30 de setembro do corrente ano.
 

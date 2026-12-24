@@ -22,7 +22,16 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados no Fundo Estadual de Saúde - FESBA, na forma abaixo indicada, os custos do seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNI.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$1,00</p>   </td>   <td>   <p>VALOR DA     REDUÇÃO     R$1,00</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13754283.016</p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>18.708</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>50.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p></p>   </td>   <td>   <p>64.711</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.997</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>83.268</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.40.42</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p></p>   </td>   <td>   <p>52</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.92</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p></p>   </td>   <td>   <p>83.216</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>151.976</p>   </td>   <td>   <p>151.976</p>   </td>  </tr> </table>
+| UNI. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$1,00 | VALOR DA REDUÇÃO R$1,00 |
+| --- | --- | --- | --- | --- | --- |
+| 19.40 | 13754283.016 | 3.4.90.35 | 35 | 18.708 |  |
+|  |  | 3.4.90.39 | 35 | 50.000 |  |
+|  |  | 3.4.90.36 | 35 |  | 64.711 |
+|  |  | 3.4.11.41 | 35 |  | 3.997 |
+|  |  | 4.5.90.52 | 35 | 83.268 |  |
+|  |  | 4.5.40.42 | 35 |  | 52 |
+|  |  | 4.5.90.92 | 35 |  | 83.216 |
+|  |  |  | TOTAL | 151.976 | 151.976 |
 
 **Art. 2º** - Este decreto entra em vigor na data da sua publicação.
 

@@ -22,7 +22,15 @@ D E C R E T A
 
 **Art. 1º** - Ficam aprovados, para o 4º trimestre do ano em curso, em conformidade com os quadros anexos que integram o presente decreto, os Planos Trimestrais de Aplicação das seguintes Secretarias e órgãos:
 
-<table>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>RECURSOS ORDINÁRIOS</p>   </td>   <td>   <p>RECURSOS VINCULADOS</p>   </td>   <td>   <p>TOTAL              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>07.00</p>   </td>   <td>   <p>GABINETE DO VICE-GOVERNADOR</p>   </td>   <td>   <p>                    80.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>               80.000</p>   </td>  </tr>  <tr>   <td>   <p>08.00</p>   </td>   <td>   <p>MINISTÉRIO PÚBLICO</p>   </td>   <td>   <p>492.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>492.000</p>   </td>  </tr>  <tr>   <td>   <p>15.00</p>   </td>   <td>   <p>INDÚSTRIA, COMÉRCIO E MINERAÇÃO</p>   </td>   <td>   <p>                 1.450.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>             1.450.000</p>   </td>  </tr>  <tr>   <td>   <p>18.00</p>   </td>   <td>   <p>RECURSOS HÍDRICOS, SANEAMENTO E HABITAÇÃO</p>   </td>   <td>   <p>                3.954.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>          3.954.000</p>   </td>  </tr>  <tr>   <td>   <p>21.00</p>   </td>   <td>   <p>TRABALHO E AÇÃO SOCIAL</p>   </td>   <td>   <p>3.585.000</p>   </td>   <td>   <p>4.018.965</p>   </td>   <td>   <p>7.603.965</p>   </td>  </tr>  <tr>   <td>   <p>23.00</p>   </td>   <td>   <p>CULTURA E TURISMO</p>   </td>   <td>   <p>2.945.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.945.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>33.009.000</p>   </td>   <td>   <p>4.018.965</p>   </td>   <td>   <p>37.027.965</p>   </td>  </tr> </table>
+| CÓDIGO | SECRETARIA/ÓRGÃO | RECURSOS ORDINÁRIOS | RECURSOS VINCULADOS | TOTAL (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 07.00 | GABINETE DO VICE-GOVERNADOR | 80.000 |  | 80.000 |
+| 08.00 | MINISTÉRIO PÚBLICO | 492.000 |  | 492.000 |
+| 15.00 | INDÚSTRIA, COMÉRCIO E MINERAÇÃO | 1.450.000 |  | 1.450.000 |
+| 18.00 | RECURSOS HÍDRICOS, SANEAMENTO E HABITAÇÃO | 3.954.000 |  | 3.954.000 |
+| 21.00 | TRABALHO E AÇÃO SOCIAL | 3.585.000 | 4.018.965 | 7.603.965 |
+| 23.00 | CULTURA E TURISMO | 2.945.000 |  | 2.945.000 |
+|  | ACUMULADO DO ESTADO | 33.009.000 | 4.018.965 | 37.027.965 |
 
 **Art. 2º** - A execução da despesa autorizada obedecerá ao disposto nos Decretos nº 27.178-A/80, 28.626/82, com as modificações introduzidas pelo Decreto nº 07/91, respeitados, para cada projeto e atividade, os limites globais estabelecidos no Plano aprovado por este Decreto.
 

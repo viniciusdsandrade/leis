@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Itamaraju - Bahia<br> 			LOCALIDADE: Rua Lomanto Junior, nº 578, Bairro Jaqueira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste<br> 			(m)</p> 			</td> 			<td> 			<p>Coord. Norte<br> 			(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>443.728,7380</p> 			</td> 			<td> 			<p>8.114.875,5378</p> 			</td> 			<td> 			<p>139°32'47"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>443.735,2263</p> 			</td> 			<td> 			<p>8.114.867,9285</p> 			</td> 			<td> 			<p>229°32'40"</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>443.733,7045</p> 			</td> 			<td> 			<p>8.114.866,6308</p> 			</td> 			<td> 			<p>319°32'46"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>443.727,2161</p> 			</td> 			<td> 			<p>8.114.874,2401</p> 			</td> 			<td> 			<p>49°32'47"</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 20,00m²<br> 			Perímetro: 24,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itamaraju - Bahia<br>LOCALIDADE: Rua Lomanto Junior, nº 578, Bairro Jaqueira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste<br>(m)</td><td>Coord. Norte<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>443.728,7380</td><td>8.114.875,5378</td><td>139°32'47"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>443.735,2263</td><td>8.114.867,9285</td><td>229°32'40"</td><td>2,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>443.733,7045</td><td>8.114.866,6308</td><td>319°32'46"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>443.727,2161</td><td>8.114.874,2401</td><td>49°32'47"</td><td>2,00</td></tr>
+<tr><td colspan="6">Área: 20,00m²<br>Perímetro: 24,00m</td></tr>
+</table>

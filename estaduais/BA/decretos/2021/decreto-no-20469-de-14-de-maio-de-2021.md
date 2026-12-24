@@ -101,4 +101,42 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Angical</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Baianópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Barra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Barreiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Bom Jesus da Lapa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Brejolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Brotas de Macaúbas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Buritirama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Canápolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Catolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Cocos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Coribe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Correntina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Cotegipe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Cristópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Formosa do Rio Preto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Ibotirama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Ipupiara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Jaborandi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Luís Eduardo Magalhães</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Mansidão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>Morpará</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>Muquém do São Francisco</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>Oliveira dos Brejinhos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>Paratinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>Riachão das Neves</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>Santa Maria da Vitória</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>Santa Rita de Cássia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>São Desidério</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>São Félix do Coribe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>Serra do Ramalho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>Serra Dourada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>Sítio do Mato</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>Tabocas do Brejo Velho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36</p> 			</td> 			<td> 			<p>Wanderley</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>1</td><td>Angical</td></tr>
+<tr><td>2</td><td>Baianópolis</td></tr>
+<tr><td>3</td><td>Barra</td></tr>
+<tr><td>4</td><td>Barreiras</td></tr>
+<tr><td>5</td><td>Bom Jesus da Lapa</td></tr>
+<tr><td>6</td><td>Brejolândia</td></tr>
+<tr><td>7</td><td>Brotas de Macaúbas</td></tr>
+<tr><td>8</td><td>Buritirama</td></tr>
+<tr><td>9</td><td>Canápolis</td></tr>
+<tr><td>10</td><td>Catolândia</td></tr>
+<tr><td>11</td><td>Cocos</td></tr>
+<tr><td>12</td><td>Coribe</td></tr>
+<tr><td>13</td><td>Correntina</td></tr>
+<tr><td>14</td><td>Cotegipe</td></tr>
+<tr><td>15</td><td>Cristópolis</td></tr>
+<tr><td>16</td><td>Formosa do Rio Preto</td></tr>
+<tr><td>17</td><td>Ibotirama</td></tr>
+<tr><td>18</td><td>Ipupiara</td></tr>
+<tr><td>19</td><td>Jaborandi</td></tr>
+<tr><td>20</td><td>Luís Eduardo Magalhães</td></tr>
+<tr><td>21</td><td>Mansidão</td></tr>
+<tr><td>22</td><td>Morpará</td></tr>
+<tr><td>23</td><td>Muquém do São Francisco</td></tr>
+<tr><td>24</td><td>Oliveira dos Brejinhos</td></tr>
+<tr><td>25</td><td>Paratinga</td></tr>
+<tr><td>26</td><td>Riachão das Neves</td></tr>
+<tr><td>27</td><td>Santa Maria da Vitória</td></tr>
+<tr><td>28</td><td>Santa Rita de Cássia</td></tr>
+<tr><td>29</td><td>Santana</td></tr>
+<tr><td>30</td><td>São Desidério</td></tr>
+<tr><td>31</td><td>São Félix do Coribe</td></tr>
+<tr><td>32</td><td>Serra do Ramalho</td></tr>
+<tr><td>33</td><td>Serra Dourada</td></tr>
+<tr><td>34</td><td>Sítio do Mato</td></tr>
+<tr><td>35</td><td>Tabocas do Brejo Velho</td></tr>
+<tr><td>36</td><td>Wanderley</td></tr>
+</table>

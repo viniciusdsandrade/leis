@@ -38,4 +38,13 @@ Governador
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>CATEGORIA</p> 			</td> 			<td> 			<p>VALOR</p> 			</td> 			<td> 			<p>UNIOADE DE REMUNERAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. Professor de 1º GRAU - Nível 1</p> 			</td> 			<td> 			<p>2.611,00</p> 			</td> 			<td> 			<p>salário mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2. Professor não licenciado de 1º GRAU</p> 			</td> 			<td> 			<p>36,00</p> 			</td> 			<td> 			<p>hora/aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3. Professor não licenciado de 2º GRAU</p> 			</td> 			<td> 			<p>55,00</p> 			</td> 			<td> 			<p>hora/aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4. Professor com licenciatura curta</p> 			</td> 			<td> 			<p>41,50</p> 			</td> 			<td> 			<p>hora/aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5. Professor com licenciatura plena</p> 			</td> 			<td> 			<p>71,80</p> 			</td> 			<td> 			<p>hora/aula</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6. Supervisor e orientador educacionais (40 hs semanais)</p> 			</td> 			<td> 			<p>12.780,00</p> 			</td> 			<td> 			<p>salário mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(20 hs semanais)</p> 			</td> 			<td> 			<p>6.390,00</p> 			</td> 			<td> 			<p>salário mensal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7. Professor 3º Grau</p> 			</td> 			<td> 			<p>116,50</p> 			</td> 			<td> 			<p>hora/aula</p> 			</td> 		</tr> 	</tbody> </table>
+| CATEGORIA | VALOR | UNIOADE DE REMUNERAÇÃO |
+| --- | --- | --- |
+| 1. Professor de 1º GRAU - Nível 1 | 2.611,00 | salário mensal |
+| 2. Professor não licenciado de 1º GRAU | 36,00 | hora/aula |
+| 3. Professor não licenciado de 2º GRAU | 55,00 | hora/aula |
+| 4. Professor com licenciatura curta | 41,50 | hora/aula |
+| 5. Professor com licenciatura plena | 71,80 | hora/aula |
+| 6. Supervisor e orientador educacionais (40 hs semanais) | 12.780,00 | salário mensal |
+| (20 hs semanais) | 6.390,00 | salário mensal |
+| 7. Professor 3º Grau | 116,50 | hora/aula |

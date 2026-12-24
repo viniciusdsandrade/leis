@@ -42,14 +42,68 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: CAETITÉ</p> <p>LOCALIDADE: BREJO DOS PADRES</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8435069,07</p> </td> <td> <p>761954,51</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8435069,07</p> </td> <td> <p>761961,51</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8435062,07</p> </td> <td> <p>761961,51</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8435062,07</p> </td> <td> <p>761954,51</p> </td> <td> <p>360º00' 00</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="3"> <p>Perímetro = 28,00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49,00m²    - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: CAETITÉ<br>LOCALIDADE: BREJO DOS PADRES<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8435069,07</td><td>761954,51</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8435069,07</td><td>761961,51</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8435062,07</td><td>761961,51</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8435062,07</td><td>761954,51</td><td>360º00' 00</td><td>7,00m</td></tr>
+<tr><td colspan="3">Perímetro = 28,00m</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49,00m² - 0.00490ha</td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: CAETITÉ</p> <p>LOCALIDADE: BREJO DOS PADRES</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8434614,42</p> </td> <td> <p>761910,66</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8434614,42</p> </td> <td> <p>761917,66</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8434607,42</p> </td> <td> <p>761917,66</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8434607,42</p> </td> <td> <p>761910,66</p> </td> <td> <p>360º00' 00</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="3"> <p>Perímetro = 28,00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49,00m²   - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: CAETITÉ<br>LOCALIDADE: BREJO DOS PADRES<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8434614,42</td><td>761910,66</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8434614,42</td><td>761917,66</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8434607,42</td><td>761917,66</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8434607,42</td><td>761910,66</td><td>360º00' 00</td><td>7,00m</td></tr>
+<tr><td colspan="3">Perímetro = 28,00m</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49,00m² - 0.00490ha</td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO III</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: CAETITÉ</p> <p>LOCALIDADE: PIRAJÁ</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8441405,64</p> </td> <td> <p>763520,3</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8441405,64</p> </td> <td> <p>763527,3</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8441398,64</p> </td> <td> <p>763527,3</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8441398,64</p> </td> <td> <p>763520,3</p> </td> <td> <p>360º00' 00</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="3"> <p>Perímetro = 28,00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49,00m²    - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO III</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: CAETITÉ<br>LOCALIDADE: PIRAJÁ<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8441405,64</td><td>763520,3</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8441405,64</td><td>763527,3</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8441398,64</td><td>763527,3</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8441398,64</td><td>763520,3</td><td>360º00' 00</td><td>7,00m</td></tr>
+<tr><td colspan="3">Perímetro = 28,00m</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49,00m² - 0.00490ha</td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO IV</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: CAETITÉ</p> <p>LOCALIDADE: PIRAJÁ</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8441676,72</p> </td> <td> <p>763766,3</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8441676,72</p> </td> <td> <p>763773,3</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8441669,72</p> </td> <td> <p>763773,3</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8441669,72</p> </td> <td> <p>763766,3</p> </td> <td> <p>360º00' 00</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="3"> <p>Perímetro = 28,00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49,00m²    - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO IV</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: CAETITÉ<br>LOCALIDADE: PIRAJÁ<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8441676,72</td><td>763766,3</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8441676,72</td><td>763773,3</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8441669,72</td><td>763773,3</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8441669,72</td><td>763766,3</td><td>360º00' 00</td><td>7,00m</td></tr>
+<tr><td colspan="3">Perímetro = 28,00m</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49,00m² - 0.00490ha</td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO V</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: CAETITÉ</p> <p>LOCALIDADE: VEREDA SUJA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8473844,5</p> </td> <td> <p>780391,5</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8473844,5</p> </td> <td> <p>780398,5</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8473837,5</p> </td> <td> <p>780398,5</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8473837,5</p> </td> <td> <p>780391,5</p> </td> <td> <p>360º00' 00</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="3"> <p>Perímetro = 28,00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49,00m²    - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO V</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: CAETITÉ<br>LOCALIDADE: VEREDA SUJA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8473844,5</td><td>780391,5</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8473844,5</td><td>780398,5</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8473837,5</td><td>780398,5</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8473837,5</td><td>780391,5</td><td>360º00' 00</td><td>7,00m</td></tr>
+<tr><td colspan="3">Perímetro = 28,00m</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49,00m² - 0.00490ha</td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO VI</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E FILTRO REDUTOR DE FERRO</p> <p>MUNICÍPIO: CAETITÉ</p> <p>LOCALIDADE: VEREDA SUJA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8472780,5</p> </td> <td> <p>780067</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8472780,5</p> </td> <td> <p>780081</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8472773,5</p> </td> <td> <p>780081</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>14,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8472773,5</p> </td> <td> <p>780067</p> </td> <td> <p>360º00' 00</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="3"> <p>Perímetro = 42,00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 98,00m²    - 0.00980ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO VI</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E FILTRO REDUTOR DE FERRO<br>MUNICÍPIO: CAETITÉ<br>LOCALIDADE: VEREDA SUJA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8472780,5</td><td>780067</td><td>90º00'00"</td><td>14,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8472780,5</td><td>780081</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8472773,5</td><td>780081</td><td>270º00'00"</td><td>14,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8472773,5</td><td>780067</td><td>360º00' 00</td><td>7,00m</td></tr>
+<tr><td colspan="3">Perímetro = 42,00m</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 98,00m² - 0.00980ha</td><td></td><td></td></tr>
+</table>

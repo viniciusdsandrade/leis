@@ -42,6 +42,27 @@ Wilson Alves de Brito Filho
 
 Secretário de Infraestrutura Hídrica e Saneamento em exercício
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: ADUTORA DE INTERLIGAÇÃO DO POÇO 10</p>  <p>MUNICÍPIO: RIO DO PIRES</p>  <p>LOCALIDADE: LAGOA DO DOURADO, DISTRITO DE IBIAJARA</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.546.850,906</p> </td> <td> <p>794.859,783</p> </td> <td> <p>148°57'28,0926''</p> </td> <td> <p>43,53</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.546.813,609</p> </td> <td> <p>794.882,230</p> </td> <td> <p>  61°01'47,2436''</p> </td> <td> <p>  4,00</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.546.815,548</p> </td> <td> <p>794.885,732</p> </td> <td> <p>328°59'36,1363''</p> </td> <td> <p>43,57</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C1</p> </td> <td> <p>8.546.852,892</p> </td> <td> <p>794.863,287</p> </td> <td> <p>240°27'45,2839''</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 174,79m²</p>  <p>Perímetro = 95,1324m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ADUTORA DE INTERLIGAÇÃO DO POÇO 10<br>MUNICÍPIO: RIO DO PIRES<br>LOCALIDADE: LAGOA DO DOURADO, DISTRITO DE IBIAJARA</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.546.850,906</td><td>794.859,783</td><td>148°57'28,0926''</td><td>43,53</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.546.813,609</td><td>794.882,230</td><td>61°01'47,2436''</td><td>4,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.546.815,548</td><td>794.885,732</td><td>328°59'36,1363''</td><td>43,57</td></tr>
+<tr><td>C4</td><td>C1</td><td>8.546.852,892</td><td>794.863,287</td><td>240°27'45,2839''</td><td>4,00</td></tr>
+<tr><td colspan="6">Área total = 174,79m²<br>Perímetro = 95,1324m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: ADUTORA DE INTERLIGAÇÃO DO POÇO 10</p>  <p>MUNICÍPIO: RIO DO PIRES</p>  <p>LOCALIDADE: LAGOA DO DOURADO, DISTRITO DE IBIAJARA</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.546.859,300</p> </td> <td> <p>794.854,312</p> </td> <td> <p>33°59'08,8034''</p> </td> <td> <p>20,11</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.546.879,129</p> </td> <td> <p>794.867,679</p> </td> <td> <p>52°07'17,9321''</p> </td> <td> <p>29,21</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.546.897,264</p> </td> <td> <p>794.890,994</p> </td> <td> <p>43°01'53,494''</p> </td> <td> <p>21,24</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C5</p> </td> <td> <p>8.546.912,557</p> </td> <td> <p>794.905,270</p> </td> <td> <p>133°01'53,8615''</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td> <p>C5</p> </td> <td> <p>C6</p> </td> <td> <p>8.546.909,828</p> </td> <td> <p>794.908,194</p> </td> <td> <p>223°01'53,8085''</p> </td> <td> <p>20,92</p> </td> </tr> <tr> <td> <p>C6</p> </td> <td> <p>C7</p> </td> <td> <p>8.546.894,302</p> </td> <td> <p>794.893,700</p> </td> <td> <p>232°07'17,5482''</p> </td> <td> <p>29,54</p> </td> </tr> <tr> <td> <p>C7</p> </td> <td> <p>C8</p> </td> <td> <p>8.546.876,368</p> </td> <td> <p>794.870,645</p> </td> <td> <p>213°49'56,6372''</p> </td> <td> <p>23,91</p> </td> </tr> <tr> <td> <p>C8</p> </td> <td> <p>C9</p> </td> <td> <p>8.546.859,665</p> </td> <td> <p>794.859,450</p> </td> <td> <p>330°27'47,9445''</p> </td> <td> <p>4,65</p> </td> </tr> <tr> <td> <p>C9</p> </td> <td> <p>C1</p> </td> <td> <p>8.546.861,592</p> </td> <td> <p>794.858,358</p> </td> <td> <p>240°27'47,2016''</p> </td> <td> <p>2,22</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 285,38m²</p>  <p>Perímetro = 155,7942m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ADUTORA DE INTERLIGAÇÃO DO POÇO 10<br>MUNICÍPIO: RIO DO PIRES<br>LOCALIDADE: LAGOA DO DOURADO, DISTRITO DE IBIAJARA</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.546.859,300</td><td>794.854,312</td><td>33°59'08,8034''</td><td>20,11</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.546.879,129</td><td>794.867,679</td><td>52°07'17,9321''</td><td>29,21</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.546.897,264</td><td>794.890,994</td><td>43°01'53,494''</td><td>21,24</td></tr>
+<tr><td>C4</td><td>C5</td><td>8.546.912,557</td><td>794.905,270</td><td>133°01'53,8615''</td><td>4,00</td></tr>
+<tr><td>C5</td><td>C6</td><td>8.546.909,828</td><td>794.908,194</td><td>223°01'53,8085''</td><td>20,92</td></tr>
+<tr><td>C6</td><td>C7</td><td>8.546.894,302</td><td>794.893,700</td><td>232°07'17,5482''</td><td>29,54</td></tr>
+<tr><td>C7</td><td>C8</td><td>8.546.876,368</td><td>794.870,645</td><td>213°49'56,6372''</td><td>23,91</td></tr>
+<tr><td>C8</td><td>C9</td><td>8.546.859,665</td><td>794.859,450</td><td>330°27'47,9445''</td><td>4,65</td></tr>
+<tr><td>C9</td><td>C1</td><td>8.546.861,592</td><td>794.858,358</td><td>240°27'47,2016''</td><td>2,22</td></tr>
+<tr><td colspan="6">Área total = 285,38m²<br>Perímetro = 155,7942m</td></tr>
+</table>

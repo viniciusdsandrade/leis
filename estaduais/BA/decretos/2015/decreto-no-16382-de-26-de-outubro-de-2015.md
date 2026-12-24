@@ -61,4 +61,13 @@ ONDE SE LÊ:
 LEIA-SE:  
 ...com fundamento no art. 34, inciso I, alínea a, da Lei nº 9.433, de 01 de março de 2015...
 
-<table> <tbody> <tr> <td colspan="2"> <p>ANEXO ÚNICO</p> <p>BENS IMÓVEIS DESTINADOS ÀS OPERAÇÕES DAS CENTRAIS DE ABASTECIMENTOS (CEASAS) AFETADOS AO PATRIMÔNIO DA SUPERINTENDÊNCIA DE DESENVOLVIMENTO INDUSTRIAL E COMERCIAL - SUDIC</p> </td> </tr> <tr> <td> <p><em>Bem Imóvel</em></p> </td> <td> <p><em>Localização</em></p> </td> </tr> <tr> <td> <p>1. Ceasa / CIA</p> </td> <td> <p>Rodovia CIA / Aeroporto, BA 526, Km 5.</p> </td> </tr> <tr> <td> <p>2. Mercado do Ogunjá</p> </td> <td> <p>Av. Graça Lessa, nº 888, Vale do Ogunjá, Salvador/BA.</p> </td> </tr> <tr> <td> <p>3. Mercado de Paripe</p> </td> <td> <p>Rua Afrânio Peixoto, s/n, Paripe, Salvador/BA.</p> </td> </tr> <tr> <td> <p>4. Mercado do Rio Vermelho</p> </td> <td> <p>Av. Juracy Magalhães Júnior, nº 1624, Rio Vermelho, Salvador/BA.</p> </td> </tr> <tr> <td> <p>5. Mercado da Sete Portas</p> </td> <td> <p>Rua Cônego Pereira, s/n, Sete Portas, Salvador/BA.</p> </td> </tr> <tr> <td> <p>6. Mercado do Produtor de Jaguaquara</p> </td> <td> <p>Av. Barão do Rio Branco, s/n, Centro, Jaguaquara/BA.</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO<br>BENS IMÓVEIS DESTINADOS ÀS OPERAÇÕES DAS CENTRAIS DE ABASTECIMENTOS (CEASAS) AFETADOS AO PATRIMÔNIO DA SUPERINTENDÊNCIA DE DESENVOLVIMENTO INDUSTRIAL E COMERCIAL - SUDIC</td></tr>
+<tr><td><em>Bem Imóvel</em></td><td><em>Localização</em></td></tr>
+<tr><td>1. Ceasa / CIA</td><td>Rodovia CIA / Aeroporto, BA 526, Km 5.</td></tr>
+<tr><td>2. Mercado do Ogunjá</td><td>Av. Graça Lessa, nº 888, Vale do Ogunjá, Salvador/BA.</td></tr>
+<tr><td>3. Mercado de Paripe</td><td>Rua Afrânio Peixoto, s/n, Paripe, Salvador/BA.</td></tr>
+<tr><td>4. Mercado do Rio Vermelho</td><td>Av. Juracy Magalhães Júnior, nº 1624, Rio Vermelho, Salvador/BA.</td></tr>
+<tr><td>5. Mercado da Sete Portas</td><td>Rua Cônego Pereira, s/n, Sete Portas, Salvador/BA.</td></tr>
+<tr><td>6. Mercado do Produtor de Jaguaquara</td><td>Av. Barão do Rio Branco, s/n, Centro, Jaguaquara/BA.</td></tr>
+</table>

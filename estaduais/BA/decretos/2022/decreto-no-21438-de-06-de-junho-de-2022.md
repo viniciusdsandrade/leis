@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 18.113,32m²<br> 			LOCALIDADE: Avenida Oceânia, s/n<br> 			MUNICÍPIO: Nova Viçosa - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8019566,76</p> 			</td> 			<td> 			<p>458328,88</p> 			</td> 			<td> 			<p>159º34'50,52''</p> 			</td> 			<td> 			<p>179,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8019399,01</p> 			</td> 			<td> 			<p>458391,33</p> 			</td> 			<td> 			<p>249º52'17,08''</p> 			</td> 			<td> 			<p>99,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8019364,62</p> 			</td> 			<td> 			<p>458297,50</p> 			</td> 			<td> 			<p>335º46'46,43''</p> 			</td> 			<td> 			<p>164,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8019514,56</p> 			</td> 			<td> 			<p>458230,05</p> 			</td> 			<td> 			<p>62º09'28,42''</p> 			</td> 			<td> 			<p>111,77</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 555,11m<br> 			Área Total: 18.113,32m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 18.113,32m²<br>LOCALIDADE: Avenida Oceânia, s/n<br>MUNICÍPIO: Nova Viçosa - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8019566,76</td><td>458328,88</td><td>159º34'50,52''</td><td>179,00</td></tr>
+<tr><td>P-02</td><td>8019399,01</td><td>458391,33</td><td>249º52'17,08''</td><td>99,93</td></tr>
+<tr><td>P-03</td><td>8019364,62</td><td>458297,50</td><td>335º46'46,43''</td><td>164,41</td></tr>
+<tr><td>P-04</td><td>8019514,56</td><td>458230,05</td><td>62º09'28,42''</td><td>111,77</td></tr>
+<tr><td colspan="5">Perímetro: 555,11m<br>Área Total: 18.113,32m²</td></tr>
+</table>

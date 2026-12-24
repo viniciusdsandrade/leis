@@ -42,4 +42,14 @@ Secretário da Casa Civil
 Jusmari Terezinha de Souza Oliveira  
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			TABELA DE COORDENADAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTOS</p> 			</td> 			<td> 			<p>NORTE (M)</p> 			</td> 			<td> 			<p>ESTE (M)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.564.081,158</p> 			</td> 			<td> 			<p>551.986,738</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.564.065,789</p> 			</td> 			<td> 			<p>552.040,203</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.564.129,801</p> 			</td> 			<td> 			<p>552.040,182</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.564.140,513</p> 			</td> 			<td> 			<p>552.001,355</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.564.133,433</p> 			</td> 			<td> 			<p>551.999,450</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.564.085,246</p> 			</td> 			<td> 			<p>551.987,241</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área Total: 2.959,20m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>TABELA DE COORDENADAS</td></tr>
+<tr><td>PONTOS</td><td>NORTE (M)</td><td>ESTE (M)</td></tr>
+<tr><td>1</td><td>8.564.081,158</td><td>551.986,738</td></tr>
+<tr><td>2</td><td>8.564.065,789</td><td>552.040,203</td></tr>
+<tr><td>3</td><td>8.564.129,801</td><td>552.040,182</td></tr>
+<tr><td>4</td><td>8.564.140,513</td><td>552.001,355</td></tr>
+<tr><td>5</td><td>8.564.133,433</td><td>551.999,450</td></tr>
+<tr><td>6</td><td>8.564.085,246</td><td>551.987,241</td></tr>
+<tr><td colspan="3">Área Total: 2.959,20m²</td></tr>
+</table>

@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço Artesiano<br> 			MUNICÍPIO: Maetinga - Bahia<br> 			LOCALIDADE: Estrada do Mateiro I, 84, Bairro Mateiro.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>232.334,4595</p> 			</td> 			<td> 			<p>8.378.588,8224</p> 			</td> 			<td> 			<p>303°48'40"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>232.336,6853</p> 			</td> 			<td> 			<p>8.378.592,1459</p> 			</td> 			<td> 			<p>33°48'39"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>232.340,8397</p> 			</td> 			<td> 			<p>8.378.589,3636</p> 			</td> 			<td> 			<p>123°48'40"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>232.338,6139</p> 			</td> 			<td> 			<p>8.378.586,0401</p> 			</td> 			<td> 			<p>213°48'39"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 20,00m²<br> 			Perímetro: 18,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço Artesiano<br>MUNICÍPIO: Maetinga - Bahia<br>LOCALIDADE: Estrada do Mateiro I, 84, Bairro Mateiro.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>232.334,4595</td><td>8.378.588,8224</td><td>303°48'40"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>232.336,6853</td><td>8.378.592,1459</td><td>33°48'39"</td><td>4,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>232.340,8397</td><td>8.378.589,3636</td><td>123°48'40"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>232.338,6139</td><td>8.378.586,0401</td><td>213°48'39"</td><td>4,00</td></tr>
+<tr><td colspan="6">Área: 20,00m²<br>Perímetro: 18,00m</td></tr>
+</table>

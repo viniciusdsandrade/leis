@@ -42,7 +42,14 @@ ANEXO ÚNICO
 
 TABELA DE DIÁRIAS
 
-<table> <tbody> <tr> <td rowspan="2"> <p>NÍVEIS</p> </td> <td colspan="2"> <p>VALOR DAS DIÁRIAS</p> </td> </tr> <tr> <td> <p>No Estado</p> </td> <td> <p>Fora do Estado</p> </td> </tr> <tr> <td> <p>Governador e Vice Governador do Estado</p> </td> <td> <p>-</p> </td> <td> <p>634.779</p> </td> </tr> <tr> <td> <p>Secretário de Estado, Chefes da Casa Civil e Militar, Procuradores Gerais do Estado e da Justiça.</p> </td> <td> <p>336.235</p> </td> <td> <p>440.168</p> </td> </tr> <tr> <td> <p>Diretor do Departamento das Municipalidades, Sub-Chefes da Casa Civil e Militar, cargos em Comissão – níveis DAS-3 a DAS-6.</p> </td> <td> <p>252.176</p> </td> <td> <p>336.235</p> </td> </tr> <tr> <td> <p>Cargos em Comissão DAS-1 e DAS-2, Funções Gratificadas, demais servidores, inclusive contratados.</p> </td> <td> <p>168.118</p> </td> <td> <p>252.175</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td rowspan="2">NÍVEIS</td><td colspan="2">VALOR DAS DIÁRIAS</td></tr>
+<tr><td>No Estado</td><td>Fora do Estado</td></tr>
+<tr><td>Governador e Vice Governador do Estado</td><td>-</td><td>634.779</td></tr>
+<tr><td>Secretário de Estado, Chefes da Casa Civil e Militar, Procuradores Gerais do Estado e da Justiça.</td><td>336.235</td><td>440.168</td></tr>
+<tr><td>Diretor do Departamento das Municipalidades, Sub-Chefes da Casa Civil e Militar, cargos em Comissão – níveis DAS-3 a DAS-6.</td><td>252.176</td><td>336.235</td></tr>
+<tr><td>Cargos em Comissão DAS-1 e DAS-2, Funções Gratificadas, demais servidores, inclusive contratados.</td><td>168.118</td><td>252.175</td></tr>
+</table>
 
 alimentação bem como de outros indispensáveis à permanência do servidor fora de sua sede de trabalho, vigentes no território nacional, com vistas à adequação, se for o caso, dos padrões de diárias estabelecidos na forma deste Decreto.
 

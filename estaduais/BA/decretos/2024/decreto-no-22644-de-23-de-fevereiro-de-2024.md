@@ -46,4 +46,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO (Alterado pelo Decreto  nº 23.054 de 06 de setembro de 2024.)</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE da Urbis I<br> 			MUNICÍPIO: Candeias - Bahia<br> 			LOCALIDADE: Rua B, Caminho 14, Urbis I</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>550.819,8873</p> 			</td> 			<td> 			<p>8.600.726,3727</p> 			</td> 			<td> 			<p>293°05'17"</p> 			</td> 			<td> 			<p>9,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>550.811,6082</p> 			</td> 			<td> 			<p>8.600.729,9020</p> 			</td> 			<td> 			<p>23°05'16"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>550.817,4903</p> 			</td> 			<td> 			<p>8.600.743,7006</p> 			</td> 			<td> 			<p>113°05'16"</p> 			</td> 			<td> 			<p>9,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>550.825,7695</p> 			</td> 			<td> 			<p>8.600.740,1713</p> 			</td> 			<td> 			<p>203°05'17"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 135,00m²<br> 			Perímetro: 48,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO (Alterado pelo Decreto nº 23.054 de 06 de setembro de 2024.)</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE da Urbis I<br>MUNICÍPIO: Candeias - Bahia<br>LOCALIDADE: Rua B, Caminho 14, Urbis I</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>550.819,8873</td><td>8.600.726,3727</td><td>293°05'17"</td><td>9,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>550.811,6082</td><td>8.600.729,9020</td><td>23°05'16"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>550.817,4903</td><td>8.600.743,7006</td><td>113°05'16"</td><td>9,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>550.825,7695</td><td>8.600.740,1713</td><td>203°05'17"</td><td>15,00</td></tr>
+<tr><td colspan="6">Área: 135,00m²<br>Perímetro: 48,00m</td></tr>
+</table>

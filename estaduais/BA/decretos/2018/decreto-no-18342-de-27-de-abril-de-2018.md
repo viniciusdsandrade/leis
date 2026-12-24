@@ -42,6 +42,33 @@ Wilson Alves de Brito Filho
 
 Secretário de Infraestrutura Hídrica e Saneamento em exercício
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ANEXO I</strong></p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: Adutora de Água Bruta</p>  <p>MUNICÍPIO: Potiraguá - Bahia</p>  <p>LOCALIDADE: Fazenda Boa Nova, Distrito de Itaimbé</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>P-08 - P-11</p> </td> <td> <p>8.260.377,3198</p> </td> <td> <p>442.975,9699</p> </td> <td> <p>164°52'43"</p> </td> <td> <p>45,73</p> </td> </tr> <tr> <td> <p>P-11 - P-12</p> </td> <td> <p>8.260.336,1597</p> </td> <td> <p>442.981,9595</p> </td> <td> <p>171°43'13"</p> </td> <td> <p>41,59</p> </td> </tr> <tr> <td> <p>P-12 - P-13</p> </td> <td> <p>8.260.298,4957</p> </td> <td> <p>442.984,5599</p> </td> <td> <p>176°03'02"</p> </td> <td> <p>37,75</p> </td> </tr> <tr> <td> <p>P-13 - P-14</p> </td> <td> <p>8.260.158,9951</p> </td> <td> <p>443.021,9839</p> </td> <td> <p>164°58'58"</p> </td> <td> <p>144,43</p> </td> </tr> <tr> <td> <p>P-14 - P-15</p> </td> <td> <p>8.260.040,3270</p> </td> <td> <p>443.012,3291</p> </td> <td> <p>184°39'05"</p> </td> <td> <p>119,06</p> </td> </tr> <tr> <td> <p>P-15 - P-16</p> </td> <td> <p>8.260.040,8787</p> </td> <td> <p>443.008,3608</p> </td> <td> <p>277°54'53"</p> </td> <td> <p>4,01</p> </td> </tr> <tr> <td> <p>P-16 - P-17</p> </td> <td> <p>8.260.158,6284</p> </td> <td> <p>443.017,9408</p> </td> <td> <p>04°39'05"</p> </td> <td> <p>118,14</p> </td> </tr> <tr> <td> <p>P-17 - P-18</p> </td> <td> <p>8.260.297,8336</p> </td> <td> <p>442.980,5961</p> </td> <td> <p>344°58'58"</p> </td> <td> <p>144,13</p> </td> </tr> <tr> <td> <p>P-18 - P-19</p> </td> <td> <p>8.260.376,5071</p> </td> <td> <p>442.972,0460</p> </td> <td> <p>353°47'51"</p> </td> <td> <p>79,14</p> </td> </tr> <tr> <td> <p>P-19 - P-09</p> </td> <td> <p>8.260.420,1054</p> </td> <td> <p>442.960,2647</p> </td> <td> <p>344°52'43"</p> </td> <td> <p>45,16</p> </td> </tr> <tr> <td> <p>P-09 - P-08</p> </td> <td> <p>8.260.421,4680</p> </td> <td> <p>442.964,0400</p> </td> <td> <p>70°09'10"</p> </td> <td> <p>4,01</p> </td> </tr> <tr> <td colspan="5"> <p>Área Total: 1.609,48m²</p>  <p>Perímetro: 783,16m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Adutora de Água Bruta<br>MUNICÍPIO: Potiraguá - Bahia<br>LOCALIDADE: Fazenda Boa Nova, Distrito de Itaimbé</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P-08 - P-11</td><td>8.260.377,3198</td><td>442.975,9699</td><td>164°52'43"</td><td>45,73</td></tr>
+<tr><td>P-11 - P-12</td><td>8.260.336,1597</td><td>442.981,9595</td><td>171°43'13"</td><td>41,59</td></tr>
+<tr><td>P-12 - P-13</td><td>8.260.298,4957</td><td>442.984,5599</td><td>176°03'02"</td><td>37,75</td></tr>
+<tr><td>P-13 - P-14</td><td>8.260.158,9951</td><td>443.021,9839</td><td>164°58'58"</td><td>144,43</td></tr>
+<tr><td>P-14 - P-15</td><td>8.260.040,3270</td><td>443.012,3291</td><td>184°39'05"</td><td>119,06</td></tr>
+<tr><td>P-15 - P-16</td><td>8.260.040,8787</td><td>443.008,3608</td><td>277°54'53"</td><td>4,01</td></tr>
+<tr><td>P-16 - P-17</td><td>8.260.158,6284</td><td>443.017,9408</td><td>04°39'05"</td><td>118,14</td></tr>
+<tr><td>P-17 - P-18</td><td>8.260.297,8336</td><td>442.980,5961</td><td>344°58'58"</td><td>144,13</td></tr>
+<tr><td>P-18 - P-19</td><td>8.260.376,5071</td><td>442.972,0460</td><td>353°47'51"</td><td>79,14</td></tr>
+<tr><td>P-19 - P-09</td><td>8.260.420,1054</td><td>442.960,2647</td><td>344°52'43"</td><td>45,16</td></tr>
+<tr><td>P-09 - P-08</td><td>8.260.421,4680</td><td>442.964,0400</td><td>70°09'10"</td><td>4,01</td></tr>
+<tr><td colspan="5">Área Total: 1.609,48m²<br>Perímetro: 783,16m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ANEXO II</strong></p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: Adutora de Água Bruta</p>  <p>MUNICÍPIO: Potiraguá - Bahia</p>  <p>LOCALIDADE: Fazenda Boa Nova, Distrito de Itaimbé</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>P-22 - P-26</p> </td> <td> <p>8.259.716,1544</p> </td> <td> <p>443053,4372</p> </td> <td> <p>189°59'38"</p> </td> <td> <p>35,81</p> </td> </tr> <tr> <td> <p>P-26 - P-27</p> </td> <td> <p>8.259.556,3719</p> </td> <td> <p>442973,0054</p> </td> <td> <p>206°43'12"</p> </td> <td> <p>178,88</p> </td> </tr> <tr> <td> <p>P-27 - P-28</p> </td> <td> <p>8.259.517,7943</p> </td> <td> <p>442925,8457</p> </td> <td> <p>230°42'58"</p> </td> <td> <p>60,93</p> </td> </tr> <tr> <td> <p>P-28 - P-29</p> </td> <td> <p>8.259.519,6374</p> </td> <td> <p>442921,4367</p> </td> <td> <p>292°41'10"</p> </td> <td> <p>4,78</p> </td> </tr> <tr> <td> <p>P-29 - P-30</p> </td> <td> <p>8.259.558,9438</p> </td> <td> <p>442969,8320</p> </td> <td> <p>50°55'00"</p> </td> <td> <p>62,35</p> </td> </tr> <tr> <td> <p>P-30 - P-31</p> </td> <td> <p>8.259.717,4082</p> </td> <td> <p>443049,5966</p> </td> <td> <p>26°43'08"</p> </td> <td> <p>177,41</p> </td> </tr> <tr> <td> <p>P-31 - P-23</p> </td> <td> <p>8.259.751,3177</p> </td> <td> <p>443055,5720</p> </td> <td> <p>09°59'38"</p> </td> <td> <p>34,43</p> </td> </tr> <tr> <td> <p>P-23 - P-22</p> </td> <td> <p>8.259.751,4191</p> </td> <td> <p>443059,6515</p> </td> <td> <p>88°34'35"</p> </td> <td> <p>4,08</p> </td> </tr> <tr> <td colspan="5"> <p>Área Total: 1.104,86m²</p>  <p>Perímetro: 558,67m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Adutora de Água Bruta<br>MUNICÍPIO: Potiraguá - Bahia<br>LOCALIDADE: Fazenda Boa Nova, Distrito de Itaimbé</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P-22 - P-26</td><td>8.259.716,1544</td><td>443053,4372</td><td>189°59'38"</td><td>35,81</td></tr>
+<tr><td>P-26 - P-27</td><td>8.259.556,3719</td><td>442973,0054</td><td>206°43'12"</td><td>178,88</td></tr>
+<tr><td>P-27 - P-28</td><td>8.259.517,7943</td><td>442925,8457</td><td>230°42'58"</td><td>60,93</td></tr>
+<tr><td>P-28 - P-29</td><td>8.259.519,6374</td><td>442921,4367</td><td>292°41'10"</td><td>4,78</td></tr>
+<tr><td>P-29 - P-30</td><td>8.259.558,9438</td><td>442969,8320</td><td>50°55'00"</td><td>62,35</td></tr>
+<tr><td>P-30 - P-31</td><td>8.259.717,4082</td><td>443049,5966</td><td>26°43'08"</td><td>177,41</td></tr>
+<tr><td>P-31 - P-23</td><td>8.259.751,3177</td><td>443055,5720</td><td>09°59'38"</td><td>34,43</td></tr>
+<tr><td>P-23 - P-22</td><td>8.259.751,4191</td><td>443059,6515</td><td>88°34'35"</td><td>4,08</td></tr>
+<tr><td colspan="5">Área Total: 1.104,86m²<br>Perímetro: 558,67m</td></tr>
+</table>

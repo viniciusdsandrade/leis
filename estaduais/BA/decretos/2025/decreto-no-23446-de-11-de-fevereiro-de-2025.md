@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Acesso ao Reservatório Apoiado de Distribuição 100m³<br> 			MUNICÍPIO: Floresta Azul – Bahia<br> 			LOCALIDADE: Fazenda Serra Azul, localidade de Ribeirão dos Índios</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>422.033,2415</p> 			</td> 			<td> 			<p>8.360.139,8930</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>422.038,2415</p> 			</td> 			<td> 			<p>8.360.139,8930</p> 			</td> 			<td> 			<p>183°01'55"</p> 			</td> 			<td> 			<p>251,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>422.024,9509</p> 			</td> 			<td> 			<p>8.359.888,9629</p> 			</td> 			<td> 			<p>286°56'34"</p> 			</td> 			<td> 			<p>5,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>422.020,0234</p> 			</td> 			<td> 			<p>8.359.890,4640</p> 			</td> 			<td> 			<p>3°02'01"</p> 			</td> 			<td> 			<p>249,78</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.252,65m²<br> 			Perímetro: 511,20m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Acesso ao Reservatório Apoiado de Distribuição 100m³<br>MUNICÍPIO: Floresta Azul – Bahia<br>LOCALIDADE: Fazenda Serra Azul, localidade de Ribeirão dos Índios</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>422.033,2415</td><td>8.360.139,8930</td><td>90°00'00"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>422.038,2415</td><td>8.360.139,8930</td><td>183°01'55"</td><td>251,28</td></tr>
+<tr><td>V3</td><td>V4</td><td>422.024,9509</td><td>8.359.888,9629</td><td>286°56'34"</td><td>5,15</td></tr>
+<tr><td>V4</td><td>V1</td><td>422.020,0234</td><td>8.359.890,4640</td><td>3°02'01"</td><td>249,78</td></tr>
+<tr><td colspan="6">Área: 1.252,65m²<br>Perímetro: 511,20m</td></tr>
+</table>

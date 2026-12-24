@@ -17,7 +17,9 @@ PORTARIA Nº 028 DE 27 DE AGOSTO DE 2018
 
 **O CHEFE DE GABINETE DO GOVERNADOR**, no uso de suas atribuições, com base no art.116, da Lei Estadual nº 6.677/94, resolve AVERBAR, nos registros funcionais da servidora do Quadro de Pessoal do Gabinete do Governador abaixo relacionado, o tempo de serviço prestado à Administração Pública Estadual:
 
-<table> <tbody> <tr> <td> <p><strong>Processo</strong></p> </td> <td> <p><strong>Matrícula</strong></p> </td> <td> <p><strong>Nome</strong></p> </td> <td> <p><strong>Cargo/Função</strong></p> </td> <td> <p><strong>Órgão</strong></p> </td> <td> <p><strong>Poder/Esfera</strong></p> </td> <td> <p><strong>Data Início</strong></p> </td> <td> <p><strong>Data Fim</strong></p> </td> <td> <p><strong>Finalidade</strong></p> </td> </tr> <tr> <td> <p>0100180013681</p> </td> <td> <p>01.596.003-7</p> </td> <td> <p>MAIARA COSTA</p>  <p>DOS SANTOS</p> </td> <td> <p>Assist. de Atividades Administrativas pelo REDA</p> </td> <td> <p>SAEB</p>   </td> <td> <p>Executivo Estadual</p>   </td> <td> <p>19.03.2013</p>   </td> <td> <p>29.02.2016</p>   </td> <td> <p>Grat. Adicional por Tempo de Serviço.</p>   </td> </tr> </tbody> </table>
+| **Processo** | **Matrícula** | **Nome** | **Cargo/Função** | **Órgão** | **Poder/Esfera** | **Data Início** | **Data Fim** | **Finalidade** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0100180013681 | 01.596.003-7 | MAIARA COSTA<br>DOS SANTOS | Assist. de Atividades Administrativas pelo REDA | SAEB | Executivo Estadual | 19.03.2013 | 29.02.2016 | Grat. Adicional por Tempo de Serviço. |
 
 CÍCERO DE CARVALHO MONTEIRO
 

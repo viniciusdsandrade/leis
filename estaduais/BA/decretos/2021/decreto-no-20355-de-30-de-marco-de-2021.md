@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-01<br> 			MUNICÍPIO: Capim Grosso - Bahia<br> 			LOCALIDADE: Avenida Ayrton Senna, Bairro Vicente Ferreira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>389.652,4400</p> 			</td> 			<td> 			<p>8.742.561,1700</p> 			</td> 			<td> 			<p>125º07'09"</p> 			</td> 			<td> 			<p>       40,26 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>389.685,3700</p> 			</td> 			<td> 			<p>8.742.538,0100</p> 			</td> 			<td> 			<p>215º14'37"</p> 			</td> 			<td> 			<p>       60,25 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>389.650,6000</p> 			</td> 			<td> 			<p>8.742.488,8000</p> 			</td> 			<td> 			<p>304º23'36"</p> 			</td> 			<td> 			<p>       46,10 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>389.612,5600</p> 			</td> 			<td> 			<p>8.742.514,8400</p> 			</td> 			<td> 			<p>40º43'17"</p> 			</td> 			<td> 			<p>       61,13 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 2.613,31m²<br> 			Perímetro: 207,74m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-01<br>MUNICÍPIO: Capim Grosso - Bahia<br>LOCALIDADE: Avenida Ayrton Senna, Bairro Vicente Ferreira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>389.652,4400</td><td>8.742.561,1700</td><td>125º07'09"</td><td>40,26</td></tr>
+<tr><td>V2</td><td>V3</td><td>389.685,3700</td><td>8.742.538,0100</td><td>215º14'37"</td><td>60,25</td></tr>
+<tr><td>V3</td><td>V4</td><td>389.650,6000</td><td>8.742.488,8000</td><td>304º23'36"</td><td>46,10</td></tr>
+<tr><td>V4</td><td>V1</td><td>389.612,5600</td><td>8.742.514,8400</td><td>40º43'17"</td><td>61,13</td></tr>
+<tr><td colspan="6">Área: 2.613,31m²<br>Perímetro: 207,74m</td></tr>
+</table>

@@ -17,7 +17,9 @@ PORTARIA Nº 00030481 DE 19 DE MARÇO DE 2019
 
 O(A) Secretário de Estado do(a) CASA CIVIL - CASA CIVIL, no uso de suas atribuições e tendo em vista o disposto no(a) ART. 116 DA LEI Nº 6.677/1994, resolve averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) CASA CIVIL, o tempo de serviço prestado à Administração Pública:
 
-<table> <tbody> <tr> <td> <p>Matrícula</p> </td> <td> <p>Nome</p> </td> <td> <p>Cargo</p> </td> <td> <p>Órgão</p> </td> <td> <p>Poder/Esfera</p> </td> <td> <p>Data Início</p> </td> <td> <p>Data Fim</p> </td> <td> <p>Finalidade</p> </td> </tr> <tr> <td> <p>14643698</p> </td> <td> <p>FRANCINE MARIOLGA DOS REIS GUEDES</p> </td> <td> <p>DAS2D COORDENADOR CONTROLE INTERNO II</p> </td> <td> <p>SEMA</p> </td> <td> <p>Executivo/Estado</p> </td> <td> <p>05.05.2011</p> </td> <td> <p>30.05.2013</p> </td> <td> <p></p> </td> </tr> </tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim | Finalidade |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 14643698 | FRANCINE MARIOLGA DOS REIS GUEDES | DAS2D COORDENADOR CONTROLE INTERNO II | SEMA | Executivo/Estado | 05.05.2011 | 30.05.2013 |  |
 
 BRUNO DAUSTER
 

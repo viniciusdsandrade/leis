@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Captação<br> 			MUNICÍPIO: Utinga - Bahia<br> 			LOCALIDADE: Fazenda Sohen</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>264.002,780</p> 			</td> 			<td> 			<p>8.669.696,830</p> 			</td> 			<td> 			<p>107°44'55"</p> 			</td> 			<td> 			<p>33,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>264.034,210</p> 			</td> 			<td> 			<p>8.669.686,770</p> 			</td> 			<td> 			<p>197°44'33"</p> 			</td> 			<td> 			<p>23,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>264.027,200</p> 			</td> 			<td> 			<p>8.669.664,861</p> 			</td> 			<td> 			<p>287°45'49"</p> 			</td> 			<td> 			<p>33,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>263.995,770</p> 			</td> 			<td> 			<p>8.669.674,930</p> 			</td> 			<td> 			<p>17°44'58"</p> 			</td> 			<td> 			<p>22,99</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 759,01m²<br> 			Perímetro: 111,99m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Captação<br>MUNICÍPIO: Utinga - Bahia<br>LOCALIDADE: Fazenda Sohen</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>264.002,780</td><td>8.669.696,830</td><td>107°44'55"</td><td>33,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>264.034,210</td><td>8.669.686,770</td><td>197°44'33"</td><td>23,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>264.027,200</td><td>8.669.664,861</td><td>287°45'49"</td><td>33,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>263.995,770</td><td>8.669.674,930</td><td>17°44'58"</td><td>22,99</td></tr>
+<tr><td colspan="6">Área: 759,01m²<br>Perímetro: 111,99m</td></tr>
+</table>

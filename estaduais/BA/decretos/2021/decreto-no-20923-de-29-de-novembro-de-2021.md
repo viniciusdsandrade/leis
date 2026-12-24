@@ -47,4 +47,12 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 6.619,6689m²<br> 			LOCALIDADE: Av. Tancredo Neves, s/n<br> 			MUNICÍPIO: Ilhéus - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>   P-01</p> 			</td> 			<td> 			<p>8.361.063,104</p> 			</td> 			<td> 			<p>496.973,226</p> 			</td> 			<td> 			<p>98°11'22"</p> 			</td> 			<td> 			<p>97,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8.361.049,228</p> 			</td> 			<td> 			<p>497.069,646</p> 			</td> 			<td> 			<p>186°43'19"</p> 			</td> 			<td> 			<p>67,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8.360.982,004</p> 			</td> 			<td> 			<p>497.061,723</p> 			</td> 			<td> 			<p>277°06'43"</p> 			</td> 			<td> 			<p>95,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8.360.993,843</p> 			</td> 			<td> 			<p>496.966,836</p> 			</td> 			<td> 			<p>  5°16'18"</p> 			</td> 			<td> 			<p>69,56</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 330,28m<br> 			Área Total: 6.619,6689m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 6.619,6689m²<br>LOCALIDADE: Av. Tancredo Neves, s/n<br>MUNICÍPIO: Ilhéus - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte</strong><br><strong>(m)</strong></td><td><strong>Coord.Leste</strong><br><strong>(m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8.361.063,104</td><td>496.973,226</td><td>98°11'22"</td><td>97,41</td></tr>
+<tr><td>P-02</td><td>8.361.049,228</td><td>497.069,646</td><td>186°43'19"</td><td>67,69</td></tr>
+<tr><td>P-03</td><td>8.360.982,004</td><td>497.061,723</td><td>277°06'43"</td><td>95,62</td></tr>
+<tr><td>P-04</td><td>8.360.993,843</td><td>496.966,836</td><td>5°16'18"</td><td>69,56</td></tr>
+<tr><td colspan="5">Perímetro: 330,28m<br>Área Total: 6.619,6689m²</td></tr>
+</table>

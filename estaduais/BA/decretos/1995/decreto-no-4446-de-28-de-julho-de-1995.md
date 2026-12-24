@@ -22,23 +22,44 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento da Seguridade, na Secretaria do Trabalho e Ação Social,o crédito suplementar no valor de R$565.000,00 (quinhentos e sessenta e cinco mil reais), a ser consignado aos seguintes projetos:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15814835.917</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>350.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814835.919</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>215.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>565.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 21.02 | 15814835.917 | 3.4.00.00 | 350.000 |
+|  | 15814835.919 | 3.4.00.00 | 215.000 |
+|  |  | TOTAL | 565.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Análitico vigente do Poder Executivo da Seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15814835.917</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>350.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814835.919</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>215.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>565.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.02 | 15814835.917 | 3.4.11.41 | 00 | 350.000 |
+|  | 15814835.919 | 3.4.11.41 | 00 | 215.000 |
+|  |  |  | TOTAL | 565.000 |
 
 **Art. 2º** As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>90.00</p>   </td>   <td>   <p>98989989.000</p>   </td>   <td>   <p>9.0.00.00</p>   </td>   <td>   <p>39</p>   </td>   <td>   <p>565.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>565.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 90.00 | 98989989.000 | 9.0.00.00 | 39 | 565.000 |
+|  |  |  | TOTAL | 565.000 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente da Fundação da Criança e do Adolescente - FUNDAC, o crédito suplementar que será consignado aos seguintes projetos:
 
-<table>  <tr>   <td>   <p>ENTIDADE </p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.70</p>   </td>   <td>   <p>15814833.967</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814833.988</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>150.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814833.969</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>215.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>565.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 21.70 | 15814833.967 | 3.4.00.00 | 200.000 |
+|  | 15814833.988 | 3.4.00.00 | 150.000 |
+|  | 15814833.969 | 3.4.00.00 | 215.000 |
+|  |  | TOTAL | 565.000 |
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE </p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.70</p>   </td>   <td>   <p>15814833.967</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814833.988</p>   </td>   <td>   <p>3.4.90.43</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>150.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814833.969</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>215.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>565.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.70 | 15814833.967 | 3.4.90.39 | 00 | 200.000 |
+|  | 15814833.988 | 3.4.90.43 | 00 | 150.000 |
+|  | 15814833.969 | 3.4.90.39 | 00 | 215.000 |
+|  |  |  | TOTAL | 565.000 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta de recursos oriundos do excesso de arrecadação da Entidade, no corrente exercício conforme consta do processo nº 19.265/95 SEPLANTEC.
 

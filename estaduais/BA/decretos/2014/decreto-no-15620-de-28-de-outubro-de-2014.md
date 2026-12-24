@@ -44,4 +44,14 @@ Secretário de Infra-Estrutura
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td colspan="3"> <p>Passagem do Gasoduto Itabuna - Ilhéus na comunidade de Banco da Vitoria</p> </td> </tr> <tr> <td colspan="3"> <p>PONTOS DA POLIGONAL DA SERVIDÃO ADMINISTRATIVA<br> COORDENADAS  U T M   SAD 69</p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>ESTE</p> </td> <td> <p>NORTE</p> </td> </tr> <tr> <td> <p>P1</p> </td> <td> <p>489.904,0530</p> </td> <td> <p>8.365.799,6184</p> </td> </tr> <tr> <td> <p>P2</p> </td> <td> <p>489.894,9608</p> </td> <td> <p>8.365.802,6472</p> </td> </tr> <tr> <td> <p>P3</p> </td> <td> <p>489.908,1272</p> </td> <td> <p>8.365.789,6807</p> </td> </tr> <tr> <td> <p>P4</p> </td> <td> <p>489.825,5882</p> </td> <td> <p>8.365.708,3315</p> </td> </tr> <tr> <td> <p>P5</p> </td> <td> <p>489.821,9440</p> </td> <td> <p>8.365.711,7550</p> </td> </tr> <tr> <td> <p>P6</p> </td> <td> <p>489.818,2998</p> </td> <td> <p>8.365.715,1785</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">Passagem do Gasoduto Itabuna - Ilhéus na comunidade de Banco da Vitoria</td></tr>
+<tr><td colspan="3">PONTOS DA POLIGONAL DA SERVIDÃO ADMINISTRATIVA<br>COORDENADAS U T M SAD 69</td></tr>
+<tr><td>PONTO</td><td>ESTE</td><td>NORTE</td></tr>
+<tr><td>P1</td><td>489.904,0530</td><td>8.365.799,6184</td></tr>
+<tr><td>P2</td><td>489.894,9608</td><td>8.365.802,6472</td></tr>
+<tr><td>P3</td><td>489.908,1272</td><td>8.365.789,6807</td></tr>
+<tr><td>P4</td><td>489.825,5882</td><td>8.365.708,3315</td></tr>
+<tr><td>P5</td><td>489.821,9440</td><td>8.365.711,7550</td></tr>
+<tr><td>P6</td><td>489.818,2998</td><td>8.365.715,1785</td></tr>
+</table>

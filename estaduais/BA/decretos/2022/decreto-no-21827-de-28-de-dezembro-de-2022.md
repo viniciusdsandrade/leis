@@ -45,4 +45,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço 07<br> 			MUNICÍPIO: Dias D’Ávila - Bahia<br> 			LOCALIDADE: Km 22 da Estrada do Jordão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Ângulo</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>591.216,00</p> 			</td> 			<td> 			<p>8.607.149,00</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>591.236,00</p> 			</td> 			<td> 			<p>8.607.149,00</p> 			</td> 			<td> 			<p>1°47'24"</p> 			</td> 			<td> 			<p>32,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>591.237,00</p> 			</td> 			<td> 			<p>8.607.181,00</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>591.217,00</p> 			</td> 			<td> 			<p>8.607.181,00</p> 			</td> 			<td> 			<p>181°47'24"</p> 			</td> 			<td> 			<p>32,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 640,00m²<br> 			Perímetro: 104,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço 07<br>MUNICÍPIO: Dias D’Ávila - Bahia<br>LOCALIDADE: Km 22 da Estrada do Jordão</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Ângulo</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>591.216,00</td><td>8.607.149,00</td><td>90°00'00"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>591.236,00</td><td>8.607.149,00</td><td>1°47'24"</td><td>32,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>591.237,00</td><td>8.607.181,00</td><td>270°00'00"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>591.217,00</td><td>8.607.181,00</td><td>181°47'24"</td><td>32,00</td></tr>
+<tr><td colspan="6">Área: 640,00m²<br>Perímetro: 104,00m</td></tr>
+</table>

@@ -42,6 +42,22 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br> MUNICÍPIO: COCOS<br> LOCALIDADE: VÁRZEA GRANDE<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8444073,29</p> </td> <td> <p>553714,15</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8444073,29</p> </td> <td> <p>553721,15</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8444066,29</p> </td> <td> <p>553721,15</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8444066,29</p> </td> <td> <p>553714,15</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha<br> Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: COCOS<br>LOCALIDADE: VÁRZEA GRANDE<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8444073,29</td><td>553714,15</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8444073,29</td><td>553721,15</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8444066,29</td><td>553721,15</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8444066,29</td><td>553714,15</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br> MUNICÍPIO: COCOS<br> LOCALIDADE: VÁRZEA GRANDE<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8447028,12</p> </td> <td> <p>555430,12</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8447028,12</p> </td> <td> <p>555437,12</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8447021,12</p> </td> <td> <p>555437,12</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8447021,12</p> </td> <td> <p>555430,12</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha<br> Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: COCOS<br>LOCALIDADE: VÁRZEA GRANDE<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8447028,12</td><td>555430,12</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8447028,12</td><td>555437,12</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8447021,12</td><td>555437,12</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8447021,12</td><td>555430,12</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>

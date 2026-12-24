@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>ENTRE RIOS - CHAPADA</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>605237,5</p>   </td>   <td>   <p>8666704,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>605230,5</p>   </td>   <td>   <p>8666704,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>605230,5</p>   </td>   <td>   <p>8666697,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>605237,5</p>   </td>   <td>   <p>8666697,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">ENTRE RIOS - CHAPADA<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>605237,5</td><td>8666704,5</td><td>7,00</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>605230,5</td><td>8666704,5</td><td>7,00</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>605230,5</td><td>8666697,5</td><td>7,00</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>605237,5</td><td>8666697,5</td><td>7,00</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>ENTRE RIOS - CHAPADA</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>  608572,5</p>   </td>   <td>   <p>8666748,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>  608565,5</p>   </td>   <td>   <p>8666748,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>  608565,5</p>   </td>   <td>   <p>8666741,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>  608572,5</p>   </td>   <td>   <p>8666741,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">ENTRE RIOS - CHAPADA<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>608572,5</td><td>8666748,5</td><td>7,00</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>608565,5</td><td>8666748,5</td><td>7,00</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>608565,5</td><td>8666741,5</td><td>7,00</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>608572,5</td><td>8666741,5</td><td>7,00</td><td>360º</td></tr>
+</table>

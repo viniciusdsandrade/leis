@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DO MENDES - DIOLINO II</p>   <p>ÁREA - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>821312,5</p>   </td>   <td>   <p>8700072,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>821305,5</p>   </td>   <td>   <p>8700072,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>821305,5</p>   </td>   <td>   <p>8700065,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>821312,5</p>   </td>   <td>   <p>8700065,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DO MENDES - DIOLINO II<br>ÁREA - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>821312,5</td><td>8700072,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>821305,5</td><td>8700072,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>821305,5</td><td>8700065,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>821312,5</td><td>8700065,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>BARRA DO MENDES - PONTA DA VÁRZEA III</p>   <p>ÁREA - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>822925,5</p>   </td>   <td>   <p>8678701,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>822918,5</p>   </td>   <td>   <p>8678701,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>822918,5</p>   </td>   <td>   <p>8678694,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>822925,5</p>   </td>   <td>   <p>8678694,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BARRA DO MENDES - PONTA DA VÁRZEA III<br>ÁREA - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>822925,5</td><td>8678701,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>822918,5</td><td>8678701,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>822918,5</td><td>8678694,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>822925,5</td><td>8678694,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

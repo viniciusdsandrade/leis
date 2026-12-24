@@ -42,6 +42,24 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO I</strong></p> <p> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: COCOS</p> <p>LOCALIDADE: DESTERRO UM</p> <p>DATUM: WGS-84      </p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8438916,46</p> </td> <td> <p>553002,03</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8438916,46</p> </td> <td> <p>553009,03</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8438909,46</p> </td> <td> <p>553009,03</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8438909,46</p> </td> <td> <p>553002,03</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: COCOS<br>LOCALIDADE: DESTERRO UM<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8438916,46</td><td>553002,03</td><td>90º00'00"</td><td>7,00m</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8438916,46</td><td>553009,03</td><td>180º00'00"</td><td>7,00m</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8438909,46</td><td>553009,03</td><td>270º00'00"</td><td>7,00m</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8438909,46</td><td>553002,03</td><td>360º00'00"</td><td>7,00m</td><td></td></tr>
+<tr><td colspan="7">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO II</strong></p> <p> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: COCOS</p> <p>LOCALIDADE: DESTERRO UM</p> <p>DATUM: WGS-84      </p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8438400,58</p> </td> <td> <p>554344,06</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8438400,58</p> </td> <td> <p>554351,06</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8438393,58</p> </td> <td> <p>554351,06</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8438393,58</p> </td> <td> <p>554344,06</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: COCOS<br>LOCALIDADE: DESTERRO UM<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8438400,58</td><td>554344,06</td><td>90º00'00"</td><td>7,00m</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8438400,58</td><td>554351,06</td><td>180º00'00"</td><td>7,00m</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8438393,58</td><td>554351,06</td><td>270º00'00"</td><td>7,00m</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8438393,58</td><td>554344,06</td><td>360º00'00"</td><td>7,00m</td><td></td></tr>
+<tr><td colspan="7">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>

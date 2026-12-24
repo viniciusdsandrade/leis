@@ -26,7 +26,8 @@ D E C R E T A
 
 **Art. 2º** - Fica incluído o item 3.17 ao Anexo 1 do Regulamento do ICMS, Decreto nº 13.780, de 16 de março de 2012, com a seguinte redação:
 
-<table>  <tr>   <td>   <p>3.17</p>   </td>   <td>   <p> </p>   </td>   <td>   <p>2208.9</p>   </td>   <td>   <p>Bebida refrescante com teor   alcoólico inferior a 8%</p>   </td>   <td>   <p>-</p>   </td>   <td>   <p>-</p>   </td>   <td>   <p>69,70% (Aliq. 4%) </p>   <p>64,40% (Alíq. 7%) </p>   <p>55,56% (Alíq. 12%) </p>   </td>   <td>   <p>29,04%</p>   </td>  </tr>   </table>
+| 3.17 | 2208.9 | Bebida refrescante com teor alcoólico inferior a 8% | - | - | 69,70% (Aliq. 4%)<br>64,40% (Alíq. 7%)<br>55,56% (Alíq. 12%) | 29,04% |
+| --- | --- | --- | --- | --- | --- | --- |
 
 **Art. 3º** - Os contribuintes distribuidores, atacadistas ou revendedores, inclusive varejistas, que apurem o imposto pelo regime normal, poderão utilizar como crédito fiscal tanto o valor do imposto da operação normal como o imposto antecipado, relativo às aquisições das mercadorias constantes do item 2 do Anexo 1 do RICMS, exceto bebida refrescante com teor alcoólico inferior a 8% (NCM 2208.9), existentes em estoque no dia 30.09.2016, excluídos do regime de substituição tributária a partir de 01.10.2016.
 

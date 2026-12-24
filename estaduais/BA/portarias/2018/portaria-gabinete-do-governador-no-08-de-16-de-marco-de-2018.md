@@ -17,7 +17,9 @@ PORTARIA Nº 08 DE 16 DE MARÇO DE 2018
 
 O CHEFE DE GABINETE DO GOVERNADOR, no uso de suas atribuições, com base no art. 116, da Lei Estadual nº 6.677/94, resolve AVERBAR, nos registros funcionais da servidora do Quadro de Pessoal do Gabinete do Governador abaixo relacionado, o tempo de serviço prestado à Administração Pública Estadual:
 
-<table> <tbody> <tr> <td> <p>   <strong>Processo</strong></p> </td> <td> <p><strong>Matrícula</strong></p> </td> <td> <p><strong>Nome</strong></p> </td> <td> <p><strong>Cargo/Função</strong></p> </td> <td> <p><strong>Órgão</strong></p> </td> <td> <p><strong>Poder/Esfera</strong></p> </td> <td> <p><strong>Data Início</strong></p> </td> <td> <p><strong>Data Fim</strong></p> </td> <td> <p><strong>Finalidade</strong></p> </td> </tr> <tr> <td> <p>0100180006456</p> </td> <td> <p>01.616.354-9</p> </td> <td> <p>DAIANE ALVES DA SILVA</p> </td> <td> <p>Sec.adm. I, </p>  <p>símbolo DAI-5</p>  <p></p>  <p></p>  <p></p>  <p>Coordenador  III,</p>  <p>símbolo DAI-4</p>  <p></p> </td> <td> <p>SERIN</p>  <p></p>  <p></p>  <p></p>  <p></p>  <p>SEC</p>  <p></p>  <p></p>  <p></p> </td> <td> <p>Executivo Estadual</p>  <p></p>  <p></p>  <p></p>  <p>Executivo Estadual</p>  <p></p> </td> <td> <p>15.10.2010</p>  <p></p>  <p></p>  <p></p>  <p></p>  <p>30.08.2016</p>  <p></p>  <p></p>  <p></p> </td> <td> <p>29.08.2016</p>  <p></p>  <p></p>  <p></p>  <p></p>  <p>01.12.2016</p>  <p></p>  <p></p> </td> <td> <p>Grat. Adic.Tempo de Serviço.</p>  <p></p>  <p>Grat. Adic.Tempo de Serviço.</p>  <p></p> </td> </tr> </tbody> </table>
+| **Processo** | **Matrícula** | **Nome** | **Cargo/Função** | **Órgão** | **Poder/Esfera** | **Data Início** | **Data Fim** | **Finalidade** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0100180006456 | 01.616.354-9 | DAIANE ALVES DA SILVA | Sec.adm. I,<br>símbolo DAI-5<br>Coordenador III,<br>símbolo DAI-4 | SERIN<br>SEC | Executivo Estadual<br>Executivo Estadual | 15.10.2010<br>30.08.2016 | 29.08.2016<br>01.12.2016 | Grat. Adic.Tempo de Serviço.<br>Grat. Adic.Tempo de Serviço. |
 
 CÍCERO DE CARVALHO MONTEIRO
 

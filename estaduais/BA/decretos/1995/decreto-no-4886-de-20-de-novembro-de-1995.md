@@ -22,11 +22,19 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Indústria, Comércio e Mineração, o crédito suplementar no valor de R$600.000,00 (seiscentos mil reais), a ser consignado ao projeto e atividade a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>09532905.464</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>09532926.428</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>400.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>600.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 15.02 | 09532905.464 | 4.5.00.00 | 200.000 |
+|  | 09532926.428 | 3.4.00.00 | 400.000 |
+|  |  | TOTAL | 600.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>09532905.464</p>   </td>   <td>   <p>4.5.13.42</p>   </td>   <td>   <p>09</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>09532926.428</p>   </td>   <td>   <p>3.4.13.44</p>   </td>   <td>   <p>09</p>   </td>   <td>   <p>400.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>600.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 15.02 | 09532905.464 | 4.5.13.42 | 09 | 200.000 |
+|  | 09532926.428 | 3.4.13.44 | 09 | 400.000 |
+|  |  | TOTAL |  | 600.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta de recursos oriundos do excesso de arrecadação do Estado, no corrente exercício, conforme demonstrado nos Processos nos 1.761/95 - SEPLANTEC.
 

@@ -28,7 +28,21 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Brejolândia</p>   </td>   <td>   <p>004, de 15 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Brumado</p>   </td>   <td>   <p>3.961, de 28 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Cícero Dantas</p>   </td>   <td>   <p>0011, de 12 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Miguel Calmon</p>   </td>   <td>   <p>350, de 08 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Mortugaba</p>   </td>   <td>   <p>04, de 12 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Mulungú do Morro</p>   </td>   <td>   <p>011, de 19 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Mundo Novo</p>   </td>   <td>   <p>017, de 19 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Muquém do São Francisco</p>   </td>   <td>   <p>005, de 12 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Palmas de Monte Alto</p>   </td>   <td>   <p>11, de 07 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Piritiba</p>   </td>   <td>   <p>1342, de 07 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Presidente Dutra</p>   </td>   <td>   <p>029, de 16 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Quixabeira</p>   </td>   <td>   <p>037, de 16 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Santa Luz</p>   </td>   <td>   <p>024, de 06 de maio de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Brejolândia | 004, de 15 de maio de 2003 |
+| Brumado | 3.961, de 28 de abril de 2003 |
+| Cícero Dantas | 0011, de 12 de março de 2003 |
+| Miguel Calmon | 350, de 08 de maio de 2003 |
+| Mortugaba | 04, de 12 de maio de 2003 |
+| Mulungú do Morro | 011, de 19 de maio de 2003 |
+| Mundo Novo | 017, de 19 de maio de 2003 |
+| Muquém do São Francisco | 005, de 12 de maio de 2003 |
+| Palmas de Monte Alto | 11, de 07 de maio de 2003 |
+| Piritiba | 1342, de 07 de maio de 2003 |
+| Presidente Dutra | 029, de 16 de maio de 2003 |
+| Quixabeira | 037, de 16 de maio de 2003 |
+| Santa Luz | 024, de 06 de maio de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

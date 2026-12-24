@@ -47,4 +47,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 4.649,34m²<br> 			LOCALIDADE: Rua Luiz da Costa Mendonça, s/n, Distrito de Riacho Seco<br> 			MUNICÍPIO: Curaçá - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>9030038,28</p> 			</td> 			<td> 			<p>426331,71</p> 			</td> 			<td> 			<p>175[º]42'43''</p> 			</td> 			<td> 			<p>61,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>9029977,33</p> 			</td> 			<td> 			<p>426336,28</p> 			</td> 			<td> 			<p>265[º]26'37''</p> 			</td> 			<td> 			<p>58,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>9029972,66</p> 			</td> 			<td> 			<p>426277,68</p> 			</td> 			<td> 			<p>175[º]15'30''</p> 			</td> 			<td> 			<p>26,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>9029946,62</p> 			</td> 			<td> 			<p>426279,84</p> 			</td> 			<td> 			<p>266[º]46'46''</p> 			</td> 			<td> 			<p>12,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>9029945,92</p> 			</td> 			<td> 			<p>426267,40</p> 			</td> 			<td> 			<p>355[º]13'11''</p> 			</td> 			<td> 			<p>85,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>9030031,30</p> 			</td> 			<td> 			<p>426260,26</p> 			</td> 			<td> 			<p>84[º]25'14''</p> 			</td> 			<td> 			<p>71,79</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 4.649,34m²<br> 			Perímetro: 315,98m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 4.649,34m²<br>LOCALIDADE: Rua Luiz da Costa Mendonça, s/n, Distrito de Riacho Seco<br>MUNICÍPIO: Curaçá - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>9030038,28</td><td>426331,71</td><td>175[º]42'43''</td><td>61,12</td></tr>
+<tr><td>P-02</td><td>9029977,33</td><td>426336,28</td><td>265[º]26'37''</td><td>58,79</td></tr>
+<tr><td>P-03</td><td>9029972,66</td><td>426277,68</td><td>175[º]15'30''</td><td>26,13</td></tr>
+<tr><td>P-04</td><td>9029946,62</td><td>426279,84</td><td>266[º]46'46''</td><td>12,46</td></tr>
+<tr><td>P-05</td><td>9029945,92</td><td>426267,40</td><td>355[º]13'11''</td><td>85,68</td></tr>
+<tr><td>P-06</td><td>9030031,30</td><td>426260,26</td><td>84[º]25'14''</td><td>71,79</td></tr>
+<tr><td colspan="5">Área Total: 4.649,34m²<br>Perímetro: 315,98m</td></tr>
+</table>

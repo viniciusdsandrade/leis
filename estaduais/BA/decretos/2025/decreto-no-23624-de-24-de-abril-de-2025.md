@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO<br> 			Município: CARINHANHA<br> 			Localidade: ASSENTAMENTO MEL DE ABELHA                               UF: Bahia<br> 			Datum: Sirgas 2000<br> 			Meridiano Central: 45ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8448457,51</p> 			</td> 			<td> 			<p>637296,61</p> 			</td> 			<td> 			<p>100°33'40"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8448455,31</p> 			</td> 			<td> 			<p>637308,41</p> 			</td> 			<td> 			<p>190°34'11"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8448443,52</p> 			</td> 			<td> 			<p>637306,21</p> 			</td> 			<td> 			<p>280°30'51"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8448445,71</p> 			</td> 			<td> 			<p>637294,41</p> 			</td> 			<td> 			<p>10°33'40"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 48,00m<br> 			Área Total: 144,00m² - 0,0144ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO<br>Município: CARINHANHA<br>Localidade: ASSENTAMENTO MEL DE ABELHA UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 45ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8448457,51</td><td>637296,61</td><td>100°33'40"</td><td>12,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8448455,31</td><td>637308,41</td><td>190°34'11"</td><td>12,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8448443,52</td><td>637306,21</td><td>280°30'51"</td><td>12,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8448445,71</td><td>637294,41</td><td>10°33'40"</td><td>12,00</td></tr>
+<tr><td colspan="6">Perímetro: 48,00m<br>Área Total: 144,00m² - 0,0144ha</td></tr>
+</table>

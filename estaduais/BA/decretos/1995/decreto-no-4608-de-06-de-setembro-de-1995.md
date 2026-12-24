@@ -212,7 +212,18 @@ a) automóveis, ônibus, caminhões e utilitários:
 
 1.1 - em 33,33%, de 06/04/92 até 31/10/92, nas operações com os veículos automotores relacionados nos seguintes códigos (Convs. ICMS 37/92, 71/92 e 77/92, e CI. 20ª do Conv. ICMS 132/92):
 
-<table> <tbody> <tr> <td> <p>8702.10.0100,</p> </td> <td> <p>8702.10.0200,</p> </td> <td> <p>8702.10.9900,</p> </td> </tr> <tr> <td> <p>8702.90.0000,</p> </td> <td> <p>8703.21.9900,</p> </td> <td> <p>8703.22.0101,</p> </td> </tr> <tr> <td> <p>8703.22.0199,</p> </td> <td> <p>8703.22.0201,</p> </td> <td> <p>8703.22.0299,</p> </td> </tr> <tr> <td> <p>8703.22.9900,</p> </td> <td> <p>8703.23.0101,</p> </td> <td> <p>8703.23.0199,</p> </td> </tr> <tr> <td> <p>8703.23.0201,</p> </td> <td> <p>8703.23.0299,</p> </td> <td> <p>8703.23.0301,</p> </td> </tr> <tr> <td> <p>8703.23.0399,</p> </td> <td> <p>8703.23.0401,</p> </td> <td> <p>8703.23.0499,</p> </td> </tr> <tr> <td> <p>8703.23.9900,</p> </td> <td> <p>8703.24.0101,</p> </td> <td> <p>8703.24.0199,</p> </td> </tr> <tr> <td> <p>8703.24.0201,</p> </td> <td> <p>8703.24.0299,</p> </td> <td> <p>8703.24.9900,</p> </td> </tr> <tr> <td> <p>8703.33.9900,</p> </td> <td> <p>8704.21.0100,</p> </td> <td> <p>8704.21.0200,</p> </td> </tr> <tr> <td> <p>8704.22.0100,</p> </td> <td> <p>8704.23.0100,</p> </td> <td> <p>8704.31.0100,</p> </td> </tr> <tr> <td> <p>8704.31.0200,</p> </td> <td> <p>8704.32.0100,</p> </td> <td> <p>8704.32.9900;</p> </td> </tr> </tbody> </table>
+| 8702.10.0100, | 8702.10.0200, | 8702.10.9900, |
+| --- | --- | --- |
+| 8702.90.0000, | 8703.21.9900, | 8703.22.0101, |
+| 8703.22.0199, | 8703.22.0201, | 8703.22.0299, |
+| 8703.22.9900, | 8703.23.0101, | 8703.23.0199, |
+| 8703.23.0201, | 8703.23.0299, | 8703.23.0301, |
+| 8703.23.0399, | 8703.23.0401, | 8703.23.0499, |
+| 8703.23.9900, | 8703.24.0101, | 8703.24.0199, |
+| 8703.24.0201, | 8703.24.0299, | 8703.24.9900, |
+| 8703.33.9900, | 8704.21.0100, | 8704.21.0200, |
+| 8704.22.0100, | 8704.23.0100, | 8704.31.0100, |
+| 8704.31.0200, | 8704.32.0100, | 8704.32.9900; |
 
 1.2 - em 33,33%, de 04/07/92 até 31/10/92, nas operações com os veículos automotores relacionados nos seguintes códigos (Convs. ICMS 37/92, 71/92 e 77/92, e CI. 20ª do Conv. ICMS 132/92):
 
@@ -220,11 +231,24 @@ a) automóveis, ônibus, caminhões e utilitários:
 
 1.3 - em 33.33%, de 01/11/92 até 30/09/93, nas operações com os veículos automotores relacionados nos seguintes códigos (Convs. ICMS 37/92, 133/92, 148/92 e 1/93):
 
-<table> <tbody> <tr> <td> <p>8701.20.0200,</p> </td> <td colspan="2"> <p>8701.20.9900,</p> </td> <td> <p>8702.10.0100,</p> </td> </tr> <tr> <td> <p>8702.10.0200,</p> </td> <td colspan="2"> <p>8702.10.9900,</p> </td> <td> <p>8704.21.0100,</p> </td> </tr> <tr> <td> <p>8704.21.0200,</p> </td> <td colspan="2"> <p>8704.22.0100,</p> </td> <td> <p>8704.23.0100,</p> </td> </tr> <tr> <td> <p>8704.31.0100,</p> </td> <td colspan="2"> <p>8704.31.0200,</p> </td> <td> <p>8704.32.0100,</p> </td> </tr> <tr> <td> <p>8704.32.9900,</p> </td> <td> <p>8706.00.0100</p> </td> <td> <p>e</p> </td> <td> <p>8706.00.0200;</p> </td> </tr>  <tr>     </tr>  </tbody> </table>
+<table>
+<tr><td>8701.20.0200,</td><td colspan="2">8701.20.9900,</td><td>8702.10.0100,</td></tr>
+<tr><td>8702.10.0200,</td><td colspan="2">8702.10.9900,</td><td>8704.21.0100,</td></tr>
+<tr><td>8704.21.0200,</td><td colspan="2">8704.22.0100,</td><td>8704.23.0100,</td></tr>
+<tr><td>8704.31.0100,</td><td colspan="2">8704.31.0200,</td><td>8704.32.0100,</td></tr>
+<tr><td>8704.32.9900,</td><td>8706.00.0100</td><td>e</td><td>8706.00.0200;</td></tr>
+<tr></tr>
+</table>
 
 1.4 - nos percentuais e períodos a seguir indicados, nas operações com os veículos automotores relacionados nos seguintes códigos (Convs. ICMS 37/92, 86/93, 44/94 e 88/94):
 
-<table> <tbody> <tr> <td> <p>8701.20.0200,</p> </td> <td> <p>8701.20.9900,</p> </td> <td colspan="2"> <p>8702.10.0100,</p> </td> </tr> <tr> <td> <p>8702.10.0200,</p> </td> <td> <p>8702.10.9900,</p> </td> <td colspan="2"> <p>8704.21.0100,</p> </td> </tr> <tr> <td> <p>8704.22.0100,</p> </td> <td> <p>8704.23.0100,</p> </td> <td colspan="2"> <p>8704.31.0100,</p> </td> </tr> <tr> <td> <p>8704.32.0100,</p> </td> <td> <p>8704.32.9900,</p> </td> <td> <p>8706.00.0100</p> </td> <td> <p>e</p> </td> </tr> <tr> <td> <p>8706.00.0200;</p> </td> <td> <p></p> </td> <td colspan="2"> <p></p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>8701.20.0200,</td><td>8701.20.9900,</td><td colspan="2">8702.10.0100,</td></tr>
+<tr><td>8702.10.0200,</td><td>8702.10.9900,</td><td colspan="2">8704.21.0100,</td></tr>
+<tr><td>8704.22.0100,</td><td>8704.23.0100,</td><td colspan="2">8704.31.0100,</td></tr>
+<tr><td>8704.32.0100,</td><td>8704.32.9900,</td><td>8706.00.0100</td><td>e</td></tr>
+<tr><td>8706.00.0200;</td><td></td><td colspan="2"></td></tr>
+</table>
 
 1.4.1 - em 33,33%, de 01/10/93 até 31/12/94;
 
@@ -236,11 +260,27 @@ a) automóveis, ônibus, caminhões e utilitários:
 
 2 - de 01/12/92 até 30/09/93, nos recebimentos do exterior e nas saídas promovidas pelos estabelecimentos fabricantes ou importadores diretamente a usuário, dos veículos automotores relacionados nos seguintes códigos, a base de cálculo é reduzida em, 33,33% (Convs. ICMS 143/92 e 1/93):
 
-<table> <tbody> <tr> <td> <p>8702.90.0000,</p> </td> <td> <p>8703.21.9900,</p> </td> <td> <p>8703.22.0101,</p> </td> <td> <p>8703.22.0199,</p> </td> </tr> <tr> <td> <p>8703.22.0201,</p> </td> <td> <p>8703.22.0299,</p> </td> <td> <p>8703.22.0400,</p> </td> <td> <p>8703.22.9900,</p> </td> </tr> <tr> <td> <p>8703.23.0101,</p> </td> <td> <p>8703.23.0199,</p> </td> <td> <p>8703.23.0201,</p> </td> <td> <p>8703.23.0299,</p> </td> </tr> <tr> <td> <p>8703.23.0301,</p> </td> <td> <p>8703.23.0399,</p> </td> <td> <p>8703.23.0401,</p> </td> <td> <p>8703.23.0499,</p> </td> </tr> <tr> <td> <p>8703.23.0700,</p> </td> <td> <p>8703.23.9900,</p> </td> <td> <p>8703.24.0101,</p> </td> <td> <p>8703.24.0199,</p> </td> </tr> <tr> <td> <p>8703.24.0201,</p> </td> <td> <p>8703.24.0299,</p> </td> <td> <p>8703.24.0300,</p> </td> <td> <p>8703.24.9900,</p> </td> </tr> <tr> <td> <p>8703.32.0400,</p> </td> <td> <p>8703.33.0400,</p> </td> <td> <p>8703.33.9900,</p> </td> <td> <p>8704.21.0200            e</p> </td> </tr> <tr> <td> <p>8704.31.0200;</p> </td> <td> <p></p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> </tbody> </table>
+| 8702.90.0000, | 8703.21.9900, | 8703.22.0101, | 8703.22.0199, |
+| --- | --- | --- | --- |
+| 8703.22.0201, | 8703.22.0299, | 8703.22.0400, | 8703.22.9900, |
+| 8703.23.0101, | 8703.23.0199, | 8703.23.0201, | 8703.23.0299, |
+| 8703.23.0301, | 8703.23.0399, | 8703.23.0401, | 8703.23.0499, |
+| 8703.23.0700, | 8703.23.9900, | 8703.24.0101, | 8703.24.0199, |
+| 8703.24.0201, | 8703.24.0299, | 8703.24.0300, | 8703.24.9900, |
+| 8703.32.0400, | 8703.33.0400, | 8703.33.9900, | 8704.21.0200 e |
+| 8704.31.0200; |  |  |  |
 
 3 - nas saídas interestaduais sujeitas a substituição tributária, no tocante ao imposto devido pela operação própria efetuada pelo sujeito passivo por substituição, a base de cálculo é reduzida, nos percentuais e períodos a seguir indicados, nas operações com os veículos compreendidos nos seguintes códigos da NBM/SH (Conv. ICMS 132/92):
 
-<table> <tbody> <tr> <td> <p>8702.90.0000,</p> </td> <td> <p>8703.21.9900,</p> </td> <td> <p>8703.22.0101,</p> </td> <td> <p>8703.22.0199,</p> </td> </tr> <tr> <td> <p>8703.22.0201,</p> </td> <td> <p>8703.22.0299,</p> </td> <td> <p>8703.22.0400,</p> </td> <td> <p>8703.22.9900,</p> </td> </tr> <tr> <td> <p>8703.23.0101,</p> </td> <td> <p>8703.23.0199,</p> </td> <td> <p>8703.23.0201,</p> </td> <td> <p>8703.23.0299,</p> </td> </tr> <tr> <td> <p>8703.23.0301,</p> </td> <td> <p>8703.23.0399,</p> </td> <td> <p>8703.23.0401,</p> </td> <td> <p>8703.23.0499,</p> </td> </tr> <tr> <td> <p>8703.23.0700,</p> </td> <td> <p>8703.23.9900,</p> </td> <td> <p>8703.24.0101,</p> </td> <td> <p>8703.24.0199,</p> </td> </tr> <tr> <td> <p>8703.24.0201,</p> </td> <td> <p>8703.24.0299,</p> </td> <td> <p>8703.24.0300,</p> </td> <td> <p>8703.24.9900,</p> </td> </tr> <tr> <td> <p>8703.32.0400,</p> </td> <td> <p>8703.33.0400,</p> </td> <td> <p>8703.33.9900,</p> </td> <td> <p>8704.21.0200            e</p> </td> </tr> <tr> <td> <p>8704.31.0200;</p> </td> <td> <p></p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> </tbody> </table>
+| 8702.90.0000, | 8703.21.9900, | 8703.22.0101, | 8703.22.0199, |
+| --- | --- | --- | --- |
+| 8703.22.0201, | 8703.22.0299, | 8703.22.0400, | 8703.22.9900, |
+| 8703.23.0101, | 8703.23.0199, | 8703.23.0201, | 8703.23.0299, |
+| 8703.23.0301, | 8703.23.0399, | 8703.23.0401, | 8703.23.0499, |
+| 8703.23.0700, | 8703.23.9900, | 8703.24.0101, | 8703.24.0199, |
+| 8703.24.0201, | 8703.24.0299, | 8703.24.0300, | 8703.24.9900, |
+| 8703.32.0400, | 8703.33.0400, | 8703.33.9900, | 8704.21.0200 e |
+| 8704.31.0200; |  |  |  |
 
 3.1 - em 33,33%, de 01/11/92 até 30/09/93 (Convs. ICMS 132/92, 148/92 e 1/93);
 
@@ -266,7 +306,11 @@ a) automóveis, ônibus, caminhões e utilitários:
 
 3.4 - com relação aos veículos dos códigos
 
-<table> <tbody> <tr> <td> <p>8703.22.0501,</p> </td> <td> <p>8703.22.0599,</p> </td> <td> <p>8703.23.1001,</p> </td> </tr> <tr> <td> <p>8703.23.1002,</p> </td> <td> <p>8703.23.1099,</p> </td> <td> <p>8703.24.0801,</p> </td> </tr> <tr> <td colspan="3"> <p>8703.24.0899 e 8703.33.0600 (Convs. ICMS 132/92 e 52/94):</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>8703.22.0501,</td><td>8703.22.0599,</td><td>8703.23.1001,</td></tr>
+<tr><td>8703.23.1002,</td><td>8703.23.1099,</td><td>8703.24.0801,</td></tr>
+<tr><td colspan="3">8703.24.0899 e 8703.33.0600 (Convs. ICMS 132/92 e 52/94):</td></tr>
+</table>
 
 3.4.1 - em 37,33%, de 01/01/94 até 31/12/94;
 
@@ -296,7 +340,15 @@ a) automóveis, ônibus, caminhões e utilitários:
 
 4 - a partir de 01/11/92, para fins de substituição tributária, nas operações interestaduais com veículos automotores novos, a base de cálculo é reduzida, nos percentuais e períodos a seguir indicados, relativamente aos veículos compreendidos nos seguintes códigos da NBM/SH (Conv. ICMS 132/92):
 
-<table> <tbody> <tr> <td> <p>8702.90.0000,</p> </td> <td> <p>8703.21.9900,</p> </td> <td> <p>8703.22.0101,</p> </td> <td> <p>8703.22.0199,</p> </td> </tr> <tr> <td> <p>8703.22.0201,</p> </td> <td> <p>8703.22.0299,</p> </td> <td> <p>8703.22.0400,</p> </td> <td> <p>8703.22.9900,</p> </td> </tr> <tr> <td> <p>8703.23.0101,</p> </td> <td> <p>8703.23.0199,</p> </td> <td> <p>8703.23.0201,</p> </td> <td> <p>8703.23.0299,</p> </td> </tr> <tr> <td> <p>8703.23.0301,</p> </td> <td> <p>8703.23.0399,</p> </td> <td> <p>8703.23.0401,</p> </td> <td> <p>8703.23.0499,</p> </td> </tr> <tr> <td> <p>8703.23.0700,</p> </td> <td> <p>8703.23.9900,</p> </td> <td> <p>8703.24.0101,</p> </td> <td> <p>8703.24.0199,</p> </td> </tr> <tr> <td> <p>8703.24.0201,</p> </td> <td> <p>8703.24.0299,</p> </td> <td> <p>8703.24.0300,</p> </td> <td> <p>8703.24.9900,</p> </td> </tr> <tr> <td> <p>8703.32.0400,</p> </td> <td> <p>8703.33.0400,</p> </td> <td> <p>8703.33.9900,</p> </td> <td> <p>8704.21.0200            e</p> </td> </tr> <tr> <td> <p>8704.31.0200:</p> </td> <td> <p></p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> </tbody> </table>
+| 8702.90.0000, | 8703.21.9900, | 8703.22.0101, | 8703.22.0199, |
+| --- | --- | --- | --- |
+| 8703.22.0201, | 8703.22.0299, | 8703.22.0400, | 8703.22.9900, |
+| 8703.23.0101, | 8703.23.0199, | 8703.23.0201, | 8703.23.0299, |
+| 8703.23.0301, | 8703.23.0399, | 8703.23.0401, | 8703.23.0499, |
+| 8703.23.0700, | 8703.23.9900, | 8703.24.0101, | 8703.24.0199, |
+| 8703.24.0201, | 8703.24.0299, | 8703.24.0300, | 8703.24.9900, |
+| 8703.32.0400, | 8703.33.0400, | 8703.33.9900, | 8704.21.0200 e |
+| 8704.31.0200: |  |  |  |
 
 4.1 - em 41,33%, de 01/11/92 até 30/09/93 (Convs. ICMS 132/92, 148/92 e 1/93);
 
@@ -398,11 +450,30 @@ de 01/07/95 até 31/12/95, nas operações internas e de importação com os ve�
 
 1 - veículos automotores (caminhões e ônibus) - operações não sujeitas a substituição tributária (Conv. ICMS 52/95 - Convs. ICMS 37/92, 71/92, 77/92, 133/92, 148/92, 1/93, 86/93, 44/94 e 88/94):
 
-<table> <tbody> <tr> <td> <p>8701.20.0200,</p> </td> <td> <p>8701.20.9900,</p> </td> <td> <p>8702.10.0100,</p> </td> </tr> <tr> <td> <p>8702.10.0200,</p> </td> <td> <p>8702.10.9900,</p> </td> <td> <p>8704.21.0100,</p> </td> </tr> <tr> <td> <p>8704.22.0100,</p> </td> <td> <p>8704.23.0100,</p> </td> <td> <p>8704.31.0100,</p> </td> </tr> <tr> <td> <p>8704.32.0100,</p> </td> <td> <p>8704.32.9900,</p> </td> <td> <p>8706.00.0100                    e</p> </td> </tr> <tr> <td> <p>8706.00.0200;</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> </tbody> </table>
+| 8701.20.0200, | 8701.20.9900, | 8702.10.0100, |
+| --- | --- | --- |
+| 8702.10.0200, | 8702.10.9900, | 8704.21.0100, |
+| 8704.22.0100, | 8704.23.0100, | 8704.31.0100, |
+| 8704.32.0100, | 8704.32.9900, | 8706.00.0100 e |
+| 8706.00.0200; |  |  |
 
 2 - veículos automotores (automóveis, ônibus e utilitários) - operações sujeitas a substituição tributária (Conv. ICMS 52/95 - Convs. ICMS 132/92, 143/92, 148/92, 1/93, 87/93, 44/94, 52/94, 37/95, 88/94 e 163/94):
 
-<table> <tbody> <tr> <td> <p>8702.90.0000,</p> </td> <td> <p>8703.21.9900,</p> </td> <td> <p>8703.22.0101,</p> </td> </tr> <tr> <td> <p>8703.22.0199,</p> </td> <td> <p>8703.22.0201,</p> </td> <td> <p>8703.22.0299,</p> </td> </tr> <tr> <td> <p>8703.22.0400,</p> </td> <td> <p>8703.22.0501,</p> </td> <td> <p>8703.22.0599,</p> </td> </tr> <tr> <td> <p>8703.22.9900,</p> </td> <td> <p>8703.23.0101,</p> </td> <td> <p>8703.23.0199,</p> </td> </tr> <tr> <td> <p>8703.23.0201,</p> </td> <td> <p>8703.23.0299,</p> </td> <td> <p>8703.23.0301,</p> </td> </tr> <tr> <td> <p>8703.23.0399,</p> </td> <td> <p>8703.23.0401,</p> </td> <td> <p>8703.23.0499,</p> </td> </tr> <tr> <td> <p>8703.23.0500,</p> </td> <td> <p>8703.23.0700,</p> </td> <td> <p>8703.23.1001,</p> </td> </tr> <tr> <td> <p>8703.23.1002,</p> </td> <td> <p>8703.23.1099,</p> </td> <td> <p>8703.23.9900,</p> </td> </tr> <tr> <td> <p>8703.24.0101,</p> </td> <td> <p>8703.24.0199,</p> </td> <td> <p>8703.24.0201,</p> </td> </tr> <tr> <td> <p>8703.24.0299,</p> </td> <td> <p>8703.24.0300,</p> </td> <td> <p>8703.24.0500,</p> </td> </tr> <tr> <td> <p>8703.24.0801,</p> </td> <td> <p>8703.24.0899,</p> </td> <td> <p>8703.24.9900,</p> </td> </tr> <tr> <td> <p>8703.32.0400,</p> </td> <td> <p>8703.32.0600,</p> </td> <td> <p>8703.33.0200,</p> </td> </tr> <tr> <td> <p>8703.33.0400,</p> </td> <td> <p>8703.33.0600               e</p> </td> <td> <p>8703.33.9900,</p> </td> </tr> <tr> <td> <p>8704.21.0200                e</p> </td> <td> <p>8704.31.0200;</p> </td> <td> <p></p> </td> </tr> </tbody> </table>
+| 8702.90.0000, | 8703.21.9900, | 8703.22.0101, |
+| --- | --- | --- |
+| 8703.22.0199, | 8703.22.0201, | 8703.22.0299, |
+| 8703.22.0400, | 8703.22.0501, | 8703.22.0599, |
+| 8703.22.9900, | 8703.23.0101, | 8703.23.0199, |
+| 8703.23.0201, | 8703.23.0299, | 8703.23.0301, |
+| 8703.23.0399, | 8703.23.0401, | 8703.23.0499, |
+| 8703.23.0500, | 8703.23.0700, | 8703.23.1001, |
+| 8703.23.1002, | 8703.23.1099, | 8703.23.9900, |
+| 8703.24.0101, | 8703.24.0199, | 8703.24.0201, |
+| 8703.24.0299, | 8703.24.0300, | 8703.24.0500, |
+| 8703.24.0801, | 8703.24.0899, | 8703.24.9900, |
+| 8703.32.0400, | 8703.32.0600, | 8703.33.0200, |
+| 8703.33.0400, | 8703.33.0600 e | 8703.33.9900, |
+| 8704.21.0200 e | 8704.31.0200; |  |
 
 3 - veículos novos de duas rodas motorizados (motocicletas e ciclomotores) classificados na posição 8711 da NBM/SH - operações sujeitas a substituição tributária (Conv. ICMS 52/95 - Convs. ICMS 52/93, 88/93, 44/94 e 88/94).”
 
@@ -1080,15 +1151,27 @@ II - na fiscalização de mercadorias em trânsito, nos casos de exigência de i
 
 XXV - a posição 0504 do Anexo 7, surtindo efeitos a partir de 19/07/95 (Conv. ICMS 53/95):
 
-<table> <tbody> <tr> <td> <p>0504</p> </td> <td> <p>TRIPAS, BEXIGAS E BUCHOS, DE ANIMAIS, INTEIROS OU EM PEDAÇOS, EXCETO DE PEIXES</p> </td> <td> <p>            60</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Nota 1: Exclui-se tripa salgada de bovino, classificada no código 0504.00.0102 da NBM/SH (Conv. ICMS 53/95)</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>Nota 2: Exclui-se tripa seca de bovino, classificada no código 0504.00.0103 da NBM/SH (Conv. ICMS 53/95)</p> </td> <td> <p></p> </td> </tr> </tbody> </table>
+| 0504 | TRIPAS, BEXIGAS E BUCHOS, DE ANIMAIS, INTEIROS OU EM PEDAÇOS, EXCETO DE PEIXES | 60 |
+| --- | --- | --- |
+|  | Nota 1: Exclui-se tripa salgada de bovino, classificada no código 0504.00.0102 da NBM/SH (Conv. ICMS 53/95) |  |
+|  | Nota 2: Exclui-se tripa seca de bovino, classificada no código 0504.00.0103 da NBM/SH (Conv. ICMS 53/95) |  |
 
 XXVI - as posições 4403 e 4406 a 4409 do Anexo 7, surtindo efeitos a partir de 19/07/95 (Conv. ICMS 34/95):
 
-<table> <tbody> <tr> <td> <p>4403</p> </td> <td> <p>MADEIRA EM BRUTO, MESMO DESCASCADA, DESALBURNADA OU ESQUADRIADA</p> </td> <td> <p>        53,84</p> </td> </tr> <tr> <td> <p>4406</p> </td> <td> <p>DORMENTES DE MADEIRA PARA VIAS FÉRREAS OU SEMELHANTES</p> </td> <td> <p>            53,84</p> </td> </tr> <tr> <td> <p>4407</p> </td> <td> <p>MADEIRA SERRADA OU FENDIDA LONGITU-DINALMENTE, CORTADA EM FOLHAS OU DESENROLADA, MESMO APLAINADA, POLIDA OU UNIDA POR MALHETES, DE ESPESSURA SUPERIOR A 6mm</p> </td> <td> <p>        53,84</p> </td> </tr> <tr> <td> <p>4408</p> </td> <td> <p>FOLHAS PARA FOLHEADOS E FOLHAS PARA COMPENSADOS OU CONTRAPLACADOS (MESMO UNIDAS) E MADEIRA SERRADA LONGITUDINALMENTE, CORTADA EM FOLHAS OU DESENROLADA, MESMO APLAINADA, POLIDA OU UNIDA POR MALHETES, DE ESPESSURA NÃO SUPERIOR A 6mm</p> </td> <td> <p>                     53,84</p> </td> </tr> <tr> <td> <p>4409</p> </td> <td> <p>MADEIRA (INCLUÍDOS OS TACOS E FRISOS PARA SOALHOS, NÃO MONTADOS) PERFILADA (COM ESPIGAS, RANHURAS, FILETES, ENTALHES, CHANFRADA, COM JUNTAS EM V, COM CERCADURA, BOLEADA OU SEMELHANTES) AO LONGO DE UMA OU MAIS BORDAS OU FACES, MESMO APLAINADA, POLIDA OU UNIDA POR MALHETES</p> </td> <td> <p>                      53,84</p> </td> </tr> </tbody> </table>
+| 4403 | MADEIRA EM BRUTO, MESMO DESCASCADA, DESALBURNADA OU ESQUADRIADA | 53,84 |
+| --- | --- | --- |
+| 4406 | DORMENTES DE MADEIRA PARA VIAS FÉRREAS OU SEMELHANTES | 53,84 |
+| 4407 | MADEIRA SERRADA OU FENDIDA LONGITU-DINALMENTE, CORTADA EM FOLHAS OU DESENROLADA, MESMO APLAINADA, POLIDA OU UNIDA POR MALHETES, DE ESPESSURA SUPERIOR A 6mm | 53,84 |
+| 4408 | FOLHAS PARA FOLHEADOS E FOLHAS PARA COMPENSADOS OU CONTRAPLACADOS (MESMO UNIDAS) E MADEIRA SERRADA LONGITUDINALMENTE, CORTADA EM FOLHAS OU DESENROLADA, MESMO APLAINADA, POLIDA OU UNIDA POR MALHETES, DE ESPESSURA NÃO SUPERIOR A 6mm | 53,84 |
+| 4409 | MADEIRA (INCLUÍDOS OS TACOS E FRISOS PARA SOALHOS, NÃO MONTADOS) PERFILADA (COM ESPIGAS, RANHURAS, FILETES, ENTALHES, CHANFRADA, COM JUNTAS EM V, COM CERCADURA, BOLEADA OU SEMELHANTES) AO LONGO DE UMA OU MAIS BORDAS OU FACES, MESMO APLAINADA, POLIDA OU UNIDA POR MALHETES | 53,84 |
 
 XXVII - as posições 4410 a 4413 do Anexo 7, surtindo efeitos a partir de 19/07/95 (Conv. ICMS 35/95):
 
-<table> <tbody> <tr> <td> <p>4410</p> </td> <td> <p>PAINÉIS DE PARTÍCULAS E PAINÉIS SEMELHANTES, DE MADEIRA OU DE OUTRAS MATÉRIAS LENHOSAS, MESMO AGLOMERADAS COM RESINAS OU COM OUTROS AGLUTINANTES ORGÂNICOS</p> </td> <td> <p>           69,20</p> </td> </tr> <tr> <td> <p>4411</p> </td> <td> <p>PAINÉIS DE FIBRAS DE MADEIRA OU DE OUTRAS MATÉRIAS LENHOSAS, MESMO AGLOMERADAS COM RESINAS OU COM OUTROS AGLUTINANTES ORGÂNICOS</p> </td> <td> <p>           69,20</p> </td> </tr> <tr> <td> <p>4412</p> </td> <td> <p>MADEIRA COMPENSADA OU (CONTRAPLACADA), MADEIRA FOLHEADA, E MADEIRAS ESTRATIFICADAS SEMELHANTES</p> </td> <td> <p>           69,20</p> </td> </tr> <tr> <td> <p>4413</p> </td> <td> <p>MADEIRA “DENSIFICADA” EM BLOCOS, PRANCHAS, LÂMINAS OU PERFIS</p> </td> <td> <p>            69,20</p> </td> </tr> </tbody> </table>
+| 4410 | PAINÉIS DE PARTÍCULAS E PAINÉIS SEMELHANTES, DE MADEIRA OU DE OUTRAS MATÉRIAS LENHOSAS, MESMO AGLOMERADAS COM RESINAS OU COM OUTROS AGLUTINANTES ORGÂNICOS | 69,20 |
+| --- | --- | --- |
+| 4411 | PAINÉIS DE FIBRAS DE MADEIRA OU DE OUTRAS MATÉRIAS LENHOSAS, MESMO AGLOMERADAS COM RESINAS OU COM OUTROS AGLUTINANTES ORGÂNICOS | 69,20 |
+| 4412 | MADEIRA COMPENSADA OU (CONTRAPLACADA), MADEIRA FOLHEADA, E MADEIRAS ESTRATIFICADAS SEMELHANTES | 69,20 |
+| 4413 | MADEIRA “DENSIFICADA” EM BLOCOS, PRANCHAS, LÂMINAS OU PERFIS | 69,20 |
 
 XXVIII - Os Anexos 39, 39-A, 40, 41, 42, 43, 44, 45, 46, 47, 47-A, 47-B e 47-C, que passarão a ter a configuração dos modelos publicados com este Decreto.
 

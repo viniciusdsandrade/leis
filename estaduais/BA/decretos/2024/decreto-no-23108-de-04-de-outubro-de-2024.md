@@ -61,7 +61,8 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 04 de outubro de 2024.
 
 ***Governador***
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Afonso Bandeira Florence</p>  			<p>Secretário da Casa Civil</p> 			</td> 			<td> 			<p>Jusmari Terezinha de Souza Oliveira</p>  			<p>Secretária de Desenvolvimento Urbano</p> 			</td> 		</tr> 	</tbody> </table>
+| Afonso Bandeira Florence<br>Secretário da Casa Civil | Jusmari Terezinha de Souza Oliveira<br>Secretária de Desenvolvimento Urbano |
+| --- | --- |
 
 Sérgio Luís Lacerda Brito
 

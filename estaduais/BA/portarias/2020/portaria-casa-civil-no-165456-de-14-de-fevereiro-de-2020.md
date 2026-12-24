@@ -17,7 +17,9 @@ PORTARIA Nº 00165456 DE 14 DE FEVEREIRO DE 2020
 
 O(A) Secretário de Estado do(a) CASA CIVIL - CASA CIVIL, no uso de suas atribuições legais e tendo em vista o disposto no(a) Decreto nº 019, de 12 de abril de 1991, c/c Decreto nº 1.862, de 13 de janeiro de 1993, resolve retornar à(ao) &lt;NOME\_COMPLETO\_ORGAO\_DESTINO> o(s) servidor(es) abaixo relacionado(s), colocado(s) à disposição do(a) CASA CIVIL, a partir de 09 de Fevereiro de 2020.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 43003441</p> 			</td> 			<td> 			<p> OLMO LACERDA</p> 			</td> 			<td> 			<p> Anal.proc.amb,ob.urb.inf.geoes</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo |
+| --- | --- | --- |
+| 43003441 | OLMO LACERDA | Anal.proc.amb,ob.urb.inf.geoes |
 
 BRUNO DAUSTER MAGALHAES E SILVA
 

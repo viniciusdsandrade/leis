@@ -21,7 +21,11 @@ R E S O L V E
 
 **Art. 1º** - Designar os servidores abaixo para exercerem as funções de Gestores e Fiscais do Contrato, sendo responsáveis pelo acompanhamento, fiscalização e demais incumbências pertinentes à execução:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nº do Contrato</p> 			</td> 			<td> 			<p>Objeto</p> 			</td> 			<td> 			<p>Empresa</p> 			</td> 			<td> 			<p>Gestor</p> 			</td> 			<td> 			<p>Fiscal</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: APG</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15/2018</p> 			</td> 			<td> 			<p>Impressão Corporativa</p> 			</td> 			<td> 			<p>Escrita Comércio e Serviços Ltda</p> 			</td> 			<td> 			<p>Valéria Lúcia V. de Oliveira<br> 			Mat. 65.001.592</p> 			</td> 			<td> 			<p>Mila Fernandes Paim<br> 			Mat: 14.497.935</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>Nº do Contrato</td><td>Objeto</td><td>Empresa</td><td>Gestor</td><td>Fiscal</td></tr>
+<tr><td colspan="5">SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: APG</td></tr>
+<tr><td>15/2018</td><td>Impressão Corporativa</td><td>Escrita Comércio e Serviços Ltda</td><td>Valéria Lúcia V. de Oliveira<br>Mat. 65.001.592</td><td>Mila Fernandes Paim<br>Mat: 14.497.935</td></tr>
+</table>
 
 **Art. 2º** - Esta Portaria entra em vigor na da data de sua publicação, revogando-se, no que couber, as disposições constantes na Portaria nº 28, de 03 de dezembro de 2021.
 

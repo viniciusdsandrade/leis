@@ -22,23 +22,60 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria do Trabalho e Ação Social, o crédito suplementar no valor de R$178.000,00 (cento e setenta e oito mil reais), a ser consignado às seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>11633536.798</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>123.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>35.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633536.814</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>178.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 21.02 | 11633536.798 | 3.4.00.00 | 123.000 |
+|  |  | 4.5.00.00 | 35.000 |
+|  | 11633536.814 | 3.4.00.00 | 20.000 |
+|  |  | TOTAL | 178.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>11633536.798</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>123.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>35.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633536.814</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>178.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.02 | 11633536.798 | 3.4.11.41 | 00 | 123.000 |
+|  |  | 4.5.11.42 | 00 | 35.000 |
+|  | 11633536.814 | 3.4.11.41 | 00 | 20.000 |
+|  |  |  | TOTAL | 178.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>12.02</p>   </td>   <td>   <p>16885375.281</p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p>178.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 12.02 | 16885375.281 | 4.5.11.42 | 31 | 178.000 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente do Instituto de Artesanato Visconde de Mauá - MAUÁ, o crédito suplementar que será consignado às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.61</p>   </td>   <td>   <p>15844924.002</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>15.0000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11630214.008</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11630214.010</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11630214.012</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>15.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11630214.019</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>68.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633534.852</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>178.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 21.61 | 15844924.002 | 3.4.00.00 | 15.0000 |
+|  | 11630214.008 | 3.4.00.00 | 20.000 |
+|  | 11630214.010 | 4.5.00.00 | 20.000 |
+|  | 11630214.012 | 3.4.00.00 | 20.000 |
+|  |  | 4.5.00.00 | 15.000 |
+|  | 11630214.019 | 3.4.00.00 | 68.000 |
+|  | 11633534.852 | 3.4.00.00 | 20.000 |
+|  |  | TOTAL | 178.000 |
 
 **§1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.61</p>   </td>   <td>   <p>15844924.002</p>   </td>   <td>   <p>3.4.90.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>15.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11630214.008</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11630214.010</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11630214.012</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>15.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11630214.019</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.38</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>28.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633534.852</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>178.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.61 | 15844924.002 | 3.4.90.41 | 00 | 15.000 |
+|  | 11630214.008 | 3.4.90.39 | 00 | 20.000 |
+|  | 11630214.010 | 4.5.90.52 | 00 | 20.000 |
+|  | 11630214.012 | 3.4.90.30 | 00 | 10.000 |
+|  |  | 3.4.90.39 | 00 | 10.000 |
+|  |  | 4.5.90.52 | 00 | 15.000 |
+|  | 11630214.019 | 3.4.90.30 | 00 | 10.000 |
+|  |  | 3.4.90.33 | 00 | 5.000 |
+|  |  | 3.4.90.36 | 00 | 20.000 |
+|  |  | 3.4.90.38 | 00 | 5.000 |
+|  |  | 3.4.90.39 | 00 | 28.000 |
+|  | 11633534.852 | 3.4.90.30 | 00 | 5.000 |
+|  |  | 3.4.90.36 | 00 | 5.000 |
+|  |  | 3.4.90.39 | 00 | 10.000 |
+|  |  |  | TOTAL | 178.000 |
 
 **§2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício conforme consta do processo 22.061/95 - SEPLANTEC.
 

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Tanque Unidirecional Simplificado - TUS<br> 			MUNICÍPIO: Castro Alves - Bahia<br> 			LOCALIDADE: Sítio Terra Branca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>411.898,2250</p> 			</td> 			<td> 			<p>8.622.323,9637</p> 			</td> 			<td> 			<p>101º53'44"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>411.908,0103</p> 			</td> 			<td> 			<p>8.622.321,9024</p> 			</td> 			<td> 			<p>191º53'44'</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>411.905,9490</p> 			</td> 			<td> 			<p>8.622.312,1171</p> 			</td> 			<td> 			<p>281º53'44"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>411.896,1637</p> 			</td> 			<td> 			<p>8.622.314,1784</p> 			</td> 			<td> 			<p>11º53'44"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 100,00m²<br> 			Perímetro: 40,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Tanque Unidirecional Simplificado - TUS<br>MUNICÍPIO: Castro Alves - Bahia<br>LOCALIDADE: Sítio Terra Branca</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>411.898,2250</td><td>8.622.323,9637</td><td>101º53'44"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>411.908,0103</td><td>8.622.321,9024</td><td>191º53'44'</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>411.905,9490</td><td>8.622.312,1171</td><td>281º53'44"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>411.896,1637</td><td>8.622.314,1784</td><td>11º53'44"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área: 100,00m²<br>Perímetro: 40,00m</td></tr>
+</table>

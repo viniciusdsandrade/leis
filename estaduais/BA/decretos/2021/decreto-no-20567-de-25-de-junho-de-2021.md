@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Acesso à Caixa de Quebra Pressão<br> 			MUNICÍPIO: Itaparica - Bahia<br> 			LOCALIDADE: Fazenda Inveja, Amoreiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>536.588,9888</p> 			</td> 			<td> 			<p>8.572.503,0216</p> 			</td> 			<td> 			<p>71º52'24"</p> 			</td> 			<td> 			<p>    240,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>536.817,4488</p> 			</td> 			<td> 			<p>8.572.577,8116</p> 			</td> 			<td> 			<p>341º52'14"</p> 			</td> 			<td> 			<p>        3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>536.816,5153</p> 			</td> 			<td> 			<p>8.572.580,6627</p> 			</td> 			<td> 			<p>251º52'24"</p> 			</td> 			<td> 			<p>    240,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>536.588,0555</p> 			</td> 			<td> 			<p>8.572.505,8727</p> 			</td> 			<td> 			<p>161º52'27"</p> 			</td> 			<td> 			<p>        3,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 721,17m²<br> 			Perímetro: 486,78m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Acesso à Caixa de Quebra Pressão<br>MUNICÍPIO: Itaparica - Bahia<br>LOCALIDADE: Fazenda Inveja, Amoreiras</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>536.588,9888</td><td>8.572.503,0216</td><td>71º52'24"</td><td>240,39</td></tr>
+<tr><td>V2</td><td>V3</td><td>536.817,4488</td><td>8.572.577,8116</td><td>341º52'14"</td><td>3,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>536.816,5153</td><td>8.572.580,6627</td><td>251º52'24"</td><td>240,39</td></tr>
+<tr><td>V4</td><td>V1</td><td>536.588,0555</td><td>8.572.505,8727</td><td>161º52'27"</td><td>3,00</td></tr>
+<tr><td colspan="6">Área: 721,17m²<br>Perímetro: 486,78m</td></tr>
+</table>

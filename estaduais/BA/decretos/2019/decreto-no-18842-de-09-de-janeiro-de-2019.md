@@ -42,4 +42,14 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Ângulo Interno. Coordenadas UTM<br> IMÓVEL: Acesso à Estação Elevatória de Esgoto 10<br> MUNICÍPIO: Feira de Santana - Bahia<br> LOCALIDADE: Loteamento Pio XII, 35 BI</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Ângulo Interno</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.642.432,5100</p> </td> <td> <p>507.560,9600</p> </td> <td> <p>98°00'00"</p> </td> <td> <p>58,48</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.642.463,9300</p> </td> <td> <p>507.511,6300</p> </td> <td> <p>147°00'00"</p> </td> <td> <p>11,65</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.642.463,8800</p> </td> <td> <p>507.499,9800</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>6,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.642.469,8800</p> </td> <td> <p>507.499,9700</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>13,48</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.642.469,8800</p> </td> <td> <p>507.513,4500</p> </td> <td> <p>148°00'00"</p> </td> <td> <p>61,01</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V1</p> </td> <td> <p>8.642.437,1000</p> </td> <td> <p>507.564,9100</p> </td> <td> <p>82°00'00"</p> </td> <td> <p>6,05</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 433,24m²<br> Perímetro: 156,68m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Ângulo Interno. Coordenadas UTM<br>IMÓVEL: Acesso à Estação Elevatória de Esgoto 10<br>MUNICÍPIO: Feira de Santana - Bahia<br>LOCALIDADE: Loteamento Pio XII, 35 BI</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Ângulo Interno</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.642.432,5100</td><td>507.560,9600</td><td>98°00'00"</td><td>58,48</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.642.463,9300</td><td>507.511,6300</td><td>147°00'00"</td><td>11,65</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.642.463,8800</td><td>507.499,9800</td><td>90°00'00"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.642.469,8800</td><td>507.499,9700</td><td>90°00'00"</td><td>13,48</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.642.469,8800</td><td>507.513,4500</td><td>148°00'00"</td><td>61,01</td></tr>
+<tr><td>V6</td><td>V1</td><td>8.642.437,1000</td><td>507.564,9100</td><td>82°00'00"</td><td>6,05</td></tr>
+<tr><td colspan="6">Área: 433,24m²<br>Perímetro: 156,68m</td></tr>
+</table>

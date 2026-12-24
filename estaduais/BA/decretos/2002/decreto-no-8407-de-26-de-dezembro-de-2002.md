@@ -28,7 +28,10 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Macaúbas</p>   </td>   <td>   <p>A19, de 19 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Morpará</p>   </td>   <td>   <p>006, de 28 de novembro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Macaúbas | A19, de 19 de dezembro de 2002 |
+| Morpará | 006, de 28 de novembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

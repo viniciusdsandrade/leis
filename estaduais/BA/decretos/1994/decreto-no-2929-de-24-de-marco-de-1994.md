@@ -40,4 +40,12 @@ Francisco de Souza Andrade Netto
 
 Secretário da Segurança Pública
 
-<table>  <tr>   <td>   <p>/#DEC_2_929_Anexo_I#/ANEXO I   ÁREA DE ATUAÇÃO DA 18ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS   INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>18ª Circunscrição Regional de Trânsito - 18ª CIRETRAN   SEDE: Cidade de Brumado</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/18   SEDE: Cidade de Brumado   MUNICÍPIOS DE: Aracatu                                      Malhada de Pedras                                      Tanhaçú</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/18   SEDE: Cidade de Livramento de Brumado   MUNICÍPIO DE: Abaíra                                  Dom   Basílio                                  Ibicoara                                    Jussiape                                  Rio de   Contas</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/18   SEDE: Cidade de Ituaçu   MUNICÍPIOS DE: Contendas do Sincorá                                    Barra   da Estiva</p>   </td>  </tr> </table>
+/#DEC\_2\_929\_Anexo\_I#/ANEXO I ÁREA DE ATUAÇÃO DA 18ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
+
+18ª Circunscrição Regional de Trânsito - 18ª CIRETRAN SEDE: Cidade de Brumado
+
+1ª Região de Trânsito - RETRAN 01/18 SEDE: Cidade de Brumado MUNICÍPIOS DE: Aracatu Malhada de Pedras Tanhaçú
+
+2ª Região de Trânsito - RETRAN 02/18 SEDE: Cidade de Livramento de Brumado MUNICÍPIO DE: Abaíra Dom Basílio Ibicoara Jussiape Rio de Contas
+
+3ª Região de Trânsito - RETRAN 03/18 SEDE: Cidade de Ituaçu MUNICÍPIOS DE: Contendas do Sincorá Barra da Estiva

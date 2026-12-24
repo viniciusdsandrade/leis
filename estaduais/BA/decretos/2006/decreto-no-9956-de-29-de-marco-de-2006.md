@@ -22,7 +22,9 @@ D E C R E T A
 
 **Art. 1º** - Fica acrescentado o item 14-C ao anexo único do Decreto nº 7.799, de 09 de maio de 2000, com a seguinte redação :
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>CÓDIGO</p> </td> <td> <p>ATIVIDADE ECONÔMICA</p> </td> </tr> <tr> <td> <p>14-C</p> </td> <td> <p>5153-5/99</p> </td> <td> <p>Comércio atacadista de outros materiais para construção</p> </td> </tr> </tbody> </table>
+| ITEM | CÓDIGO | ATIVIDADE ECONÔMICA |
+| --- | --- | --- |
+| 14-C | 5153-5/99 | Comércio atacadista de outros materiais para construção |
 
 **Art. 2º** - Este Decreto entrará em vigor no dia 1º de abril de 2006.
 

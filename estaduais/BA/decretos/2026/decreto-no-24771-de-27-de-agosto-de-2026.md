@@ -43,4 +43,21 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			Objeto: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			Localidade: Rua do Coqueiral, Bairro Praia Grande<br> 			Município: Salvador - Bahia<br> 			Área: 17.188,38m²<br> 			Perímetro: 583,60m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>556.488,07</p> 			</td> 			<td> 			<p>8.576.121,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>556.514,89</p> 			</td> 			<td> 			<p>8.576.135,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>556.524,14</p> 			</td> 			<td> 			<p>8.576.146,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>556.543,99</p> 			</td> 			<td> 			<p>8.576.151,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>556.568,63</p> 			</td> 			<td> 			<p>8.576.116,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>556.598,54</p> 			</td> 			<td> 			<p>8.576.102,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>556.604,73</p> 			</td> 			<td> 			<p>8.576.099,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>556.639,88</p> 			</td> 			<td> 			<p>8.576.111,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>556.694,32</p> 			</td> 			<td> 			<p>8.576.041,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>556.687,29</p> 			</td> 			<td> 			<p>8.576.035,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>556.636,50</p> 			</td> 			<td> 			<p>8.575.992,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>556.605,87</p> 			</td> 			<td> 			<p>8.575.966,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>556.561,49</p> 			</td> 			<td> 			<p>8.576.025,18</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>Objeto: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>Localidade: Rua do Coqueiral, Bairro Praia Grande<br>Município: Salvador - Bahia<br>Área: 17.188,38m²<br>Perímetro: 583,60m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>556.488,07</td><td>8.576.121,58</td></tr>
+<tr><td>2</td><td>556.514,89</td><td>8.576.135,43</td></tr>
+<tr><td>3</td><td>556.524,14</td><td>8.576.146,71</td></tr>
+<tr><td>4</td><td>556.543,99</td><td>8.576.151,41</td></tr>
+<tr><td>5</td><td>556.568,63</td><td>8.576.116,74</td></tr>
+<tr><td>6</td><td>556.598,54</td><td>8.576.102,28</td></tr>
+<tr><td>7</td><td>556.604,73</td><td>8.576.099,28</td></tr>
+<tr><td>8</td><td>556.639,88</td><td>8.576.111,33</td></tr>
+<tr><td>9</td><td>556.694,32</td><td>8.576.041,53</td></tr>
+<tr><td>10</td><td>556.687,29</td><td>8.576.035,60</td></tr>
+<tr><td>11</td><td>556.636,50</td><td>8.575.992,76</td></tr>
+<tr><td>12</td><td>556.605,87</td><td>8.575.966,92</td></tr>
+<tr><td>13</td><td>556.561,49</td><td>8.576.025,18</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Chaminé de Transição.<br> 			MUNICÍPIO: Itiúba - Bahia.<br> 			LOCALIDADE: Avenida Vereador Osvaldo Campos, nº 1261.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>405.198,645</p> 			</td> 			<td> 			<p>8.818.591,292</p> 			</td> 			<td> 			<p>162°49'31"</p> 			</td> 			<td> 			<p>4,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>405.199,974</p> 			</td> 			<td> 			<p>8.818.586,992</p> 			</td> 			<td> 			<p>252°50'15"</p> 			</td> 			<td> 			<p>4,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>405.195,674</p> 			</td> 			<td> 			<p>8.818.585,664</p> 			</td> 			<td> 			<p>342°50'01"</p> 			</td> 			<td> 			<p>4,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>405.194,346</p> 			</td> 			<td> 			<p>8.818.589,963</p> 			</td> 			<td> 			<p>72°49'17"</p> 			</td> 			<td> 			<p>4,50</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 20,25m²<br> 			Perímetro: 18,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Chaminé de Transição.<br>MUNICÍPIO: Itiúba - Bahia.<br>LOCALIDADE: Avenida Vereador Osvaldo Campos, nº 1261.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>405.198,645</td><td>8.818.591,292</td><td>162°49'31"</td><td>4,50</td></tr>
+<tr><td>V2</td><td>V3</td><td>405.199,974</td><td>8.818.586,992</td><td>252°50'15"</td><td>4,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>405.195,674</td><td>8.818.585,664</td><td>342°50'01"</td><td>4,50</td></tr>
+<tr><td>V4</td><td>V1</td><td>405.194,346</td><td>8.818.589,963</td><td>72°49'17"</td><td>4,50</td></tr>
+<tr><td colspan="6">Área: 20,25m²<br>Perímetro: 18,00m</td></tr>
+</table>

@@ -54,12 +54,37 @@ Elementos da Poligonal - Área 2.666,00m²
 
 Bacia 1 - Estação de tratamento de esgotos I - área de 910,00 m²
 
-<table>  <tr>   <td colspan="3">   <p>COORDENADAS</p>   </td>     </tr>  <tr>   <td>   <p>ESTAÇÕES</p>   </td>   <td>   <p>X</p>   </td>   <td colspan="2">   <p>Y</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>15º 01 28.1</p>   </td>   <td colspan="2">   <p>40º 03 49.0</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>15º 01 27.0</p>   </td>   <td colspan="2">   <p>40º 03 48.9</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>15º 01 27.2</p>   </td>   <td colspan="2">   <p>40º 03 48.2</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>15º 01 28.2</p>   </td>   <td colspan="2">   <p>40º 0447.7</p>   </td>  </tr>   <tr>         </tr>  </table>
+<table>
+<tr><td colspan="3">COORDENADAS</td></tr>
+<tr><td>ESTAÇÕES</td><td>X</td><td colspan="2">Y</td></tr>
+<tr><td>1</td><td>15º 01 28.1</td><td colspan="2">40º 03 49.0</td></tr>
+<tr><td>2</td><td>15º 01 27.0</td><td colspan="2">40º 03 48.9</td></tr>
+<tr><td>3</td><td>15º 01 27.2</td><td colspan="2">40º 03 48.2</td></tr>
+<tr><td>4</td><td>15º 01 28.2</td><td colspan="2">40º 0447.7</td></tr>
+<tr></tr>
+</table>
 
 Bacia 1 - estação de tratamento de esgotos II - área de 840,00 m²
 
-<table>  <tr>   <td colspan="3">   <p>COORDENADAS</p>   </td>  </tr>  <tr>   <td>   <p>ESTAÇÕES</p>   </td>   <td>   <p>X</p>   </td>   <td>   <p>Y</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>15º 01 23.6</p>   </td>   <td>   <p>40º 04 00.9</p>   </td>  </tr>  <tr>   <td>   <p>6</p>   </td>   <td>   <p>15º 01 23.9</p>   </td>   <td>   <p>40º 04 00.8</p>   </td>  </tr>  <tr>   <td>   <p>7</p>   </td>   <td>   <p>15º 01 23.7</p>   </td>   <td>   <p>40º 04 00.1</p>   </td>  </tr>  <tr>   <td>   <p>8</p>   </td>   <td>   <p>15º 01 23.4</p>   </td>   <td>   <p>40º 04 00.0</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="3">COORDENADAS</td></tr>
+<tr><td>ESTAÇÕES</td><td>X</td><td>Y</td></tr>
+<tr><td>5</td><td>15º 01 23.6</td><td>40º 04 00.9</td></tr>
+<tr><td>6</td><td>15º 01 23.9</td><td>40º 04 00.8</td></tr>
+<tr><td>7</td><td>15º 01 23.7</td><td>40º 04 00.1</td></tr>
+<tr><td>8</td><td>15º 01 23.4</td><td>40º 04 00.0</td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 Bacia 2 - Estação de tratamento de esgotos III - área de 756,00 m²
 
-<table>  <tr>   <td colspan="3">   <p>COORDENADAS</p>   </td>  </tr>  <tr>   <td>   <p>ESTAÇÕES</p>   </td>   <td>   <p>X</p>   </td>   <td>   <p>Y</p>   </td>  </tr>  <tr>   <td>   <p>9</p>   </td>   <td>   <p>15º 01 17.0</p>   </td>   <td>   <p>40º 04 03.4</p>   </td>  </tr>  <tr>   <td>   <p>10</p>   </td>   <td>   <p>15º 01 17.2</p>   </td>   <td>   <p>40º 04 03.1</p>   </td>  </tr>  <tr>   <td>   <p>11</p>   </td>   <td>   <p>15º 01 17.3</p>   </td>   <td>   <p>40º 04 02.9</p>   </td>  </tr>  <tr>   <td>   <p>12</p>   </td>   <td>   <p>15º 0117.6</p>   </td>   <td>   <p>40º 04 02.7</p>   </td>  </tr>  <tr>   <td>   <p>13</p>   </td>   <td>   <p>15º 01 17.3</p>   </td>   <td>   <p>40º 04 01.9</p>   </td>  </tr>  <tr>   <td>   <p>14</p>   </td>   <td>   <p>15º 01 17.5</p>   </td>   <td>   <p>40º 04 01.5</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="3">COORDENADAS</td></tr>
+<tr><td>ESTAÇÕES</td><td>X</td><td>Y</td></tr>
+<tr><td>9</td><td>15º 01 17.0</td><td>40º 04 03.4</td></tr>
+<tr><td>10</td><td>15º 01 17.2</td><td>40º 04 03.1</td></tr>
+<tr><td>11</td><td>15º 01 17.3</td><td>40º 04 02.9</td></tr>
+<tr><td>12</td><td>15º 0117.6</td><td>40º 04 02.7</td></tr>
+<tr><td>13</td><td>15º 01 17.3</td><td>40º 04 01.9</td></tr>
+<tr><td>14</td><td>15º 01 17.5</td><td>40º 04 01.5</td></tr>
+</table>

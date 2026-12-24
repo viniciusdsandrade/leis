@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Tratada<br> 			MUNICÍPIO: Cabaceiras do Paraguaçu - Bahia<br> 			LOCALIDADE: Sítio Serra, no Distrito de Itaporan </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>480.386,5397</p> 			</td> 			<td> 			<p>8.607.534,0720</p> 			</td> 			<td> 			<p>33°19'32"</p> 			</td> 			<td> 			<p>432,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>480.624,2319</p> 			</td> 			<td> 			<p>8.607.895,5713</p> 			</td> 			<td> 			<p>310°23'56"</p> 			</td> 			<td> 			<p>4,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>480.620,4686</p> 			</td> 			<td> 			<p>8.607.898,7740</p> 			</td> 			<td> 			<p>213°17'43"</p> 			</td> 			<td> 			<p>435,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>480.381,3132</p> 			</td> 			<td> 			<p>8.607.534,6282</p> 			</td> 			<td> 			<p>96°04'28"</p> 			</td> 			<td> 			<p>5,26</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 2.078,96m²<br> 			Perímetro: 878,50m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Tratada<br>MUNICÍPIO: Cabaceiras do Paraguaçu - Bahia<br>LOCALIDADE: Sítio Serra, no Distrito de Itaporan</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>480.386,5397</td><td>8.607.534,0720</td><td>33°19'32"</td><td>432,64</td></tr>
+<tr><td>V2</td><td>V3</td><td>480.624,2319</td><td>8.607.895,5713</td><td>310°23'56"</td><td>4,94</td></tr>
+<tr><td>V3</td><td>V4</td><td>480.620,4686</td><td>8.607.898,7740</td><td>213°17'43"</td><td>435,66</td></tr>
+<tr><td>V4</td><td>V1</td><td>480.381,3132</td><td>8.607.534,6282</td><td>96°04'28"</td><td>5,26</td></tr>
+<tr><td colspan="6">Área: 2.078,96m²<br>Perímetro: 878,50m</td></tr>
+</table>

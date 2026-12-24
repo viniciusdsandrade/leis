@@ -28,7 +28,10 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 19 de novembro de 1981.
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>DENOMINAÇÃO</p> 			</td> 			<td> 			<p>QUANTIDADE</p> 			</td> 			<td> 			<p>SÍMBOLO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretário Geral de Cursos</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>DAS - 4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Supervisor do Campus</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>DAS - 3</p> 			</td> 		</tr> 	</tbody> </table>
+| DENOMINAÇÃO | QUANTIDADE | SÍMBOLO |
+| --- | --- | --- |
+| Secretário Geral de Cursos | 01 | DAS - 4 |
+| Supervisor do Campus | 01 | DAS - 3 |
 
 ANTONIO CARLOS MAGALHÃES
 

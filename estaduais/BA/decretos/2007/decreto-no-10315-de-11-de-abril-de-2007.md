@@ -68,4 +68,36 @@ Secretário da Fazenda
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td colspan="2"> <p>PLANO DE APLICAÇÃO DO FUNDESE - Exercício de 2007</p> </td> </tr> <tr> <td colspan="2"> </td> </tr> <tr> <td> <p>Discriminação</p> </td> <td> <p> <em>Valores em R$ 1.000,00 </em></p> </td> </tr> <tr> <td> <p>Fontes</p> </td> <td> <p>                201.004</p> </td> </tr> <tr> <td> <p>1.Saldo do Exercício Anterior</p> </td> <td> <p>                23.098</p> </td> </tr> <tr> <td> <p>2. Transferências do Tesouro Estadual</p> </td> <td> <p>                59.905</p> </td> </tr> <tr> <td> <p>3. Retorno de empréstimos concedidos</p> </td> <td> <p>              118.001</p> </td> </tr> <tr> <td> <p>3.1. Recursos oriundos do PROBAHIA</p> </td> <td> <p>                19.761</p> </td> </tr> <tr> <td> <p>3.2. Recursos oriundos do PROAUTO</p> </td> <td> <p>                51.721</p> </td> </tr> <tr> <td> <p>3.3. Recursos oriundos do PROTURISMO</p> </td> <td> <p>                16.150</p> </td> </tr> <tr> <td> <p>3.4. Recursos oriundos do PROTEC</p> </td> <td> <p>                  3.951</p> </td> </tr> <tr> <td> <p>3.5. Recursos oriundos do PROCOMEX</p> </td> <td> <p>                  1.714</p> </td> </tr> <tr> <td> <p>3.6. Recursos oriundos do PAPIS</p> </td> <td> <p>                21.500</p> </td> </tr> <tr> <td> <p>3.7. Recursos oriundos do PROCIN</p> </td> <td> <p>                  3.204</p> </td> </tr> <tr> <td> <p>3.8. Recursos oriundos do PROCEM</p> </td> <td> <p>                      -</p> </td> </tr> <tr> <td> <p>3.9. Recursos oriundos de OP. PROVISIONADAS</p> </td> <td> <p>                      -</p> </td> </tr> <tr> <td> <p>3.10. Recursos oriundos do SEMI-ÁRIDO</p> </td> <td> <p>                      -</p> </td> </tr> <tr> <td> <p>Usos</p> </td> <td> <p>                201.004</p> </td> </tr> <tr> <td> <p>1. Financiamentos/Equalizações concedidos pelo FUNDESE</p> </td> <td> <p>              192.604</p> </td> </tr> <tr> <td> <p>1.1. Financiamentos concedidos pelo PROBAHIA</p> </td> <td> <p>                   -</p> </td> </tr> <tr> <td> <p>1.2. Financiamentos concedidos pelo PROAUTO</p> </td> <td> <p>                   -</p> </td> </tr> <tr> <td> <p>1.3. Financiamentos/equalizações concedidas pelo PRODECON</p> </td> <td> <p>              36.000</p> </td> </tr> <tr> <td> <p>1.4. Financiamentos concedidos pelo PROTEC</p> </td> <td> <p>              18.951</p> </td> </tr> <tr> <td> <p>1.5. Financiamentos concedidos pelo PROTURISMO</p> </td> <td> <p>              35.000</p> </td> </tr> <tr> <td> <p>1.6. Financiamentos concedidos pelo PROCOMEX</p> </td> <td> <p>                   -</p> </td> </tr> <tr> <td> <p>1.7. Financiamentos concedidos pelo PAPIS</p> </td> <td> <p>              60.000</p> </td> </tr> <tr> <td> <p>1.8. Equalizações concedidas pelo AGRINVEST</p> </td> <td> <p>               3.000</p> </td> </tr> <tr> <td> <p>1.9. Financiamentos concedidos pelo PROCIN</p> </td> <td> <p>              20.000</p> </td> </tr> <tr> <td> <p>1.10. Programa de Recuperação da Lavoura Cacaueira</p> </td> <td> <p>              12.000</p> </td> </tr> <tr> <td> <p>1.11. Reserva Para Novos Programas</p> </td> <td> <p>               7.653</p> </td> </tr> <tr> <td> <p>2. Taxa de administração</p> </td> <td> <p>8.400</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">PLANO DE APLICAÇÃO DO FUNDESE - Exercício de 2007</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Discriminação</td><td><em>Valores em R$ 1.000,00</em></td></tr>
+<tr><td>Fontes</td><td>201.004</td></tr>
+<tr><td>1.Saldo do Exercício Anterior</td><td>23.098</td></tr>
+<tr><td>2. Transferências do Tesouro Estadual</td><td>59.905</td></tr>
+<tr><td>3. Retorno de empréstimos concedidos</td><td>118.001</td></tr>
+<tr><td>3.1. Recursos oriundos do PROBAHIA</td><td>19.761</td></tr>
+<tr><td>3.2. Recursos oriundos do PROAUTO</td><td>51.721</td></tr>
+<tr><td>3.3. Recursos oriundos do PROTURISMO</td><td>16.150</td></tr>
+<tr><td>3.4. Recursos oriundos do PROTEC</td><td>3.951</td></tr>
+<tr><td>3.5. Recursos oriundos do PROCOMEX</td><td>1.714</td></tr>
+<tr><td>3.6. Recursos oriundos do PAPIS</td><td>21.500</td></tr>
+<tr><td>3.7. Recursos oriundos do PROCIN</td><td>3.204</td></tr>
+<tr><td>3.8. Recursos oriundos do PROCEM</td><td>-</td></tr>
+<tr><td>3.9. Recursos oriundos de OP. PROVISIONADAS</td><td>-</td></tr>
+<tr><td>3.10. Recursos oriundos do SEMI-ÁRIDO</td><td>-</td></tr>
+<tr><td>Usos</td><td>201.004</td></tr>
+<tr><td>1. Financiamentos/Equalizações concedidos pelo FUNDESE</td><td>192.604</td></tr>
+<tr><td>1.1. Financiamentos concedidos pelo PROBAHIA</td><td>-</td></tr>
+<tr><td>1.2. Financiamentos concedidos pelo PROAUTO</td><td>-</td></tr>
+<tr><td>1.3. Financiamentos/equalizações concedidas pelo PRODECON</td><td>36.000</td></tr>
+<tr><td>1.4. Financiamentos concedidos pelo PROTEC</td><td>18.951</td></tr>
+<tr><td>1.5. Financiamentos concedidos pelo PROTURISMO</td><td>35.000</td></tr>
+<tr><td>1.6. Financiamentos concedidos pelo PROCOMEX</td><td>-</td></tr>
+<tr><td>1.7. Financiamentos concedidos pelo PAPIS</td><td>60.000</td></tr>
+<tr><td>1.8. Equalizações concedidas pelo AGRINVEST</td><td>3.000</td></tr>
+<tr><td>1.9. Financiamentos concedidos pelo PROCIN</td><td>20.000</td></tr>
+<tr><td>1.10. Programa de Recuperação da Lavoura Cacaueira</td><td>12.000</td></tr>
+<tr><td>1.11. Reserva Para Novos Programas</td><td>7.653</td></tr>
+<tr><td>2. Taxa de administração</td><td>8.400</td></tr>
+</table>

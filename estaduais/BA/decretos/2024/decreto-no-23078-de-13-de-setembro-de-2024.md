@@ -47,4 +47,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação da Unidade Escolar<br> 			ÁREA: 436,11m²<br> 			LOCALIDADE: Rua Gonçalo, s/n, Distrito de Santiago de Iguape<br> 			MUNICÍPIO: Cachoeira - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8597160,94</p> 			</td> 			<td> 			<p>515477,10</p> 			</td> 			<td> 			<p>129°55'41''</p> 			</td> 			<td> 			<p>19,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8597148,26</p> 			</td> 			<td> 			<p>515492,25</p> 			</td> 			<td> 			<p>207°57'3''</p> 			</td> 			<td> 			<p>16,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8597134,05</p> 			</td> 			<td> 			<p>515484,71</p> 			</td> 			<td> 			<p>290°53'27''</p> 			</td> 			<td> 			<p>1,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8597134,55</p> 			</td> 			<td> 			<p>515483,40</p> 			</td> 			<td> 			<p>208°38'1''</p> 			</td> 			<td> 			<p>5,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8597129,33</p> 			</td> 			<td> 			<p>515480,55</p> 			</td> 			<td> 			<p>298°23'19''</p> 			</td> 			<td> 			<p>15,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8597136,48</p> 			</td> 			<td> 			<p>515467,32</p> 			</td> 			<td> 			<p>342°06'2''</p> 			</td> 			<td> 			<p>1,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8597138,09</p> 			</td> 			<td> 			<p>515466,80</p> 			</td> 			<td> 			<p>24°15'51''</p> 			</td> 			<td> 			<p>25,06</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 84,97m<br> 			Área Total: 436,11m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação da Unidade Escolar<br>ÁREA: 436,11m²<br>LOCALIDADE: Rua Gonçalo, s/n, Distrito de Santiago de Iguape<br>MUNICÍPIO: Cachoeira - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8597160,94</td><td>515477,10</td><td>129°55'41''</td><td>19,76</td></tr>
+<tr><td>P-02</td><td>8597148,26</td><td>515492,25</td><td>207°57'3''</td><td>16,09</td></tr>
+<tr><td>P-03</td><td>8597134,05</td><td>515484,71</td><td>290°53'27''</td><td>1,40</td></tr>
+<tr><td>P-04</td><td>8597134,55</td><td>515483,40</td><td>208°38'1''</td><td>5,95</td></tr>
+<tr><td>P-05</td><td>8597129,33</td><td>515480,55</td><td>298°23'19''</td><td>15,04</td></tr>
+<tr><td>P-06</td><td>8597136,48</td><td>515467,32</td><td>342°06'2''</td><td>1,69</td></tr>
+<tr><td>P-07</td><td>8597138,09</td><td>515466,80</td><td>24°15'51''</td><td>25,06</td></tr>
+<tr><td colspan="5">Perímetro: 84,97m<br>Área Total: 436,11m²</td></tr>
+</table>

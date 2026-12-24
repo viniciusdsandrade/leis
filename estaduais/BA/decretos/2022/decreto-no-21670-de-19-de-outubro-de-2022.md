@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 13.479,23m²<br> 			LOCALIDADE: BA 549, KM 27, s/n<br> 			MUNICÍPIO: Itamari - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Distância</strong><br><strong> 			(m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8476248,0111</p> 			</td> 			<td> 			<p>425212,1349</p> 			</td> 			<td> 			<p>144°27'44,32"</p> 			</td> 			<td> 			<p>133,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8476139,0000</p> 			</td> 			<td> 			<p>425290,0000</p> 			</td> 			<td> 			<p>256°05'15,02"</p> 			</td> 			<td> 			<p>112,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8476112,0000</p> 			</td> 			<td> 			<p>425181,0000</p> 			</td> 			<td> 			<p>317°00'34,33"</p> 			</td> 			<td> 			<p>112,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8476194,1523</p> 			</td> 			<td> 			<p>425104,4173</p> 			</td> 			<td> 			<p>      63°26'5,82"</p> 			</td> 			<td> 			<p>120,43</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 479,00m<br> 			Área total: 13.479,23m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 13.479,23m²<br>LOCALIDADE: BA 549, KM 27, s/n<br>MUNICÍPIO: Itamari - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte</strong><br><strong>(m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td><strong>Distância</strong><br><strong>(m)</strong></td></tr>
+<tr><td>P-01</td><td>8476248,0111</td><td>425212,1349</td><td>144°27'44,32"</td><td>133,96</td></tr>
+<tr><td>P-02</td><td>8476139,0000</td><td>425290,0000</td><td>256°05'15,02"</td><td>112,29</td></tr>
+<tr><td>P-03</td><td>8476112,0000</td><td>425181,0000</td><td>317°00'34,33"</td><td>112,31</td></tr>
+<tr><td>P-04</td><td>8476194,1523</td><td>425104,4173</td><td>63°26'5,82"</td><td>120,43</td></tr>
+<tr><td colspan="5">Perímetro: 479,00m<br>Área total: 13.479,23m²</td></tr>
+</table>

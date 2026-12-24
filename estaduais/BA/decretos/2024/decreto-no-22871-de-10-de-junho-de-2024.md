@@ -45,4 +45,12 @@ Secretária de Infraestrutura Hídrica e Saneamento
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área. Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Santo Amaro – Bahia<br> 			LOCALIDADE: Fazenda Partido<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>531.584,5769 </p> 			</td> 			<td> 			<p>8.612.075,0829</p> 			</td> 			<td> 			<p>201°52'54''</p> 			</td> 			<td> 			<p>2,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>531.583,6873 </p> 			</td> 			<td> 			<p>8.612.072,8679</p> 			</td> 			<td> 			<p>114°15'20''</p> 			</td> 			<td> 			<p>64,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>531.642,9079 </p> 			</td> 			<td> 			<p>8.612.046,1841</p> 			</td> 			<td> 			<p>29°31'27''</p> 			</td> 			<td> 			<p>3,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>531.644,4046 </p> 			</td> 			<td> 			<p>8.612.048,8269</p> 			</td> 			<td> 			<p>293°41'41''</p> 			</td> 			<td> 			<p>65,34</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 176,16m²<br> 			Perímetro: 135,72m<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área. Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Santo Amaro – Bahia<br>LOCALIDADE: Fazenda Partido</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>531.584,5769</td><td>8.612.075,0829</td><td>201°52'54''</td><td>2,39</td></tr>
+<tr><td>V2</td><td>V3</td><td>531.583,6873</td><td>8.612.072,8679</td><td>114°15'20''</td><td>64,95</td></tr>
+<tr><td>V3</td><td>V4</td><td>531.642,9079</td><td>8.612.046,1841</td><td>29°31'27''</td><td>3,04</td></tr>
+<tr><td>V4</td><td>V1</td><td>531.644,4046</td><td>8.612.048,8269</td><td>293°41'41''</td><td>65,34</td></tr>
+<tr><td colspan="6">Área: 176,16m²<br>Perímetro: 135,72m</td></tr>
+</table>

@@ -42,6 +42,22 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: POÇO<br> MUNICÍPIO: PALMEIRAS<br> LOCALIDADE: CAMPOS SÃO JOÃO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8622026,52</p> </td> <td> <p>229391,69</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8622026,52</p> </td> <td> <p>229396,69</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8622021,52</p> </td> <td> <p>229396,69</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8622021,52</p> </td> <td> <p>229391,69</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 25,00m² - 0,00250ha<br> Perímetro = 20,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: POÇO<br>MUNICÍPIO: PALMEIRAS<br>LOCALIDADE: CAMPOS SÃO JOÃO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8622026,52</td><td>229391,69</td><td>90°00'00"</td><td>5,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8622026,52</td><td>229396,69</td><td>180°00'00"</td><td>5,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8622021,52</td><td>229396,69</td><td>270°00'00"</td><td>5,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8622021,52</td><td>229391,69</td><td>360°00'00"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área total = 25,00m² - 0,00250ha<br>Perímetro = 20,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: ESTAÇÃO DE TRATAMENTO DE ÁGUA<br> MUNICÍPIO: PALMEIRAS<br> LOCALIDADE: CAMPOS SÃO JOÃO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8622079,02</p> </td> <td> <p>229270,05</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8622079,02</p> </td> <td> <p>229300,05</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8622059,02</p> </td> <td> <p>229300,05</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8622059,02</p> </td> <td> <p>229270,05</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 600,00m² - 0,06000ha<br> Perímetro = 100,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO DE TRATAMENTO DE ÁGUA<br>MUNICÍPIO: PALMEIRAS<br>LOCALIDADE: CAMPOS SÃO JOÃO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8622079,02</td><td>229270,05</td><td>90°00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8622079,02</td><td>229300,05</td><td>180°00'00"</td><td>20,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8622059,02</td><td>229300,05</td><td>270°00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8622059,02</td><td>229270,05</td><td>360°00'00"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área total = 600,00m² - 0,06000ha<br>Perímetro = 100,00m</td></tr>
+</table>

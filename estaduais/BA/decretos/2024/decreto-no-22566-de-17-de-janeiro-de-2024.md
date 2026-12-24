@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 18.378,38m²<br> 			LOCALIDADE: BA-084, Km 208, s/n<br> 			MUNICÍPIO: Ribeira do Amparo - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8778984,55</p> 			</td> 			<td> 			<p>561618,65</p> 			</td> 			<td> 			<p>119[º]03’57''</p> 			</td> 			<td> 			<p>75,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8778948,00</p> 			</td> 			<td> 			<p>561684,41</p> 			</td> 			<td> 			<p>183[º]45'44''</p> 			</td> 			<td> 			<p>162,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8778786,34</p> 			</td> 			<td> 			<p>561673,78</p> 			</td> 			<td> 			<p>295[º]23'43''</p> 			</td> 			<td> 			<p>165,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8778857,36</p> 			</td> 			<td> 			<p>561524,18</p> 			</td> 			<td> 			<p>36[º]36'11''</p> 			</td> 			<td> 			<p>158,44</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 18.378,38m²<br> 			Perímetro 561,29m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 18.378,38m²<br>LOCALIDADE: BA-084, Km 208, s/n<br>MUNICÍPIO: Ribeira do Amparo - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8778984,55</td><td>561618,65</td><td>119[º]03’57''</td><td>75,23</td></tr>
+<tr><td>P-02</td><td>8778948,00</td><td>561684,41</td><td>183[º]45'44''</td><td>162,01</td></tr>
+<tr><td>P-03</td><td>8778786,34</td><td>561673,78</td><td>295[º]23'43''</td><td>165,60</td></tr>
+<tr><td>P-04</td><td>8778857,36</td><td>561524,18</td><td>36[º]36'11''</td><td>158,44</td></tr>
+<tr><td colspan="5">Área Total: 18.378,38m²<br>Perímetro 561,29m</td></tr>
+</table>

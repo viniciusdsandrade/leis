@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Caixa de Quebra Pressão<br> 			MUNICÍPIO: Jequié - Bahia<br> 			LOCALIDADE: Fazenda Poço Dantas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>385.932,0598</p> 			</td> 			<td> 			<p>8.480.427,8665</p> 			</td> 			<td> 			<p>23°39'54"</p> 			</td> 			<td> 			<p>14,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>385.937,8799</p> 			</td> 			<td> 			<p>8.480.441,1471</p> 			</td> 			<td> 			<p>113°39'52"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>385.947,0390</p> 			</td> 			<td> 			<p>8.480.437.1333</p> 			</td> 			<td> 			<p>203°39'53"</p> 			</td> 			<td> 			<p>14,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>385.941,2189</p> 			</td> 			<td> 			<p>8.480.423,8526</p> 			</td> 			<td> 			<p>293°39'54"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 145,00m²<br> 			Perímetro: 49,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Caixa de Quebra Pressão<br>MUNICÍPIO: Jequié - Bahia<br>LOCALIDADE: Fazenda Poço Dantas</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>385.932,0598</td><td>8.480.427,8665</td><td>23°39'54"</td><td>14,50</td></tr>
+<tr><td>V2</td><td>V3</td><td>385.937,8799</td><td>8.480.441,1471</td><td>113°39'52"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>385.947,0390</td><td>8.480.437.1333</td><td>203°39'53"</td><td>14,50</td></tr>
+<tr><td>V4</td><td>V1</td><td>385.941,2189</td><td>8.480.423,8526</td><td>293°39'54"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área: 145,00m²<br>Perímetro: 49,00m</td></tr>
+</table>

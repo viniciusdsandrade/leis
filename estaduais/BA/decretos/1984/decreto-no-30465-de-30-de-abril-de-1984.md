@@ -30,4 +30,17 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 30 de abril de 1984.
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p>CATEGORIA</p> </td> <td> <p>Valor Cr$</p> </td> <td> <p>Unidade de Remuneração</p> </td> </tr> <tr> <td> <p>1. Regente Auxiliar (Normalista)</p> </td> <td> <p>1.222,20</p> </td> <td> <p>hora/aula</p> </td> </tr> <tr> <td> <p>2. Professor de 1º Grau (Nível I)</p> </td> <td> <p>1.413,30</p> </td> <td> <p>hora/aula</p> </td> </tr> <tr> <td> <p>3. Professor não Licenciado de 1º Grau</p> </td> <td> <p>1.640,10</p> </td> <td> <p>hora/aula</p> </td> </tr> <tr> <td> <p>4. Professor não Licenciado de 2º Grau</p> </td> <td> <p>2.186.10</p> </td> <td> <p>hora/aula</p> </td> </tr> <tr> <td> <p>5. Professor com Licenciatura Curta</p> </td> <td> <p>1.875,30</p> </td> <td> <p>hora/aula</p> </td> </tr> <tr> <td> <p>6. Professor com Licenciatura Plena</p> </td> <td> <p>2.793,00</p> </td> <td> <p>hora/aula</p> </td> </tr> <tr> <td> <p>7. Supervisor e Orientador Educacional com Licenciatura Plena</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>a) regime de 40 horas semanais</p> </td> <td> <p>502.066,00</p> </td> <td> <p>salário mensal</p> </td> </tr> <tr> <td> <p>b) regime de 20 horas semanais</p> </td> <td> <p>251.033,00</p> </td> <td> <p>salário mensal</p> </td> </tr> <tr> <td> <p>8. Supervisor e Orientador Educacional com Licenciatura Curta</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>a) regime de 40 horas semanais</p> </td> <td> <p>337.048,00</p> </td> <td> <p>salário mensal</p> </td> </tr> <tr> <td> <p>b) regime de 20 horas semanais</p> </td> <td> <p>168.524,00</p> </td> <td> <p>salário mensal</p> </td> </tr> </tbody> </table>
+| CATEGORIA | Valor Cr$ | Unidade de Remuneração |
+| --- | --- | --- |
+| 1. Regente Auxiliar (Normalista) | 1.222,20 | hora/aula |
+| 2. Professor de 1º Grau (Nível I) | 1.413,30 | hora/aula |
+| 3. Professor não Licenciado de 1º Grau | 1.640,10 | hora/aula |
+| 4. Professor não Licenciado de 2º Grau | 2.186.10 | hora/aula |
+| 5. Professor com Licenciatura Curta | 1.875,30 | hora/aula |
+| 6. Professor com Licenciatura Plena | 2.793,00 | hora/aula |
+| 7. Supervisor e Orientador Educacional com Licenciatura Plena |  |  |
+| a) regime de 40 horas semanais | 502.066,00 | salário mensal |
+| b) regime de 20 horas semanais | 251.033,00 | salário mensal |
+| 8. Supervisor e Orientador Educacional com Licenciatura Curta |  |  |
+| a) regime de 40 horas semanais | 337.048,00 | salário mensal |
+| b) regime de 20 horas semanais | 168.524,00 | salário mensal |

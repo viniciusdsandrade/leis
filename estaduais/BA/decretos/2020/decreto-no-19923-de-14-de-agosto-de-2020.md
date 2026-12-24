@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> IMÓVEL: Torre de Transmissão das Estações Elevatórias de Água Tratada - EEAT II e III da Adutora do Algodão<br> MUNICÍPIO: Palmas de Monte Alto - Bahia<br> LOCALIDADE: Fazenda Campinhos, na localidade denominada Lagoa do Arroz</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>696.836,193</p> </td> <td> <p>8.422.828,773</p> </td> <td> <p>249°40'18,1865''</p> </td> <td> <p>16,05</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>696.821,140</p> </td> <td> <p>8.422.823,196</p> </td> <td> <p>158°39'52,8917''</p> </td> <td> <p>16,23</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>696.827,046</p> </td> <td> <p>8.422.808,076</p> </td> <td> <p>69°14'41,9832''</p> </td> <td> <p>15,89</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C1</p> </td> <td> <p>696.841,907</p> </td> <td> <p>8.422.813,708</p> </td> <td> <p>339°13'41,7818''</p> </td> <td> <p>16,11</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 258,29m²<br> Perímetro: 64,29m </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Torre de Transmissão das Estações Elevatórias de Água Tratada - EEAT II e III da Adutora do Algodão<br>MUNICÍPIO: Palmas de Monte Alto - Bahia<br>LOCALIDADE: Fazenda Campinhos, na localidade denominada Lagoa do Arroz</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>696.836,193</td><td>8.422.828,773</td><td>249°40'18,1865''</td><td>16,05</td></tr>
+<tr><td>C2</td><td>C3</td><td>696.821,140</td><td>8.422.823,196</td><td>158°39'52,8917''</td><td>16,23</td></tr>
+<tr><td>C3</td><td>C4</td><td>696.827,046</td><td>8.422.808,076</td><td>69°14'41,9832''</td><td>15,89</td></tr>
+<tr><td>C4</td><td>C1</td><td>696.841,907</td><td>8.422.813,708</td><td>339°13'41,7818''</td><td>16,11</td></tr>
+<tr><td colspan="6">Área: 258,29m²<br>Perímetro: 64,29m</td></tr>
+</table>

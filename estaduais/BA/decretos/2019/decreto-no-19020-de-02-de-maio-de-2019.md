@@ -44,4 +44,12 @@ Wilson Alves de Brito Filho
 
 Secretário de Infraestrutura Hídrica e Saneamento em exercício
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Poço Emergencial 16 B<br> MUNICÍPIO: Simões Filho - Bahia<br> LOCALIDADE: Zona Rural do Distrito de Pitanga de Palmares</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>P1</p> </td> <td> <p>P2</p> </td> <td> <p>8.598.669,8409</p> </td> <td> <p>566.105,7149</p> </td> <td> <p>95°36'28"</p> </td> <td> <p>15,51</p> </td> </tr> <tr> <td> <p>P2</p> </td> <td> <p>P3</p> </td> <td> <p>8.598.668,3257</p> </td> <td> <p>566.121,1465</p> </td> <td> <p>186°13'38"</p> </td> <td> <p>15,50</p> </td> </tr> <tr> <td> <p>P3</p> </td> <td> <p>P4</p> </td> <td> <p>8.598.652,9172</p> </td> <td> <p>566.119,4652</p> </td> <td> <p>275°25'27"</p> </td> <td> <p>15,53</p> </td> </tr> <tr> <td> <p>P4</p> </td> <td> <p>P1</p> </td> <td> <p>8.598.654,3852</p> </td> <td> <p>566.104,0047</p> </td> <td> <p>6°18'51"</p> </td> <td> <p>15,55</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 240,89m²<br> Perímetro: 62,09m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço Emergencial 16 B<br>MUNICÍPIO: Simões Filho - Bahia<br>LOCALIDADE: Zona Rural do Distrito de Pitanga de Palmares</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P1</td><td>P2</td><td>8.598.669,8409</td><td>566.105,7149</td><td>95°36'28"</td><td>15,51</td></tr>
+<tr><td>P2</td><td>P3</td><td>8.598.668,3257</td><td>566.121,1465</td><td>186°13'38"</td><td>15,50</td></tr>
+<tr><td>P3</td><td>P4</td><td>8.598.652,9172</td><td>566.119,4652</td><td>275°25'27"</td><td>15,53</td></tr>
+<tr><td>P4</td><td>P1</td><td>8.598.654,3852</td><td>566.104,0047</td><td>6°18'51"</td><td>15,55</td></tr>
+<tr><td colspan="6">Área: 240,89m²<br>Perímetro: 62,09m</td></tr>
+</table>

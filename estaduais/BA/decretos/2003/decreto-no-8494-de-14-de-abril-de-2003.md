@@ -28,7 +28,17 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos que prorrogaram os prazos de "Situação de Emergência" nos municípios respectivamente indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Caculé</p>   </td>   <td>   <p>518, de 15 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Chorrochó</p>   </td>   <td>   <p>023, de 18 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Curaçá</p>   </td>   <td>   <p>006, de 07 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Guanambi</p>   </td>   <td>   <p>186, de 09 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Iaçu</p>   </td>   <td>   <p>004, de 15 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Itaberaba</p>   </td>   <td>   <p>007, de 11 de fevereiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Nordestina</p>   </td>   <td>   <p>227, de 01 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Novo Triunfo</p>   </td>   <td>   <p>099, de 11 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Pedro Alexandre</p>   </td>   <td>   <p>002, de 05 de janeiro de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Caculé | 518, de 15 de dezembro de 2002 |
+| Chorrochó | 023, de 18 de dezembro de 2002 |
+| Curaçá | 006, de 07 de janeiro de 2003 |
+| Guanambi | 186, de 09 de janeiro de 2003 |
+| Iaçu | 004, de 15 de janeiro de 2003 |
+| Itaberaba | 007, de 11 de fevereiro de 2003 |
+| Nordestina | 227, de 01 de janeiro de 2003 |
+| Novo Triunfo | 099, de 11 de março de 2003 |
+| Pedro Alexandre | 002, de 05 de janeiro de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

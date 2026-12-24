@@ -45,4 +45,12 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 10179,4754m²<br> 			LOCALIDADE: Rua da Ladeira, s/n, Loteamento Bela Vista, Centro<br> 			MUNICÍPIO: Laje.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>8543429,893</p> 			</td> 			<td> 			<p>454485,343</p> 			</td> 			<td> 			<p>258°21'12"</p> 			</td> 			<td> 			<p>98,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8543409,911</p> 			</td> 			<td> 			<p>454388,399</p> 			</td> 			<td> 			<p>8°05'09"</p> 			</td> 			<td> 			<p>123,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8543532,534</p> 			</td> 			<td> 			<p>454405,820</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>85,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8543532,534</p> 			</td> 			<td> 			<p>454491,747</p> 			</td> 			<td> 			<p>183°34'13"</p> 			</td> 			<td> 			<p>102,84</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 411,60m<br> 			Área total: 10179,4754m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 10179,4754m²<br>LOCALIDADE: Rua da Ladeira, s/n, Loteamento Bela Vista, Centro<br>MUNICÍPIO: Laje.</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>0</td><td>8543429,893</td><td>454485,343</td><td>258°21'12"</td><td>98,98</td></tr>
+<tr><td>1</td><td>8543409,911</td><td>454388,399</td><td>8°05'09"</td><td>123,85</td></tr>
+<tr><td>2</td><td>8543532,534</td><td>454405,820</td><td>90°00'00"</td><td>85,93</td></tr>
+<tr><td>3</td><td>8543532,534</td><td>454491,747</td><td>183°34'13"</td><td>102,84</td></tr>
+<tr><td colspan="5">Perímetro: 411,60m<br>Área total: 10179,4754m²</td></tr>
+</table>

@@ -57,4 +57,23 @@ Carlos Mello
 
 Secretário da Casa Civil em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>MUNICÍPIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Andaraí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Barra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Barreiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Buritirama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Campo Alegre de Lourdes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Correntina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Cotegipe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Ibotirama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Iramaia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Iraquara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Itaguaçu da Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Livramento de Nossa Senhora</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Macaúbas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Paratinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Riachão das Neves</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Santa Maria da Vitória     </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td colspan="2">MUNICÍPIOS</td></tr>
+<tr><td>1</td><td>Andaraí</td></tr>
+<tr><td>2</td><td>Barra</td></tr>
+<tr><td>3</td><td>Barreiras</td></tr>
+<tr><td>4</td><td>Buritirama</td></tr>
+<tr><td>5</td><td>Campo Alegre de Lourdes</td></tr>
+<tr><td>6</td><td>Correntina</td></tr>
+<tr><td>7</td><td>Cotegipe</td></tr>
+<tr><td>8</td><td>Ibotirama</td></tr>
+<tr><td>9</td><td>Iramaia</td></tr>
+<tr><td>10</td><td>Iraquara</td></tr>
+<tr><td>11</td><td>Itaguaçu da Bahia</td></tr>
+<tr><td>12</td><td>Livramento de Nossa Senhora</td></tr>
+<tr><td>13</td><td>Macaúbas</td></tr>
+<tr><td>14</td><td>Paratinga</td></tr>
+<tr><td>15</td><td>Riachão das Neves</td></tr>
+<tr><td>16</td><td>Santa Maria da Vitória</td></tr>
+</table>

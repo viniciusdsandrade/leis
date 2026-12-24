@@ -48,4 +48,11 @@ TRANSFERÊNCIA DE MUNICÍPIOS PARA A
 
 4ª, 11ª E 15ª DIRETORIAS REGIONAIS DE SAÚDE DIRES
 
-<table> <tbody> <tr> <td colspan="3"> <p>4ª DIRES  - sede em Santo Antônio de Jesus</p> </td> </tr> <tr> <td> <p>Município</p> </td> <td> <p>....... São Miguel das Matas ........</p> </td> <td> <p>(transferido da 29ª DIRES)</p> </td> </tr> <tr> <td colspan="3"> <p>11ª DIRES  - sede em Cícero Dantas</p> </td> </tr> <tr> <td> <p>Município</p> </td> <td> <p>...... Coronel João Sá Pedro Alexandre Sítio do Quinto .......</p> </td> <td> <p>(transferido da 10ª DIRES) (transferido da 10ª DIRES) (transferido da 10ª DIRES)</p> </td> </tr> <tr> <td colspan="3"> <p>15ª DIRES  - sede em Juazeiro</p> </td> </tr> <tr> <td> <p>Município</p> </td> <td> <p>....... Campo Formoso Canudos .......</p> </td> <td> <p>(transferido da 28ª DIRES) (transferido da 12ª DIRES)</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">4ª DIRES - sede em Santo Antônio de Jesus</td></tr>
+<tr><td>Município</td><td>....... São Miguel das Matas ........</td><td>(transferido da 29ª DIRES)</td></tr>
+<tr><td colspan="3">11ª DIRES - sede em Cícero Dantas</td></tr>
+<tr><td>Município</td><td>...... Coronel João Sá Pedro Alexandre Sítio do Quinto .......</td><td>(transferido da 10ª DIRES) (transferido da 10ª DIRES) (transferido da 10ª DIRES)</td></tr>
+<tr><td colspan="3">15ª DIRES - sede em Juazeiro</td></tr>
+<tr><td>Município</td><td>....... Campo Formoso Canudos .......</td><td>(transferido da 28ª DIRES) (transferido da 12ª DIRES)</td></tr>
+</table>

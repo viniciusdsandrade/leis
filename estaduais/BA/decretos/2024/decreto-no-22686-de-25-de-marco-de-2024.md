@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas Geográficas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: BANZAÊ<br> 			Localidade: ENGENHO VELHO                                     UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39[º]WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8833415,27</p> 			</td> 			<td> 			<p>538483,43</p> 			</td> 			<td> 			<p>171[º]52'24"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8833408,34</p> 			</td> 			<td> 			<p>538484,42</p> 			</td> 			<td> 			<p>261[º]52'24"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8833407,35</p> 			</td> 			<td> 			<p>538477,49</p> 			</td> 			<td> 			<p>351[º]52'24"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8833414,28</p> 			</td> 			<td> 			<p>538476,50</p> 			</td> 			<td> 			<p>81[º]52'24"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m2 - 0,0049ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas Geográficas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: BANZAÊ<br>Localidade: ENGENHO VELHO UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39[º]WGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8833415,27</td><td>538483,43</td><td>171[º]52'24"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8833408,34</td><td>538484,42</td><td>261[º]52'24"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8833407,35</td><td>538477,49</td><td>351[º]52'24"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8833414,28</td><td>538476,50</td><td>81[º]52'24"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m2 - 0,0049ha</td></tr>
+</table>

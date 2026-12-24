@@ -22,23 +22,33 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria do Planejamento, Ciência e Tecnologia, o crédito suplementar no valor de R$60.309,00 (sessenta mil, trezentos e nove reais), a ser consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                    (R$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>03770595.536</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>60.309</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$) |
+| --- | --- | --- | --- |
+| 17.02 | 03770595.536 | 3.4.00.00 | 60.309 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR                  (R$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>03770595.536</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>60.309</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$) |
+| --- | --- | --- | --- | --- |
+| 17.02 | 03770595.536 | 3.4.11.41 | 00 | 60.309 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR                  (R$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>07401835.545</p>   </td>   <td>   <p>3.4.14.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>60.309</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$) |
+| --- | --- | --- | --- | --- |
+| 17.02 | 07401835.545 | 3.4.14.44 | 00 | 60.309 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente no Centro de Recursos Ambientais - CRA, o crédito suplementar que será consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                    (R$)</p>   </td>  </tr>  <tr>   <td>   <p>17.61</p>   </td>   <td>   <p>03770593.636</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>60.309</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$) |
+| --- | --- | --- | --- |
+| 17.61 | 03770593.636 | 3.4.00.00 | 60.309 |
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR                  (R$)</p>   </td>  </tr>  <tr>   <td>   <p>17.61</p>   </td>   <td>   <p>03770593.636</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>60.309</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$) |
+| --- | --- | --- | --- | --- |
+| 17.61 | 03770593.636 | 3.4.90.39 | 00 | 60.309 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do processo 29467/94 - SEPLANTEC.
 

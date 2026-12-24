@@ -22,15 +22,26 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Instituto de Terras da Bahia - INTERBA, o crédito suplementar no valor de R$11.970,00 (onze mil, novecentos e setenta reais), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>10.60</p>   </td>   <td>   <p>04130214.019</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>11.970</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 10.60 | 04130214.019 | 3.4.00.00 | 11.970 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>10.60</p>   </td>   <td>   <p>04130214.019</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.600</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>9.370</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>11.970</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 10.60 | 04130214.019 | 3.4.90.30 | 00 | 2.600 |
+|  |  | 3.4.90.39 | 00 | 9.370 |
+|  |  |  | TOTAL | 11.970 |
 
 Art. 2º- As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade, às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>10.60</p>   </td>   <td>   <p>15844924.002</p>   </td>   <td>   <p>3.4.90.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.900</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04130214.005</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>70</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04130214.012</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>11.970</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 10.60 | 15844924.002 | 3.4.90.41 | 00 | 6.900 |
+|  | 04130214.005 | 3.4.90.92 | 00 | 70 |
+|  | 04130214.012 | 3.4.90.39 | 00 | 5.000 |
+|  |  |  | TOTAL | 11.970 |
 
 Art. 3º- Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 27 de dezembro do corrente ano.
 

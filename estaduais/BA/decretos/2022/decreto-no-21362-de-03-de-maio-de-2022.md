@@ -47,4 +47,13 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.673,94m²<br> 			LOCALIDADE: Travessa João Alves, s/n<br> 			MUNICÍPIO: Jussara - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Ponto</strong></p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p> 8776878,65</p> 			</td> 			<td> 			<p> 175476,54</p> 			</td> 			<td> 			<p>113°20'16,34''</p> 			</td> 			<td> 			<p> 169,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p> 8776811,46</p> 			</td> 			<td> 			<p> 175632,27</p> 			</td> 			<td> 			<p>205°16'57,84''</p> 			</td> 			<td> 			<p> 100,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p> 8776720,57</p> 			</td> 			<td> 			<p> 175589,34</p> 			</td> 			<td> 			<p>297°29'12,38''</p> 			</td> 			<td> 			<p> 112,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p> 8776772,28</p> 			</td> 			<td> 			<p> 175489,95</p> 			</td> 			<td> 			<p>309°49'34,13''</p> 			</td> 			<td> 			<p> 60,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p> 8776811,10</p> 			</td> 			<td> 			<p> 175443,40</p> 			</td> 			<td> 			<p> 26°07'57,17''</p> 			</td> 			<td> 			<p> 75,24</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 518,01m<br> 			Área Total: 15.673,94m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.673,94m²<br>LOCALIDADE: Travessa João Alves, s/n<br>MUNICÍPIO: Jussara - Bahia</td></tr>
+<tr><td><strong>Ponto</strong></td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8776878,65</td><td>175476,54</td><td>113°20'16,34''</td><td>169,61</td></tr>
+<tr><td>P-02</td><td>8776811,46</td><td>175632,27</td><td>205°16'57,84''</td><td>100,52</td></tr>
+<tr><td>P-03</td><td>8776720,57</td><td>175589,34</td><td>297°29'12,38''</td><td>112,04</td></tr>
+<tr><td>P-04</td><td>8776772,28</td><td>175489,95</td><td>309°49'34,13''</td><td>60,61</td></tr>
+<tr><td>P-05</td><td>8776811,10</td><td>175443,40</td><td>26°07'57,17''</td><td>75,24</td></tr>
+<tr><td colspan="5">Perímetro: 518,01m<br>Área Total: 15.673,94m²</td></tr>
+</table>

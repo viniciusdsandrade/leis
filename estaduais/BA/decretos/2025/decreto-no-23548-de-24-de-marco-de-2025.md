@@ -46,4 +46,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO (Alterado pelo Decreto </strong>23.978 <strong> de 09 de setembro de 2025)</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto A - EEE-A<br> 			MUNICÍPIO: Tucano - Bahia<br> 			LOCALIDADE: Loteamento Vila Brasil, Quadra M, Lotes 01,02 e 03, Caldas do Jorro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>523.796,76</p> 			</td> 			<td> 			<p>8.780.506,19</p> 			</td> 			<td> 			<p>165°48'58"</p> 			</td> 			<td> 			<p>36,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>523.805,75</p> 			</td> 			<td> 			<p>8.780.470,62</p> 			</td> 			<td> 			<p>267°11'04"</p> 			</td> 			<td> 			<p>20,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>523.785,01</p> 			</td> 			<td> 			<p>8.780.469,60</p> 			</td> 			<td> 			<p>356°46'08"</p> 			</td> 			<td> 			<p>36,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>523.782,98</p> 			</td> 			<td> 			<p>8.780.505,56</p> 			</td> 			<td> 			<p>87°22'56"</p> 			</td> 			<td> 			<p>13,79</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 621,85m²<br> 			Perímetro: 107,25m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO (Alterado pelo Decreto</strong> 23.978 <strong>de 09 de setembro de 2025)</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto A - EEE-A<br>MUNICÍPIO: Tucano - Bahia<br>LOCALIDADE: Loteamento Vila Brasil, Quadra M, Lotes 01,02 e 03, Caldas do Jorro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>523.796,76</td><td>8.780.506,19</td><td>165°48'58"</td><td>36,69</td></tr>
+<tr><td>V2</td><td>V3</td><td>523.805,75</td><td>8.780.470,62</td><td>267°11'04"</td><td>20,77</td></tr>
+<tr><td>V3</td><td>V4</td><td>523.785,01</td><td>8.780.469,60</td><td>356°46'08"</td><td>36,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>523.782,98</td><td>8.780.505,56</td><td>87°22'56"</td><td>13,79</td></tr>
+<tr><td colspan="6">Área: 621,85m²<br>Perímetro: 107,25m</td></tr>
+</table>

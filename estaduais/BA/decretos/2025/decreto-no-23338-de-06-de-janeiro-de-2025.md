@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço 4<br> 			MUNICÍPIO: Cardeal da Silva - Bahia<br> 			LOCALIDADE: Fazenda Fabiana, Povoado de Jangada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>613.635,615</p> 			</td> 			<td> 			<p>8.659.191,801</p> 			</td> 			<td> 			<p>317°21'31"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>613.625,454</p> 			</td> 			<td> 			<p>8.659.202,835</p> 			</td> 			<td> 			<p>227°21'21"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>613.614,420</p> 			</td> 			<td> 			<p>8.659.192,673</p> 			</td> 			<td> 			<p>137°21'31"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>613.624,581</p> 			</td> 			<td> 			<p>8.659.181,639</p> 			</td> 			<td> 			<p>47°21'21"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 225,01m²<br> 			Perímetro: 60,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 4<br>MUNICÍPIO: Cardeal da Silva - Bahia<br>LOCALIDADE: Fazenda Fabiana, Povoado de Jangada</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>613.635,615</td><td>8.659.191,801</td><td>317°21'31"</td><td>15,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>613.625,454</td><td>8.659.202,835</td><td>227°21'21"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>613.614,420</td><td>8.659.192,673</td><td>137°21'31"</td><td>15,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>613.624,581</td><td>8.659.181,639</td><td>47°21'21"</td><td>15,00</td></tr>
+<tr><td colspan="6">Área: 225,01m²<br>Perímetro: 60,00m</td></tr>
+</table>

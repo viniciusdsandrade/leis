@@ -54,4 +54,222 @@ ANEXO ÚNICO
 
 MUNICÍPIOS
 
-<table> <tbody> <tr> <td> <p>Abaíra</p> </td> </tr> <tr> <td> <p>Abaré</p> </td> </tr> <tr> <td> <p>América Dourada</p> </td> </tr> <tr> <td> <p>Anagé</p> </td> </tr> <tr> <td> <p>Aracatu</p> </td> </tr> <tr> <td> <p>Baixa Grande</p> </td> </tr> <tr> <td> <p>Barra</p> </td> </tr> <tr> <td> <p>Barra do Mendes</p> </td> </tr> <tr> <td> <p>Barro Alto</p> </td> </tr> <tr> <td> <p>Belo Campo</p> </td> </tr> <tr> <td> <p>Boa Nova</p> </td> </tr> <tr> <td> <p>Boa Vista do Tupim</p> </td> </tr> <tr> <td> <p>Bom Jesus da Serra</p> </td> </tr> <tr> <td> <p>Bonito</p> </td> </tr> <tr> <td> <p>Brumado</p> </td> </tr> <tr> <td> <p>Caculé</p> </td> </tr> <tr> <td> <p>Caetanos</p> </td> </tr> <tr> <td> <p>Cafarnaum</p> </td> </tr> <tr> <td> <p>Canarana</p> </td> </tr> <tr> <td> <p>Cândido Sales</p> </td> </tr> <tr> <td> <p>Canudos</p> </td> </tr> <tr> <td> <p>Capela do Alto Alegre</p> </td> </tr> <tr> <td> <p>Capim Grosso</p> </td> </tr> <tr> <td> <p>Caraíbas</p> </td> </tr> <tr> <td> <p>Carinhanha</p> </td> </tr> <tr> <td> <p>Central</p> </td> </tr> <tr> <td> <p>Conceição do Coité</p> </td> </tr> <tr> <td> <p>Condeúba</p> </td> </tr> <tr> <td> <p>Contendas do Sincorá</p> </td> </tr> <tr> <td> <p>Cordeiros</p> </td> </tr> <tr> <td> <p>Cravolândia</p> </td> </tr> <tr> <td> <p>Dom Basílio</p> </td> </tr> <tr> <td> <p>Encruzilhada</p> </td> </tr> <tr> <td> <p>Érico Cardoso</p> </td> </tr> <tr> <td> <p>Feira de Santana</p> </td> </tr> <tr> <td> <p>Gavião</p> </td> </tr> <tr> <td> <p>Gentio do Ouro</p> </td> </tr> <tr> <td> <p>Guajeru</p> </td> </tr> <tr> <td> <p>Ibiassucê</p> </td> </tr> <tr> <td> <p>Ibipeba</p> </td> </tr> <tr> <td> <p>Ibipitanga</p> </td> </tr> <tr> <td> <p>Ibiquera</p> </td> </tr> <tr> <td> <p>Ibitiara</p> </td> </tr> <tr> <td> <p>Ibititá</p> </td> </tr> <tr> <td> <p>Ibotirama</p> </td> </tr> <tr> <td> <p>Ichu</p> </td> </tr> <tr> <td> <p>Igaporã</p> </td> </tr> <tr> <td> <p>Irecê</p> </td> </tr> <tr> <td> <p>Itaberaba</p> </td> </tr> <tr> <td> <p>Itaetê</p> </td> </tr> <tr> <td> <p>Itaguaçu da Bahia</p> </td> </tr> <tr> <td> <p>Itiruçu</p> </td> </tr> <tr> <td> <p>Itiúba</p> </td> </tr> <tr> <td> <p>Ituaçu</p> </td> </tr> <tr> <td> <p>Jacaraci</p> </td> </tr> <tr> <td> <p>Jacobina</p> </td> </tr> <tr> <td> <p>Jequié</p> </td> </tr> <tr> <td> <p>João Dourado</p> </td> </tr> <tr> <td> <p>Juazeiro</p> </td> </tr> <tr> <td> <p>Jussara</p> </td> </tr> <tr> <td> <p>Lafaiete Coutinho</p> </td> </tr> <tr> <td> <p>Lagedo do Tabocal</p> </td> </tr> <tr> <td> <p>Lagoa Real</p> </td> </tr> <tr> <td> <p>Lajedinho</p> </td> </tr> <tr> <td> <p>Lapão</p> </td> </tr> <tr> <td> <p>Licínio de Almeida</p> </td> </tr> <tr> <td> <p>Macajuba</p> </td> </tr> <tr> <td> <p>Macaúbas</p> </td> </tr> <tr> <td> <p>Macururé</p> </td> </tr> <tr> <td> <p>Maetinga</p> </td> </tr> <tr> <td> <p>Malhada de Pedras</p> </td> </tr> <tr> <td> <p>Maracás</p> </td> </tr> <tr> <td> <p>Marcionílio Souza</p> </td> </tr> <tr> <td> <p>Mirangaba</p> </td> </tr> <tr> <td> <p>Monte Santo</p> </td> </tr> <tr> <td> <p>Morpará</p> </td> </tr> <tr> <td> <p>Mortugaba</p> </td> </tr> <tr> <td> <p>Mulungu do Morro</p> </td> </tr> <tr> <td> <p>Nordestina</p> </td> </tr> <tr> <td> <p>Nova Fátima</p> </td> </tr> <tr> <td> <p>Oliveira dos Brejinhos</p> </td> </tr> <tr> <td> <p>Palmas de Monte Alto</p> </td> </tr> <tr> <td> <p>Paramirim</p> </td> </tr> <tr> <td> <p>Paratinga</p> </td> </tr> <tr> <td> <p>Pé de Serra</p> </td> </tr> <tr> <td> <p>Piatã</p> </td> </tr> <tr> <td> <p>Pindaí</p> </td> </tr> <tr> <td> <p>Pintadas</p> </td> </tr> <tr> <td> <p>Piripá</p> </td> </tr> <tr> <td> <p>Planalto</p> </td> </tr> <tr> <td> <p>Presidente Jânio Quadros</p> </td> </tr> <tr> <td> <p>Quijingue</p> </td> </tr> <tr> <td> <p>Remanso</p> </td> </tr> <tr> <td> <p>Riachão do Jacuípe</p> </td> </tr> <tr> <td> <p>Rio de Contas</p> </td> </tr> <tr> <td> <p>Rio do Antônio</p> </td> </tr> <tr> <td> <p>Rio do Pires</p> </td> </tr> <tr> <td> <p>Ruy Barbosa</p> </td> </tr> <tr> <td> <p>Santa Inês</p> </td> </tr> <tr> <td> <p>São Gabriel</p> </td> </tr> <tr> <td> <p>Seabra</p> </td> </tr> <tr> <td> <p>Sebastião Laranjeiras</p> </td> </tr> <tr> <td> <p>Senhor do Bonfim</p> </td> </tr> <tr> <td> <p>Sobradinho</p> </td> </tr> <tr> <td> <p>Tanhaçu</p> </td> </tr> <tr> <td> <p>Tanque Novo</p> </td> </tr> <tr> <td> <p>Tremedal</p> </td> </tr> <tr> <td> <p>Uauá</p> </td> </tr> <tr> <td> <p>Várzea da Roça</p> </td> </tr> <tr> <td> <p>Várzea Nova</p> </td> </tr> </tbody> </table>
+Abaíra
+
+Abaré
+
+América Dourada
+
+Anagé
+
+Aracatu
+
+Baixa Grande
+
+Barra
+
+Barra do Mendes
+
+Barro Alto
+
+Belo Campo
+
+Boa Nova
+
+Boa Vista do Tupim
+
+Bom Jesus da Serra
+
+Bonito
+
+Brumado
+
+Caculé
+
+Caetanos
+
+Cafarnaum
+
+Canarana
+
+Cândido Sales
+
+Canudos
+
+Capela do Alto Alegre
+
+Capim Grosso
+
+Caraíbas
+
+Carinhanha
+
+Central
+
+Conceição do Coité
+
+Condeúba
+
+Contendas do Sincorá
+
+Cordeiros
+
+Cravolândia
+
+Dom Basílio
+
+Encruzilhada
+
+Érico Cardoso
+
+Feira de Santana
+
+Gavião
+
+Gentio do Ouro
+
+Guajeru
+
+Ibiassucê
+
+Ibipeba
+
+Ibipitanga
+
+Ibiquera
+
+Ibitiara
+
+Ibititá
+
+Ibotirama
+
+Ichu
+
+Igaporã
+
+Irecê
+
+Itaberaba
+
+Itaetê
+
+Itaguaçu da Bahia
+
+Itiruçu
+
+Itiúba
+
+Ituaçu
+
+Jacaraci
+
+Jacobina
+
+Jequié
+
+João Dourado
+
+Juazeiro
+
+Jussara
+
+Lafaiete Coutinho
+
+Lagedo do Tabocal
+
+Lagoa Real
+
+Lajedinho
+
+Lapão
+
+Licínio de Almeida
+
+Macajuba
+
+Macaúbas
+
+Macururé
+
+Maetinga
+
+Malhada de Pedras
+
+Maracás
+
+Marcionílio Souza
+
+Mirangaba
+
+Monte Santo
+
+Morpará
+
+Mortugaba
+
+Mulungu do Morro
+
+Nordestina
+
+Nova Fátima
+
+Oliveira dos Brejinhos
+
+Palmas de Monte Alto
+
+Paramirim
+
+Paratinga
+
+Pé de Serra
+
+Piatã
+
+Pindaí
+
+Pintadas
+
+Piripá
+
+Planalto
+
+Presidente Jânio Quadros
+
+Quijingue
+
+Remanso
+
+Riachão do Jacuípe
+
+Rio de Contas
+
+Rio do Antônio
+
+Rio do Pires
+
+Ruy Barbosa
+
+Santa Inês
+
+São Gabriel
+
+Seabra
+
+Sebastião Laranjeiras
+
+Senhor do Bonfim
+
+Sobradinho
+
+Tanhaçu
+
+Tanque Novo
+
+Tremedal
+
+Uauá
+
+Várzea da Roça
+
+Várzea Nova

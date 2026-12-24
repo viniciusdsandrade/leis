@@ -47,4 +47,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 17.188,84m²<br> 			LOCALIDADE:  Km 597 da BA-120<br> 			MUNICÍPIO:  Elísio Medrado - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8569796,39</p> 			</td> 			<td> 			<p>441875,45</p> 			</td> 			<td> 			<p>102º51'47''</p> 			</td> 			<td> 			<p>22,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8569791,30</p> 			</td> 			<td> 			<p>441897,74</p> 			</td> 			<td> 			<p>123º51'39''</p> 			</td> 			<td> 			<p>131,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8569718,19</p> 			</td> 			<td> 			<p>442006,70</p> 			</td> 			<td> 			<p>220º40'47''</p> 			</td> 			<td> 			<p>98,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8569643,73</p> 			</td> 			<td> 			<p>441942,70</p> 			</td> 			<td> 			<p>274º06'33''</p> 			</td> 			<td> 			<p>93,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8569650,46</p> 			</td> 			<td> 			<p>441849,02</p> 			</td> 			<td> 			<p>355º12'56''</p> 			</td> 			<td> 			<p>107,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8569757,51</p> 			</td> 			<td> 			<p>441840,06</p> 			</td> 			<td> 			<p>23º31'2''</p> 			</td> 			<td> 			<p>31,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8569786,74</p> 			</td> 			<td> 			<p>441852,78</p> 			</td> 			<td> 			<p>66º56'31''</p> 			</td> 			<td> 			<p>24,64</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 510,12m<br> 			Área Total: 17.188,84m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 17.188,84m²<br>LOCALIDADE: Km 597 da BA-120<br>MUNICÍPIO: Elísio Medrado - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8569796,39</td><td>441875,45</td><td>102º51'47''</td><td>22,86</td></tr>
+<tr><td>P-02</td><td>8569791,30</td><td>441897,74</td><td>123º51'39''</td><td>131,21</td></tr>
+<tr><td>P-03</td><td>8569718,19</td><td>442006,70</td><td>220º40'47''</td><td>98,18</td></tr>
+<tr><td>P-04</td><td>8569643,73</td><td>441942,70</td><td>274º06'33''</td><td>93,92</td></tr>
+<tr><td>P-05</td><td>8569650,46</td><td>441849,02</td><td>355º12'56''</td><td>107,42</td></tr>
+<tr><td>P-06</td><td>8569757,51</td><td>441840,06</td><td>23º31'2''</td><td>31,88</td></tr>
+<tr><td>P-07</td><td>8569786,74</td><td>441852,78</td><td>66º56'31''</td><td>24,64</td></tr>
+<tr><td colspan="5">Perímetro: 510,12m<br>Área Total: 17.188,84m²</td></tr>
+</table>

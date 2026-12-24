@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Bom Jesus da Lapa</p>   </td>   <td>   <p>210, de 15 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Boninal</p>   </td>   <td>   <p>883, de 23 de setembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Ibiassucê</p>   </td>   <td>   <p>28, de 30 de agosto de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Livramento de Nossa Senhora</p>   </td>   <td>   <p>12, de 10 de julho de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Bom Jesus da Lapa | 210, de 15 de outubro de 2002 |
+| Boninal | 883, de 23 de setembro de 2002 |
+| Ibiassucê | 28, de 30 de agosto de 2002 |
+| Livramento de Nossa Senhora | 12, de 10 de julho de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

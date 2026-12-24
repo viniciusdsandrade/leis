@@ -44,20 +44,55 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Ourolândia - Cais</p>   <p>Área  ?  49,00m²</p>   <p>Reservatório </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>277444,5</p>   </td>   <td>   <p>8790834,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>277437,5</p>   </td>   <td>   <p>8790834,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>277437,5</p>   </td>   <td>   <p>8790827,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>277444,5</p>   </td>   <td>   <p>8790827,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Ourolândia - Cais<br>Área ? 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>277444,5</td><td>8790834,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>277437,5</td><td>8790834,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>277437,5</td><td>8790827,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>277444,5</td><td>8790827,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Ourolândia - Cais</p>   <p>Área - 49,00m²</p>   <p>Poço </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>277239,5</p>   </td>   <td>   <p>8790722,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>277232,5</p>   </td>   <td>   <p>8790722,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>277232,5</p>   </td>   <td>   <p>8790715,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>277239,5</p>   </td>   <td>   <p>8790715,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Ourolândia - Cais<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>277239,5</td><td>8790722,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>277232,5</td><td>8790722,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>277232,5</td><td>8790715,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>277239,5</td><td>8790715,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Ourolândia - Ouricuri</p>   <p>Área  ?  49,00m²</p>   <p>Reservatório </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>265288,5</p>   </td>   <td>   <p>8804756,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>265281,5</p>   </td>   <td>   <p>8804756,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>265281,5</p>   </td>   <td>   <p>8804749,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>265288,5</p>   </td>   <td>   <p>8804749,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Ourolândia - Ouricuri<br>Área ? 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>265288,5</td><td>8804756,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>265281,5</td><td>8804756,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>265281,5</td><td>8804749,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>265288,5</td><td>8804749,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>Ourolândia - Ouricuri</p>   <p>Área  ?  49,00m²</p>   <p>Poço </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>265948,5</p>   </td>   <td>   <p>8805929,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>265941,5</p>   </td>   <td>   <p>8805929,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>265941,5</p>   </td>   <td>   <p>8805922,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>265948,5</p>   </td>   <td>   <p>8805922,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Ourolândia - Ouricuri<br>Área ? 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>265948,5</td><td>8805929,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>265941,5</td><td>8805929,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>265941,5</td><td>8805922,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>265948,5</td><td>8805922,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="6">   <p>Ourolândia - Pedra Branca </p>   <p>Área - 49,00m²</p>   <p>Poço e Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>262309,5</p>   </td>   <td>   <p>8803244,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>262302,5</p>   </td>   <td>   <p>8803244,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>262302,5</p>   </td>   <td>   <p>8803237,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>262309,5</p>   </td>   <td>   <p>8803237,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Ourolândia - Pedra Branca<br>Área - 49,00m²<br>Poço e Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>262309,5</td><td>8803244,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>262302,5</td><td>8803244,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>262302,5</td><td>8803237,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>262309,5</td><td>8803237,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

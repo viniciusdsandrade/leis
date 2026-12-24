@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE 05<br> 			MUNICÍPIO: Brumado - Bahia<br> 			LOCALIDADE: Avenida Centenário, BR-030, antiga Fazenda Manga do Meio da Fazenda Esconso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>210.063,8753</p> 			</td> 			<td> 			<p>8.426.388,5223</p> 			</td> 			<td> 			<p>58°39'00"</p> 			</td> 			<td> 			<p>32,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>210.091,4292</p> 			</td> 			<td> 			<p>8.426.405,3083</p> 			</td> 			<td> 			<p>148°40'32"</p> 			</td> 			<td> 			<p>34,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>210.109,4269</p> 			</td> 			<td> 			<p>8.426.375,7358</p> 			</td> 			<td> 			<p>237°59'38"</p> 			</td> 			<td> 			<p>31,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>210.082,3697</p> 			</td> 			<td> 			<p>8.426.358,8245</p> 			</td> 			<td> 			<p>328°05'14"</p> 			</td> 			<td> 			<p>34,99</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.116,63m²<br> 			Perímetro: 133,78m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE 05<br>MUNICÍPIO: Brumado - Bahia<br>LOCALIDADE: Avenida Centenário, BR-030, antiga Fazenda Manga do Meio da Fazenda Esconso</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>210.063,8753</td><td>8.426.388,5223</td><td>58°39'00"</td><td>32,26</td></tr>
+<tr><td>V2</td><td>V3</td><td>210.091,4292</td><td>8.426.405,3083</td><td>148°40'32"</td><td>34,62</td></tr>
+<tr><td>V3</td><td>V4</td><td>210.109,4269</td><td>8.426.375,7358</td><td>237°59'38"</td><td>31,91</td></tr>
+<tr><td>V4</td><td>V1</td><td>210.082,3697</td><td>8.426.358,8245</td><td>328°05'14"</td><td>34,99</td></tr>
+<tr><td colspan="6">Área: 1.116,63m²<br>Perímetro: 133,78m²</td></tr>
+</table>

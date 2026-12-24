@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo, que integram o presente Decreto, o 3º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>RECURSOS </p>   </td>   <td>   <p>ACUMULADOS </p>   </td>   <td>   <p>DO 3º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>13.00</p>   </td>   <td>   <p>FAZENDA</p>   </td>   <td>   <p>9.193.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>9.193.000</p>   </td>  </tr>  <tr>   <td>   <p>21.00</p>   </td>   <td>   <p>TRABALHO E AÇÃO SOCIAL</p>   </td>   <td>   <p>6.474.070</p>   </td>   <td>   <p>1.952.140</p>   </td>   <td>   <p>8.426.210</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>136.755.533</p>   </td>   <td>   <p>84.236.937</p>   </td>   <td>   <p>220.992.470</p>   </td>  </tr> </table>
+|  |  |  |  | (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA/ÓRGÃO | RECURSOS | ACUMULADOS | DO 3º PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 13.00 | FAZENDA | 9.193.000 |  | 9.193.000 |
+| 21.00 | TRABALHO E AÇÃO SOCIAL | 6.474.070 | 1.952.140 | 8.426.210 |
+|  | ACUMULADO DO ESTADO | 136.755.533 | 84.236.937 | 220.992.470 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

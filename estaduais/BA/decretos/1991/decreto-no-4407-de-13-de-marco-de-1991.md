@@ -36,4 +36,136 @@ QUADRO DE LOTAÇÃO
 
 PESSOAL TÉCNICO - ADMINISTRATIVO
 
-<table> <tbody> <tr> <td> <p>NÍVEL</p> </td> <td> <p>C A R G O</p> </td> <td colspan="3"> <p>PESSOAL</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>EXISTENTE</p> </td> <td> <p>A ADMITIR</p> </td> <td> <p>TOTAL</p> </td> </tr> <tr> <td> <p>NA.01</p> </td> <td> <p>AUXILIAR DE COZINHA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>AUXILIAR OPERACIONAL</p> </td> <td> <p>39</p> </td> <td> <p>02</p> </td> <td> <p>41</p> </td> </tr> <tr> <td> </td> <td> <p>AUXILIAR RURAL</p> </td> <td> <p>04</p> </td> <td> <p>--</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> </td> <td> <p>CONTÍNUO</p> </td> <td> <p>12</p> </td> <td> <p>17</p> </td> <td> <p>29</p> </td> </tr> <tr> <td> </td> <td> <p>COPEIRO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>SERVENTE DE LIMPEZA</p> </td> <td> <p>--</p> </td> <td> <p>101</p> </td> <td> <p>101</p> </td> </tr> <tr> <td> </td> <td> <p>SERVENTE DE OBRAS</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> <p>NA.02</p> </td> <td> <p>AUXILIAR DE CARPINTARIA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>AUXILIAR DE CHAPEADOR/LANTERNEIRO/FUNILEIRO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>AUXILIAR DE ENCANADOR</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>AUXILIAR DE MECÂNICA</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>CHAVEIRO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>PORTEIRO</p> </td> <td> <p>--</p> </td> <td> <p>05</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> </td> <td> <p>VIDRACEIRO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> <p>NA.03</p> </td> <td> <p>ARMAZENISTA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>AUXILIAR DE AGRPECUÁRIA</p> </td> <td> <p>21</p> </td> <td> <p>20</p> </td> <td> <p>41</p> </td> </tr> <tr> <td> </td> <td> <p>AUXILIAR DE ANATOMIA E NECRÓPSIA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>AUXILIAR DE ARTES GRÁFICAS</p> </td> <td> <p>02</p> </td> <td> <p>--</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> </td> <td> <p>AUXILIAR DE CRECHE</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>AUXILIAR DE INDUSTRIALIZAÇÃO E CONSRVAÇÃO ALIMENTAR</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>AUXILIAR DE LABORATÓRIO</p> </td> <td> <p>05</p> </td> <td> <p>02</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> </td> <td> <p>AUXILIAR DE NUTRIÇÃO</p> </td> <td> <p>20</p> </td> <td> <p>--</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> </td> <td> <p>CARPINTEIRO</p> </td> <td> <p>01</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> </td> <td> <p>COZINHEIRO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>ENCANADOR</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>CHAPEADOR/FUNILEIRO/LANTERNEIRO</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>JARDINEIRO</p> </td> <td> <p>08</p> </td> <td> <p>26</p> </td> <td> <p>34</p> </td> </tr> <tr> <td> </td> <td> <p>MARCENEIRO</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> </td> <td> <p>MOTOCICLISTA</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>OPERADOR DE MÁQUINAS AGRÍCOLAS</p> </td> <td> <p>03</p> </td> <td> <p>01</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> </td> <td> <p>OPERADOR DE MÁQUINAS COPIADORAS</p> </td> <td> <p>21</p> </td> <td> <p>--</p> </td> <td> <p>21</p> </td> </tr> <tr> <td> </td> <td> <p>PAGINADOR</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>PEDREIRO</p> </td> <td> <p>06</p> </td> <td> <p>01</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> </td> <td> <p>PINTOR</p> </td> <td> <p>01</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>NM-01</p> </td> <td> <p>AGENTE DE ÁUDIO/VÍDEO/VÍDEO-TAPE</p> </td> <td> <p>--</p> </td> <td> <p>05</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> </td> <td> <p>AGENTE DE ATENDENTE DE CONSULTÓRIO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>AGENTE ADMINISRATIVO</p> </td> <td> <p>73</p> </td> <td> <p>10</p> </td> <td> <p>83</p> </td> </tr> <tr> <td> </td> <td> <p>AGENTE DE METEOROLOGIA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>AGENTE DE PROCESSAMENTO DE DADOS</p> </td> <td> <p>02</p> </td> <td> <p>--</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> </td> <td> <p>AGENTE DE TOPOGRAFIA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>AGENTE DE VETERINÁRIA E ZOOTECNIA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>CONTRA-MESTRE /OFÍCIO</p> </td> <td> <p>05</p> </td> <td> <p>--</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> </td> <td> <p>DATILÓGRAFO</p> </td> <td> <p>19</p> </td> <td> <p>47</p> </td> <td> <p>66</p> </td> </tr> <tr> <td> </td> <td> <p>DIGITADOR</p> </td> <td> <p>--</p> </td> <td> <p>02</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> </td> <td> <p>ELETRICISTA</p> </td> <td> <p>02</p> </td> <td> <p>01</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> </td> <td> <p>FOTOGRAVADOR</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>FOTÓGRAFO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>IMPRESSOR</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>LABORATORISTA</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>LINOTIPISTA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>MECÂNICO</p> </td> <td> <p>--</p> </td> <td> <p>02</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> </td> <td> <p>MOTORISTA</p> </td> <td> <p>16</p> </td> <td> <p>02</p> </td> <td> <p>18</p> </td> </tr> <tr> <td> </td> <td> <p>RECEPCIONISTA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>TELEFONISTA</p> </td> <td> <p>--</p> </td> <td> <p>02</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> </td> <td> <p>VIGILANTE</p> </td> <td> <p>--</p> </td> <td> <p>109</p> </td> <td> <p>109</p> </td> </tr> <tr> <td> <p>NM-02</p> </td> <td> <p>ALMOXARIFE</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>ASSISTENTE ADMINISTRATIVO</p> </td> <td> <p>145</p> </td> <td> <p>51</p> </td> <td> <p>196</p> </td> </tr> <tr> <td> </td> <td> <p>ASSISTENTE DE ENFERMAGEM</p> </td> <td> <p>--</p> </td> <td> <p>02</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> </td> <td> <p>ASSISTENTE EM PSICULTURA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>ASSISTENTE TÉCNICO EM ANATOMIA E NECRÓPSIA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>ASSISTENTE TÉCNICO EM AUDIOVISUAL</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>ASSISTENTE TÉCNICO EM EQUIPAMENTO DE LABORATÓRIO</p> </td> <td> <p>--</p> </td> <td> <p>06</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> </td> <td> <p>ASSISTENTE TÉCNICO EM EQUIPAMENTO MÉDICO-ODONTOLÓGICO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>ASSISTENTE TÉCNICO EM HERBÁRIO</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>ASSISTENTE TÉCNICO EM PROCESSAMENTO DE DADOS</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>MESTRE-OFÍCIO</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>OPERADOR DE COMPUTADOR</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> <p>NM.03</p> </td> <td> <p>DATILÓGRAFO ESPECIALIZADO</p> </td> <td> <p>08</p> </td> <td> <p>03</p> </td> <td> <p>11</p> </td> </tr> <tr> <td> </td> <td> <p>DESENHISTA TÉCNICO</p> </td> <td> <p>01</p> </td> <td> <p>02</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> </td> <td> <p>EDITOR DE VÍDEO-TAPE</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>OUTROS TÉCNICOS DE NÍVEL MÉDIO</p> </td> <td> <p>65</p> </td> <td> <p>--</p> </td> <td> <p>65</p> </td> </tr> <tr> <td> </td> <td> <p>PROGRAMADOR DE COMPUTADOR</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO EM ADMINISTRAÇÃO</p> </td> <td> <p>42</p> </td> <td> <p>--</p> </td> <td> <p>42</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO EM AGRIMENSURA</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO EM AGROPECUÁRIA AGRÍCOLA</p> </td> <td> <p>02</p> </td> <td> <p>03</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO EM CONTABILIDADE</p> </td> <td> <p>37</p> </td> <td> <p>11</p> </td> <td> <p>48</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO EM ELETRICIDADE</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO DE ENFERMAGEM DO TRABALHO</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO DE LABORATÓRIO</p> </td> <td> <p>13</p> </td> <td> <p>02</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO DE MANUTENÇÃO DE ÁUDIO/VÍDEO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO EM METEREOLOGIA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO EM QUÍMICA</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO EM SECRETARIADO</p> </td> <td> <p>14</p> </td> <td> <p>--</p> </td> <td> <p>14</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO EM TELECOMUNICAÇÕES</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> <p>NS</p> </td> <td> <p>ADMINISTRADOR</p> </td> <td> <p>05</p> </td> <td> <p>--</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> </td> <td> <p>ANALISTA DE SISTEMAS</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>ANTROPÓLOGO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>ARQUEÓLOGO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>ARQUITETO</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>ASSISTENTE SOCIAL</p> </td> <td> <p>04</p> </td> <td> <p>07</p> </td> <td> <p>11</p> </td> </tr> <tr> <td> </td> <td> <p>ASTRÔNOMO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>BIBLIOTECÁRIO</p> </td> <td> <p>20</p> </td> <td> <p>10</p> </td> <td> <p>30</p> </td> </tr> <tr> <td> </td> <td> <p>BIÓLOGO</p> </td> <td> <p>04</p> </td> <td> <p>03</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> </td> <td> <p>CONTADOR</p> </td> <td> <p>07</p> </td> <td> <p>--</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> </td> <td> <p>ECONOMISTA</p> </td> <td> <p>06</p> </td> <td> <p>--</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> </td> <td> <p>ENFERMEIRO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>ENGENHEIRO AGRIMENSOR</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>ENGENHEIRO AGRÔNOMO</p> </td> <td> <p>01</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>ENGENHEIRO CIVIL</p> </td> <td> <p>02</p> </td> <td> <p>--</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> </td> <td> <p>ESTATÍSTICO</p> </td> <td> <p>03</p> </td> <td> <p>02</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> </td> <td> <p>FARMACÊUTICO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>FILÓSOFO</p> </td> <td> <p>06</p> </td> <td> <p>--</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> </td> <td> <p>FÍSICO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>GEÓGRAFO</p> </td> <td> <p>02</p> </td> <td> <p>--</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> </td> <td> <p>GEÓLOGO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>HISTORIOGRAFO</p> </td> <td> <p>08</p> </td> <td> <p>--</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> </td> <td> <p>JORNALISTA</p> </td> <td> <p>02</p> </td> <td> <p>--</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> </td> <td> <p>MATEMÁTICO</p> </td> <td> <p>--</p> </td> <td> <p>01</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> </td> <td> <p>MÉDICO</p> </td> <td> <p>08</p> </td> <td> <p>01</p> </td> <td> <p>09</p> </td> </tr> <tr> <td> </td> <td> <p>MÉDICO VETERINÁRIO</p> </td> <td> <p>02</p> </td> <td> <p>--</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> </td> <td> <p>MUSEÓLOGO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>MÚSICO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>NUTRICIONISTA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>ODONTÓLOGO</p> </td> <td> <p>04</p> </td> <td> <p>01</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> </td> <td> <p>OUTROS PROFISSIONAIS DE NÍVEL SUPERIOR</p> </td> <td> <p>49</p> </td> <td> <p>03</p> </td> <td> <p>52</p> </td> </tr> <tr> <td> </td> <td> <p>PEDAGOGO</p> </td> <td> <p>41</p> </td> <td> <p>13</p> </td> <td> <p>54</p> </td> </tr> <tr> <td> </td> <td> <p>PSICÓLOGO</p> </td> <td> <p>08</p> </td> <td> <p>--</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> </td> <td> <p>PROCURADOR AUTÁRQUICO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>QUÍMICO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>RELAÇÕES PÚBLICAS</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>REVISOR DE TEXTOS</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>SECRETÁRIA EXECUTIVA</p> </td> <td> <p>03</p> </td> <td> <p>--</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> </td> <td> <p>SOCIÓLOGO</p> </td> <td> <p>06</p> </td> <td> <p>--</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO EM ASSUNTOS EDUCACIONAIS</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>TÉCNICO EM COOPERATIVISMO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>TECNÓLOGO</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>TRADUTOR/INTERPRETE</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> <p>ZOOTECNISTA</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> <td> <p>--</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>791</p> </td> <td> <p>484</p> </td> <td> <p>1.275</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>NÍVEL</td><td>C A R G O</td><td colspan="3">PESSOAL</td></tr>
+<tr><td></td><td></td><td>EXISTENTE</td><td>A ADMITIR</td><td>TOTAL</td></tr>
+<tr><td>NA.01</td><td>AUXILIAR DE COZINHA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>AUXILIAR OPERACIONAL</td><td>39</td><td>02</td><td>41</td></tr>
+<tr><td></td><td>AUXILIAR RURAL</td><td>04</td><td>--</td><td>04</td></tr>
+<tr><td></td><td>CONTÍNUO</td><td>12</td><td>17</td><td>29</td></tr>
+<tr><td></td><td>COPEIRO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>SERVENTE DE LIMPEZA</td><td>--</td><td>101</td><td>101</td></tr>
+<tr><td></td><td>SERVENTE DE OBRAS</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td>NA.02</td><td>AUXILIAR DE CARPINTARIA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>AUXILIAR DE CHAPEADOR/LANTERNEIRO/FUNILEIRO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>AUXILIAR DE ENCANADOR</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>AUXILIAR DE MECÂNICA</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>CHAVEIRO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>PORTEIRO</td><td>--</td><td>05</td><td>05</td></tr>
+<tr><td></td><td>VIDRACEIRO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td>NA.03</td><td>ARMAZENISTA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>AUXILIAR DE AGRPECUÁRIA</td><td>21</td><td>20</td><td>41</td></tr>
+<tr><td></td><td>AUXILIAR DE ANATOMIA E NECRÓPSIA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>AUXILIAR DE ARTES GRÁFICAS</td><td>02</td><td>--</td><td>02</td></tr>
+<tr><td></td><td>AUXILIAR DE CRECHE</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>AUXILIAR DE INDUSTRIALIZAÇÃO E CONSRVAÇÃO ALIMENTAR</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>AUXILIAR DE LABORATÓRIO</td><td>05</td><td>02</td><td>07</td></tr>
+<tr><td></td><td>AUXILIAR DE NUTRIÇÃO</td><td>20</td><td>--</td><td>20</td></tr>
+<tr><td></td><td>CARPINTEIRO</td><td>01</td><td>01</td><td>02</td></tr>
+<tr><td></td><td>COZINHEIRO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>ENCANADOR</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>CHAPEADOR/FUNILEIRO/LANTERNEIRO</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>JARDINEIRO</td><td>08</td><td>26</td><td>34</td></tr>
+<tr><td></td><td>MARCENEIRO</td><td>01</td><td>02</td><td>03</td></tr>
+<tr><td></td><td>MOTOCICLISTA</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>OPERADOR DE MÁQUINAS AGRÍCOLAS</td><td>03</td><td>01</td><td>04</td></tr>
+<tr><td></td><td>OPERADOR DE MÁQUINAS COPIADORAS</td><td>21</td><td>--</td><td>21</td></tr>
+<tr><td></td><td>PAGINADOR</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>PEDREIRO</td><td>06</td><td>01</td><td>07</td></tr>
+<tr><td></td><td>PINTOR</td><td>01</td><td>01</td><td>02</td></tr>
+<tr><td>NM-01</td><td>AGENTE DE ÁUDIO/VÍDEO/VÍDEO-TAPE</td><td>--</td><td>05</td><td>05</td></tr>
+<tr><td></td><td>AGENTE DE ATENDENTE DE CONSULTÓRIO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>AGENTE ADMINISRATIVO</td><td>73</td><td>10</td><td>83</td></tr>
+<tr><td></td><td>AGENTE DE METEOROLOGIA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>AGENTE DE PROCESSAMENTO DE DADOS</td><td>02</td><td>--</td><td>02</td></tr>
+<tr><td></td><td>AGENTE DE TOPOGRAFIA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>AGENTE DE VETERINÁRIA E ZOOTECNIA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>CONTRA-MESTRE /OFÍCIO</td><td>05</td><td>--</td><td>05</td></tr>
+<tr><td></td><td>DATILÓGRAFO</td><td>19</td><td>47</td><td>66</td></tr>
+<tr><td></td><td>DIGITADOR</td><td>--</td><td>02</td><td>02</td></tr>
+<tr><td></td><td>ELETRICISTA</td><td>02</td><td>01</td><td>03</td></tr>
+<tr><td></td><td>FOTOGRAVADOR</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>FOTÓGRAFO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>IMPRESSOR</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>LABORATORISTA</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>LINOTIPISTA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>MECÂNICO</td><td>--</td><td>02</td><td>02</td></tr>
+<tr><td></td><td>MOTORISTA</td><td>16</td><td>02</td><td>18</td></tr>
+<tr><td></td><td>RECEPCIONISTA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>TELEFONISTA</td><td>--</td><td>02</td><td>02</td></tr>
+<tr><td></td><td>VIGILANTE</td><td>--</td><td>109</td><td>109</td></tr>
+<tr><td>NM-02</td><td>ALMOXARIFE</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>ASSISTENTE ADMINISTRATIVO</td><td>145</td><td>51</td><td>196</td></tr>
+<tr><td></td><td>ASSISTENTE DE ENFERMAGEM</td><td>--</td><td>02</td><td>02</td></tr>
+<tr><td></td><td>ASSISTENTE EM PSICULTURA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>ASSISTENTE TÉCNICO EM ANATOMIA E NECRÓPSIA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>ASSISTENTE TÉCNICO EM AUDIOVISUAL</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>ASSISTENTE TÉCNICO EM EQUIPAMENTO DE LABORATÓRIO</td><td>--</td><td>06</td><td>06</td></tr>
+<tr><td></td><td>ASSISTENTE TÉCNICO EM EQUIPAMENTO MÉDICO-ODONTOLÓGICO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>ASSISTENTE TÉCNICO EM HERBÁRIO</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>ASSISTENTE TÉCNICO EM PROCESSAMENTO DE DADOS</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>MESTRE-OFÍCIO</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>OPERADOR DE COMPUTADOR</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td>NM.03</td><td>DATILÓGRAFO ESPECIALIZADO</td><td>08</td><td>03</td><td>11</td></tr>
+<tr><td></td><td>DESENHISTA TÉCNICO</td><td>01</td><td>02</td><td>03</td></tr>
+<tr><td></td><td>EDITOR DE VÍDEO-TAPE</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>OUTROS TÉCNICOS DE NÍVEL MÉDIO</td><td>65</td><td>--</td><td>65</td></tr>
+<tr><td></td><td>PROGRAMADOR DE COMPUTADOR</td><td>--</td><td>01</td><td>01</td></tr>
+<tr><td></td><td>TÉCNICO EM ADMINISTRAÇÃO</td><td>42</td><td>--</td><td>42</td></tr>
+<tr><td></td><td>TÉCNICO EM AGRIMENSURA</td><td>--</td><td>01</td><td>01</td></tr>
+<tr><td></td><td>TÉCNICO EM AGROPECUÁRIA AGRÍCOLA</td><td>02</td><td>03</td><td>05</td></tr>
+<tr><td></td><td>TÉCNICO EM CONTABILIDADE</td><td>37</td><td>11</td><td>48</td></tr>
+<tr><td></td><td>TÉCNICO EM ELETRICIDADE</td><td>--</td><td>01</td><td>01</td></tr>
+<tr><td></td><td>TÉCNICO DE ENFERMAGEM DO TRABALHO</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>TÉCNICO DE LABORATÓRIO</td><td>13</td><td>02</td><td>15</td></tr>
+<tr><td></td><td>TÉCNICO DE MANUTENÇÃO DE ÁUDIO/VÍDEO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>TÉCNICO EM METEREOLOGIA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>TÉCNICO EM QUÍMICA</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>TÉCNICO EM SECRETARIADO</td><td>14</td><td>--</td><td>14</td></tr>
+<tr><td></td><td>TÉCNICO EM TELECOMUNICAÇÕES</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td>NS</td><td>ADMINISTRADOR</td><td>05</td><td>--</td><td>05</td></tr>
+<tr><td></td><td>ANALISTA DE SISTEMAS</td><td>--</td><td>01</td><td>01</td></tr>
+<tr><td></td><td>ANTROPÓLOGO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>ARQUEÓLOGO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>ARQUITETO</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>ASSISTENTE SOCIAL</td><td>04</td><td>07</td><td>11</td></tr>
+<tr><td></td><td>ASTRÔNOMO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>BIBLIOTECÁRIO</td><td>20</td><td>10</td><td>30</td></tr>
+<tr><td></td><td>BIÓLOGO</td><td>04</td><td>03</td><td>07</td></tr>
+<tr><td></td><td>CONTADOR</td><td>07</td><td>--</td><td>07</td></tr>
+<tr><td></td><td>ECONOMISTA</td><td>06</td><td>--</td><td>06</td></tr>
+<tr><td></td><td>ENFERMEIRO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>ENGENHEIRO AGRIMENSOR</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>ENGENHEIRO AGRÔNOMO</td><td>01</td><td>--</td><td>01</td></tr>
+<tr><td></td><td>ENGENHEIRO CIVIL</td><td>02</td><td>--</td><td>02</td></tr>
+<tr><td></td><td>ESTATÍSTICO</td><td>03</td><td>02</td><td>05</td></tr>
+<tr><td></td><td>FARMACÊUTICO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>FILÓSOFO</td><td>06</td><td>--</td><td>06</td></tr>
+<tr><td></td><td>FÍSICO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>GEÓGRAFO</td><td>02</td><td>--</td><td>02</td></tr>
+<tr><td></td><td>GEÓLOGO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>HISTORIOGRAFO</td><td>08</td><td>--</td><td>08</td></tr>
+<tr><td></td><td>JORNALISTA</td><td>02</td><td>--</td><td>02</td></tr>
+<tr><td></td><td>MATEMÁTICO</td><td>--</td><td>01</td><td>01</td></tr>
+<tr><td></td><td>MÉDICO</td><td>08</td><td>01</td><td>09</td></tr>
+<tr><td></td><td>MÉDICO VETERINÁRIO</td><td>02</td><td>--</td><td>02</td></tr>
+<tr><td></td><td>MUSEÓLOGO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>MÚSICO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>NUTRICIONISTA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>ODONTÓLOGO</td><td>04</td><td>01</td><td>15</td></tr>
+<tr><td></td><td>OUTROS PROFISSIONAIS DE NÍVEL SUPERIOR</td><td>49</td><td>03</td><td>52</td></tr>
+<tr><td></td><td>PEDAGOGO</td><td>41</td><td>13</td><td>54</td></tr>
+<tr><td></td><td>PSICÓLOGO</td><td>08</td><td>--</td><td>08</td></tr>
+<tr><td></td><td>PROCURADOR AUTÁRQUICO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>QUÍMICO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>RELAÇÕES PÚBLICAS</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>REVISOR DE TEXTOS</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>SECRETÁRIA EXECUTIVA</td><td>03</td><td>--</td><td>03</td></tr>
+<tr><td></td><td>SOCIÓLOGO</td><td>06</td><td>--</td><td>06</td></tr>
+<tr><td></td><td>TÉCNICO EM ASSUNTOS EDUCACIONAIS</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>TÉCNICO EM COOPERATIVISMO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>TECNÓLOGO</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>TRADUTOR/INTERPRETE</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td>ZOOTECNISTA</td><td>--</td><td>--</td><td>--</td></tr>
+<tr><td></td><td></td><td>791</td><td>484</td><td>1.275</td></tr>
+</table>

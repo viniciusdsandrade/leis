@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Caixa de Passagem<br> 			MUNICÍPIO: Itamari - Bahia<br> 			LOCALIDADE: Sítio Boa Vista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>427.041,98</p> 			</td> 			<td> 			<p>8.478.720,11</p> 			</td> 			<td> 			<p>239°27'38"</p> 			</td> 			<td> 			<p>5,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>427.037,41</p> 			</td> 			<td> 			<p>8.478.717,42</p> 			</td> 			<td> 			<p>149°18'36"</p> 			</td> 			<td> 			<p>5,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>427.040,13</p> 			</td> 			<td> 			<p>8.478.712,83</p> 			</td> 			<td> 			<p>59°28'09"</p> 			</td> 			<td> 			<p>5,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>427.044,70</p> 			</td> 			<td> 			<p>8.478.715,53</p> 			</td> 			<td> 			<p>329°17'43"</p> 			</td> 			<td> 			<p>5,33</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 28,24m²<br> 			Perímetro: 21,26m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Caixa de Passagem<br>MUNICÍPIO: Itamari - Bahia<br>LOCALIDADE: Sítio Boa Vista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>427.041,98</td><td>8.478.720,11</td><td>239°27'38"</td><td>5,30</td></tr>
+<tr><td>V2</td><td>V3</td><td>427.037,41</td><td>8.478.717,42</td><td>149°18'36"</td><td>5,33</td></tr>
+<tr><td>V3</td><td>V4</td><td>427.040,13</td><td>8.478.712,83</td><td>59°28'09"</td><td>5,30</td></tr>
+<tr><td>V4</td><td>V1</td><td>427.044,70</td><td>8.478.715,53</td><td>329°17'43"</td><td>5,33</td></tr>
+<tr><td colspan="6">Área: 28,24m²<br>Perímetro: 21,26m</td></tr>
+</table>

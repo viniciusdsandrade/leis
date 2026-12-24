@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>BAIANÓPOLIS - POCINHO</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>553732,5</p>   </td>   <td>   <p>8630438,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>553725,5</p>   </td>   <td>   <p>8630438,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>553725,5</p>   </td>   <td>   <p>8630431,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>553732,5</p>   </td>   <td>   <p>8630431,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BAIANÓPOLIS - POCINHO<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>553732,5</td><td>8630438,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>553725,5</td><td>8630438,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>553725,5</td><td>8630431,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>553732,5</td><td>8630431,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>BAIANÓPOLIS - POCINHO</p>   <p>ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>553856,5</p>   </td>   <td>   <p>8630487,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>553849,5</p>   </td>   <td>   <p>8630487,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>553849,5</p>   </td>   <td>   <p>8630480,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>553856,5</p>   </td>   <td>   <p>8630480,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BAIANÓPOLIS - POCINHO<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>553856,5</td><td>8630487,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>553849,5</td><td>8630487,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>553849,5</td><td>8630480,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>553856,5</td><td>8630480,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>BAIANÓPOLIS - RIACHO DA CERCA</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>558045,50</p>   </td>   <td>   <p>8631041,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>558038,50</p>   </td>   <td>   <p>8631041,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>558038,50</p>   </td>   <td>   <p>8631034,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>558045,50</p>   </td>   <td>   <p>8631034,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BAIANÓPOLIS - RIACHO DA CERCA<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>558045,50</td><td>8631041,50</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>558038,50</td><td>8631041,50</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>558038,50</td><td>8631034,50</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>558045,50</td><td>8631034,50</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>BAIANÓPOLIS - RIACHO DA CERCA</p>   <p>ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>558214,50</p>   </td>   <td>   <p>8630810,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>558207,50</p>   </td>   <td>   <p>8630810,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>558207,50</p>   </td>   <td>   <p>8630803,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>558214,50</p>   </td>   <td>   <p>8630803,50</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BAIANÓPOLIS - RIACHO DA CERCA<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>558214,50</td><td>8630810,50</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>558207,50</td><td>8630810,50</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>558207,50</td><td>8630803,50</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>558214,50</td><td>8630803,50</td><td>7,00m</td><td>360º</td></tr>
+</table>

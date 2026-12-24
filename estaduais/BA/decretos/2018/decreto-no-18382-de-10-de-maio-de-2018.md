@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Mata de São João - Bahia<br> LOCALIDADE: Fazenda Retiro de Açu da Torre, Distrito de Açu da Torre</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2 </p> </td> <td> <p>8.611.658,5600</p> </td> <td> <p>607.257,0960</p> </td> <td> <p>275°27'0,4"</p> </td> <td> <p>53,16</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3 </p> </td> <td> <p>8.611.663,6100</p> </td> <td> <p>607.204,1780</p> </td> <td> <p>05°27'0,4"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4 </p> </td> <td> <p>8.611.664,6000</p> </td> <td> <p>607.204,2730</p> </td> <td> <p>95°28'39,3"</p> </td> <td> <p>53,16</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V1</p> </td> <td> <p>8.611.659,5600</p> </td> <td> <p>607.257,1910</p> </td> <td> <p>185°27'0,4"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 53,16m²<br> Perímetro: 108,32m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Fazenda Retiro de Açu da Torre, Distrito de Açu da Torre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.611.658,5600</td><td>607.257,0960</td><td>275°27'0,4"</td><td>53,16</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.611.663,6100</td><td>607.204,1780</td><td>05°27'0,4"</td><td>1,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.611.664,6000</td><td>607.204,2730</td><td>95°28'39,3"</td><td>53,16</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.611.659,5600</td><td>607.257,1910</td><td>185°27'0,4"</td><td>1,00</td></tr>
+<tr><td colspan="6">Área Total: 53,16m²<br>Perímetro: 108,32m</td></tr>
+</table>

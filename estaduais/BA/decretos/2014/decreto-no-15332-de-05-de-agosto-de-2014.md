@@ -42,6 +42,26 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO I</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: INHAMBUPE</p> <p>LOCALIDADE: ALDEIA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td colspan="2"> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td colspan="2"> <p>8681113,62</p> </td> <td> <p>533264,5</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td colspan="2"> <p>8681113,62</p> </td> <td> <p>533271,5</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td colspan="2"> <p>8681106,62</p> </td> <td> <p>533271,5</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td colspan="2"> <p>8681106,62</p> </td> <td> <p>533264,5</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="3"> <p>Perímetro = 28,00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49,00m²    - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: INHAMBUPE<br>LOCALIDADE: ALDEIA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8681113,62</td><td>533264,5</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8681113,62</td><td>533271,5</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8681106,62</td><td>533271,5</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8681106,62</td><td>533264,5</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="3">Perímetro = 28,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49,00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO II</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: INHAMBUPE</p> <p>LOCALIDADE: ALDEIA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td colspan="2"> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td colspan="2"> <p>8681597,9</p> </td> <td> <p>569862,35</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td colspan="2"> <p>8681597,9</p> </td> <td> <p>569869,35</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td colspan="2"> <p>8681590,9</p> </td> <td> <p>569869,35</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td colspan="2"> <p>8681590,9</p> </td> <td> <p>569862,35</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00m</p> </td> </tr> <tr> <td colspan="3"> <p>Perímetro = 28,00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49,00m²   - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: INHAMBUPE<br>LOCALIDADE: ALDEIA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8681597,9</td><td>569862,35</td><td>90º00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8681597,9</td><td>569869,35</td><td>180º00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8681590,9</td><td>569869,35</td><td>270º00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8681590,9</td><td>569862,35</td><td>360º00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="3">Perímetro = 28,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49,00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

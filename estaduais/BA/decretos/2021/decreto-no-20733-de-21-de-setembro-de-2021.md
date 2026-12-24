@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - RED<br> 			Município: ITIÚBA<br> 			Localidade: AGROVILA                                         UF: Bahia<br> 			Datum: Sirgas 2000<br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8802178,69</p> 			</td> 			<td> 			<p>422584,44</p> 			</td> 			<td> 			<p>154°28'39"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8802165,16</p> 			</td> 			<td> 			<p>422590,90</p> 			</td> 			<td> 			<p>244°27'37"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8802160,85</p> 			</td> 			<td> 			<p>422581,88</p> 			</td> 			<td> 			<p>334°29'38"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8802174,39</p> 			</td> 			<td> 			<p>422575,42</p> 			</td> 			<td> 			<p>64°30'43"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 50,00m<br> 			Área Total: 150,00m² - 0,0150ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - RED<br>Município: ITIÚBA<br>Localidade: AGROVILA UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8802178,69</td><td>422584,44</td><td>154°28'39"</td><td>15,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8802165,16</td><td>422590,90</td><td>244°27'37"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8802160,85</td><td>422581,88</td><td>334°29'38"</td><td>15,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8802174,39</td><td>422575,42</td><td>64°30'43"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro: 50,00m<br>Área Total: 150,00m² - 0,0150ha</td></tr>
+</table>

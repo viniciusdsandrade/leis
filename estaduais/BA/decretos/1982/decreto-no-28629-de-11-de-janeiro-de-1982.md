@@ -38,4 +38,8 @@ Governador
 
 ## ANEXO I — CATEGORIA CRIADA BE CONFORMIDADE COM O ARTIGO 8º DA LEI DELEGADA Nº 12 de 30.12.80
 
-<table> <tbody> <tr> <td> <p>GRUPO OCUPACIONAL</p> </td> <td> <p>CATEGORIA FUNCIONAL</p> </td> <td> <p>CLASSE</p> </td> <td> <p>VALOR</p> </td> </tr> <tr> <td> <p>PROCURADORIA</p> </td> <td> <p>PROCURADOR JURÍDICO</p> </td> <td> <p>2a.</p> </td> <td> <p>40.164,</p> </td> </tr> <tr> <td>  </td> <td>  </td> <td> <p>1a.</p> </td> <td> <p>49.750,</p> </td> </tr> <tr> <td>  </td> <td>  </td> <td> <p>ESPECIAL</p> </td> <td> <p>54.773,</p> </td> </tr> </tbody> </table>
+| GRUPO OCUPACIONAL | CATEGORIA FUNCIONAL | CLASSE | VALOR |
+| --- | --- | --- | --- |
+| PROCURADORIA | PROCURADOR JURÍDICO | 2a. | 40.164, |
+|  |  | 1a. | 49.750, |
+|  |  | ESPECIAL | 54.773, |

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Tanque de Alimentação Unidirecional - TAU 2<br> 			MUNICÍPIO: Maragogipe - Bahia<br> 			LOCALIDADE: Fazenda Boa Vista ou Quizanga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>506.267,334</p> 			</td> 			<td> 			<p>8.583.453,286</p> 			</td> 			<td> 			<p>133°44'24"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>506.274,559</p> 			</td> 			<td> 			<p>8.583.446,372</p> 			</td> 			<td> 			<p>223°44'09"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>506.267,646</p> 			</td> 			<td> 			<p>8.583.439,147</p> 			</td> 			<td> 			<p>313°44'24"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>506.260,421</p> 			</td> 			<td> 			<p>8.583.446,061</p> 			</td> 			<td> 			<p>43°44'09"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 100,00m²<br> 			Perímetro: 40,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Tanque de Alimentação Unidirecional - TAU 2<br>MUNICÍPIO: Maragogipe - Bahia<br>LOCALIDADE: Fazenda Boa Vista ou Quizanga</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>506.267,334</td><td>8.583.453,286</td><td>133°44'24"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>506.274,559</td><td>8.583.446,372</td><td>223°44'09"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>506.267,646</td><td>8.583.439,147</td><td>313°44'24"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>506.260,421</td><td>8.583.446,061</td><td>43°44'09"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área: 100,00m²<br>Perímetro: 40,00m</td></tr>
+</table>

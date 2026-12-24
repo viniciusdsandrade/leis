@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Poço 11<br> 			MUNICÍPIO: Camaçari - Bahia<br> 			LOCALIDADE: Fazenda Estiva, Distrito de Abrantes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V0</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>582.587,41</p> 			</td> 			<td> 			<p>8.591.253,40</p> 			</td> 			<td> 			<p>  47°04'02''</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>582.594,73</p> 			</td> 			<td> 			<p>8.591.260,21</p> 			</td> 			<td> 			<p>137°02'11''</p> 			</td> 			<td> 			<p>40,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>582.621,99</p> 			</td> 			<td> 			<p>8.591.230,94</p> 			</td> 			<td> 			<p>227°04'02''</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V0</p> 			</td> 			<td> 			<p>582.614,67</p> 			</td> 			<td> 			<p>8.591.224,13</p> 			</td> 			<td> 			<p>317°02'11''</p> 			</td> 			<td> 			<p>40,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 399,90m²<br> 			Perímetro: 99,99m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Poço 11<br>MUNICÍPIO: Camaçari - Bahia<br>LOCALIDADE: Fazenda Estiva, Distrito de Abrantes</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V0</td><td>V1</td><td>582.587,41</td><td>8.591.253,40</td><td>47°04'02''</td><td>10,00</td></tr>
+<tr><td>V1</td><td>V2</td><td>582.594,73</td><td>8.591.260,21</td><td>137°02'11''</td><td>40,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>582.621,99</td><td>8.591.230,94</td><td>227°04'02''</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V0</td><td>582.614,67</td><td>8.591.224,13</td><td>317°02'11''</td><td>40,00</td></tr>
+<tr><td colspan="6">Área: 399,90m²<br>Perímetro: 99,99m</td></tr>
+</table>

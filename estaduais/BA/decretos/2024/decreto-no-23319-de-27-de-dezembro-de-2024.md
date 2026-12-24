@@ -49,4 +49,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 10.245,42m²<br> 			LOCALIDADE: Estrada para Terra Branca, s/n, Distrito de Algodões<br> 			MUNICÍPIO: Quijingue - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P- 01</p> 			</td> 			<td> 			<p>8819064,9427</p> 			</td> 			<td> 			<p>494602,6350</p> 			</td> 			<td> 			<p>106°39'41''</p> 			</td> 			<td> 			<p>83,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P- 02</p> 			</td> 			<td> 			<p>8819040,8874</p> 			</td> 			<td> 			<p>494683,0125</p> 			</td> 			<td> 			<p>203°01'2''</p> 			</td> 			<td> 			<p>125,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P- 03</p> 			</td> 			<td> 			<p>8818925,8389</p> 			</td> 			<td> 			<p>494634,1366</p> 			</td> 			<td> 			<p>298°06'43''</p> 			</td> 			<td> 			<p>93,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P- 04</p> 			</td> 			<td> 			<p>8818969,8252</p> 			</td> 			<td> 			<p>494551,7993</p> 			</td> 			<td> 			<p>28°07'33''</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P- 05</p> 			</td> 			<td> 			<p>8818970,7071</p> 			</td> 			<td> 			<p>494552,2707</p> 			</td> 			<td> 			<p>28°07'20''</p> 			</td> 			<td> 			<p>88,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P- 06</p> 			</td> 			<td> 			<p>8819049,0237</p> 			</td> 			<td> 			<p>494594,1270</p> 			</td> 			<td> 			<p>28°07'21''</p> 			</td> 			<td> 			<p>18,05</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 410,10m<br> 			Área total: 10.245,42m² </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 10.245,42m²<br>LOCALIDADE: Estrada para Terra Branca, s/n, Distrito de Algodões<br>MUNICÍPIO: Quijingue - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P- 01</td><td>8819064,9427</td><td>494602,6350</td><td>106°39'41''</td><td>83,90</td></tr>
+<tr><td>P- 02</td><td>8819040,8874</td><td>494683,0125</td><td>203°01'2''</td><td>125,00</td></tr>
+<tr><td>P- 03</td><td>8818925,8389</td><td>494634,1366</td><td>298°06'43''</td><td>93,35</td></tr>
+<tr><td>P- 04</td><td>8818969,8252</td><td>494551,7993</td><td>28°07'33''</td><td>1,00</td></tr>
+<tr><td>P- 05</td><td>8818970,7071</td><td>494552,2707</td><td>28°07'20''</td><td>88,80</td></tr>
+<tr><td>P- 06</td><td>8819049,0237</td><td>494594,1270</td><td>28°07'21''</td><td>18,05</td></tr>
+<tr><td colspan="5">Perímetro: 410,10m<br>Área total: 10.245,42m²</td></tr>
+</table>

@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Área de Produção Setor 2 - Centro de Reservação - CR 02<br> 			MUNICÍPIO: Luís Eduardo Magalhães - Bahia<br> 			LOCALIDADE: Rua Rio Grande do Sul, Bairro Mimoso do Oeste.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>          413.907,6260 </p> 			</td> 			<td> 			<p>       8.663.761,986 </p> 			</td> 			<td> 			<p>262°05'46"</p> 			</td> 			<td> 			<p>60,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>          413.848,1960 </p> 			</td> 			<td> 			<p>       8.663.753,736 </p> 			</td> 			<td> 			<p>352°05'46"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>          413.844,0707 </p> 			</td> 			<td> 			<p>       8.663.783,451 </p> 			</td> 			<td> 			<p>82°05'46"</p> 			</td> 			<td> 			<p>60,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>          413.903,5008 </p> 			</td> 			<td> 			<p>       8.663.791,701 </p> 			</td> 			<td> 			<p>172°05'47"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.800,00m²<br> 			Perímetro: 180,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Área de Produção Setor 2 - Centro de Reservação - CR 02<br>MUNICÍPIO: Luís Eduardo Magalhães - Bahia<br>LOCALIDADE: Rua Rio Grande do Sul, Bairro Mimoso do Oeste.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>413.907,6260</td><td>8.663.761,986</td><td>262°05'46"</td><td>60,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>413.848,1960</td><td>8.663.753,736</td><td>352°05'46"</td><td>30,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>413.844,0707</td><td>8.663.783,451</td><td>82°05'46"</td><td>60,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>413.903,5008</td><td>8.663.791,701</td><td>172°05'47"</td><td>30,00</td></tr>
+<tr><td colspan="6">Área: 1.800,00m²<br>Perímetro: 180,00m</td></tr>
+</table>

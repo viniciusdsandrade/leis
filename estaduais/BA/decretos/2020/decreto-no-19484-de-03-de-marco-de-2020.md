@@ -38,4 +38,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas e UTM<br> 			IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ESGOTO A4<br> 			MUNICÍPIO: SANTO AMARO - BAHIA<br> 			LOCALIDADE: AVENIDA GARCIA, Nº 02, FAZENDA PARAÍSO - DERBA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.612.752,4550</p> 			</td> 			<td> 			<p>532.599,5445</p> 			</td> 			<td> 			<p>40°09'25''</p> 			</td> 			<td> 			<p>9,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.612.760,0809</p> 			</td> 			<td> 			<p>532.605,9791</p> 			</td> 			<td> 			<p> 135°40'41''</p> 			</td> 			<td> 			<p>19,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p> 8.612.745,8333</p> 			</td> 			<td> 			<p>532.619,8934</p> 			</td> 			<td> 			<p>219°51'17 ''</p> 			</td> 			<td> 			<p>10,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4 </p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.612.738,0798</p> 			</td> 			<td> 			<p>532.613,4209</p> 			</td> 			<td> 			<p>316°00'41 ''</p> 			</td> 			<td> 			<p>19,98</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área Total: 199,21m²<br> 			Perímetro: 59,97m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ESGOTO A4<br>MUNICÍPIO: SANTO AMARO - BAHIA<br>LOCALIDADE: AVENIDA GARCIA, Nº 02, FAZENDA PARAÍSO - DERBA</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.612.752,4550</td><td>532.599,5445</td><td>40°09'25''</td><td>9,98</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.612.760,0809</td><td>532.605,9791</td><td>135°40'41''</td><td>19,91</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.612.745,8333</td><td>532.619,8934</td><td>219°51'17 ''</td><td>10,10</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.612.738,0798</td><td>532.613,4209</td><td>316°00'41 ''</td><td>19,98</td></tr>
+<tr><td colspan="6">Área Total: 199,21m²<br>Perímetro: 59,97m</td></tr>
+</table>

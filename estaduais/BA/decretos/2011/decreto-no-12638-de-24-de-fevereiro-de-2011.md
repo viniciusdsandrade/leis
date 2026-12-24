@@ -44,20 +44,55 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Sátiro Dias  ?  Pau de Leite</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>547982,5</p>   </td>   <td>   <p>8725152,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>547975,5</p>   </td>   <td>   <p>8725152,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>547975,5</p>   </td>   <td>   <p>8725145,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>547982,5</p>   </td>   <td>   <p>8725145,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Sátiro Dias ? Pau de Leite<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>547982,5</td><td>8725152,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>547975,5</td><td>8725152,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>547975,5</td><td>8725145,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>547982,5</td><td>8725145,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Sátiro Dias  ?  Pau de Leite</p>   <p>Área - 49,00m²</p>   <p>Poço </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>548933,5</p>   </td>   <td>   <p>8724404,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>548926,5</p>   </td>   <td>   <p>8724404,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>548926,5</p>   </td>   <td>   <p>8724397,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>548933,5</p>   </td>   <td>   <p>8724397,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Sátiro Dias ? Pau de Leite<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>548933,5</td><td>8724404,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>548926,5</td><td>8724404,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>548926,5</td><td>8724397,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>548933,5</td><td>8724397,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Sátiro Dias  ?  Varões</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>547705,5</p>   </td>   <td>   <p>8721801,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>547698,5</p>   </td>   <td>   <p>8721801,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>547698,5</p>   </td>   <td>   <p>8721794,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>547705,5</p>   </td>   <td>   <p>8721794,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Sátiro Dias ? Varões<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>547705,5</td><td>8721801,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>547698,5</td><td>8721801,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>547698,5</td><td>8721794,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>547705,5</td><td>8721794,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>Sátiro Dias  ?  Varões</p>   <p>Área - 49,00m²</p>   <p>Poço </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>547523,5</p>   </td>   <td>   <p>8721939,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>547516,5</p>   </td>   <td>   <p>8721939,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>547516,5</p>   </td>   <td>   <p>8721932,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>547523,5</p>   </td>   <td>   <p>8721932,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Sátiro Dias ? Varões<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>547523,5</td><td>8721939,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>547516,5</td><td>8721939,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>547516,5</td><td>8721932,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>547523,5</td><td>8721932,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="6">   <p>Sátiro Dias  ?  Massaranduba </p>   <p>Área - 49,00m²</p>   <p>Poço </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>554544,5</p>   </td>   <td>   <p>8727116,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>554537,5</p>   </td>   <td>   <p>8727116,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>554537,5</p>   </td>   <td>   <p>8727109,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>554544,5</p>   </td>   <td>   <p>8727109,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Sátiro Dias ? Massaranduba<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>554544,5</td><td>8727116,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>554537,5</td><td>8727116,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>554537,5</td><td>8727109,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>554544,5</td><td>8727109,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

@@ -22,27 +22,39 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria do Planejamento, Ciência e Tecnologia, o crédito suplementar no valor de CR$3.000.000,00 (três milhões de cruzeiros reais), a ser consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                     (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>03090456.549</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 17.02 | 03090456.549 | 3.4.00.00 | 3.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>ATUREZA           DA DESPESA</p>   </td>   <td>   <p>FONTE DE      RECURSOS</p>   </td>   <td>   <p>VALOR             (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>03090456.549</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | ATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 17.02 | 03090456.549 | 3.4.11.41 | 00 | 3.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR              (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.02</p>   </td>   <td>   <p>03090455.539</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 17.02 | 03090455.539 | 3.4.11.41 | 00 | 3.000.000,00 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente do Centro de Projetos e Estudos - CPE, o crédito suplementar que será consignado à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                      (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.70</p>   </td>   <td>   <p>03090214.005</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 17.70 | 03090214.005 | 3.4.00.00 | 3.000.000,00 |
 
 Parágrafo 1º - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA         DA DESPESA</p>   </td>   <td>   <p>FONTE DE    RECURSOS</p>   </td>   <td>   <p>VALOR             (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.70</p>   </td>   <td>   <p>03090214.005</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 17.70 | 03090214.005 | 3.4.90.92 | 00 | 3.000.000,00 |
 
 Parágrafo 2º - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA     DA   DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR                (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.70</p>   </td>   <td>   <p>03090453.649</p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 17.70 | 03090453.649 | 3.4.90.35 | 00 | 3.000.000,00 |
 
 **Art. 4º** - Este Decreto entra em vigor na data da sua publicação.
 

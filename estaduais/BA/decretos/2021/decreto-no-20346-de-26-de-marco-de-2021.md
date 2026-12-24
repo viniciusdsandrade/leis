@@ -43,4 +43,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Rio do Antônio - Bahia<br> 			LOCALIDADE: Praça Bernardo José Dias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>815.308,91 </p> 			</td> 			<td> 			<p>8.404.519,05 </p> 			</td> 			<td> 			<p>187º06'39"</p> 			</td> 			<td> 			<p>5,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>815.308,29 </p> 			</td> 			<td> 			<p>8.404.514,08 </p> 			</td> 			<td> 			<p>274º34'44"</p> 			</td> 			<td> 			<p>22,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>815.285,44 </p> 			</td> 			<td> 			<p>8.404.515,91 </p> 			</td> 			<td> 			<p>225º37'14"</p> 			</td> 			<td> 			<p>1,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>815.284,04 </p> 			</td> 			<td> 			<p>8.404.514,54 </p> 			</td> 			<td> 			<p>6º49'06"</p> 			</td> 			<td> 			<p>6,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>815.284,81 </p> 			</td> 			<td> 			<p>8.404.520,98 </p> 			</td> 			<td> 			<p>94º34'43"</p> 			</td> 			<td> 			<p>24,18</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 121,82m²<br> 			Perímetro: 60,55m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Rio do Antônio - Bahia<br>LOCALIDADE: Praça Bernardo José Dias</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>815.308,91</td><td>8.404.519,05</td><td>187º06'39"</td><td>5,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>815.308,29</td><td>8.404.514,08</td><td>274º34'44"</td><td>22,92</td></tr>
+<tr><td>V3</td><td>V4</td><td>815.285,44</td><td>8.404.515,91</td><td>225º37'14"</td><td>1,96</td></tr>
+<tr><td>V4</td><td>V5</td><td>815.284,04</td><td>8.404.514,54</td><td>6º49'06"</td><td>6,49</td></tr>
+<tr><td>V5</td><td>V1</td><td>815.284,81</td><td>8.404.520,98</td><td>94º34'43"</td><td>24,18</td></tr>
+<tr><td colspan="6">Área: 121,82m²<br>Perímetro: 60,55m</td></tr>
+</table>

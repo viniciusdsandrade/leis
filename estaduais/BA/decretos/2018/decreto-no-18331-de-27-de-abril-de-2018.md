@@ -46,4 +46,13 @@ Secretário da Segurança Pública
 
 **VALORES DE HONORÁRIOS DE REMUNERAÇÃO DE SERVIÇOS PRESTADOS POR PROFESSORES, INSTRUTORES E MONITORES DA PMBA/CBMBA.**
 
-<table> <tbody> <tr> <td> <p>CURSO/ESTÁGIO</p> </td> <td> <p>PROFESSOR/INSTRUTOR</p> </td> <td> <p>MONITOR</p> </td> </tr> <tr> <td> <p>Capacitação Gerencial Avançada</p> </td> <td> <p>38,00</p> </td> <td>  </td> </tr> <tr> <td> <p>Superior de Polícia e para Oficiais Superiores</p> </td> <td> <p>35,00</p> </td> <td>  </td> </tr> <tr> <td> <p>Aperfeiçoamento e outros para Oficiais</p> </td> <td> <p>25,00</p> </td> <td> <p>19,00</p> </td> </tr> <tr> <td> <p>Formação e Habilitação de Oficiais</p> </td> <td> <p>23,00</p> </td> <td> <p>18,00</p> </td> </tr> <tr> <td> <p>Aperfeiçoamento e outros para Sargentos</p> </td> <td> <p>21,00</p> </td> <td> <p>17,00</p> </td> </tr> <tr> <td> <p>Formação de Sargentos</p> </td> <td> <p>20,00</p> </td> <td> <p>16,00</p> </td> </tr> <tr> <td> <p>Formação de Cabos e Soldados</p> </td> <td> <p>19,00</p> </td> <td> <p>15,00</p> </td> </tr> <tr> <td> <p>Instrução Pré-Militar</p> </td> <td> <p>20,00</p> </td> <td> <p>16,00</p> </td> </tr> </tbody> </table>
+| CURSO/ESTÁGIO | PROFESSOR/INSTRUTOR | MONITOR |
+| --- | --- | --- |
+| Capacitação Gerencial Avançada | 38,00 |  |
+| Superior de Polícia e para Oficiais Superiores | 35,00 |  |
+| Aperfeiçoamento e outros para Oficiais | 25,00 | 19,00 |
+| Formação e Habilitação de Oficiais | 23,00 | 18,00 |
+| Aperfeiçoamento e outros para Sargentos | 21,00 | 17,00 |
+| Formação de Sargentos | 20,00 | 16,00 |
+| Formação de Cabos e Soldados | 19,00 | 15,00 |
+| Instrução Pré-Militar | 20,00 | 16,00 |

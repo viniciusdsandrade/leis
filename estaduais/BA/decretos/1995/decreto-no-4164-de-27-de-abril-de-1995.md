@@ -22,7 +22,15 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro em anexo , que integra o presente Decreto, o 2º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>      <td colspan="5">   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 2º PTA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>17.00</p>   </td>   <td>   <p>PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</p>   </td>   <td>   <p>                5.210.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>            5.210.000</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>23.00</p>   </td>   <td>   <p>CULTURA E TURISMO</p>   </td>   <td>   <p>6.566.180</p>   </td>   <td>   <p></p>   </td>   <td>   <p>6.566.180</p>   </td>  </tr>  <tr>   <td colspan="2">   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>49.593.276</p>   </td>   <td>   <p>65.926.080</p>   </td>   <td>   <p>115.519.356</p>   </td>  </tr>   <tr>             </tr>  </table>
+<table>
+<tr><td colspan="5">(R$1,00)</td></tr>
+<tr><td colspan="2">CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 2º PTA</td></tr>
+<tr><td colspan="2"></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td colspan="2">17.00</td><td>PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</td><td>5.210.000</td><td></td><td>5.210.000</td></tr>
+<tr><td colspan="2">23.00</td><td>CULTURA E TURISMO</td><td>6.566.180</td><td></td><td>6.566.180</td></tr>
+<tr><td colspan="2"></td><td>ACUMULADO DO ESTADO</td><td>49.593.276</td><td>65.926.080</td><td>115.519.356</td></tr>
+<tr></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

@@ -44,4 +44,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Itiúba - Bahia<br> 			LOCALIDADE: Rua Felismina Rodrigues de Souza, Faixa 01, Bairro Padre Eduardo Clemente.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>406.118,58</p> 			</td> 			<td> 			<p>8.818.598,83</p> 			</td> 			<td> 			<p>08119°'21''</p> 			</td> 			<td> 			<p>18,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>406.135,05</p> 			</td> 			<td> 			<p>8.818.589,64</p> 			</td> 			<td> 			<p>56207°'36''</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>406.134,11</p> 			</td> 			<td> 			<p>8.818.587,88</p> 			</td> 			<td> 			<p>08299°'16''</p> 			</td> 			<td> 			<p>18,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>406.117,60</p> 			</td> 			<td> 			<p>8.818.597,08</p> 			</td> 			<td> 			<p>  1229°'33''</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 37,76m²<br> 			Perímetro: 41,76m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itiúba - Bahia<br>LOCALIDADE: Rua Felismina Rodrigues de Souza, Faixa 01, Bairro Padre Eduardo Clemente.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>406.118,58</td><td>8.818.598,83</td><td>08119°'21''</td><td>18,86</td></tr>
+<tr><td>V2</td><td>V3</td><td>406.135,05</td><td>8.818.589,64</td><td>56207°'36''</td><td>2,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>406.134,11</td><td>8.818.587,88</td><td>08299°'16''</td><td>18,90</td></tr>
+<tr><td>V4</td><td>V1</td><td>406.117,60</td><td>8.818.597,08</td><td>1229°'33''</td><td>2,00</td></tr>
+<tr><td colspan="6">Área: 37,76m²<br>Perímetro: 41,76m</td></tr>
+</table>

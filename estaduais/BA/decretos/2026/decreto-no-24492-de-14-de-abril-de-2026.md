@@ -43,6 +43,29 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO I<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			LOCALIDADE: Rua São Romão, Bairro Engenho Velho da Federação (PDE 210)<br> 			MUNICÍPIO: Salvador - Bahia<br> 			ÁREA: 1.185,72m²<br> 			PERÍMETRO: 148,57m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TRECHO 01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>554.592,35</p> 			</td> 			<td> 			<p>8.562.833,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>554.592,91</p> 			</td> 			<td> 			<p>8.562.833,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>554.623,44</p> 			</td> 			<td> 			<p>8.562.847,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>554.641,31</p> 			</td> 			<td> 			<p>8.562.818,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>554.633,11</p> 			</td> 			<td> 			<p>8.562.811,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>554.628,22</p> 			</td> 			<td> 			<p>8.562.815,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>554.624,77</p> 			</td> 			<td> 			<p>8.562.811,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>554.625,30</p> 			</td> 			<td> 			<p>8.562.808,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>554.616,92</p> 			</td> 			<td> 			<p>8.562.798,38</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>LOCALIDADE: Rua São Romão, Bairro Engenho Velho da Federação (PDE 210)<br>MUNICÍPIO: Salvador - Bahia<br>ÁREA: 1.185,72m²<br>PERÍMETRO: 148,57m</td></tr>
+<tr><td colspan="3">TRECHO 01</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>554.592,35</td><td>8.562.833,17</td></tr>
+<tr><td>2</td><td>554.592,91</td><td>8.562.833,17</td></tr>
+<tr><td>3</td><td>554.623,44</td><td>8.562.847,18</td></tr>
+<tr><td>4</td><td>554.641,31</td><td>8.562.818,65</td></tr>
+<tr><td>5</td><td>554.633,11</td><td>8.562.811,78</td></tr>
+<tr><td>6</td><td>554.628,22</td><td>8.562.815,43</td></tr>
+<tr><td>7</td><td>554.624,77</td><td>8.562.811,12</td></tr>
+<tr><td>8</td><td>554.625,30</td><td>8.562.808,35</td></tr>
+<tr><td>9</td><td>554.616,92</td><td>8.562.798,38</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO II<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			LOCALIDADE: Rua São Romão, Bairro Engenho Velho da Federação (PDE 210)<br> 			MUNICÍPIO: Salvador - Bahia<br> 			ÁREA: 955,30m²<br> 			PERÍMETRO: 124,47m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TRECHO 02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>554.822,93</p> 			</td> 			<td> 			<p>8.562.965,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>554.849,63</p> 			</td> 			<td> 			<p>8.562.948,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>554.832,74</p> 			</td> 			<td> 			<p>8.562.921,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>554.809,81</p> 			</td> 			<td> 			<p>8.562.932,62</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO II<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>LOCALIDADE: Rua São Romão, Bairro Engenho Velho da Federação (PDE 210)<br>MUNICÍPIO: Salvador - Bahia<br>ÁREA: 955,30m²<br>PERÍMETRO: 124,47m</td></tr>
+<tr><td colspan="3">TRECHO 02</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>554.822,93</td><td>8.562.965,50</td></tr>
+<tr><td>2</td><td>554.849,63</td><td>8.562.948,55</td></tr>
+<tr><td>3</td><td>554.832,74</td><td>8.562.921,44</td></tr>
+<tr><td>4</td><td>554.809,81</td><td>8.562.932,62</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

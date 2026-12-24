@@ -21,7 +21,12 @@ R E S O L V E
 
 **Art.1º** - Designar os servidores abaixo para exercerem as funções de Gestores e Fiscais dos Contratos, sendo responsáveis pelo acompanhamento, fiscalização e demais incumbências pertinentes à execução:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nº do Contrato</p> 			</td> 			<td> 			<p>Objeto</p> 			</td> 			<td> 			<p>Empresa</p> 			</td> 			<td> 			<p>Gestor</p> 			</td> 			<td> 			<p>Fiscal</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: COORDENAÇÃO DE SERVIÇOS GERAIS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11/2018</p> 			</td> 			<td> 			<p>Serviços de transporte/motorista</p> 			</td> 			<td> 			<p>Know How Empreendimentos e Serviços Ltda</p> 			</td> 			<td> 			<p>Silvia Carla Muniz Barreto<br> 			Mat: 14.647.561-8</p> 			</td> 			<td> 			<p>Neidejane Bispo dos Santos<br> 			Mat: 92030384</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03/2019</p> 			</td> 			<td> 			<p>Serviços de Manutenção Predial</p> 			</td> 			<td> 			<p>Creta Comércio e Serviços Ltda</p> 			</td> 			<td> 			<p>Silvia Carla Muniz Barreto<br> 			Mat: 14.647.561-8</p> 			</td> 			<td> 			<p>Neidejane Bispo dos Santos<br> 			Mat: 92030384</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>Nº do Contrato</td><td>Objeto</td><td>Empresa</td><td>Gestor</td><td>Fiscal</td></tr>
+<tr><td colspan="5">SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: COORDENAÇÃO DE SERVIÇOS GERAIS</td></tr>
+<tr><td>11/2018</td><td>Serviços de transporte/motorista</td><td>Know How Empreendimentos e Serviços Ltda</td><td>Silvia Carla Muniz Barreto<br>Mat: 14.647.561-8</td><td>Neidejane Bispo dos Santos<br>Mat: 92030384</td></tr>
+<tr><td>03/2019</td><td>Serviços de Manutenção Predial</td><td>Creta Comércio e Serviços Ltda</td><td>Silvia Carla Muniz Barreto<br>Mat: 14.647.561-8</td><td>Neidejane Bispo dos Santos<br>Mat: 92030384</td></tr>
+</table>
 
 **Art. 2º** - Esta Instrução entrará em vigor a partir da data de sua divulgação, revogando-se, no que couber, as disposições constantes na Portaria nº 12, de 26 de setembro de 2019.
 

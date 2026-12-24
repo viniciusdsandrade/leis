@@ -49,4 +49,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 7.760,75m²<br> 			LOCALIDADE: Rua Salina, s/n<br> 			MUNICÍPIO: Boquira - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8581741,34</p> 			</td> 			<td> 			<p>747000,24</p> 			</td> 			<td> 			<p>172º02'52,44"</p> 			</td> 			<td> 			<p>136,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8581606,54</p> 			</td> 			<td> 			<p>747019,07</p> 			</td> 			<td> 			<p>256º27'55,29"</p> 			</td> 			<td> 			<p>50,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8581594,61</p> 			</td> 			<td> 			<p>746969,51</p> 			</td> 			<td> 			<p>346º12'26,44"</p> 			</td> 			<td> 			<p>132,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8581723,70</p> 			</td> 			<td> 			<p>746937,82</p> 			</td> 			<td> 			<p>74º13'10,62"</p> 			</td> 			<td> 			<p>64,86</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 384,87m<br> 			Área total: 7.760.75m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 7.760,75m²<br>LOCALIDADE: Rua Salina, s/n<br>MUNICÍPIO: Boquira - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8581741,34</td><td>747000,24</td><td>172º02'52,44"</td><td>136,11</td></tr>
+<tr><td>P-02</td><td>8581606,54</td><td>747019,07</td><td>256º27'55,29"</td><td>50,98</td></tr>
+<tr><td>P-03</td><td>8581594,61</td><td>746969,51</td><td>346º12'26,44"</td><td>132,92</td></tr>
+<tr><td>P-04</td><td>8581723,70</td><td>746937,82</td><td>74º13'10,62"</td><td>64,86</td></tr>
+<tr><td colspan="5">Perímetro: 384,87m<br>Área total: 7.760.75m²</td></tr>
+</table>

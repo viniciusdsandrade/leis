@@ -22,11 +22,31 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento da Seguridade, no Instituto de Assistência e Previdência dos Servidores do Estado da Bahia - IAPSEB, o crédito suplementar no valor de R$12.825.000,00 (doze milhões, oitocentos e vinte e cinco mil reais), a ser consignado às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>09.60</p>   </td>   <td>   <p>15070214.001</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>75.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15070214.005</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15824924.105</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>3.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13814284.106</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>700.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>9.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15070214.019</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>30.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15820334.925</p>   </td>   <td>   <p>3.2.00.00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>12.825.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 09.60 | 15070214.001 | 3.1.00.00 | 75.000 |
+|  | 15070214.005 | 3.1.00.00 | 10.000 |
+|  | 15824924.105 | 3.1.00.00 | 3.000.000 |
+|  | 13814284.106 | 3.1.00.00 | 700.000 |
+|  |  | 3.4.00.00 | 9.000.000 |
+|  | 15070214.019 | 3.4.00.00 | 30.000 |
+|  | 15820334.925 | 3.2.00.00 | 10.000 |
+|  |  | TOTAL | 12.825.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>09.60</p>   </td>   <td>   <p>15070214.001</p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>25.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15070214.005</p>   </td>   <td>   <p>3.1.90.92</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15824924.105</p>   </td>   <td>   <p>3.1.90.05</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>3.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13814284.106</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>700.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>3.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>6.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15070214.019</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>30.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15820334.925</p>   </td>   <td>   <p>3.2.90.24</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>12.825.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 09.60 | 15070214.001 | 3.1.90.14 | 40 | 25.000 |
+|  |  | 3.1.90.16 | 40 | 50.000 |
+|  | 15070214.005 | 3.1.90.92 | 40 | 10.000 |
+|  | 15824924.105 | 3.1.90.05 | 40 | 3.000.000 |
+|  | 13814284.106 | 3.1.90.11 | 40 | 700.000 |
+|  |  | 3.4.90.36 | 40 | 3.000.000 |
+|  |  | 3.4.90.39 | 40 | 6.000.000 |
+|  | 15070214.019 | 3.4.90.36 | 40 | 30.000 |
+|  | 15820334.925 | 3.2.90.24 | 40 | 10.000 |
+|  |  | TOTAL |  | 12.825.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade no corrente exercício conforme consta processo nº 26.415/95 - SEPLANTEC.
 

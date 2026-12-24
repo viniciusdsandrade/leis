@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>BOA VISTA DO TUPIM/ASSENTAMENTO CAMBUÍ   ÁREA DE 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>303160,5</p>   </td>   <td>   <p>8590384,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>303153,5</p>   </td>   <td>   <p>8590384,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>303153,5</p>   </td>   <td>   <p>8590377,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>303160,5</p>   </td>   <td>   <p>8590377,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BOA VISTA DO TUPIM/ASSENTAMENTO CAMBUÍ ÁREA DE 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>1</td><td>303160,5</td><td>8590384,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>2</td><td>303153,5</td><td>8590384,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>3</td><td>303153,5</td><td>8590377,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>4</td><td>303160,5</td><td>8590377,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>BOA VISTA DO TUPIM/ASSENTAMENTO CAMBUÍ   ÁREA DE 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>303420,5</p>   </td>   <td>   <p>8591237,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>303413,5</p>   </td>   <td>   <p>8591237,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>303413,5</p>   </td>   <td>   <p>8591230,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>303420,5</p>   </td>   <td>   <p>8591230,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BOA VISTA DO TUPIM/ASSENTAMENTO CAMBUÍ ÁREA DE 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>1</td><td>303420,5</td><td>8591237,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>2</td><td>303413,5</td><td>8591237,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>3</td><td>303413,5</td><td>8591230,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>4</td><td>303420,5</td><td>8591230,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

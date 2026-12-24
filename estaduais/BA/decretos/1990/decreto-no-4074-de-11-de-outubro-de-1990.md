@@ -32,4 +32,11 @@ NILO COELHO
 
 \*Republicado por haver saído com incorreção.
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>A N E X O   Ú N I C O</strong></p> </td> </tr> <tr> <td colspan="3"> <p>Ref. Base: JUNHO/90 - Cr$ 5.768,27</p> </td> </tr> <tr> <td> <p><strong>ESPECIFICAÇÃO</strong></p> </td> <td> <p><strong>CRITÉRIO</strong></p> </td> <td> <p><strong>VALOR</strong></p> </td> </tr> <tr> <td> <p>Superior</p> </td> <td> <p>6 %</p> </td> <td> <p>346,10</p> </td> </tr> <tr> <td> <p>Médio</p> </td> <td> <p>3%</p> </td> <td> <p>173,05</p> </td> </tr> <tr> <td> <p>Instrutor</p> </td> <td> <p>2%</p> </td> <td> <p>115,37</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>A N E X O Ú N I C O</strong></td></tr>
+<tr><td colspan="3">Ref. Base: JUNHO/90 - Cr$ 5.768,27</td></tr>
+<tr><td><strong>ESPECIFICAÇÃO</strong></td><td><strong>CRITÉRIO</strong></td><td><strong>VALOR</strong></td></tr>
+<tr><td>Superior</td><td>6 %</td><td>346,10</td></tr>
+<tr><td>Médio</td><td>3%</td><td>173,05</td></tr>
+<tr><td>Instrutor</td><td>2%</td><td>115,37</td></tr>
+</table>

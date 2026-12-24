@@ -47,4 +47,14 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 4.883,31m²<br> 			LOCALIDADE: Av. Antônio Carlos Magalhães, s/n<br> 			MUNICÍPIO: Ilhéus - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8365428,71</p> 			</td> 			<td> 			<p>495178,11</p> 			</td> 			<td> 			<p>115º42'33,61"</p> 			</td> 			<td> 			<p>123,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8365375,06</p> 			</td> 			<td> 			<p>495289,54</p> 			</td> 			<td> 			<p> 25º27'29,20"</p> 			</td> 			<td> 			<p>4,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8365387,81</p> 			</td> 			<td> 			<p>495295,61</p> 			</td> 			<td> 			<p>124º01'39,40"</p> 			</td> 			<td> 			<p>27,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8365372,53</p> 			</td> 			<td> 			<p>495318,24</p> 			</td> 			<td> 			<p>208º26'21,86"</p> 			</td> 			<td> 			<p>41,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8365335,86</p> 			</td> 			<td> 			<p>495298,38</p> 			</td> 			<td> 			<p>296º44'11,87"</p> 			</td> 			<td> 			<p>152,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8365404,39</p> 			</td> 			<td> 			<p>495162,34</p> 			</td> 			<td> 			<p> 32º57'39,20"</p> 			</td> 			<td> 			<p>28,99</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 388,12m<br> 			Área Total: 4.883,31m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 4.883,31m²<br>LOCALIDADE: Av. Antônio Carlos Magalhães, s/n<br>MUNICÍPIO: Ilhéus - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8365428,71</td><td>495178,11</td><td>115º42'33,61"</td><td>123,67</td></tr>
+<tr><td>P-02</td><td>8365375,06</td><td>495289,54</td><td>25º27'29,20"</td><td>4,12</td></tr>
+<tr><td>P-03</td><td>8365387,81</td><td>495295,61</td><td>124º01'39,40"</td><td>27,31</td></tr>
+<tr><td>P-04</td><td>8365372,53</td><td>495318,24</td><td>208º26'21,86"</td><td>41,70</td></tr>
+<tr><td>P-05</td><td>8365335,86</td><td>495298,38</td><td>296º44'11,87"</td><td>152,33</td></tr>
+<tr><td>P-06</td><td>8365404,39</td><td>495162,34</td><td>32º57'39,20"</td><td>28,99</td></tr>
+<tr><td colspan="5">Perímetro: 388,12m<br>Área Total: 4.883,31m²</td></tr>
+</table>

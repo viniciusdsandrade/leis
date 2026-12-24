@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>479111,5</p>   </td>   <td>   <p>8534046,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>479104,5</p>   </td>   <td>   <p>8534046,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>479104,5</p>   </td>   <td>   <p>8534039,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>479111,5</p>   </td>   <td>   <p>8534039,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 479111,5 | 8534046,5 | 7,00m | 90º |
+| M 02 | 479104,5 | 8534046,5 | 7,00m | 180º |
+| M 03 | 479104,5 | 8534039,5 | 7,00m | 270º |
+| M 04 | 479111,5 | 8534039,5 | 7,00m | 360º |
 
 ## ANEXO II — VALENÇA / LAGOA GRANDE GEREBA
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>481488,5</p>   </td>   <td>   <p>8529919,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>481481,5</p>   </td>   <td>   <p>8529919,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>481481,5</p>   </td>   <td>   <p>8529912,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>481488,5</p>   </td>   <td>   <p>8529912,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 481488,5 | 8529919,5 | 7,00m | 90º |
+| M 02 | 481481,5 | 8529919,5 | 7,00m | 180º |
+| M 03 | 481481,5 | 8529912,5 | 7,00m | 270º |
+| M 04 | 481488,5 | 8529912,5 | 7,00m | 360º |
 
 ## ANEXO III — VALENÇA / BARNABÉ
 
@@ -64,4 +74,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>462329,5</p>   </td>   <td>   <p>8529869,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>462322,5</p>   </td>   <td>   <p>8529869,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>462322,5</p>   </td>   <td>   <p>8529862,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>462329,5</p>   </td>   <td>   <p>8529862,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 462329,5 | 8529869,5 | 7,00m | 90º |
+| M 02 | 462322,5 | 8529869,5 | 7,00m | 180º |
+| M 03 | 462322,5 | 8529862,5 | 7,00m | 270º |
+| M 04 | 462329,5 | 8529862,5 | 7,00m | 360º |

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço 7<br> 			MUNICÍPIO: Aramari - Bahi<br> 			LOCALIDADE: Sítio Senhor do Bonfim, Rua Alto do Bendegó, s/n, Centro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>554.867,660</p> 			</td> 			<td> 			<p>8.664.295,373</p> 			</td> 			<td> 			<p>165º13'13"</p> 			</td> 			<td> 			<p>    20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>554.872,762</p> 			</td> 			<td> 			<p>8.664.276,035</p> 			</td> 			<td> 			<p>255º13'13"</p> 			</td> 			<td> 			<p>    20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>554.853,424</p> 			</td> 			<td> 			<p>8.664.270,933</p> 			</td> 			<td> 			<p>345º13'03"</p> 			</td> 			<td> 			<p>    20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>554.848,321</p> 			</td> 			<td> 			<p>8.664.290,271</p> 			</td> 			<td> 			<p>75º13'16"</p> 			</td> 			<td> 			<p>    20,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço 7<br>MUNICÍPIO: Aramari - Bahi<br>LOCALIDADE: Sítio Senhor do Bonfim, Rua Alto do Bendegó, s/n, Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>554.867,660</td><td>8.664.295,373</td><td>165º13'13"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>554.872,762</td><td>8.664.276,035</td><td>255º13'13"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>554.853,424</td><td>8.664.270,933</td><td>345º13'03"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>554.848,321</td><td>8.664.290,271</td><td>75º13'16"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

@@ -58,4 +58,18 @@ ANEXO ÚNICO
 
 QUADRO DE FUNÇÕES GRATIFICADAS
 
-<table> <tbody> <tr> <td> <p>Nº ÕRGÃO</p> </td> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td rowspan="12"> <p>09 DEPARTAMENTO DE ADMINISTRACÃO TRIBUTÁRIA </p> </td> <td> <p></p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>Secretário Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>22</p> </td> </tr> <tr> <td> <p>Chefe de Serviço</p> </td> <td> <p>2-F</p> </td> <td> <p>60</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td> <p>2-F</p> </td> <td> <p>11</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td> <p>1-F</p> </td> <td> <p>16</p> </td> </tr> <tr> <td> <p>Chefe de Setor</p> </td> <td> <p>1-F</p> </td> <td> <p>80</p> </td> </tr> <tr> <td> <p>Delegado</p> </td> <td> <p>3-F</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>Inspetor Fazendário</p> </td> <td> <p>2-F</p> </td> <td> <p>37</p> </td> </tr> <tr> <td> <p>Supervisor Geral</p> </td> <td> <p>2-F</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Supervisor Fazendário</p> </td> <td> <p>1-F</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Assistente Técnico</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Ag. Fazendária</p> </td> <td> <p>1-F</p> </td> <td> <p>60</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Nº ÕRGÃO</td><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td rowspan="12">09 DEPARTAMENTO DE ADMINISTRACÃO TRIBUTÁRIA</td><td></td><td></td><td></td></tr>
+<tr><td>Secretário Assistente</td><td>1-F</td><td>22</td></tr>
+<tr><td>Chefe de Serviço</td><td>2-F</td><td>60</td></tr>
+<tr><td>Chefe de Seção</td><td>2-F</td><td>11</td></tr>
+<tr><td>Chefe de Seção</td><td>1-F</td><td>16</td></tr>
+<tr><td>Chefe de Setor</td><td>1-F</td><td>80</td></tr>
+<tr><td>Delegado</td><td>3-F</td><td>15</td></tr>
+<tr><td>Inspetor Fazendário</td><td>2-F</td><td>37</td></tr>
+<tr><td>Supervisor Geral</td><td>2-F</td><td>03</td></tr>
+<tr><td>Supervisor Fazendário</td><td>1-F</td><td>10</td></tr>
+<tr><td>Assistente Técnico</td><td>2-F</td><td>01</td></tr>
+<tr><td>Chefe de Ag. Fazendária</td><td>1-F</td><td>60</td></tr>
+</table>

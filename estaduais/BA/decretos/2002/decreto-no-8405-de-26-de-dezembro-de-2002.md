@@ -28,7 +28,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Candiba</p>   </td>   <td>   <p>15, de 28 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Inhambupe</p>   </td>   <td>   <p>013, de 12 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Teofilândia</p>   </td>   <td>   <p>195, de 06 de novembro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Candiba | 15, de 28 de novembro de 2002 |
+| Inhambupe | 013, de 12 de dezembro de 2002 |
+| Teofilândia | 195, de 06 de novembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

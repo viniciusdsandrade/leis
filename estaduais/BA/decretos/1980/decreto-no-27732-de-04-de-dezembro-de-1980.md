@@ -46,7 +46,14 @@ ESCALONAMENTO PERCENTUAL DA GRATIFICAÇÃO DE FUNÇÃO POLICIAL
 
 CARGOS DE DIREÇÃO E ASSESSORAMENTO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>SÍMBOLOS</p> 			</td> 			<td> 			<p>PERCENTUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DAS - 6</p> 			</td> 			<td> 			<p>150%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DAS - 5</p> 			</td> 			<td> 			<p>140%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DAS - 4</p> 			</td> 			<td> 			<p>135%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DAS - 3</p> 			</td> 			<td> 			<p>130%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DAS - 2</p> 			</td> 			<td> 			<p>120%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DAS - 1</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 	</tbody> </table>
+| SÍMBOLOS | PERCENTUAL |
+| --- | --- |
+| DAS - 6 | 150% |
+| DAS - 5 | 140% |
+| DAS - 4 | 135% |
+| DAS - 3 | 130% |
+| DAS - 2 | 120% |
+| DAS - 1 | 100% |
 
 TABELA II
 
@@ -54,4 +61,14 @@ ESCALONAMENTO PERCENTUAL DA GRATIFICAÇÃO DE FUNÇÃO POLICIAL
 
 FUNÇÕES GRATIFICADAS
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>SÍMBOLOS</p> 			</td> 			<td> 			<p>PERCENTUAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10 F</p> 			</td> 			<td> 			<p>125%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8 F</p> 			</td> 			<td> 			<p>110%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7 F</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6 F</p> 			</td> 			<td> 			<p>90%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5 F</p> 			</td> 			<td> 			<p>120%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4 F</p> 			</td> 			<td> 			<p>110%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3 F</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2 F</p> 			</td> 			<td> 			<p>90%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1 F</p> 			</td> 			<td> 			<p>80%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| SÍMBOLOS | PERCENTUAL |
+| --- | --- |
+| 10 F | 125% |
+| 8 F | 110% |
+| 7 F | 100% |
+| 6 F | 90% |
+| 5 F | 120% |
+| 4 F | 110% |
+| 3 F | 100% |
+| 2 F | 90% |
+| 1 F | 80% |

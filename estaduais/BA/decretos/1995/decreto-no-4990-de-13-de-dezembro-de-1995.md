@@ -22,15 +22,35 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Departamento Estadual de Trânsito - DETRAN, o crédito suplementar no valor de R$1.220.000,00 (hum milhão, duzentos e vinte mil reais), a ser consignado às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.60</p>   </td>   <td>   <p>15844924.002</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06910214.008</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06915734.786</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06910234.011</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06910214.019</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>700.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.220.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 20.60 | 15844924.002 | 3.4.00.00 | 20.000 |
+|  | 06910214.008 | 3.4.00.00 | 200.000 |
+|  | 06915734.786 | 3.4.00.00 | 100.000 |
+|  | 06910234.011 | 3.4.00.00 | 200.000 |
+|  | 06910214.019 | 3.4.00.00 | 700.000 |
+|  |  | TOTAL | 1.220.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.60</p>   </td>   <td>   <p>15844924.002</p>   </td>   <td>   <p>3.4.90.41</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06910214.008</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06915734.786</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06910234.011</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06910214.019</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>700.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.220.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 20.60 | 15844924.002 | 3.4.90.41 | 40 | 20.000 |
+|  | 06910214.008 | 3.4.90.39 | 40 | 200.000 |
+|  | 06915734.786 | 3.4.90.39 | 40 | 100.000 |
+|  | 06910234.011 | 3.4.90.39 | 40 | 200.000 |
+|  | 06910214.019 | 3.4.90.39 | 40 | 700.000 |
+|  |  | TOTAL |  | 1.220.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade aos seguintes projetos e atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.60</p>   </td>   <td>   <p>06915734.785</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>20.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06915733.959</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>400.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06910214.001</p>   </td>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06915733.960</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>700.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.220.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 20.60 | 06915734.785 | 3.4.90.30 | 40 | 20.000 |
+|  | 06915733.959 | 3.4.90.39 | 40 | 400.000 |
+|  | 06910214.001 | 3.1.90.13 | 40 | 100.000 |
+|  | 06915733.960 | 4.5.90.52 | 40 | 700.000 |
+|  |  | TOTAL |  | 1.220.000 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 11 de dezembro do corrente ano.
 

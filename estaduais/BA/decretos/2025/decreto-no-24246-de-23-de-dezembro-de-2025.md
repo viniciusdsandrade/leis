@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Emissário Final<br> 			MUNICÍPIO: Rio Real - Bahia<br> 			LOCALIDADE: Fazenda Reunidas Rancho Alegre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>618.188,77</p> 			</td> 			<td> 			<p>8.734.318,14</p> 			</td> 			<td> 			<p>153°43'19''</p> 			</td> 			<td> 			<p>226,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>618.289,14</p> 			</td> 			<td> 			<p>8.734.114,86</p> 			</td> 			<td> 			<p>215°51'21"</p> 			</td> 			<td> 			<p>5,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>618.285,83</p> 			</td> 			<td> 			<p>8.734.110,28</p> 			</td> 			<td> 			<p>333°43'19"</p> 			</td> 			<td> 			<p>229,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>618.184,29</p> 			</td> 			<td> 			<p>8.734.315,93</p> 			</td> 			<td> 			<p>63°44'34"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.139,13m²<br> 			Perímetro: 466,71m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Emissário Final<br>MUNICÍPIO: Rio Real - Bahia<br>LOCALIDADE: Fazenda Reunidas Rancho Alegre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>618.188,77</td><td>8.734.318,14</td><td>153°43'19''</td><td>226,71</td></tr>
+<tr><td>V2</td><td>V3</td><td>618.289,14</td><td>8.734.114,86</td><td>215°51'21"</td><td>5,65</td></tr>
+<tr><td>V3</td><td>V4</td><td>618.285,83</td><td>8.734.110,28</td><td>333°43'19"</td><td>229,35</td></tr>
+<tr><td>V4</td><td>V1</td><td>618.184,29</td><td>8.734.315,93</td><td>63°44'34"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 1.139,13m²<br>Perímetro: 466,71m</td></tr>
+</table>

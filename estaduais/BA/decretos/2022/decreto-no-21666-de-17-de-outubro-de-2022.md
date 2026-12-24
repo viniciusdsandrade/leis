@@ -43,4 +43,13 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p><strong>SISTEMA DE REFERÊNCIA DATUM SAD 69, ZONA 24 SUL, PROJEÇÃO UTM</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>558.316,17</p> 			</td> 			<td> 			<p>8.572.288,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>558.303,02</p> 			</td> 			<td> 			<p>8.572.275,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>558.307,39</p> 			</td> 			<td> 			<p>8.572.270,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>558.285,00</p> 			</td> 			<td> 			<p>8.572.247,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>558.281,16</p> 			</td> 			<td> 			<p>8.572.234,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>558.326,41</p> 			</td> 			<td> 			<p>8.572.278,53</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td colspan="3"><strong>SISTEMA DE REFERÊNCIA DATUM SAD 69, ZONA 24 SUL, PROJEÇÃO UTM</strong></td></tr>
+<tr><td>1</td><td>558.316,17</td><td>8.572.288,45</td></tr>
+<tr><td>2</td><td>558.303,02</td><td>8.572.275,42</td></tr>
+<tr><td>3</td><td>558.307,39</td><td>8.572.270,04</td></tr>
+<tr><td>4</td><td>558.285,00</td><td>8.572.247,30</td></tr>
+<tr><td>5</td><td>558.281,16</td><td>8.572.234,66</td></tr>
+<tr><td>6</td><td>558.326,41</td><td>8.572.278,53</td></tr>
+</table>

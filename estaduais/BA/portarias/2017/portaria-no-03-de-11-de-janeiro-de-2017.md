@@ -21,7 +21,13 @@ PORTARIA Nº 03 DE 01 DE FEVEREIRO DE 2017
 
 designar os servidores abaixo para exercer a função de Fiscal do Contrato, sendo responsáveis pelo acompanhamento, fiscalização e demais incumbências pertinentes à execução:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Nº do Cont</strong></p> 			</td> 			<td> 			<p><strong>Objeto</strong></p> 			</td> 			<td> 			<p><strong>Empresa</strong></p> 			</td> 			<td> 			<p><strong>Gestor</strong></p> 			</td> 			<td> 			<p><strong>Fiscal do Contrato</strong></p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: ASSESSORIA DE PLANEJAMENTO E GESTÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0001.17.0E.ID.0</p> 			</td> 			<td> 			<p>Serviço de Infovia Digital da Bahia - IDB</p> 			</td> 			<td> 			<p>Cia de Processamento de Dados do Estado da Bahia - Prodeb</p> 			</td> 			<td> 			<p>Cecilia Pinheiro Souza</p> 			</td> 			<td> 			<p>Midian A. M. Bitencourt</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: SERVIÇO DE ADMINISTRAÇÃO DE PALÁCIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30/2016</p> 			</td> 			<td> 			<p>Serviços de limpeza, tratamento, e conservação de piscina</p> 			</td> 			<td> 			<p>Alô Piscina Comércio e Serviços Ltda</p> 			</td> 			<td> 			<p>Angela Maria S. Menezes</p> 			</td> 			<td> 			<p>Angela Maria S. Menezes</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td><strong>Nº do Cont</strong></td><td><strong>Objeto</strong></td><td><strong>Empresa</strong></td><td><strong>Gestor</strong></td><td><strong>Fiscal do Contrato</strong></td></tr>
+<tr><td colspan="5">SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: ASSESSORIA DE PLANEJAMENTO E GESTÃO</td></tr>
+<tr><td>0001.17.0E.ID.0</td><td>Serviço de Infovia Digital da Bahia - IDB</td><td>Cia de Processamento de Dados do Estado da Bahia - Prodeb</td><td>Cecilia Pinheiro Souza</td><td>Midian A. M. Bitencourt</td></tr>
+<tr><td colspan="5">SETOR RESPONSÁVEL PELA GESTÃO CONTRATUAL: SERVIÇO DE ADMINISTRAÇÃO DE PALÁCIOS</td></tr>
+<tr><td>30/2016</td><td>Serviços de limpeza, tratamento, e conservação de piscina</td><td>Alô Piscina Comércio e Serviços Ltda</td><td>Angela Maria S. Menezes</td><td>Angela Maria S. Menezes</td></tr>
+</table>
 
 GABINETE DO SECRETÁRIO, em 01 de fevereiro de 2017.
 

@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto - Área 03<br> 			MUNICÍPIO: Cruz das Almas - Bahia<br> 			LOCALIDADE: Sítio Santa Cruz </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>489.212,87 </p> 			</td> 			<td> 			<p>8.601.400,80 </p> 			</td> 			<td> 			<p>263º57'59"</p> 			</td> 			<td> 			<p>140,80 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>489.072,85 </p> 			</td> 			<td> 			<p>8.601.386,00 </p> 			</td> 			<td> 			<p>174º17'22"</p> 			</td> 			<td> 			<p>1,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>489.072,95 </p> 			</td> 			<td> 			<p>8.601.385,00 </p> 			</td> 			<td> 			<p>83º58'00"</p> 			</td> 			<td> 			<p>140,81 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>489.212,98 </p> 			</td> 			<td> 			<p>8.601.399,80 </p> 			</td> 			<td> 			<p>353º43'22"</p> 			</td> 			<td> 			<p>1,01 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 141,58 m²<br> 			Perímetro: 283,62m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto - Área 03<br>MUNICÍPIO: Cruz das Almas - Bahia<br>LOCALIDADE: Sítio Santa Cruz</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>489.212,87</td><td>8.601.400,80</td><td>263º57'59"</td><td>140,80</td></tr>
+<tr><td>V2</td><td>V3</td><td>489.072,85</td><td>8.601.386,00</td><td>174º17'22"</td><td>1,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>489.072,95</td><td>8.601.385,00</td><td>83º58'00"</td><td>140,81</td></tr>
+<tr><td>V4</td><td>V1</td><td>489.212,98</td><td>8.601.399,80</td><td>353º43'22"</td><td>1,01</td></tr>
+<tr><td colspan="6">Área: 141,58 m²<br>Perímetro: 283,62m</td></tr>
+</table>

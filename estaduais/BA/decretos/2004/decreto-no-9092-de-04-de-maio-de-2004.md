@@ -154,7 +154,8 @@ II - o § 13 ao art. 322, produzindo efeitos retroativos a 1º de maio de 2004:
 
 **Art. 3º** - Passa a vigorar, com a seguinte redação, o item 05-A do Anexo 86 do Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997 , produzindo efeitos retroativos a 8 de abril de 2004:
 
-<table> <tbody> <tr> <td> <p>05-A</p> </td> <td> <p>FARINHA DE TRIGO,TRIGO EM GRÃO  e  MISTURA DE FARINHA DE TRIGO</p> </td> <td> <p>Protocolo ICMS 46/00</p> </td> <td> <p>Acre, Alagoas, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí, Rio Grande do Norte e Sergipe</p> </td> <td> <p>Ver o art. 506-B do RICMS</p> </td> </tr> </tbody> </table>
+| 05-A | FARINHA DE TRIGO,TRIGO EM GRÃO e MISTURA DE FARINHA DE TRIGO | Protocolo ICMS 46/00 | Acre, Alagoas, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí, Rio Grande do Norte e Sergipe | Ver o art. 506-B do RICMS |
+| --- | --- | --- | --- | --- |
 
 **Art. 4º** - Ficam acrescentados, conforme a ordem de classificação, os seguintes códigos fiscais de operações, com as respectivas Notas Explicativas, ao anexo 02 do RICMS-BA, produzindo efeitos a partir de 1º de janeiro de 2005:
 

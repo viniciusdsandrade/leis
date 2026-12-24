@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 16.010,98m²<br> 			LOCALIDADE: BA-888, Km 08<br> 			MUNICÍPIO: Irajuba - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8534327,76</p> 			</td> 			<td> 			<p>383171,78</p> 			</td> 			<td> 			<p>117[º]44'23''</p> 			</td> 			<td> 			<p>155,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8534255,56</p> 			</td> 			<td> 			<p>383309,07</p> 			</td> 			<td> 			<p>209[º]41'58''</p> 			</td> 			<td> 			<p>103,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8534165,83</p> 			</td> 			<td> 			<p>383257,89</p> 			</td> 			<td> 			<p>296[º]28'10''</p> 			</td> 			<td> 			<p>150,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8534232,77</p> 			</td> 			<td> 			<p>383123,45</p> 			</td> 			<td> 			<p>26[º]57'60''</p> 			</td> 			<td> 			<p>106,58</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 16.010,98m²<br> 			Perímetro: 515,20m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 16.010,98m²<br>LOCALIDADE: BA-888, Km 08<br>MUNICÍPIO: Irajuba - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8534327,76</td><td>383171,78</td><td>117[º]44'23''</td><td>155,12</td></tr>
+<tr><td>P-02</td><td>8534255,56</td><td>383309,07</td><td>209[º]41'58''</td><td>103,30</td></tr>
+<tr><td>P-03</td><td>8534165,83</td><td>383257,89</td><td>296[º]28'10''</td><td>150,18</td></tr>
+<tr><td>P-04</td><td>8534232,77</td><td>383123,45</td><td>26[º]57'60''</td><td>106,58</td></tr>
+<tr><td colspan="5">Área Total: 16.010,98m²<br>Perímetro: 515,20m</td></tr>
+</table>

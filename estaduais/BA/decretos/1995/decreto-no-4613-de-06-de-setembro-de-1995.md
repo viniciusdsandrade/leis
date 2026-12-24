@@ -22,15 +22,31 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Segurança Pública, o crédito suplementar no valor de R$ 55.839,00 (cinqüenta e cinco mil, oitocentos e trinta e nove reais), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.02</p>   </td>   <td>   <p>06070202.001</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>32.900</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06072172.010</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>20.839</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.850</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>2.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>55.839</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 20.02 | 06070202.001 | 3.4.00.00 | 32.900 |
+|  | 06072172.010 | 3.4.00.00 | 20.839 |
+|  | 06301742.850 | 3.4.00.00 | 2.100 |
+|  |  | TOTAL | 55.839 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.02</p>   </td>   <td>   <p>06070202.001</p>   </td>   <td>   <p>3.4.90.32</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>32.900</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06072172.010</p>   </td>   <td>   <p>3.4.90.93</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.839</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.850</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>55.839</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 20.02 | 06070202.001 | 3.4.90.32 | 00 | 32.900 |
+|  | 06072172.010 | 3.4.90.93 | 00 | 20.839 |
+|  | 06301742.850 | 3.4.90.92 | 00 | 2.100 |
+|  |  | TOTAL |  | 55.839 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.02</p>   </td>   <td>   <p>06070432.009</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>13.419</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06301742.835</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>15.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06070212.007</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>15.420</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>55.839</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 20.02 | 06070432.009 | 3.4.90.39 | 00 | 13.419 |
+|  | 06301742.835 | 3.4.90.33 | 00 | 15.000 |
+|  |  | 3.4.90.36 | 00 | 12.000 |
+|  | 06070212.007 | 4.5.90.52 | 00 | 15.420 |
+|  |  |  | TOTAL | 55.839 |
 
 **Art. 3º** - Este decreto entra em vigor na data da sua publicação.
 

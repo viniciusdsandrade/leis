@@ -48,4 +48,12 @@ Fábio Vilas-Boas Pinto
 
 Secretário da Saúde
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Poligonal área de 241,75m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>Este</p> 			</td> 			<td> 			<p>Norte</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>495048,439</p> 			</td> 			<td> 			<p>8363770,026</p> 			</td> 			<td> 			<p>14,43</p> 			</td> 			<td> 			<p>295°33'48,77''</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>495054,666</p> 			</td> 			<td> 			<p>8363757,008</p> 			</td> 			<td> 			<p>17,1</p> 			</td> 			<td> 			<p>24°53'53,72''</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>495070,174</p> 			</td> 			<td> 			<p>8363764,206</p> 			</td> 			<td> 			<p>13,77</p> 			</td> 			<td> 			<p>115°08'54,24''</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>495064,325</p> 			</td> 			<td> 			<p>8363776,667</p> 			</td> 			<td> 			<p>17,22</p> 			</td> 			<td> 			<p>202°41'17,57''</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Coordenadas Georreferenciadas ao SIRGAS2000</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Poligonal área de 241,75m²</td></tr>
+<tr><td>Vértice</td><td>Este</td><td>Norte</td><td>Distância</td><td>Azimute</td></tr>
+<tr><td>1</td><td>495048,439</td><td>8363770,026</td><td>14,43</td><td>295°33'48,77''</td></tr>
+<tr><td>2</td><td>495054,666</td><td>8363757,008</td><td>17,1</td><td>24°53'53,72''</td></tr>
+<tr><td>3</td><td>495070,174</td><td>8363764,206</td><td>13,77</td><td>115°08'54,24''</td></tr>
+<tr><td>4</td><td>495064,325</td><td>8363776,667</td><td>17,22</td><td>202°41'17,57''</td></tr>
+<tr><td colspan="5">Coordenadas Georreferenciadas ao SIRGAS2000</td></tr>
+</table>

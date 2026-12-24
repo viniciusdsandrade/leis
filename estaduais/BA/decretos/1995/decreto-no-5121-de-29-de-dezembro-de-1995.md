@@ -22,7 +22,14 @@ DECRETA
 
 **Art. 1º** - Fica alterado, na Conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA /ÓRGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 4º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>18.00</p>   </td>   <td>   <p>RECURSOS HÍDRICOS</p>   </td>   <td>   <p>21.825.000</p>   </td>   <td>   <p>6.707.239</p>   </td>   <td>   <p>28.532.239</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>SANEAMENTO E HABITAÇÃO</p>   </td>   <td>   <p>8.773.000</p>   </td>   <td>   <p>243.680</p>   </td>   <td>   <p>9.016.680</p>   </td>  </tr>  <tr>   <td>   <p>20.00</p>   </td>   <td>   <p>SEGURANÇA PÚBLICA</p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>197.504.025</p>   </td>   <td>   <p>115.539.366</p>   </td>   <td>   <p>313.043.391</p>   </td>  </tr> </table>
+|  |  |  |  | (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA /ÓRGÃO | RECURSOS | ACUMULADOS | DO 4º PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 18.00 | RECURSOS HÍDRICOS | 21.825.000 | 6.707.239 | 28.532.239 |
+|  | SANEAMENTO E HABITAÇÃO | 8.773.000 | 243.680 | 9.016.680 |
+| 20.00 | SEGURANÇA PÚBLICA |  |  |  |
+|  | ACUMULADO DO ESTADO | 197.504.025 | 115.539.366 | 313.043.391 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

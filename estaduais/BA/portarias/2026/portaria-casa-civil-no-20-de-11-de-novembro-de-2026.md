@@ -21,7 +21,30 @@ R E S O L V E
 
 **Art. 1º** - Aplicar às empresas abaixo listadas, a sanção de multa, de acordo com o inciso VII do art. 155 da Lei Federal nº 14.133, de 01 de abril de 2021, combinado com o § 1º do art. 48 da Lei Estadual nº 14.634, de 28 de novembro de 2023, ou art. 192 da Lei Estadual nº 9.433, de 01 de março de 2005, conforme respectivos processos:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>EMPRESA</p> 			</td> 			<td> 			<p>CNPJ</p> 			</td> 			<td> 			<p>Nº DO PROCESSO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FGSC Comércio Ltda</p> 			</td> 			<td> 			<p>52.208.985/0001-49</p> 			</td> 			<td> 			<p>014.1509.2026.0002083-84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Daten Tecnologia Ltda</p> 			</td> 			<td> 			<p>04.602.789/0001-01</p> 			</td> 			<td> 			<p>014.1509.2026.0000794-79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Elith Informática Ltda</p> 			</td> 			<td> 			<p>44.450.107/0001-07</p> 			</td> 			<td> 			<p>014.1509.2025.0004775-11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Drimed Comercial Ltda</p> 			</td> 			<td> 			<p>39.866.190/0001-60</p> 			</td> 			<td> 			<p>014.1509.2025.0004795-57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Amaray da Silva Mota Junior</p> 			</td> 			<td> 			<p>53.320.288/0001-48</p> 			</td> 			<td> 			<p>014.1509.2025.0003646-52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LR Materiais Ltda</p> 			</td> 			<td> 			<p>57.163.558/0001-05</p> 			</td> 			<td> 			<p>014.1509.2025.0004864-13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VS Comercial Ltda</p> 			</td> 			<td> 			<p>54.611.289/0001-04</p> 			</td> 			<td> 			<p>014.1509.2025.0004955-95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Multimax Atacado e Distribuidor Ltda</p> 			</td> 			<td> 			<p>46.875.232/0001-94</p> 			</td> 			<td> 			<p>014.1509.2025.0005157-07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GD Magazine Comércio Ltda</p> 			</td> 			<td> 			<p>10.507.760/0001-43</p> 			</td> 			<td> 			<p>014.1509.2025.0004871-42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CS Tech Ltda</p> 			</td> 			<td> 			<p>49.944.714/0001-47</p> 			</td> 			<td> 			<p>014.1509.2025.0005172-38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Web Tech Tecnologia Ltda</p> 			</td> 			<td> 			<p>13.335.920/0001-02</p> 			</td> 			<td> 			<p>014.1509.2026.0001016-61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Milanflex Indústria e Comércio de Móveis e Equipamentos Ltda</p> 			</td> 			<td> 			<p>86.729.324/0002-61</p> 			</td> 			<td> 			<p>014.1509.2026.0000616-93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JC Comércio de Equipamentos Ltda</p> 			</td> 			<td> 			<p>51.913.570/0001-03</p> 			</td> 			<td> 			<p>014.1509.2025.0004720-30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Real Global Comércio e Importação Ltda</p> 			</td> 			<td> 			<p>32.177.997/0001-46</p> 			</td> 			<td> 			<p>014.1509.2026.0002784-12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MMX Empreendimentos e Serviços Ltda</p> 			</td> 			<td> 			<p>10.710.394/0001-25</p> 			</td> 			<td> 			<p>014.1509.2025.0005052-21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>OTT Serviços Gráficos Ltda</p> 			</td> 			<td> 			<p>54.064.037/0001-02</p> 			</td> 			<td> 			<p>014.1509.2025.0004261-94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ravi E-Commerce Ltda</p> 			</td> 			<td> 			<p>52.954.144/0001-80</p> 			</td> 			<td> 			<p>014.1509.2025.0004733-54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Denteck Ltda</p> 			</td> 			<td> 			<p>11.319.557/0003-78</p> 			</td> 			<td> 			<p>014.1509.2026.0001191-01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Imperatriz Comércio e Indústria Ltda</p> 			</td> 			<td> 			<p>01.649.999/0001-67</p> 			</td> 			<td> 			<p>014.1509.2026.0001293-28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ledluz Indústria e Comércio Ltda</p> 			</td> 			<td> 			<p>12.072.665/0001-90</p> 			</td> 			<td> 			<p>014.1509.2026.0002077-36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>R L Sat Antenas Ltda</p> 			</td> 			<td> 			<p>15.332.298/0001-04</p> 			</td> 			<td> 			<p>014.1509.2026.0002204-14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Dexterlimp Materiais de Limpeza Ltda</p> 			</td> 			<td> 			<p>05.009.856/0001-41</p> 			</td> 			<td> 			<p>014.1509.2026.0002590-27</p> 			</td> 		</tr> 	</tbody> </table>
+| EMPRESA | CNPJ | Nº DO PROCESSO |
+| --- | --- | --- |
+| FGSC Comércio Ltda | 52.208.985/0001-49 | 014.1509.2026.0002083-84 |
+| Daten Tecnologia Ltda | 04.602.789/0001-01 | 014.1509.2026.0000794-79 |
+| Elith Informática Ltda | 44.450.107/0001-07 | 014.1509.2025.0004775-11 |
+| Drimed Comercial Ltda | 39.866.190/0001-60 | 014.1509.2025.0004795-57 |
+| Amaray da Silva Mota Junior | 53.320.288/0001-48 | 014.1509.2025.0003646-52 |
+| LR Materiais Ltda | 57.163.558/0001-05 | 014.1509.2025.0004864-13 |
+| VS Comercial Ltda | 54.611.289/0001-04 | 014.1509.2025.0004955-95 |
+| Multimax Atacado e Distribuidor Ltda | 46.875.232/0001-94 | 014.1509.2025.0005157-07 |
+| GD Magazine Comércio Ltda | 10.507.760/0001-43 | 014.1509.2025.0004871-42 |
+| CS Tech Ltda | 49.944.714/0001-47 | 014.1509.2025.0005172-38 |
+| Web Tech Tecnologia Ltda | 13.335.920/0001-02 | 014.1509.2026.0001016-61 |
+| Milanflex Indústria e Comércio de Móveis e Equipamentos Ltda | 86.729.324/0002-61 | 014.1509.2026.0000616-93 |
+| JC Comércio de Equipamentos Ltda | 51.913.570/0001-03 | 014.1509.2025.0004720-30 |
+| Real Global Comércio e Importação Ltda | 32.177.997/0001-46 | 014.1509.2026.0002784-12 |
+| MMX Empreendimentos e Serviços Ltda | 10.710.394/0001-25 | 014.1509.2025.0005052-21 |
+| OTT Serviços Gráficos Ltda | 54.064.037/0001-02 | 014.1509.2025.0004261-94 |
+| Ravi E-Commerce Ltda | 52.954.144/0001-80 | 014.1509.2025.0004733-54 |
+| Denteck Ltda | 11.319.557/0003-78 | 014.1509.2026.0001191-01 |
+| Imperatriz Comércio e Indústria Ltda | 01.649.999/0001-67 | 014.1509.2026.0001293-28 |
+| Ledluz Indústria e Comércio Ltda | 12.072.665/0001-90 | 014.1509.2026.0002077-36 |
+| R L Sat Antenas Ltda | 15.332.298/0001-04 | 014.1509.2026.0002204-14 |
+| Dexterlimp Materiais de Limpeza Ltda | 05.009.856/0001-41 | 014.1509.2026.0002590-27 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Itiúba - Bahia<br> 			LOCALIDADE: Avenida Vereador Osvaldo Campos, nº 1236, Bairro Jacobina.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>405.179,1029</p> 			</td> 			<td> 			<p>8.818.688,7719</p> 			</td> 			<td> 			<p>84°19'24"</p> 			</td> 			<td> 			<p>16,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>405.195,3800</p> 			</td> 			<td> 			<p>8.818.690,3899</p> 			</td> 			<td> 			<p>163°44'08"</p> 			</td> 			<td> 			<p>3,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>405.196,4409</p> 			</td> 			<td> 			<p>8.818.686,7535</p> 			</td> 			<td> 			<p>265°53'42"</p> 			</td> 			<td> 			<p>15,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>405.180,9067</p> 			</td> 			<td> 			<p>8.818.685,6386</p> 			</td> 			<td> 			<p>330°04'17"</p> 			</td> 			<td> 			<p>3,62</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 55,80m²<br> 			Perímetro: 39,33m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itiúba - Bahia<br>LOCALIDADE: Avenida Vereador Osvaldo Campos, nº 1236, Bairro Jacobina.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>405.179,1029</td><td>8.818.688,7719</td><td>84°19'24"</td><td>16,36</td></tr>
+<tr><td>V2</td><td>V3</td><td>405.195,3800</td><td>8.818.690,3899</td><td>163°44'08"</td><td>3,79</td></tr>
+<tr><td>V3</td><td>V4</td><td>405.196,4409</td><td>8.818.686,7535</td><td>265°53'42"</td><td>15,57</td></tr>
+<tr><td>V4</td><td>V1</td><td>405.180,9067</td><td>8.818.685,6386</td><td>330°04'17"</td><td>3,62</td></tr>
+<tr><td colspan="6">Área: 55,80m²<br>Perímetro: 39,33m</td></tr>
+</table>

@@ -22,7 +22,14 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias e órgão abaixo indicados:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA /ÓRGÃO</p>   </td>   <td>   <p>RECURSOS </p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 4º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>06.00</p>   </td>   <td>   <p>PROCURADORIA GERAL DO ESTADO</p>   </td>   <td>   <p>                              136.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                         136.000</p>   </td>  </tr>  <tr>   <td>   <p>14.00</p>   </td>   <td>   <p>GOVERNO</p>   </td>   <td>   <p>2.800.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.800.000</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>13.119.247</p>   </td>   <td>   <p>8.548.300</p>   </td>   <td>   <p>21.667.547</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>123.497.741</p>   </td>   <td>   <p>31.925.669</p>   </td>   <td>   <p>155.423.410</p>   </td>  </tr> </table>
+|  |  |  |  | (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA /ÓRGÃO | RECURSOS | ACUMULADOS | DO 4º PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 06.00 | PROCURADORIA GERAL DO ESTADO | 136.000 |  | 136.000 |
+| 14.00 | GOVERNO | 2.800.000 |  | 2.800.000 |
+| 19.00 | SAÚDE | 13.119.247 | 8.548.300 | 21.667.547 |
+|  | ACUMULADO DO ESTADO | 123.497.741 | 31.925.669 | 155.423.410 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

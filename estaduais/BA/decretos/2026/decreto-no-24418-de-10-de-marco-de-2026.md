@@ -47,4 +47,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 20.010,84m²<br> 			LOCALIDADE: Avenida Antônio Conselheiro, s/n, João Paulo II<br> 			MUNICÍPIO: Juazeiro - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8953511,65</p> 			</td> 			<td> 			<p>334962,99</p> 			</td> 			<td> 			<p>119°53'60''</p> 			</td> 			<td> 			<p>141,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8953441,25</p> 			</td> 			<td> 			<p>335085,42</p> 			</td> 			<td> 			<p>120°17'15''</p> 			</td> 			<td> 			<p>42,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8953419,85</p> 			</td> 			<td> 			<p>335122,06</p> 			</td> 			<td> 			<p>201°19'19''</p> 			</td> 			<td> 			<p>104,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8953322,29</p> 			</td> 			<td> 			<p>335083,98</p> 			</td> 			<td> 			<p>293°02'19''</p> 			</td> 			<td> 			<p>15,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8953328,18</p> 			</td> 			<td> 			<p>335070,13</p> 			</td> 			<td> 			<p>292°50'47''</p> 			</td> 			<td> 			<p>149,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8953386,22</p> 			</td> 			<td> 			<p>334932,37</p> 			</td> 			<td> 			<p>13°43'7''</p> 			</td> 			<td> 			<p>129,11</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 20.010,84m²<br> 			Perímetro: 582,05m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 20.010,84m²<br>LOCALIDADE: Avenida Antônio Conselheiro, s/n, João Paulo II<br>MUNICÍPIO: Juazeiro - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8953511,65</td><td>334962,99</td><td>119°53'60''</td><td>141,23</td></tr>
+<tr><td>P-02</td><td>8953441,25</td><td>335085,42</td><td>120°17'15''</td><td>42,43</td></tr>
+<tr><td>P-03</td><td>8953419,85</td><td>335122,06</td><td>201°19'19''</td><td>104,73</td></tr>
+<tr><td>P-04</td><td>8953322,29</td><td>335083,98</td><td>293°02'19''</td><td>15,05</td></tr>
+<tr><td>P-05</td><td>8953328,18</td><td>335070,13</td><td>292°50'47''</td><td>149,49</td></tr>
+<tr><td>P-06</td><td>8953386,22</td><td>334932,37</td><td>13°43'7''</td><td>129,11</td></tr>
+<tr><td colspan="5">Área Total: 20.010,84m²<br>Perímetro: 582,05m</td></tr>
+</table>

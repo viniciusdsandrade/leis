@@ -30,7 +30,9 @@ e) peg interferon alfa -2B - NBM/SH 3004.90.99.;
 
 II - o item 75 do inciso VIII do caput do art. 17 (Conv. ICMS 115/05):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>FÁRMACOS</p> </td> <td> <p>NBM/SH FÁRMACOS</p> </td> <td> <p>MEDICAMENTOS</p> </td> <td> <p>NBM/SH MEDICAMENTOS</p> </td> </tr> <tr> <td> <p>75</p> </td> <td> <p>Sirolimus</p> </td> <td> <p>2933.39.99</p> </td> <td> <p>Sirolimus Solução oral 1mg/mg por ml e Drágeas 1 e 2 mg</p> </td> <td> <p>3004.90.79.</p> </td> </tr> </tbody> </table>
+| ITEM | FÁRMACOS | NBM/SH FÁRMACOS | MEDICAMENTOS | NBM/SH MEDICAMENTOS |
+| --- | --- | --- | --- | --- |
+| 75 | Sirolimus | 2933.39.99 | Sirolimus Solução oral 1mg/mg por ml e Drágeas 1 e 2 mg | 3004.90.79. |
 
 III - o § 6º do art. 23 (Conv. ICMS 104/05):
 
@@ -122,7 +124,9 @@ XVIII - o § 1º do art. 824-K:
 
 XIX - o item 19 do Anexo 86:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/indústria)</p> </td> </tr> <tr> <td> <p>19</p> </td> <td> <p>SORVETE</p> </td> <td> <p>Protocolo ICMS 45/91 (adesão da BA: Protocolo ICMS 16/99)</p> </td> <td> <p>AC, AP, BA, ES,  MS, PA,  PE, PI, RN,  RS, SE</p> </td> <td> <p>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</p> </td> <td> <p>Na falta de tabela de preços: 70%</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/indústria) |
+| --- | --- | --- | --- | --- | --- |
+| 19 | SORVETE | Protocolo ICMS 45/91 (adesão da BA: Protocolo ICMS 16/99) | AC, AP, BA, ES, MS, PA, PE, PI, RN, RS, SE | Ver Nota 2 (na falta de tabela de preços: ver Nota 1) | Na falta de tabela de preços: 70% |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997 , os seguintes dispositivos:
 
@@ -132,7 +136,37 @@ I - o parágrafo único ao art. 13:
 
 II - os itens 90 a 118 ao inciso VIII do caput do art. 17 (Conv. ICMS 103/05):
 
-<table> <tbody> <tr> <td> <p>Item</p> </td> <td> <p>Fármacos</p> </td> <td> <p>NBM/SH-NCM Fármacos</p> </td> <td> <p>Medicamentos</p> </td> <td> <p>NBM/SH-NCM Medicamentos</p> </td> </tr> <tr> <td> <p>90</p> </td> <td> <p>Soro Anti-Aracnídico</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro Anti-Aracnídico</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>91</p> </td> <td> <p>Soro Anti-Botrópico</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro Anti-Botrópico</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>92</p> </td> <td> <p>Soro Anti-Bot/Crotálico</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro Anti-Bot/Crotálico</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>93</p> </td> <td> <p>Soro Anti-Bot/Laquético</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro Anti-Bot/Laquético</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>94</p> </td> <td> <p>Soro Anti-Botulínico</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro Anti-Botulínico</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>95</p> </td> <td> <p>Soro Anti-Crotálico</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro Anti-Crotálico</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>96</p> </td> <td> <p>Soro Anti-Diftérico</p> </td> <td> <p>3002.10.15</p> </td> <td> <p>Soro Anti-Diftérico</p> </td> <td> <p>3002.10.15</p> </td> </tr> <tr> <td> <p>97</p> </td> <td> <p>Soro Anti-Elapídico</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro Anti-Elapídico</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>98</p> </td> <td> <p>Soro Anti-Escorpiônico</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro Anti-Escorpiônico</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>99</p> </td> <td> <p>Soro Anti-Lactrodectus</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro Anti-Lactrodectus</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>100</p> </td> <td> <p>Soro Anti-Lonômia</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro Anti-Lonômia</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>101</p> </td> <td> <p>Soro Anti-Loxoscélico</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro Anti-Loxoscélico</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>102</p> </td> <td> <p>Soro Anti-Rábico</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro Anti-Rábico</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>103</p> </td> <td> <p>Soro Anti-Tetânico</p> </td> <td> <p>3002.10.12</p> </td> <td> <p>Soro Anti-Tetânico</p> </td> <td> <p>3002.10.12</p> </td> </tr> <tr> <td> <p>104</p> </td> <td> <p>Soro - Outros soros</p> </td> <td> <p>3002.10.19</p> </td> <td> <p>Soro - Outros soros</p> </td> <td> <p>3002.10.19</p> </td> </tr> <tr> <td> <p>105</p> </td> <td> <p>Vacina BCG</p> </td> <td> <p>3002.20.29</p> </td> <td> <p>Vacina BCG</p> </td> <td> <p>3002.20.29</p> </td> </tr> <tr> <td> <p>106</p> </td> <td> <p>Vacina contra Febre Amarela</p> </td> <td> <p>3002.20.29</p> </td> <td> <p>Vacina contra Febre Amarela</p> </td> <td> <p>3002.20.29</p> </td> </tr> <tr> <td> <p>107</p> </td> <td> <p>Vacina contra Haemóphilus</p> </td> <td> <p>3002.20.29</p> </td> <td> <p>Vacina contra Haemóphilus</p> </td> <td> <p>3002.20.29</p> </td> </tr> <tr> <td> <p>108</p> </td> <td> <p>Vacina contra Hepatite B</p> </td> <td> <p>3002.20.23</p> </td> <td> <p>Vacina contra Hepatite B</p> </td> <td> <p>3002.20.23</p> </td> </tr> <tr> <td> <p>109</p> </td> <td> <p>Vacina contra Influenza</p> </td> <td> <p>3002.20.29</p> </td> <td> <p>Vacina contra Influenza</p> </td> <td> <p>3002.20.29</p> </td> </tr> <tr> <td> <p>110</p> </td> <td> <p>Vacina contra Poliomielite</p> </td> <td> <p>3002.20.22</p> </td> <td> <p>Vacina contra Poliomielite</p> </td> <td> <p>3002.20.22</p> </td> </tr> <tr> <td> <p>111</p> </td> <td> <p>Vacina contra Raiva Canina</p> </td> <td> <p>3002.20.29</p> </td> <td> <p>Vacina contra Raiva Canina</p> </td> <td> <p>3002.20.29</p> </td> </tr> <tr> <td> <p>112</p> </td> <td> <p>Vacina contra Raiva Vero</p> </td> <td> <p>3002.20.29</p> </td> <td> <p>Vacina contra Raiva Vero</p> </td> <td> <p>3002.20.29</p> </td> </tr> <tr> <td> <p>113</p> </td> <td> <p>Vacina Dupla Adulto</p> </td> <td> <p>3002.20.29</p> </td> <td> <p>Vacina Dupla Adulto</p> </td> <td> <p>3002.20.29</p> </td> </tr> <tr> <td> <p>114</p> </td> <td> <p>Vacina Dupla Infantil</p> </td> <td> <p>3002.20.29</p> </td> <td> <p>Vacina Dupla Infantil</p> </td> <td> <p>3002.20.29</p> </td> </tr> <tr> <td> <p>115</p> </td> <td> <p>Vacina Tetravalente</p> </td> <td> <p>3002.20.29</p> </td> <td> <p>Vacina Tetravalente</p> </td> <td> <p>3002.20.29</p> </td> </tr> <tr> <td> <p>116</p> </td> <td> <p>Vacina Tríplice DPT</p> </td> <td> <p>3002.20.27</p> </td> <td> <p>Vacina Tríplice DPT</p> </td> <td> <p>3002.20.27</p> </td> </tr> <tr> <td> <p>117</p> </td> <td> <p>Vacina Tríplice Viral</p> </td> <td> <p>3002.20.26</p> </td> <td> <p>Vacina Tríplice Viral</p> </td> <td> <p>3002.20.26</p> </td> </tr> <tr> <td> <p>118</p> </td> <td> <p>Vacinas - Outras vacinas para medicina humana</p> </td> <td> <p>3002.20.29</p> </td> <td> <p>Vacinas - Outras vacinas para medicina humana</p> </td> <td> <p>3002.20.29.</p> </td> </tr> </tbody> </table>
+| Item | Fármacos | NBM/SH-NCM Fármacos | Medicamentos | NBM/SH-NCM Medicamentos |
+| --- | --- | --- | --- | --- |
+| 90 | Soro Anti-Aracnídico | 3002.10.19 | Soro Anti-Aracnídico | 3002.10.19 |
+| 91 | Soro Anti-Botrópico | 3002.10.19 | Soro Anti-Botrópico | 3002.10.19 |
+| 92 | Soro Anti-Bot/Crotálico | 3002.10.19 | Soro Anti-Bot/Crotálico | 3002.10.19 |
+| 93 | Soro Anti-Bot/Laquético | 3002.10.19 | Soro Anti-Bot/Laquético | 3002.10.19 |
+| 94 | Soro Anti-Botulínico | 3002.10.19 | Soro Anti-Botulínico | 3002.10.19 |
+| 95 | Soro Anti-Crotálico | 3002.10.19 | Soro Anti-Crotálico | 3002.10.19 |
+| 96 | Soro Anti-Diftérico | 3002.10.15 | Soro Anti-Diftérico | 3002.10.15 |
+| 97 | Soro Anti-Elapídico | 3002.10.19 | Soro Anti-Elapídico | 3002.10.19 |
+| 98 | Soro Anti-Escorpiônico | 3002.10.19 | Soro Anti-Escorpiônico | 3002.10.19 |
+| 99 | Soro Anti-Lactrodectus | 3002.10.19 | Soro Anti-Lactrodectus | 3002.10.19 |
+| 100 | Soro Anti-Lonômia | 3002.10.19 | Soro Anti-Lonômia | 3002.10.19 |
+| 101 | Soro Anti-Loxoscélico | 3002.10.19 | Soro Anti-Loxoscélico | 3002.10.19 |
+| 102 | Soro Anti-Rábico | 3002.10.19 | Soro Anti-Rábico | 3002.10.19 |
+| 103 | Soro Anti-Tetânico | 3002.10.12 | Soro Anti-Tetânico | 3002.10.12 |
+| 104 | Soro - Outros soros | 3002.10.19 | Soro - Outros soros | 3002.10.19 |
+| 105 | Vacina BCG | 3002.20.29 | Vacina BCG | 3002.20.29 |
+| 106 | Vacina contra Febre Amarela | 3002.20.29 | Vacina contra Febre Amarela | 3002.20.29 |
+| 107 | Vacina contra Haemóphilus | 3002.20.29 | Vacina contra Haemóphilus | 3002.20.29 |
+| 108 | Vacina contra Hepatite B | 3002.20.23 | Vacina contra Hepatite B | 3002.20.23 |
+| 109 | Vacina contra Influenza | 3002.20.29 | Vacina contra Influenza | 3002.20.29 |
+| 110 | Vacina contra Poliomielite | 3002.20.22 | Vacina contra Poliomielite | 3002.20.22 |
+| 111 | Vacina contra Raiva Canina | 3002.20.29 | Vacina contra Raiva Canina | 3002.20.29 |
+| 112 | Vacina contra Raiva Vero | 3002.20.29 | Vacina contra Raiva Vero | 3002.20.29 |
+| 113 | Vacina Dupla Adulto | 3002.20.29 | Vacina Dupla Adulto | 3002.20.29 |
+| 114 | Vacina Dupla Infantil | 3002.20.29 | Vacina Dupla Infantil | 3002.20.29 |
+| 115 | Vacina Tetravalente | 3002.20.29 | Vacina Tetravalente | 3002.20.29 |
+| 116 | Vacina Tríplice DPT | 3002.20.27 | Vacina Tríplice DPT | 3002.20.27 |
+| 117 | Vacina Tríplice Viral | 3002.20.26 | Vacina Tríplice Viral | 3002.20.26 |
+| 118 | Vacinas - Outras vacinas para medicina humana | 3002.20.29 | Vacinas - Outras vacinas para medicina humana | 3002.20.29. |
 
 III - o inciso III ao § 1º do art. 23 (Conv. ICMS 104/05):
 
@@ -172,11 +206,17 @@ r) o nome, o endereço e os números de inscrição estadual e no CNPJ, do impre
 
 VII - os itens 33 a 36 ao ANEXO 6 (Conv. ICMS 102/05):
 
-<table> <tbody> <tr> <td> <p>33</p> </td> <td> <p>8526.91.00</p> </td> <td> <p>Aparelho de Radionavegação para uso agrícola</p> </td> </tr> <tr> <td> <p>34</p> </td> <td> <p>9406.00.10</p> </td> <td> <p>Estufa agrícola pré-fabricada em estrutura de aço ou alumínio, com coberturas e fechamentos em filmes, telas ou placas de plástico, opcionalmente com janelas e cortinas de acionamento manual ou motorizado, exaustores, iluminação elétrica, bancadas de cultivo e sistemas deaquecimento.</p> </td> </tr> <tr> <td> <p>35</p> </td> <td> <p>4421.90.00</p> </td> <td> <p>Troncos (Bretes) de contenção bovina</p> </td> </tr> <tr> <td> <p>36</p> </td> <td> <p>8423.30.90 8423.82.00</p> </td> <td> <p>Balanças bovinas mecânicas ou eletrônicas</p> </td> </tr> </tbody> </table>
+| 33 | 8526.91.00 | Aparelho de Radionavegação para uso agrícola |
+| --- | --- | --- |
+| 34 | 9406.00.10 | Estufa agrícola pré-fabricada em estrutura de aço ou alumínio, com coberturas e fechamentos em filmes, telas ou placas de plástico, opcionalmente com janelas e cortinas de acionamento manual ou motorizado, exaustores, iluminação elétrica, bancadas de cultivo e sistemas deaquecimento. |
+| 35 | 4421.90.00 | Troncos (Bretes) de contenção bovina |
+| 36 | 8423.30.90 8423.82.00 | Balanças bovinas mecânicas ou eletrônicas |
 
 VIII - item 191 ao Anexo 93 (Conv. ICMS 113/05):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>EQUIPAMENTOS E INSUMOS</p> </td> </tr> <tr> <td> <p>191</p> </td> <td> <p>90.21.90.81</p> </td> <td> <p>Implantes expandíveis, de aço inoxidável, para dilatar artérias Stents.</p> </td> </tr> </tbody> </table>
+| ITEM | NCM | EQUIPAMENTOS E INSUMOS |
+| --- | --- | --- |
+| 191 | 90.21.90.81 | Implantes expandíveis, de aço inoxidável, para dilatar artérias Stents. |
 
 **Art. 3º** - O parágrafo único do art. 2º do Decreto nº 4.316, de 19 de junho de 1995 , a seguir indicados, passa a vigorar com a seguinte alteração:
 

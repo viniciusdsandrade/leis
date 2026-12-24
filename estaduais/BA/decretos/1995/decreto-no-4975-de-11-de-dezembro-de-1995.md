@@ -22,7 +22,14 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4.º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 4º PTA</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>13.919.755</p>   </td>   <td>   <p>8.848.300</p>   </td>   <td>   <p>22.768.055</p>   </td>  </tr>  <tr>   <td>   <p>21.00</p>   </td>   <td>   <p>TRABALHO E AÇÃO SOCIAL</p>   </td>   <td>   <p>  7.813.000</p>   </td>   <td>   <p>4.478.965</p>   </td>   <td>   <p>12.291.965</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO </p>   </td>   <td>   <p>133.641.106</p>   </td>   <td>   <p>42.297.395</p>   </td>   <td>   <p>175.938.501</p>   </td>  </tr> </table>
+|  |  |  |  | (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+|  |  | RECURSOS | ACUMULADOS | DO 4º PTA |
+| CÓDIGO | SECRETARIA/ÓRGÃO |  |  |  |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 19.00 | SAÚDE | 13.919.755 | 8.848.300 | 22.768.055 |
+| 21.00 | TRABALHO E AÇÃO SOCIAL | 7.813.000 | 4.478.965 | 12.291.965 |
+|  | ACUMULADO DO ESTADO | 133.641.106 | 42.297.395 | 175.938.501 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

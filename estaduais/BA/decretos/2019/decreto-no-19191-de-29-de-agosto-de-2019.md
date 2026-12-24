@@ -42,8 +42,32 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO I</strong><br> 			IMÓVEL: POÇO<br> 			MUNICÍPIO: SAÚDE<br> 			LOCALIDADE: JENIPAPEIRO DATUM :WGS-84<br> 			MERIDIANO CENTRAL: 39º00"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Este(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M01</p> 			</td> 			<td> 			<p>M02</p> 			</td> 			<td> 			<p>8796642,8</p> 			</td> 			<td> 			<p>345597,89</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>15,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M02</p> 			</td> 			<td> 			<p>M03</p> 			</td> 			<td> 			<p>8796642,8</p> 			</td> 			<td> 			<p>345612,89</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>10,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MO3</p> 			</td> 			<td> 			<p>M04</p> 			</td> 			<td> 			<p>8796632,8</p> 			</td> 			<td> 			<p>345612,89</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>15,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MO4</p> 			</td> 			<td> 			<p>M01</p> 			</td> 			<td> 			<p>8796632,8</p> 			</td> 			<td> 			<p>345597,89</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>10,00m</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro = 50,00m<br> 			Área total = 150,00m² - 0,01500ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>IMÓVEL: POÇO<br>MUNICÍPIO: SAÚDE<br>LOCALIDADE: JENIPAPEIRO DATUM :WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8796642,8</td><td>345597,89</td><td>90°00'00"</td><td>15,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8796642,8</td><td>345612,89</td><td>180°00'00"</td><td>10,00m</td></tr>
+<tr><td>MO3</td><td>M04</td><td>8796632,8</td><td>345612,89</td><td>270°00'00"</td><td>15,00m</td></tr>
+<tr><td>MO4</td><td>M01</td><td>8796632,8</td><td>345597,89</td><td>360°00'00"</td><td>10,00m</td></tr>
+<tr><td colspan="6">Perímetro = 50,00m<br>Área total = 150,00m² - 0,01500ha</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO II</strong><br> 			IMÓVEL: RESERVATÓRIO<br> 			MUNICÍPIO: SAÚDE<br> 			LOCALIDADE: JENIPAPEIRO DATUM :WGS-84<br> 			MERIDIANO CENTRAL: 39º00"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Este(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M01</p> 			</td> 			<td> 			<p>M02</p> 			</td> 			<td> 			<p>8796536,26</p> 			</td> 			<td> 			<p>346127,82</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M02</p> 			</td> 			<td> 			<p>M03</p> 			</td> 			<td> 			<p>8796536,26</p> 			</td> 			<td> 			<p>346134,82</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MO3</p> 			</td> 			<td> 			<p>M04</p> 			</td> 			<td> 			<p>8796529,26</p> 			</td> 			<td> 			<p>346134,82</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MO4</p> 			</td> 			<td> 			<p>M01</p> 			</td> 			<td> 			<p>8796529,26</p> 			</td> 			<td> 			<p>346127,82</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro = 28,00m<br> 			Área total = 49,00m² - 0,00490ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>IMÓVEL: RESERVATÓRIO<br>MUNICÍPIO: SAÚDE<br>LOCALIDADE: JENIPAPEIRO DATUM :WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8796536,26</td><td>346127,82</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8796536,26</td><td>346134,82</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>MO3</td><td>M04</td><td>8796529,26</td><td>346134,82</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>MO4</td><td>M01</td><td>8796529,26</td><td>346127,82</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO III</strong><br> 			IMÓVEL: RESERVATÓRIO<br> 			MUNICÍPIO: SAÚDE<br> 			LOCALIDADE: JENIPAPEIRO DATUM :WGS-84<br> 			MERIDIANO CENTRAL: 39º00"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Este(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M01</p> 			</td> 			<td> 			<p>M02</p> 			</td> 			<td> 			<p>8795541,89</p> 			</td> 			<td> 			<p>346375,56</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M02</p> 			</td> 			<td> 			<p>M03</p> 			</td> 			<td> 			<p>8795541,89</p> 			</td> 			<td> 			<p>346382,56</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MO3</p> 			</td> 			<td> 			<p>M04</p> 			</td> 			<td> 			<p>8795534,89</p> 			</td> 			<td> 			<p>346382,56</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MO4</p> 			</td> 			<td> 			<p>M01</p> 			</td> 			<td> 			<p>8795534,89</p> 			</td> 			<td> 			<p>346375,56</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro = 28,00m<br> 			Área total = 49,00m² - 0,00490ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO III</strong><br>IMÓVEL: RESERVATÓRIO<br>MUNICÍPIO: SAÚDE<br>LOCALIDADE: JENIPAPEIRO DATUM :WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8795541,89</td><td>346375,56</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8795541,89</td><td>346382,56</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>MO3</td><td>M04</td><td>8795534,89</td><td>346382,56</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>MO4</td><td>M01</td><td>8795534,89</td><td>346375,56</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td></tr>
+</table>

@@ -49,8 +49,23 @@ Governador
 
 ## ANEXO I
 
-<table>   <tbody>     <tr>       <td rowspan="2">         <p><strong>NÍVEL</strong></p>       </td>       <td rowspan="2">         <p><strong>CARGA HORÁRIA</strong></p>       </td>       <td>         <p><strong>REGIME / MULTIPLICADOR</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>NORMAL</strong></p>       </td>       <td>         <p><strong>URGÊNCIA</strong></p>       </td>       <td>         <p><strong>EMERGÊNCIA</strong></p>       </td>     </tr>     <tr>       <td>         <p>V</p>       </td>       <td>         <p>20 horas</p>       </td>       <td>         <p>4.0300</p>       </td>       <td>         <p>4.9200</p>       </td>       <td>         <p>5.5100</p>       </td>     </tr>     <tr>       <td>         <p>V</p>       </td>       <td>         <p>40 horas</p>       </td>       <td>         <p>9.0600</p>       </td>       <td>         <p>      10.8400</p>       </td>       <td>         <p>       12.0200</p>       </td>     </tr>     <tr>       <td>         <p>VI</p>       </td>       <td>         <p>20 horas</p>       </td>       <td>         <p>5.6000</p>       </td>       <td>         <p>6.8000</p>       </td>       <td>         <p>7.6000</p>       </td>     </tr>     <tr>       <td>         <p>VI</p>       </td>       <td>         <p>30 horas</p>       </td>       <td>         <p>8.7971</p>       </td>       <td>         <p>      10.8471</p>       </td>       <td>         <p>       12.2971</p>       </td>     </tr>     <tr>       <td>         <p>VI</p>       </td>       <td>         <p>40 horas</p>       </td>       <td>         <p>      11.7294</p>       </td>       <td>         <p>      14.6294</p>       </td>       <td>         <p>       16.7294</p>       </td>     </tr>   </tbody> </table>
+<table>
+<tr><td rowspan="2"><strong>NÍVEL</strong></td><td rowspan="2"><strong>CARGA HORÁRIA</strong></td><td><strong>REGIME / MULTIPLICADOR</strong></td></tr>
+<tr><td><strong>NORMAL</strong></td><td><strong>URGÊNCIA</strong></td><td><strong>EMERGÊNCIA</strong></td></tr>
+<tr><td>V</td><td>20 horas</td><td>4.0300</td><td>4.9200</td><td>5.5100</td></tr>
+<tr><td>V</td><td>40 horas</td><td>9.0600</td><td>10.8400</td><td>12.0200</td></tr>
+<tr><td>VI</td><td>20 horas</td><td>5.6000</td><td>6.8000</td><td>7.6000</td></tr>
+<tr><td>VI</td><td>30 horas</td><td>8.7971</td><td>10.8471</td><td>12.2971</td></tr>
+<tr><td>VI</td><td>40 horas</td><td>11.7294</td><td>14.6294</td><td>16.7294</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>   <tbody>     <tr>       <td rowspan="2">         <p><strong>NÍVEL</strong></p>       </td>       <td>         <p><strong>REGIME / MULTIPLICADOR</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>NORMAL</strong></p>       </td>       <td>         <p><strong>URGÊNCIA</strong></p>       </td>       <td>         <p><strong>EMERGÊNCIA</strong></p>       </td>     </tr>     <tr>       <td>         <p>I</p>       </td>       <td>         <p>0.9414</p>       </td>       <td>         <p>1.5968</p>       </td>       <td>         <p>1.6565</p>       </td>     </tr>     <tr>       <td>         <p>II</p>       </td>       <td>         <p>1.0725</p>       </td>       <td>         <p>1.6087</p>       </td>       <td>         <p>1.6684</p>       </td>     </tr>     <tr>       <td>         <p>III</p>       </td>       <td>         <p>1.1917</p>       </td>       <td>         <p>1.6206</p>       </td>       <td>         <p>1.6803</p>       </td>     </tr>     <tr>       <td>         <p>IV</p>       </td>       <td>         <p>1.3228</p>       </td>       <td>         <p>1.6307</p>       </td>       <td>         <p>1.6905</p>       </td>     </tr>   </tbody> </table>
+<table>
+<tr><td rowspan="2"><strong>NÍVEL</strong></td><td><strong>REGIME / MULTIPLICADOR</strong></td></tr>
+<tr><td><strong>NORMAL</strong></td><td><strong>URGÊNCIA</strong></td><td><strong>EMERGÊNCIA</strong></td></tr>
+<tr><td>I</td><td>0.9414</td><td>1.5968</td><td>1.6565</td></tr>
+<tr><td>II</td><td>1.0725</td><td>1.6087</td><td>1.6684</td></tr>
+<tr><td>III</td><td>1.1917</td><td>1.6206</td><td>1.6803</td></tr>
+<tr><td>IV</td><td>1.3228</td><td>1.6307</td><td>1.6905</td></tr>
+</table>

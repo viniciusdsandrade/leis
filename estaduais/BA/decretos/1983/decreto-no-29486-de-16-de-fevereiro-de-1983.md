@@ -812,4 +812,10 @@ SEDE - Santa Maria da Vitória
 
 ## ANEXO II — FUNÇÕES GRATIFICADAS
 
-<table> <tbody> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Chefe de Serviço</p> </td> <td> <p>9-F</p> </td> <td> <p>8</p> </td> </tr> <tr> <td> <p>Chefe de Serviço</p> </td> <td> <p>6-F</p> </td> <td> <p>8</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td> <p>4-F</p> </td> <td> <p>8</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td> <p>3-F</p> </td> <td> <p>24</p> </td> </tr> <tr> <td> <p>Secretário- Assistente</p> </td> <td> <p>2-F</p> </td> <td> <p>8</p> </td> </tr> </tbody> </table>
+| DENOMINAÇÃO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| Chefe de Serviço | 9-F | 8 |
+| Chefe de Serviço | 6-F | 8 |
+| Chefe de Seção | 4-F | 8 |
+| Chefe de Seção | 3-F | 24 |
+| Secretário- Assistente | 2-F | 8 |

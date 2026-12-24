@@ -22,19 +22,94 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal vigente, o crédito especial no valor de R$5.858.000,00 (cinco milhões, oitocentos e cinqüenta e oito mil reais), destinado à criação das atividades 2.010 - Capacitação de Recursos Humanos, 2.011 - Operacionalização do Sistema de Informática, 2.012 - Promoção e Divulgação das Atividades do Estado, 2.003 - Manutenção dos Serviços de Apoio Administrativo, 2.004 - Administração de Pessoal e Encargos , 2.005 - Encargos com Inativos e Pensionistas, 2.007 - Reequipamento das Unidades do órgão, 2.014 - Encargos com Serviços de Estatais, 2.530 - Desenvolvimento de Ações Turísticas no Estado e 2.531 - Desenvolvimento de Ações Culturais no Estado, que passam a compor o Programa de Trabalho da Secretaria da Cultura e Turismo, com as seguintes classificações orçamentárias e apropriação nos grupos de despesa abaixo indicados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>23.02</p>   </td>   <td>   <p>08482172.010</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.011</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>47.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070232.012</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>2.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.004</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>500.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>6.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.007</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>500.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.014</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>250.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11650452.530</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.500.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08480452.531</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>2.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>5.858.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 23.02 | 08482172.010 | 3.4.00.00 | 50.000 |
+|  | 08070212.011 | 3.4.00.00 | 47.000 |
+|  |  | 4.5.00.00 | 3.000 |
+|  | 08070232.012 | 3.4.00.00 | 2.000 |
+|  | 08070212.003 | 3.4.00.00 | 1.000.000 |
+|  | 08070212.004 | 3.1.00.00 | 500.000 |
+|  | 15824952.005 | 3.1.00.00 | 6.000 |
+|  | 08070212.007 | 4.5.00.00 | 500.000 |
+|  | 08070212.014 | 3.4.00.00 | 250.000 |
+|  | 11650452.530 | 3.4.00.00 | 1.500.000 |
+|  | 08480452.531 | 3.4.00.00 | 2.000.000 |
+|  |  | TOTAL | 5.858.000 |
 
 **Parágrafo único** - Os valores resultantes do crédito especial de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>23.02</p>   </td>   <td>   <p>08482172.010</p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>44.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.011</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>40.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070232.012</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.003</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>25.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>825.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.004</p>   </td>   <td>   <p>3.1.90.08</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>240</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>290.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>150.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>45.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>13.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>560</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.03</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>300</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>300</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.007</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08070212.014</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>250.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11650452.530</p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>100.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08480452.531</p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>130.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.670.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>5.858.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 23.02 | 08482172.010 | 3.4.90.35 | 00 | 3.000 |
+|  |  | 3.4.90.36 | 00 | 3.000 |
+|  |  | 3.4.90.39 | 00 | 44.000 |
+|  | 08070212.011 | 3.4.90.30 | 00 | 5.000 |
+|  |  | 3.4.90.36 | 00 | 2.000 |
+|  |  | 3.4.90.39 | 00 | 40.000 |
+|  |  | 4.5.90.52 | 00 | 3.000 |
+|  | 08070232.012 | 3.4.90.39 | 00 | 2.000 |
+|  | 08070212.003 | 3.4.90.30 | 00 | 100.000 |
+|  |  | 3.4.90.33 | 00 | 50.000 |
+|  |  | 3.4.90.36 | 00 | 25.000 |
+|  |  | 3.4.90.39 | 00 | 825.000 |
+|  | 08070212.004 | 3.1.90.08 | 00 | 240 |
+|  |  | 3.1.90.09 | 00 | 1.200 |
+|  |  | 3.1.90.11 | 00 | 290.000 |
+|  |  | 3.1.90.13 | 00 | 150.000 |
+|  |  | 3.1.90.14 | 00 | 45.000 |
+|  |  | 3.1.90.16 | 00 | 13.000 |
+|  |  | 3.1.90.92 | 00 | 560 |
+|  | 15824952.005 | 3.1.90.01 | 00 | 5.000 |
+|  |  | 3.1.90.03 | 00 | 300 |
+|  |  | 3.1.90.09 | 00 | 300 |
+|  |  | 3.1.90.16 | 00 | 400 |
+|  | 08070212.007 | 4.5.90.52 | 00 | 500.000 |
+|  | 08070212.014 | 3.4.90.39 | 00 | 250.000 |
+|  | 11650452.530 | 3.4.90.35 | 00 | 200.000 |
+|  |  | 3.4.90.36 | 00 | 100.000 |
+|  |  | 3.4.90.39 | 00 | 1.200.000 |
+|  | 08480452.531 | 3.4.90.35 | 00 | 130.000 |
+|  |  | 3.4.90.36 | 00 | 200.000 |
+|  |  | 3.4.90.39 | 00 | 1.670.000 |
+|  |  | TOTAL |  | 5.858.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito especial correrão por conta da anulação das dotações consignadas no Orçamento Analítico vigente do Poder Executivo à atividade a seguir mencionada:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>90.00</p>   </td>   <td>   <p>98989989.000</p>   </td>   <td>   <p>9.0.00.00</p>   </td>   <td>   <p>39</p>   </td>   <td>   <p>5.858.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 90.00 | 98989989.000 | 9.0.00.00 | 39 | 5.858.000 |
 
 **Art. 3º** - Passam, também, a compor o Programa de Trabalho da Secretaria da Cultura e Turismo os seguintes projetos e atividades, com os saldos de dotação apurados nesta data:
 
-<table>  <tr>   <td colspan="2">   <p>UNIDADE ORÇAMENTÁRIA DE ORIGEM ATUAL</p>   </td>   <td>   <p>PROJETO / ATIVIDADE </p>   </td>   <td>   <p>DENOMINAÇÃO</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>23.02</p>   </td>   <td>   <p>08070202.346</p>   </td>   <td>   <p>Manutenção do Conselho Estadual de Cultura </p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08480227.022</p>   </td>   <td>   <p>Dinamização e Divulgação do Acervo do Arquivo Público   do Estado da Bahia </p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08480227.023</p>   </td>   <td>   <p>Reestruturação do Sistema Estadual de Arquivo</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08480218.007</p>   </td>   <td>   <p>Manutenção do Arquivo Público do Estado da Bahia - APEB</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482465.132</p>   </td>   <td>   <p>Recuperação e Preservação do Patrimônio Artístico e   Cultural</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482465.133</p>   </td>   <td>   <p>Estudos e Inventários do Patrimônio Artístico e   Cultural </p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482466.224</p>   </td>   <td>   <p>Manutenção do Instituto do Patrimônio Artístico e   Cultural - IPAC</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482475.136</p>   </td>   <td>   <p>Divulgação da Memória Histórica da Bahia </p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482476.226</p>   </td>   <td>   <p>Manutenção da Fundação Pedro Calmon -FCALMON </p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482475.155</p>   </td>   <td>   <p>Recuperação das Unidades Culturais </p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482475.160</p>   </td>   <td>   <p>Apoio a Entidades Culturais Definido em Lei</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482475.151</p>   </td>   <td>   <p>Promoção de Eventos Culturais</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482475.152</p>   </td>   <td>   <p>Dinamização dos Serviços e Espaços Culturais</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482476.219</p>   </td>   <td>   <p>Operação e Manutenção das Unidades Culturais</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482476.220</p>   </td>   <td>   <p>Operação e Manutenção do Teatro Castro Alves </p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482476.221</p>   </td>   <td>   <p>Assistência a Entidades e Eventos Culturais</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>08482476.227</p>   </td>   <td>   <p>Manutenção da Fundação Cultural do Estado da Bahia -   FUNCEB</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>23.02</p>   </td>   <td>   <p>11652472.498</p>   </td>   <td>   <p>Estudo do Acervo Turístico </p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>11653641.499</p>   </td>   <td>   <p>Projeto de Desenvolvimento Turístico do Estado </p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>11653645.463</p>   </td>   <td>   <p>Modernização e Melhoria do Centro de Convenções</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>11653645.467</p>   </td>   <td>   <p>Infra-Estrutura Turística no Estado </p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>11653636.431</p>   </td>   <td>   <p>Divulgação e Promoção do Turismo</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>11653636.432</p>   </td>   <td>   <p>Estudos e Pesquisas na Área do Turismo </p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>11653636.499</p>   </td>   <td>   <p>Apoio Operacional ao Centro de Convenções da Bahia</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>11653636.430</p>   </td>   <td>   <p>Apoio Financeiro às Atividades da BAHIATURSA</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="2">UNIDADE ORÇAMENTÁRIA DE ORIGEM ATUAL</td><td>PROJETO / ATIVIDADE</td><td>DENOMINAÇÃO</td></tr>
+<tr><td>11.02</td><td>23.02</td><td>08070202.346</td><td>Manutenção do Conselho Estadual de Cultura</td></tr>
+<tr><td></td><td></td><td>08480227.022</td><td>Dinamização e Divulgação do Acervo do Arquivo Público do Estado da Bahia</td></tr>
+<tr><td></td><td></td><td>08480227.023</td><td>Reestruturação do Sistema Estadual de Arquivo</td></tr>
+<tr><td></td><td></td><td>08480218.007</td><td>Manutenção do Arquivo Público do Estado da Bahia - APEB</td></tr>
+<tr><td></td><td></td><td>08482465.132</td><td>Recuperação e Preservação do Patrimônio Artístico e Cultural</td></tr>
+<tr><td></td><td></td><td>08482465.133</td><td>Estudos e Inventários do Patrimônio Artístico e Cultural</td></tr>
+<tr><td></td><td></td><td>08482466.224</td><td>Manutenção do Instituto do Patrimônio Artístico e Cultural - IPAC</td></tr>
+<tr><td></td><td></td><td>08482475.136</td><td>Divulgação da Memória Histórica da Bahia</td></tr>
+<tr><td></td><td></td><td>08482476.226</td><td>Manutenção da Fundação Pedro Calmon -FCALMON</td></tr>
+<tr><td></td><td></td><td>08482475.155</td><td>Recuperação das Unidades Culturais</td></tr>
+<tr><td></td><td></td><td>08482475.160</td><td>Apoio a Entidades Culturais Definido em Lei</td></tr>
+<tr><td></td><td></td><td>08482475.151</td><td>Promoção de Eventos Culturais</td></tr>
+<tr><td></td><td></td><td>08482475.152</td><td>Dinamização dos Serviços e Espaços Culturais</td></tr>
+<tr><td></td><td></td><td>08482476.219</td><td>Operação e Manutenção das Unidades Culturais</td></tr>
+<tr><td></td><td></td><td>08482476.220</td><td>Operação e Manutenção do Teatro Castro Alves</td></tr>
+<tr><td></td><td></td><td>08482476.221</td><td>Assistência a Entidades e Eventos Culturais</td></tr>
+<tr><td></td><td></td><td>08482476.227</td><td>Manutenção da Fundação Cultural do Estado da Bahia - FUNCEB</td></tr>
+<tr><td>15.02</td><td>23.02</td><td>11652472.498</td><td>Estudo do Acervo Turístico</td></tr>
+<tr><td></td><td></td><td>11653641.499</td><td>Projeto de Desenvolvimento Turístico do Estado</td></tr>
+<tr><td></td><td></td><td>11653645.463</td><td>Modernização e Melhoria do Centro de Convenções</td></tr>
+<tr><td></td><td></td><td>11653645.467</td><td>Infra-Estrutura Turística no Estado</td></tr>
+<tr><td></td><td></td><td>11653636.431</td><td>Divulgação e Promoção do Turismo</td></tr>
+<tr><td></td><td></td><td>11653636.432</td><td>Estudos e Pesquisas na Área do Turismo</td></tr>
+<tr><td></td><td></td><td>11653636.499</td><td>Apoio Operacional ao Centro de Convenções da Bahia</td></tr>
+<tr><td></td><td></td><td>11653636.430</td><td>Apoio Financeiro às Atividades da BAHIATURSA</td></tr>
+</table>
 
 **Art. 4º** - Ficam anulados, nas Secretarias de origem, os saldos de recursos programados no 1º PTA para os projetos e atividades indicados no art. 3º deste Decreto.
 

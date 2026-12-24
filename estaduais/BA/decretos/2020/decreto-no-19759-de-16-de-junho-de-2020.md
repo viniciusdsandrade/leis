@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Itamaraju - Bahia<br> 			LOCALIDADE: Travessa Correntina, nº 194, Bairro 31 de Março</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>443.472,6102</p> 			</td> 			<td> 			<p>8.117.638,6342</p> 			</td> 			<td> 			<p>66°37'04"</p> 			</td> 			<td> 			<p>     2,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>443.474,4459</p> 			</td> 			<td> 			<p>8.117.639,4279</p> 			</td> 			<td> 			<p>156°37'00"</p> 			</td> 			<td> 			<p>   21,98 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>443.483,1709</p> 			</td> 			<td> 			<p>8.117.619,2494</p> 			</td> 			<td> 			<p>246°37'04"</p> 			</td> 			<td> 			<p>     2,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>443.481,3352</p> 			</td> 			<td> 			<p>8.117.618,4557</p> 			</td> 			<td> 			<p>336°37'00"</p> 			</td> 			<td> 			<p>   21,98 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 43,97m²<br> 			Perímetro: 47,97m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itamaraju - Bahia<br>LOCALIDADE: Travessa Correntina, nº 194, Bairro 31 de Março</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>443.472,6102</td><td>8.117.638,6342</td><td>66°37'04"</td><td>2,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>443.474,4459</td><td>8.117.639,4279</td><td>156°37'00"</td><td>21,98</td></tr>
+<tr><td>V3</td><td>V4</td><td>443.483,1709</td><td>8.117.619,2494</td><td>246°37'04"</td><td>2,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>443.481,3352</td><td>8.117.618,4557</td><td>336°37'00"</td><td>21,98</td></tr>
+<tr><td colspan="6">Área: 43,97m²<br>Perímetro: 47,97m</td></tr>
+</table>

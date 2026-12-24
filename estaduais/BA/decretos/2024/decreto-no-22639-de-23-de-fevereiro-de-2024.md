@@ -45,4 +45,16 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Este</p> 			</td> 			<td> 			<p>Coord.Norte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>386.326,98</p> 			</td> 			<td> 			<p>8.466.806,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>386.259,22</p> 			</td> 			<td> 			<p>8.466.617,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>386.123,82</p> 			</td> 			<td> 			<p>8.466.645,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>386.145,13</p> 			</td> 			<td> 			<p>8.466.743,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>386.145,65</p> 			</td> 			<td> 			<p>8.466.799,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Perímetro:</p> 			</td> 			<td colspan="2"> 			<p>676,34m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Área total:</p> 			</td> 			<td colspan="2"> 			<p>27.019,05m²</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>SIRGAS 2000</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td rowspan="2">Ponto</td><td>Coord.Este</td><td>Coord.Norte</td></tr>
+<tr><td>(m)</td><td>(m)</td></tr>
+<tr><td>1</td><td>386.326,98</td><td>8.466.806,46</td></tr>
+<tr><td>2</td><td>386.259,22</td><td>8.466.617,64</td></tr>
+<tr><td>3</td><td>386.123,82</td><td>8.466.645,27</td></tr>
+<tr><td>4</td><td>386.145,13</td><td>8.466.743,96</td></tr>
+<tr><td>5</td><td>386.145,65</td><td>8.466.799,04</td></tr>
+<tr><td>Perímetro:</td><td colspan="2">676,34m</td></tr>
+<tr><td>Área total:</td><td colspan="2">27.019,05m²</td></tr>
+<tr><td colspan="3">SIRGAS 2000</td></tr>
+</table>

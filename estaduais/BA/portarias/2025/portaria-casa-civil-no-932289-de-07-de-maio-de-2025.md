@@ -21,7 +21,9 @@ R E S O L V E
 
 conceder o direito à Licença-Prêmio ao(s) servidor(es) integrante(s) do Quadro de Pessoal deste órgão, abaixo relacionado(s):
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Matrícula</strong></p> 			</td> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Quinquênio</strong></p> 			</td> 			<td> 			<p><strong>Data Início</strong></p> 			</td> 			<td> 			<p><strong>Data Fim</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14102671</p> 			</td> 			<td> 			<p>ERIVALDA GOMES MONTEIRO</p> 			</td> 			<td> 			<p>25.01.2008/24.01.2013</p> 			</td> 			<td> 			<p>25.06.2025</p> 			</td> 			<td> 			<p>23.07.2025</p> 			</td> 		</tr> 	</tbody> </table>
+| **Matrícula** | **Nome** | **Quinquênio** | **Data Início** | **Data Fim** |
+| --- | --- | --- | --- | --- |
+| 14102671 | ERIVALDA GOMES MONTEIRO | 25.01.2008/24.01.2013 | 25.06.2025 | 23.07.2025 |
 
 AFONSO BANDEIRA FLORENCE
 

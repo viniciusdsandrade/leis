@@ -44,4 +44,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Poço Emergencial 09<br> MUNICÍPIO: Simões Filho - Bahia<br> LOCALIDADE: BA-524, Km 10, Distrito de Palmares</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.597.122,6305</p> </td> <td> <p>563.239,4606</p> </td> <td> <p>85°40'43"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.597.124,1375</p> </td> <td> <p>563.259,4038</p> </td> <td> <p>175°40'43"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.597.104,1944</p> </td> <td> <p>563.260,9108</p> </td> <td> <p>265°40'43"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.597.102,6873</p> </td> <td> <p>563.240,9677</p> </td> <td> <p>355°40'43"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 400,00m²<br> Perímetro: 80,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço Emergencial 09<br>MUNICÍPIO: Simões Filho - Bahia<br>LOCALIDADE: BA-524, Km 10, Distrito de Palmares</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.597.122,6305</td><td>563.239,4606</td><td>85°40'43"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.597.124,1375</td><td>563.259,4038</td><td>175°40'43"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.597.104,1944</td><td>563.260,9108</td><td>265°40'43"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.597.102,6873</td><td>563.240,9677</td><td>355°40'43"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

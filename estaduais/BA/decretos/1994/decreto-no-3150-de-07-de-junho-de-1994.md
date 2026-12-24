@@ -22,7 +22,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria da Industria, Comercio e Turismo, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>NAT. DA</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR DO</p>   </td>   <td>   <p>VALOR DA</p>   </td>  </tr>  <tr>   <td>   <p>ORÇ.</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS/#PVW#/</p>   </td>   <td>   <p>ACRÉSC. CR$</p>   </td>   <td>   <p>REDUÇÃO CR$</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11623462.509</p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>5.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>5.000.000,00</p>   </td>   <td>   <p>5.000.000,00</p>   </td>  </tr> </table>
+| UNID. | PROJETO | NAT. DA | FONTE DE | VALOR DO | VALOR DA |
+| --- | --- | --- | --- | --- | --- |
+| ORÇ. | ATIVIDADE | DESPESA | RECURSOS/#PVW#/ | ACRÉSC. CR$ | REDUÇÃO CR$ |
+| 15.02 | 11623462.509 | 3.4.90.35 | 00 | 5.000.000,00 |  |
+|  |  | 3.4.90.39 | 00 |  | 5.000.000,00 |
+|  |  |  | TOTAL | 5.000.000,00 | 5.000.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

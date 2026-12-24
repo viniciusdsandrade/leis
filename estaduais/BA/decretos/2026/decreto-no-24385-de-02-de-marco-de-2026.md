@@ -43,4 +43,18 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			MUNICÍPIO: Vitória da Conquista - Bahia<br> 			ÁREA: 13.281,19m²<br> 			PERÍMETRO: 580,72m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>303.208,81</p> 			</td> 			<td> 			<p>8.354.907,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>303.212,00</p> 			</td> 			<td> 			<p>8.354.916,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>303.242,00</p> 			</td> 			<td> 			<p>8.354.918,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>303.305,99</p> 			</td> 			<td> 			<p>8.354.884,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>303.406,61</p> 			</td> 			<td> 			<p>8.354.842,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>303.401,23</p> 			</td> 			<td> 			<p>8.354.814,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>303.399,13</p> 			</td> 			<td> 			<p>8.354.805,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>303.418,11</p> 			</td> 			<td> 			<p>8.354.803,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>303.367,17</p> 			</td> 			<td> 			<p>8.354.745,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>303.328,64</p> 			</td> 			<td> 			<p>8.354.790,21</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>MUNICÍPIO: Vitória da Conquista - Bahia<br>ÁREA: 13.281,19m²<br>PERÍMETRO: 580,72m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>303.208,81</td><td>8.354.907,93</td></tr>
+<tr><td>2</td><td>303.212,00</td><td>8.354.916,02</td></tr>
+<tr><td>3</td><td>303.242,00</td><td>8.354.918,06</td></tr>
+<tr><td>4</td><td>303.305,99</td><td>8.354.884,58</td></tr>
+<tr><td>5</td><td>303.406,61</td><td>8.354.842,27</td></tr>
+<tr><td>6</td><td>303.401,23</td><td>8.354.814,54</td></tr>
+<tr><td>7</td><td>303.399,13</td><td>8.354.805,06</td></tr>
+<tr><td>8</td><td>303.418,11</td><td>8.354.803,49</td></tr>
+<tr><td>9</td><td>303.367,17</td><td>8.354.745,90</td></tr>
+<tr><td>10</td><td>303.328,64</td><td>8.354.790,21</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado de Distribuição - RED 50m³<br> 			MUNICÍPIO: Ribeira do Pombal - Bahia<br> 			LOCALIDADE: Povoado Nova Esperança, zona rural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>554.344,223</p> 			</td> 			<td> 			<p>8.812.282,097</p> 			</td> 			<td> 			<p>114º58'06"</p> 			</td> 			<td> 			<p>21,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>554.363,895</p> 			</td> 			<td> 			<p>8.812.272,937</p> 			</td> 			<td> 			<p>201º02'16"</p> 			</td> 			<td> 			<p>15,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>554.358,478</p> 			</td> 			<td> 			<p>8.812.258,853</p> 			</td> 			<td> 			<p>293º47'29"</p> 			</td> 			<td> 			<p>22,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>554.337,615</p> 			</td> 			<td> 			<p>8.812.268,051</p> 			</td> 			<td> 			<p>25º11'41"</p> 			</td> 			<td> 			<p>15,52</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 340,25m²<br> 			Perímetro: 75,11m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de Distribuição - RED 50m³<br>MUNICÍPIO: Ribeira do Pombal - Bahia<br>LOCALIDADE: Povoado Nova Esperança, zona rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>554.344,223</td><td>8.812.282,097</td><td>114º58'06"</td><td>21,70</td></tr>
+<tr><td>V2</td><td>V3</td><td>554.363,895</td><td>8.812.272,937</td><td>201º02'16"</td><td>15,09</td></tr>
+<tr><td>V3</td><td>V4</td><td>554.358,478</td><td>8.812.258,853</td><td>293º47'29"</td><td>22,80</td></tr>
+<tr><td>V4</td><td>V1</td><td>554.337,615</td><td>8.812.268,051</td><td>25º11'41"</td><td>15,52</td></tr>
+<tr><td colspan="6">Área: 340,25m²<br>Perímetro: 75,11m</td></tr>
+</table>

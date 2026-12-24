@@ -28,7 +28,18 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Barro Alto</p>   </td>   <td>   <p>117, de 08 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Coronel João Sá</p>   </td>   <td>   <p>204, de 12 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Ibiassucê</p>   </td>   <td>   <p>11, de 05 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Jussiape</p>   </td>   <td>   <p>14, de 22 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Lafayete Coutinho</p>   </td>   <td>   <p>171, de 30 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Lagedo do Tabocal</p>   </td>   <td>   <p>03, de 31 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Lajedinho</p>   </td>   <td>   <p>165, de 08 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Nordestina </p>   </td>   <td>   <p>233, de 02 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Riacho de Santana</p>   </td>   <td>   <p>171, de 05 de maio de 2003 </p>   </td>  </tr>  <tr>   <td>   <p>Vitória da Conquista</p>   </td>   <td>   <p>11.162, de 03 de abril de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Barro Alto | 117, de 08 de abril de 2003 |
+| Coronel João Sá | 204, de 12 de março de 2003 |
+| Ibiassucê | 11, de 05 de maio de 2003 |
+| Jussiape | 14, de 22 de abril de 2003 |
+| Lafayete Coutinho | 171, de 30 de abril de 2003 |
+| Lagedo do Tabocal | 03, de 31 de março de 2003 |
+| Lajedinho | 165, de 08 de abril de 2003 |
+| Nordestina | 233, de 02 de maio de 2003 |
+| Riacho de Santana | 171, de 05 de maio de 2003 |
+| Vitória da Conquista | 11.162, de 03 de abril de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

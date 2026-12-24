@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>794012,5</p>   </td>   <td>   <p>8913192,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>794005,5</p>   </td>   <td>   <p>8913192,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>794005,5</p>   </td>   <td>   <p>8913185,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>794012,5</p>   </td>   <td>   <p>8913185,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 794012,5 | 8913192,5 | 7,00m | 90º |
+| M 02 | 794005,5 | 8913192,5 | 7,00m | 180º |
+| M 03 | 794005,5 | 8913185,5 | 7,00m | 270º |
+| M 04 | 794012,5 | 8913185,5 | 7,00m | 360º |
 
 ## ANEXO II — REMANSO / POTE ZABANA
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>794121,5</p>   </td>   <td>   <p>8941378,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>794114,5</p>   </td>   <td>   <p>8941378,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>794114,5</p>   </td>   <td>   <p>8941371,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>794121,5</p>   </td>   <td>   <p>8941371,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 794121,5 | 8941378,5 | 7,00m | 90º |
+| M 02 | 794114,5 | 8941378,5 | 7,00m | 180º |
+| M 03 | 794114,5 | 8941371,5 | 7,00m | 270º |
+| M 04 | 794121,5 | 8941371,5 | 7,00m | 360º |
 
 ## ANEXO III — REMANSO / DESTERRO
 
@@ -64,4 +74,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>187328,5</p>   </td>   <td>   <p>8967050,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>187321,5</p>   </td>   <td>   <p>8967050,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>187321,5</p>   </td>   <td>   <p>8967043,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>187328,5</p>   </td>   <td>   <p>8967043,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 187328,5 | 8967050,5 | 7,00m | 90º |
+| M 02 | 187321,5 | 8967050,5 | 7,00m | 180º |
+| M 03 | 187321,5 | 8967043,5 | 7,00m | 270º |
+| M 04 | 187328,5 | 8967043,5 | 7,00m | 360º |

@@ -49,6 +49,24 @@ Secretário do Meio Ambiente
 
 Redação do Anexo I de acordo com o Decreto nº 14.416, de 15 de abril de 2013.
 
-<table> <tbody> <tr> <td colspan="6"> <p> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL:           RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO DE 200m³ e CASA DE CLORAÇÃO</p> <p>MUNICÍPIO:     RIBEIRA DO POMBAL</p> <p>LOCALIDADE: PAU FERRO</p> <p>DATUM:             SAD-69</p> <p>MERID. CENTRAL:                                        39º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8821534,00</p> </td> <td> <p>567805,00</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>28,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8821516,00</p> </td> <td> <p>567829,00</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>30,80</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8821490,00</p> </td> <td> <p>567815,00</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>31,50</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8821510,00</p> </td> <td> <p>567792,00</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>30,80</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro:           121,10</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:         886,92 m²</p> </td> <td colspan="3"> <p>0,088692 Ha"</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO DE 200m³ e CASA DE CLORAÇÃO<br>MUNICÍPIO: RIBEIRA DO POMBAL<br>LOCALIDADE: PAU FERRO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8821534,00</td><td>567805,00</td><td>90º00'00"</td><td>28,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8821516,00</td><td>567829,00</td><td>180º00'00"</td><td>30,80</td></tr>
+<tr><td>M03</td><td>M04</td><td>8821490,00</td><td>567815,00</td><td>270º00'00"</td><td>31,50</td></tr>
+<tr><td>M04</td><td>M01</td><td>8821510,00</td><td>567792,00</td><td>360º00'00"</td><td>30,80</td></tr>
+<tr><td colspan="6">Perímetro: 121,10</td></tr>
+<tr><td colspan="3">Área Total: 886,92 m²</td><td colspan="3">0,088692 Ha"</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL:           EEAT - ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA</p> <p>MUNICÍPIO:     HELIÓPOLIS</p> <p>LOCALIDADE: SEDE MUNICIPAL</p> <p>DATUM:             SAD-69</p> <p>MERID. CENTRAL:                                        39º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8819648,89</p> </td> <td> <p>577397,66</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8819648,89</p> </td> <td> <p>577397,66</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8819648,89</p> </td> <td> <p>577397,66</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8819648,89</p> </td> <td> <p>577397,66</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro:           120,00m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:         900,00m²</p> </td> <td colspan="3"> <p>0,090000Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: EEAT - ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA<br>MUNICÍPIO: HELIÓPOLIS<br>LOCALIDADE: SEDE MUNICIPAL<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8819648,89</td><td>577397,66</td><td>90º00'00"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8819648,89</td><td>577397,66</td><td>180º00'00"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8819648,89</td><td>577397,66</td><td>270º00'00"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8819648,89</td><td>577397,66</td><td>360º00'00"</td><td>30,00</td></tr>
+<tr><td colspan="6">Perímetro: 120,00m</td></tr>
+<tr><td colspan="3">Área Total: 900,00m²</td><td colspan="3">0,090000Ha</td></tr>
+</table>

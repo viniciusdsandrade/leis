@@ -22,15 +22,21 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Universidade Estadual de Santa Cruz, o crédito suplementar no valor de Cr$1.000.000.000,00 (hum bilhão de cruzeiros), a ser consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p> VALOR       </p>   <p>        (Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>11.73</p>   </td>   <td>   <p>08442053.066</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>1.000.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(Cr$) |
+| --- | --- | --- | --- |
+| 11.73 | 08442053.066 | 4.5.00.00 | 1.000.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p> VALOR      </p>   <p>       (Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>11.73</p>   </td>   <td>   <p>08442053.066</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(Cr$) |
+| --- | --- | --- | --- | --- |
+| 11.73 | 08442053.066 | 4.5.90.52 | 00 | 1.000.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade, ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p> VALOR      </p>   <p>       (Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>11.73</p>   </td>   <td>   <p>08442053.066</p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(Cr$) |
+| --- | --- | --- | --- | --- |
+| 11.73 | 08442053.066 | 3.1.90.14 | 00 | 1.000.000.000,00 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação,retroagindo seus efeitos a 15 de dezembro do ano em curso.
 

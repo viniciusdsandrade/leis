@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 11.463,27m²<br> 			LOCALIDADE: Rua do Antigo Aeroporto, s/n<br> 			MUNICÍPIO: Barreiras - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Distância</strong><br><strong> 			(m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8659843,80</p> 			</td> 			<td> 			<p>500192,62</p> 			</td> 			<td> 			<p>141°42'22,16''</p> 			</td> 			<td> 			<p>154,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8659722,71</p> 			</td> 			<td> 			<p>500288,23</p> 			</td> 			<td> 			<p>233°17'52,12''</p> 			</td> 			<td> 			<p>75,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8659677,79</p> 			</td> 			<td> 			<p>500227,97</p> 			</td> 			<td> 			<p>322°09'36,95''</p> 			</td> 			<td> 			<p>152,55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8659798,26</p> 			</td> 			<td> 			<p>500134,39</p> 			</td> 			<td> 			<p>51°58'19,43''</p> 			</td> 			<td> 			<p>73,92</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 455,92m<br> 			Área total: 11.463,27m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 11.463,27m²<br>LOCALIDADE: Rua do Antigo Aeroporto, s/n<br>MUNICÍPIO: Barreiras - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte</strong><br><strong>(m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td><strong>Distância</strong><br><strong>(m)</strong></td></tr>
+<tr><td>P-01</td><td>8659843,80</td><td>500192,62</td><td>141°42'22,16''</td><td>154,29</td></tr>
+<tr><td>P-02</td><td>8659722,71</td><td>500288,23</td><td>233°17'52,12''</td><td>75,16</td></tr>
+<tr><td>P-03</td><td>8659677,79</td><td>500227,97</td><td>322°09'36,95''</td><td>152,55</td></tr>
+<tr><td>P-04</td><td>8659798,26</td><td>500134,39</td><td>51°58'19,43''</td><td>73,92</td></tr>
+<tr><td colspan="5">Perímetro: 455,92m<br>Área total: 11.463,27m²</td></tr>
+</table>

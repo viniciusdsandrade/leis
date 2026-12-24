@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Acesso à Estação Elevatória de Esgoto - EEE C<br> 			MUNICÍPIO: Iaçu - Bahia<br> 			LOCALIDADE: Rua da Ponte, Centro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>368.327,3998 </p> 			</td> 			<td> 			<p>8.588.879,4728 </p> 			</td> 			<td> 			<p>163°02'39"</p> 			</td> 			<td> 			<p>  3,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>368.328,5080 </p> 			</td> 			<td> 			<p>8.588.875,8380 </p> 			</td> 			<td> 			<p>253°02'42"</p> 			</td> 			<td> 			<p>24,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>368.304,7215 </p> 			</td> 			<td> 			<p>8.588.868,5862 </p> 			</td> 			<td> 			<p>343°02'39"</p> 			</td> 			<td> 			<p>  3,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>368.303,6133 </p> 			</td> 			<td> 			<p>8.588.872,2210 </p> 			</td> 			<td> 			<p>  73°02'42"</p> 			</td> 			<td> 			<p>24,87</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 94,50m²<br> 			Perímetro: 57,34m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Acesso à Estação Elevatória de Esgoto - EEE C<br>MUNICÍPIO: Iaçu - Bahia<br>LOCALIDADE: Rua da Ponte, Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>368.327,3998</td><td>8.588.879,4728</td><td>163°02'39"</td><td>3,80</td></tr>
+<tr><td>V2</td><td>V3</td><td>368.328,5080</td><td>8.588.875,8380</td><td>253°02'42"</td><td>24,87</td></tr>
+<tr><td>V3</td><td>V4</td><td>368.304,7215</td><td>8.588.868,5862</td><td>343°02'39"</td><td>3,80</td></tr>
+<tr><td>V4</td><td>V1</td><td>368.303,6133</td><td>8.588.872,2210</td><td>73°02'42"</td><td>24,87</td></tr>
+<tr><td colspan="6">Área: 94,50m²<br>Perímetro: 57,34m</td></tr>
+</table>

@@ -53,4 +53,166 @@ Secretário da Casa Civil em exercício
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>1.     Anagé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.     Angical</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.     Arataca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4.     Aurelino Leal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5.     Barra do Choça</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.     Barra do Rocha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7.     Belo Campo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8.     Brejões</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9.     Brejolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10.  Buerarema</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11.  Caatiba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12.  Cachoeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13.  Caetanos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14.  Camacan</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15.  Camamu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16.  Canavieiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17.  Caturama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18.  Coaraci</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19.  Cotegipe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20.Cravolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21.  Dário Meira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22.  Dom Basílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23.Feira de Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24.  Firmino Alves</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25.  Floresta Azul</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26.  Gandu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27.  Gongogi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28.  Ibicaraí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29.  Ibicuí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30.  Ibipeba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31.Ibirapitanga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32.Ibirataia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33.  Ibitiara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34.  Igrapiúna</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35.  Iguaí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36.  Ipiaú</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>37.  Itabuna</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>38.Itaeté</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>39.  Itaju do Colônia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>40.  Itapé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>41.  Itapetinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>42.  Itapitanga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>43.  Itaquara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44.  Itarantim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>45.  Itororó</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>46.  Ituberá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>47.  Jequié</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>48.  Jitaúna</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>49.  Jussari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>50.  Jussiape</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>51.  Lafaiete Coutinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>52.  Laje</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>53.Livramento de Nossa Senhora</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>54.  Manoel Vitorino</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>55.  Marcionílio Souza</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>56.  Milagres</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>57.  Nazaré</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>58.  Nilo Peçanha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>59.  Nova Canaã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>60.  Pau Brasil</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>61.Piraí do Norte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>62.  Poções</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>63.  Potiraguá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>64.  Presidente Jânio Quadros</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>65.  Presidente Tancredo Neves</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>66.  Ribeirão do Largo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>67.  Rio de Contas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>68.  Santa Cruz da Vitória</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>69.  Santa Inês</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>70.  Santa Maria da Vitória</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>71.  São Félix</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>72.  Tabocas do Brejo Velho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>73.  Tanhaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>74.  Taperoá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>75.  Ubaíra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>76.Ubaitaba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>77.  Ubatã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>78.  Uruçuca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>79.  Valença</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>80.  Vitória da Conquista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>81.  Wanderley</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>82.  Wenceslau Guimarães</p> 			</td> 		</tr> 	</tbody> </table>
+1. Anagé
+
+2. Angical
+
+3. Arataca
+
+4. Aurelino Leal
+
+5. Barra do Choça
+
+6. Barra do Rocha
+
+7. Belo Campo
+
+8. Brejões
+
+9. Brejolândia
+
+10. Buerarema
+
+11. Caatiba
+
+12. Cachoeira
+
+13. Caetanos
+
+14. Camacan
+
+15. Camamu
+
+16. Canavieiras
+
+17. Caturama
+
+18. Coaraci
+
+19. Cotegipe
+
+20.Cravolândia
+
+21. Dário Meira
+
+22. Dom Basílio
+
+23.Feira de Santana
+
+24. Firmino Alves
+
+25. Floresta Azul
+
+26. Gandu
+
+27. Gongogi
+
+28. Ibicaraí
+
+29. Ibicuí
+
+30. Ibipeba
+
+31.Ibirapitanga
+
+32.Ibirataia
+
+33. Ibitiara
+
+34. Igrapiúna
+
+35. Iguaí
+
+36. Ipiaú
+
+37. Itabuna
+
+38.Itaeté
+
+39. Itaju do Colônia
+
+40. Itapé
+
+41. Itapetinga
+
+42. Itapitanga
+
+43. Itaquara
+
+44. Itarantim
+
+45. Itororó
+
+46. Ituberá
+
+47. Jequié
+
+48. Jitaúna
+
+49. Jussari
+
+50. Jussiape
+
+51. Lafaiete Coutinho
+
+52. Laje
+
+53.Livramento de Nossa Senhora
+
+54. Manoel Vitorino
+
+55. Marcionílio Souza
+
+56. Milagres
+
+57. Nazaré
+
+58. Nilo Peçanha
+
+59. Nova Canaã
+
+60. Pau Brasil
+
+61.Piraí do Norte
+
+62. Poções
+
+63. Potiraguá
+
+64. Presidente Jânio Quadros
+
+65. Presidente Tancredo Neves
+
+66. Ribeirão do Largo
+
+67. Rio de Contas
+
+68. Santa Cruz da Vitória
+
+69. Santa Inês
+
+70. Santa Maria da Vitória
+
+71. São Félix
+
+72. Tabocas do Brejo Velho
+
+73. Tanhaçu
+
+74. Taperoá
+
+75. Ubaíra
+
+76.Ubaitaba
+
+77. Ubatã
+
+78. Uruçuca
+
+79. Valença
+
+80. Vitória da Conquista
+
+81. Wanderley
+
+82. Wenceslau Guimarães

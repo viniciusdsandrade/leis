@@ -46,4 +46,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO (Alterado pelo Decreto n° 24.647 de 08 de julho de 2026.)<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Esgoto 01 - EEE - 01<br> 			MUNICÍPIO: Barrocas - Bahia<br> 			LOCALIDADE: Fazenda Lagedo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>492.575,6839</p> 			</td> 			<td> 			<p>8.722.243,0699</p> 			</td> 			<td> 			<p>92°05'33"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>492.590,6739</p> 			</td> 			<td> 			<p>8.722.242,5222</p> 			</td> 			<td> 			<p>182°05'33"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>492.589,9436</p> 			</td> 			<td> 			<p>8.722.222,5355</p> 			</td> 			<td> 			<p>272°05'33"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>492.574,9536</p> 			</td> 			<td> 			<p>8.722.223,0832</p> 			</td> 			<td> 			<p>2°05'33"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 300,00m²<br> 			Perímetro: 70,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO (Alterado pelo Decreto n° 24.647 de 08 de julho de 2026.)<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Esgoto 01 - EEE - 01<br>MUNICÍPIO: Barrocas - Bahia<br>LOCALIDADE: Fazenda Lagedo</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>492.575,6839</td><td>8.722.243,0699</td><td>92°05'33"</td><td>15,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>492.590,6739</td><td>8.722.242,5222</td><td>182°05'33"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>492.589,9436</td><td>8.722.222,5355</td><td>272°05'33"</td><td>15,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>492.574,9536</td><td>8.722.223,0832</td><td>2°05'33"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 300,00m²<br>Perímetro: 70,00m</td></tr>
+</table>

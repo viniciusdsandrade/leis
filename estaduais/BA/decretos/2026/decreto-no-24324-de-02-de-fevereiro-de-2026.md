@@ -43,4 +43,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto - 11 AD<br> 			MUNICÍPIO: Mata de São João - Bahia<br> 			LOCALIDADE: Campinas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>608.104,024</p> 			</td> 			<td> 			<p>8.615.001,713</p> 			</td> 			<td> 			<p>108°20'32"</p> 			</td> 			<td> 			<p>3,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>608.107,731</p> 			</td> 			<td> 			<p>8.615.000,484</p> 			</td> 			<td> 			<p>199°22'59"</p> 			</td> 			<td> 			<p>7,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>608.105,346</p> 			</td> 			<td> 			<p>8.614.993,705</p> 			</td> 			<td> 			<p>195°10'41"</p> 			</td> 			<td> 			<p>17,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>608.100,824</p> 			</td> 			<td> 			<p>8.614.977,036</p> 			</td> 			<td> 			<p>288°05'45"</p> 			</td> 			<td> 			<p>4,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>608.097,017</p> 			</td> 			<td> 			<p>8.614.978,280</p> 			</td> 			<td> 			<p>15°10'42"</p> 			</td> 			<td> 			<p>17,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V7</p> 			</td> 			<td> 			<p>608.101,720</p> 			</td> 			<td> 			<p>8.614.995,616</p> 			</td> 			<td> 			<p>20°42'04"</p> 			</td> 			<td> 			<p>6,52</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 97,75m²<br> 			Perímetro: 56,85m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto - 11 AD<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Campinas</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>608.104,024</td><td>8.615.001,713</td><td>108°20'32"</td><td>3,91</td></tr>
+<tr><td>V2</td><td>V3</td><td>608.107,731</td><td>8.615.000,484</td><td>199°22'59"</td><td>7,19</td></tr>
+<tr><td>V3</td><td>V4</td><td>608.105,346</td><td>8.614.993,705</td><td>195°10'41"</td><td>17,27</td></tr>
+<tr><td>V4</td><td>V5</td><td>608.100,824</td><td>8.614.977,036</td><td>288°05'45"</td><td>4,01</td></tr>
+<tr><td>V5</td><td>V6</td><td>608.097,017</td><td>8.614.978,280</td><td>15°10'42"</td><td>17,96</td></tr>
+<tr><td>V6</td><td>V7</td><td>608.101,720</td><td>8.614.995,616</td><td>20°42'04"</td><td>6,52</td></tr>
+<tr><td colspan="6">Área: 97,75m²<br>Perímetro: 56,85m</td></tr>
+</table>

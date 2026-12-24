@@ -22,11 +22,19 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Universidade do Estado da Bahia - UNEB, o crédito suplementar no valor de R$11.800,00 (onze mil e oitocentos reais), a ser consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE </p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.61</p>   </td>   <td>   <p>08442053.079</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>11.800</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 11.61 | 08442053.079 | 3.4.00.00 | 11.800 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.61</p>   </td>   <td>   <p>08442053.079</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>1.200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>800</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>9.300</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>11.800</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.61 | 08442053.079 | 3.4.90.30 | 62 | 500 |
+|  |  | 3.4.90.33 | 62 | 1.200 |
+|  |  | 3.4.90.36 | 62 | 800 |
+|  |  | 3.4.90.39 | 62 | 9.300 |
+|  |  |  | TOTAL | 11.800 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do processo nº 23.270/95 - SEPLANTEC.
 

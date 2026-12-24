@@ -46,4 +46,9 @@ ANEXO ÚNICO
 
 REFERENCIADAS AO SRIGAS2000 FUSO23
 
-<table> <tbody> <tr> <td> <p>VÉRTICES</p> </td> <td> <p>PONTO X</p> </td> <td> <p>PONTO Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>500116,885</p> </td> <td> <p>8659597,179</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>499876,425</p> </td> <td> <p>8659416,379</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>499785,204</p> </td> <td> <p>8659536,120</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>500025,520</p> </td> <td> <p>8659715,285</p> </td> </tr> </tbody> </table>
+| VÉRTICES | PONTO X | PONTO Y |
+| --- | --- | --- |
+| 1 | 500116,885 | 8659597,179 |
+| 2 | 499876,425 | 8659416,379 |
+| 3 | 499785,204 | 8659536,120 |
+| 4 | 500025,520 | 8659715,285 |

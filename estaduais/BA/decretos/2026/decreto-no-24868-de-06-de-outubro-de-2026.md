@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE 01<br> 			MUNICÍPIO: Nazaré - Bahia<br> 			LOCALIDADE: Fazenda Nova Conquista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>495.428,6406</p> 			</td> 			<td> 			<p>8.560.998,5502</p> 			</td> 			<td> 			<p>117°41'27"</p> 			</td> 			<td> 			<p>15,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>495.442,6110</p> 			</td> 			<td> 			<p>8.560.991,2184</p> 			</td> 			<td> 			<p>208°41'42"</p> 			</td> 			<td> 			<p>15,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>495.435,2866</p> 			</td> 			<td> 			<p>8.560.977,8373</p> 			</td> 			<td> 			<p>299°43'17"</p> 			</td> 			<td> 			<p>15,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>495.421,4915</p> 			</td> 			<td> 			<p>8.560.985,7127</p> 			</td> 			<td> 			<p>29°06'47"</p> 			</td> 			<td> 			<p>14,69</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 237,02m²<br> 			Perímetro: 61,60m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Esgoto - EEE 01<br>MUNICÍPIO: Nazaré - Bahia<br>LOCALIDADE: Fazenda Nova Conquista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>495.428,6406</td><td>8.560.998,5502</td><td>117°41'27"</td><td>15,78</td></tr>
+<tr><td>V2</td><td>V3</td><td>495.442,6110</td><td>8.560.991,2184</td><td>208°41'42"</td><td>15,25</td></tr>
+<tr><td>V3</td><td>V4</td><td>495.435,2866</td><td>8.560.977,8373</td><td>299°43'17"</td><td>15,88</td></tr>
+<tr><td>V4</td><td>V1</td><td>495.421,4915</td><td>8.560.985,7127</td><td>29°06'47"</td><td>14,69</td></tr>
+<tr><td colspan="6">Área: 237,02m²<br>Perímetro: 61,60m</td></tr>
+</table>

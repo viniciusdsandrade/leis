@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> 			IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - RED_25m3<br> 			MUNICÍPIO: BRUMADO<br> 			LOCALIDADE: UMBURANAS                       UF: BAHIA<br> 			DATUM: SIRGAS 2000<br> 			MERIDIANO CENTRAL: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante     </p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8436985,03</p> 			</td> 			<td> 			<p>231642,78</p> 			</td> 			<td> 			<p>169°41'24"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8436975,19</p> 			</td> 			<td> 			<p>231644,57</p> 			</td> 			<td> 			<p>259°37'24"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8436973,39</p> 			</td> 			<td> 			<p>231634,74</p> 			</td> 			<td> 			<p>349°38'01"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8436983,23</p> 			</td> 			<td> 			<p>231632,94</p> 			</td> 			<td> 			<p>79°38'01"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 40,00m<br> 			Área Total: 100,00m2 - 0,0100ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - RED_25m3<br>MUNICÍPIO: BRUMADO<br>LOCALIDADE: UMBURANAS UF: BAHIA<br>DATUM: SIRGAS 2000<br>MERIDIANO CENTRAL: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8436985,03</td><td>231642,78</td><td>169°41'24"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8436975,19</td><td>231644,57</td><td>259°37'24"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8436973,39</td><td>231634,74</td><td>349°38'01"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8436983,23</td><td>231632,94</td><td>79°38'01"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro: 40,00m<br>Área Total: 100,00m2 - 0,0100ha</td></tr>
+</table>

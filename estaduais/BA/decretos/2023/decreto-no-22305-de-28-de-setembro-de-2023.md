@@ -51,4 +51,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 1.498,83m²<br> 			LOCALIDADE:  Rua Anísio Veiga, s/n<br> 			MUNICÍPIO:  Cocos - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8432337,19</p> 			</td> 			<td> 			<p>549642,54</p> 			</td> 			<td> 			<p>106°10'16''</p> 			</td> 			<td> 			<p>35,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8432327,38</p> 			</td> 			<td> 			<p>549676,37</p> 			</td> 			<td> 			<p>219°18'22''</p> 			</td> 			<td> 			<p>33,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8432301,24</p> 			</td> 			<td> 			<p>549654,97</p> 			</td> 			<td> 			<p>204°39'12''</p> 			</td> 			<td> 			<p>20,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8432282,72</p> 			</td> 			<td> 			<p>549646,47</p> 			</td> 			<td> 			<p>289°19'29''</p> 			</td> 			<td> 			<p>27,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8432291,75</p> 			</td> 			<td> 			<p>549620,72</p> 			</td> 			<td> 			<p>25°39'0''</p> 			</td> 			<td> 			<p>50,41</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 1.498,83m²<br> 			Perímetro: 167,09m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 1.498,83m²<br>LOCALIDADE: Rua Anísio Veiga, s/n<br>MUNICÍPIO: Cocos - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte (m)</strong></td><td><strong>Coord.Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8432337,19</td><td>549642,54</td><td>106°10'16''</td><td>35,22</td></tr>
+<tr><td>P-02</td><td>8432327,38</td><td>549676,37</td><td>219°18'22''</td><td>33,78</td></tr>
+<tr><td>P-03</td><td>8432301,24</td><td>549654,97</td><td>204°39'12''</td><td>20,38</td></tr>
+<tr><td>P-04</td><td>8432282,72</td><td>549646,47</td><td>289°19'29''</td><td>27,29</td></tr>
+<tr><td>P-05</td><td>8432291,75</td><td>549620,72</td><td>25°39'0''</td><td>50,41</td></tr>
+<tr><td colspan="5">Área Total: 1.498,83m²<br>Perímetro: 167,09m</td></tr>
+</table>

@@ -28,7 +28,23 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais indicados, que declararam Situação de Emergência nos respectivos Municípios:
 
-<table>  <tr>   <td>   <p>Andaraí</p>   </td>   <td>   <p>Dec. nº 042/95</p>   </td>   <td>   <p>Livramento de Nossa Senhora</p>   </td>   <td>   <p>Dec. nº 24/95</p>   </td>  </tr>  <tr>   <td>   <p>Andorinha</p>   </td>   <td>   <p>Dec. nº 015/95</p>   </td>   <td>   <p>Maracás</p>   </td>   <td>   <p>Dec. nº 48/95</p>   </td>  </tr>  <tr>   <td>   <p>Anguera</p>   </td>   <td>   <p>Dec. nº 62/95</p>   </td>   <td>   <p>Morpará</p>   </td>   <td>   <p>Dec. nº 011/95</p>   </td>  </tr>  <tr>   <td>   <p>Antônio Cardoso</p>   </td>   <td>   <p>Dec. nº 346/95</p>   </td>   <td>   <p>Mucugê</p>   </td>   <td>   <p>Dec. nº 103/95</p>   </td>  </tr>  <tr>   <td>   <p>Boquira</p>   </td>   <td>   <p>Dec. nº 58/95</p>   </td>   <td>   <p>Nova Fátima</p>   </td>   <td>   <p>Dec. nº 60/95</p>   </td>  </tr>  <tr>   <td>   <p>Brotas de Macaúbas</p>   </td>   <td>   <p>Dec. nº 038/95</p>   </td>   <td>   <p>Nova Soure</p>   </td>   <td>   <p>Dec. nº 198/95</p>   </td>  </tr>  <tr>   <td>   <p>Feira de Santana</p>   </td>   <td>   <p>Dec. nº 5.903/95</p>   </td>   <td>   <p>Paripiranga</p>   </td>   <td>   <p>Dec. nº s/n</p>   </td>  </tr>  <tr>   <td>   <p>Filadélfia</p>   </td>   <td>   <p>Dec. nº 29/95</p>   </td>   <td>   <p>Pilão Arcado</p>   </td>   <td>   <p>Dec. nº 10/95</p>   </td>  </tr>  <tr>   <td>   <p>Glória</p>   </td>   <td>   <p>Dec. nº 16/95</p>   </td>   <td>   <p>Pindobaçú</p>   </td>   <td>   <p>Dec. nº 089/95</p>   </td>  </tr>  <tr>   <td>   <p>Iaçú</p>   </td>   <td>   <p>Dec. nº 028/95</p>   </td>   <td>   <p>Pintadas</p>   </td>   <td>   <p>Dec. nº 50/95</p>   </td>  </tr>  <tr>   <td>   <p>Ibipeba</p>   </td>   <td>   <p>Dec. nº 008/95</p>   </td>   <td>   <p>Santa Terezinha</p>   </td>   <td>   <p>Dec. nº 028/95</p>   </td>  </tr>  <tr>   <td>   <p>Irará</p>   </td>   <td>   <p>Dec. nº 1308/95</p>   </td>   <td>   <p>Sátiro Dias</p>   </td>   <td>   <p>Dec. nº 008/95</p>   </td>  </tr>  <tr>   <td>   <p>Itapicurú</p>   </td>   <td>   <p>Dec. nº 023/95</p>   </td>   <td>   <p>Senhor do Bonfim</p>   </td>   <td>   <p>Dec. nº 086/95</p>   </td>  </tr>  <tr>   <td>   <p>Itatim</p>   </td>   <td>   <p>Dec. nº 65/95</p>   </td>   <td>   <p>Sento-Sé</p>   </td>   <td>   <p>Dec. nº 073/95</p>   </td>  </tr>  <tr>   <td>   <p>Jacobina</p>   </td>   <td>   <p>Dec. nº 125/95</p>   </td>   <td>   <p>Serrolândia</p>   </td>   <td>   <p>Dec. nº 23/95</p>   </td>  </tr>  <tr>   <td>   <p>Lagêdo do Tabocal</p>   </td>   <td>   <p>Dec. nº 031/95</p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr> </table>
+| Andaraí | Dec. nº 042/95 | Livramento de Nossa Senhora | Dec. nº 24/95 |
+| --- | --- | --- | --- |
+| Andorinha | Dec. nº 015/95 | Maracás | Dec. nº 48/95 |
+| Anguera | Dec. nº 62/95 | Morpará | Dec. nº 011/95 |
+| Antônio Cardoso | Dec. nº 346/95 | Mucugê | Dec. nº 103/95 |
+| Boquira | Dec. nº 58/95 | Nova Fátima | Dec. nº 60/95 |
+| Brotas de Macaúbas | Dec. nº 038/95 | Nova Soure | Dec. nº 198/95 |
+| Feira de Santana | Dec. nº 5.903/95 | Paripiranga | Dec. nº s/n |
+| Filadélfia | Dec. nº 29/95 | Pilão Arcado | Dec. nº 10/95 |
+| Glória | Dec. nº 16/95 | Pindobaçú | Dec. nº 089/95 |
+| Iaçú | Dec. nº 028/95 | Pintadas | Dec. nº 50/95 |
+| Ibipeba | Dec. nº 008/95 | Santa Terezinha | Dec. nº 028/95 |
+| Irará | Dec. nº 1308/95 | Sátiro Dias | Dec. nº 008/95 |
+| Itapicurú | Dec. nº 023/95 | Senhor do Bonfim | Dec. nº 086/95 |
+| Itatim | Dec. nº 65/95 | Sento-Sé | Dec. nº 073/95 |
+| Jacobina | Dec. nº 125/95 | Serrolândia | Dec. nº 23/95 |
+| Lagêdo do Tabocal | Dec. nº 031/95 |  |  |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 

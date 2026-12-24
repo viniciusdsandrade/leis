@@ -156,4 +156,16 @@ ANEXO ÚNICO
 
 QUADRO DE FUNÇÕES GRATIFICADAS
 
-<table> <tbody> <tr> <td> <p>N9</p> </td> <td> <p>ORGAO</p> </td> <td> <p>DENOMINADO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>DEPARTAMENTO DE ADMINISTRADO TRIBUTARIA</p> </td> <td> <p>SECRETARIO ASSISTENTE</p> </td> <td> <p>l.F</p> </td> <td> <p>21</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>CHEFE OE SERVIÇO</p> </td> <td> <p>2.F</p> </td> <td> <p>60</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>CHEFE DE SEÇÃO</p> </td> <td> <p>2.F</p> </td> <td> <p>11</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>CHEFE DE SEÇÃO</p> </td> <td> <p>l.F</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>CHEFE DE SETOR</p> </td> <td> <p>l.F</p> </td> <td> <p>80</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>DELEGADO REGIONAL</p> </td> <td> <p>3.F</p> </td> <td> <p>14</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>DELEGADO ESPECIAL</p> </td> <td> <p>3.F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>INSPETOR FAZENDÁRIO</p> </td> <td> <p>2.F</p> </td> <td> <p>37</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>SUPERVISOR GERAL</p> </td> <td> <p>2.F</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>SUPERVISOR FAZENDARIO</p> </td> <td> <p>l.F</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p></p> </td> <td> <p>CHEFE DE AG. FAZENDÁRIA</p> </td> <td> <p>l.F</p> </td> <td> <p>60</p> </td> </tr> </tbody> </table>
+| N9 | ORGAO | DENOMINADO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- | --- | --- |
+| 09 | DEPARTAMENTO DE ADMINISTRADO TRIBUTARIA | SECRETARIO ASSISTENTE | l.F | 21 |
+|  |  | CHEFE OE SERVIÇO | 2.F | 60 |
+|  |  | CHEFE DE SEÇÃO | 2.F | 11 |
+|  |  | CHEFE DE SEÇÃO | l.F | 15 |
+|  |  | CHEFE DE SETOR | l.F | 80 |
+|  |  | DELEGADO REGIONAL | 3.F | 14 |
+|  |  | DELEGADO ESPECIAL | 3.F | 01 |
+|  |  | INSPETOR FAZENDÁRIO | 2.F | 37 |
+|  |  | SUPERVISOR GERAL | 2.F | 03 |
+|  |  | SUPERVISOR FAZENDARIO | l.F | 08 |
+|  |  | CHEFE DE AG. FAZENDÁRIA | l.F | 60 |

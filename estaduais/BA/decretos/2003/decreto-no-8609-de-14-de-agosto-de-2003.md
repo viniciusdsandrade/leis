@@ -28,7 +28,7 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIOS</p>   </td>   <td>   <p>DECRETOS N<sup>os</sup></p>   </td>  </tr>  <tr>   <td>   <p>Curaçá</p>   </td>   <td>   <p>040, de 08 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Tabocas do Brejo Velho</p>   </td>   <td>   <p>09, de 06 de agosto de 2003</p>   </td>  </tr> </table>
+<table> <tr> <td> <p>MUNICÍPIOS</p> </td> <td> <p>DECRETOS N<sup>os</sup></p> </td> </tr> <tr> <td> <p>Curaçá</p> </td> <td> <p>040, de 08 de maio de 2003</p> </td> </tr> <tr> <td> <p>Tabocas do Brejo Velho</p> </td> <td> <p>09, de 06 de agosto de 2003</p> </td> </tr> </table>
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

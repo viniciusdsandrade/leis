@@ -43,4 +43,12 @@ Fábio Rodamilans Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Itamaraju - Bahia<br> 			LOCALIDADE: Rua Colibri, s/n, Bairro Cristo Redentor</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>442.298,9061</p> 			</td> 			<td> 			<p>8.117.480,2217</p> 			</td> 			<td> 			<p>115°17'48"</p> 			</td> 			<td> 			<p>2,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>442.300,7143</p> 			</td> 			<td> 			<p>8.117.479,3671</p> 			</td> 			<td> 			<p>205°17'47"</p> 			</td> 			<td> 			<p>16,01 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>442.293,8735</p> 			</td> 			<td> 			<p>8.117.464,8930</p> 			</td> 			<td> 			<p>295°17'57"</p> 			</td> 			<td> 			<p>2,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>442.292,0653</p> 			</td> 			<td> 			<p>8.117.465,7477</p> 			</td> 			<td> 			<p>25°17'48"</p> 			</td> 			<td> 			<p>16,01 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 32,02m²<br> 			Perímetro: 36,02m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itamaraju - Bahia<br>LOCALIDADE: Rua Colibri, s/n, Bairro Cristo Redentor</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>442.298,9061</td><td>8.117.480,2217</td><td>115°17'48"</td><td>2,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>442.300,7143</td><td>8.117.479,3671</td><td>205°17'47"</td><td>16,01</td></tr>
+<tr><td>V3</td><td>V4</td><td>442.293,8735</td><td>8.117.464,8930</td><td>295°17'57"</td><td>2,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>442.292,0653</td><td>8.117.465,7477</td><td>25°17'48"</td><td>16,01</td></tr>
+<tr><td colspan="6">Área: 32,02m²<br>Perímetro: 36,02m</td></tr>
+</table>

@@ -42,6 +42,49 @@ Francisco de Souza Andrade Netto
 
 Secretário da Segurança Publica
 
-<table>  <tr>   <td>   <p>/#DEC_2_115_Anexo_I#/ANEXO I   ÁREA DE ATUAÇÃO DAS CIRETRAN'S E DAS REGIÕES - RETRAN'S, QUE AS INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>27ª Circunscrição Regional de Trânsito - 27ª CIRETRAN   SEDE: Cidade de Senhor do Bonfim</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/27   SEDE: Cidade de Senhor do Bonfim   MUNICÍPIOS DE: Antonio Gonçalves                                      Filadélfia                                      Itiúba                                      Pindobaçu                                    Andorinha</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/27   SEDE: Cidade de Jaguarari   MUNICÍPIO DE: Caraíba</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/27   SEDE: Cidade de Campo Formoso   MUNICÍPIO DE: Umburanas</p>   </td>  </tr>  <tr>   <td>   <p>8ª Circunscrição Regional de Trânsito - 8ª CIRETRAN   SEDE: Cidade de Juazeiro</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/08   SEDE: Cidade de Juazeiro   MUNICÍPIOS DE: Casa Nova                                      Curaçá                                    Sento   Sé                                      Sobradinho</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/08   SEDE: Cidade de Remanso   MUNICÍPIOS DE: Campo Alegre de Lourdes                                    Pilão   Arcado</p>   </td>  </tr> </table>
+/#DEC\_2\_115\_Anexo\_I#/ANEXO I ÁREA DE ATUAÇÃO DAS CIRETRAN'S E DAS REGIÕES - RETRAN'S, QUE AS INTEGRAM
 
-<table>  <tr>   <td colspan="2">   <p>/#DEC_2_115_Anexo_II#/DEPARTAMENTO ESTADUAL DE TRÂNSITO   ANEXO II</p>   </td>  </tr>  <tr>   <td>   <p>1ª   CIRETRAN</p>   </td>   <td>   <p>SANTO AMARO</p>   </td>  </tr>  <tr>   <td>   <p>2ª   CIRETRAN</p>   </td>   <td>   <p>ALAGOINHAS</p>   </td>  </tr>  <tr>   <td>   <p>3ª   CIRETRAN</p>   </td>   <td>   <p>FEIRA DE SANTANA</p>   </td>  </tr>  <tr>   <td>   <p>4ª   CIRETRAN</p>   </td>   <td>   <p>VITÓRIA DA CONQUISTA</p>   </td>  </tr>  <tr>   <td>   <p>5ª   CIRETRAN</p>   </td>   <td>   <p>ITABUNA</p>   </td>  </tr>  <tr>   <td>   <p>6ª   CIRETRAN</p>   </td>   <td>   <p>PAULO AFONSO</p>   </td>  </tr>  <tr>   <td>   <p>7ª   CIRETRAN</p>   </td>   <td>   <p>JEQUIÉ</p>   </td>  </tr>  <tr>   <td>   <p>8ª   CIRETRAN</p>   </td>   <td>   <p>JUAZEIRO</p>   </td>  </tr>  <tr>   <td>   <p>9ª   CIRETRAN</p>   </td>   <td>   <p>ITABERABA</p>   </td>  </tr>  <tr>   <td>   <p>10ª   CIRETRAN</p>   </td>   <td>   <p>BARREIRAS</p>   </td>  </tr>  <tr>   <td>   <p>11ª CIRETRAN</p>   </td>   <td>   <p>SANTO ANTÔNIO DE JESUS</p>   </td>  </tr>  <tr>   <td>   <p>12ª CIRETRAN</p>   </td>   <td>   <p>ITAMARAJU</p>   </td>  </tr>  <tr>   <td>   <p>13ª CIRETRAN</p>   </td>   <td>   <p>ILHÉUS</p>   </td>  </tr>  <tr>   <td>   <p>14ª CIRETRAN</p>   </td>   <td>   <p>EUCLIDES DA CUNHA</p>   </td>  </tr>  <tr>   <td>   <p>15ª CIRETRAN</p>   </td>   <td>   <p>IRECÊ</p>   </td>  </tr>  <tr>   <td>   <p>16ª CIRETRAN</p>   </td>   <td>   <p>GUANAMBI</p>   </td>  </tr>  <tr>   <td>   <p>17ª CIRETRAN</p>   </td>   <td>   <p>SANTA MARIA DA VITÓRIA</p>   </td>  </tr>  <tr>   <td>   <p>18ª CIRETRAN</p>   </td>   <td>   <p>BRUMADO</p>   </td>  </tr>  <tr>   <td>   <p>19ª CIRETRAN</p>   </td>   <td>   <p>ITAPETINGA</p>   </td>  </tr>  <tr>   <td>   <p>20ª CIRETRAN</p>   </td>   <td>   <p>JACOBINA</p>   </td>  </tr>  <tr>   <td>   <p>21ª CIRETRAN</p>   </td>   <td>   <p>IPIRÁ</p>   </td>  </tr>  <tr>   <td>   <p>22ª CIRETRAN</p>   </td>   <td>   <p>EUNÁPOLIS</p>   </td>  </tr>  <tr>   <td>   <p>23ª CIRETRAN</p>   </td>   <td>   <p>VALENÇA</p>   </td>  </tr>  <tr>   <td>   <p>24ª CIRETRAN</p>   </td>   <td>   <p>TEIXEIRA DE FREITAS</p>   </td>  </tr>  <tr>   <td>   <p>25ª CIRETRAN</p>   </td>   <td>   <p>SIMÕES FILHO</p>   </td>  </tr>  <tr>   <td>   <p>26ª CIRETRAN</p>   </td>   <td>   <p>CONCEIÇÃO DO COITÉ</p>   </td>  </tr>  <tr>   <td>   <p>27ª CIRETRAN</p>   </td>   <td>   <p>SENHOR DO BONFIM</p>   </td>  </tr> </table>
+27ª Circunscrição Regional de Trânsito - 27ª CIRETRAN SEDE: Cidade de Senhor do Bonfim
+
+1ª Região de Trânsito - RETRAN 01/27 SEDE: Cidade de Senhor do Bonfim MUNICÍPIOS DE: Antonio Gonçalves Filadélfia Itiúba Pindobaçu Andorinha
+
+2ª Região de Trânsito - RETRAN 02/27 SEDE: Cidade de Jaguarari MUNICÍPIO DE: Caraíba
+
+3ª Região de Trânsito - RETRAN 03/27 SEDE: Cidade de Campo Formoso MUNICÍPIO DE: Umburanas
+
+8ª Circunscrição Regional de Trânsito - 8ª CIRETRAN SEDE: Cidade de Juazeiro
+
+1ª Região de Trânsito - RETRAN 01/08 SEDE: Cidade de Juazeiro MUNICÍPIOS DE: Casa Nova Curaçá Sento Sé Sobradinho
+
+2ª Região de Trânsito - RETRAN 02/08 SEDE: Cidade de Remanso MUNICÍPIOS DE: Campo Alegre de Lourdes Pilão Arcado
+
+<table>
+<tr><td colspan="2">/#DEC_2_115_Anexo_II#/DEPARTAMENTO ESTADUAL DE TRÂNSITO ANEXO II</td></tr>
+<tr><td>1ª CIRETRAN</td><td>SANTO AMARO</td></tr>
+<tr><td>2ª CIRETRAN</td><td>ALAGOINHAS</td></tr>
+<tr><td>3ª CIRETRAN</td><td>FEIRA DE SANTANA</td></tr>
+<tr><td>4ª CIRETRAN</td><td>VITÓRIA DA CONQUISTA</td></tr>
+<tr><td>5ª CIRETRAN</td><td>ITABUNA</td></tr>
+<tr><td>6ª CIRETRAN</td><td>PAULO AFONSO</td></tr>
+<tr><td>7ª CIRETRAN</td><td>JEQUIÉ</td></tr>
+<tr><td>8ª CIRETRAN</td><td>JUAZEIRO</td></tr>
+<tr><td>9ª CIRETRAN</td><td>ITABERABA</td></tr>
+<tr><td>10ª CIRETRAN</td><td>BARREIRAS</td></tr>
+<tr><td>11ª CIRETRAN</td><td>SANTO ANTÔNIO DE JESUS</td></tr>
+<tr><td>12ª CIRETRAN</td><td>ITAMARAJU</td></tr>
+<tr><td>13ª CIRETRAN</td><td>ILHÉUS</td></tr>
+<tr><td>14ª CIRETRAN</td><td>EUCLIDES DA CUNHA</td></tr>
+<tr><td>15ª CIRETRAN</td><td>IRECÊ</td></tr>
+<tr><td>16ª CIRETRAN</td><td>GUANAMBI</td></tr>
+<tr><td>17ª CIRETRAN</td><td>SANTA MARIA DA VITÓRIA</td></tr>
+<tr><td>18ª CIRETRAN</td><td>BRUMADO</td></tr>
+<tr><td>19ª CIRETRAN</td><td>ITAPETINGA</td></tr>
+<tr><td>20ª CIRETRAN</td><td>JACOBINA</td></tr>
+<tr><td>21ª CIRETRAN</td><td>IPIRÁ</td></tr>
+<tr><td>22ª CIRETRAN</td><td>EUNÁPOLIS</td></tr>
+<tr><td>23ª CIRETRAN</td><td>VALENÇA</td></tr>
+<tr><td>24ª CIRETRAN</td><td>TEIXEIRA DE FREITAS</td></tr>
+<tr><td>25ª CIRETRAN</td><td>SIMÕES FILHO</td></tr>
+<tr><td>26ª CIRETRAN</td><td>CONCEIÇÃO DO COITÉ</td></tr>
+<tr><td>27ª CIRETRAN</td><td>SENHOR DO BONFIM</td></tr>
+</table>

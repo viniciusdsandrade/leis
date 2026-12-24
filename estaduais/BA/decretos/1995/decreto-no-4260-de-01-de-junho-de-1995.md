@@ -22,7 +22,10 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro anexo , que integra o presente decreto, o Plano Especial de Aplicao do órgo em Regime Especial de Administrao Direta abaixo indicado:
 
-<table>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>DENOMINAÇÃO</p>   </td>   <td>   <p>TOTAL           (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>16.50</p>   </td>   <td>   <p>Departamento de Assuntos Penais - DAP</p>   </td>   <td>   <p>8.548.788</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>TOTAL DO ESTADO</p>   </td>   <td>   <p>140.486.839</p>   </td>  </tr> </table>
+| CÓDIGO | DENOMINAÇÃO | TOTAL (R$1,00) |
+| --- | --- | --- |
+| 16.50 | Departamento de Assuntos Penais - DAP | 8.548.788 |
+|  | TOTAL DO ESTADO | 140.486.839 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicao.
 

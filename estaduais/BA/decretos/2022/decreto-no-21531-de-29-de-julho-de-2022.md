@@ -47,6 +47,22 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO I<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 3.261,00m²<br> 			LOCALIDADE: Avenida Eladio Gomes da Silva, s/n, Centro<br> 			MUNICÍPIO: Biritinga - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0001</p> 			</td> 			<td> 			<p>8.715.808,666</p> 			</td> 			<td> 			<p>521.002,616</p> 			</td> 			<td> 			<p> 99º57'11''</p> 			</td> 			<td> 			<p>88,900</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0002</p> 			</td> 			<td> 			<p>8.715.793,300</p> 			</td> 			<td> 			<p>521.090,179</p> 			</td> 			<td> 			<p>179º28'50''</p> 			</td> 			<td> 			<p>39,389</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0003</p> 			</td> 			<td> 			<p>8.715.753,913</p> 			</td> 			<td> 			<p>521.090,536</p> 			</td> 			<td> 			<p>282º44'53''</p> 			</td> 			<td> 			<p>90,567</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0004</p> 			</td> 			<td> 			<p>8.715.773,898</p> 			</td> 			<td> 			<p>521.002,201</p> 			</td> 			<td> 			<p>0º41'03''</p> 			</td> 			<td> 			<p>34,771</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 253,630m<br> 			Área total: 3.261,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO I<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 3.261,00m²<br>LOCALIDADE: Avenida Eladio Gomes da Silva, s/n, Centro<br>MUNICÍPIO: Biritinga - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>x-M-0001</td><td>8.715.808,666</td><td>521.002,616</td><td>99º57'11''</td><td>88,900</td></tr>
+<tr><td>x-M-0002</td><td>8.715.793,300</td><td>521.090,179</td><td>179º28'50''</td><td>39,389</td></tr>
+<tr><td>x-M-0003</td><td>8.715.753,913</td><td>521.090,536</td><td>282º44'53''</td><td>90,567</td></tr>
+<tr><td>x-M-0004</td><td>8.715.773,898</td><td>521.002,201</td><td>0º41'03''</td><td>34,771</td></tr>
+<tr><td colspan="5">Perímetro: 253,630m<br>Área total: 3.261,00m²</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO II<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 1.965,00m²<br> 			LOCALIDADE: Avenida Eladio Gomes da Silva, s/n, Centro<br> 			MUNICÍPIO: Biritinga - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte(m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0001</p> 			</td> 			<td> 			<p>8.715.773,898</p> 			</td> 			<td> 			<p>521.002,201</p> 			</td> 			<td> 			<p>102º44'53''</p> 			</td> 			<td> 			<p>90,567</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0002</p> 			</td> 			<td> 			<p>8.715.753,913</p> 			</td> 			<td> 			<p>521.090,536</p> 			</td> 			<td> 			<p>176º52'12''</p> 			</td> 			<td> 			<p>13,022</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0003</p> 			</td> 			<td> 			<p>8.715.740,911</p> 			</td> 			<td> 			<p>521.091,247</p> 			</td> 			<td> 			<p>271º02'34''</p> 			</td> 			<td> 			<p>89,132</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0004</p> 			</td> 			<td> 			<p>8.715.742,533</p> 			</td> 			<td> 			<p>521.002,130</p> 			</td> 			<td> 			<p>0º07'50''</p> 			</td> 			<td> 			<p>31,365</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 224,090m<br> 			Área total: 1.965,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO II<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 1.965,00m²<br>LOCALIDADE: Avenida Eladio Gomes da Silva, s/n, Centro<br>MUNICÍPIO: Biritinga - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte(m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>x-M-0001</td><td>8.715.773,898</td><td>521.002,201</td><td>102º44'53''</td><td>90,567</td></tr>
+<tr><td>x-M-0002</td><td>8.715.753,913</td><td>521.090,536</td><td>176º52'12''</td><td>13,022</td></tr>
+<tr><td>x-M-0003</td><td>8.715.740,911</td><td>521.091,247</td><td>271º02'34''</td><td>89,132</td></tr>
+<tr><td>x-M-0004</td><td>8.715.742,533</td><td>521.002,130</td><td>0º07'50''</td><td>31,365</td></tr>
+<tr><td colspan="5">Perímetro: 224,090m<br>Área total: 1.965,00m²</td></tr>
+</table>

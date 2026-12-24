@@ -80,11 +80,15 @@ baixado_em: 2026-10-13
 
 **A) - Secretaria de Informática**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong>   </p>       </td>       <td>         <p><strong>CÓDIGO </strong>   </p>       </td>       <td>         <p><strong>QUANT. DE CARGOS</strong></p>       </td>     </tr>     <tr>       <td>         <p>Secretário-Geral    </p>         <p>Chefe de Seção   </p>         <p>Chefe de Setor  </p>       </td>       <td>         <p>PJ-DAS-101.4     </p>         <p>PJ-DAS-101.4  </p>         <p>PJ-DAS-101.1  </p>       </td>       <td>         <p>01</p>         <p>01</p>         <p>02</p>       </td>     </tr>   </tbody> </table>
+| **DENOMINAÇÃO** | **CÓDIGO** | **QUANT. DE CARGOS** |
+| --- | --- | --- |
+| Secretário-Geral<br>Chefe de Seção<br>Chefe de Setor | PJ-DAS-101.4<br>PJ-DAS-101.4<br>PJ-DAS-101.1 | 01<br>01<br>02 |
 
 **B) - Gráfica**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong>   </p>       </td>       <td>         <p><strong>CÓDIGO </strong>   </p>       </td>       <td>         <p><strong>QUANT. DE CARGOS</strong></p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção   </p>         <p>Chefe de Setor  </p>       </td>       <td>         <p>PJ-DAS-101.4     </p>         <p>PJ-DAS-101.1  </p>       </td>       <td>         <p>                      01                                        03</p>       </td>     </tr>   </tbody> </table>
+| **DENOMINAÇÃO** | **CÓDIGO** | **QUANT. DE CARGOS** |
+| --- | --- | --- |
+| Chefe de Seção<br>Chefe de Setor | PJ-DAS-101.4<br>PJ-DAS-101.1 | 01 03 |
 
 **Art. 5º** A estrutura organizacional da ESMAC, da Secretaria de Informática e da Gráfica, bem como seus fins, atividades e funcionamento, serão disciplinados por resolução a ser editada pelo Tribunal de Justiça.
 
@@ -106,7 +110,9 @@ baixado_em: 2026-10-13
 
 **SECRETARIA DO TRIBUNAL DE JUSTIÇA**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong>   </p>       </td>       <td>         <p><strong>CÓDIGO </strong>   </p>       </td>       <td>         <p><strong>QUANT. DE CARGOS</strong></p>       </td>     </tr>     <tr>       <td>         <p>Diretor-Geral	</p>         <p>Secretário-Chefe de Informática </p>         <p>Diretor de Finanças e Planejamento </p>         <p>Assessor-Chefe Jurídico	</p>         <p>Assessor-Chefe Administrativo	</p>         <p>Assessor-Técnico de Recursos Humanos  </p>         <p>Assessor de Desembargador</p>         <p>Chefe de Gabinete da Presidência	</p>         <p>Chefe de Gabinete da Vice-Presidência  </p>         <p>Chefe de Gabinete de Desembargador</p>         <p>Chefe de Seção</p>         <p>Secretário de Informática	</p>         <p>Assessor-Técnico Administrativo    </p>         <p>Assessor-Chefe de Plenário	</p>         <p>Secretário-Geral da ESMAC	</p>         <p>Secretário da Presidência		</p>         <p>Assistente Policial Militar          	</p>         <p>Secretário da Vice-Presidência	</p>         <p>Chefe de Serviço	</p>         <p>Chefe de Setor	</p>       </td>       <td>         <p>PJ-DSE</p>         <p>PJ-DAS-101.4</p>         <p>PJ-DSE		         </p>         <p>PJ-DAS-101.4    	            </p>         <p> PJ-DAS-101.4	    </p>         <p>PJ-DAS-101.4          </p>         <p>PJ-DAS-101.4  	</p>         <p>PJ-DAS-101.4 </p>         <p>PJ-DAS-101.4</p>         <p>PJ-DAS-102.3 </p>         <p>PJ-DAS-101.4    	</p>         <p>PJ-DAS-102.3   </p>         <p>PJ-DAS-102.3  	</p>         <p>PJ-DAS-102.3 </p>         <p>PJ-DAS-101.3  </p>         <p>PJ-DAS-101.2    	</p>         <p>PJ-DAS-102.4  </p>         <p>PJ-DAS-101.2  </p>         <p>PJ-DAS-101.2 </p>         <p>PJ-DAS-101.2    	</p>       </td>       <td>         <p>01</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>18</p>         <p>01</p>         <p>01</p>         <p>09</p>         <p>08</p>         <p>11</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>04</p>         <p>40</p>       </td>     </tr>   </tbody> </table>
+| **DENOMINAÇÃO** | **CÓDIGO** | **QUANT. DE CARGOS** |
+| --- | --- | --- |
+| Diretor-Geral<br>Secretário-Chefe de Informática<br>Diretor de Finanças e Planejamento<br>Assessor-Chefe Jurídico<br>Assessor-Chefe Administrativo<br>Assessor-Técnico de Recursos Humanos<br>Assessor de Desembargador<br>Chefe de Gabinete da Presidência<br>Chefe de Gabinete da Vice-Presidência<br>Chefe de Gabinete de Desembargador<br>Chefe de Seção<br>Secretário de Informática<br>Assessor-Técnico Administrativo<br>Assessor-Chefe de Plenário<br>Secretário-Geral da ESMAC<br>Secretário da Presidência<br>Assistente Policial Militar<br>Secretário da Vice-Presidência<br>Chefe de Serviço<br>Chefe de Setor | PJ-DSE<br>PJ-DAS-101.4<br>PJ-DSE<br>PJ-DAS-101.4<br>PJ-DAS-101.4<br>PJ-DAS-101.4<br>PJ-DAS-101.4<br>PJ-DAS-101.4<br>PJ-DAS-101.4<br>PJ-DAS-102.3<br>PJ-DAS-101.4<br>PJ-DAS-102.3<br>PJ-DAS-102.3<br>PJ-DAS-102.3<br>PJ-DAS-101.3<br>PJ-DAS-101.2<br>PJ-DAS-102.4<br>PJ-DAS-101.2<br>PJ-DAS-101.2<br>PJ-DAS-101.2 | 01<br>01<br>01<br>01<br>01<br>01<br>18<br>01<br>01<br>09<br>08<br>11<br>01<br>01<br>01<br>01<br>01<br>01<br>04<br>40 |
 
 ## ANEXO XXIII — GRUPO DIREÇÃO E ASSESSORAMENTO SUPERIORES - DAS 100
 
@@ -114,4 +120,6 @@ baixado_em: 2026-10-13
 
 **CORREGEDORIA-GERAL DE JUSTIÇA**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong>   </p>       </td>       <td>         <p><strong>CÓDIGO </strong>   </p>       </td>       <td>         <p><strong>QUANT. DE CARGOS</strong></p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete	</p>         <p>Secretário Assessor	</p>         <p>Escrivão </p>         <p>Chefe de Fiscalização e Administração</p>         <p>Secretário de Informática   </p>         <p>Chefe de Setor       </p>       </td>       <td>         <p>PJ-DAS-101.4   </p>         <p>PJ-DAS-101.2  </p>         <p>PJ-DAS-101.4    </p>         <p>PJ-DAS-101.4        </p>         <p>PJ-DAS-101.4    </p>         <p>PJ-DAS-101.3 </p>         <p>PJ-DAS-101.1   </p>       </td>       <td>         <p>01</p>         <p>01</p>         <p>02</p>         <p>01</p>         <p>01</p>         <p>01</p>         <p>05</p>       </td>     </tr>   </tbody> </table>
+| **DENOMINAÇÃO** | **CÓDIGO** | **QUANT. DE CARGOS** |
+| --- | --- | --- |
+| Chefe de Gabinete<br>Secretário Assessor<br>Escrivão<br>Chefe de Fiscalização e Administração<br>Secretário de Informática<br>Chefe de Setor | PJ-DAS-101.4<br>PJ-DAS-101.2<br>PJ-DAS-101.4<br>PJ-DAS-101.4<br>PJ-DAS-101.4<br>PJ-DAS-101.3<br>PJ-DAS-101.1 | 01<br>01<br>02<br>01<br>01<br>01<br>05 |

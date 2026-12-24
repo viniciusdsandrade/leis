@@ -47,6 +47,22 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO I<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Travessa de Unidade Escolar<br> 			ÁREA: 2.427,00m²<br> 			LOCALIDADE: Travessa Presidente Médici, s/n<br> 			MUNICÍPIO: Itapicuru - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0001</p> 			</td> 			<td> 			<p>8.749.290,121</p> 			</td> 			<td> 			<p>585.195,874</p> 			</td> 			<td> 			<p>130º25'56"</p> 			</td> 			<td> 			<p>67,472</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0002</p> 			</td> 			<td> 			<p>8.749.246,362</p> 			</td> 			<td> 			<p>585.247,232</p> 			</td> 			<td> 			<p>212º40'08"</p> 			</td> 			<td> 			<p>32,626</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0003</p> 			</td> 			<td> 			<p>8.749.218,898</p> 			</td> 			<td> 			<p>585.229,621</p> 			</td> 			<td> 			<p>303º52'37"</p> 			</td> 			<td> 			<p>66,274</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0004</p> 			</td> 			<td> 			<p>8.749.255,839</p> 			</td> 			<td> 			<p>585.174,598</p> 			</td> 			<td> 			<p>31º49'26"</p> 			</td> 			<td> 			<p>40,347</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 206,720m<br> 			Área Total: 2.427,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO I<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Travessa de Unidade Escolar<br>ÁREA: 2.427,00m²<br>LOCALIDADE: Travessa Presidente Médici, s/n<br>MUNICÍPIO: Itapicuru - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>x-M-0001</td><td>8.749.290,121</td><td>585.195,874</td><td>130º25'56"</td><td>67,472</td></tr>
+<tr><td>x-M-0002</td><td>8.749.246,362</td><td>585.247,232</td><td>212º40'08"</td><td>32,626</td></tr>
+<tr><td>x-M-0003</td><td>8.749.218,898</td><td>585.229,621</td><td>303º52'37"</td><td>66,274</td></tr>
+<tr><td>x-M-0004</td><td>8.749.255,839</td><td>585.174,598</td><td>31º49'26"</td><td>40,347</td></tr>
+<tr><td colspan="5">Perímetro: 206,720m<br>Área Total: 2.427,00m</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO II<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 442,00m²<br> 			LOCALIDADE: Travessa Presidente Médici, s/n<br> 			MUNICÍPIO: Itapicuru - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0001</p> 			</td> 			<td> 			<p>8.749.246,362</p> 			</td> 			<td> 			<p>585.247,232</p> 			</td> 			<td> 			<p>129º19'31"</p> 			</td> 			<td> 			<p>13,697</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0002</p> 			</td> 			<td> 			<p>8.749.237,682</p> 			</td> 			<td> 			<p>585.257,827</p> 			</td> 			<td> 			<p>211º49'26"</p> 			</td> 			<td> 			<p>31,338</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0003</p> 			</td> 			<td> 			<p>8.749.211,055</p> 			</td> 			<td> 			<p>585.241,303</p> 			</td> 			<td> 			<p>303º52'37"</p> 			</td> 			<td> 			<p>14,070</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x-M-0004</p> 			</td> 			<td> 			<p>8.749.218,898</p> 			</td> 			<td> 			<p>585.229,621</p> 			</td> 			<td> 			<p>32º40'08"</p> 			</td> 			<td> 			<p>32,626</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 91,730m<br> 			Área Total: 442,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO II<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 442,00m²<br>LOCALIDADE: Travessa Presidente Médici, s/n<br>MUNICÍPIO: Itapicuru - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>x-M-0001</td><td>8.749.246,362</td><td>585.247,232</td><td>129º19'31"</td><td>13,697</td></tr>
+<tr><td>x-M-0002</td><td>8.749.237,682</td><td>585.257,827</td><td>211º49'26"</td><td>31,338</td></tr>
+<tr><td>x-M-0003</td><td>8.749.211,055</td><td>585.241,303</td><td>303º52'37"</td><td>14,070</td></tr>
+<tr><td>x-M-0004</td><td>8.749.218,898</td><td>585.229,621</td><td>32º40'08"</td><td>32,626</td></tr>
+<tr><td colspan="5">Perímetro: 91,730m<br>Área Total: 442,00m²</td></tr>
+</table>

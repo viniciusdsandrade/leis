@@ -43,4 +43,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VÉRTICE</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V0</p> 			</td> 			<td> 			<p>421.962,63</p> 			</td> 			<td> 			<p>8.666.367,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>421.934,82</p> 			</td> 			<td> 			<p>8.666.364,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>421.931,78</p> 			</td> 			<td> 			<p>8.666.386,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>421.959,58</p> 			</td> 			<td> 			<p>8.666.390,33</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área: 637,45m²<br> 			Perímetro:101,55m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td>VÉRTICE</td><td>Coord. Este</td><td>Coord. Norte</td></tr>
+<tr><td>V0</td><td>421.962,63</td><td>8.666.367,81</td></tr>
+<tr><td>V1</td><td>421.934,82</td><td>8.666.364,05</td></tr>
+<tr><td>V2</td><td>421.931,78</td><td>8.666.386,56</td></tr>
+<tr><td>V3</td><td>421.959,58</td><td>8.666.390,33</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000</td></tr>
+<tr><td colspan="3">Área: 637,45m²<br>Perímetro:101,55m</td></tr>
+</table>

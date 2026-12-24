@@ -17,7 +17,9 @@ Portaria Nº 00074673 de 04 de Julho de 2019
 
 **O(A) Secretário de Estado do(a) CASA CIVIL - CASA CIVIL,** no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994, **resolve** averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) CASA CIVIL, o tempo de serviço prestado à Administração Pública:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Poder/Esfera</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 92012527</p> 			</td> 			<td> 			<p><strong> MARIA ALICE DOS REIS DIAS</strong></p> 			</td> 			<td> 			<p> Coordenador II</p> 			</td> 			<td> 			<p> GABINETE DO GOVERNADOR</p> 			</td> 			<td> 			<p> Executivo/Estado</p> 			</td> 			<td> 			<p> 12.03.2013</p> 			</td> 			<td> 			<p> 31.12.2014</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim |
+| --- | --- | --- | --- | --- | --- | --- |
+| 92012527 | **MARIA ALICE DOS REIS DIAS** | Coordenador II | GABINETE DO GOVERNADOR | Executivo/Estado | 12.03.2013 | 31.12.2014 |
 
 Finalidade: ADICIONAL POR TEMPO DE SERVIÇO
 

@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Itaberaba - Bahia<br> LOCALIDADE:  1ª Travessa Aloísio Sampaio, Bairro RM</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.612.870,189</p> </td> <td> <p>358.552,452</p> </td> <td> <p>208°46'24"</p> </td> <td> <p>284,863</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.612.620,499</p> </td> <td> <p>358.415,334</p> </td> <td> <p>118°45'52"</p> </td> <td> <p>5,000</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.612.618,092</p> </td> <td> <p>358.419,717</p> </td> <td> <p>28°46'24"</p> </td> <td> <p>283,143</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V1</p> </td> <td> <p>8.612.866,275      </p> </td> <td> <p>358.556,007</p> </td> <td> <p>317°44'54"</p> </td> <td> <p>5,287</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 1.420,01m²<br> Perímetro: 578,29m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itaberaba - Bahia<br>LOCALIDADE: 1ª Travessa Aloísio Sampaio, Bairro RM</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.612.870,189</td><td>358.552,452</td><td>208°46'24"</td><td>284,863</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.612.620,499</td><td>358.415,334</td><td>118°45'52"</td><td>5,000</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.612.618,092</td><td>358.419,717</td><td>28°46'24"</td><td>283,143</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.612.866,275</td><td>358.556,007</td><td>317°44'54"</td><td>5,287</td></tr>
+<tr><td colspan="6">Área Total: 1.420,01m²<br>Perímetro: 578,29m</td></tr>
+</table>

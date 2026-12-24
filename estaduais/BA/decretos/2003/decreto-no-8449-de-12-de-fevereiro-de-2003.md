@@ -64,6 +64,32 @@ ANEXO ÚNICO
 
 PROVIMENTO EM COMISSÃO
 
-<table> <tbody> <tr> <td> <p>CATEGORIA</p> </td> <td> <p>TURNO DE FUNCIONAMENTO</p> </td> <td> <p>CARGOS</p> </td> <td> <p>QUANTITATIVO</p> </td> </tr> <tr> <td rowspan="6"> <p>  Porte Especial PE Unidades Escolares com mais de 2.500 alunos matriculados.</p> </td> <td> <p>2</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> </td> <td> <p>VICE DIRETOR</p> </td> <td> <p>1 ou 2*</p> </td> </tr> <tr> <td> </td> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> </td> <td> <p>VICE DIRETOR</p> </td> <td> <p>2 ou 3*</p> </td> </tr> <tr> <td> </td> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td rowspan="6"> <p>Grande Porte GP Unidades Escolares que tenham entre 1.401 e 2.500 alunos matriculados e  as Agrotécnicas com mais de 250 alunos matriculados.</p> </td> <td> <p>2</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> </td> <td> <p>VICE - DIRETOR</p> </td> <td> <p>1 ou 2*</p> </td> </tr> <tr> <td> </td> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> </td> <td> <p>VICE DIRETOR</p> </td> <td> <p>2 ou 3*</p> </td> </tr> <tr> <td> </td> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td rowspan="6"> <p>Médio Porte MP Unidades Escolares que tenham entre 501 e 1.400 alunos matriculados e  as Agrotécnicas com até 250 alunos matriculados.</p> </td> <td> <p>2</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> </td> <td> <p>VICE - DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> </td> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> </td> <td> <p>VICE DIRETOR</p> </td> <td> <p>1 ou 2*</p> </td> </tr> <tr> <td> </td> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td rowspan="6"> <p>Pequeno Porte PP Unidades Escolares que tenham entre 120 e 500 alunos matriculados.</p> </td> <td> <p>2</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> </td> <td> <p>VICE - DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> </td> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> </td> <td> <p>VICE DIRETOR</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> </td> <td> <p>SECRETÁRIO ESCOLAR</p> </td> <td> <p>1</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>CATEGORIA</td><td>TURNO DE FUNCIONAMENTO</td><td>CARGOS</td><td>QUANTITATIVO</td></tr>
+<tr><td rowspan="6">Porte Especial PE Unidades Escolares com mais de 2.500 alunos matriculados.</td><td>2</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td></td><td>VICE DIRETOR</td><td>1 ou 2*</td></tr>
+<tr><td></td><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td>3</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td></td><td>VICE DIRETOR</td><td>2 ou 3*</td></tr>
+<tr><td></td><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td rowspan="6">Grande Porte GP Unidades Escolares que tenham entre 1.401 e 2.500 alunos matriculados e as Agrotécnicas com mais de 250 alunos matriculados.</td><td>2</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td></td><td>VICE - DIRETOR</td><td>1 ou 2*</td></tr>
+<tr><td></td><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td>3</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td></td><td>VICE DIRETOR</td><td>2 ou 3*</td></tr>
+<tr><td></td><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td rowspan="6">Médio Porte MP Unidades Escolares que tenham entre 501 e 1.400 alunos matriculados e as Agrotécnicas com até 250 alunos matriculados.</td><td>2</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td></td><td>VICE - DIRETOR</td><td>1</td></tr>
+<tr><td></td><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td>3</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td></td><td>VICE DIRETOR</td><td>1 ou 2*</td></tr>
+<tr><td></td><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td rowspan="6">Pequeno Porte PP Unidades Escolares que tenham entre 120 e 500 alunos matriculados.</td><td>2</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td></td><td>VICE - DIRETOR</td><td>1</td></tr>
+<tr><td></td><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+<tr><td>3</td><td>DIRETOR</td><td>1</td></tr>
+<tr><td></td><td>VICE DIRETOR</td><td>1</td></tr>
+<tr><td></td><td>SECRETÁRIO ESCOLAR</td><td>1</td></tr>
+</table>
 
 \*Na dependência do regime de trabalho do Vice-Diretor.

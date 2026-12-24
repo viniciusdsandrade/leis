@@ -42,4 +42,18 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Adutora de Água Bruta.<br> MUNICÍPIO: Dias D'Ávila - Bahia.<br> LOCALIDADE: Rua 2ª Travessa Boa, s/n, Parque Petrópolis.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.604.293,685</p> </td> <td> <p>576.296,366</p> </td> <td> <p>147°39'38"</p> </td> <td> <p>6,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.604.290,709</p> </td> <td> <p>576.307,180</p> </td> <td> <p>32°20'22"</p> </td> <td> <p>62,03</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.604.272,362</p> </td> <td> <p>576.246,982</p> </td> <td> <p>228°23'55"</p> </td> <td> <p>21,17</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.604.253,113</p> </td> <td> <p>576.238,148</p> </td> <td> <p>150°15'51"</p> </td> <td> <p>33,54</p> </td> </tr> <tr> <td> <p>V5 </p> </td> <td> <p>V6</p> </td> <td> <p>8.604.233,582</p> </td> <td> <p>576.210,881</p> </td> <td> <p>129°16'20"</p> </td> <td> <p>4,71</p> </td> </tr> <tr> <td> <p>V6 </p> </td> <td> <p>V7</p> </td> <td> <p>8.604.234,769</p> </td> <td> <p>576.206,367</p> </td> <td> <p>82°19'20"</p> </td> <td> <p>6,05</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.604.240,350</p> </td> <td> <p>576.208,713</p> </td> <td> <p>97°40'40"</p> </td> <td> <p>1,01</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V9</p> </td> <td> <p>8.604.240,116</p> </td> <td> <p>576.209,699</p> </td> <td> <p>230°43'40"</p> </td> <td> <p>29,10</p> </td> </tr> <tr> <td> <p>V9</p> </td> <td> <p>V10</p> </td> <td> <p>8.604.257,063</p> </td> <td> <p>576.233,360</p> </td> <td> <p>209°44'09"</p> </td> <td> <p>22,24</p> </td> </tr> <tr> <td> <p>V10</p> </td> <td> <p>V1</p> </td> <td> <p>8.604.277,315</p> </td> <td> <p>576.242,654</p> </td> <td> <p>131°36'05"</p> </td> <td> <p>56,15</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 755,031m²<br> Perímetro: 242,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Bruta.<br>MUNICÍPIO: Dias D'Ávila - Bahia.<br>LOCALIDADE: Rua 2ª Travessa Boa, s/n, Parque Petrópolis.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.604.293,685</td><td>576.296,366</td><td>147°39'38"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.604.290,709</td><td>576.307,180</td><td>32°20'22"</td><td>62,03</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.604.272,362</td><td>576.246,982</td><td>228°23'55"</td><td>21,17</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.604.253,113</td><td>576.238,148</td><td>150°15'51"</td><td>33,54</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.604.233,582</td><td>576.210,881</td><td>129°16'20"</td><td>4,71</td></tr>
+<tr><td>V6</td><td>V7</td><td>8.604.234,769</td><td>576.206,367</td><td>82°19'20"</td><td>6,05</td></tr>
+<tr><td>V7</td><td>V8</td><td>8.604.240,350</td><td>576.208,713</td><td>97°40'40"</td><td>1,01</td></tr>
+<tr><td>V8</td><td>V9</td><td>8.604.240,116</td><td>576.209,699</td><td>230°43'40"</td><td>29,10</td></tr>
+<tr><td>V9</td><td>V10</td><td>8.604.257,063</td><td>576.233,360</td><td>209°44'09"</td><td>22,24</td></tr>
+<tr><td>V10</td><td>V1</td><td>8.604.277,315</td><td>576.242,654</td><td>131°36'05"</td><td>56,15</td></tr>
+<tr><td colspan="6">Área Total: 755,031m²<br>Perímetro: 242,00m</td></tr>
+</table>

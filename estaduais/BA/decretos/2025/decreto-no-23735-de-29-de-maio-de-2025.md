@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Chaminé de Equilíbrio<br> 			MUNICÍPIO: Floresta Azul - Bahia<br> 			LOCALIDADE: Fazenda Rosana, Gleba A, Ribeirão dos Coquinhos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>423.556,6791</p> 			</td> 			<td> 			<p>8.357.795,7382</p> 			</td> 			<td> 			<p>111°36'30"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>423.563,1871</p> 			</td> 			<td> 			<p>8.357.793,1604</p> 			</td> 			<td> 			<p>201°36'30"</p> 			</td> 			<td> 			<p>8,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>423.560,2410</p> 			</td> 			<td> 			<p>8.357.785,7226</p> 			</td> 			<td> 			<p>291°36'30"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>423.553,7330</p> 			</td> 			<td> 			<p>8.357.788,3004</p> 			</td> 			<td> 			<p>21°36'30"</p> 			</td> 			<td> 			<p>8,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 56,00m²<br> 			Perímetro: 30,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Chaminé de Equilíbrio<br>MUNICÍPIO: Floresta Azul - Bahia<br>LOCALIDADE: Fazenda Rosana, Gleba A, Ribeirão dos Coquinhos</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>423.556,6791</td><td>8.357.795,7382</td><td>111°36'30"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>423.563,1871</td><td>8.357.793,1604</td><td>201°36'30"</td><td>8,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>423.560,2410</td><td>8.357.785,7226</td><td>291°36'30"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>423.553,7330</td><td>8.357.788,3004</td><td>21°36'30"</td><td>8,00</td></tr>
+<tr><td colspan="6">Área: 56,00m²<br>Perímetro: 30,00m</td></tr>
+</table>

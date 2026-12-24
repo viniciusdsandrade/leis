@@ -43,4 +43,16 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Imóvel: Rua Ademir Peixoto, Bairro Praia Grande - DUP PDE 276<br> 			Município: Salvador, Bahia<br> 			Área: 9.251,34m²<br> 			Perímetro: 402,87m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DUP PDE 276</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.576.239,10</p> 			</td> 			<td> 			<p>556.614,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.576.227,06</p> 			</td> 			<td> 			<p>556.678,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.576.196,12</p> 			</td> 			<td> 			<p>556.669,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.576.174,99</p> 			</td> 			<td> 			<p>556.658,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.576.132,75</p> 			</td> 			<td> 			<p>556.559,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.576.152,80</p> 			</td> 			<td> 			<p>556.544,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.576.176,81</p> 			</td> 			<td> 			<p>556.519,60</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Imóvel: Rua Ademir Peixoto, Bairro Praia Grande - DUP PDE 276<br>Município: Salvador, Bahia<br>Área: 9.251,34m²<br>Perímetro: 402,87m</td></tr>
+<tr><td colspan="3">DUP PDE 276</td></tr>
+<tr><td>Vértice</td><td>N(m)</td><td>E(m)</td></tr>
+<tr><td>1</td><td>8.576.239,10</td><td>556.614,44</td></tr>
+<tr><td>2</td><td>8.576.227,06</td><td>556.678,99</td></tr>
+<tr><td>3</td><td>8.576.196,12</td><td>556.669,83</td></tr>
+<tr><td>4</td><td>8.576.174,99</td><td>556.658,71</td></tr>
+<tr><td>5</td><td>8.576.132,75</td><td>556.559,07</td></tr>
+<tr><td>6</td><td>8.576.152,80</td><td>556.544,45</td></tr>
+<tr><td>7</td><td>8.576.176,81</td><td>556.519,60</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, fuso 24</td></tr>
+</table>

@@ -42,8 +42,53 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO I</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: ETA - ESTAÇÃO DE TRATAMENTO DE ÁGUA</p> </td> </tr> <tr> <td colspan="7"> <p>MUNICÍPIO: BREJÕES</p> </td> </tr> <tr> <td colspan="7"> <p>LOCALIDADE: LACIAVENHA</p> </td> </tr> <tr> <td colspan="7"> <p>DATUM: WGS-84</p> </td> </tr> <tr> <td colspan="7"> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td colspan="2"> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td colspan="2"> <p>M02</p> </td> <td> <p>8553027,36</p> </td> <td> <p>415036,15</p> </td> <td> <p>82º 47' 27"</p> </td> <td> <p>60.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td colspan="2"> <p>M03</p> </td> <td> <p>8552947,97</p> </td> <td> <p>415045,98</p> </td> <td> <p>172º 56' 30"</p> </td> <td> <p>80.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td colspan="2"> <p>M04</p> </td> <td> <p>8552940,50</p> </td> <td> <p>414986,45</p> </td> <td> <p>262º 50' 52"</p> </td> <td> <p>60.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td colspan="2"> <p>M05</p> </td> <td> <p>8552946,48</p> </td> <td> <p>414985,45</p> </td> <td> <p>350º 30' 24"</p> </td> <td> <p>6.06m</p> </td> </tr> <tr> <td> <p>M05</p> </td> <td colspan="2"> <p>M06</p> </td> <td> <p>8553008,58</p> </td> <td> <p>414977,66</p> </td> <td> <p>352º 51' 00"</p> </td> <td> <p>62.59m</p> </td> </tr> <tr> <td> <p>M06</p> </td> <td colspan="2"> <p>M01</p> </td> <td> <p>8553019,83</p> </td> <td> <p>414976,62</p> </td> <td> <p>354º 43' 06"</p> </td> <td> <p>11.30m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 279,95.00m</p> </td> <td colspan="2"> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 4.819,83m²    - 0.4820ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: ETA - ESTAÇÃO DE TRATAMENTO DE ÁGUA</td></tr>
+<tr><td colspan="7">MUNICÍPIO: BREJÕES</td></tr>
+<tr><td colspan="7">LOCALIDADE: LACIAVENHA</td></tr>
+<tr><td colspan="7">DATUM: WGS-84</td></tr>
+<tr><td colspan="7">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td colspan="2">Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td colspan="2">M02</td><td>8553027,36</td><td>415036,15</td><td>82º 47' 27"</td><td>60.00m</td></tr>
+<tr><td>M02</td><td colspan="2">M03</td><td>8552947,97</td><td>415045,98</td><td>172º 56' 30"</td><td>80.00m</td></tr>
+<tr><td>M03</td><td colspan="2">M04</td><td>8552940,50</td><td>414986,45</td><td>262º 50' 52"</td><td>60.00m</td></tr>
+<tr><td>M04</td><td colspan="2">M05</td><td>8552946,48</td><td>414985,45</td><td>350º 30' 24"</td><td>6.06m</td></tr>
+<tr><td>M05</td><td colspan="2">M06</td><td>8553008,58</td><td>414977,66</td><td>352º 51' 00"</td><td>62.59m</td></tr>
+<tr><td>M06</td><td colspan="2">M01</td><td>8553019,83</td><td>414976,62</td><td>354º 43' 06"</td><td>11.30m</td></tr>
+<tr><td colspan="2">Perímetro = 279,95.00m</td><td colspan="2"></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 4.819,83m² - 0.4820ha</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: EEAT2 - ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA 2</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO: BREJÕES</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE: PURRÃO</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM: WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8552777,34</p> </td> <td> <p>416360,58</p> </td> <td> <p>135º 19' 23"</p> </td> <td> <p>26.34m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8552759,03</p> </td> <td> <p>416343,56</p> </td> <td> <p>222º 54' 32"</p> </td> <td> <p>25.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8552777,75</p> </td> <td> <p>416325,05</p> </td> <td> <p>315º 19' 23"</p> </td> <td> <p>26.33m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8552796,07</p> </td> <td> <p>416342,06</p> </td> <td> <p>42º 52' 35"</p> </td> <td> <p>25.00m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 102.66m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total  = 657.71m²    - 0.0658ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: EEAT2 - ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA 2</td></tr>
+<tr><td colspan="6">MUNICÍPIO: BREJÕES</td></tr>
+<tr><td colspan="6">LOCALIDADE: PURRÃO</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8552777,34</td><td>416360,58</td><td>135º 19' 23"</td><td>26.34m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8552759,03</td><td>416343,56</td><td>222º 54' 32"</td><td>25.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8552777,75</td><td>416325,05</td><td>315º 19' 23"</td><td>26.33m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8552796,07</td><td>416342,06</td><td>42º 52' 35"</td><td>25.00m</td></tr>
+<tr><td colspan="2">Perímetro = 102.66m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 657.71m² - 0.0658ha</td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO III</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL :CAPITAÇÃO</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO : BREJÕES</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE : FAZENDA RAPADURA</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM : WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL : 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8546648,73</p> </td> <td> <p>415171,94</p> </td> <td> <p>161º 27' 23"</p> </td> <td> <p>10.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8546637,60</p> </td> <td> <p>415138,75</p> </td> <td> <p>251º 27' 42"</p> </td> <td> <p>35.01m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8546647,09</p> </td> <td> <p>415135,58</p> </td> <td> <p>341º 31' 44"</p> </td> <td> <p>10.01m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8546658,21</p> </td> <td> <p>415168,76</p> </td> <td> <p>71º 28' 19"</p> </td> <td> <p>34.99m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 90.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área total = 350.08m²    - 0.0350ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL :CAPITAÇÃO</td></tr>
+<tr><td colspan="6">MUNICÍPIO : BREJÕES</td></tr>
+<tr><td colspan="6">LOCALIDADE : FAZENDA RAPADURA</td></tr>
+<tr><td colspan="6">DATUM : WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL : 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8546648,73</td><td>415171,94</td><td>161º 27' 23"</td><td>10.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8546637,60</td><td>415138,75</td><td>251º 27' 42"</td><td>35.01m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8546647,09</td><td>415135,58</td><td>341º 31' 44"</td><td>10.01m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8546658,21</td><td>415168,76</td><td>71º 28' 19"</td><td>34.99m</td></tr>
+<tr><td colspan="2">Perímetro = 90.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área total = 350.08m² - 0.0350ha</td><td></td><td></td><td></td></tr>
+</table>

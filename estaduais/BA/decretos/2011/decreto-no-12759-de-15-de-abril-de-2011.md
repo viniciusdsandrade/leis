@@ -44,24 +44,66 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="5"> <p>HELIÓPOLIS - CAMBOATÃ</p> <p>Área - 49,00m²</p> <p>POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>576469,5</p> </td> <td> <p>8822116,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>576462,5</p> </td> <td> <p>8822116,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>576462,5</p> </td> <td> <p>8822109,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>576469,5</p> </td> <td> <p>8822109,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">HELIÓPOLIS - CAMBOATÃ<br>Área - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>576469,5</td><td>8822116,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>576462,5</td><td>8822116,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>576462,5</td><td>8822109,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>576469,5</td><td>8822109,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="5"> <p>HELIÓPOLIS - CAMBOATÃ</p> <p>Área - 49,00m²</p> <p>RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>576233,5</p> </td> <td> <p>8822467,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>576226,5</p> </td> <td> <p>8822467,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>576226,5</p> </td> <td> <p>8822460,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>576233,5</p> </td> <td> <p>8822460,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">HELIÓPOLIS - CAMBOATÃ<br>Área - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>576233,5</td><td>8822467,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>576226,5</td><td>8822467,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>576226,5</td><td>8822460,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>576233,5</td><td>8822460,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="5"> <p>HELIÓPOLIS - GALINHA MORTA</p> <p>Área - 49,00m²</p> <p>POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>576469,5</p> </td> <td> <p>8822116,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>576462,5</p> </td> <td> <p>8822116,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>576462,5</p> </td> <td> <p>8822109,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>576469,5</p> </td> <td> <p>8822109,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">HELIÓPOLIS - GALINHA MORTA<br>Área - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>576469,5</td><td>8822116,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>576462,5</td><td>8822116,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>576462,5</td><td>8822109,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>576469,5</td><td>8822109,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> <tbody> <tr> <td colspan="5"> <p>HELIÓPOLIS - GALINHA MORTA</p> <p>Área - 49,00m²</p> <p>RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>576233,5</p> </td> <td> <p>8822467,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>576226,5</p> </td> <td> <p>8822467,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>576226,5</p> </td> <td> <p>8822460,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>576233,5</p> </td> <td> <p>8822460,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">HELIÓPOLIS - GALINHA MORTA<br>Área - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>576233,5</td><td>8822467,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>576226,5</td><td>8822467,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>576226,5</td><td>8822460,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>576233,5</td><td>8822460,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table> <tbody> <tr> <td colspan="5"> <p>HELIÓPOLIS - MASSARANDUBA</p> <p>Área - 49,00m²</p> <p>POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>576469,5</p> </td> <td> <p>8822116,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>576462,5</p> </td> <td> <p>8822116,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>576462,5</p> </td> <td> <p>8822109,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>576469,5</p> </td> <td> <p>8822109,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">HELIÓPOLIS - MASSARANDUBA<br>Área - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>576469,5</td><td>8822116,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>576462,5</td><td>8822116,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>576462,5</td><td>8822109,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>576469,5</td><td>8822109,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table> <tbody> <tr> <td colspan="5"> <p>HELIÓPOLIS - MASSARANDUBA</p> <p>Área - 49,00m²</p> <p>RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>576233,5</p> </td> <td> <p>8822467,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>576226,5</p> </td> <td> <p>8822467,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>576226,5</p> </td> <td> <p>8822460,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>576233,5</p> </td> <td> <p>8822460,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">HELIÓPOLIS - MASSARANDUBA<br>Área - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>576233,5</td><td>8822467,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>576226,5</td><td>8822467,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>576226,5</td><td>8822460,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>576233,5</td><td>8822460,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

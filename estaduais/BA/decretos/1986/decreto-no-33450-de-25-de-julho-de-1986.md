@@ -42,4 +42,18 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 25 de julho de 1986.
 
 ## ANEXO I — LIMITES PERCENTUAIS MÁXIMOS PARA OONCESSÃO DAS GRATIFICACCES POR RTI E CET
 
-<table> <tbody> <tr> <td> <p>CARGOS EM COMISSÃO</p> </td> <td> <p>RTI</p> </td> <td> <p>CET</p> </td> </tr> <tr> <td> <p>I - Diretor</p> </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>a) Diretor Geral de Unidade de 1º e 2º Graus, símbolo 4-C</p> </td> <td> <p>150%</p> </td> <td> <p>125%</p> </td> </tr> <tr> <td> <p>b) Diretor de Unidade de Ensino de 1º ou 2º graus, símbolo 5—C</p> </td> <td> <p>140%</p> </td> <td> <p>115%</p> </td> </tr> <tr> <td> <p>c) Diretor de Unidade de Ensino de 1º grau, nível II, símbolo 7-C</p> </td> <td> <p>130%</p> </td> <td> <p>105%</p> </td> </tr> <tr> <td> <p>d) Diretor de Unidade de Ensino de 1º grau, nível I, símbolo 9-C,com mais de 10 classes</p> </td> <td> <p>120%</p> </td> <td> <p>100%</p> </td> </tr> <tr> <td> <p>e) Diretor de Unidade de Ensino de 1º grau, nível I, símbolo 9-C com 08 a 10 classes</p> </td> <td> <p>110%</p> </td> <td> <p>90%</p> </td> </tr> <tr> <td> <p>f) Diretor de Unidade de Ensino de 1º grau, nível I, símbolo 9-C com até 07 classes</p> </td> <td> <p>100%</p> </td> <td> <p>80%</p> </td> </tr> <tr> <td> <p>II - Vice-Diretor</p> </td> <td> <p>-</p> </td> <td>  </td> </tr> <tr> <td> <p>a) Vice-Diretor de Unidade de Ensino de 1º e 2º graus, símbolo 6-C</p> </td> <td> <p>-</p> </td> <td> <p>80%</p> </td> </tr> <tr> <td> <p>b) Vice-Diretor de Unidade de Ensino de 1º grau, nível II, símbolo 8-C</p> </td> <td> <p>-</p> </td> <td> <p>70%</p> </td> </tr> <tr> <td> <p>c) Vice-Diretor de Unidade de Ensino de 1º grau, nível I, com mais de 10 classes, símbolo 10-C</p> </td> <td> <p>-</p> </td> <td> <p>60%</p> </td> </tr> <tr> <td> <p>d) Vice-Diretor de Unidade de Ensino de 1º grau, nível I, ocm 08 a 10 classes, símbolo 10-C</p> </td> <td> <p>-</p> </td> <td> <p>50%</p> </td> </tr> <tr> <td> <p>e) Vice-Diretor de Unidade de Ensino de 1º grau, nível I, ocm até 07 classes, símbolo 10-C</p> </td> <td> <p>-</p> </td> <td> <p>40%</p> </td> </tr> </tbody> </table>
+| CARGOS EM COMISSÃO | RTI | CET |
+| --- | --- | --- |
+| I - Diretor |  |  |
+| a) Diretor Geral de Unidade de 1º e 2º Graus, símbolo 4-C | 150% | 125% |
+| b) Diretor de Unidade de Ensino de 1º ou 2º graus, símbolo 5—C | 140% | 115% |
+| c) Diretor de Unidade de Ensino de 1º grau, nível II, símbolo 7-C | 130% | 105% |
+| d) Diretor de Unidade de Ensino de 1º grau, nível I, símbolo 9-C,com mais de 10 classes | 120% | 100% |
+| e) Diretor de Unidade de Ensino de 1º grau, nível I, símbolo 9-C com 08 a 10 classes | 110% | 90% |
+| f) Diretor de Unidade de Ensino de 1º grau, nível I, símbolo 9-C com até 07 classes | 100% | 80% |
+| II - Vice-Diretor | - |  |
+| a) Vice-Diretor de Unidade de Ensino de 1º e 2º graus, símbolo 6-C | - | 80% |
+| b) Vice-Diretor de Unidade de Ensino de 1º grau, nível II, símbolo 8-C | - | 70% |
+| c) Vice-Diretor de Unidade de Ensino de 1º grau, nível I, com mais de 10 classes, símbolo 10-C | - | 60% |
+| d) Vice-Diretor de Unidade de Ensino de 1º grau, nível I, ocm 08 a 10 classes, símbolo 10-C | - | 50% |
+| e) Vice-Diretor de Unidade de Ensino de 1º grau, nível I, ocm até 07 classes, símbolo 10-C | - | 40% |

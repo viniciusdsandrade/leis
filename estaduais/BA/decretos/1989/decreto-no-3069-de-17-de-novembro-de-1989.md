@@ -34,4 +34,21 @@ ANTONIO CARLOS DA SILVA BARRETO
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p>POSTO/GRADUAÇÃO</p> </td> <td> <p>%</p> </td> </tr> <tr> <td> <p>Coronel</p> </td> <td> <p>150,00</p> </td> </tr> <tr> <td> <p>Tenente coronel</p> </td> <td> <p>140,00</p> </td> </tr> <tr> <td> <p>Major</p> </td> <td> <p>140,00</p> </td> </tr> <tr> <td> <p>Capitão</p> </td> <td> <p>120,00</p> </td> </tr> <tr> <td> <p>Primeiro Tenente</p> </td> <td> <p>120,00</p> </td> </tr> <tr> <td> <p>Segundo Tenente</p> </td> <td> <p>120,00</p> </td> </tr> <tr> <td> <p>Aspirante Oficial</p> </td> <td> <p>80,00</p> </td> </tr> <tr> <td> <p>Aluno Oficial</p> </td> <td> <p>0,00</p> </td> </tr> <tr> <td> <p>Sub-Tenente</p> </td> <td> <p>120,00</p> </td> </tr> <tr> <td> <p>Primeiro Sargento</p> </td> <td> <p>100,00</p> </td> </tr> <tr> <td> <p>Segundo Sargento</p> </td> <td> <p>100,00</p> </td> </tr> <tr> <td> <p>Terceiro Sargento</p> </td> <td> <p>100,00</p> </td> </tr> <tr> <td> <p>Cabo</p> </td> <td> <p>97,53</p> </td> </tr> <tr> <td> <p>Soldado 1º Classe</p> </td> <td> <p>97,50</p> </td> </tr> <tr> <td> <p>Soldado 2º Classe</p> </td> <td> <p>97,50</p> </td> </tr> <tr> <td> <p>Recruta</p> </td> <td> <p>0,00</p> </td> </tr> </tbody> </table>
+| POSTO/GRADUAÇÃO | % |
+| --- | --- |
+| Coronel | 150,00 |
+| Tenente coronel | 140,00 |
+| Major | 140,00 |
+| Capitão | 120,00 |
+| Primeiro Tenente | 120,00 |
+| Segundo Tenente | 120,00 |
+| Aspirante Oficial | 80,00 |
+| Aluno Oficial | 0,00 |
+| Sub-Tenente | 120,00 |
+| Primeiro Sargento | 100,00 |
+| Segundo Sargento | 100,00 |
+| Terceiro Sargento | 100,00 |
+| Cabo | 97,53 |
+| Soldado 1º Classe | 97,50 |
+| Soldado 2º Classe | 97,50 |
+| Recruta | 0,00 |

@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			IMÓVEL: Chaminé de Equilíbrio 01<br> 			MUNICÍPIO: Mata de São João - Bahia<br> 			LOCALIDADE: Fazenda Praia do Forte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. E (m)</p> 			</td> 			<td> 			<p>Coord. N (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>603.934,7513</p> 			</td> 			<td> 			<p>8.611.603,3652</p> 			</td> 			<td> 			<p>142°20'42''</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>603.937,8058</p> 			</td> 			<td> 			<p>8.611.599,4067</p> 			</td> 			<td> 			<p>232°24'17''</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>603.933,8441</p> 			</td> 			<td> 			<p>8.611.596,3563</p> 			</td> 			<td> 			<p>322°20'42''</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>603.930,7896</p> 			</td> 			<td> 			<p>8.611.600,3148</p> 			</td> 			<td> 			<p>52°24'17''</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 25,00m²<br> 			Perímetro: 20,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>IMÓVEL: Chaminé de Equilíbrio 01<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Fazenda Praia do Forte</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. E (m)</td><td>Coord. N (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>603.934,7513</td><td>8.611.603,3652</td><td>142°20'42''</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>603.937,8058</td><td>8.611.599,4067</td><td>232°24'17''</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>603.933,8441</td><td>8.611.596,3563</td><td>322°20'42''</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>603.930,7896</td><td>8.611.600,3148</td><td>52°24'17''</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 25,00m²<br>Perímetro: 20,00m</td></tr>
+</table>

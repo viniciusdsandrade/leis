@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: Rede Coletora de Esgoto</p>  <p>MUNICÍPIO: Itamarajú - Bahia</p>  <p>LOCALIDADE: Rua Buerarema, nº 650, Cristo Redentor.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Ângulo Interno</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.116.878,1600</p> </td> <td> <p>442.397,4800</p> </td> <td> <p>90º00'00" </p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.116.879,0200</p> </td> <td> <p>442.397,9900</p> </td> <td> <p>90º00'00" </p> </td> <td> <p>22,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.116.890,2200</p> </td> <td> <p>442.397,0500</p> </td> <td> <p>90º00'00" </p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.116.889,3600</p> </td> <td> <p>442.378,5400</p> </td> <td> <p>90º00'00" </p> </td> <td> <p>22,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 22,00m² Perímetro: 46,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itamarajú - Bahia<br>LOCALIDADE: Rua Buerarema, nº 650, Cristo Redentor.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Ângulo Interno</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.116.878,1600</td><td>442.397,4800</td><td>90º00'00"</td><td>1,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.116.879,0200</td><td>442.397,9900</td><td>90º00'00"</td><td>22,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.116.890,2200</td><td>442.397,0500</td><td>90º00'00"</td><td>1,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.116.889,3600</td><td>442.378,5400</td><td>90º00'00"</td><td>22,00</td></tr>
+<tr><td colspan="6">Área Total: 22,00m² Perímetro: 46,00m</td></tr>
+</table>

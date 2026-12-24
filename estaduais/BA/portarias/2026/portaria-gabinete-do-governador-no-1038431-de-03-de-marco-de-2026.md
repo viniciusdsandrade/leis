@@ -17,7 +17,9 @@ PORTARIA Nº 01038431 DE 03 DE MARÇO DE 2026
 
 **O(A) Chefe de Gabinete do Governador do(a) GABINETE DO GOVERNADOR - GAB GOV,** no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994, resolve averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) GAB GOV, o tempo de serviço prestado à Administração Pública:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Poder/Esfera</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92130915</p> 			</td> 			<td> 			<p>MAYARA RUBIA DE JESUS AQUINO FIACCONE</p> 			</td> 			<td> 			<p>Assistente IV/Qd Espec</p> 			</td> 			<td> 			<p>SEC</p> 			</td> 			<td> 			<p>Executivo/Estado</p> 			</td> 			<td> 			<p>01.11.2012</p> 			</td> 			<td> 			<p>10.06.2023</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim |
+| --- | --- | --- | --- | --- | --- | --- |
+| 92130915 | MAYARA RUBIA DE JESUS AQUINO FIACCONE | Assistente IV/Qd Espec | SEC | Executivo/Estado | 01.11.2012 | 10.06.2023 |
 
 Finalidade: ADICIONAL TEMPO DE SERVIÇO.
 

@@ -42,4 +42,15 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO ÚNICO </p>   <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA-BOOSTER</p>   <p>MUNICÍPIO: PINDOBAÇU</p>   <p>LOCALIDADE: SEDE</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte</p>   </td>   <td>   <p>Coord. Este</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p>(m)</p>   </td>   <td>   <p>(m)</p>   </td>   <td>   <p> </p>   </td>   <td>   <p>(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8805732,03</p>   </td>   <td>   <p>348471,56</p>   </td>   <td>   <p>105º33'43"</p>   </td>   <td>   <p>21,77</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8805723,96</p>   </td>   <td>   <p>    348469,87</p>   </td>   <td>   <p>191º51'42"</p>   </td>   <td>   <p>8,25</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8805728,59</p>   </td>   <td>   <p>    348448,38</p>   </td>   <td>   <p>282º09'35"</p>   </td>   <td>   <p>21,98</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8805737,87</p>   </td>   <td>   <p>    348450,58</p>   </td>   <td>   <p>13º23'24"</p>   </td>   <td>   <p>9,54</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td>   <p>61,54m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>194,42 m²</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p>0,019442 Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA-BOOSTER<br>MUNICÍPIO: PINDOBAÇU<br>LOCALIDADE: SEDE<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td></td><td></td><td>(m)</td><td>(m)</td><td></td><td>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8805732,03</td><td>348471,56</td><td>105º33'43"</td><td>21,77</td></tr>
+<tr><td>M02</td><td>M03</td><td>8805723,96</td><td>348469,87</td><td>191º51'42"</td><td>8,25</td></tr>
+<tr><td>M03</td><td>M04</td><td>8805728,59</td><td>348448,38</td><td>282º09'35"</td><td>21,98</td></tr>
+<tr><td>M04</td><td>M01</td><td>8805737,87</td><td>348450,58</td><td>13º23'24"</td><td>9,54</td></tr>
+<tr><td>Perímetro:</td><td>61,54m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>194,42 m²</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>0,019442 Ha</td><td></td><td></td><td></td><td></td></tr>
+</table>

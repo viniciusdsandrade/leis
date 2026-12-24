@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE D<br> 			MUNICÍPIO: Ribeira do Pombal - Bahia<br> 			LOCALIDADE: Fazenda Caboré</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>550.868,452</p> 			</td> 			<td> 			<p>8.799.658,514</p> 			</td> 			<td> 			<p>29,95</p> 			</td> 			<td> 			<p>166°17'27"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>550.875,550</p> 			</td> 			<td> 			<p>8.799.629,417</p> 			</td> 			<td> 			<p>33,98</p> 			</td> 			<td> 			<p>255°49'14"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>550.842,616</p> 			</td> 			<td> 			<p>8.799.621,096</p> 			</td> 			<td> 			<p>30,47</p> 			</td> 			<td> 			<p>346°16'05"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>550.835,383</p> 			</td> 			<td> 			<p>8.799.650,695</p> 			</td> 			<td> 			<p>33,98</p> 			</td> 			<td> 			<p>  76°41'49"</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.026,35m²<br> 			Perímetro: 128,38m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Esgoto - EEE D<br>MUNICÍPIO: Ribeira do Pombal - Bahia<br>LOCALIDADE: Fazenda Caboré</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Distância (m)</td><td>Azimute</td></tr>
+<tr><td>V1</td><td>V2</td><td>550.868,452</td><td>8.799.658,514</td><td>29,95</td><td>166°17'27"</td></tr>
+<tr><td>V2</td><td>V3</td><td>550.875,550</td><td>8.799.629,417</td><td>33,98</td><td>255°49'14"</td></tr>
+<tr><td>V3</td><td>V4</td><td>550.842,616</td><td>8.799.621,096</td><td>30,47</td><td>346°16'05"</td></tr>
+<tr><td>V4</td><td>V1</td><td>550.835,383</td><td>8.799.650,695</td><td>33,98</td><td>76°41'49"</td></tr>
+<tr><td colspan="6">Área: 1.026,35m²<br>Perímetro: 128,38m</td></tr>
+</table>

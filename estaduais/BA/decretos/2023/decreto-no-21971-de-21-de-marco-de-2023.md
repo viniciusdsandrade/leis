@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			LOCALIDADE: Rua Belmiro Gomes de Souza, s/n<br> 			MUNICÍPIO: Palmeiras - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Ponto</strong></p> 			</td> 			<td> 			<p>Coord. Norte<br> 			(m)</p> 			</td> 			<td> 			<p>Coord. Leste<br> 			(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8615230,41</p> 			</td> 			<td> 			<p>218405,58</p> 			</td> 			<td> 			<p>165°46'1,87"</p> 			</td> 			<td> 			<p>103,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8615129,68</p> 			</td> 			<td> 			<p>218431,13</p> 			</td> 			<td> 			<p>265°12'42,75"</p> 			</td> 			<td> 			<p>122,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8615119,46</p> 			</td> 			<td> 			<p>218309,12</p> 			</td> 			<td> 			<p>342°27'43,85"</p> 			</td> 			<td> 			<p>105,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8615220,18</p> 			</td> 			<td> 			<p>218277,29</p> 			</td> 			<td> 			<p>85°26'26,92"</p> 			</td> 			<td> 			<p>128,70</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 460,70m<br> 			Área Total: 12.900,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>LOCALIDADE: Rua Belmiro Gomes de Souza, s/n<br>MUNICÍPIO: Palmeiras - Bahia</td></tr>
+<tr><td><strong>Ponto</strong></td><td>Coord. Norte<br>(m)</td><td>Coord. Leste<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8615230,41</td><td>218405,58</td><td>165°46'1,87"</td><td>103,92</td></tr>
+<tr><td>P-02</td><td>8615129,68</td><td>218431,13</td><td>265°12'42,75"</td><td>122,44</td></tr>
+<tr><td>P-03</td><td>8615119,46</td><td>218309,12</td><td>342°27'43,85"</td><td>105,63</td></tr>
+<tr><td>P-04</td><td>8615220,18</td><td>218277,29</td><td>85°26'26,92"</td><td>128,70</td></tr>
+<tr><td colspan="5">Perímetro: 460,70m<br>Área Total: 12.900,00m²</td></tr>
+</table>

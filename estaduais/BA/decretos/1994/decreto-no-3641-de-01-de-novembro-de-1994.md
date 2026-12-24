@@ -22,7 +22,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na Secretaria da Segurança Pública, na forma abaixo indicada, os custos das seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNID. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>20.02</p>   </td>   <td>   <p>06301742.855</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>17.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06070212.003</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>18.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>35.000</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 20.02 | 06301742.855 | 3.4.90.30 | 00 | 17.000 |
+|  |  | 3.4.90.39 | 00 |  |
+|  | 06070212.003 | 3.4.90.39 | 00 | 18.000 |
+|  |  | 3.4.90.30 | 00 |  |
+|  |  | 3.4.90.33 | 00 |  |
+|  |  |  | TOTAL | 35.000 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

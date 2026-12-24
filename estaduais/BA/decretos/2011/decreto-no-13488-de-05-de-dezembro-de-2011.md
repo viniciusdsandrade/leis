@@ -42,4 +42,15 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="7">   <p><strong>ANEXO ÚNICO</strong></p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA 4 /   RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - 50,00m³/ RESERVATÓRIO APOIADO DE   DISTRIBUIÇÃO - 100,00m³</p>   <p>MUNICÍPIO: CACULÉ</p>   <p>LOCALIDADE: VÁRZEA GRANDE</p>   <p>DATUM: SAD-69</p>   <p>MERID CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte</p>   </td>   <td colspan="2">   <p>Coord. Este</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8405548,66</p>   </td>   <td colspan="2">   <p>776093,02</p>   </td>   <td>   <p>91º34'40"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8405519,64</p>   </td>   <td colspan="2">   <p>776092,22</p>   </td>   <td>   <p>181º34'40"</p>   </td>   <td>   <p>29,02</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8405520,47</p>   </td>   <td colspan="2">   <p>776062,23</p>   </td>   <td>   <p>271º34'40"</p>   </td>   <td>   <p>30,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8405549,48</p>   </td>   <td colspan="2">   <p>776063,03</p>   </td>   <td>   <p>1º34'40"</p>   </td>   <td>   <p>29,02</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>Perímetro: 118,05m</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área Total: 870,68m²</p>   </td>   <td colspan="3">   <p>0,087068 Ha</p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td colspan="7">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA 4 / RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - 50,00m³/ RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO - 100,00m³<br>MUNICÍPIO: CACULÉ<br>LOCALIDADE: VÁRZEA GRANDE<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte</td><td colspan="2">Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8405548,66</td><td colspan="2">776093,02</td><td>91º34'40"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8405519,64</td><td colspan="2">776092,22</td><td>181º34'40"</td><td>29,02</td></tr>
+<tr><td>M03</td><td>M04</td><td>8405520,47</td><td colspan="2">776062,23</td><td>271º34'40"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8405549,48</td><td colspan="2">776063,03</td><td>1º34'40"</td><td>29,02</td></tr>
+<tr><td colspan="7">Perímetro: 118,05m</td></tr>
+<tr><td colspan="4">Área Total: 870,68m²</td><td colspan="3">0,087068 Ha</td></tr>
+<tr></tr>
+</table>

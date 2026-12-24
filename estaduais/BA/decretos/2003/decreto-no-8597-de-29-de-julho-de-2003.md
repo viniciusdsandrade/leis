@@ -28,7 +28,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p><strong>MUNICÍPIO</strong></p>   </td>   <td>   <p><strong>DECRETO N</strong><strong>os</strong></p>   </td>  </tr>  <tr>   <td>   <p>Araci</p>   </td>   <td>   <p>646, de 25 de junho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Belo Campo</p>   </td>   <td>   <p>06, de 03 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Caetanos</p>   </td>   <td>   <p>33, de 18 de junho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Ibiquera</p>   </td>   <td>   <p>171, de 18 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Igaporã</p>   </td>   <td>   <p>45, de 21 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Maracás</p>   </td>   <td>   <p>215, de 16 de julho de 2003</p>   </td>  </tr>   </table>
+| **MUNICÍPIO** | **DECRETO Nos** |
+| --- | --- |
+| Araci | 646, de 25 de junho de 2003 |
+| Belo Campo | 06, de 03 de julho de 2003 |
+| Caetanos | 33, de 18 de junho de 2003 |
+| Ibiquera | 171, de 18 de julho de 2003 |
+| Igaporã | 45, de 21 de julho de 2003 |
+| Maracás | 215, de 16 de julho de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

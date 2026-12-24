@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Rio do Antônio - Bahia<br> LOCALIDADE: Rua Francisco Prates, s/n, Bairro Centro</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>815445,82</p> </td> <td> <p>8404767,96</p> </td> <td> <p>287°43'27''</p> </td> <td> <p>5,30</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>815440,72</p> </td> <td> <p>8404769,59</p> </td> <td> <p>359°26'35''</p> </td> <td> <p>15,43</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>815440,57</p> </td> <td> <p>8404785,02</p> </td> <td> <p>78°57'33''</p> </td> <td> <p>5,01</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>815445,49</p> </td> <td> <p>8404785,98</p> </td> <td> <p>178°57'03''</p> </td> <td> <p>18,02</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 83,07m²<br> Perímetro: 43,75m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Rio do Antônio - Bahia<br>LOCALIDADE: Rua Francisco Prates, s/n, Bairro Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>815445,82</td><td>8404767,96</td><td>287°43'27''</td><td>5,30</td></tr>
+<tr><td>V2</td><td>V3</td><td>815440,72</td><td>8404769,59</td><td>359°26'35''</td><td>15,43</td></tr>
+<tr><td>V3</td><td>V4</td><td>815440,57</td><td>8404785,02</td><td>78°57'33''</td><td>5,01</td></tr>
+<tr><td>V4</td><td>V1</td><td>815445,49</td><td>8404785,98</td><td>178°57'03''</td><td>18,02</td></tr>
+<tr><td colspan="6">Área Total: 83,07m²<br>Perímetro: 43,75m</td></tr>
+</table>

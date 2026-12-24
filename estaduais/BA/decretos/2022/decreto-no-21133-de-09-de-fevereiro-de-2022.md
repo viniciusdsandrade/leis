@@ -47,4 +47,13 @@ Eures Ribeiro Pereira
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 3.100,372m²<br> 			LOCALIDADE: Rua 08, Loteamento Nova Vida<br> 			MUNICÍPIO: Adustina - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste<br> 			(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-P-01</p> 			</td> 			<td> 			<p>8.834.768,415</p> 			</td> 			<td> 			<p>597.217,025</p> 			</td> 			<td> 			<p>140°29'47"</p> 			</td> 			<td> 			<p>47,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-P-02</p> 			</td> 			<td> 			<p>8.834.731,586</p> 			</td> 			<td> 			<p>597.247,388</p> 			</td> 			<td> 			<p>230°26'55"</p> 			</td> 			<td> 			<p>65,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-P-03</p> 			</td> 			<td> 			<p>8.834.690,040</p> 			</td> 			<td> 			<p>597.197,082</p> 			</td> 			<td> 			<p>321°00'01"</p> 			</td> 			<td> 			<p>31,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-P-04</p> 			</td> 			<td> 			<p>8.834.714,635</p> 			</td> 			<td> 			<p>597.177,165</p> 			</td> 			<td> 			<p>321°00'01"</p> 			</td> 			<td> 			<p>15,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-P-05</p> 			</td> 			<td> 			<p>8.834.727,045</p> 			</td> 			<td> 			<p>597.167,116</p> 			</td> 			<td> 			<p>50°20'39"</p> 			</td> 			<td> 			<p>64,83</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro:  225,317m<br> 			Área Total: 3.100,372m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 3.100,372m²<br>LOCALIDADE: Rua 08, Loteamento Nova Vida<br>MUNICÍPIO: Adustina - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>V-P-01</td><td>8.834.768,415</td><td>597.217,025</td><td>140°29'47"</td><td>47,73</td></tr>
+<tr><td>V-P-02</td><td>8.834.731,586</td><td>597.247,388</td><td>230°26'55"</td><td>65,24</td></tr>
+<tr><td>V-P-03</td><td>8.834.690,040</td><td>597.197,082</td><td>321°00'01"</td><td>31,65</td></tr>
+<tr><td>V-P-04</td><td>8.834.714,635</td><td>597.177,165</td><td>321°00'01"</td><td>15,97</td></tr>
+<tr><td>V-P-05</td><td>8.834.727,045</td><td>597.167,116</td><td>50°20'39"</td><td>64,83</td></tr>
+<tr><td colspan="5">Perímetro: 225,317m<br>Área Total: 3.100,372m²</td></tr>
+</table>

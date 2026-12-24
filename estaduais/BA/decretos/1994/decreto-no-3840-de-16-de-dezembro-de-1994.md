@@ -22,15 +22,29 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, no Orçamento Fiscal, nos Encargos Gerais do Estado/DEPAT/Outros Encargos, o crédito suplementar no valor de R$1.270.000,00 (hum milhão, duzentos e setenta mil reais), a ser consignado ao projeto e atividade a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>22.05</p>   </td>   <td>   <p>03080311.948</p>   </td>   <td>   <p>4.9.00.00</p>   </td>   <td>   <p>270.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15844922.975</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.270.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 22.05 | 03080311.948 | 4.9.00.00 | 270.000 |
+|  | 15844922.975 | 3.4.00.00 | 1.000.000 |
+|  |  | TOTAL | 1.270.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>22.05</p>   </td>   <td>   <p>03080311.948</p>   </td>   <td>   <p>4.9.12.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>270.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15844922.975</p>   </td>   <td>   <p>3.4.90.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.270.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 22.05 | 03080311.948 | 4.9.12.41 | 00 | 270.000 |
+|  | 15844922.975 | 3.4.90.41 | 00 | 1.000.000 |
+|  |  |  | TOTAL | 1.270.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo à atividade a seguir mencionada:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>22.05</p>   </td>   <td>   <p>03090421.960</p>   </td>   <td>   <p>4.9.12.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>270.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03070212.967</p>   </td>   <td>   <p>3.4.90.91</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03091831.943</p>   </td>   <td>   <p>4.9.12.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>300.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03080351.939</p>   </td>   <td>   <p>4.6.90.65</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.270.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 22.05 | 03090421.960 | 4.9.12.41 | 00 | 270.000 |
+|  | 03070212.967 | 3.4.90.91 | 00 | 500.000 |
+|  | 03091831.943 | 4.9.12.41 | 00 | 300.000 |
+|  | 03080351.939 | 4.6.90.65 | 00 | 200.000 |
+|  |  |  | TOTAL | 1.270.000 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

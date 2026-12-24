@@ -52,4 +52,24 @@ Anexo I-A acrescido pelo art. 1º do Decreto nº 8.605, de 01 de agosto de 2003 
 
 Indicadores Especiais de Resultados
 
-<table> <tbody> <tr> <td> <p>Elaboração de informações em Ação Direta de Inconstitucionalidade ou Argüição de Descumprimento de Preceito Fundamental</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>Elaboração de petição inicial de Ação Direta de Inconstitucionalidade ou Argüição de Descumprimento de Preceito Fundamental</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>Propositura de ação de natureza mandamental</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>Manifestação sobre exceção de pré-executividade</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Argüição de fraude à execução</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Informação da existência de bens em processo de inventário, separação judicial, divórcio ou outros relacionados com a cobrança do ITD, com vistas à recuperação de crédito fiscal</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Atuação de que resulte bloqueio de valores, depósito judicial ou indisponibilidade de bens</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Propositura de ações de Depósito, Busca e Apreensão ou outra de natureza cautelar</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Impugnação a embargos do devedor</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Interposição de recurso extraordinário ou de representação ao CONSEF</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Propositura de embargos do devedor</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Requerimento de inventário de interesse do Estado</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Impugnação de avaliação de bem penhorado</p> </td> <td> <p>5</p> </td> </tr> <tr> <td> <p>Impugnação a valor de causa ou a pedido de assistência judiciária</p> </td> <td> <p>5</p> </td> </tr> <tr> <td> <p>Postulação de antecipação de tutela</p> </td> <td> <p>5</p> </td> </tr> <tr> <td> <p>Atuação extrajudicial de que resulte recuperação de crédito tributário</p> </td> <td> <p>5</p> </td> </tr> <tr> <td> <p>Atuação de que resulte baixa de auto de infração</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>Atuação de que resulte arresto ou penhora</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>Manifestação sobre parcelamento de pagamento de crédito tributário</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>Impugnação à avaliação de bem em processo sujeito à cobrança do ITD</p> </td> <td> <p>2</p> </td> </tr> </tbody> </table>
+| Elaboração de informações em Ação Direta de Inconstitucionalidade ou Argüição de Descumprimento de Preceito Fundamental | 15 |
+| --- | --- |
+| Elaboração de petição inicial de Ação Direta de Inconstitucionalidade ou Argüição de Descumprimento de Preceito Fundamental | 15 |
+| Propositura de ação de natureza mandamental | 15 |
+| Manifestação sobre exceção de pré-executividade | 10 |
+| Argüição de fraude à execução | 10 |
+| Informação da existência de bens em processo de inventário, separação judicial, divórcio ou outros relacionados com a cobrança do ITD, com vistas à recuperação de crédito fiscal | 10 |
+| Atuação de que resulte bloqueio de valores, depósito judicial ou indisponibilidade de bens | 10 |
+| Propositura de ações de Depósito, Busca e Apreensão ou outra de natureza cautelar | 10 |
+| Impugnação a embargos do devedor | 10 |
+| Interposição de recurso extraordinário ou de representação ao CONSEF | 10 |
+| Propositura de embargos do devedor | 10 |
+| Requerimento de inventário de interesse do Estado | 10 |
+| Impugnação de avaliação de bem penhorado | 5 |
+| Impugnação a valor de causa ou a pedido de assistência judiciária | 5 |
+| Postulação de antecipação de tutela | 5 |
+| Atuação extrajudicial de que resulte recuperação de crédito tributário | 5 |
+| Atuação de que resulte baixa de auto de infração | 2 |
+| Atuação de que resulte arresto ou penhora | 2 |
+| Manifestação sobre parcelamento de pagamento de crédito tributário | 2 |
+| Impugnação à avaliação de bem em processo sujeito à cobrança do ITD | 2 |

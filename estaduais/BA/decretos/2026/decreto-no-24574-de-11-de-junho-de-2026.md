@@ -39,4 +39,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Tanque de Amortecimento Unidirecional 01 - TAU-01<br> 			MUNICÍPIO: Barrocas - Bahia<br> 			LOCALIDADE: Fazenda Riacho Grande</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>492.752,9642 </p> 			</td> 			<td> 			<p>8.722.481,3561 </p> 			</td> 			<td> 			<p>214°51'01"</p> 			</td> 			<td> 			<p>11,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>492.746,6784 </p> 			</td> 			<td> 			<p>8.722.472,3289 </p> 			</td> 			<td> 			<p>304°50'06"</p> 			</td> 			<td> 			<p>13,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>492.736,0099 </p> 			</td> 			<td> 			<p>8.722.479,7575 </p> 			</td> 			<td> 			<p>34°51'01"</p> 			</td> 			<td> 			<p>11,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>492.742,2957 </p> 			</td> 			<td> 			<p>8.722.488,7847 </p> 			</td> 			<td> 			<p>124°50'06"</p> 			</td> 			<td> 			<p>13,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 143,00m²<br> 			Perímetro: 48,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Tanque de Amortecimento Unidirecional 01 - TAU-01<br>MUNICÍPIO: Barrocas - Bahia<br>LOCALIDADE: Fazenda Riacho Grande</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>492.752,9642</td><td>8.722.481,3561</td><td>214°51'01"</td><td>11,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>492.746,6784</td><td>8.722.472,3289</td><td>304°50'06"</td><td>13,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>492.736,0099</td><td>8.722.479,7575</td><td>34°51'01"</td><td>11,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>492.742,2957</td><td>8.722.488,7847</td><td>124°50'06"</td><td>13,00</td></tr>
+<tr><td colspan="6">Área: 143,00m²<br>Perímetro: 48,00m</td></tr>
+</table>

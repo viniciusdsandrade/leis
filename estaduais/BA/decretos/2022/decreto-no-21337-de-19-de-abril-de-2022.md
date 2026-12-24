@@ -47,4 +47,12 @@ Amanda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 13.995,00m²<br> 			LOCALIDADE: Rua Rede de Transmissão<br> 			MUNICÍPIO: Antônio Gonçalves - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Ponto</strong></p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8831255,908</p> 			</td> 			<td> 			<p>360836,351</p> 			</td> 			<td> 			<p>128°12'43,35''</p> 			</td> 			<td> 			<p>150,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8831163,122</p> 			</td> 			<td> 			<p>360954,210</p> 			</td> 			<td> 			<p>218°12'43,94''</p> 			</td> 			<td> 			<p>93,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8831089,814</p> 			</td> 			<td> 			<p>360896,497</p> 			</td> 			<td> 			<p>308°12'43,35''</p> 			</td> 			<td> 			<p>150,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8831182,600</p> 			</td> 			<td> 			<p>360778,638</p> 			</td> 			<td> 			<p>38°12'43,94''</p> 			</td> 			<td> 			<p>93,30</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 486,60m<br> 			Área Total: 13.995,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 13.995,00m²<br>LOCALIDADE: Rua Rede de Transmissão<br>MUNICÍPIO: Antônio Gonçalves - Bahia</td></tr>
+<tr><td><strong>Ponto</strong></td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8831255,908</td><td>360836,351</td><td>128°12'43,35''</td><td>150,00</td></tr>
+<tr><td>P-02</td><td>8831163,122</td><td>360954,210</td><td>218°12'43,94''</td><td>93,30</td></tr>
+<tr><td>P-03</td><td>8831089,814</td><td>360896,497</td><td>308°12'43,35''</td><td>150,00</td></tr>
+<tr><td>P-04</td><td>8831182,600</td><td>360778,638</td><td>38°12'43,94''</td><td>93,30</td></tr>
+<tr><td colspan="5">Perímetro: 486,60m<br>Área Total: 13.995,00m²</td></tr>
+</table>

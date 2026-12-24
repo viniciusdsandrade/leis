@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE Divino Espírito Santo<br> 			MUNICÍPIO: Salvador – Bahia<br> 			LOCALIDADE: Rua Divino Espírito Santo, São Marcos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>563.182,000</p> 			</td> 			<td> 			<p>8.569.591,266</p> 			</td> 			<td> 			<p>  62°47'53,65"</p> 			</td> 			<td> 			<p>11,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>563.192,559</p> 			</td> 			<td> 			<p>8.569.596,693</p> 			</td> 			<td> 			<p>152°05'13,66"</p> 			</td> 			<td> 			<p>  4,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>563.194,704</p> 			</td> 			<td> 			<p>8.569.592,644</p> 			</td> 			<td> 			<p>241°16'35,53"</p> 			</td> 			<td> 			<p>14,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>563.182,000</p> 			</td> 			<td> 			<p>8.569.585,682</p> 			</td> 			<td> 			<p>  360°00'0,00"</p> 			</td> 			<td> 			<p>   5,58</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 62,67m²<br> 			Perímetro: 36,52m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE Divino Espírito Santo<br>MUNICÍPIO: Salvador – Bahia<br>LOCALIDADE: Rua Divino Espírito Santo, São Marcos</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>563.182,000</td><td>8.569.591,266</td><td>62°47'53,65"</td><td>11,87</td></tr>
+<tr><td>V2</td><td>V3</td><td>563.192,559</td><td>8.569.596,693</td><td>152°05'13,66"</td><td>4,58</td></tr>
+<tr><td>V3</td><td>V4</td><td>563.194,704</td><td>8.569.592,644</td><td>241°16'35,53"</td><td>14,49</td></tr>
+<tr><td>V4</td><td>V1</td><td>563.182,000</td><td>8.569.585,682</td><td>360°00'0,00"</td><td>5,58</td></tr>
+<tr><td colspan="6">Área: 62,67m²<br>Perímetro: 36,52m</td></tr>
+</table>

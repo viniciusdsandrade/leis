@@ -28,7 +28,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Cansanção</p>   </td>   <td>   <p>018, de 17 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Iaçu</p>   </td>   <td>   <p>033, de 25 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Itatim</p>   </td>   <td>   <p>012, de 25 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Jaguarari</p>   </td>   <td>   <p>42, de 22 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Mirante</p>   </td>   <td>   <p>026, de 25 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Nordestina</p>   </td>   <td>   <p>219, de 29 de outubro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Cansanção | 018, de 17 de outubro de 2002 |
+| Iaçu | 033, de 25 de outubro de 2002 |
+| Itatim | 012, de 25 de outubro de 2002 |
+| Jaguarari | 42, de 22 de outubro de 2002 |
+| Mirante | 026, de 25 de outubro de 2002 |
+| Nordestina | 219, de 29 de outubro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

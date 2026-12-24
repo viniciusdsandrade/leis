@@ -161,4 +161,14 @@ A assinatura do presente Termo de Adesão não estabelece nenhum vínculo de nat
 
 E, por ser expressão de verdade, declaro que estou plenamente ciente de que as imagens fornecidas através de *login* a ser disponibilizado, são protegidas nos termos da legislação em vigor, em especial da Lei Federal nº 12.965, de 23 de abril de 2014, e da Lei Federal nº 13.709, de 14 de agosto de 2018.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>ADERENTE:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPF OU CNPJ:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ADERENTE:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPF OU CNPJ:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ADERENTE:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPF OU CNPJ:</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+ADERENTE:
+
+CPF OU CNPJ:
+
+ADERENTE:
+
+CPF OU CNPJ:
+
+ADERENTE:
+
+CPF OU CNPJ:

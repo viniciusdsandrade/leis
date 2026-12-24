@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: JUAZEIRO<br> 			Localidade: LAGOA DO BOI                         UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8951733,70</p> 			</td> 			<td> 			<p>368493,00</p> 			</td> 			<td> 			<p>179°37'46"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8951721,70</p> 			</td> 			<td> 			<p>368493,08</p> 			</td> 			<td> 			<p>269°37'45"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8951721,64</p> 			</td> 			<td> 			<p>368483,08</p> 			</td> 			<td> 			<p>359°37'44"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8951733,64</p> 			</td> 			<td> 			<p>368483,00</p> 			</td> 			<td> 			<p>89°37'48"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 44,00m<br> 			Área Total: 120,00m2 - 0,0120ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: JUAZEIRO<br>Localidade: LAGOA DO BOI UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8951733,70</td><td>368493,00</td><td>179°37'46"</td><td>12,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8951721,70</td><td>368493,08</td><td>269°37'45"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8951721,64</td><td>368483,08</td><td>359°37'44"</td><td>12,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8951733,64</td><td>368483,00</td><td>89°37'48"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro: 44,00m<br>Área Total: 120,00m2 - 0,0120ha</td></tr>
+</table>

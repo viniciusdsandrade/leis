@@ -123,4 +123,23 @@ Valor em R$ 1,00
 - Decreto nº 9.198, de 08 de outubro de 2004 - Amplia os limites das despesas de custeio administrativo de que trata o anexo único deste Decreto.  
 - Redação do Anexo Único de acordo com o Decreto nº 9.169, de 03 de setembro de 2004 .
 
-<table> <tbody> <tr> <td> <p>SECRETARIAS E ÓRGÃOS</p> </td> <td> <p>Limites da Despesa de Custeio Administrativo</p> </td> </tr> <tr> <td> <p>Secretaria da Administração</p> </td> <td> <p>20.553.600,00</p> </td> </tr> <tr> <td> <p>Secretaria da Agricultura, Irrigação e Reforma Agrária</p> </td> <td> <p>13.075.000,00</p> </td> </tr> <tr> <td> <p>Secretaria de Combate à Pobreza e às Desigualdades Sociais</p> </td> <td> <p>4.468.600,00</p> </td> </tr> <tr> <td> <p>Secretaria da Cultura e Turismo</p> </td> <td> <p>27.260.000,00</p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento Urbano</p> </td> <td> <p>15.886.000,00</p> </td> </tr> <tr> <td> <p>Secretaria da Ciência, Tecnologia e Inovação</p> </td> <td> <p>4.874.600,00</p> </td> </tr> <tr> <td> <p>Secretaria da Fazenda</p> </td> <td> <p>39.082.600,00</p> </td> </tr> <tr> <td> <p>Secretaria de Governo</p> </td> <td> <p>8.395.800,00</p> </td> </tr> <tr> <td> <p>Secretaria da Indústria, Comércio e Mineração</p> </td> <td> <p>7.380.600,00</p> </td> </tr> <tr> <td> <p>Secretaria de Infra-Estrutura</p> </td> <td> <p>7.157.400,00</p> </td> </tr> <tr> <td> <p>Secretaria da Justiça e Direitos Humanos</p> </td> <td> <p>23.773.600,00</p> </td> </tr> <tr> <td> <p>Secretaria de Meio Ambiente e Recursos Hídricos</p> </td> <td> <p>12.335.400,00</p> </td> </tr> <tr> <td> <p>Secretaria do Planejamento</p> </td> <td> <p>5.600.600,00</p> </td> </tr> <tr> <td> <p>Secretaria da Segurança Pública</p> </td> <td> <p>87.029.900,00</p> </td> </tr> <tr> <td> <p>Secretaria do Trabalho e Ação Social</p> </td> <td> <p>24.668.200,00</p> </td> </tr> <tr> <td> <p>Casa Militar do Governador</p> </td> <td> <p>15.294.400,00</p> </td> </tr> <tr> <td> <p>Procuradoria Geral do Estado</p> </td> <td> <p>2.178.600,00</p> </td> </tr> <tr> <td> <p> Gabinete do Vice Governador</p> </td> <td> <p>307.200,00</p> </td> </tr> </tbody> </table>
+| SECRETARIAS E ÓRGÃOS | Limites da Despesa de Custeio Administrativo |
+| --- | --- |
+| Secretaria da Administração | 20.553.600,00 |
+| Secretaria da Agricultura, Irrigação e Reforma Agrária | 13.075.000,00 |
+| Secretaria de Combate à Pobreza e às Desigualdades Sociais | 4.468.600,00 |
+| Secretaria da Cultura e Turismo | 27.260.000,00 |
+| Secretaria de Desenvolvimento Urbano | 15.886.000,00 |
+| Secretaria da Ciência, Tecnologia e Inovação | 4.874.600,00 |
+| Secretaria da Fazenda | 39.082.600,00 |
+| Secretaria de Governo | 8.395.800,00 |
+| Secretaria da Indústria, Comércio e Mineração | 7.380.600,00 |
+| Secretaria de Infra-Estrutura | 7.157.400,00 |
+| Secretaria da Justiça e Direitos Humanos | 23.773.600,00 |
+| Secretaria de Meio Ambiente e Recursos Hídricos | 12.335.400,00 |
+| Secretaria do Planejamento | 5.600.600,00 |
+| Secretaria da Segurança Pública | 87.029.900,00 |
+| Secretaria do Trabalho e Ação Social | 24.668.200,00 |
+| Casa Militar do Governador | 15.294.400,00 |
+| Procuradoria Geral do Estado | 2.178.600,00 |
+| Gabinete do Vice Governador | 307.200,00 |

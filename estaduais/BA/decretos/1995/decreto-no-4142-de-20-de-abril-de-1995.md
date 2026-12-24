@@ -28,7 +28,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais indicados, que declararam a Situação de Emergência nos respectivos Municípios:
 
-<table>  <tr>   <td>   <p>Abaré</p>   </td>   <td>   <p>Dec.  nº  002/95</p>   </td>  </tr>  <tr>   <td>   <p>Castro Alves</p>   </td>   <td>   <p>Dec.  nº  006/95</p>   </td>  </tr>  <tr>   <td>   <p>Côcos</p>   </td>   <td>   <p>Dec.  nº  005/95</p>   </td>  </tr>  <tr>   <td>   <p>Seabra</p>   </td>   <td>   <p>Dec.  nº  048/95</p>   </td>  </tr> </table>
+| Abaré | Dec. nº 002/95 |
+| --- | --- |
+| Castro Alves | Dec. nº 006/95 |
+| Côcos | Dec. nº 005/95 |
+| Seabra | Dec. nº 048/95 |
 
 **Art. 2º** - Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

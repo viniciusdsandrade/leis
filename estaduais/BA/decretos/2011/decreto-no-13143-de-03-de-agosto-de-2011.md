@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>306958,5</p>   </td>   <td>   <p>8762015,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>306951,5</p>   </td>   <td>   <p>8762015,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>306951,5</p>   </td>   <td>   <p>8762008,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>306958,5</p>   </td>   <td>   <p>8762008,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 306958,5 | 8762015,5 | 7,00m | 90º |
+| M 02 | 306951,5 | 8762015,5 | 7,00m | 180º |
+| M 03 | 306951,5 | 8762008,5 | 7,00m | 270º |
+| M 04 | 306958,5 | 8762008,5 | 7,00m | 360º |
 
 ## ANEXO II — VÁRZEA NOVA - ASSENTAMENTO PAU DE COLHER
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>288222,5</p>   </td>   <td>   <p>8774485,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>288215,5</p>   </td>   <td>   <p>8774485,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>288215,5</p>   </td>   <td>   <p>8774478,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>288222,5</p>   </td>   <td>   <p>8774478,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 288222,5 | 8774485,5 | 7,00m | 90º |
+| M 02 | 288215,5 | 8774485,5 | 7,00m | 180º |
+| M 03 | 288215,5 | 8774478,5 | 7,00m | 270º |
+| M 04 | 288222,5 | 8774478,5 | 7,00m | 360º |
 
 ## ANEXO III — VÁRZEA NOVA - BAIXÃO DE FORA
 
@@ -64,7 +74,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>291752,5</p>   </td>   <td>   <p>8754818,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>291745,5</p>   </td>   <td>   <p>8754818,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>291745,5</p>   </td>   <td>   <p>8754811,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>291752,5</p>   </td>   <td>   <p>8754811,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 291752,5 | 8754818,5 | 7,00m | 90º |
+| M 02 | 291745,5 | 8754818,5 | 7,00m | 180º |
+| M 03 | 291745,5 | 8754811,5 | 7,00m | 270º |
+| M 04 | 291752,5 | 8754811,5 | 7,00m | 360º |
 
 ## ANEXO IV — VÁRZEA NOVA - MOCOZEIRA II
 
@@ -72,7 +87,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>283067,5</p>   </td>   <td>   <p>8757416,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>283060,5</p>   </td>   <td>   <p>8757416,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>283060,5</p>   </td>   <td>   <p>8757409,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>283067,5</p>   </td>   <td>   <p>8757409,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 283067,5 | 8757416,5 | 7,00m | 90º |
+| M 02 | 283060,5 | 8757416,5 | 7,00m | 180º |
+| M 03 | 283060,5 | 8757409,5 | 7,00m | 270º |
+| M 04 | 283067,5 | 8757409,5 | 7,00m | 360º |
 
 ## ANEXO V — VÁRZEA NOVA - MOCOZEIRA DOS CUSTÓDIOS
 
@@ -80,7 +100,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>276607,5</p>   </td>   <td>   <p>8767185,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>276600,5</p>   </td>   <td>   <p>8767185,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>276600,5</p>   </td>   <td>   <p>8767178,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>276607,5</p>   </td>   <td>   <p>8767178,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 276607,5 | 8767185,5 | 7,00m | 90º |
+| M 02 | 276600,5 | 8767185,5 | 7,00m | 180º |
+| M 03 | 276600,5 | 8767178,5 | 7,00m | 270º |
+| M 04 | 276607,5 | 8767178,5 | 7,00m | 360º |
 
 ## ANEXO VI — VÁRZEA NOVA - VÁRZEA GRANDE
 
@@ -88,4 +113,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>290017,5</p>   </td>   <td>   <p>8774417,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>290010,5</p>   </td>   <td>   <p>8774417,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>290010,5</p>   </td>   <td>   <p>8774410,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>290017,5</p>   </td>   <td>   <p>8774410,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 290017,5 | 8774417,5 | 7,00m | 90º |
+| M 02 | 290010,5 | 8774417,5 | 7,00m | 180º |
+| M 03 | 290010,5 | 8774410,5 | 7,00m | 270º |
+| M 04 | 290017,5 | 8774410,5 | 7,00m | 360º |

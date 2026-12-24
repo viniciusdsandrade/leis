@@ -94,7 +94,12 @@ XIV - o Anexo 19, de acordo com o modelo constante no anexo I deste Decreto, pro
 
 XV - os itens 05-A e 19 do Anexo 86 (Prot. ICMS 16/06), com efeitos a partir de 14 de julho de 2006:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td colspan="2"> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/industria)</p> </td> </tr> <tr> <td> <p>05-A</p> </td> <td> <p>FARINHA DE TRIGO,TRIGO EM GRÃO  e  MISTURA DE FARINHA DE TRIGO</p> </td> <td> <p>Protocolo ICMS 46/00</p> </td> <td colspan="2"> <p>Acre, Alagoas, Bahia, Ceará, Paraíba, Pernambuco, Rio Grande do Norte e Sergipe</p> </td> <td colspan="2"> <p>Ver o art. 506-B do RICMS</p> </td> </tr> <tr> <td> <p>19</p> </td> <td> <p>SORVETE</p> </td> <td> <p>Protocolo ICMS 45/91 (adesão da BA: Protocolo ICMS 16/99)</p> </td> <td colspan="2"> <p>AC, AP, BA, ES, PA, PE, RN e RS</p> </td> <td> <p>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</p> </td> <td> <p>Na falta da tabela de preços: 70%</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td>ACORDO</td><td>ESTADOS SIGNATÁRIOS</td><td colspan="2">BASE DE CÁLCULO</td><td>M.V.A. (atacado/industria)</td></tr>
+<tr><td>05-A</td><td>FARINHA DE TRIGO,TRIGO EM GRÃO e MISTURA DE FARINHA DE TRIGO</td><td>Protocolo ICMS 46/00</td><td colspan="2">Acre, Alagoas, Bahia, Ceará, Paraíba, Pernambuco, Rio Grande do Norte e Sergipe</td><td colspan="2">Ver o art. 506-B do RICMS</td></tr>
+<tr><td>19</td><td>SORVETE</td><td>Protocolo ICMS 45/91 (adesão da BA: Protocolo ICMS 16/99)</td><td colspan="2">AC, AP, BA, ES, PA, PE, RN e RS</td><td>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</td><td>Na falta da tabela de preços: 70%</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284 , de 14 de março de 1997, os seguintes dispositivos:
 

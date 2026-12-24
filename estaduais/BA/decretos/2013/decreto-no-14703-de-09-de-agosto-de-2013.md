@@ -42,6 +42,36 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong></p> </td> </tr> <tr> <td colspan="6"> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL :ELEVATÓRIA E POÇO DE SUCÇÃO</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO : BIRITINGA</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE : CAMPO DA EMA</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM : WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL : 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8709709,91</p> </td> <td> <p>519372,01</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>14.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8709709,91</p> </td> <td> <p>519386,01</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8709702,91</p> </td> <td> <p>519386,01</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>14.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8709702,91</p> </td> <td> <p>519372,01</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 42.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 98.00m²    - 0.00980ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong></td></tr>
+<tr><td colspan="6">Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL :ELEVATÓRIA E POÇO DE SUCÇÃO</td></tr>
+<tr><td colspan="6">MUNICÍPIO : BIRITINGA</td></tr>
+<tr><td colspan="6">LOCALIDADE : CAMPO DA EMA</td></tr>
+<tr><td colspan="6">DATUM : WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL : 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8709709,91</td><td>519372,01</td><td>90º00'00"</td><td>14.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8709709,91</td><td>519386,01</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8709702,91</td><td>519386,01</td><td>270º00'00"</td><td>14.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8709702,91</td><td>519372,01</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 42.00m</td></tr>
+<tr><td colspan="6">Área total = 98.00m² - 0.00980ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong></p> </td> </tr> <tr> <td colspan="6"> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL :LOCAÇÃO DOS RESERVATÓRIOS E FUSTE DUPLO</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO : BIRITINGA</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE : CAMPO DA EMA</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM : WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL : 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8708352,44</p> </td> <td> <p>519149,98</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>14.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8708352,44</p> </td> <td> <p>519163,98</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8708345,44</p> </td> <td> <p>519163,98</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>14.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8708345,44</p> </td> <td> <p>519149,98</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 42.00m</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 98.00m²    - 0.00980ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong></td></tr>
+<tr><td colspan="6">Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL :LOCAÇÃO DOS RESERVATÓRIOS E FUSTE DUPLO</td></tr>
+<tr><td colspan="6">MUNICÍPIO : BIRITINGA</td></tr>
+<tr><td colspan="6">LOCALIDADE : CAMPO DA EMA</td></tr>
+<tr><td colspan="6">DATUM : WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL : 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8708352,44</td><td>519149,98</td><td>90º00'00"</td><td>14.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8708352,44</td><td>519163,98</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8708345,44</td><td>519163,98</td><td>270º00'00"</td><td>14.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8708345,44</td><td>519149,98</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="6">Perímetro = 42.00m</td></tr>
+<tr><td colspan="6">Área total = 98.00m² - 0.00980ha</td></tr>
+</table>

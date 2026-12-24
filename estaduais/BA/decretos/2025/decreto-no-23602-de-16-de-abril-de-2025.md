@@ -43,4 +43,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			OBJETO: OBRAS DE REQUALIFICAÇÃO DO CÓRREGO LAGEDINHO<br> 			MUNICÍPIO: PALMEIRAS - BAHIA<br> 			LOCALIDADE: CÓRREGO LAGEDINHO<br> 			ÁREA: 52,24m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>VÉRTICE</strong></p> 			</td> 			<td> 			<p><strong>X</strong></p> 			</td> 			<td> 			<p><strong>Y</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>219959,135315</p> 			</td> 			<td> 			<p>8615029,4563</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>219961,505798</p> 			</td> 			<td> 			<p>8615029,11774</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>219964,257568</p> 			</td> 			<td> 			<p>8615028,63086</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>219963,855408</p> 			</td> 			<td> 			<p>8615018,8941</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>219958,690674</p> 			</td> 			<td> 			<p>8615018,99994</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>OBJETO: OBRAS DE REQUALIFICAÇÃO DO CÓRREGO LAGEDINHO<br>MUNICÍPIO: PALMEIRAS - BAHIA<br>LOCALIDADE: CÓRREGO LAGEDINHO<br>ÁREA: 52,24m²</td></tr>
+<tr><td><strong>VÉRTICE</strong></td><td><strong>X</strong></td><td><strong>Y</strong></td></tr>
+<tr><td>1</td><td>219959,135315</td><td>8615029,4563</td></tr>
+<tr><td>2</td><td>219961,505798</td><td>8615029,11774</td></tr>
+<tr><td>3</td><td>219964,257568</td><td>8615028,63086</td></tr>
+<tr><td>4</td><td>219963,855408</td><td>8615018,8941</td></tr>
+<tr><td>5</td><td>219958,690674</td><td>8615018,99994</td></tr>
+</table>

@@ -42,6 +42,24 @@ Eugênio Spengler
 
 Secretário de Meio Ambiente
 
-<table>  <tr>  <th> ANEXO I </th>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO - ÁREA 1 MUNICÍPIO:LICÍNIO DE ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8386120,68 </td>   <td> 776508,94 </td>   <td> 166º05'38" </td>   <td> 9,63 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8386117,58 </td>   <td> 776505,02 </td>   <td> 231º44'04" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8386127,55 </td>   <td> 776502,40 </td>   <td> 345º18'46" </td>   <td> 10,31 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8386130,02 </td>   <td> 776506,63 </td>   <td> 59º38'47" </td>   <td> 4,90 </td>   </tr>  <tr>  <td> Perímetro:29,83 </td>   </tr>  <tr>  <td> Área Total:46,22m² </td>   <td> 0,004622Ha </td>   </tr>  </table>
+| ANEXO I |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO - ÁREA 1 MUNICÍPIO:LICÍNIO DE ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8386120,68 | 776508,94 | 166º05'38" | 9,63 |
+| M02 | M03 | 8386117,58 | 776505,02 | 231º44'04" | 5,00 |
+| M03 | M04 | 8386127,55 | 776502,40 | 345º18'46" | 10,31 |
+| M04 | M01 | 8386130,02 | 776506,63 | 59º38'47" | 4,90 |
+| Perímetro:29,83 |  |  |  |  |  |
+| Área Total:46,22m² | 0,004622Ha |  |  |  |  |
 
-<table>  <tr>  <th> ANEXO II </th>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO - ÁREA 2 MUNICÍPIO:LICÍNIO DE ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8386102,47 </td>   <td> 776513,38 </td>   <td> 170º21'55" </td>   <td> 12,23 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8386101,56 </td>   <td> 776508,46 </td>   <td> 259º29'28" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8386111,39 </td>   <td> 776506,64 </td>   <td> 349º29'28" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8386114,52 </td>   <td> 776511,33 </td>   <td> 56º15'02" </td>   <td> 5,64 </td>   </tr>  <tr>  <td> Perímetro:32,87 </td>   </tr>  <tr>  <td> Área Total:46,50m² </td>   <td> 0,005650Ha </td>   </tr>  </table>
+| ANEXO II |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO - ÁREA 2 MUNICÍPIO:LICÍNIO DE ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8386102,47 | 776513,38 | 170º21'55" | 12,23 |
+| M02 | M03 | 8386101,56 | 776508,46 | 259º29'28" | 5,00 |
+| M03 | M04 | 8386111,39 | 776506,64 | 349º29'28" | 10,00 |
+| M04 | M01 | 8386114,52 | 776511,33 | 56º15'02" | 5,64 |
+| Perímetro:32,87 |  |  |  |  |  |
+| Área Total:46,50m² | 0,005650Ha |  |  |  |  |

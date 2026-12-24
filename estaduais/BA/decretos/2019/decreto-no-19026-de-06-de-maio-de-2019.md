@@ -42,4 +42,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Estação Elevatória de Água Tratada<br> MUNICÍPIO: Botuporã - Bahia<br> LOCALIDADE: Fazenda Ranchão, Povoado de Boa Vista</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.525.317,1857</p> </td> <td> <p>768.269,2613</p> </td> <td> <p>179°09'13,536"</p> </td> <td> <p>15,74</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.525.301,4519</p> </td> <td> <p>768.269,4937</p> </td> <td> <p>275°52'23,058"</p> </td> <td> <p>9,99</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.525.302,4741</p> </td> <td> <p>768.259,5564</p> </td> <td> <p>307°35'12,6694"</p> </td> <td> <p>8,03</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C5</p> </td> <td> <p>8.525.307,3751</p> </td> <td> <p>768.253,1893</p> </td> <td> <p>355°08'01,8299"</p> </td> <td> <p>8,28</p> </td> </tr> <tr> <td> <p>C5</p> </td> <td> <p>C1</p> </td> <td> <p>8.525.315,6208</p> </td> <td> <p>768.252,4873</p> </td> <td> <p>84°40'12,4363"</p> </td> <td> <p>16,85</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 218,38m²<br> Perímetro: 58,88m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada<br>MUNICÍPIO: Botuporã - Bahia<br>LOCALIDADE: Fazenda Ranchão, Povoado de Boa Vista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.525.317,1857</td><td>768.269,2613</td><td>179°09'13,536"</td><td>15,74</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.525.301,4519</td><td>768.269,4937</td><td>275°52'23,058"</td><td>9,99</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.525.302,4741</td><td>768.259,5564</td><td>307°35'12,6694"</td><td>8,03</td></tr>
+<tr><td>C4</td><td>C5</td><td>8.525.307,3751</td><td>768.253,1893</td><td>355°08'01,8299"</td><td>8,28</td></tr>
+<tr><td>C5</td><td>C1</td><td>8.525.315,6208</td><td>768.252,4873</td><td>84°40'12,4363"</td><td>16,85</td></tr>
+<tr><td colspan="6">Área Total: 218,38m²<br>Perímetro: 58,88m</td></tr>
+</table>

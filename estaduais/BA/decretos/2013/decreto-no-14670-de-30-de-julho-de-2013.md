@@ -47,22 +47,162 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: ELEVATÓRIA E POÇO DE SUCÇÃO</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO: JACOBINA</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE: PILÕES</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM: WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8775247,74</p> </td> <td> <p>332959,23</p> </td> <td> <p>90º 00' 00''</p> </td> <td> <p>14.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8775247,74</p> </td> <td> <p>332973,23</p> </td> <td> <p>180º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8775240,74</p> </td> <td> <p>332973,23</p> </td> <td> <p>270º 00' 00''</p> </td> <td> <p>14.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8775240,74</p> </td> <td> <p>332959,23</p> </td> <td> <p>360º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 42.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área total = 98.00m² - 0.00980ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: ELEVATÓRIA E POÇO DE SUCÇÃO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: JACOBINA</td></tr>
+<tr><td colspan="6">LOCALIDADE: PILÕES</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8775247,74</td><td>332959,23</td><td>90º 00' 00''</td><td>14.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8775247,74</td><td>332973,23</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8775240,74</td><td>332973,23</td><td>270º 00' 00''</td><td>14.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8775240,74</td><td>332959,23</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 42.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área total = 98.00m² - 0.00980ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: RESERVATÓRIO</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO: JACOBINA</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE: PILÕES</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM: WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8777437,88</p> </td> <td> <p>332268,37</p> </td> <td> <p>90º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8777437,88</p> </td> <td> <p>332275,37</p> </td> <td> <p>180º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8777430,88</p> </td> <td> <p>332275,37</p> </td> <td> <p>270º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8777430,88</p> </td> <td> <p>332268,37</p> </td> <td> <p>360º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 28.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49.00m² - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: JACOBINA</td></tr>
+<tr><td colspan="6">LOCALIDADE: PILÕES</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8777437,88</td><td>332268,37</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8777437,88</td><td>332275,37</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8777430,88</td><td>332275,37</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8777430,88</td><td>332268,37</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO III</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: ELEVATÓRIA</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO: JACOBINA</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE: VÁRZEAS</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM: WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8783060,89</p> </td> <td> <p>327000,17</p> </td> <td> <p>90º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8783060,89</p> </td> <td> <p>327007,17</p> </td> <td> <p>180º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8783053,89</p> </td> <td> <p>327007,17</p> </td> <td> <p>270º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8783053,89</p> </td> <td> <p>327000,17</p> </td> <td> <p>360º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 28.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área total = 49.00m² - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: ELEVATÓRIA</td></tr>
+<tr><td colspan="6">MUNICÍPIO: JACOBINA</td></tr>
+<tr><td colspan="6">LOCALIDADE: VÁRZEAS</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8783060,89</td><td>327000,17</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8783060,89</td><td>327007,17</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8783053,89</td><td>327007,17</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8783053,89</td><td>327000,17</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO IV</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: RESERVATÓRIO</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO: JACOBINA</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE: VÁRZEAS</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM: WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8776867,92</p> </td> <td> <p>326677,81</p> </td> <td> <p>90º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8776867,92</p> </td> <td> <p>326684,81</p> </td> <td> <p>180º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8776860,92</p> </td> <td> <p>326684,81</p> </td> <td> <p>270º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8776860,92</p> </td> <td> <p>326677,81</p> </td> <td> <p>360º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 28.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49.00m² - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: JACOBINA</td></tr>
+<tr><td colspan="6">LOCALIDADE: VÁRZEAS</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8776867,92</td><td>326677,81</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8776867,92</td><td>326684,81</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8776860,92</td><td>326684,81</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8776860,92</td><td>326677,81</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO V</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: ELEVATÓRIA E POÇO DE SUCÇÃO</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO: JACOBINA</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE: BARROCÃO VELHO</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM: WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8777023,64</p> </td> <td> <p>334767,78</p> </td> <td> <p>90º 00' 00''</p> </td> <td> <p>14.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8777023,64</p> </td> <td> <p>334781,78</p> </td> <td> <p>180º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8777016,64</p> </td> <td> <p>334781,78</p> </td> <td> <p>270º 00' 00''</p> </td> <td> <p>14.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8777016,64</p> </td> <td> <p>334767,78</p> </td> <td> <p>360º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 42.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área total = 98.00m² - 0.00980ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO V<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: ELEVATÓRIA E POÇO DE SUCÇÃO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: JACOBINA</td></tr>
+<tr><td colspan="6">LOCALIDADE: BARROCÃO VELHO</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8777023,64</td><td>334767,78</td><td>90º 00' 00''</td><td>14.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8777023,64</td><td>334781,78</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8777016,64</td><td>334781,78</td><td>270º 00' 00''</td><td>14.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8777016,64</td><td>334767,78</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 42.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área total = 98.00m² - 0.00980ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO VI</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: RESERVATÓRIO</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO: JACOBINA</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE: BARROCÃO VELHO</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM: WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8779817,19</p> </td> <td> <p>334912,21</p> </td> <td> <p>90º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8779817,19</p> </td> <td> <p>334919,21</p> </td> <td> <p>180º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8779810,19</p> </td> <td> <p>334919,21</p> </td> <td> <p>270º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8779810,19</p> </td> <td> <p>334912,21</p> </td> <td> <p>360º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 28.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49.00m² - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO VI<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: JACOBINA</td></tr>
+<tr><td colspan="6">LOCALIDADE: BARROCÃO VELHO</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8779817,19</td><td>334912,21</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8779817,19</td><td>334919,21</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8779810,19</td><td>334919,21</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8779810,19</td><td>334912,21</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO VII</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: ELEVATÓRIA E POÇO DE SUCÇÃO</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO: JACOBINA</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE: ANGICO</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM: WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8775085,26</p> </td> <td> <p>334231,64</p> </td> <td> <p>90º 00' 00''</p> </td> <td> <p>14.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8775085,26</p> </td> <td> <p>334245,64</p> </td> <td> <p>180º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8775078,26</p> </td> <td> <p>334245,64</p> </td> <td> <p>270º 00' 00''</p> </td> <td> <p>14.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8775078,26</p> </td> <td> <p>334231,64</p> </td> <td> <p>360º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 42.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área total = 98.00m² - 0.00980ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO VII<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: ELEVATÓRIA E POÇO DE SUCÇÃO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: JACOBINA</td></tr>
+<tr><td colspan="6">LOCALIDADE: ANGICO</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8775085,26</td><td>334231,64</td><td>90º 00' 00''</td><td>14.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8775085,26</td><td>334245,64</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8775078,26</td><td>334245,64</td><td>270º 00' 00''</td><td>14.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8775078,26</td><td>334231,64</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 42.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área total = 98.00m² - 0.00980ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO VIII</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: RESERVATÓRIO</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO: JACOBINA</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE: BREJO</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM: WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8777105,86</p> </td> <td> <p>335238,51</p> </td> <td> <p>90º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8777105,86</p> </td> <td> <p>335245,51</p> </td> <td> <p>180º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8777098,86</p> </td> <td> <p>335245,51</p> </td> <td> <p>270º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8777098,86</p> </td> <td> <p>335238,51</p> </td> <td> <p>360º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 28.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49.00m² - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO VIII<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: JACOBINA</td></tr>
+<tr><td colspan="6">LOCALIDADE: BREJO</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8777105,86</td><td>335238,51</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8777105,86</td><td>335245,51</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8777098,86</td><td>335245,51</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8777098,86</td><td>335238,51</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO IX</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: E. T. A.</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO: JACOBINA</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE: CACHOEIRA DOS ALVES</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM: WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8773411,64</p> </td> <td> <p>335633,52</p> </td> <td> <p>90º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8773411,64</p> </td> <td> <p>335640,52</p> </td> <td> <p>180º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8773404,64</p> </td> <td> <p>335640,52</p> </td> <td> <p>270º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8773404,64</p> </td> <td> <p>335633,52</p> </td> <td> <p>360º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 28.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área total = 49.00m² - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO IX<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: E. T. A.</td></tr>
+<tr><td colspan="6">MUNICÍPIO: JACOBINA</td></tr>
+<tr><td colspan="6">LOCALIDADE: CACHOEIRA DOS ALVES</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8773411,64</td><td>335633,52</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8773411,64</td><td>335640,52</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8773404,64</td><td>335640,52</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8773404,64</td><td>335633,52</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO X</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: RESERVATÓRIO</p> </td> </tr> <tr> <td colspan="6"> <p>MUNICÍPIO: JACOBINA</p> </td> </tr> <tr> <td colspan="6"> <p>LOCALIDADE: MUCAMBO</p> </td> </tr> <tr> <td colspan="6"> <p>DATUM: WGS-84</p> </td> </tr> <tr> <td colspan="6"> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8776266,11</p> </td> <td> <p>335054,36</p> </td> <td> <p>90º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8776266,11</p> </td> <td> <p>335061,36</p> </td> <td> <p>180º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8776259,11</p> </td> <td> <p>335061,36</p> </td> <td> <p>270º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8776259,11</p> </td> <td> <p>335054,36</p> </td> <td> <p>360º 00' 00''</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro = 28.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49.00m² - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO X<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: JACOBINA</td></tr>
+<tr><td colspan="6">LOCALIDADE: MUCAMBO</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8776266,11</td><td>335054,36</td><td>90º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8776266,11</td><td>335061,36</td><td>180º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8776259,11</td><td>335061,36</td><td>270º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8776259,11</td><td>335054,36</td><td>360º 00' 00''</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td></td><td></td></tr>
+</table>

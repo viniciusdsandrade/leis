@@ -42,4 +42,24 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Poligonal com 43.961,00m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>X</p> 			</td> 			<td> 			<p>Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>554.073.00</p> 			</td> 			<td> 			<p>8.568.757,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>553.976.68</p> 			</td> 			<td> 			<p>8.568.713,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>553.975.86</p> 			</td> 			<td> 			<p>8.568.686,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>553.986.12</p> 			</td> 			<td> 			<p>8.568.685,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>553.995.19</p> 			</td> 			<td> 			<p>8.5686.36,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P6</p> 			</td> 			<td> 			<p>553.937.56</p> 			</td> 			<td> 			<p>8.568.572,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P7</p> 			</td> 			<td> 			<p>553.942.00</p> 			</td> 			<td> 			<p>8.568.356,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P8</p> 			</td> 			<td> 			<p>553.925.00</p> 			</td> 			<td> 			<p>8.568.353,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P9</p> 			</td> 			<td> 			<p>553.928.00</p> 			</td> 			<td> 			<p>8.568.341,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P10</p> 			</td> 			<td> 			<p>553.947.60</p> 			</td> 			<td> 			<p>8.568.345,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P11</p> 			</td> 			<td> 			<p>553.966.86</p> 			</td> 			<td> 			<p>8.568.336,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P12</p> 			</td> 			<td> 			<p>554.084.00</p> 			</td> 			<td> 			<p>8.568.342,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P13</p> 			</td> 			<td> 			<p>554.083.99</p> 			</td> 			<td> 			<p>8.568.388,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P14</p> 			</td> 			<td> 			<p>554.042.00</p> 			</td> 			<td> 			<p>8.568.513,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P15</p> 			</td> 			<td> 			<p>554.043.72</p> 			</td> 			<td> 			<p>8.568.542,45</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciadas ao SIRGAS 2000</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td colspan="3">Poligonal com 43.961,00m²</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>P1</td><td>554.073.00</td><td>8.568.757,02</td></tr>
+<tr><td>P2</td><td>553.976.68</td><td>8.568.713,64</td></tr>
+<tr><td>P3</td><td>553.975.86</td><td>8.568.686,19</td></tr>
+<tr><td>P4</td><td>553.986.12</td><td>8.568.685,35</td></tr>
+<tr><td>P5</td><td>553.995.19</td><td>8.5686.36,03</td></tr>
+<tr><td>P6</td><td>553.937.56</td><td>8.568.572,50</td></tr>
+<tr><td>P7</td><td>553.942.00</td><td>8.568.356,00</td></tr>
+<tr><td>P8</td><td>553.925.00</td><td>8.568.353,00</td></tr>
+<tr><td>P9</td><td>553.928.00</td><td>8.568.341,00</td></tr>
+<tr><td>P10</td><td>553.947.60</td><td>8.568.345,01</td></tr>
+<tr><td>P11</td><td>553.966.86</td><td>8.568.336,50</td></tr>
+<tr><td>P12</td><td>554.084.00</td><td>8.568.342,00</td></tr>
+<tr><td>P13</td><td>554.083.99</td><td>8.568.388,09</td></tr>
+<tr><td>P14</td><td>554.042.00</td><td>8.568.513,00</td></tr>
+<tr><td>P15</td><td>554.043.72</td><td>8.568.542,45</td></tr>
+<tr><td colspan="3">Referenciadas ao SIRGAS 2000</td></tr>
+</table>

@@ -308,19 +308,43 @@ LIII - o código 61.37-3 do Anexo 3:
 
 LIV - as posições e subposições a seguir especificadas do Anexo 7, surtindo efeitos a partir de 16/07/92 (Conv. ICMS 64/92):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E SUB-POSI-ÇÃO</p>   </td>   <td>   <p>ITEM E SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS </p>   </td>   <td>   <p>RED. B. CALC. (%)</p>   </td>  </tr>  <tr>   <td>   <p>1302</p>   </td>   <td>   <p></p>   </td>   <td>   <p>SUCOS E EXTRATOS VEGETAIS; MATÉRIAS PÉCTICAS,   PECTINATOS E PECTATOS; ÁGAR-ÁGAR E OUTROS PRODUTOS MUCILAGINOSOS E   ES-PESSANTES, DERIVADOS DOS VEGE-TAIS, MESMO MODIFICADOS</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>1302.1</p>   </td>   <td>   <p></p>   </td>   <td>   <p>SUCOS E EXTRATOS VEGETAIS</p>   </td>   <td>   <p>40</p>   </td>  </tr>  <tr>   <td>   <p>1302.20</p>   </td>   <td colspan="3">   <p>MATÉRIAS  PÉCTICAS,   PECTINATOS E PECTATOS;</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>0100</p>   </td>   <td>   <p>Pectina cítrica</p>   </td>   <td>   <p>0</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>9900</p>   </td>   <td>   <p>Outros</p>   </td>   <td>   <p>40</p>   </td>  </tr>  <tr>   <td>   <p>1302.3    </p>   </td>   <td>   <p></p>   </td>   <td>   <p>PRODUTOS MUCILAGINOSOS E ESPESSANTES, DERIVADOS DOS   VEGE-TAIS, MESMO MODIFICADOS</p>   </td>   <td>   <p></p>   <p></p>   <p>40</p>   </td>  </tr> </table>
+<table>
+<tr><td>POSIÇÃO E SUB-POSI-ÇÃO</td><td>ITEM E SUBITEM</td><td>DISCRIMINAÇÃO DAS MERCADORIAS</td><td>RED. B. CALC. (%)</td></tr>
+<tr><td>1302</td><td></td><td>SUCOS E EXTRATOS VEGETAIS; MATÉRIAS PÉCTICAS, PECTINATOS E PECTATOS; ÁGAR-ÁGAR E OUTROS PRODUTOS MUCILAGINOSOS E ES-PESSANTES, DERIVADOS DOS VEGE-TAIS, MESMO MODIFICADOS</td><td></td></tr>
+<tr><td>1302.1</td><td></td><td>SUCOS E EXTRATOS VEGETAIS</td><td>40</td></tr>
+<tr><td>1302.20</td><td colspan="3">MATÉRIAS PÉCTICAS, PECTINATOS E PECTATOS;</td></tr>
+<tr><td></td><td>0100</td><td>Pectina cítrica</td><td>0</td></tr>
+<tr><td></td><td>9900</td><td>Outros</td><td>40</td></tr>
+<tr><td>1302.3</td><td></td><td>PRODUTOS MUCILAGINOSOS E ESPESSANTES, DERIVADOS DOS VEGE-TAIS, MESMO MODIFICADOS</td><td>40</td></tr>
+</table>
 
 LV - as posições e subposições a seguir especificadas do Anexo 7, surtindo efeitos a partir de 16/07/92 (Conv. ICMS 57/92):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E SUB-POSI-ÇÃO</p>   </td>   <td>   <p>ITEM E</p>   <p>SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>   <td>   <p>RED.B.CÁLC. (%)</p>   </td>  </tr>  <tr>   <td>   <p>2101.10</p>   </td>   <td colspan="3">   <p>EXTRATOS, ESSÊNCIAS E CONCEN-TRADOS DE CAFÉ E   PREPARAÇÕES À BASE DESTES EXTRATOS, ESSÊNCIAS OU CONCENTRADOS OU À BASE DE CAFÉ</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>0100</p>   </td>   <td>   <p>Café solúvel</p>   </td>   <td>   <p>0</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>9900</p>   </td>   <td>   <p>Outros</p>   </td>   <td>   <p>30,77</p>   </td>  </tr> </table>
+<table>
+<tr><td>POSIÇÃO E SUB-POSI-ÇÃO</td><td>ITEM E<br>SUBITEM</td><td>DISCRIMINAÇÃO DAS MERCADORIAS</td><td>RED.B.CÁLC. (%)</td></tr>
+<tr><td>2101.10</td><td colspan="3">EXTRATOS, ESSÊNCIAS E CONCEN-TRADOS DE CAFÉ E PREPARAÇÕES À BASE DESTES EXTRATOS, ESSÊNCIAS OU CONCENTRADOS OU À BASE DE CAFÉ</td></tr>
+<tr><td></td><td>0100</td><td>Café solúvel</td><td>0</td></tr>
+<tr><td></td><td>9900</td><td>Outros</td><td>30,77</td></tr>
+</table>
 
 LVI - as posições e subposições a seguir especificadas do Anexo 7, surtindo efeitos a partir de 16/07/92 (Conv. ICMS 65/92):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E SUB-POSI-ÇÃO</p>   </td>   <td>   <p>ITEM E</p>   <p>SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>   <td>   <p>RED. B. CÁLC. (%)</p>   </td>  </tr>  <tr>   <td>   <p>2101.10</p>   </td>   <td colspan="3">   <p>EXTRATOS, ESSÊNCIAS E CONCEN-TRADOS DE CAFÉ E   PREPARAÇÕES À BASE DESTES EXTRATOS, ESSÊNCIAS OU CONCENTRADOS OU À BASE DE   CAFÉ</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>0100</p>   </td>   <td>   <p>Café solúvel</p>   </td>   <td>   <p>0</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>9900</p>   </td>   <td>   <p>Outros</p>   </td>   <td>   <p>30,77</p>   </td>  </tr> </table>
+<table>
+<tr><td>POSIÇÃO E SUB-POSI-ÇÃO</td><td>ITEM E<br>SUBITEM</td><td>DISCRIMINAÇÃO DAS MERCADORIAS</td><td>RED. B. CÁLC. (%)</td></tr>
+<tr><td>2101.10</td><td colspan="3">EXTRATOS, ESSÊNCIAS E CONCEN-TRADOS DE CAFÉ E PREPARAÇÕES À BASE DESTES EXTRATOS, ESSÊNCIAS OU CONCENTRADOS OU À BASE DE CAFÉ</td></tr>
+<tr><td></td><td>0100</td><td>Café solúvel</td><td>0</td></tr>
+<tr><td></td><td>9900</td><td>Outros</td><td>30,77</td></tr>
+</table>
 
 LVII - as posições e subposições a seguir especificadas do Anexo 7, surtindo efeitos a partir de 16/07/92 (Conv. ICMS 46/92):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E SUB-POSI-ÇÃO</p>   </td>   <td>   <p>ITEM E </p>   <p>SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>   <td>   <p>RED.B</p>   <p>CÁLC. (%)</p>   </td>  </tr>  <tr>   <td>   <p>5003</p>   </td>   <td colspan="3">   <p>DESPERDÍCIOS DE SEDA   (INCLUÍDOS OS CASULOS DE BICHO-DA-SEDA IMPRÓPRIOS PARA DOBAR, OS DESPERDÍCIOS   DE FIOS  E OS FIAPOS)</p>   </td>  </tr>  <tr>   <td>   <p>5003.10</p>   </td>   <td>   <p></p>   </td>   <td>   <p>NÃO-CARDADOS NEM PEN TEADOS</p>   </td>   <td>   <p>0</p>   </td>  </tr>  <tr>   <td>   <p>5003.90</p>   </td>   <td>   <p>0000</p>   </td>   <td>   <p>SEDA CARDADA E PENTEADA</p>   </td>   <td>   <p>50</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>0000</p>   </td>   <td>   <p>OUTROS</p>   </td>   <td>   <p>0</p>   </td>  </tr> </table>
+<table>
+<tr><td>POSIÇÃO E SUB-POSI-ÇÃO</td><td>ITEM E<br>SUBITEM</td><td>DISCRIMINAÇÃO DAS MERCADORIAS</td><td>RED.B<br>CÁLC. (%)</td></tr>
+<tr><td>5003</td><td colspan="3">DESPERDÍCIOS DE SEDA (INCLUÍDOS OS CASULOS DE BICHO-DA-SEDA IMPRÓPRIOS PARA DOBAR, OS DESPERDÍCIOS DE FIOS E OS FIAPOS)</td></tr>
+<tr><td>5003.10</td><td></td><td>NÃO-CARDADOS NEM PEN TEADOS</td><td>0</td></tr>
+<tr><td>5003.90</td><td>0000</td><td>SEDA CARDADA E PENTEADA</td><td>50</td></tr>
+<tr><td></td><td>0000</td><td>OUTROS</td><td>0</td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS aprovado pelo Decreto nº 2460/89 os seguintes dispositivos:
 
@@ -424,19 +448,31 @@ XVI - o código 61.37-7 ao Anexo 3:
 
 XVII - a posição e subposição a seguir especificadas ao Anexo 7, surtindo efeitos a partir de 16/07/92 (Conv. ICMS 38/92):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E</p>   <p>SUB-POSIÇÃO</p>   </td>   <td>   <p>ITEM E</p>   <p>SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>   <td>   <p>RED.B.</p>   <p>CÁLC. (%)</p>   </td>  </tr>  <tr>   <td>   <p>7202.93</p>   </td>   <td>   <p></p>   </td>   <td>   <p>Ferro-nióbio</p>   </td>   <td>   <p>65,38</p>   </td>  </tr> </table>
+| POSIÇÃO E<br>SUB-POSIÇÃO | ITEM E<br>SUBITEM | DISCRIMINAÇÃO DAS MERCADORIAS | RED.B.<br>CÁLC. (%) |
+| --- | --- | --- | --- |
+| 7202.93 |  | Ferro-nióbio | 65,38 |
 
 XVIII - as posições a seguir especificadas ao Anexo 8, surtindo efeitos a partir de 19/06/92 (Conv. ICMS 66/92):
 
-<table>  <tr>   <td>   <p>POSIÇÃO E</p>   <p>SUB-POSIÇÃO</p>   </td>   <td>   <p>ITEM E</p>   <p>SUBITEM</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>   <td>   <p>RED. B</p>   <p>CÁLC. (%)</p>   </td>  </tr>  <tr>   <td>   <p>3212</p>   </td>   <td colspan="3">   <p>PIGMENTOS (INCLUÍDOS OS PÓS E   FLOCOS METÁLICOS) DISPERSOS EM MEIOS NÃO-AQUOSOS, NO ES-TADO LÍQUIDO OU   PASTOSO, DOS TIPOS UTILIZADOS NA FABRICA-ÇÃO DE TINTAS; FOLHAS PARA MARCAR A   FERRO; TINTURAS E OUTRAS MATÉ-RIAS CORANTES APRESENTADAS EM FORMAS PRÓPRIAS   OU EM EMBALA-GENS PARA VENDA A RETALHO</p>   </td>  </tr>  <tr>   <td>   <p>4813</p>   </td>   <td colspan="3">   <p>PAPEL PARA CIGARROS, MESMO CORTADO NAS DIMENSÕES   PRÓ-PRIAS, EM CADERNOS (LIVROS) OU EM TUBOS</p>   </td>  </tr> </table>
+<table>
+<tr><td>POSIÇÃO E<br>SUB-POSIÇÃO</td><td>ITEM E<br>SUBITEM</td><td>DISCRIMINAÇÃO DAS MERCADORIAS</td><td>RED. B<br>CÁLC. (%)</td></tr>
+<tr><td>3212</td><td colspan="3">PIGMENTOS (INCLUÍDOS OS PÓS E FLOCOS METÁLICOS) DISPERSOS EM MEIOS NÃO-AQUOSOS, NO ES-TADO LÍQUIDO OU PASTOSO, DOS TIPOS UTILIZADOS NA FABRICA-ÇÃO DE TINTAS; FOLHAS PARA MARCAR A FERRO; TINTURAS E OUTRAS MATÉ-RIAS CORANTES APRESENTADAS EM FORMAS PRÓPRIAS OU EM EMBALA-GENS PARA VENDA A RETALHO</td></tr>
+<tr><td>4813</td><td colspan="3">PAPEL PARA CIGARROS, MESMO CORTADO NAS DIMENSÕES PRÓ-PRIAS, EM CADERNOS (LIVROS) OU EM TUBOS</td></tr>
+</table>
 
 XIX - o item 4-A ao Anexo 84, surtindo efeitos a partir de 16/07/92 (Conv. ICMS 45/92):
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>SUBITEM</p>   </td>   <td>   <p>CÓDIGO DA NBM/SH</p>   </td>   <td>   <p>DISCRIMINAÇÃO DAS MERCADORIAS</p>   </td>  </tr>  <tr>   <td>   <p>4-A</p>   </td>   <td colspan="3">   <p>BOMBAS PARA LÍQUIDOS, MESMO COM DISPOSITIVO MEDIDOR;   ELEVADORES DE LÍQUIDOS</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>4-A.01</p>   </td>   <td>   <p>8413.70.0000</p>   </td>   <td>   <p>Outras bombas centrífugas</p>   </td>  </tr> </table>
+<table>
+<tr><td>ITEM</td><td>SUBITEM</td><td>CÓDIGO DA NBM/SH</td><td>DISCRIMINAÇÃO DAS MERCADORIAS</td></tr>
+<tr><td>4-A</td><td colspan="3">BOMBAS PARA LÍQUIDOS, MESMO COM DISPOSITIVO MEDIDOR; ELEVADORES DE LÍQUIDOS</td></tr>
+<tr><td></td><td>4-A.01</td><td>8413.70.0000</td><td>Outras bombas centrífugas</td></tr>
+</table>
 
 XX - o item 32 ao Anexo 85, surtindo efeitos a partir de 16/07/92 (Conv. ICMS 45/92):
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>CÓDIGO DA</p>   <p>NBM/SH</p>   </td>   <td>   <p>DISCRIMINAÇÃO</p>   <p>DAS MERCADORIAS</p>   </td>  </tr>  <tr>   <td>   <p>32</p>   </td>   <td>   <p>9027.80.0500</p>   </td>   <td>   <p>Ovascan</p>   </td>  </tr> </table>
+| ITEM | CÓDIGO DA<br>NBM/SH | DISCRIMINAÇÃO<br>DAS MERCADORIAS |
+| --- | --- | --- |
+| 32 | 9027.80.0500 | Ovascan |
 
 **Art. 3º** - Fica restabelecido o inciso XIV do art. 101 do Regulamento do ICMS, com a seguinte redação, vigência a partir de 01/07/92:
 
@@ -458,7 +494,12 @@ III - nas demais saídas promovidas pelo distribuidor-substituto, inclusive aque
 
 **Art. 5º** - Ficam excluídos do Anexo 8 do Regulamento do ICMS, a partir de 19/06/92, os produtos classificados nas seguintes posições (Conv. ICMS 66/92):
 
-<table>  <tr>   <td>   <p>3101.00</p>   </td>   <td>   <p>ADUBOS OU FERTILIZANTES DE ORIGEM ANIMAL OU VEGETAL,   MESMO MISTURADOS ENTRE SI OU TRATADOS QUIMICAMENTE; ADUBOS OU FERTILIZANTES   RESULTANTES DA MISTURA OU DO TRATAMENTO QUÍMICO DE PRODUTOS DE ORIGEM ANIMAL   OU VEGETAL</p>   </td>  </tr>  <tr>   <td>   <p>4410</p>   </td>   <td>   <p>PAINÉIS DE PARTICULAS E PAINÉIS SEMELHANTES, DE MADEIRA   OU DE OUTRAS MATÉRIAS LENHOSAS, MESMO AGLOMERADAS COM RESINAS OU COM OUTROS   AGLUTINANTES ORGÂNICOS</p>   </td>  </tr>  <tr>   <td>   <p>4411</p>   </td>   <td>   <p>PAINÉIS DE FIBRAS DE MADEIRA OU DE OUTRAS MATÉRIAS   LENHOSAS, MESMO AGLOMERADAS COM RESINAS OU COM OUTROS AGLUTINANTES ORGÂNICOS</p>   </td>  </tr>  <tr>   <td>   <p>4412</p>   </td>   <td>   <p>MADEIRA COMPENSADA OU (CONTRAPLACADA), MADEIRA   FOLHEADA, E MADEIRAS ESTRATIFICADAS SEMELHANTES</p>   </td>  </tr>  <tr>   <td>   <p>4415</p>   </td>   <td>   <p>CAIXOTES, CAIXAS, ENGRADADOS, BARRICAS E EMBALAGENS   SEMELHANTES DE MADEIRA; CARRETÉIS PARA CABOS, DE MADEIRA; PALETES SIMPLES,   PALETES-CAIXAS E OUTROS ESTRADOS PARA CARGA, DE MADEIRA</p>   </td>  </tr> </table>
+| 3101.00 | ADUBOS OU FERTILIZANTES DE ORIGEM ANIMAL OU VEGETAL, MESMO MISTURADOS ENTRE SI OU TRATADOS QUIMICAMENTE; ADUBOS OU FERTILIZANTES RESULTANTES DA MISTURA OU DO TRATAMENTO QUÍMICO DE PRODUTOS DE ORIGEM ANIMAL OU VEGETAL |
+| --- | --- |
+| 4410 | PAINÉIS DE PARTICULAS E PAINÉIS SEMELHANTES, DE MADEIRA OU DE OUTRAS MATÉRIAS LENHOSAS, MESMO AGLOMERADAS COM RESINAS OU COM OUTROS AGLUTINANTES ORGÂNICOS |
+| 4411 | PAINÉIS DE FIBRAS DE MADEIRA OU DE OUTRAS MATÉRIAS LENHOSAS, MESMO AGLOMERADAS COM RESINAS OU COM OUTROS AGLUTINANTES ORGÂNICOS |
+| 4412 | MADEIRA COMPENSADA OU (CONTRAPLACADA), MADEIRA FOLHEADA, E MADEIRAS ESTRATIFICADAS SEMELHANTES |
+| 4415 | CAIXOTES, CAIXAS, ENGRADADOS, BARRICAS E EMBALAGENS SEMELHANTES DE MADEIRA; CARRETÉIS PARA CABOS, DE MADEIRA; PALETES SIMPLES, PALETES-CAIXAS E OUTROS ESTRADOS PARA CARGA, DE MADEIRA |
 
 ## Anexo 58
 

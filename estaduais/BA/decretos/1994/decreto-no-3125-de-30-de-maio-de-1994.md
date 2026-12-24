@@ -22,7 +22,15 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria do Trabalho e Ação Social, na forma abaixo indicada, os custos das seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA   </p>   <p>DESPESA</p>   </td>   <td>   <p>FONTE DE   </p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR DO                       </p>   <p>ACRÉSC.    </p>   <p>CR$</p>   </td>   <td>   <p>VALOR DA  </p>   <p>REDUÇÃO   </p>   <p>CR$</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>14070212.003</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.93</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>14070212.004</p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>14804732.906</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.040.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.50.43</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.040.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>9.040.000,00</p>   </td>   <td>   <p>9.040.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA<br>DESPESA | FONTE DE<br>RECURSOS | VALOR DO<br>ACRÉSC.<br>CR$ | VALOR DA<br>REDUÇÃO<br>CR$ |
+| --- | --- | --- | --- | --- | --- |
+| 21.02 | 14070212.003 | 3.4.90.36 | 00 | 3.000.000,00 |  |
+|  |  | 3.4.90.93 | 00 |  | 3.000.000,00 |
+|  | 14070212.004 | 3.1.90.14 | 00 | 4.000.000,00 |  |
+|  |  | 3.1.90.16 | 00 |  | 4.000.000,00 |
+|  | 14804732.906 | 3.4.90.39 | 00 | 2.040.000,00 |  |
+|  |  | 3.4.50.43 | 00 |  | 2.040.000,00 |
+|  |  |  | TOTAL | 9.040.000,00 | 9.040.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

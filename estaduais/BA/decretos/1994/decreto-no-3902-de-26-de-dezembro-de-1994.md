@@ -22,15 +22,34 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Universidade do Estado da Bahia - UNEB, o crédito suplementar no valor de R$79.700,00 (setenta e nove mil e setecentos reais), a ser consignado ao seguinte projeto e atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.61</p>   </td>   <td>   <p>08442053.079</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>44.700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15824954.004</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>35.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL </p>   </td>   <td>   <p>79.700</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 11.61 | 08442053.079 | 3.4.00.00 | 44.700 |
+|  | 15824954.004 | 3.1.00.00 | 35.000 |
+|  |  | TOTAL | 79.700 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.61</p>   </td>   <td>   <p>08442053.079</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>11.900</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>5.700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>12.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>11.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15824954.004</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>35.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>79.700</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.61 | 08442053.079 | 3.4.90.30 | 61 | 11.900 |
+|  |  | 3.4.90.33 | 61 | 5.700 |
+|  |  | 3.4.90.35 | 61 | 4.000 |
+|  |  | 3.4.90.36 | 61 | 12.000 |
+|  |  | 3.4.90.39 | 61 | 11.100 |
+|  | 15824954.004 | 3.1.90.01 | 00 | 35.000 |
+|  |  |  | TOTAL | 79.700 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade, ao seguinte projeto e atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.61</p>   </td>   <td>   <p>08442073.083</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>29.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>5.700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08440214.001</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>35.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>79.700</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.61 | 08442073.083 | 3.4.90.30 | 61 | 5.000 |
+|  |  | 3.4.90.33 | 61 | 5.000 |
+|  |  | 3.4.90.36 | 61 | 29.000 |
+|  |  | 3.4.90.39 | 61 | 5.700 |
+|  | 08440214.001 | 3.1.90.11 | 00 | 35.000 |
+|  |  |  | TOTAL | 79.700 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de dezembro do corrente ano.
 

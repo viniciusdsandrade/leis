@@ -46,4 +46,13 @@ ANEXO ÚNICO
 
 COMPOSIÇÃO DA 1ª E 6ª REGIÕES DE TRÂNSITO DA 9ª CIRETRAN/ITABERABA
 
-<table> <tbody> <tr> <td colspan="2"> <p><strong>1ª RETRAN</strong></p> </td> </tr> <tr> <td> <p>Município</p> </td> <td> <p>Itaberaba (sede)</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>Ibiquera</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>Nova Redenção</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>Andaraí</p> </td> </tr> <tr> <td colspan="2"> <p><strong>6ª RETRAN</strong></p> </td> </tr> <tr> <td> <p>Município</p> </td> <td> <p>Utinga (sede)</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>Wagner</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2"><strong>1ª RETRAN</strong></td></tr>
+<tr><td>Município</td><td>Itaberaba (sede)</td></tr>
+<tr><td></td><td>Ibiquera</td></tr>
+<tr><td></td><td>Nova Redenção</td></tr>
+<tr><td></td><td>Andaraí</td></tr>
+<tr><td colspan="2"><strong>6ª RETRAN</strong></td></tr>
+<tr><td>Município</td><td>Utinga (sede)</td></tr>
+<tr><td></td><td>Wagner</td></tr>
+</table>

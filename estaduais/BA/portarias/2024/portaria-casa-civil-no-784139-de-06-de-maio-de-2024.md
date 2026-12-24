@@ -17,7 +17,9 @@ PORTARIA Nº 00784139 DE 06 DE MAIO DE 2024
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL,** no uso de suas atribuições e tendo em vista o disposto no(a) Art. 42, §9°, da Constituição do Estado da Bahia de 1989 e Art.3° da Lei n° 14.262, de 13 de maio de 2020, **resolve** conceder Abono Permanência ao(s) servidor(es) abaixo relacionado(s) pertencente(s) ao Quadro de Pessoal do(a) CASA CIVIL.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Data início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 14179813</p> 			</td> 			<td> 			<p><strong> ARIVALDO LOPES</strong></p> 			</td> 			<td> 			<p> Auxiliar administrativo</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Data início |
+| --- | --- | --- | --- |
+| 14179813 | **ARIVALDO LOPES** | Auxiliar administrativo |  |
 
 AFONSO BANDEIRA FLORENCE
 

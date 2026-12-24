@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>MACAÚBAS - CATOLÉS   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>748661,5</p>   </td>   <td>   <p>8567541,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>748654,5</p>   </td>   <td>   <p>8567541,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>748654,5</p>   </td>   <td>   <p>8567534,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>748661,5</p>   </td>   <td>   <p>8567534,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">MACAÚBAS - CATOLÉS POÇO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>748661,5</td><td>8567541,5</td><td>7,00</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>748654,5</td><td>8567541,5</td><td>7,00</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>748654,5</td><td>8567534,5</td><td>7,00</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>748661,5</td><td>8567534,5</td><td>7,00</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>MACAÚBAS - CATOLÉS   RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>743754,5</p>   </td>   <td>   <p>8565119,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>743747,5</p>   </td>   <td>   <p>8565119,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>743747,5</p>   </td>   <td>   <p>8565112,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>743754,5</p>   </td>   <td>   <p>8565112,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">MACAÚBAS - CATOLÉS RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>743754,5</td><td>8565119,5</td><td>7,00</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>743747,5</td><td>8565119,5</td><td>7,00</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>743747,5</td><td>8565112,5</td><td>7,00</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>743754,5</td><td>8565112,5</td><td>7,00</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>MACAÚBAS - VEREDINHA   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>755793,5</p>   </td>   <td>   <p>8572869,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>755786,5</p>   </td>   <td>   <p>8572869,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>755796,5</p>   </td>   <td>   <p>8572862,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>755793,5</p>   </td>   <td>   <p>8572862,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">MACAÚBAS - VEREDINHA POÇO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>755793,5</td><td>8572869,5</td><td>7,00</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>755786,5</td><td>8572869,5</td><td>7,00</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>755796,5</td><td>8572862,5</td><td>7,00</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>755793,5</td><td>8572862,5</td><td>7,00</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>MACAÚBAS - VEREDINHA   RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>741802,5</p>   </td>   <td>   <p>8569766,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>741795,5</p>   </td>   <td>   <p>8569766,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>741795,5</p>   </td>   <td>   <p>8569759,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>741802,5</p>   </td>   <td>   <p>8569759,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">MACAÚBAS - VEREDINHA RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>741802,5</td><td>8569766,5</td><td>7,00</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>741795,5</td><td>8569766,5</td><td>7,00</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>741795,5</td><td>8569759,5</td><td>7,00</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>741802,5</td><td>8569759,5</td><td>7,00</td><td>360º</td></tr>
+</table>

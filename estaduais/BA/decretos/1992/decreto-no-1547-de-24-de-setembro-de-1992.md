@@ -22,7 +22,16 @@ DECRETA
 
 **Art. 1º** - Ficam alterados na Secretaria do Planejamento, Ciência e Tecnologia, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.</p>   <p>ORÇ.</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO/NAT.</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR DO</p>   <p>ACRÉSC.</p>   </td>   <td>   <p>VALOR DA</p>   <p>REDUÇÃO</p>   </td>  </tr>  <tr>   <td rowspan="6">   <p>17.02</p>   </td>   <td rowspan="6">   <p>03070212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>240.839.000,00</p>   </td>   <td>   <p>240.839.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.049.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>14.336.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>180.544.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.38</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>45.959.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>234.790.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>240.839.000,00</p>   </td>   <td>   <p>240.839.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNID.<br>ORÇ.</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO/NAT.<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR DO<br>ACRÉSC.</td><td>VALOR DA<br>REDUÇÃO</td></tr>
+<tr><td rowspan="6">17.02</td><td rowspan="6">03070212.003</td><td>3.4.00.00</td><td>00</td><td>240.839.000,00</td><td>240.839.000,00</td></tr>
+<tr><td>3.4.90.30</td><td>00</td><td>6.049.000,00</td><td></td></tr>
+<tr><td>3.4.90.33</td><td>00</td><td></td><td>14.336.000,00</td></tr>
+<tr><td>3.4.90.36</td><td>00</td><td></td><td>180.544.000,00</td></tr>
+<tr><td>3.4.90.38</td><td>00</td><td></td><td>45.959.000,00</td></tr>
+<tr><td>3.4.90.39</td><td>00</td><td>234.790.000,00</td><td></td></tr>
+<tr><td colspan="4">TOTAL</td><td>240.839.000,00</td><td>240.839.000,00</td></tr>
+</table>
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

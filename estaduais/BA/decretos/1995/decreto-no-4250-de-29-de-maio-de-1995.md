@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro em anexo , que integram o presente Decreto, o 2º Plano Trimestral de Aplicação da Secretaria abaixo indicada:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td colspan="3">   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 2º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>13.00</p>   </td>   <td>   <p>FAZENDA</p>   </td>   <td>   <p>7.912.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>7.912.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>115.712.800</p>   </td>   <td>   <p>95.262.867</p>   </td>   <td>   <p>210.975.667</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td colspan="3">(R$1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 2º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>13.00</td><td>FAZENDA</td><td>7.912.000</td><td></td><td>7.912.000</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>115.712.800</td><td>95.262.867</td><td>210.975.667</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

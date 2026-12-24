@@ -42,4 +42,13 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO ÚNICO</p>   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL: EEAT 4 E 8 - ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA   4 E 8</p>   <p>MUNICÍPIO: MACAÚBAS</p>   <p>LOCALIDADE: SEDE</p>   <p>DATUM: WGS84</p>   <p>MERID. CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8557408.16</p>   </td>   <td>   <p>757570.30</p>   </td>   <td>   <p>145º09'24"</p>   </td>   <td>   <p>52.17</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8557365.35</p>   </td>   <td>   <p>757600.10</p>   </td>   <td>   <p>235º09'24"</p>   </td>   <td>   <p>46.29</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8557338.90</p>   </td>   <td>   <p>757562.11</p>   </td>   <td>   <p>326º19'30"</p>   </td>   <td>   <p>52.18</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8557382.32</p>   </td>   <td>   <p>757533.18</p>   </td>   <td>   <p>55º09'24"</p>   </td>   <td>   <p>45.22</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro: 195,85m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 2.386,87m²    0,2387Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: EEAT 4 E 8 - ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA 4 E 8<br>MUNICÍPIO: MACAÚBAS<br>LOCALIDADE: SEDE<br>DATUM: WGS84<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8557408.16</td><td>757570.30</td><td>145º09'24"</td><td>52.17</td></tr>
+<tr><td>M02</td><td>M03</td><td>8557365.35</td><td>757600.10</td><td>235º09'24"</td><td>46.29</td></tr>
+<tr><td>M03</td><td>M04</td><td>8557338.90</td><td>757562.11</td><td>326º19'30"</td><td>52.18</td></tr>
+<tr><td>M04</td><td>M01</td><td>8557382.32</td><td>757533.18</td><td>55º09'24"</td><td>45.22</td></tr>
+<tr><td colspan="2">Perímetro: 195,85m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área Total: 2.386,87m² 0,2387Ha</td><td></td><td></td><td></td></tr>
+</table>

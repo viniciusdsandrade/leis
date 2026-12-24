@@ -21,7 +21,12 @@ baixado_em: 2026-11-14
 
 alterar a Portaria nº 17 de 24 de fevereiro de 2015, designando a servidora respectivamente indicada, para substituir o titular do cargo da Diretoria Geral, abaixo relacionado, em suas ausências e impedimentos eventuais.
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>TITULAR</strong></p> 			</td> 			<td> 			<p> </p> 			</td> 			<td colspan="2"> 			<p><strong>SUBSTITUTO</strong></p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td colspan="2"> 			<p><strong>Cargo</strong></p> 			</td> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td colspan="2"> 			<p><strong>Cargo</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ANA CAROLINA MACÊDO GATIS</p> 			</td> 			<td colspan="2"> 			<p>Coordenador II</p> 			</td> 			<td> 			<p>RAISSA GABRIELE PONTES ANDRADE</p> 			</td> 			<td colspan="2"> 			<p>Assistente V</p> 			</td> 		</tr> 		<tr> 			 			 			 			 			 			 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>TITULAR</strong></td><td></td><td colspan="2"><strong>SUBSTITUTO</strong></td><td></td></tr>
+<tr><td><strong>Nome</strong></td><td colspan="2"><strong>Cargo</strong></td><td><strong>Nome</strong></td><td colspan="2"><strong>Cargo</strong></td></tr>
+<tr><td>ANA CAROLINA MACÊDO GATIS</td><td colspan="2">Coordenador II</td><td>RAISSA GABRIELE PONTES ANDRADE</td><td colspan="2">Assistente V</td></tr>
+<tr></tr>
+</table>
 
 GABINETE DO SECRETÁRIO, em 28 de novembro de 2017.
 

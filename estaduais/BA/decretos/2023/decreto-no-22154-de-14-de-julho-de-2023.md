@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: EUCLIDES DA CUNHA<br> 			Localidade: QUEIMADO RASO                                   UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39[º] WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8830405,32</p> 			</td> 			<td> 			<p>500855,06</p> 			</td> 			<td> 			<p>150[º]36'12"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8830387,89</p> 			</td> 			<td> 			<p>500864,88</p> 			</td> 			<td> 			<p>240[º]37'42"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8830378,08</p> 			</td> 			<td> 			<p>500847,45</p> 			</td> 			<td> 			<p>330[º]36'51"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8830395,50</p> 			</td> 			<td> 			<p>500837,64</p> 			</td> 			<td> 			<p>60[º]35'21"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 80,00m<br> 			Área Total: 400,00m² - 0,0400ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: EUCLIDES DA CUNHA<br>Localidade: QUEIMADO RASO UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39[º] WGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8830405,32</td><td>500855,06</td><td>150[º]36'12"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8830387,89</td><td>500864,88</td><td>240[º]37'42"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8830378,08</td><td>500847,45</td><td>330[º]36'51"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8830395,50</td><td>500837,64</td><td>60[º]35'21"</td><td>20,00</td></tr>
+<tr><td colspan="6">Perímetro: 80,00m<br>Área Total: 400,00m² - 0,0400ha</td></tr>
+</table>

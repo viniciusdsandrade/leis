@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto - Bacia B<br> 			MUNICÍPIO: Capim Grosso - Bahia<br> 			LOCALIDADE: Rua D, Bairro Novo Oeste, Loteamento Boa Morada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>388.610,72</p> 			</td> 			<td> 			<p>8.742.394,88</p> 			</td> 			<td> 			<p>115°54'44''</p> 			</td> 			<td> 			<p>5,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>388.615,31</p> 			</td> 			<td> 			<p>8.742.392,65</p> 			</td> 			<td> 			<p>217°37'57''</p> 			</td> 			<td> 			<p>30,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>388.596,59</p> 			</td> 			<td> 			<p>8.742.368,37</p> 			</td> 			<td> 			<p>296°42'58"</p> 			</td> 			<td> 			<p>5,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>388.592,04</p> 			</td> 			<td> 			<p>8.742.370,66</p> 			</td> 			<td> 			<p>37°38'30"</p> 			</td> 			<td> 			<p>30,59</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 153,08m²<br> 			Perímetro: 71,44m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto - Bacia B<br>MUNICÍPIO: Capim Grosso - Bahia<br>LOCALIDADE: Rua D, Bairro Novo Oeste, Loteamento Boa Morada</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>388.610,72</td><td>8.742.394,88</td><td>115°54'44''</td><td>5,10</td></tr>
+<tr><td>V2</td><td>V3</td><td>388.615,31</td><td>8.742.392,65</td><td>217°37'57''</td><td>30,66</td></tr>
+<tr><td>V3</td><td>V4</td><td>388.596,59</td><td>8.742.368,37</td><td>296°42'58"</td><td>5,09</td></tr>
+<tr><td>V4</td><td>V1</td><td>388.592,04</td><td>8.742.370,66</td><td>37°38'30"</td><td>30,59</td></tr>
+<tr><td colspan="6">Área: 153,08m²<br>Perímetro: 71,44m</td></tr>
+</table>

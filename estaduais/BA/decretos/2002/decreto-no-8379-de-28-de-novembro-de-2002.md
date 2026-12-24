@@ -28,7 +28,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Antonio Gonçalves</p>   </td>   <td>   <p>20, de 21 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Glória</p>   </td>   <td>   <p>024, de 01 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Iramaia</p>   </td>   <td>   <p>10, de 25 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Mansidão</p>   </td>   <td>   <p>030, de 05 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Pedro Alexandre</p>   </td>   <td>   <p>007, de 05 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Serrolândia</p>   </td>   <td>   <p>058, de 12 de novembro de 200</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Antonio Gonçalves | 20, de 21 de novembro de 2002 |
+| Glória | 024, de 01 de novembro de 2002 |
+| Iramaia | 10, de 25 de outubro de 2002 |
+| Mansidão | 030, de 05 de novembro de 2002 |
+| Pedro Alexandre | 007, de 05 de novembro de 2002 |
+| Serrolândia | 058, de 12 de novembro de 200 |
 
 **Parágrafo único** - Fica, ainda, homologada a Lei Municipal nº 133, de 20 de novembro de 2002, que dispõe sobre a situação de emergência no Município de Campo Alegre de Lourdes.
 

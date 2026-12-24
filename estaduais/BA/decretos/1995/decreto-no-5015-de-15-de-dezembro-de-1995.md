@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ORGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 4º  PTA</p>   </td>  </tr>  <tr>   <td>   <p>        </p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>11.00 </p>   </td>   <td>   <p>EDUCAÇÃO</p>   </td>   <td>   <p>17.736.569</p>   </td>   <td>   <p>68.051.014</p>   </td>   <td>   <p>85.787.583</p>   </td>  </tr>  <tr>   <td>   <p>16.00</p>   </td>   <td>   <p>JUSTIÇA E DIREITOS HUMANOS</p>   </td>   <td>   <p>3.699.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.699.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>134.103.620</p>   </td>   <td>   <p>107.178.033</p>   </td>   <td>   <p>241.181.653</p>   </td>  </tr> </table>
+|  |  |  |  | (R$1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA/ORGÃO | RECURSOS | ACUMULADOS | DO 4º PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 11.00 | EDUCAÇÃO | 17.736.569 | 68.051.014 | 85.787.583 |
+| 16.00 | JUSTIÇA E DIREITOS HUMANOS | 3.699.000 |  | 3.699.000 |
+|  | ACUMULADO DO ESTADO | 134.103.620 | 107.178.033 | 241.181.653 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

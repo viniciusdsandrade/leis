@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>MAIRI - ANTERO EVANGELISTA   ÁREA 49,00m²   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>398199,5</p>   </td>   <td>   <p>8703286,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>398192,5</p>   </td>   <td>   <p>8703286,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>398192,5</p>   </td>   <td>   <p>8703279,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>398199,5</p>   </td>   <td>   <p>8703279,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">MAIRI - ANTERO EVANGELISTA ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>398199,5</td><td>8703286,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>398192,5</td><td>8703286,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>398192,5</td><td>8703279,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>398199,5</td><td>8703279,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>MAIRI - LAJEDINHO   ÁREA 49,00m²   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>364913,5</p>   </td>   <td>   <p>8696453,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>364906,5</p>   </td>   <td>   <p>8696453,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>364906,5</p>   </td>   <td>   <p>8696446,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>364913,5</p>   </td>   <td>   <p>8696446,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">MAIRI - LAJEDINHO ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>364913,5</td><td>8696453,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>364906,5</td><td>8696453,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>364906,5</td><td>8696446,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>364913,5</td><td>8696446,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>MAIRI - PECUÁRIA   ÁREA 49,00m²   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>371972,5</p>   </td>   <td>   <p>8699292,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>371965,5</p>   </td>   <td>   <p>8699292,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>371965,5</p>   </td>   <td>   <p>8699285,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>371972,5</p>   </td>   <td>   <p>8699285,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">MAIRI - PECUÁRIA ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>371972,5</td><td>8699292,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>371965,5</td><td>8699292,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>371965,5</td><td>8699285,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>371972,5</td><td>8699285,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>MAIRI - SANTA RITA   ÁREA 49,00m²   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>365782,5</p>   </td>   <td>   <p>8705299,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>365775,5</p>   </td>   <td>   <p>8705299,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>365775,5</p>   </td>   <td>   <p>8705292,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>365782,5</p>   </td>   <td>   <p>8705292,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">MAIRI - SANTA RITA ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>365782,5</td><td>8705299,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>365775,5</td><td>8705299,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>365775,5</td><td>8705292,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>365782,5</td><td>8705292,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

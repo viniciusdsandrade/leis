@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAD 1000m³<br> 			MUNICÍPIO: Livramento de Nossa Senhora – Bahia<br> 			LOCALIDADE: Fazenda Tabua</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>193.917,5901</p> 			</td> 			<td> 			<p>8.492.395,8145</p> 			</td> 			<td> 			<p>142°35'02"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>193.935,8180</p> 			</td> 			<td> 			<p>8.492.371,9872</p> 			</td> 			<td> 			<p>232°35'03"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>193.911,9906</p> 			</td> 			<td> 			<p>8.492.353,7593</p> 			</td> 			<td> 			<p>322°35'02"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>193.893,7627</p> 			</td> 			<td> 			<p>8.492.377,5866</p> 			</td> 			<td> 			<p>52°35'03"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 900,00m²<br> 			Perímetro: 120,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD 1000m³<br>MUNICÍPIO: Livramento de Nossa Senhora – Bahia<br>LOCALIDADE: Fazenda Tabua</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>193.917,5901</td><td>8.492.395,8145</td><td>142°35'02"</td><td>30,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>193.935,8180</td><td>8.492.371,9872</td><td>232°35'03"</td><td>30,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>193.911,9906</td><td>8.492.353,7593</td><td>322°35'02"</td><td>30,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>193.893,7627</td><td>8.492.377,5866</td><td>52°35'03"</td><td>30,00</td></tr>
+<tr><td colspan="6">Área: 900,00m²<br>Perímetro: 120,00m</td></tr>
+</table>

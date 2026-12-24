@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>UNA - EUNÁPOLIS</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>479447,5</p>   </td>   <td>   <p>8308778,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>479440,5</p>   </td>   <td>   <p>8308778,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>479440,5</p>   </td>   <td>   <p>8308771,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>479447,5</p>   </td>   <td>   <p>8308771,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">UNA - EUNÁPOLIS<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>479447,5</td><td>8308778,5</td><td>7,00</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>479440,5</td><td>8308778,5</td><td>7,00</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>479440,5</td><td>8308771,5</td><td>7,00</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>479447,5</td><td>8308771,5</td><td>7,00</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>UNA - EUNÁPOLIS</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>479477,5</p>   </td>   <td>   <p>8308643,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>479470,5</p>   </td>   <td>   <p>8308643,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>479470,5</p>   </td>   <td>   <p>8308636,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>479477,5</p>   </td>   <td>   <p>8308636,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">UNA - EUNÁPOLIS<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>479477,5</td><td>8308643,5</td><td>7,00</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>479470,5</td><td>8308643,5</td><td>7,00</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>479470,5</td><td>8308636,5</td><td>7,00</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>479477,5</td><td>8308636,5</td><td>7,00</td><td>360º</td></tr>
+</table>

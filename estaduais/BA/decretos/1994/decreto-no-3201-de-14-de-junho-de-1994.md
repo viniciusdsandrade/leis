@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Casa Militar do Governador, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.</p>   </td>   <td>   <p>PROJETO/</p>   </td>   <td>   <p>NAT. DA</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR DO</p>   </td>   <td>   <p>VALOR DA</p>   </td>  </tr>  <tr>   <td>   <p>ORÇ.</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACRÉSC.</p>   </td>   <td>   <p>REDUÇÃO</p>   </td>  </tr>  <tr>   <td>   <p>05.01</p>   </td>   <td>   <p>06070212.004</p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>30.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.15</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.17</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>80.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>80.000.000,00</p>   </td>   <td>   <p>80.000.000,00</p>   </td>  </tr> </table>
+| UNID. | PROJETO/ | NAT. DA | FONTE DE | VALOR DO | VALOR DA |
+| --- | --- | --- | --- | --- | --- |
+| ORÇ. | ATIVIDADE | DESPESA | RECURSOS | ACRÉSC. | REDUÇÃO |
+| 05.01 | 06070212.004 | 3.1.90.14 | 00 | 30.000.000,00 |  |
+|  |  | 3.1.90.15 | 00 | 50.000.000,00 |  |
+|  |  | 3.1.90.17 | 00 |  | 80.000.000,00 |
+|  |  |  | TOTAL | 80.000.000,00 | 80.000.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

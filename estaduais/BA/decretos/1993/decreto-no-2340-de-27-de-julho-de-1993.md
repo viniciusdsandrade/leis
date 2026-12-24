@@ -40,4 +40,14 @@ Francisco de Souza Andrade Netto
 
 Secretário da Segurança Pública
 
-<table>  <tr>   <td>   <p>/#DEC_2_340_Anexo_I#/ANEXO I   ÁREA DE ATUAÇÃO DA 27ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS   INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>27ª Circunscrição Regional de Trânsito - 27ª CIRETRAN   SEDE: Cidade de Senhor do Bonfim</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/27   SEDE: Cidade de Senhor do Bonfim   MUNICÍPIOS DE: Antonio Gonçalves                                      Pindobaçu                                      Andorinha</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/27   SEDE: Cidade de Jaguari   MUNICÍPIO DE: Caraíba</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/27   SEDE: Cidade de Campo Formoso   MUNICÍPIO DE:  Umburanas</p>   </td>  </tr>  <tr>   <td>   <p>4ª Região de Trânsito - RETRAN 04/27   SEDE: Cidade de Itiúba   MUNICÍPIO DE: Filadelfia</p>   </td>  </tr> </table>
+/#DEC\_2\_340\_Anexo\_I#/ANEXO I ÁREA DE ATUAÇÃO DA 27ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
+
+27ª Circunscrição Regional de Trânsito - 27ª CIRETRAN SEDE: Cidade de Senhor do Bonfim
+
+1ª Região de Trânsito - RETRAN 01/27 SEDE: Cidade de Senhor do Bonfim MUNICÍPIOS DE: Antonio Gonçalves Pindobaçu Andorinha
+
+2ª Região de Trânsito - RETRAN 02/27 SEDE: Cidade de Jaguari MUNICÍPIO DE: Caraíba
+
+3ª Região de Trânsito - RETRAN 03/27 SEDE: Cidade de Campo Formoso MUNICÍPIO DE: Umburanas
+
+4ª Região de Trânsito - RETRAN 04/27 SEDE: Cidade de Itiúba MUNICÍPIO DE: Filadelfia

@@ -57,8 +57,462 @@ Secretário da Fazenda
 
 ## ANEXO 1
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>CÓDIGO MUNICIPIO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ABAÍRA</p> 			</td> 			<td> 			<p>107</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ACAJUTIBA</p> 			</td> 			<td> 			<p>301</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ÁGUA FRIA</p> 			</td> 			<td> 			<p>408</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AIQUARA</p> 			</td> 			<td> 			<p>602</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ALAGOINHAS</p> 			</td> 			<td> 			<p>709</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ALCOBAÇA</p> 			</td> 			<td> 			<p>806</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ALMADINA</p> 			</td> 			<td> 			<p>903</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AMARGOSA</p> 			</td> 			<td> 			<p>1006</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AMÉLIA RODRIGUES</p> 			</td> 			<td> 			<p>1103</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AMÉRICA DOURADA</p> 			</td> 			<td> 			<p>33702</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ANAGÊ</p> 			</td> 			<td> 			<p>1200</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ANDARAÍ</p> 			</td> 			<td> 			<p>1307</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ANDORINHA</p> 			</td> 			<td> 			<p>41404</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ANGUERA</p> 			</td> 			<td> 			<p>1501</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ANTÔNIO CARDOSO</p> 			</td> 			<td> 			<p>1705</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ANTÔNIO GONÇALVES</p> 			</td> 			<td> 			<p>1802</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>APORÁ</p> 			</td> 			<td> 			<p>1909</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>APUAREMA</p> 			</td> 			<td> 			<p>39106</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ARAÇAS</p> 			</td> 			<td> 			<p>37104</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ARACATU</p> 			</td> 			<td> 			<p>2002</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ARACI</p> 			</td> 			<td> 			<p>2109</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ARAMARI</p> 			</td> 			<td> 			<p>2206</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ARATACA</p> 			</td> 			<td> 			<p>33809</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ARATUIPE</p> 			</td> 			<td> 			<p>2303</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AURELINO LEAL</p> 			</td> 			<td> 			<p>2400</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BAIXA GRANDE</p> 			</td> 			<td> 			<p>2604</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BARRA DA ESTIVA</p> 			</td> 			<td> 			<p>2808</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BARRA DO CHOÇA</p> 			</td> 			<td> 			<p>2905</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BARRA DO MENDES</p> 			</td> 			<td> 			<p>3008</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BARRA DO ROCHA</p> 			</td> 			<td> 			<p>3105</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BARRO ALTO</p> 			</td> 			<td> 			<p>33906</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BARRO PRETO</p> 			</td> 			<td> 			<p>3309</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BARROCAS</p> 			</td> 			<td> 			<p>41705</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BELMONTE</p> 			</td> 			<td> 			<p>3406</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BELO CAMPO</p> 			</td> 			<td> 			<p>3503</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BIRITINGA</p> 			</td> 			<td> 			<p>3600</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BOA NOVA</p> 			</td> 			<td> 			<p>3707</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BOA VISTA DO TUPIM</p> 			</td> 			<td> 			<p>3804</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BOM JESUS DA SERRA</p> 			</td> 			<td> 			<p>39601</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BONINAL</p> 			</td> 			<td> 			<p>4004</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BONITO</p> 			</td> 			<td> 			<p>40903</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BOQUIRA</p> 			</td> 			<td> 			<p>4101</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BOTUPORÃ</p> 			</td> 			<td> 			<p>4208</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BREJÕES</p> 			</td> 			<td> 			<p>4305</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BRUMADO</p> 			</td> 			<td> 			<p>4606</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BUERAREMA</p> 			</td> 			<td> 			<p>4703</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CAATIBA</p> 			</td> 			<td> 			<p>4800</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CABACEIRAS DO PARAGUAÇU</p> 			</td> 			<td> 			<p>39805</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CACHOEIRA</p> 			</td> 			<td> 			<p>4907</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CACULÉ</p> 			</td> 			<td> 			<p>5000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CAÉM</p> 			</td> 			<td> 			<p>5107</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CAETANOS</p> 			</td> 			<td> 			<p>36904</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CAETITÉ</p> 			</td> 			<td> 			<p>5204</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CAFARNAUM</p> 			</td> 			<td> 			<p>5301</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CAIRU</p> 			</td> 			<td> 			<p>5408</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CALDEIRÃO GRANDE</p> 			</td> 			<td> 			<p>5505</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CAMACAN</p> 			</td> 			<td> 			<p>5602</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CAMAÇARI</p> 			</td> 			<td> 			<p>5709</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CAMAMU</p> 			</td> 			<td> 			<p>5806</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CAMPO ALEGRE DE LOURDES</p> 			</td> 			<td> 			<p>5903</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CAMPO FORMOSO</p> 			</td> 			<td> 			<p>6006</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CANARANA</p> 			</td> 			<td> 			<p>6200</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CANAVIEIRAS</p> 			</td> 			<td> 			<p>6307</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CANDEAL</p> 			</td> 			<td> 			<p>6404</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CANDEIAS</p> 			</td> 			<td> 			<p>6501</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CANDIBA</p> 			</td> 			<td> 			<p>6608</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CÂNDIDO SALES</p> 			</td> 			<td> 			<p>6705</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CANSANÇÃO</p> 			</td> 			<td> 			<p>6802</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CANUDOS</p> 			</td> 			<td> 			<p>34203</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CAPELA DO ALTO ALEGRE</p> 			</td> 			<td> 			<p>34300</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CARAÍBAS</p> 			</td> 			<td> 			<p>37308</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CARAVELAS</p> 			</td> 			<td> 			<p>6909</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CARDEAL DA SILVA</p> 			</td> 			<td> 			<p>7002</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CARINHANHA</p> 			</td> 			<td> 			<p>7109</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CASA NOVA</p> 			</td> 			<td> 			<p>7206</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CASTRO ALVES</p> 			</td> 			<td> 			<p>7303</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CATU</p> 			</td> 			<td> 			<p>7507</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CATURAMA</p> 			</td> 			<td> 			<p>40000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CENTRAL</p> 			</td> 			<td> 			<p>7604</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>COARACI</p> 			</td> 			<td> 			<p>8008</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CONCEIÇÃO DA FEIRA</p> 			</td> 			<td> 			<p>8202</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CONCEIÇÃO DO ALMEIDA</p> 			</td> 			<td> 			<p>8309</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CONCEIÇÃO DO COITÉ</p> 			</td> 			<td> 			<p>8406</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CONCEIÇÃO DO JACUÍPE</p> 			</td> 			<td> 			<p>8503</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CONDE</p> 			</td> 			<td> 			<p>8600</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CONDEÚBA</p> 			</td> 			<td> 			<p>8707</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CONTENDAS DO SINCORÁ</p> 			</td> 			<td> 			<p>8804</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CORAÇÃO DE MARIA</p> 			</td> 			<td> 			<p>8901</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CORDEIROS</p> 			</td> 			<td> 			<p>9004</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CRAVOLÂNDIA</p> 			</td> 			<td> 			<p>9509</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CRISÓPOLIS</p> 			</td> 			<td> 			<p>9606</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CRUZ DAS ALMAS</p> 			</td> 			<td> 			<p>9800</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CURAÇÁ</p> 			</td> 			<td> 			<p>9907</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DÁRIO MEIRA</p> 			</td> 			<td> 			<p>10005</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DIAS D’ ÁVILA</p> 			</td> 			<td> 			<p>34504</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DOM BASÍLIO</p> 			</td> 			<td> 			<p>10102</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DOM MACEDO COSTA</p> 			</td> 			<td> 			<p>10209</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ELÍSIO MEDRADO</p> 			</td> 			<td> 			<p>10306</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ENCRUZILHADA</p> 			</td> 			<td> 			<p>10403</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ENTRE RIOS</p> 			</td> 			<td> 			<p>10500</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ÉRICO CARDOSO</p> 			</td> 			<td> 			<p>505</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ESPLANADA</p> 			</td> 			<td> 			<p>10607</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>EUCLIDES DA CUNHA</p> 			</td> 			<td> 			<p>10704</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>EUNÁPOLIS</p> 			</td> 			<td> 			<p>36807</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FEIRA DA MATA</p> 			</td> 			<td> 			<p>37405</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FEIRA DE SANTANA</p> 			</td> 			<td> 			<p>10801</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FILADÉLFIA</p> 			</td> 			<td> 			<p>34708</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FIRMINO ALVES</p> 			</td> 			<td> 			<p>10908</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FLORESTA AZUL</p> 			</td> 			<td> 			<p>11001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GANDU</p> 			</td> 			<td> 			<p>11205</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GAVIÃO</p> 			</td> 			<td> 			<p>34805</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GENTIO DO OURO</p> 			</td> 			<td> 			<p>11302</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GONGOGI</p> 			</td> 			<td> 			<p>11506</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GOVERNADOR MANGABEIRA</p> 			</td> 			<td> 			<p>11603</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GUAJERU</p> 			</td> 			<td> 			<p>34902</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GUANAMBI</p> 			</td> 			<td> 			<p>11700</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>GUARATINGA</p> 			</td> 			<td> 			<p>11807</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IAÇU</p> 			</td> 			<td> 			<p>11904</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBIASSUCÊ</p> 			</td> 			<td> 			<p>12007</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBICARAÍ</p> 			</td> 			<td> 			<p>12104</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBICOARA</p> 			</td> 			<td> 			<p>12201</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBICUÍ</p> 			</td> 			<td> 			<p>12308</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBIPEBA</p> 			</td> 			<td> 			<p>12405</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBIPITANGA</p> 			</td> 			<td> 			<p>12502</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBIQUERA</p> 			</td> 			<td> 			<p>12609</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBIRAPITANGA</p> 			</td> 			<td> 			<p>12706</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBIRAPUÃ</p> 			</td> 			<td> 			<p>12803</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBIRATAIA</p> 			</td> 			<td> 			<p>12900</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBITIARA</p> 			</td> 			<td> 			<p>13003</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBITITÁ</p> 			</td> 			<td> 			<p>13100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ICHU</p> 			</td> 			<td> 			<p>13304</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IGAPORÃ</p> 			</td> 			<td> 			<p>13401</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IGRAPIÚNA</p> 			</td> 			<td> 			<p>37502</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IGUAÍ</p> 			</td> 			<td> 			<p>13508</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ILHÉUS</p> 			</td> 			<td> 			<p>13605</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>INHAMBUPE</p> 			</td> 			<td> 			<p>13702</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IPECAETÁ</p> 			</td> 			<td> 			<p>13809</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IPIAÚ</p> 			</td> 			<td> 			<p>13906</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IPIRÁ</p> 			</td> 			<td> 			<p>14009</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IRAJUBA</p> 			</td> 			<td> 			<p>14203</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IRAMAIA</p> 			</td> 			<td> 			<p>14300</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IRAQUARA</p> 			</td> 			<td> 			<p>14407</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IRARÁ</p> 			</td> 			<td> 			<p>14504</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IRECÊ</p> 			</td> 			<td> 			<p>14601</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITABELA</p> 			</td> 			<td> 			<p>38809</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITABERABA</p> 			</td> 			<td> 			<p>14708</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITABUNA</p> 			</td> 			<td> 			<p>14805</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITACARÉ</p> 			</td> 			<td> 			<p>14902</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAETÊ</p> 			</td> 			<td> 			<p>15005</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAGI</p> 			</td> 			<td> 			<p>15102</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAGIBÁ</p> 			</td> 			<td> 			<p>15209</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAGIMIRIM</p> 			</td> 			<td> 			<p>15306</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAGUAÇU DA BAHIA</p> 			</td> 			<td> 			<p>37609</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAJU DO COLÔNIA</p> 			</td> 			<td> 			<p>15403</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAJUÍPE</p> 			</td> 			<td> 			<p>15500</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAMARAJU</p> 			</td> 			<td> 			<p>15607</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAMARI</p> 			</td> 			<td> 			<p>15704</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAMBÉ</p> 			</td> 			<td> 			<p>15801</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITANAGRA</p> 			</td> 			<td> 			<p>15908</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITANHÉM</p> 			</td> 			<td> 			<p>16001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAPARICA</p> 			</td> 			<td> 			<p>16108</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAPÉ</p> 			</td> 			<td> 			<p>16205</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAPEBI</p> 			</td> 			<td> 			<p>16302</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAPETINGA</p> 			</td> 			<td> 			<p>16409</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAPICURU</p> 			</td> 			<td> 			<p>16506</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAPITANGA</p> 			</td> 			<td> 			<p>16603</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAQUARA</p> 			</td> 			<td> 			<p>16700</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITARANTIM</p> 			</td> 			<td> 			<p>16807</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITATIM</p> 			</td> 			<td> 			<p>40301</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITIRUÇU</p> 			</td> 			<td> 			<p>16904</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITIÚBA</p> 			</td> 			<td> 			<p>17007</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITORORÓ</p> 			</td> 			<td> 			<p>17104</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITUAÇU</p> 			</td> 			<td> 			<p>17201</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITUBERÁ</p> 			</td> 			<td> 			<p>17308</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IUIÚ</p> 			</td> 			<td> 			<p>37706</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JACARACI</p> 			</td> 			<td> 			<p>17405</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JACOBINA</p> 			</td> 			<td> 			<p>17502</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JAGUAQUARA</p> 			</td> 			<td> 			<p>17609</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JAGUARARI</p> 			</td> 			<td> 			<p>17706</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JAGUARIPE</p> 			</td> 			<td> 			<p>17803</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JANDAÍRA</p> 			</td> 			<td> 			<p>17900</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JEQUIÉ</p> 			</td> 			<td> 			<p>18003</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JIQUIRIÇÁ</p> 			</td> 			<td> 			<p>18207</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JITAÚNA</p> 			</td> 			<td> 			<p>18304</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JOÃO DOURADO</p> 			</td> 			<td> 			<p>35209</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JUAZEIRO</p> 			</td> 			<td> 			<p>18401</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JUCURUÇU</p> 			</td> 			<td> 			<p>37803</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JUSSARA</p> 			</td> 			<td> 			<p>18508</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JUSSARI</p> 			</td> 			<td> 			<p>35306</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JUSSIAPE</p> 			</td> 			<td> 			<p>18605</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LAFAIETE COUTINHO</p> 			</td> 			<td> 			<p>18702</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LAGOA REAL</p> 			</td> 			<td> 			<p>41307</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LAJE</p> 			</td> 			<td> 			<p>18809</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LAJEDÃO</p> 			</td> 			<td> 			<p>18906</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LAJEDINHO</p> 			</td> 			<td> 			<p>19009</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LAJEDO DO TABOCAL</p> 			</td> 			<td> 			<p>39203</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LAMARÃO</p> 			</td> 			<td> 			<p>19106</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LAPÃO</p> 			</td> 			<td> 			<p>35403</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LAURO DE FREITAS</p> 			</td> 			<td> 			<p>19203</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LENÇÓIS</p> 			</td> 			<td> 			<p>19300</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LICÍNIO DE ALMEIDA</p> 			</td> 			<td> 			<p>19407</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>LIVRAMENTO DE NOSSA SENHORA</p> 			</td> 			<td> 			<p>19504</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MACAJUBA</p> 			</td> 			<td> 			<p>19601</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MACARANI</p> 			</td> 			<td> 			<p>19708</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MACAÚBAS</p> 			</td> 			<td> 			<p>19805</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MADRE DE DEUS</p> 			</td> 			<td> 			<p>40408</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MAETINGA</p> 			</td> 			<td> 			<p>35500</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MAIQUINIQUE</p> 			</td> 			<td> 			<p>20000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MAIRI</p> 			</td> 			<td> 			<p>20107</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MALHADA</p> 			</td> 			<td> 			<p>20204</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MALHADA DE PEDRAS</p> 			</td> 			<td> 			<p>20301</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MANOEL VITORINO</p> 			</td> 			<td> 			<p>20408</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MARACÁS</p> 			</td> 			<td> 			<p>20505</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MARAGOGIPE</p> 			</td> 			<td> 			<p>20602</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MARAÚ</p> 			</td> 			<td> 			<p>20709</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MARCIONÍLIO SOUZA</p> 			</td> 			<td> 			<p>20806</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MASCOTE</p> 			</td> 			<td> 			<p>20903</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MATA DE SÃO JOÃO</p> 			</td> 			<td> 			<p>21006</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MATINA</p> 			</td> 			<td> 			<p>41608</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MEDEIROS NETO</p> 			</td> 			<td> 			<p>21103</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MIGUEL CALMON</p> 			</td> 			<td> 			<p>21200</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MILAGRES</p> 			</td> 			<td> 			<p>21307</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MIRANGABA</p> 			</td> 			<td> 			<p>21404</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MIRANTE</p> 			</td> 			<td> 			<p>41103</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MONTE SANTO</p> 			</td> 			<td> 			<p>21501</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MORRO DO CHAPÉU</p> 			</td> 			<td> 			<p>21705</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MORTUGABA</p> 			</td> 			<td> 			<p>21802</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MUCUGÊ</p> 			</td> 			<td> 			<p>21909</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MUCURI</p> 			</td> 			<td> 			<p>22002</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MULUNGU DO MORRO</p> 			</td> 			<td> 			<p>40204</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MUNDO NOVO</p> 			</td> 			<td> 			<p>22109</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MUNIZ FERREIRA</p> 			</td> 			<td> 			<p>22206</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MURITIBA</p> 			</td> 			<td> 			<p>22303</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MUTUÍPE</p> 			</td> 			<td> 			<p>22400</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NAZARÉ</p> 			</td> 			<td> 			<p>22507</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NILO PEÇANHA</p> 			</td> 			<td> 			<p>22604</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NORDESTINA</p> 			</td> 			<td> 			<p>35704</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NOVA CANAÃ</p> 			</td> 			<td> 			<p>22701</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NOVA FÁTIMA</p> 			</td> 			<td> 			<p>41006</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NOVA IBIÁ</p> 			</td> 			<td> 			<p>40107</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NOVA ITARANA</p> 			</td> 			<td> 			<p>22808</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NOVA REDENÇÃO</p> 			</td> 			<td> 			<p>37900</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NOVA VIÇOSA</p> 			</td> 			<td> 			<p>23008</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NOVO HORIZONTE</p> 			</td> 			<td> 			<p>40806</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>OURIÇANGAS</p> 			</td> 			<td> 			<p>23309</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>OUROLÂNDIA</p> 			</td> 			<td> 			<p>40505</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PALMAS DE MONTE ALTO</p> 			</td> 			<td> 			<p>23406</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PALMEIRAS</p> 			</td> 			<td> 			<p>23503</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PARAMIRIM</p> 			</td> 			<td> 			<p>23600</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PAU BRASIL</p> 			</td> 			<td> 			<p>23901</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PÉ DE SERRA</p> 			</td> 			<td> 			<p>35801</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PEDRÃO</p> 			</td> 			<td> 			<p>24101</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PIATÃ</p> 			</td> 			<td> 			<p>24305</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PILÃO ARCADO</p> 			</td> 			<td> 			<p>24402</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PINDAÍ</p> 			</td> 			<td> 			<p>24509</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PINDOBAÇÚ</p> 			</td> 			<td> 			<p>24606</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PINTADAS</p> 			</td> 			<td> 			<p>35908</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PIRAÍ DO NORTE</p> 			</td> 			<td> 			<p>38100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PIRIPÁ</p> 			</td> 			<td> 			<p>24703</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PIRITIBA</p> 			</td> 			<td> 			<p>24800</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PLANALTINO</p> 			</td> 			<td> 			<p>24907</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PLANALTO</p> 			</td> 			<td> 			<p>25000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>POÇÕES</p> 			</td> 			<td> 			<p>25107</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>POJUCA</p> 			</td> 			<td> 			<p>25204</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTO NOVO</p> 			</td> 			<td> 			<p>38207</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PORTO SEGURO</p> 			</td> 			<td> 			<p>25301</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>POTIRAGUÁ</p> 			</td> 			<td> 			<p>25408</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PRADO</p> 			</td> 			<td> 			<p>25505</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PRESIDENTE DUTRA</p> 			</td> 			<td> 			<p>25602</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PRESIDENTE JÂNIO QUADROS</p> 			</td> 			<td> 			<p>25709</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PRESIDENTE TANCREDO NEVES</p> 			</td> 			<td> 			<p>38304</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>QUEIMADAS</p> 			</td> 			<td> 			<p>25806</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>QUIJINGUE</p> 			</td> 			<td> 			<p>25903</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>QUIXABEIRA</p> 			</td> 			<td> 			<p>40709</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RAFAEL JAMBEIRO</p> 			</td> 			<td> 			<p>36001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>REMANSO</p> 			</td> 			<td> 			<p>26006</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RETIROLÂNDIA</p> 			</td> 			<td> 			<p>26103</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RIACHÂO DO JACUIPE</p> 			</td> 			<td> 			<p>26307</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RIACHO DE SANTANA</p> 			</td> 			<td> 			<p>26404</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RIBEIRÃO DO LARGO</p> 			</td> 			<td> 			<p>37007</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RIO DE CONTAS</p> 			</td> 			<td> 			<p>26705</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RIO DO ANTÔNIO</p> 			</td> 			<td> 			<p>26802</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RIO DO PIRES</p> 			</td> 			<td> 			<p>26909</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RIO REAL</p> 			</td> 			<td> 			<p>27002</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RUY BARBOSA</p> 			</td> 			<td> 			<p>27206</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SALINAS DA MARGARIDA</p> 			</td> 			<td> 			<p>27303</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SALVADOR</p> 			</td> 			<td> 			<p>27400</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SANTA BÁRBARA</p> 			</td> 			<td> 			<p>27507</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SANTA CRUZ CABRÁLIA</p> 			</td> 			<td> 			<p>27701</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SANTA CRUZ DA VITÓRIA</p> 			</td> 			<td> 			<p>27808</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SANTA INÊS</p> 			</td> 			<td> 			<p>27905</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SANTA LUZIA</p> 			</td> 			<td> 			<p>36108</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SANTA TEREZINHA</p> 			</td> 			<td> 			<p>28503</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SANTALUZ</p> 			</td> 			<td> 			<p>28008</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SANTANÓPOLIS</p> 			</td> 			<td> 			<p>28309</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SANTO AMARO</p> 			</td> 			<td> 			<p>28600</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SANTO ANTÔNIO DE JESUS</p> 			</td> 			<td> 			<p>28707</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SANTO ÊSTEVÃO</p> 			</td> 			<td> 			<p>28804</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SÃO DOMINGOS</p> 			</td> 			<td> 			<p>39300</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SÃO FELIPE</p> 			</td> 			<td> 			<p>29004</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SÃO FÉLIX</p> 			</td> 			<td> 			<p>29101</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SÃO FRANCISCO DO CONDE</p> 			</td> 			<td> 			<p>29208</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SÃO GABRIEL</p> 			</td> 			<td> 			<p>36205</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SÃO GONÇALO DOS CAMPOS</p> 			</td> 			<td> 			<p>29305</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SÃO JOSÉ DA VITÓRIA</p> 			</td> 			<td> 			<p>39407</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SÃO JOSÉ DO JACUIPE</p> 			</td> 			<td> 			<p>41200</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SÃO MIGUEL DAS MATAS</p> 			</td> 			<td> 			<p>29402</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SÃO SEBASTIÃO DO PASSÉ</p> 			</td> 			<td> 			<p>29509</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SAPEAÇU</p> 			</td> 			<td> 			<p>29606</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SÁTIRO DIAS</p> 			</td> 			<td> 			<p>29703</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SAUBARA</p> 			</td> 			<td> 			<p>39504</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SAÚDE</p> 			</td> 			<td> 			<p>29800</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SEABRA</p> 			</td> 			<td> 			<p>29907</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SEBASTIÃO LARANJEIRAS</p> 			</td> 			<td> 			<p>30005</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SENHOR DO BONFIM</p> 			</td> 			<td> 			<p>30102</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SENTO SE</p> 			</td> 			<td> 			<p>30209</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SERRA PRETA</p> 			</td> 			<td> 			<p>30403</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SERRINHA</p> 			</td> 			<td> 			<p>30500</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SERROLÂNDIA</p> 			</td> 			<td> 			<p>30607</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SIMÕES FILHO</p> 			</td> 			<td> 			<p>30704</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SOBRADINHO</p> 			</td> 			<td> 			<p>38508</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SOUTO SOARES</p> 			</td> 			<td> 			<p>30801</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TANHAÇU</p> 			</td> 			<td> 			<p>31001</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TANQUE NOVO</p> 			</td> 			<td> 			<p>36302</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TANQUINHO</p> 			</td> 			<td> 			<p>31108</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TAPEROÁ</p> 			</td> 			<td> 			<p>31205</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TAPIRAMUTÁ</p> 			</td> 			<td> 			<p>31302</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TEIXEIRA DE FREITAS</p> 			</td> 			<td> 			<p>36409</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TEODORO SAMPAIO</p> 			</td> 			<td> 			<p>31409</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TEOFILÂNDIA</p> 			</td> 			<td> 			<p>31506</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TEOLÂNDIA</p> 			</td> 			<td> 			<p>31603</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TERRA NOVA</p> 			</td> 			<td> 			<p>31700</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TREMEDAL</p> 			</td> 			<td> 			<p>31807</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TUCANO</p> 			</td> 			<td> 			<p>31904</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UAUÁ</p> 			</td> 			<td> 			<p>32007</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UBAÍRA</p> 			</td> 			<td> 			<p>32104</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UBAITABA</p> 			</td> 			<td> 			<p>32201</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UBATÃ</p> 			</td> 			<td> 			<p>32308</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UIBAÍ</p> 			</td> 			<td> 			<p>32405</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UMBURANAS</p> 			</td> 			<td> 			<p>38605</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UNA</p> 			</td> 			<td> 			<p>32502</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>URANDI</p> 			</td> 			<td> 			<p>32609</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>URUÇUCA</p> 			</td> 			<td> 			<p>32706</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>UTINGA</p> 			</td> 			<td> 			<p>32803</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VALENÇA</p> 			</td> 			<td> 			<p>32900</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VALENTE</p> 			</td> 			<td> 			<p>33003</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VÁRZEA DA ROÇA</p> 			</td> 			<td> 			<p>36506</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VÁRZEA DO POÇO</p> 			</td> 			<td> 			<p>33100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VÁRZEA NOVA</p> 			</td> 			<td> 			<p>36603</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VARZEDO</p> 			</td> 			<td> 			<p>39009</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VERA CRUZ</p> 			</td> 			<td> 			<p>33207</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VEREDA</p> 			</td> 			<td> 			<p>38702</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VITÓRIA DA CONQUISTA</p> 			</td> 			<td> 			<p>33304</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>WAGNER</p> 			</td> 			<td> 			<p>33401</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>WENCESLAU GUIMARÃES</p> 			</td> 			<td> 			<p>33508</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>XIQUE-XIQUE</p> 			</td> 			<td> 			<p>33605</p> 			</td> 		</tr> 	</tbody> </table>
+| MUNICÍPIO | CÓDIGO MUNICIPIO |
+| --- | --- |
+| ABAÍRA | 107 |
+| ACAJUTIBA | 301 |
+| ÁGUA FRIA | 408 |
+| AIQUARA | 602 |
+| ALAGOINHAS | 709 |
+| ALCOBAÇA | 806 |
+| ALMADINA | 903 |
+| AMARGOSA | 1006 |
+| AMÉLIA RODRIGUES | 1103 |
+| AMÉRICA DOURADA | 33702 |
+| ANAGÊ | 1200 |
+| ANDARAÍ | 1307 |
+| ANDORINHA | 41404 |
+| ANGUERA | 1501 |
+| ANTÔNIO CARDOSO | 1705 |
+| ANTÔNIO GONÇALVES | 1802 |
+| APORÁ | 1909 |
+| APUAREMA | 39106 |
+| ARAÇAS | 37104 |
+| ARACATU | 2002 |
+| ARACI | 2109 |
+| ARAMARI | 2206 |
+| ARATACA | 33809 |
+| ARATUIPE | 2303 |
+| AURELINO LEAL | 2400 |
+| BAIXA GRANDE | 2604 |
+| BARRA DA ESTIVA | 2808 |
+| BARRA DO CHOÇA | 2905 |
+| BARRA DO MENDES | 3008 |
+| BARRA DO ROCHA | 3105 |
+| BARRO ALTO | 33906 |
+| BARRO PRETO | 3309 |
+| BARROCAS | 41705 |
+| BELMONTE | 3406 |
+| BELO CAMPO | 3503 |
+| BIRITINGA | 3600 |
+| BOA NOVA | 3707 |
+| BOA VISTA DO TUPIM | 3804 |
+| BOM JESUS DA SERRA | 39601 |
+| BONINAL | 4004 |
+| BONITO | 40903 |
+| BOQUIRA | 4101 |
+| BOTUPORÃ | 4208 |
+| BREJÕES | 4305 |
+| BRUMADO | 4606 |
+| BUERAREMA | 4703 |
+| CAATIBA | 4800 |
+| CABACEIRAS DO PARAGUAÇU | 39805 |
+| CACHOEIRA | 4907 |
+| CACULÉ | 5000 |
+| CAÉM | 5107 |
+| CAETANOS | 36904 |
+| CAETITÉ | 5204 |
+| CAFARNAUM | 5301 |
+| CAIRU | 5408 |
+| CALDEIRÃO GRANDE | 5505 |
+| CAMACAN | 5602 |
+| CAMAÇARI | 5709 |
+| CAMAMU | 5806 |
+| CAMPO ALEGRE DE LOURDES | 5903 |
+| CAMPO FORMOSO | 6006 |
+| CANARANA | 6200 |
+| CANAVIEIRAS | 6307 |
+| CANDEAL | 6404 |
+| CANDEIAS | 6501 |
+| CANDIBA | 6608 |
+| CÂNDIDO SALES | 6705 |
+| CANSANÇÃO | 6802 |
+| CANUDOS | 34203 |
+| CAPELA DO ALTO ALEGRE | 34300 |
+| CARAÍBAS | 37308 |
+| CARAVELAS | 6909 |
+| CARDEAL DA SILVA | 7002 |
+| CARINHANHA | 7109 |
+| CASA NOVA | 7206 |
+| CASTRO ALVES | 7303 |
+| CATU | 7507 |
+| CATURAMA | 40000 |
+| CENTRAL | 7604 |
+| COARACI | 8008 |
+| CONCEIÇÃO DA FEIRA | 8202 |
+| CONCEIÇÃO DO ALMEIDA | 8309 |
+| CONCEIÇÃO DO COITÉ | 8406 |
+| CONCEIÇÃO DO JACUÍPE | 8503 |
+| CONDE | 8600 |
+| CONDEÚBA | 8707 |
+| CONTENDAS DO SINCORÁ | 8804 |
+| CORAÇÃO DE MARIA | 8901 |
+| CORDEIROS | 9004 |
+| CRAVOLÂNDIA | 9509 |
+| CRISÓPOLIS | 9606 |
+| CRUZ DAS ALMAS | 9800 |
+| CURAÇÁ | 9907 |
+| DÁRIO MEIRA | 10005 |
+| DIAS D’ ÁVILA | 34504 |
+| DOM BASÍLIO | 10102 |
+| DOM MACEDO COSTA | 10209 |
+| ELÍSIO MEDRADO | 10306 |
+| ENCRUZILHADA | 10403 |
+| ENTRE RIOS | 10500 |
+| ÉRICO CARDOSO | 505 |
+| ESPLANADA | 10607 |
+| EUCLIDES DA CUNHA | 10704 |
+| EUNÁPOLIS | 36807 |
+| FEIRA DA MATA | 37405 |
+| FEIRA DE SANTANA | 10801 |
+| FILADÉLFIA | 34708 |
+| FIRMINO ALVES | 10908 |
+| FLORESTA AZUL | 11001 |
+| GANDU | 11205 |
+| GAVIÃO | 34805 |
+| GENTIO DO OURO | 11302 |
+| GONGOGI | 11506 |
+| GOVERNADOR MANGABEIRA | 11603 |
+| GUAJERU | 34902 |
+| GUANAMBI | 11700 |
+| GUARATINGA | 11807 |
+| IAÇU | 11904 |
+| IBIASSUCÊ | 12007 |
+| IBICARAÍ | 12104 |
+| IBICOARA | 12201 |
+| IBICUÍ | 12308 |
+| IBIPEBA | 12405 |
+| IBIPITANGA | 12502 |
+| IBIQUERA | 12609 |
+| IBIRAPITANGA | 12706 |
+| IBIRAPUÃ | 12803 |
+| IBIRATAIA | 12900 |
+| IBITIARA | 13003 |
+| IBITITÁ | 13100 |
+| ICHU | 13304 |
+| IGAPORÃ | 13401 |
+| IGRAPIÚNA | 37502 |
+| IGUAÍ | 13508 |
+| ILHÉUS | 13605 |
+| INHAMBUPE | 13702 |
+| IPECAETÁ | 13809 |
+| IPIAÚ | 13906 |
+| IPIRÁ | 14009 |
+| IRAJUBA | 14203 |
+| IRAMAIA | 14300 |
+| IRAQUARA | 14407 |
+| IRARÁ | 14504 |
+| IRECÊ | 14601 |
+| ITABELA | 38809 |
+| ITABERABA | 14708 |
+| ITABUNA | 14805 |
+| ITACARÉ | 14902 |
+| ITAETÊ | 15005 |
+| ITAGI | 15102 |
+| ITAGIBÁ | 15209 |
+| ITAGIMIRIM | 15306 |
+| ITAGUAÇU DA BAHIA | 37609 |
+| ITAJU DO COLÔNIA | 15403 |
+| ITAJUÍPE | 15500 |
+| ITAMARAJU | 15607 |
+| ITAMARI | 15704 |
+| ITAMBÉ | 15801 |
+| ITANAGRA | 15908 |
+| ITANHÉM | 16001 |
+| ITAPARICA | 16108 |
+| ITAPÉ | 16205 |
+| ITAPEBI | 16302 |
+| ITAPETINGA | 16409 |
+| ITAPICURU | 16506 |
+| ITAPITANGA | 16603 |
+| ITAQUARA | 16700 |
+| ITARANTIM | 16807 |
+| ITATIM | 40301 |
+| ITIRUÇU | 16904 |
+| ITIÚBA | 17007 |
+| ITORORÓ | 17104 |
+| ITUAÇU | 17201 |
+| ITUBERÁ | 17308 |
+| IUIÚ | 37706 |
+| JACARACI | 17405 |
+| JACOBINA | 17502 |
+| JAGUAQUARA | 17609 |
+| JAGUARARI | 17706 |
+| JAGUARIPE | 17803 |
+| JANDAÍRA | 17900 |
+| JEQUIÉ | 18003 |
+| JIQUIRIÇÁ | 18207 |
+| JITAÚNA | 18304 |
+| JOÃO DOURADO | 35209 |
+| JUAZEIRO | 18401 |
+| JUCURUÇU | 37803 |
+| JUSSARA | 18508 |
+| JUSSARI | 35306 |
+| JUSSIAPE | 18605 |
+| LAFAIETE COUTINHO | 18702 |
+| LAGOA REAL | 41307 |
+| LAJE | 18809 |
+| LAJEDÃO | 18906 |
+| LAJEDINHO | 19009 |
+| LAJEDO DO TABOCAL | 39203 |
+| LAMARÃO | 19106 |
+| LAPÃO | 35403 |
+| LAURO DE FREITAS | 19203 |
+| LENÇÓIS | 19300 |
+| LICÍNIO DE ALMEIDA | 19407 |
+| LIVRAMENTO DE NOSSA SENHORA | 19504 |
+| MACAJUBA | 19601 |
+| MACARANI | 19708 |
+| MACAÚBAS | 19805 |
+| MADRE DE DEUS | 40408 |
+| MAETINGA | 35500 |
+| MAIQUINIQUE | 20000 |
+| MAIRI | 20107 |
+| MALHADA | 20204 |
+| MALHADA DE PEDRAS | 20301 |
+| MANOEL VITORINO | 20408 |
+| MARACÁS | 20505 |
+| MARAGOGIPE | 20602 |
+| MARAÚ | 20709 |
+| MARCIONÍLIO SOUZA | 20806 |
+| MASCOTE | 20903 |
+| MATA DE SÃO JOÃO | 21006 |
+| MATINA | 41608 |
+| MEDEIROS NETO | 21103 |
+| MIGUEL CALMON | 21200 |
+| MILAGRES | 21307 |
+| MIRANGABA | 21404 |
+| MIRANTE | 41103 |
+| MONTE SANTO | 21501 |
+| MORRO DO CHAPÉU | 21705 |
+| MORTUGABA | 21802 |
+| MUCUGÊ | 21909 |
+| MUCURI | 22002 |
+| MULUNGU DO MORRO | 40204 |
+| MUNDO NOVO | 22109 |
+| MUNIZ FERREIRA | 22206 |
+| MURITIBA | 22303 |
+| MUTUÍPE | 22400 |
+| NAZARÉ | 22507 |
+| NILO PEÇANHA | 22604 |
+| NORDESTINA | 35704 |
+| NOVA CANAÃ | 22701 |
+| NOVA FÁTIMA | 41006 |
+| NOVA IBIÁ | 40107 |
+| NOVA ITARANA | 22808 |
+| NOVA REDENÇÃO | 37900 |
+| NOVA VIÇOSA | 23008 |
+| NOVO HORIZONTE | 40806 |
+| OURIÇANGAS | 23309 |
+| OUROLÂNDIA | 40505 |
+| PALMAS DE MONTE ALTO | 23406 |
+| PALMEIRAS | 23503 |
+| PARAMIRIM | 23600 |
+| PAU BRASIL | 23901 |
+| PÉ DE SERRA | 35801 |
+| PEDRÃO | 24101 |
+| PIATÃ | 24305 |
+| PILÃO ARCADO | 24402 |
+| PINDAÍ | 24509 |
+| PINDOBAÇÚ | 24606 |
+| PINTADAS | 35908 |
+| PIRAÍ DO NORTE | 38100 |
+| PIRIPÁ | 24703 |
+| PIRITIBA | 24800 |
+| PLANALTINO | 24907 |
+| PLANALTO | 25000 |
+| POÇÕES | 25107 |
+| POJUCA | 25204 |
+| PONTO NOVO | 38207 |
+| PORTO SEGURO | 25301 |
+| POTIRAGUÁ | 25408 |
+| PRADO | 25505 |
+| PRESIDENTE DUTRA | 25602 |
+| PRESIDENTE JÂNIO QUADROS | 25709 |
+| PRESIDENTE TANCREDO NEVES | 38304 |
+| QUEIMADAS | 25806 |
+| QUIJINGUE | 25903 |
+| QUIXABEIRA | 40709 |
+| RAFAEL JAMBEIRO | 36001 |
+| REMANSO | 26006 |
+| RETIROLÂNDIA | 26103 |
+| RIACHÂO DO JACUIPE | 26307 |
+| RIACHO DE SANTANA | 26404 |
+| RIBEIRÃO DO LARGO | 37007 |
+| RIO DE CONTAS | 26705 |
+| RIO DO ANTÔNIO | 26802 |
+| RIO DO PIRES | 26909 |
+| RIO REAL | 27002 |
+| RUY BARBOSA | 27206 |
+| SALINAS DA MARGARIDA | 27303 |
+| SALVADOR | 27400 |
+| SANTA BÁRBARA | 27507 |
+| SANTA CRUZ CABRÁLIA | 27701 |
+| SANTA CRUZ DA VITÓRIA | 27808 |
+| SANTA INÊS | 27905 |
+| SANTA LUZIA | 36108 |
+| SANTA TEREZINHA | 28503 |
+| SANTALUZ | 28008 |
+| SANTANÓPOLIS | 28309 |
+| SANTO AMARO | 28600 |
+| SANTO ANTÔNIO DE JESUS | 28707 |
+| SANTO ÊSTEVÃO | 28804 |
+| SÃO DOMINGOS | 39300 |
+| SÃO FELIPE | 29004 |
+| SÃO FÉLIX | 29101 |
+| SÃO FRANCISCO DO CONDE | 29208 |
+| SÃO GABRIEL | 36205 |
+| SÃO GONÇALO DOS CAMPOS | 29305 |
+| SÃO JOSÉ DA VITÓRIA | 39407 |
+| SÃO JOSÉ DO JACUIPE | 41200 |
+| SÃO MIGUEL DAS MATAS | 29402 |
+| SÃO SEBASTIÃO DO PASSÉ | 29509 |
+| SAPEAÇU | 29606 |
+| SÁTIRO DIAS | 29703 |
+| SAUBARA | 39504 |
+| SAÚDE | 29800 |
+| SEABRA | 29907 |
+| SEBASTIÃO LARANJEIRAS | 30005 |
+| SENHOR DO BONFIM | 30102 |
+| SENTO SE | 30209 |
+| SERRA PRETA | 30403 |
+| SERRINHA | 30500 |
+| SERROLÂNDIA | 30607 |
+| SIMÕES FILHO | 30704 |
+| SOBRADINHO | 38508 |
+| SOUTO SOARES | 30801 |
+| TANHAÇU | 31001 |
+| TANQUE NOVO | 36302 |
+| TANQUINHO | 31108 |
+| TAPEROÁ | 31205 |
+| TAPIRAMUTÁ | 31302 |
+| TEIXEIRA DE FREITAS | 36409 |
+| TEODORO SAMPAIO | 31409 |
+| TEOFILÂNDIA | 31506 |
+| TEOLÂNDIA | 31603 |
+| TERRA NOVA | 31700 |
+| TREMEDAL | 31807 |
+| TUCANO | 31904 |
+| UAUÁ | 32007 |
+| UBAÍRA | 32104 |
+| UBAITABA | 32201 |
+| UBATÃ | 32308 |
+| UIBAÍ | 32405 |
+| UMBURANAS | 38605 |
+| UNA | 32502 |
+| URANDI | 32609 |
+| URUÇUCA | 32706 |
+| UTINGA | 32803 |
+| VALENÇA | 32900 |
+| VALENTE | 33003 |
+| VÁRZEA DA ROÇA | 36506 |
+| VÁRZEA DO POÇO | 33100 |
+| VÁRZEA NOVA | 36603 |
+| VARZEDO | 39009 |
+| VERA CRUZ | 33207 |
+| VEREDA | 38702 |
+| VITÓRIA DA CONQUISTA | 33304 |
+| WAGNER | 33401 |
+| WENCESLAU GUIMARÃES | 33508 |
+| XIQUE-XIQUE | 33605 |
 
 ## ANEXO 2
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>CNAE</p> 			</td> 			<td> 			<p>Atividade Econômica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1096100</p> 			</td> 			<td> 			<p>FABRICAÇÃO DE ALIMENTOS E PRATOS PRONTOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5510801</p> 			</td> 			<td> 			<p>HOTÉIS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5510802</p> 			</td> 			<td> 			<p>APART-HOTÉIS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5510803</p> 			</td> 			<td> 			<p>MOTÉIS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5611201</p> 			</td> 			<td> 			<p>RESTAURANTES E SIMILARES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5611202</p> 			</td> 			<td> 			<p>BARES E OUTROS ESTABELECIMENTOS ESPECIALIZADOS EM SERVIR BEBIDAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5611203</p> 			</td> 			<td> 			<p>LANCHONETES, CASAS DE CHÁ, DE SUCOS E SIMILARES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5611204</p> 			</td> 			<td> 			<p>BARES E OUTROS ESTABELECIMENTOS ESPECIALIZADOS EM SERVIR BEBIDAS, SEM ENTRETENIMENTO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5611205</p> 			</td> 			<td> 			<p>BARES E OUTROS ESTABELECIMENTOS ESPECIALIZADOS EM SERVIR BEBIDAS, COM ENTRETENIMENTO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5612100</p> 			</td> 			<td> 			<p>SERVIÇOS AMBULANTES DE ALIMENTAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5620101</p> 			</td> 			<td> 			<p>FORNECIMENTO DE ALIMENTOS PREPARADOS PREPONDERANTEMENTE PARA EMPRESAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5620102</p> 			</td> 			<td> 			<p>SERVIÇOS DE ALIMENTAÇÃO PARA EVENTOS E RECEPÇÕES - BUFÊ</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5620103</p> 			</td> 			<td> 			<p>CANTINAS - SERVIÇOS DE ALIMENTAÇÃO PRIVATIVOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5620104</p> 			</td> 			<td> 			<p>FORNECIMENTO DE ALIMENTOS PREPARADOS PREPONDERANTEMENTE PARA CONSUMO DOMICILIAR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4520001</p> 			</td> 			<td> 			<p>SERVIÇOS DE MANUTENÇÃO E REPARAÇÃO MECÂNICA DE VEÍCULOS AUTOMOTORES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4520002</p> 			</td> 			<td> 			<p>SERVIÇOS DE LANTERNAGEM OU FUNILARIA E PINTURA DE VEÍCULOS AUTOMOTORES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4520003</p> 			</td> 			<td> 			<p>SERVIÇOS DE MANUTENÇÃO E REPARAÇÃO ELÉTRICA DE VEÍCULOS AUTOMOTORES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4520004</p> 			</td> 			<td> 			<p>SERVIÇOS DE ALINHAMENTO E BALANCEAMENTO DE VEÍCULOS AUTOMOTORES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4520007</p> 			</td> 			<td> 			<p>SERVIÇOS DE INSTALAÇÃO, MANUTENÇÃO E REPARAÇÃO DE ACESSÓRIOS PARA VEÍCULOS AUTOMOTORES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4520008</p> 			</td> 			<td> 			<p>SERVIÇOS DE CAPOTARIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4530703</p> 			</td> 			<td> 			<p>COMÉRCIO A VAREJO DE PEÇAS E ACESSÓRIOS NOVOS PARA VEÍCULOS AUTOMOTORES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4530704</p> 			</td> 			<td> 			<p>COMÉRCIO A VAREJO DE PEÇAS E ACESSÓRIOS USADOS PARA VEÍCULOS AUTOMOTORES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4530705</p> 			</td> 			<td> 			<p>COMÉRCIO A VAREJO DE PNEUMÁTICOS E CÂMARAS-DE-AR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4530706</p> 			</td> 			<td> 			<p>REPRESENTANTES COMERCIAIS E AGENTES DO COMÉRCIO DE PEÇAS E ACESSÓRIOS NOVOS E USADOS PARA VEÍCULOS AUTOMOTORES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4541205</p> 			</td> 			<td> 			<p>COMÉRCIO A VAREJO DE PEÇAS E ACESSÓRIOS PARA MOTOCICLETAS E MOTONETAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4541206</p> 			</td> 			<td> 			<p>COMÉRCIO A VAREJO DE PEÇAS E ACESSÓRIOS NOVOS PARA MOTOCICLETAS E MOTONETAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4541207</p> 			</td> 			<td> 			<p>COMÉRCIO A VAREJO DE PEÇAS E ACESSÓRIOS USADOS PARA MOTOCICLETAS E MOTONETAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4542101</p> 			</td> 			<td> 			<p>REPRESENTANTES COMERCIAIS E AGENTES DO COMÉRCIO DE MOTOCICLETAS E MOTONETAS, PEÇAS E ACESSÓRIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4542102</p> 			</td> 			<td> 			<p>COMÉRCIO SOB CONSIGNAÇÃO DE MOTOCICLETAS E MOTONETAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4543900</p> 			</td> 			<td> 			<p>MANUTENÇÃO E REPARAÇÃO DE MOTOCICLETAS E MOTONETAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4732600</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE LUBRIFICANTES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4763603</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE BICICLETAS E TRICICLOS; PEÇAS E ACESSÓRIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4763605</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE EMBARCAÇÕES E OUTROS VEÍCULOS RECREATIVOS; PEÇAS E ACESSÓRIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4782201</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE CALÇADOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4782202</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ARTIGOS DE VIAGEM</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4713004</p> 			</td> 			<td> 			<p>LOJAS DE DEPARTAMENTOS OU MAGAZINES, EXCETO LOJAS FRANCAS (DUTY FREE)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4741500</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE TINTAS E MATERIAIS PARA PINTURA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4742300</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE MATERIAL ELÉTRICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4743100</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE VIDROS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4744001</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE FERRAGENS E FERRAMENTAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4744002</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE MADEIRA E ARTEFATOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4744003</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE MATERIAIS HIDRÁULICOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4744004</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE CAL, AREIA, PEDRA BRITADA, TIJOLOS E TELHAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4744005</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE MATERIAIS DE CONSTRUÇÃO NÃO ESPECIFICADOS ANTERIORMENTE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4744006</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE PEDRAS PARA REVESTIMENTO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4744099</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE MATERIAIS DE CONSTRUÇÃO EM GERAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4754703</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ARTIGOS DE ILUMINAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8299799</p> 			</td> 			<td> 			<p>OUTRAS ATIVIDADES DE SERVIÇOS PRESTADOS PRINCIPALMENTE ÀS EMPRESAS NÃO ESPECIFICADAS ANTERIORMENTE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4751201</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA ESPECIALIZADO DE EQUIPAMENTOS E SUPRIMENTOS DE INFORMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4751202</p> 			</td> 			<td> 			<p>RECARGA DE CARTUCHOS PARA EQUIPAMENTOS DE INFORMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4752100</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA ESPECIALIZADO DE EQUIPAMENTOS DE TELEFONIA E COMUNICAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4761001</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE LIVROS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4761002</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE JORNAIS E REVISTAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4761003</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ARTIGOS DE PAPELARIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4789007</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE EQUIPAMENTOS PARA ESCRITÓRIO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4772500</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE COSMÉTICOS, PRODUTOS DE PERFUMARIA E DE HIGIENE PESSOAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4753900</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA ESPECIALIZADO DE ELETRODOMÉSTICOS E EQUIPAMENTOS DE ÁUDIO E VÍDEO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4754701</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE MÓVEIS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4754702</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ARTIGOS DE COLCHOARIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4757100</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA ESPECIALIZADO DE PEÇAS E ACESSÓRIOS PARA APARELHOS ELETROELETRÔNICOS PARA USO DOMÉSTICO, EXCETO INFOR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4759899</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE OUTROS ARTIGOS DE USO PESSOAL E DOMÉSTICO NÃO ESPECIFICADOS ANTERIORMENTE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4774100</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ARTIGOS DE ÓPTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4713002</p> 			</td> 			<td> 			<p>LOJAS DE VARIEDADES, EXCETO LOJAS DE DEPARTAMENTOS OU MAGAZINES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4713005</p> 			</td> 			<td> 			<p>LOJAS FRANCAS (DUTY FREE) DE AEROPORTOS, PORTOS E EM FRONTEIRAS TERRESTRES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4729601</p> 			</td> 			<td> 			<p>TABACARIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4729602</p> 			</td> 			<td> 			<p>COMERCIO VAREJISTA DE MERCADORIAS EM LOJAS DE CONVENIÊNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4756300</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA ESPECIALIZADO DE INSTRUMENTOS MUSICAIS E ACESSÓRIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4762800</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE DISCOS, CDS, DVDS E FITAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4763601</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE BRINQUEDOS E ARTIGOS RECREATIVOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4763602</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ARTIGOS ESPORTIVOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4763604</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ARTIGOS DE CAÇA, PESCA E CAMPING</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4783101</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ARTIGOS DE JOALHERIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4783102</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ARTIGOS DE RELOJOARIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4785701</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ANTIGÜIDADES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4785799</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE OUTROS ARTIGOS USADOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4789001</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE SUVENIRES, BIJUTERIAS E ARTESANATOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4789002</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE PLANTAS E FLORES NATURAIS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4789003</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE OBJETOS DE ARTE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4789004</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ANIMAIS VIVOS E DE ARTIGOS E ALIMENTOS PARA ANIMAIS DE ESTIMAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4789005</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE PRODUTOS SANEANTES DOMISSANITÁRIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4789006</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE FOGOS DE ARTIFÍCIO E ARTIGOS PIROTÉCNICOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4789008</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ARTIGOS FOTOGRÁFICOS E PARA FILMAGEM</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4789099</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE OUTROS PRODUTOS NÃO ESPECIFICADOS ANTERIORMENTE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4713003</p> 			</td> 			<td> 			<p>LOJAS DUTY FREE DE AEROPORTOS INTERNACIONAIS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4723700</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE BEBIDAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4755501</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE TECIDOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4755502</p> 			</td> 			<td> 			<p>COMERCIO VAREJISTA DE ARTIGOS DE ARMARINHO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4755503</p> 			</td> 			<td> 			<p>COMERCIO VAREJISTA DE ARTIGOS DE CAMA, MESA E BANHO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4759801</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ARTIGOS DE TAPEÇARIA, CORTINAS E PERSIANAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4781400</p> 			</td> 			<td> 			<p>COMÉRCIO VAREJISTA DE ARTIGOS DO VESTUÁRIO E ACESSÓRIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4511101</p> 			</td> 			<td> 			<p>COMÉRCIO A VAREJO DE AUTOMÓVEIS, CAMIONETAS E UTILITÁRIOS NOVOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4511102</p> 			</td> 			<td> 			<p>COMÉRCIO A VAREJO DE AUTOMÓVEIS, CAMIONETAS E UTILITÁRIOS USADOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4512901</p> 			</td> 			<td> 			<p>REPRESENTANTES COMERCIAIS E AGENTES DO COMÉRCIO DE VEÍCULOS AUTOMOTORES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4512902</p> 			</td> 			<td> 			<p>COMÉRCIO SOB CONSIGNAÇÃO DE VEÍCULOS AUTOMOTORES</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4541203</p> 			</td> 			<td> 			<p>COMÉRCIO A VAREJO DE MOTOCICLETAS E MOTONETAS NOVAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4541204</p> 			</td> 			<td> 			<p>COMÉRCIO A VAREJO DE MOTOCICLETAS E MOTONETAS USADAS</p> 			</td> 		</tr> 	</tbody> </table>
+| CNAE | Atividade Econômica |
+| --- | --- |
+| 1096100 | FABRICAÇÃO DE ALIMENTOS E PRATOS PRONTOS |
+| 5510801 | HOTÉIS |
+| 5510802 | APART-HOTÉIS |
+| 5510803 | MOTÉIS |
+| 5611201 | RESTAURANTES E SIMILARES |
+| 5611202 | BARES E OUTROS ESTABELECIMENTOS ESPECIALIZADOS EM SERVIR BEBIDAS |
+| 5611203 | LANCHONETES, CASAS DE CHÁ, DE SUCOS E SIMILARES |
+| 5611204 | BARES E OUTROS ESTABELECIMENTOS ESPECIALIZADOS EM SERVIR BEBIDAS, SEM ENTRETENIMENTO |
+| 5611205 | BARES E OUTROS ESTABELECIMENTOS ESPECIALIZADOS EM SERVIR BEBIDAS, COM ENTRETENIMENTO |
+| 5612100 | SERVIÇOS AMBULANTES DE ALIMENTAÇÃO |
+| 5620101 | FORNECIMENTO DE ALIMENTOS PREPARADOS PREPONDERANTEMENTE PARA EMPRESAS |
+| 5620102 | SERVIÇOS DE ALIMENTAÇÃO PARA EVENTOS E RECEPÇÕES - BUFÊ |
+| 5620103 | CANTINAS - SERVIÇOS DE ALIMENTAÇÃO PRIVATIVOS |
+| 5620104 | FORNECIMENTO DE ALIMENTOS PREPARADOS PREPONDERANTEMENTE PARA CONSUMO DOMICILIAR |
+| 4520001 | SERVIÇOS DE MANUTENÇÃO E REPARAÇÃO MECÂNICA DE VEÍCULOS AUTOMOTORES |
+| 4520002 | SERVIÇOS DE LANTERNAGEM OU FUNILARIA E PINTURA DE VEÍCULOS AUTOMOTORES |
+| 4520003 | SERVIÇOS DE MANUTENÇÃO E REPARAÇÃO ELÉTRICA DE VEÍCULOS AUTOMOTORES |
+| 4520004 | SERVIÇOS DE ALINHAMENTO E BALANCEAMENTO DE VEÍCULOS AUTOMOTORES |
+| 4520007 | SERVIÇOS DE INSTALAÇÃO, MANUTENÇÃO E REPARAÇÃO DE ACESSÓRIOS PARA VEÍCULOS AUTOMOTORES |
+| 4520008 | SERVIÇOS DE CAPOTARIA |
+| 4530703 | COMÉRCIO A VAREJO DE PEÇAS E ACESSÓRIOS NOVOS PARA VEÍCULOS AUTOMOTORES |
+| 4530704 | COMÉRCIO A VAREJO DE PEÇAS E ACESSÓRIOS USADOS PARA VEÍCULOS AUTOMOTORES |
+| 4530705 | COMÉRCIO A VAREJO DE PNEUMÁTICOS E CÂMARAS-DE-AR |
+| 4530706 | REPRESENTANTES COMERCIAIS E AGENTES DO COMÉRCIO DE PEÇAS E ACESSÓRIOS NOVOS E USADOS PARA VEÍCULOS AUTOMOTORES |
+| 4541205 | COMÉRCIO A VAREJO DE PEÇAS E ACESSÓRIOS PARA MOTOCICLETAS E MOTONETAS |
+| 4541206 | COMÉRCIO A VAREJO DE PEÇAS E ACESSÓRIOS NOVOS PARA MOTOCICLETAS E MOTONETAS |
+| 4541207 | COMÉRCIO A VAREJO DE PEÇAS E ACESSÓRIOS USADOS PARA MOTOCICLETAS E MOTONETAS |
+| 4542101 | REPRESENTANTES COMERCIAIS E AGENTES DO COMÉRCIO DE MOTOCICLETAS E MOTONETAS, PEÇAS E ACESSÓRIOS |
+| 4542102 | COMÉRCIO SOB CONSIGNAÇÃO DE MOTOCICLETAS E MOTONETAS |
+| 4543900 | MANUTENÇÃO E REPARAÇÃO DE MOTOCICLETAS E MOTONETAS |
+| 4732600 | COMÉRCIO VAREJISTA DE LUBRIFICANTES |
+| 4763603 | COMÉRCIO VAREJISTA DE BICICLETAS E TRICICLOS; PEÇAS E ACESSÓRIOS |
+| 4763605 | COMÉRCIO VAREJISTA DE EMBARCAÇÕES E OUTROS VEÍCULOS RECREATIVOS; PEÇAS E ACESSÓRIOS |
+| 4782201 | COMÉRCIO VAREJISTA DE CALÇADOS |
+| 4782202 | COMÉRCIO VAREJISTA DE ARTIGOS DE VIAGEM |
+| 4713004 | LOJAS DE DEPARTAMENTOS OU MAGAZINES, EXCETO LOJAS FRANCAS (DUTY FREE) |
+| 4741500 | COMÉRCIO VAREJISTA DE TINTAS E MATERIAIS PARA PINTURA |
+| 4742300 | COMÉRCIO VAREJISTA DE MATERIAL ELÉTRICO |
+| 4743100 | COMÉRCIO VAREJISTA DE VIDROS |
+| 4744001 | COMÉRCIO VAREJISTA DE FERRAGENS E FERRAMENTAS |
+| 4744002 | COMÉRCIO VAREJISTA DE MADEIRA E ARTEFATOS |
+| 4744003 | COMÉRCIO VAREJISTA DE MATERIAIS HIDRÁULICOS |
+| 4744004 | COMÉRCIO VAREJISTA DE CAL, AREIA, PEDRA BRITADA, TIJOLOS E TELHAS |
+| 4744005 | COMÉRCIO VAREJISTA DE MATERIAIS DE CONSTRUÇÃO NÃO ESPECIFICADOS ANTERIORMENTE |
+| 4744006 | COMÉRCIO VAREJISTA DE PEDRAS PARA REVESTIMENTO |
+| 4744099 | COMÉRCIO VAREJISTA DE MATERIAIS DE CONSTRUÇÃO EM GERAL |
+| 4754703 | COMÉRCIO VAREJISTA DE ARTIGOS DE ILUMINAÇÃO |
+| 8299799 | OUTRAS ATIVIDADES DE SERVIÇOS PRESTADOS PRINCIPALMENTE ÀS EMPRESAS NÃO ESPECIFICADAS ANTERIORMENTE |
+| 4751201 | COMÉRCIO VAREJISTA ESPECIALIZADO DE EQUIPAMENTOS E SUPRIMENTOS DE INFORMÁTICA |
+| 4751202 | RECARGA DE CARTUCHOS PARA EQUIPAMENTOS DE INFORMÁTICA |
+| 4752100 | COMÉRCIO VAREJISTA ESPECIALIZADO DE EQUIPAMENTOS DE TELEFONIA E COMUNICAÇÃO |
+| 4761001 | COMÉRCIO VAREJISTA DE LIVROS |
+| 4761002 | COMÉRCIO VAREJISTA DE JORNAIS E REVISTAS |
+| 4761003 | COMÉRCIO VAREJISTA DE ARTIGOS DE PAPELARIA |
+| 4789007 | COMÉRCIO VAREJISTA DE EQUIPAMENTOS PARA ESCRITÓRIO |
+| 4772500 | COMÉRCIO VAREJISTA DE COSMÉTICOS, PRODUTOS DE PERFUMARIA E DE HIGIENE PESSOAL |
+| 4753900 | COMÉRCIO VAREJISTA ESPECIALIZADO DE ELETRODOMÉSTICOS E EQUIPAMENTOS DE ÁUDIO E VÍDEO |
+| 4754701 | COMÉRCIO VAREJISTA DE MÓVEIS |
+| 4754702 | COMÉRCIO VAREJISTA DE ARTIGOS DE COLCHOARIA |
+| 4757100 | COMÉRCIO VAREJISTA ESPECIALIZADO DE PEÇAS E ACESSÓRIOS PARA APARELHOS ELETROELETRÔNICOS PARA USO DOMÉSTICO, EXCETO INFOR |
+| 4759899 | COMÉRCIO VAREJISTA DE OUTROS ARTIGOS DE USO PESSOAL E DOMÉSTICO NÃO ESPECIFICADOS ANTERIORMENTE |
+| 4774100 | COMÉRCIO VAREJISTA DE ARTIGOS DE ÓPTICA |
+| 4713002 | LOJAS DE VARIEDADES, EXCETO LOJAS DE DEPARTAMENTOS OU MAGAZINES |
+| 4713005 | LOJAS FRANCAS (DUTY FREE) DE AEROPORTOS, PORTOS E EM FRONTEIRAS TERRESTRES |
+| 4729601 | TABACARIA |
+| 4729602 | COMERCIO VAREJISTA DE MERCADORIAS EM LOJAS DE CONVENIÊNCIA |
+| 4756300 | COMÉRCIO VAREJISTA ESPECIALIZADO DE INSTRUMENTOS MUSICAIS E ACESSÓRIOS |
+| 4762800 | COMÉRCIO VAREJISTA DE DISCOS, CDS, DVDS E FITAS |
+| 4763601 | COMÉRCIO VAREJISTA DE BRINQUEDOS E ARTIGOS RECREATIVOS |
+| 4763602 | COMÉRCIO VAREJISTA DE ARTIGOS ESPORTIVOS |
+| 4763604 | COMÉRCIO VAREJISTA DE ARTIGOS DE CAÇA, PESCA E CAMPING |
+| 4783101 | COMÉRCIO VAREJISTA DE ARTIGOS DE JOALHERIA |
+| 4783102 | COMÉRCIO VAREJISTA DE ARTIGOS DE RELOJOARIA |
+| 4785701 | COMÉRCIO VAREJISTA DE ANTIGÜIDADES |
+| 4785799 | COMÉRCIO VAREJISTA DE OUTROS ARTIGOS USADOS |
+| 4789001 | COMÉRCIO VAREJISTA DE SUVENIRES, BIJUTERIAS E ARTESANATOS |
+| 4789002 | COMÉRCIO VAREJISTA DE PLANTAS E FLORES NATURAIS |
+| 4789003 | COMÉRCIO VAREJISTA DE OBJETOS DE ARTE |
+| 4789004 | COMÉRCIO VAREJISTA DE ANIMAIS VIVOS E DE ARTIGOS E ALIMENTOS PARA ANIMAIS DE ESTIMAÇÃO |
+| 4789005 | COMÉRCIO VAREJISTA DE PRODUTOS SANEANTES DOMISSANITÁRIOS |
+| 4789006 | COMÉRCIO VAREJISTA DE FOGOS DE ARTIFÍCIO E ARTIGOS PIROTÉCNICOS |
+| 4789008 | COMÉRCIO VAREJISTA DE ARTIGOS FOTOGRÁFICOS E PARA FILMAGEM |
+| 4789099 | COMÉRCIO VAREJISTA DE OUTROS PRODUTOS NÃO ESPECIFICADOS ANTERIORMENTE |
+| 4713003 | LOJAS DUTY FREE DE AEROPORTOS INTERNACIONAIS |
+| 4723700 | COMÉRCIO VAREJISTA DE BEBIDAS |
+| 4755501 | COMÉRCIO VAREJISTA DE TECIDOS |
+| 4755502 | COMERCIO VAREJISTA DE ARTIGOS DE ARMARINHO |
+| 4755503 | COMERCIO VAREJISTA DE ARTIGOS DE CAMA, MESA E BANHO |
+| 4759801 | COMÉRCIO VAREJISTA DE ARTIGOS DE TAPEÇARIA, CORTINAS E PERSIANAS |
+| 4781400 | COMÉRCIO VAREJISTA DE ARTIGOS DO VESTUÁRIO E ACESSÓRIOS |
+| 4511101 | COMÉRCIO A VAREJO DE AUTOMÓVEIS, CAMIONETAS E UTILITÁRIOS NOVOS |
+| 4511102 | COMÉRCIO A VAREJO DE AUTOMÓVEIS, CAMIONETAS E UTILITÁRIOS USADOS |
+| 4512901 | REPRESENTANTES COMERCIAIS E AGENTES DO COMÉRCIO DE VEÍCULOS AUTOMOTORES |
+| 4512902 | COMÉRCIO SOB CONSIGNAÇÃO DE VEÍCULOS AUTOMOTORES |
+| 4541203 | COMÉRCIO A VAREJO DE MOTOCICLETAS E MOTONETAS NOVAS |
+| 4541204 | COMÉRCIO A VAREJO DE MOTOCICLETAS E MOTONETAS USADAS |

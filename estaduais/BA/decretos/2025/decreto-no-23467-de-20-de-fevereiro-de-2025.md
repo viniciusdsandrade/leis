@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-E<br> 			MUNICÍPIO: Iaçu – Bahia<br> 			LOCALIDADE: Rua das Flores, Bairro Boiadeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>366.938,4050</p> 			</td> 			<td> 			<p>8.586.949,6540</p> 			</td> 			<td> 			<p>106°02'29"</p> 			</td> 			<td> 			<p>22,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>366.959,6690</p> 			</td> 			<td> 			<p>8.586.943,5400</p> 			</td> 			<td> 			<p>196°44'00"</p> 			</td> 			<td> 			<p>17,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>366.954,6220</p> 			</td> 			<td> 			<p>8.586.926,7530</p> 			</td> 			<td> 			<p>303°57'24"</p> 			</td> 			<td> 			<p>14,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>366.942,5120</p> 			</td> 			<td> 			<p>8.586.934,9080</p> 			</td> 			<td> 			<p>304°26'34"</p> 			</td> 			<td> 			<p>9,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>366.934,9210</p> 			</td> 			<td> 			<p>8.586.940,1140</p> 			</td> 			<td> 			<p>20°03'44"</p> 			</td> 			<td> 			<p>10,16</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 311,73m²<br> 			Perímetro: 73,62m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-E<br>MUNICÍPIO: Iaçu – Bahia<br>LOCALIDADE: Rua das Flores, Bairro Boiadeira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>366.938,4050</td><td>8.586.949,6540</td><td>106°02'29"</td><td>22,13</td></tr>
+<tr><td>V2</td><td>V3</td><td>366.959,6690</td><td>8.586.943,5400</td><td>196°44'00"</td><td>17,53</td></tr>
+<tr><td>V3</td><td>V4</td><td>366.954,6220</td><td>8.586.926,7530</td><td>303°57'24"</td><td>14,60</td></tr>
+<tr><td>V4</td><td>V5</td><td>366.942,5120</td><td>8.586.934,9080</td><td>304°26'34"</td><td>9,20</td></tr>
+<tr><td>V5</td><td>V1</td><td>366.934,9210</td><td>8.586.940,1140</td><td>20°03'44"</td><td>10,16</td></tr>
+<tr><td colspan="6">Área: 311,73m²<br>Perímetro: 73,62m</td></tr>
+</table>

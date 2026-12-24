@@ -22,15 +22,38 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Assembléia Legislativa, o crédito suplementar no valor de CR$590.000.000,00 (quinhentos e noventa milhões de cruzeiros reais), a ser consignado aos projetos e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                    (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>01.01</p>   </td>   <td>   <p>01010212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>140.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010241.011</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>72.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010241.012</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>196.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>156.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01012172.010</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>26.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>590.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 01.01 | 01010212.003 | 3.4.00.00 | 140.000.000,00 |
+|  | 01010241.011 | 4.5.00.00 | 72.000.000,00 |
+|  | 01010241.012 | 3.4.00.00 | 196.000.000,00 |
+|  |  | 4.5.00.00 | 156.000.000,00 |
+|  | 01012172.010 | 3.4.00.00 | 26.000.000,00 |
+|  |  | TOTAL | 590.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Legislativo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNID.                    ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA  DESPESA</p>   </td>   <td>   <p>FONTE DE     RECURSOS</p>   </td>   <td>   <p>VALOR                 (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>01.01</p>   </td>   <td>   <p>01010212.003</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>100.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>40.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010241.011</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>72.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010241.012</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>196.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>156.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01012172.010</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>21.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>590.000.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 01.01 | 01010212.003 | 3.4.90.30 | 00 | 100.000.000,00 |
+|  |  | 3.4.90.39 | 00 | 40.000.000,00 |
+|  | 01010241.011 | 4.5.90.52 | 00 | 72.000.000,00 |
+|  | 01010241.012 | 3.4.90.39 | 00 | 196.000.000,00 |
+|  |  | 4.5.90.52 | 00 | 156.000.000,00 |
+|  | 01012172.010 | 3.4.90.36 | 00 | 5.000.000,00 |
+|  |  | 3.4.90.39 | 00 | 21.000.000,00 |
+|  |  |  | TOTAL | 590.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Legislativo ao projeto e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNID.                   ORÇ.</p>   </td>   <td>   <p>PROJETO/     ATIVIDADE</p>   </td>   <td>   <p>NAT. DA     DESPESA</p>   </td>   <td>   <p>FONTE DE    RECURSOS</p>   </td>   <td>   <p>VALOR                 (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>01.01</p>   </td>   <td>   <p>01010212.006</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>25.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010212.014</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>202.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>01010251.014</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814862.013</p>   </td>   <td>   <p>3.4.50.43</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>27.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814862.030</p>   </td>   <td>   <p>3.4.50.43</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>286.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>590.000.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 01.01 | 01010212.006 | 3.4.90.92 | 00 | 25.000.000,00 |
+|  | 01010212.014 | 3.4.90.39 | 00 | 202.000.000,00 |
+|  | 01010251.014 | 4.5.90.52 | 00 | 50.000.000,00 |
+|  | 15814862.013 | 3.4.50.43 | 00 | 27.000.000,00 |
+|  | 15814862.030 | 3.4.50.43 | 00 | 286.000.000,00 |
+|  |  |  | TOTAL | 590.000.000,00 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

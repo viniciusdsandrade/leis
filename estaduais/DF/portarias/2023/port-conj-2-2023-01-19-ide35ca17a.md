@@ -33,7 +33,9 @@ II - Vigência: A contar da data de assinatura da presente Portaria e perdurará
 
 III - Programa de Trabalho: 14.122.6217.1142.0015 - Aquisição de Veículos.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Natureza da Despesa 			</p></td> 			<td> 			<p>Fonte 			</p></td> 			<td> 			<p>Valor 			</p></td> 		</tr> 		<tr> 			<td> 			<p>44.90.52 			</p></td> 			<td> 			<p>220 			</p></td> 			<td> 			<p>R$ 222.733,00 (duzentos e vinte e dois mil setecentos e trinta e três reais) 			</p></td> 		</tr> 	</tbody> </table>
+| Natureza da Despesa | Fonte | Valor |
+| --- | --- | --- |
+| 44.90.52 | 220 | R$ 222.733,00 (duzentos e vinte e dois mil setecentos e trinta e três reais) |
 
 **Art. 2º** A descentralização dos créditos orçamentários de que trata esta Portaria será efetivada após a publicação no DODF e emissão da Nota de Crédito junto ao Sistema Integrado de Gestão Governamental - SIGGO.
 

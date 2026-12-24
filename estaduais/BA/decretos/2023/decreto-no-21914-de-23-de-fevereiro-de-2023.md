@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto - Área 01<br> 			MUNICÍPIO: Cruz das Almas - Bahia<br> 			LOCALIDADE: Umbuzeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>489.019,0068 </p> 			</td> 			<td> 			<p>8.601.357,4021 </p> 			</td> 			<td> 			<p>354º35'36"</p> 			</td> 			<td> 			<p>24,69 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>489.016,6806 </p> 			</td> 			<td> 			<p>8.601.381,9794 </p> 			</td> 			<td> 			<p>75º34'14"</p> 			</td> 			<td> 			<p>1,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>489.017,6491 </p> 			</td> 			<td> 			<p>8.601.382,2286 </p> 			</td> 			<td> 			<p>174º32'19"</p> 			</td> 			<td> 			<p>24,70 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>489.020,0000 </p> 			</td> 			<td> 			<p>8.601.357,6404 </p> 			</td> 			<td> 			<p>256º30'29"</p> 			</td> 			<td> 			<p>1,02 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 24,68m²<br> 			Perímetro: 51,41m </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto - Área 01<br>MUNICÍPIO: Cruz das Almas - Bahia<br>LOCALIDADE: Umbuzeiro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>489.019,0068</td><td>8.601.357,4021</td><td>354º35'36"</td><td>24,69</td></tr>
+<tr><td>V2</td><td>V3</td><td>489.016,6806</td><td>8.601.381,9794</td><td>75º34'14"</td><td>1,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>489.017,6491</td><td>8.601.382,2286</td><td>174º32'19"</td><td>24,70</td></tr>
+<tr><td>V4</td><td>V1</td><td>489.020,0000</td><td>8.601.357,6404</td><td>256º30'29"</td><td>1,02</td></tr>
+<tr><td colspan="6">Área: 24,68m²<br>Perímetro: 51,41m</td></tr>
+</table>

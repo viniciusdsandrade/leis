@@ -42,10 +42,42 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA MUNICÍPIO: IPIAÚ LOCALIDADE: FAZENDA DO POVO DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8445272,71</p> </td> <td> <p>422862,27</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8445272,71</p> </td> <td> <p>422869,27</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8445265,71</p> </td> <td> <p>422869,27</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8445265,71</p> </td> <td> <p>422862,27</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA MUNICÍPIO: IPIAÚ LOCALIDADE: FAZENDA DO POVO DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8445272,71</td><td>422862,27</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8445272,71</td><td>422869,27</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8445265,71</td><td>422869,27</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8445265,71</td><td>422862,27</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E FUSTE DUPLO MUNICÍPIO: IPIAÚ LOCALIDADE: FAZENDA DO POVO DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8445067,09</p> </td> <td> <p>427106,16</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>14,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8445067,09</p> </td> <td> <p>427120,16</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8445060,09</p> </td> <td> <p>427120,16</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>14,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8445060,09</p> </td> <td> <p>427106,16</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 98,00m² - 0,00980ha Perímetro = 42,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E FUSTE DUPLO MUNICÍPIO: IPIAÚ LOCALIDADE: FAZENDA DO POVO DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8445067,09</td><td>427106,16</td><td>90°00'00"</td><td>14,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8445067,09</td><td>427120,16</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8445060,09</td><td>427120,16</td><td>270°00'00"</td><td>14,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8445060,09</td><td>427106,16</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 98,00m² - 0,00980ha Perímetro = 42,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO III</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA MUNICÍPIO: IPIAÚ LOCALIDADE: PASSA COM JEITO DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8433838,71</p> </td> <td> <p>426371,26</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8433838,71</p> </td> <td> <p>426378,26</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8433831,71</p> </td> <td> <p>426378,26</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8433831,71</p> </td> <td> <p>426371,26</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO III</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA MUNICÍPIO: IPIAÚ LOCALIDADE: PASSA COM JEITO DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8433838,71</td><td>426371,26</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8433838,71</td><td>426378,26</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8433831,71</td><td>426378,26</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8433831,71</td><td>426371,26</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO IV</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO MUNICÍPIO: IPIAÚ LOCALIDADE: PASSA COM JEITO DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8433493,23</p> </td> <td> <p>425928,89</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8433493,23</p> </td> <td> <p>425935,89</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8433486,23</p> </td> <td> <p>425935,89</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8433486,23</p> </td> <td> <p>425928,89</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO IV</strong> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO MUNICÍPIO: IPIAÚ LOCALIDADE: PASSA COM JEITO DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8433493,23</td><td>425928,89</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8433493,23</td><td>425935,89</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8433486,23</td><td>425935,89</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8433486,23</td><td>425928,89</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</td></tr>
+</table>

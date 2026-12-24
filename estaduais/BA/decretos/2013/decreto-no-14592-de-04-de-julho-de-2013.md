@@ -42,8 +42,55 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO I</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL : ETA  ?  ESTAÇÃO DE TRATAMENTO DE ÁGUA</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MUNICÍPIO : PLANALTINO</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>LOCALIDADE : NOVA ITAIPE</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>DATUM : WGS-84</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MERIDIANO CENTRAL : 39ºEGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td colspan="2">   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td colspan="2">   <p>8549095,00</p>   </td>   <td>   <p>369288,00</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>29,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td colspan="2">   <p>8549045,00</p>   </td>   <td>   <p>369297,00</p>   </td>   <td>   <p>169º47'46"</p>   </td>   <td>   <p>50,80</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td colspan="2">   <p>8549040,00</p>   </td>   <td>   <p>369248,00</p>   </td>   <td>   <p>264º10'25"</p>   </td>   <td>   <p>49,25</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M05</p>   </td>   <td colspan="2">   <p>8549060,00</p>   </td>   <td>   <p>369244,00</p>   </td>   <td>   <p>348º41'24"</p>   </td>   <td>   <p>20,40</p>   </td>  </tr>  <tr>   <td>   <p>M05</p>   </td>   <td>   <p>M06</p>   </td>   <td colspan="2">   <p>8549071,00</p>   </td>   <td>   <p>369254,00</p>   </td>   <td>   <p>42º16'25"</p>   </td>   <td>   <p>14,87</p>   </td>  </tr>  <tr>   <td>   <p>M06</p>   </td>   <td>   <p>M01</p>   </td>   <td colspan="2">   <p>8549095,00</p>   </td>   <td>   <p>369259,00</p>   </td>   <td>   <p>11º46'06"</p>   </td>   <td>   <p>24,52</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Perímetro = 188,84m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 2.172,50m²    - 0,217250Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL : ETA ? ESTAÇÃO DE TRATAMENTO DE ÁGUA</td></tr>
+<tr><td colspan="7">MUNICÍPIO : PLANALTINO</td></tr>
+<tr><td colspan="7">LOCALIDADE : NOVA ITAIPE</td></tr>
+<tr><td colspan="7">DATUM : WGS-84</td></tr>
+<tr><td colspan="7">MERIDIANO CENTRAL : 39ºEGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8549095,00</td><td>369288,00</td><td>90º00'00"</td><td>29,00</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8549045,00</td><td>369297,00</td><td>169º47'46"</td><td>50,80</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8549040,00</td><td>369248,00</td><td>264º10'25"</td><td>49,25</td></tr>
+<tr><td>M04</td><td>M05</td><td colspan="2">8549060,00</td><td>369244,00</td><td>348º41'24"</td><td>20,40</td></tr>
+<tr><td>M05</td><td>M06</td><td colspan="2">8549071,00</td><td>369254,00</td><td>42º16'25"</td><td>14,87</td></tr>
+<tr><td>M06</td><td>M01</td><td colspan="2">8549095,00</td><td>369259,00</td><td>11º46'06"</td><td>24,52</td></tr>
+<tr><td colspan="3">Perímetro = 188,84m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 2.172,50m² - 0,217250Ha</td><td></td><td></td><td></td></tr>
+<tr></tr>
+</table>
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO II</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas   e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL : CAPTAÇÃO</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MUNICÍPIO : PLANALTINO</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>LOCALIDADE : NOVA ITAIPE</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>DATUM : WGS-84</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MERIDIANO CENTRAL : 39ºEGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td colspan="2">   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td colspan="2">   <p>8548618,00</p>   </td>   <td>   <p>373791,00</p>   </td>   <td>   <p>140º42'38"</p>   </td>   <td>   <p>14,21</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td colspan="2">   <p>8548609,00</p>   </td>   <td>   <p>373782,00</p>   </td>   <td>   <p>225º00'00"</p>   </td>   <td>   <p>12,73</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td colspan="2">   <p>8548620,00</p>   </td>   <td>   <p>373771,00</p>   </td>   <td>   <p>315º00'00"</p>   </td>   <td>   <p>15,56</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td colspan="2">   <p>8548629,00</p>   </td>   <td>   <p>373782,00</p>   </td>   <td>   <p>50º42'38"</p>   </td>   <td>   <p>14,21</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Perímetro = 56,71m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 200,00m²    - 0,020000Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL : CAPTAÇÃO</td></tr>
+<tr><td colspan="7">MUNICÍPIO : PLANALTINO</td></tr>
+<tr><td colspan="7">LOCALIDADE : NOVA ITAIPE</td></tr>
+<tr><td colspan="7">DATUM : WGS-84</td></tr>
+<tr><td colspan="7">MERIDIANO CENTRAL : 39ºEGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8548618,00</td><td>373791,00</td><td>140º42'38"</td><td>14,21</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8548609,00</td><td>373782,00</td><td>225º00'00"</td><td>12,73</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8548620,00</td><td>373771,00</td><td>315º00'00"</td><td>15,56</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8548629,00</td><td>373782,00</td><td>50º42'38"</td><td>14,21</td></tr>
+<tr><td colspan="3">Perímetro = 56,71m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 200,00m² - 0,020000Ha</td><td></td><td></td><td></td></tr>
+<tr></tr>
+</table>
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO III</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas   e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL : EEAB  ?  ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MUNICÍPIO : PLANALTINO</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>LOCALIDADE : NOVA ITAIPE</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>DATUM : WGS-84</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MERIDIANO CENTRAL : 39ºEGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td colspan="2">   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td colspan="2">   <p>8549276,00</p>   </td>   <td>   <p>371431,00</p>   </td>   <td>   <p>97º07'30"</p>   </td>   <td>   <p>16,12</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td colspan="2">   <p>8549262,00</p>   </td>   <td>   <p>371428,00</p>   </td>   <td>   <p>192º05'41"</p>   </td>   <td>   <p>14,32</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td colspan="2">   <p>8549264,00</p>   </td>   <td>   <p>371414,00</p>   </td>   <td>   <p>278º07'48"</p>   </td>   <td>   <p>14,14</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td colspan="2">   <p>8549278,00</p>   </td>   <td>   <p>371415,00</p>   </td>   <td>   <p>4º05'08"</p>   </td>   <td>   <p>14,04</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Perímetro = 58,62m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 214,00m²    - 0,021400Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL : EEAB ? ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA</td></tr>
+<tr><td colspan="7">MUNICÍPIO : PLANALTINO</td></tr>
+<tr><td colspan="7">LOCALIDADE : NOVA ITAIPE</td></tr>
+<tr><td colspan="7">DATUM : WGS-84</td></tr>
+<tr><td colspan="7">MERIDIANO CENTRAL : 39ºEGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8549276,00</td><td>371431,00</td><td>97º07'30"</td><td>16,12</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8549262,00</td><td>371428,00</td><td>192º05'41"</td><td>14,32</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8549264,00</td><td>371414,00</td><td>278º07'48"</td><td>14,14</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8549278,00</td><td>371415,00</td><td>4º05'08"</td><td>14,04</td></tr>
+<tr><td colspan="3">Perímetro = 58,62m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 214,00m² - 0,021400Ha</td><td></td><td></td><td></td></tr>
+<tr></tr>
+</table>

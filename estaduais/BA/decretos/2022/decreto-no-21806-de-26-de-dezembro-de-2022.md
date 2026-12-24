@@ -43,4 +43,108 @@ Carlos Mello
 
 Secretário da Casa Civil em exercício
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1.Aiquara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2.Alcobaça</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3.Aracatu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4.Arataca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5.Aurelino Leal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6.Barra da Estiva</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7.Barra do Rocha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8.Belmonte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9.Boa Nova</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10.Caetanos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11.Canavieiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12.Contendas do Sincorá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13.Dário Meira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14.Guaratinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15.Ibicaraí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16.Ibipeba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17.Ibirapitanga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18.Ibirapuã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19.Ilhéus </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20.Ipiaú</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21.Itabuna</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22.Itacaré</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23.Itagibá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24.Itaju do Colônia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25.Itamaraju</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26.Itanhém</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27.Itapebi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28.Itapetinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29.Itaquara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30.Itarantim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31.Itororó </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32.Ituaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33.Jequié</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34.Jitaúna</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35.Jucuruçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36.Lafaiete Coutinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>37.Maiquenique</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>38.Manoel Vitorino</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>39.Maracás</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>40.Mascote</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>41.Milagres</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>42.Mirante</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>43.Pau Brasil</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44.Piripá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>45.Planalto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>46.Poções</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>47.Prado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>48.Santa Luzia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>49.Tanhaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>50.Ubaitaba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>51.Ubatã </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>52.Vitória da Conquista</p> 			</td> 		</tr> 	</tbody> </table>
+**ANEXO ÚNICO**
+
+1.Aiquara
+
+2.Alcobaça
+
+3.Aracatu
+
+4.Arataca
+
+5.Aurelino Leal
+
+6.Barra da Estiva
+
+7.Barra do Rocha
+
+8.Belmonte
+
+9.Boa Nova
+
+10.Caetanos
+
+11.Canavieiras
+
+12.Contendas do Sincorá
+
+13.Dário Meira
+
+14.Guaratinga
+
+15.Ibicaraí
+
+16.Ibipeba
+
+17.Ibirapitanga
+
+18.Ibirapuã
+
+19.Ilhéus
+
+20.Ipiaú
+
+21.Itabuna
+
+22.Itacaré
+
+23.Itagibá
+
+24.Itaju do Colônia
+
+25.Itamaraju
+
+26.Itanhém
+
+27.Itapebi
+
+28.Itapetinga
+
+29.Itaquara
+
+30.Itarantim
+
+31.Itororó
+
+32.Ituaçu
+
+33.Jequié
+
+34.Jitaúna
+
+35.Jucuruçu
+
+36.Lafaiete Coutinho
+
+37.Maiquenique
+
+38.Manoel Vitorino
+
+39.Maracás
+
+40.Mascote
+
+41.Milagres
+
+42.Mirante
+
+43.Pau Brasil
+
+44.Piripá
+
+45.Planalto
+
+46.Poções
+
+47.Prado
+
+48.Santa Luzia
+
+49.Tanhaçu
+
+50.Ubaitaba
+
+51.Ubatã
+
+52.Vitória da Conquista

@@ -42,14 +42,82 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: FAIXA DE PASSAGEM DE ADUTORA DE ÁGUA BRUTA - ÁREA 1<br> MUNICÍPIO: RIACHÃO DAS NEVES<br> LOCALIDADE: SÃO JOSÉ DO RIO GRANDE<br> DATUM: SAD-69<br> MERID. CENTRAL: 39º EGr</p> </td> </tr> <tr> <td> <p>Marco</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância<br> (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8692455,07</p> </td> <td> <p>529660,63</p> </td> <td> <p>104º37'16"</p> </td> <td> <p>31,93</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8692440,49</p> </td> <td> <p>529655,32</p> </td> <td> <p>249º57'49"</p> </td> <td> <p>15,52</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8692414,42</p> </td> <td> <p>529586,51</p> </td> <td> <p>200º45'00"</p> </td> <td> <p>73,59</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M05</p> </td> <td> <p>8692394,95</p> </td> <td> <p>529591,58</p> </td> <td> <p>284º37'16"</p> </td> <td> <p>20,11</p> </td> </tr> <tr> <td> <p>M05</p> </td> <td> <p>M01</p> </td> <td> <p>8692424,17</p> </td> <td> <p>529668,70</p> </td> <td> <p>20º45'00"</p> </td> <td> <p>82,46</p> </td> </tr> <tr> <td> <p>Perímetro</p> </td> <td> <p>223,62m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Área Total</p> </td> <td> <p>1.701,41m2</p> </td> <td colspan="4"> <p>0,170141Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I</td></tr>
+<tr><td colspan="6">IMÓVEL: FAIXA DE PASSAGEM DE ADUTORA DE ÁGUA BRUTA - ÁREA 1<br>MUNICÍPIO: RIACHÃO DAS NEVES<br>LOCALIDADE: SÃO JOSÉ DO RIO GRANDE<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8692455,07</td><td>529660,63</td><td>104º37'16"</td><td>31,93</td></tr>
+<tr><td>M02</td><td>M03</td><td>8692440,49</td><td>529655,32</td><td>249º57'49"</td><td>15,52</td></tr>
+<tr><td>M03</td><td>M04</td><td>8692414,42</td><td>529586,51</td><td>200º45'00"</td><td>73,59</td></tr>
+<tr><td>M04</td><td>M05</td><td>8692394,95</td><td>529591,58</td><td>284º37'16"</td><td>20,11</td></tr>
+<tr><td>M05</td><td>M01</td><td>8692424,17</td><td>529668,70</td><td>20º45'00"</td><td>82,46</td></tr>
+<tr><td>Perímetro</td><td>223,62m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total</td><td>1.701,41m2</td><td colspan="4">0,170141Ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: FAIXA DE PASSAGEM DE ADUTORA DE ÁGUA BRUTA<br> MUNICÍPIO: RIACHÃO DAS NEVES<br> LOCALIDADE: SÃO JOSÉ DO RIO GRANDE<br> DATUM: SAD-69<br> MERID. CENTRAL: 39º EGr</p> </td> </tr> <tr> <td> <p>Marco</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância<br> (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8692456,33</p> </td> <td> <p>529660,31</p> </td> <td> <p>191º55'14"</p> </td> <td> <p>24,44</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8692424,17</p> </td> <td> <p>529668,70</p> </td> <td> <p>284º37'16"</p> </td> <td> <p>33,24</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8692425,03</p> </td> <td> <p>529670,97</p> </td> <td> <p>20º45'00"</p> </td> <td> <p>2,43</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8692461,38</p> </td> <td> <p>529684,22</p> </td> <td> <p>69º57'49"</p> </td> <td> <p>38,69</p> </td> </tr> <tr> <td> <p>Perímetro</p> </td> <td> <p>98,80m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Área Total</p> </td> <td> <p>441,36m2</p> </td> <td colspan="4"> <p>0,044136Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II</td></tr>
+<tr><td colspan="6">IMÓVEL: FAIXA DE PASSAGEM DE ADUTORA DE ÁGUA BRUTA<br>MUNICÍPIO: RIACHÃO DAS NEVES<br>LOCALIDADE: SÃO JOSÉ DO RIO GRANDE<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8692456,33</td><td>529660,31</td><td>191º55'14"</td><td>24,44</td></tr>
+<tr><td>M02</td><td>M03</td><td>8692424,17</td><td>529668,70</td><td>284º37'16"</td><td>33,24</td></tr>
+<tr><td>M03</td><td>M04</td><td>8692425,03</td><td>529670,97</td><td>20º45'00"</td><td>2,43</td></tr>
+<tr><td>M04</td><td>M01</td><td>8692461,38</td><td>529684,22</td><td>69º57'49"</td><td>38,69</td></tr>
+<tr><td>Perímetro</td><td>98,80m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total</td><td>441,36m2</td><td colspan="4">0,044136Ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO III</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: FAIXA DE ADUTORA DE ÁGUA BRUTA - ÁREA 2<br> MUNICÍPIO. RIACHÃO DAS NEVES<br> LOCALIDADE: SÃO JOSÉ DO RIO GRANDE<br> DATUM: SAD-69<br> MERID. CENTRAL: 39º EGr</p> </td> </tr> <tr> <td> <p>Marco</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância<br> (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8692511,57</p> </td> <td> <p>529691,61</p> </td> <td> <p>118º44'21"</p> </td> <td> <p>13,64</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8692523,15</p> </td> <td> <p>529685,46</p> </td> <td> <p>117º56'19"</p> </td> <td> <p>13,11</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8692456,51</p> </td> <td> <p>529661,16</p> </td> <td> <p>249º57'49"</p> </td> <td> <p>70,93</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M05</p> </td> <td> <p>8692461,38</p> </td> <td> <p>529684,22</p> </td> <td> <p>11º55'13"</p> </td> <td> <p>23,57</p> </td> </tr> <tr> <td> <p>M05</p> </td> <td> <p>M01</p> </td> <td> <p>8692499,61</p> </td> <td> <p>529698,16</p> </td> <td> <p>69º57'49"</p> </td> <td> <p>40,69</p> </td> </tr> <tr> <td> <p>Perímetro</p> </td> <td> <p>161,95m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Área Total</p> </td> <td> <p>1.114,98m2</p> </td> <td colspan="4"> <p>0,111498Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III</td></tr>
+<tr><td colspan="6">IMÓVEL: FAIXA DE ADUTORA DE ÁGUA BRUTA - ÁREA 2<br>MUNICÍPIO. RIACHÃO DAS NEVES<br>LOCALIDADE: SÃO JOSÉ DO RIO GRANDE<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8692511,57</td><td>529691,61</td><td>118º44'21"</td><td>13,64</td></tr>
+<tr><td>M02</td><td>M03</td><td>8692523,15</td><td>529685,46</td><td>117º56'19"</td><td>13,11</td></tr>
+<tr><td>M03</td><td>M04</td><td>8692456,51</td><td>529661,16</td><td>249º57'49"</td><td>70,93</td></tr>
+<tr><td>M04</td><td>M05</td><td>8692461,38</td><td>529684,22</td><td>11º55'13"</td><td>23,57</td></tr>
+<tr><td>M05</td><td>M01</td><td>8692499,61</td><td>529698,16</td><td>69º57'49"</td><td>40,69</td></tr>
+<tr><td>Perímetro</td><td>161,95m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total</td><td>1.114,98m2</td><td colspan="4">0,111498Ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO IV</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: FAIXA DE PASSAGEM DE ADUTORA DE ÁGUA BRUTA<br> MUNICÍPIO: RIACHÃO DAS NEVES<br> LOCALIDADE: SÃO JOSÉ DO RIO GRANDE<br> DATUM: SAD-69<br> MERID. CENTRAL: 39º EGr</p> </td> </tr> <tr> <td> <p>Marco</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância<br> (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8692862,05</p> </td> <td> <p>529791,88</p> </td> <td> <p>177º31'40"</p> </td> <td> <p>18,29</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8692862,12</p> </td> <td> <p>529790,10</p> </td> <td> <p>177º31'40"</p> </td> <td> <p>1,78</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8692751,61</p> </td> <td> <p>529775,89</p> </td> <td> <p>262º40'32"</p> </td> <td> <p>111,43</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M05</p> </td> <td> <p>8692750,53</p> </td> <td> <p>529795,92</p> </td> <td> <p>356º55'08"</p> </td> <td> <p>20,05</p> </td> </tr> <tr> <td> <p>M05</p> </td> <td> <p>M01</p> </td> <td> <p>8692861,26</p> </td> <td> <p>529810,15</p> </td> <td> <p>82º40'32"</p> </td> <td> <p>111,64</p> </td> </tr> <tr> <td> <p>Perímetro</p> </td> <td> <p>263,20m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Área Total</p> </td> <td> <p>2.230,70m2</p> </td> <td colspan="4"> <p>0,223070Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO IV</td></tr>
+<tr><td colspan="6">IMÓVEL: FAIXA DE PASSAGEM DE ADUTORA DE ÁGUA BRUTA<br>MUNICÍPIO: RIACHÃO DAS NEVES<br>LOCALIDADE: SÃO JOSÉ DO RIO GRANDE<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8692862,05</td><td>529791,88</td><td>177º31'40"</td><td>18,29</td></tr>
+<tr><td>M02</td><td>M03</td><td>8692862,12</td><td>529790,10</td><td>177º31'40"</td><td>1,78</td></tr>
+<tr><td>M03</td><td>M04</td><td>8692751,61</td><td>529775,89</td><td>262º40'32"</td><td>111,43</td></tr>
+<tr><td>M04</td><td>M05</td><td>8692750,53</td><td>529795,92</td><td>356º55'08"</td><td>20,05</td></tr>
+<tr><td>M05</td><td>M01</td><td>8692861,26</td><td>529810,15</td><td>82º40'32"</td><td>111,64</td></tr>
+<tr><td>Perímetro</td><td>263,20m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total</td><td>2.230,70m2</td><td colspan="4">0,223070Ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO V</strong></p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: FAIXA DE PASSAGEM DE ADUTORA DE ÁGUA BRUTA<br> MUNICÍPIO: RIACHÃO DAS NEVES<br> LOCALIDADE: SÃO JOSÉ DO RIO GRANDE<br> DATUM: SAD-69<br> MERID. CENTRAL: 39º EGr</p> </td> </tr> <tr> <td> <p>Marco</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância<br> (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8692926,59</p> </td> <td> <p>529808,73</p> </td> <td> <p>176º15'40"</p> </td> <td> <p>9,75</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8692927,22</p> </td> <td> <p>529796,77</p> </td> <td> <p>176º57'08"</p> </td> <td> <p>11,98</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8692909,75</p> </td> <td> <p>529795,54</p> </td> <td> <p>265º57'45"</p> </td> <td> <p>17,52</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M05</p> </td> <td> <p>8692887,09</p> </td> <td> <p>529793,84</p> </td> <td> <p>265º42'34"</p> </td> <td> <p>22,72</p> </td> </tr> <tr> <td> <p>M05</p> </td> <td> <p>M06</p> </td> <td> <p>8692867,02</p> </td> <td> <p>529791,81</p> </td> <td> <p>264º13'22"</p> </td> <td> <p>20,17</p> </td> </tr> <tr> <td> <p>M06</p> </td> <td> <p>M07</p> </td> <td> <p>8692862,05</p> </td> <td> <p>529791,88</p> </td> <td> <p>270º46'41"</p> </td> <td> <p>4,98</p> </td> </tr> <tr> <td> <p>M07</p> </td> <td> <p>M08</p> </td> <td> <p>8692861,26</p> </td> <td> <p>529810,15</p> </td> <td> <p>357º31'40"</p> </td> <td> <p>18,29</p> </td> </tr> <tr> <td> <p>M08</p> </td> <td> <p>M01</p> </td> <td> <p>8692925,95</p> </td> <td> <p>529818,47</p> </td> <td> <p>82º40'32"</p> </td> <td> <p>65,63</p> </td> </tr> <tr> <td> <p>Perímetro</p> </td> <td> <p>170,64m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Área Total</p> </td> <td> <p>1.307,57m2</p> </td> <td colspan="4"> <p>0,130757Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO V</strong></td></tr>
+<tr><td colspan="6">IMÓVEL: FAIXA DE PASSAGEM DE ADUTORA DE ÁGUA BRUTA<br>MUNICÍPIO: RIACHÃO DAS NEVES<br>LOCALIDADE: SÃO JOSÉ DO RIO GRANDE<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8692926,59</td><td>529808,73</td><td>176º15'40"</td><td>9,75</td></tr>
+<tr><td>M02</td><td>M03</td><td>8692927,22</td><td>529796,77</td><td>176º57'08"</td><td>11,98</td></tr>
+<tr><td>M03</td><td>M04</td><td>8692909,75</td><td>529795,54</td><td>265º57'45"</td><td>17,52</td></tr>
+<tr><td>M04</td><td>M05</td><td>8692887,09</td><td>529793,84</td><td>265º42'34"</td><td>22,72</td></tr>
+<tr><td>M05</td><td>M06</td><td>8692867,02</td><td>529791,81</td><td>264º13'22"</td><td>20,17</td></tr>
+<tr><td>M06</td><td>M07</td><td>8692862,05</td><td>529791,88</td><td>270º46'41"</td><td>4,98</td></tr>
+<tr><td>M07</td><td>M08</td><td>8692861,26</td><td>529810,15</td><td>357º31'40"</td><td>18,29</td></tr>
+<tr><td>M08</td><td>M01</td><td>8692925,95</td><td>529818,47</td><td>82º40'32"</td><td>65,63</td></tr>
+<tr><td>Perímetro</td><td>170,64m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total</td><td>1.307,57m2</td><td colspan="4">0,130757Ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO VI</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: FAIXA DE PASSAGEM DE ADUTORA DE ÁGUA BRUTA<br> MUNICÍPIO: RIACHÃO DAS NEVES<br> LOCALIDADE: SÃO JOSÉ DO RIO GRANDE<br> DATUM: SAD-69<br> MERID. CENTRAL: 39º EGr</p> </td> </tr> <tr> <td> <p>Marco</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte</p> </td> <td> <p>Coord. Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância<br> (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8693107,77</p> </td> <td> <p>529821,67</p> </td> <td> <p>172º40'32"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8692927,13</p> </td> <td> <p>529798,46</p> </td> <td> <p>262º40'32"</p> </td> <td> <p>182,13</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8692926,59</p> </td> <td> <p>529808,73</p> </td> <td> <p>356º57'08"</p> </td> <td> <p>10,29</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M05</p> </td> <td> <p>8692925,95</p> </td> <td> <p>529818,47</p> </td> <td> <p>356º15'40"</p> </td> <td> <p>9,75</p> </td> </tr> <tr> <td> <p>M05</p> </td> <td> <p>M01</p> </td> <td> <p>8693105,22</p> </td> <td> <p>529841,51</p> </td> <td> <p>82º40'32"</p> </td> <td> <p>180,75</p> </td> </tr> <tr> <td> <p>Perímetro</p> </td> <td> <p>402,92m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Área Total</p> </td> <td> <p>3.628,13m2</p> </td> <td colspan="4"> <p>0,362813Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO VI</td></tr>
+<tr><td colspan="6">IMÓVEL: FAIXA DE PASSAGEM DE ADUTORA DE ÁGUA BRUTA<br>MUNICÍPIO: RIACHÃO DAS NEVES<br>LOCALIDADE: SÃO JOSÉ DO RIO GRANDE<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8693107,77</td><td>529821,67</td><td>172º40'32"</td><td>20,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8692927,13</td><td>529798,46</td><td>262º40'32"</td><td>182,13</td></tr>
+<tr><td>M03</td><td>M04</td><td>8692926,59</td><td>529808,73</td><td>356º57'08"</td><td>10,29</td></tr>
+<tr><td>M04</td><td>M05</td><td>8692925,95</td><td>529818,47</td><td>356º15'40"</td><td>9,75</td></tr>
+<tr><td>M05</td><td>M01</td><td>8693105,22</td><td>529841,51</td><td>82º40'32"</td><td>180,75</td></tr>
+<tr><td>Perímetro</td><td>402,92m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total</td><td>3.628,13m2</td><td colspan="4">0,362813Ha</td></tr>
+</table>

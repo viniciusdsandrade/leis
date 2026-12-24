@@ -82,7 +82,19 @@ IV - o § 4º ao art. 117:
 
 V - o Anexo 98:
 
-<table> <tbody> <tr> <td colspan="5"> <p>ANEXO 98 PERCENTUAL PARA APURAÇÃO DO CRÉDITO FISCAL NAS ATIVIDADES RURAIS</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> <p>PRODUTO</p> </td> <td colspan="3"> <p>% CRÉDITO</p> </td> </tr> <tr> <td> </td> <td> <p>OPERAÇÃO INTERESTADUAL</p> </td> <td> <p>OPERAÇÃO INTERNA</p> </td> </tr> <tr> <td> <p>ALGODÃO</p> </td> <td> <p>10,0</p> </td> <td> <p>7,0</p> </td> </tr> <tr> <td> <p>MILHO</p> </td> <td> <p>13,0</p> </td> <td> <p>22,5</p> </td> </tr> <tr> <td> <p>FEIJÃO e ARROZ EM CASCA</p> </td> <td> <p>5,0</p> </td> <td> <p>9,0</p> </td> </tr> <tr> <td> <p>CAFÉ</p> </td> <td> <p>6,0</p> </td> <td> <p>4,5</p> </td> </tr> <tr> <td> <p>SOJA</p> </td> <td> <p>16,5</p> </td> <td> <p>12,0</p> </td> </tr> <tr> <td> <p>OUTROS</p> </td> <td> <p>5,0</p> </td> <td> <p>3,5</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO 98 PERCENTUAL PARA APURAÇÃO DO CRÉDITO FISCAL NAS ATIVIDADES RURAIS</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>PRODUTO</td><td colspan="3">% CRÉDITO</td></tr>
+<tr><td></td><td>OPERAÇÃO INTERESTADUAL</td><td>OPERAÇÃO INTERNA</td></tr>
+<tr><td>ALGODÃO</td><td>10,0</td><td>7,0</td></tr>
+<tr><td>MILHO</td><td>13,0</td><td>22,5</td></tr>
+<tr><td>FEIJÃO e ARROZ EM CASCA</td><td>5,0</td><td>9,0</td></tr>
+<tr><td>CAFÉ</td><td>6,0</td><td>4,5</td></tr>
+<tr><td>SOJA</td><td>16,5</td><td>12,0</td></tr>
+<tr><td>OUTROS</td><td>5,0</td><td>3,5</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **Art. 3º** - É vedada a utilização ou transferência de créditos fiscais relativos às aquisições efetuadas a partir de 1º de outubro de 2003 por produtor rural ou extrator não equiparados a comerciante ou a industrial, sujeito à sistemática de imposto prevista no § 4º do art. 117 do Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997 .
 

@@ -52,7 +52,12 @@ MUNICÍPIO: SANTO ANTÔNIO DE JESUS - BAHIA
 
 LOCALIDADE: BAIXA ALEGRE, SAPUCAIA, SANTO ANTÔNIO DE JESUS - BAHIA
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.560.140,0000</p> </td> <td> <p>470.540,0000</p> </td> <td> <p>106[º]40'01,9739''</p> </td> <td> <p>11,9939</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.560.136,5600</p> </td> <td> <p>470.551,4900</p> </td> <td> <p>196[º]34'32,3175''</p> </td> <td> <p> 3,9961</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.560.132,7300</p> </td> <td> <p>470.550,3500</p> </td> <td> <p>286[º]36'28,0197''</p> </td> <td> <p>12,0006</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.560.136,1600</p> </td> <td> <p>470.538,8500</p> </td> <td> <p>      16[º]40'18,7059''</p> </td> <td> <p>  4,0085</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.560.140,0000 | 470.540,0000 | 106[º]40'01,9739'' | 11,9939 |
+| V2 | V3 | 8.560.136,5600 | 470.551,4900 | 196[º]34'32,3175'' | 3,9961 |
+| V3 | V4 | 8.560.132,7300 | 470.550,3500 | 286[º]36'28,0197'' | 12,0006 |
+| V4 | V1 | 8.560.136,1600 | 470.538,8500 | 16[º]40'18,7059'' | 4,0085 |
 
 Área Total: 48,02m²
 

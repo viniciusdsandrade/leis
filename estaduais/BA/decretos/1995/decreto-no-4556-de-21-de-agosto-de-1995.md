@@ -22,7 +22,15 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo , que integram o presente Decreto, o 3º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td colspan="4">   <p></p>   </td>   <td>   <p>R$1,00</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 3º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>10.00</p>   </td>   <td>   <p>AGRICULTURA, IRRIGAÇÃO E REFORMA AGRÁRIA</p>   </td>   <td>   <p>                   4.944.207</p>   </td>   <td>   <p>                           143.000</p>   </td>   <td>   <p>                   5.087.207</p>   </td>  </tr>  <tr>   <td>   <p>20.00</p>   </td>   <td>   <p>SEGURANÇA PÚBLICA</p>   </td>   <td>   <p>10.028.140</p>   </td>   <td>   <p>578.975</p>   </td>   <td>   <p>10.607.115</p>   </td>  </tr>  <tr>   <td>   <p>23.00</p>   </td>   <td>   <p>CULTURA</p>   </td>   <td>   <p>5.950.700</p>   </td>   <td>   <p></p>   </td>   <td>   <p>5.950.700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>126.659.485</p>   </td>   <td>   <p>84.129.807</p>   </td>   <td>   <p>210.789.292</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="4"></td><td>R$1,00</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 3º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>10.00</td><td>AGRICULTURA, IRRIGAÇÃO E REFORMA AGRÁRIA</td><td>4.944.207</td><td>143.000</td><td>5.087.207</td></tr>
+<tr><td>20.00</td><td>SEGURANÇA PÚBLICA</td><td>10.028.140</td><td>578.975</td><td>10.607.115</td></tr>
+<tr><td>23.00</td><td>CULTURA</td><td>5.950.700</td><td></td><td>5.950.700</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>126.659.485</td><td>84.129.807</td><td>210.789.292</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

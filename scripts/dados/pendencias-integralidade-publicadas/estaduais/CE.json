@@ -81,7 +81,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2022/lei-17939-2022-id7107.md",
-      "sha256_md": "eca48af23aa378c61765fa8bcf3fa44e13b409e24d03df6d453753d3bed4a7b8",
+      "sha256_md": "42ced4f380f57ea3ea05b444634c46fcd86017954cba3efc63db0442908610d1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A página da fonte diz que a foto do anexo não abre.",
       "evidencia": {
@@ -107,7 +107,7 @@
     },
     {
       "path": "estaduais/CE/leis-complementares/2021/lc-271-2021-id8155.md",
-      "sha256_md": "6abafae824962c0a407008ce5d5d84e654e0d80d2e0deff258f14224ef0c2125",
+      "sha256_md": "f94d17c14a2747a88b827cd5439a5f47d8d78ec7fd1da3a4c800aa05f76afd7b",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "A página da fonte termina no título de um anexo, sem o conteúdo dele: o arquivo também.",
       "evidencia": {
@@ -912,7 +912,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1971/lei-9504-1971-id10087.md",
-      "sha256_md": "0b7cadf520fd3fac28ccdce7c9c343557fed0f8c70e60700b35cf4aabc0e6aaf",
+      "sha256_md": "8cfc595297b0dc1aa8c857024878af384ae28493cc2d448ddd64f4af99aeea44",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "A página da fonte avisa que o anexo, ou o resto da lei, está no arquivo anexo a ela ou no Diário Oficial, sem transcrição: o arquivo traz só o que a página traz.",
       "evidencia": {
@@ -1347,7 +1347,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1974/lei-9845-1974-id9524.md",
-      "sha256_md": "1f89f9097ee8162464a791ac0f3204aa6567e9b451c63269464fd6a4f12c5b11",
+      "sha256_md": "e18e7a9ebc4b978738f99de9846051a484e4d41b5da91bf0c2cf1729beb689df",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1432,7 +1432,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1976/lei-10072-1976-id10151.md",
-      "sha256_md": "aa0ddcbfb67fa67b948a3e8b9d2663e850469274eff9d95b8c0fc900410e3a89",
+      "sha256_md": "2a3839782216d5c8111a894917c4a6a4698e4fe1085c4f00fba89561b338eb4f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1475,7 +1475,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1977/lei-10115-1977-id10452.md",
-      "sha256_md": "bfa893debaf9c7f6b128a2bddc908a7f4b81339c4d9a49949bb76563f2c69b5a",
+      "sha256_md": "d161aef5ac2c478789ff6e5cad4e27f4be7c1a290fd2254b7fda3317ae1f491f",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1495,7 +1495,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1978/lei-10185-1978-id10522.md",
-      "sha256_md": "ee4c150601bd31d1f594a60e29e9955483834a2fbdd88717cbbe2ccabbc4a2ca",
+      "sha256_md": "a96213a572c32d4e9d3f83e5db416cf1fd729db666f073762cf3936a3f5ce97b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1641,7 +1641,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1979/lei-10245-1979-id10341.md",
-      "sha256_md": "63734bc08639b786a1c8ba2a2d167b9e9701f492681831fc5f0ebed6ed78b49d",
+      "sha256_md": "58b5d59cae19406d4dd2be6993d1c34d5787193a2a5001f106fc8bbd8f0e40c9",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1886,7 +1886,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1981/lei-10624-1981-id8762.md",
-      "sha256_md": "16f510c0bab68ae127e5e09a1ed401cecc9ab7569bcfc877aaad0658b75982bc",
+      "sha256_md": "0b2c084e2b8ab80782ea0f471fe41c76e8b9e4d5cf44321c3ed37c6863ff8064",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1905,7 +1905,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1982/lei-10644-1982-id9328.md",
-      "sha256_md": "49f58e5dcc5e7e52825a5f99720f40c0f673e063fc2bcf2d8a8a0673a478500a",
+      "sha256_md": "7e9ca0026b480dbd5f7a3c699ca4ea955251294e5e88b1271a4cc6af0cd3e081",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -2135,7 +2135,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2006/lei-13778-2006-id4609.md",
-      "sha256_md": "954fe4677f052a3449cb619f3046773d4b9f14d72ada671ea31e2159a21651de",
+      "sha256_md": "205edbb49d5b317e57c0c6448bee93755d36c6c920f211c7489f9e607d8b149d",
       "estado": "texto_cortado_na_fonte",
       "motivo": "A página da fonte corta o texto do ato antes do fim; o resto só está no arquivo anexo a ela, quando há, sem transcrição.",
       "evidencia": {
@@ -2216,7 +2216,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2008/lei-14201-2008-id3387.md",
-      "sha256_md": "e5c09101e4a21613fad3b103e0ae331af5409412a2fb41147aaa4237d2b71a8a",
+      "sha256_md": "f5b3a97bf3f7e48afe34c0b22d5ba6ee9b1abb9b6c3dc2db5357a1409f8bb1a1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -2255,7 +2255,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2008/lei-14285-2008-id318.md",
-      "sha256_md": "aca645965128dbde10640122a635ae07aa78c3fbdad6a355e04bfd63f1f5e7f0",
+      "sha256_md": "87aa9bd5914c048b8fa1622efae8ff38ddef1ef53a435c267f25327ef749c929",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -2407,7 +2407,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2012/lei-15186-2012-id1704.md",
-      "sha256_md": "0e5224738668bbab5f345ce75db9a54cb00674232bf761da9f8e9e659f1beaf9",
+      "sha256_md": "4e3fa68920425a58454187e17262293bdc3b99b66b90e1e2600f15fbc25ea4aa",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "A página da fonte termina no título de um anexo, sem o conteúdo dele: o arquivo também.",
       "evidencia": {
@@ -2821,7 +2821,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2020/lei-17278-2020-id7516.md",
-      "sha256_md": "aad373faeb8e4cbf1cac77f6b4b1680f284ccccc58cf81bf8f19d3374ad93e2e",
+      "sha256_md": "0f54b903d2cc5f8a1346b439075fdd6ff149914fe94afc102609f39f26c8e515",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -3229,7 +3229,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2022/lei-18302-2022-id8254.md",
-      "sha256_md": "ae48eb4a2250f90f22845cb2b6aa160d5b0486f3e92cc588e7b6eea3cfa56920",
+      "sha256_md": "fdb4be4f1ec860e3081503d059252f17839291a779e4965307b06831d220c4af",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -3249,7 +3249,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2023/lei-18310-2023-id8260.md",
-      "sha256_md": "243bcf9c53d3dc187d6facb6ec118c165bfbd34e958190ace7174b059b1ea882",
+      "sha256_md": "538fa2fa9469d7a08322556e9179969d1f29fd291d439e6559ece86c46e3365b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -3298,7 +3298,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2023/lei-18658-2023-id8687.md",
-      "sha256_md": "469c38d41fcdfaff4929711e57308b10814e9ad2069fb0ce6d5b9697dd4e9972",
+      "sha256_md": "e3dcf0694db5b2684573de01bf9b586de16313b90087aa2c1c4287816701dcfd",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "A página da fonte termina no título de um anexo, sem o conteúdo dele: o arquivo também.",
       "evidencia": {
@@ -3470,7 +3470,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2024/lei-18782-2024-id10013.md",
-      "sha256_md": "f3e359a83034a0feda3832b67e744d901c8f4ca02d0eb80fc9f11eee779207a4",
+      "sha256_md": "46ab05b6aa91ff750e406abd15d1447ddef775b8d21fba4532c8337599d339b6",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "A página da fonte termina no título de um anexo, sem o conteúdo dele: o arquivo também.",
       "evidencia": {
@@ -4910,7 +4910,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2022/lei-18141-2022.md",
-      "sha256_md": "1c6447cf0bb6bd97b2d04b16f80fe9a5c4633ed99352afb7f35017aad7d195e8",
+      "sha256_md": "f80b8dd8a5d7bd2a3ee0f64a37e961cb062a3b59c90eaadd410ed81b8964b0e6",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A página da fonte traz 1 trecho em imagem, quase sempre o quadro do crédito com as dotações e os valores, que a transcrição não tem.",
       "evidencia": {
@@ -5010,7 +5010,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2016/lei-16084-2016.md",
-      "sha256_md": "bae515cc5f9f701ba7a6aea0f49e2bea6088b6332fd95aa7b9d9ae9df5f40d52",
+      "sha256_md": "0573280f3816d00ea5b14c6af357aad9bbc8644321b516db8fe44273fe7af087",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A página da fonte traz 18 trechos em imagem, quase sempre o quadro do crédito com as dotações e os valores, que a transcrição não tem.",
       "evidencia": {
@@ -5095,7 +5095,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2009/lei-14416-2009.md",
-      "sha256_md": "651767f1b874e94a89efb519335f453dc670c7aad179bb09f759c2c9ac834619",
+      "sha256_md": "9b4335f01e69723c30dc176efc07c87c1f1b02253131e2aec61190fb6f287bb1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A página da fonte traz 21 trechos em imagem, quase sempre o quadro do crédito com as dotações e os valores, que a transcrição não tem. O sítio não entrega mais 21 dessas imagens (HTTP 404).",
       "evidencia": {
@@ -7444,7 +7444,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1968/lei-9039-1968.md",
-      "sha256_md": "45d308b521977475bf883e99f7ef3fdcccc27e5e8b8303b8c3adccf7e6e75422",
+      "sha256_md": "1b3b00fe046b75ec1874260443f75a310778cedf32b3593f897c874f28f6d162",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A página da fonte traz 2 trechos em imagem, quase sempre o quadro do crédito com as dotações e os valores, que a transcrição não tem.",
       "evidencia": {
@@ -7465,7 +7465,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1968/lei-9038-1968.md",
-      "sha256_md": "4105481aaf2be19bdd93416ce276ab95ce116ba06621407631021b41e07f18a3",
+      "sha256_md": "46df8e5a40c620bb54e5a013ffde103d2be3d01b04054c80baac9d61cf5d9764",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A página da fonte traz 3 trechos em imagem, quase sempre o quadro do crédito com as dotações e os valores, que a transcrição não tem.",
       "evidencia": {
@@ -7545,7 +7545,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1967/lei-9004-1967.md",
-      "sha256_md": "c411a94bb2ff21d1d36eec9aabd51a5d5406e197d664f5d7344c8227b1085bab",
+      "sha256_md": "14f36c57ac1ebd15bf9bdd2c9634bd49f8b80d9ceda328cdda93c7c7d3d7b6b1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A página da fonte traz 1 trecho em imagem, quase sempre o quadro do crédito com as dotações e os valores, que a transcrição não tem. O sítio não entrega mais 1 dessas imagens (HTTP 404).",
       "evidencia": {
@@ -7562,7 +7562,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1967/lei-8987-1967.md",
-      "sha256_md": "85aa9fdea350369e1770c03eef309ddd5144d1a7c79e4798a1d82d07c34cc637",
+      "sha256_md": "dcbecf110fe6bf4c82a646b88af2ca765124394c7733a0a40e8f083480286339",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "A página da fonte traz 3 trechos em imagem, quase sempre o quadro do crédito com as dotações e os valores, que a transcrição não tem. O sítio não entrega mais 3 dessas imagens (HTTP 404).",
       "evidencia": {

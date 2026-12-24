@@ -44,24 +44,96 @@ Secretário do Meio Ambiente
 
 ## ANEXO I — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table> <tbody> <tr><th> IMÓVEL: ELEVATÓRIA</th><th> </th><th> </th><th> </th><th> </th></tr> <tr> <td> MUNICÍPIO: CANARANA</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> LOCALIDADE: BARAÚNA DE DESCOBERTO II</td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> DATUM: WGS-84</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> MERIDIANO CENTRAL: 39º00"</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte(m)</td> <td> Coord. Este(m)</td> <td> Azimute</td> <td> Distância</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8679565,5</td> <td> 208325,5</td> <td> 90º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8679565,5</td> <td> 208325,5</td> <td> 180º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8679558,5</td> <td> 208325,5</td> <td> 270º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8679558,5</td> <td> 208325,5</td> <td> 360º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> Perímetro =28.00</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> Área total = 49.00m2 - 0.00490 ha</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+| IMÓVEL: ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: CANARANA |  |  |  |  |  |
+| LOCALIDADE: BARAÚNA DE DESCOBERTO II |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8679565,5 | 208325,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8679565,5 | 208325,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8679558,5 | 208325,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8679558,5 | 208325,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m2 - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO II — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table> <tbody> <tr><th> IMÓVEL: RESERVATÓRIO</th><th> </th><th> </th><th> </th><th> </th></tr> <tr> <td> MUNICÍPIO: CANARANA</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> LOCALIDADE: BARAÚNA DE DESCOBERTO II</td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> DATUM: WGS-84</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> MERIDIANO CENTRAL: 39º00"</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte(m)</td> <td> Coord. Este(m)</td> <td> Azimute</td> <td> Distância</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8679440,5</td> <td> 208084,5</td> <td> 90º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8679440,5</td> <td> 208084,5</td> <td> 180º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8679433,5</td> <td> 208084,5</td> <td> 270º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8679433,5</td> <td> 208084,5</td> <td> 360º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> Perímetro =28.00</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> Área total = 49.00m2 - 0.00490 ha</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+| IMÓVEL: RESERVATÓRIO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: CANARANA |  |  |  |  |  |
+| LOCALIDADE: BARAÚNA DE DESCOBERTO II |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8679440,5 | 208084,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8679440,5 | 208084,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8679433,5 | 208084,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8679433,5 | 208084,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m2 - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO III — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table> <tbody> <tr><th> IMÓVEL: ELEVATÓRIA</th><th> </th><th> </th><th> </th><th> </th></tr> <tr> <td> MUNICÍPIO: CANARANA</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> LOCALIDADE: DESCOBERTO UM</td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> DATUM: WGS-84</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> MERIDIANO CENTRAL: 39º00"</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte(m)</td> <td> Coord. Este(m)</td> <td> Azimute</td> <td> Distância</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 5380351,5</td> <td> 258242,5</td> <td> 90º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 5380351,5</td> <td> 258249,5</td> <td> 180º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 5380344,5</td> <td> 258249,5</td> <td> 270º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 5380344,5</td> <td> 258242,5</td> <td> 360º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> Perímetro =28.00</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> Área total = 49.00m2 - 0.00490 ha</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+| IMÓVEL: ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: CANARANA |  |  |  |  |  |
+| LOCALIDADE: DESCOBERTO UM |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 5380351,5 | 258242,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 5380351,5 | 258249,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 5380344,5 | 258249,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 5380344,5 | 258242,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m2 - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO IV — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table> <tbody> <tr><th> IMÓVEL: RESERVATÓRIO</th><th> </th><th> </th><th> </th><th> </th></tr> <tr> <td> MUNICÍPIO: CANARANA</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> LOCALIDADE: DESCOBERTO UM</td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> DATUM: WGS-84</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> MERIDIANO CENTRAL: 39º00"</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte(m)</td> <td> Coord. Este(m)</td> <td> Azimute</td> <td> Distância</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8682785,5</td> <td> 207416,5</td> <td> 90º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8682785,5</td> <td> 207423,5</td> <td> 180º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8682778,5</td> <td> 207423,5</td> <td> 270º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8682778,5</td> <td> 207416,5</td> <td> 360º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> Perímetro =28.00</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> Área total = 49.00m2 - 0.00490 ha</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+| IMÓVEL: RESERVATÓRIO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: CANARANA |  |  |  |  |  |
+| LOCALIDADE: DESCOBERTO UM |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8682785,5 | 207416,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8682785,5 | 207423,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8682778,5 | 207423,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8682778,5 | 207416,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m2 - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO V — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table> <tbody> <tr><th> IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</th><th> </th><th> </th><th> </th><th> </th></tr> <tr> <td> MUNICÍPIO: CANARANA</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> LOCALIDADE: LICURI DO FILINTO</td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> DATUM: WGS-84</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> MERIDIANO CENTRAL: 39º00"</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte(m)</td> <td> Coord. Este(m)</td> <td> Azimute</td> <td> Distância</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8700220,5</td> <td> 213914,5</td> <td> 90º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8700220,5</td> <td> 213921,5</td> <td> 180º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8700213,5</td> <td> 213921,5</td> <td> 270º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8700213,5</td> <td> 213914,5</td> <td> 360º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> Perímetro =28.00</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> Área total = 49.00m2 - 0.00490 ha</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+| IMÓVEL: LOCAÇÃO DA ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: CANARANA |  |  |  |  |  |
+| LOCALIDADE: LICURI DO FILINTO |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8700220,5 | 213914,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8700220,5 | 213921,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8700213,5 | 213921,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8700213,5 | 213914,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m2 - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO VI — Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM
 
-<table> <tbody> <tr><th> IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</th><th> </th><th> </th><th> </th></tr> <tr> <td> MUNICÍPIO: CANARANA</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> LOCALIDADE: LICURI DO FILINTO</td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> DATUM: WGS-84</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> MERIDIANO CENTRAL: 39º00"</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte(m)</td> <td> Coord. Este(m)</td> <td> Azimute</td> <td> Distância</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8700127,5</td> <td> 213824,5</td> <td> 90º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8700127,5</td> <td> 213831,5</td> <td> 180º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8700120,5</td> <td> 213831,5</td> <td> 270º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8700120,5</td> <td> 213824,5</td> <td> 360º 00' 00''</td> <td> 7.00 m</td> </tr> <tr> <td> Perímetro =28.00</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> <tr> <td> Área total = 49.00m2 - 0.00490 ha</td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+| IMÓVEL: LOCAÇÃO DO RESERVATÓRIO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: CANARANA |  |  |  |  |  |
+| LOCALIDADE: LICURI DO FILINTO |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8700127,5 | 213824,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8700127,5 | 213831,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8700120,5 | 213831,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8700120,5 | 213824,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00 |  |  |  |  |  |
+| Área total = 49.00m2 - 0.00490 ha |  |  |  |  |  |

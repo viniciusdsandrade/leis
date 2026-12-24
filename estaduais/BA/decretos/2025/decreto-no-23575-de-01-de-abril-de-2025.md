@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço 04<br> 			MUNICÍPIO: Camaçari – Bahia<br> 			LOCALIDADE: Fazenda Muricy, Subestação Polo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V0</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>578.825,77</p> 			</td> 			<td> 			<p>8.600.175,14</p> 			</td> 			<td> 			<p>309°38'09"</p> 			</td> 			<td> 			<p>46,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>578.789,83</p> 			</td> 			<td> 			<p>8.600.204,91</p> 			</td> 			<td> 			<p>42°30'48"</p> 			</td> 			<td> 			<p>48,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>578.822,87</p> 			</td> 			<td> 			<p>8.600.240,95</p> 			</td> 			<td> 			<p>135°03'04"</p> 			</td> 			<td> 			<p>47,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V0</p> 			</td> 			<td> 			<p>578.856,56</p> 			</td> 			<td> 			<p>8.600.207,20</p> 			</td> 			<td> 			<p>223°50'33"</p> 			</td> 			<td> 			<p>44,45</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 2.199,07m²<br> 			Perímetro: 187,70m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 04<br>MUNICÍPIO: Camaçari – Bahia<br>LOCALIDADE: Fazenda Muricy, Subestação Polo</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V0</td><td>V1</td><td>578.825,77</td><td>8.600.175,14</td><td>309°38'09"</td><td>46,67</td></tr>
+<tr><td>V1</td><td>V2</td><td>578.789,83</td><td>8.600.204,91</td><td>42°30'48"</td><td>48,89</td></tr>
+<tr><td>V2</td><td>V3</td><td>578.822,87</td><td>8.600.240,95</td><td>135°03'04"</td><td>47,69</td></tr>
+<tr><td>V3</td><td>V0</td><td>578.856,56</td><td>8.600.207,20</td><td>223°50'33"</td><td>44,45</td></tr>
+<tr><td colspan="6">Área: 2.199,07m²<br>Perímetro: 187,70m</td></tr>
+</table>

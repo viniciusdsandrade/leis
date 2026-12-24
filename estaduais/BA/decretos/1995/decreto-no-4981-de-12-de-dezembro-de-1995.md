@@ -22,15 +22,25 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Indústria, Comércio e Mineração, o crédito suplementar no valor de R$677.906,00 (seiscentos e setenta e sete mil, novecentos e seis reais), a ser consignado ao projeto e atividade a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>09532896.427</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>552.106</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633551.500</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>125.800</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>677.906</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 15.02 | 09532896.427 | 3.1.00.00 | 552.106 |
+|  | 11633551.500 | 3.1.00.00 | 125.800 |
+|  |  | TOTAL | 677.906 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>09532896.427</p>   </td>   <td>   <p>3.1.13.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>552.106</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11633551.500</p>   </td>   <td>   <p>3.1.50.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>125.800</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>677.906</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 15.02 | 09532896.427 | 3.1.13.44 | 00 | 552.106 |
+|  | 11633551.500 | 3.1.50.41 | 00 | 125.800 |
+|  |  |  | TOTAL | 677.906 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao projeto a seguir mencionado:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>22.01</p>   </td>   <td>   <p>03091831.952</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>677.906</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 22.01 | 03091831.952 | 4.5.90.99 | 01 | 677.906 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

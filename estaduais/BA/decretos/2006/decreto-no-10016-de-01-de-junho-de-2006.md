@@ -48,4 +48,25 @@ ANEXO ÚNICO
 
 ÁREAS PARA DESAPROPRIAÇÃO
 
-<table> <tbody> <tr> <td> <p>RODOVIA</p> </td> <td> <p>TRECHO</p> </td> <td> <p>LOCAL</p> </td> <td> <p>ÁREA</p> </td> <td> <p>LADO</p> </td> </tr> <tr> <td> <p>BA. 263</p> </td> <td> <p>Vitória da Conquista Itambé</p> </td> <td> <p>À 7 km de Vitória da Conquista</p> </td> <td> <p>3,0 ha</p> </td> <td> <p>D / E</p> </td> </tr> <tr> <td> <p>BA. 235</p> </td> <td> <p>Petrolina Casa Nova</p> </td> <td> <p>Posto Fiscal Fazenda</p> </td> <td> <p>3,0 ha</p> </td> <td> <p>D / E</p> </td> </tr> <tr> <td> <p>BA. 263</p> </td> <td> <p>Anagé Vitória da Conquista</p> </td> <td> <p>À 10 km de Vitória da Conquista</p> </td> <td> <p>1,5 ha</p> </td> <td> <p>D</p> </td> </tr> <tr> <td> <p>BA. 142</p> </td> <td> <p>Sussuarana Entr. BA. 026</p> </td> <td> <p>À 4 km da ponte sobre o rio das Contas</p> </td> <td> <p>3,0 ha</p> </td> <td> <p>D / E</p> </td> </tr> <tr> <td> <p>BA. 535</p> </td> <td> <p>BA. 526 Camaçari</p> </td> <td> <p>Ao lado do Posto da Polícia Rodoviária Estadual</p> </td> <td> <p>3,5 ha</p> </td> <td> <p>D / E</p> </td> </tr> <tr> <td> <p>BA. 093</p> </td> <td> <p>BR. 324 Pojuca</p> </td> <td> <p>Km 44</p> </td> <td> <p>3,5 ha</p> </td> <td> <p>D / E</p> </td> </tr> <tr> <td> <p>BA. 290</p> </td> <td> <p>Teixeira de Freitas Medeiros Neto</p> </td> <td> <p>Km 13 14</p> </td> <td> <p>1,5 ha</p> </td> <td> <p>E</p> </td> </tr> <tr> <td> <p>BA. 409</p> </td> <td> <p>Serrinha Conceição do Coité</p> </td> <td> <p>Posto da Polícia Rodoviária</p> </td> <td> <p>3,0 ha</p> </td> <td> <p>D / E</p> </td> </tr> <tr> <td> <p>BA. 262</p> </td> <td> <p>Ilhéus Uruçuca</p> </td> <td> <p>À 3,5 km da BR. 101</p> </td> <td> <p>3,0 ha</p> </td> <td> <p>D / E</p> </td> </tr> <tr> <td> <p>BA. 458</p> </td> <td> <p>Acaba Vida BR 242</p> </td> <td> <p>À 1,0 km da BR. 242</p> </td> <td> <p>1,5 ha</p> </td> <td> <p>D</p> </td> </tr> <tr> <td> <p>BA. 001</p> </td> <td> <p>Alcobaça Caravelas</p> </td> <td> <p>Km 42</p> </td> <td> <p>1,5 ha</p> </td> <td> <p>D</p> </td> </tr> <tr> <td> <p>BA. 120</p> </td> <td> <p>Santa Luz Valente</p> </td> <td> <p>Km 17</p> </td> <td> <p>1,5 ha</p> </td> <td> <p>D</p> </td> </tr> <tr> <td> <p>BR. 349</p> </td> <td> <p>Divisa BA/SE Olindina</p> </td> <td> <p>À 9,0 km de Olindina</p> </td> <td> <p>1,5 ha</p> </td> <td> <p>D</p> </td> </tr> <tr> <td> <p>BA. 210</p> </td> <td> <p>Paulo Afonso Nova Rodelas</p> </td> <td> <p>Entrada para a Usina de lixo</p> </td> <td> <p>3,0 ha</p> </td> <td> <p>D / E</p> </td> </tr> <tr> <td> <p>BA. 220</p> </td> <td> <p>Paripiranga Cícero Dantas</p> </td> <td> <p>Km 34</p> </td> <td> <p>1,5 ha</p> </td> <td> <p>D</p> </td> </tr> <tr> <td> <p>BA. 052</p> </td> <td> <p>BR. 116 Ipirá</p> </td> <td> <p>Km 62</p> </td> <td> <p>3,0 ha</p> </td> <td> <p>D / E</p> </td> </tr> <tr> <td> <p>BA. 502</p> </td> <td> <p>Feira de Santana BR. 101</p> </td> <td> <p>Km 18</p> </td> <td> <p>3,0 ha</p> </td> <td> <p>D / E</p> </td> </tr> <tr> <td> <p>BA. 524</p> </td> <td> <p>Porto de Aratú Pólo Petroquímico (Canal de Tráfego)</p> </td> <td> <p>Km 6</p> </td> <td> <p>1,5 ha</p> </td> <td> <p>E</p> </td> </tr> <tr> <td> <p>BA. 052</p> </td> <td> <p>Mundo Novo Baixa Grande</p> </td> <td> <p>Entr. Mairi Entr. Macajuba</p> </td> <td> <p>3,0 ha</p> </td> <td> <p>D / E</p> </td> </tr> <tr> <td> <p>BA. 460</p> </td> <td> <p>Entr.BR. 242 Divisa BA / TO</p> </td> <td> <p>Km 10</p> </td> <td> <p>1,5 ha</p> </td> <td> <p>E</p> </td> </tr> </tbody> </table>
+| RODOVIA | TRECHO | LOCAL | ÁREA | LADO |
+| --- | --- | --- | --- | --- |
+| BA. 263 | Vitória da Conquista Itambé | À 7 km de Vitória da Conquista | 3,0 ha | D / E |
+| BA. 235 | Petrolina Casa Nova | Posto Fiscal Fazenda | 3,0 ha | D / E |
+| BA. 263 | Anagé Vitória da Conquista | À 10 km de Vitória da Conquista | 1,5 ha | D |
+| BA. 142 | Sussuarana Entr. BA. 026 | À 4 km da ponte sobre o rio das Contas | 3,0 ha | D / E |
+| BA. 535 | BA. 526 Camaçari | Ao lado do Posto da Polícia Rodoviária Estadual | 3,5 ha | D / E |
+| BA. 093 | BR. 324 Pojuca | Km 44 | 3,5 ha | D / E |
+| BA. 290 | Teixeira de Freitas Medeiros Neto | Km 13 14 | 1,5 ha | E |
+| BA. 409 | Serrinha Conceição do Coité | Posto da Polícia Rodoviária | 3,0 ha | D / E |
+| BA. 262 | Ilhéus Uruçuca | À 3,5 km da BR. 101 | 3,0 ha | D / E |
+| BA. 458 | Acaba Vida BR 242 | À 1,0 km da BR. 242 | 1,5 ha | D |
+| BA. 001 | Alcobaça Caravelas | Km 42 | 1,5 ha | D |
+| BA. 120 | Santa Luz Valente | Km 17 | 1,5 ha | D |
+| BR. 349 | Divisa BA/SE Olindina | À 9,0 km de Olindina | 1,5 ha | D |
+| BA. 210 | Paulo Afonso Nova Rodelas | Entrada para a Usina de lixo | 3,0 ha | D / E |
+| BA. 220 | Paripiranga Cícero Dantas | Km 34 | 1,5 ha | D |
+| BA. 052 | BR. 116 Ipirá | Km 62 | 3,0 ha | D / E |
+| BA. 502 | Feira de Santana BR. 101 | Km 18 | 3,0 ha | D / E |
+| BA. 524 | Porto de Aratú Pólo Petroquímico (Canal de Tráfego) | Km 6 | 1,5 ha | E |
+| BA. 052 | Mundo Novo Baixa Grande | Entr. Mairi Entr. Macajuba | 3,0 ha | D / E |
+| BA. 460 | Entr.BR. 242 Divisa BA / TO | Km 10 | 1,5 ha | E |

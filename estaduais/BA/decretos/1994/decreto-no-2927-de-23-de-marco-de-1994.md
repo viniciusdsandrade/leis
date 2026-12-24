@@ -22,15 +22,30 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria de Recursos Hídricos, Saneamento e Habitação, o crédito suplementar no valor de CR$1.410.000.000,00 (hum bilhão, quatrocentos e dez milhões de cruzeiros reais), a ser consignado aos projeto e atividade a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/     ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE     DESPESA</p>   </td>   <td>   <p>VALOR                    (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>18.02</p>   </td>   <td>   <p>13072172.010</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>10.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13764475.628</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>1.400.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.410.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 18.02 | 13072172.010 | 3.4.00.00 | 10.000.000,00 |
+|  | 13764475.628 | 4.5.00.00 | 1.400.000.000,00 |
+|  |  | TOTAL | 1.410.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE    ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR                   (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>18.02</p>   </td>   <td>   <p>13072172.010</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13764475.628</p>   </td>   <td>   <p>4.5.14.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.400.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.410.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 18.02 | 13072172.010 | 3.4.90.39 | 00 | 10.000.000,00 |
+|  | 13764475.628 | 4.5.14.42 | 00 | 1.400.000.000,00 |
+|  |  |  | TOTAL | 1.410.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo à atividade e projetos a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE       ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR                   (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>18.02</p>   </td>   <td>   <p>13090402.624</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13764475.634</p>   </td>   <td>   <p>3.4.14.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13764475.637</p>   </td>   <td>   <p>3.4.14.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13764495.633</p>   </td>   <td>   <p>3.4.14.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>160.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13764475.635</p>   </td>   <td>   <p>3.4.13.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>240.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.410.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 18.02 | 13090402.624 | 3.4.90.39 | 00 | 10.000.000,00 |
+|  | 13764475.634 | 3.4.14.44 | 00 | 500.000.000,00 |
+|  | 13764475.637 | 3.4.14.44 | 00 | 500.000.000,00 |
+|  | 13764495.633 | 3.4.14.44 | 00 | 160.000.000,00 |
+|  | 13764475.635 | 3.4.13.44 | 00 | 240.000.000,00 |
+|  |  | TOTAL |  | 1.410.000.000,00 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

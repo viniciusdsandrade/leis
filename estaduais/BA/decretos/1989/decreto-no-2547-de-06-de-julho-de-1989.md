@@ -40,4 +40,14 @@ ANTONIO CARLOS DA SILVA BARRETO
 
 ARNALDO MURILO NOGUEIRA LEITE
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO<br> QUADRO DE CARGOS DE PROVIMENTO TEMPORÁRIO DA SECRETARIA DA SAÚDE DESTINADO AO HOSPITAL GERAL DO ESTADO - HGE.</p> </td> </tr> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>NH-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>NH-3</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Diretor de Unidade</p> </td> <td> <p>NH-4</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Subgerente</p> </td> <td> <p>NH-4</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td> <p>NH-5</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>Chefe de Setor I</p> </td> <td> <p>NH-6</p> </td> <td> <p>18</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>NH-6</p> </td> <td> <p>05</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>QUADRO DE CARGOS DE PROVIMENTO TEMPORÁRIO DA SECRETARIA DA SAÚDE DESTINADO AO HOSPITAL GERAL DO ESTADO - HGE.</td></tr>
+<tr><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td>Diretor</td><td>NH-2D</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>NH-3</td><td>03</td></tr>
+<tr><td>Diretor de Unidade</td><td>NH-4</td><td>03</td></tr>
+<tr><td>Subgerente</td><td>NH-4</td><td>08</td></tr>
+<tr><td>Chefe de Seção</td><td>NH-5</td><td>15</td></tr>
+<tr><td>Chefe de Setor I</td><td>NH-6</td><td>18</td></tr>
+<tr><td>Secretário Administrativo II</td><td>NH-6</td><td>05</td></tr>
+</table>

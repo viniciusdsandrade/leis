@@ -46,4 +46,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO(Alterado pelo Decreto 23.924 de 18 de agosto de 2025.)<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE 01<br> 			MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br> 			LOCALIDADE: Fazenda São João</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>190.928,0800</p> 			</td> 			<td> 			<p>8.486.980,5200</p> 			</td> 			<td> 			<p>128°03'40''</p> 			</td> 			<td> 			<p>25,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>190.947,8500</p> 			</td> 			<td> 			<p>8.486.965,0400</p> 			</td> 			<td> 			<p>211°30'15''</p> 			</td> 			<td> 			<p>25,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>190.934,5500</p> 			</td> 			<td> 			<p>8.486.943,3400</p> 			</td> 			<td> 			<p>308°03'40''</p> 			</td> 			<td> 			<p>25,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>190.914,7800</p> 			</td> 			<td> 			<p>8.486.958,8200</p> 			</td> 			<td> 			<p>31°30'15''</p> 			</td> 			<td> 			<p>25,45</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 634,89m²<br> 			Perímetro: 101,12m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO(Alterado pelo Decreto 23.924 de 18 de agosto de 2025.)<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE 01<br>MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br>LOCALIDADE: Fazenda São João</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>190.928,0800</td><td>8.486.980,5200</td><td>128°03'40''</td><td>25,11</td></tr>
+<tr><td>V2</td><td>V3</td><td>190.947,8500</td><td>8.486.965,0400</td><td>211°30'15''</td><td>25,45</td></tr>
+<tr><td>V3</td><td>V4</td><td>190.934,5500</td><td>8.486.943,3400</td><td>308°03'40''</td><td>25,11</td></tr>
+<tr><td>V4</td><td>V1</td><td>190.914,7800</td><td>8.486.958,8200</td><td>31°30'15''</td><td>25,45</td></tr>
+<tr><td colspan="6">Área: 634,89m²<br>Perímetro: 101,12m</td></tr>
+</table>

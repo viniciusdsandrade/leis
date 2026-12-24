@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>794408,5</p> </td> <td> <p>8843901,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>794401,5</p> </td> <td> <p>8843901,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>794401,5</p> </td> <td> <p>8843894,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>794408,5</p> </td> <td> <p>8843894,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 794408,5 | 8843901,5 | 7,00m | 90º |
+| M 02 | 794401,5 | 8843901,5 | 7,00m | 180º |
+| M 03 | 794401,5 | 8843894,5 | 7,00m | 270º |
+| M 04 | 794408,5 | 8843894,5 | 7,00m | 360º |
 
 ## ANEXO II — MUNICÍPIO-IBIPEBA / LOCALIDADE - MIRORÓS - DISTRITO MIRORÓS
 
@@ -56,7 +61,12 @@ Poço
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>795736,5</p> </td> <td> <p>8744972,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>795729,5</p> </td> <td> <p>8744972,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>795729,5</p> </td> <td> <p>8744965,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>795736,5</p> </td> <td> <p>8744965,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 795736,5 | 8744972,5 | 7,00m | 90º |
+| M 02 | 795729,5 | 8744972,5 | 7,00m | 180º |
+| M 03 | 795729,5 | 8744965,5 | 7,00m | 270º |
+| M 04 | 795736,5 | 8744965,5 | 7,00m | 360º |
 
 ## ANEXO III — MUNICÍPIO-IBIPEBA / LOCALIDADE - MIRORÓS - DISTRITO DE IRRIGAÇÃO P IV
 
@@ -64,7 +74,12 @@ Poço
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>796569,5</p> </td> <td> <p>8740257,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>796562,5</p> </td> <td> <p>8740257,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>796562,5</p> </td> <td> <p>8740250,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>796569,5</p> </td> <td> <p>8740250,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 796569,5 | 8740257,5 | 7,00m | 90º |
+| M 02 | 796562,5 | 8740257,5 | 7,00m | 180º |
+| M 03 | 796562,5 | 8740250,5 | 7,00m | 270º |
+| M 04 | 796569,5 | 8740250,5 | 7,00m | 360º |
 
 ## ANEXO IV — MUNICÍPIO-IBIPEBA / LOCALIDADE - MIRORÓS - DISTRITO DE IRRIGAÇÃO P V
 
@@ -72,7 +87,12 @@ Poço
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>795098,5</p> </td> <td> <p>8736393,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>795091,5</p> </td> <td> <p>8736393,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>795091,5</p> </td> <td> <p>8736386,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>795098,5</p> </td> <td> <p>8736386,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 795098,5 | 8736393,5 | 7,00m | 90º |
+| M 02 | 795091,5 | 8736393,5 | 7,00m | 180º |
+| M 03 | 795091,5 | 8736386,5 | 7,00m | 270º |
+| M 04 | 795098,5 | 8736386,5 | 7,00m | 360º |
 
 ## ANEXO V — MUNICÍPIO-IBIPEBA / LOCALIDADE / MIRORÓS
 
@@ -80,7 +100,12 @@ Poço
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>795125,5</p> </td> <td> <p>8736393,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>795118,5</p> </td> <td> <p>8736393,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>795118,5</p> </td> <td> <p>8736386,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>795125,5</p> </td> <td> <p>8736386,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 795125,5 | 8736393,5 | 7,00m | 90º |
+| M 02 | 795118,5 | 8736393,5 | 7,00m | 180º |
+| M 03 | 795118,5 | 8736386,5 | 7,00m | 270º |
+| M 04 | 795125,5 | 8736386,5 | 7,00m | 360º |
 
 ## ANEXO VI — MUNICÍPIO-IBIPEBA / LOCALIDADE - MIRORÓS II
 
@@ -88,7 +113,12 @@ Poço
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>795736,5</p> </td> <td> <p>8744960,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>795729,5</p> </td> <td> <p>8744960,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>795729,5</p> </td> <td> <p>8744953,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>795736,5</p> </td> <td> <p>8744953,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 795736,5 | 8744960,5 | 7,00m | 90º |
+| M 02 | 795729,5 | 8744960,5 | 7,00m | 180º |
+| M 03 | 795729,5 | 8744953,5 | 7,00m | 270º |
+| M 04 | 795736,5 | 8744953,5 | 7,00m | 360º |
 
 ## ANEXO VII — MUNICÍPIO-IBIPEBA / LOCALIDADE - MIRORÓS III
 
@@ -96,7 +126,12 @@ Poço
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>797355,5</p> </td> <td> <p>8739625,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>797348,5</p> </td> <td> <p>8739625,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>797348,5</p> </td> <td> <p>8739618,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>797355,5</p> </td> <td> <p>8739618,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 797355,5 | 8739625,5 | 7,00m | 90º |
+| M 02 | 797348,5 | 8739625,5 | 7,00m | 180º |
+| M 03 | 797348,5 | 8739618,5 | 7,00m | 270º |
+| M 04 | 797355,5 | 8739618,5 | 7,00m | 360º |
 
 ## ANEXO VIII — MUNICÍPIO-IBIPEBA / LOCALIDADE - MIRORÓS - MIRORÓS LOTE 8 V
 
@@ -104,7 +139,12 @@ Poço
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>793440,5</p> </td> <td> <p>8734902,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>793433,5</p> </td> <td> <p>8734902,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>793433,5</p> </td> <td> <p>8734895,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>793440,5</p> </td> <td> <p>8734895,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 793440,5 | 8734902,5 | 7,00m | 90º |
+| M 02 | 793433,5 | 8734902,5 | 7,00m | 180º |
+| M 03 | 793433,5 | 8734895,5 | 7,00m | 270º |
+| M 04 | 793440,5 | 8734895,5 | 7,00m | 360º |
 
 ## ANEXO IX — MUNICÍPIO-IBIPEBA / LOCALIDADE - MIRORÓS - MIRORÓS LOTE 223V
 
@@ -112,4 +152,9 @@ Poço
 
 Poço
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>793985,5</p> </td> <td> <p>8734193,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>793978,5</p> </td> <td> <p>8734193,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>793978,5</p> </td> <td> <p>8734186,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>793985,5</p> </td> <td> <p>8734186,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 793985,5 | 8734193,5 | 7,00m | 90º |
+| M 02 | 793978,5 | 8734193,5 | 7,00m | 180º |
+| M 03 | 793978,5 | 8734186,5 | 7,00m | 270º |
+| M 04 | 793985,5 | 8734186,5 | 7,00m | 360º |

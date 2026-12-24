@@ -47,4 +47,13 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 16.485,47m²<br> 			LOCALIDADE: Rodovia BA-263, s/n<br> 			MUNICÍPIO: Tremedal - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8.343.412,512</p> 			</td> 			<td> 			<p>242.059,337</p> 			</td> 			<td> 			<p>94°25'47"</p> 			</td> 			<td> 			<p>89,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8.343.405,631</p> 			</td> 			<td> 			<p>242.148,163</p> 			</td> 			<td> 			<p>100°50'27"</p> 			</td> 			<td> 			<p>65,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8.343.393,388</p> 			</td> 			<td> 			<p>242.212,098</p> 			</td> 			<td> 			<p>191°30'37"</p> 			</td> 			<td> 			<p>108,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8.343.286,960</p> 			</td> 			<td> 			<p>242.190,425</p> 			</td> 			<td> 			<p>279°43'58"</p> 			</td> 			<td> 			<p>154,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8.343.313,005</p> 			</td> 			<td> 			<p>242.038,575</p> 			</td> 			<td> 			<p>11°47'08"</p> 			</td> 			<td> 			<p>101,65</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área: 16.485,47m²<br> 			Perímetro: 518,52m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 16.485,47m²<br>LOCALIDADE: Rodovia BA-263, s/n<br>MUNICÍPIO: Tremedal - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8.343.412,512</td><td>242.059,337</td><td>94°25'47"</td><td>89,09</td></tr>
+<tr><td>P-02</td><td>8.343.405,631</td><td>242.148,163</td><td>100°50'27"</td><td>65,10</td></tr>
+<tr><td>P-03</td><td>8.343.393,388</td><td>242.212,098</td><td>191°30'37"</td><td>108,61</td></tr>
+<tr><td>P-04</td><td>8.343.286,960</td><td>242.190,425</td><td>279°43'58"</td><td>154,07</td></tr>
+<tr><td>P-05</td><td>8.343.313,005</td><td>242.038,575</td><td>11°47'08"</td><td>101,65</td></tr>
+<tr><td colspan="5">Área: 16.485,47m²<br>Perímetro: 518,52m</td></tr>
+</table>

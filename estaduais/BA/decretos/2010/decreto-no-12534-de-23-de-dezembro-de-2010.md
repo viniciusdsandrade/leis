@@ -130,7 +130,14 @@ Internas: 40%";
 
 XXII - o item 43 do Anexo 88, produzindo efeitos a partir de 01/01/2011:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>43</p> </td> <td> <p>Os seguintes materiais de construção:</p> </td> <td> </td> <td> </td> </tr> <tr> <td> <p>43.1</p> </td> <td> <p>Materiais de construção, acabamento, bricolagem ou adorno listados nos itens 1 a 38 e 44 a 91 do Anexo Único do Protocolo ICMS 104/2009.</p> </td> <td colspan="2"> <p>As constantes no Anexo Único do Protocolo ICMS 104/2009</p> </td> </tr> <tr> <td> <p>43.2</p> </td> <td> <p>Produtos de qualquer espécie utilizados como colas ou adesivos, acondicionados para venda a retalho como colas ou adesivos, com peso líquido não superior a 1 (um) kilo, exceto cola bastão, cola instantânea e cola branca escolar, - NCM 3506</p> </td> <td colspan="2"> <p>Interna: 48,02% Alíq. origem 7%: 65,85% Alíq. origem 12%: 56,94%</p> </td> </tr> <tr> <td> <p>43.3</p> </td> <td> <p>Blocos, placas, tijolos, ladrilhos, telhas e outros artefatos, de vidro prensado ou moldado, mesmo armado, para construção; cubos, pastilhas e outros artigos semelhantes - NCM 7016</p> </td> <td colspan="2"> <p>Interna: 61,20% Alíq. origem 7%: 80,62% Alíq. origem 12%: 70,91%</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>43</td><td>Os seguintes materiais de construção:</td><td></td><td></td></tr>
+<tr><td>43.1</td><td>Materiais de construção, acabamento, bricolagem ou adorno listados nos itens 1 a 38 e 44 a 91 do Anexo Único do Protocolo ICMS 104/2009.</td><td colspan="2">As constantes no Anexo Único do Protocolo ICMS 104/2009</td></tr>
+<tr><td>43.2</td><td>Produtos de qualquer espécie utilizados como colas ou adesivos, acondicionados para venda a retalho como colas ou adesivos, com peso líquido não superior a 1 (um) kilo, exceto cola bastão, cola instantânea e cola branca escolar, - NCM 3506</td><td colspan="2">Interna: 48,02% Alíq. origem 7%: 65,85% Alíq. origem 12%: 56,94%</td></tr>
+<tr><td>43.3</td><td>Blocos, placas, tijolos, ladrilhos, telhas e outros artefatos, de vidro prensado ou moldado, mesmo armado, para construção; cubos, pastilhas e outros artigos semelhantes - NCM 7016</td><td colspan="2">Interna: 61,20% Alíq. origem 7%: 80,62% Alíq. origem 12%: 70,91%</td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, os seguintes dispositivos:
 
@@ -280,15 +287,25 @@ IV - o item 41 ao art. 353, produzindo efeitos a partir de 01/03/2011:
 
 V - o item 29 ao Anexo 86 (Prot. ICMS 206/10), produzindo efeitos a partir de 01/03/2011:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/indústria)</p> </td> </tr> <tr> <td> <p>29</p> </td> <td> <p>Suportes elásticos para cama - NCM-SH 9404.10.00; colchões, inclusive box - NCM-SH 9404.2; travesseiros e pillow - NCM-SH 9404.90.00</p> </td> <td> <p>Protocolo ICMS 190/09</p> </td> <td> <p>BA, MG, PR, RJ, SC, MT, MS, RS</p> </td> <td> <p>Cláusula terceira</p> </td> <td> <p>De acordo com a Cláusula terceira e o Anexo Único do Protocolo ICMS 190/09";</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/indústria) |
+| --- | --- | --- | --- | --- | --- |
+| 29 | Suportes elásticos para cama - NCM-SH 9404.10.00; colchões, inclusive box - NCM-SH 9404.2; travesseiros e pillow - NCM-SH 9404.90.00 | Protocolo ICMS 190/09 | BA, MG, PR, RJ, SC, MT, MS, RS | Cláusula terceira | De acordo com a Cláusula terceira e o Anexo Único do Protocolo ICMS 190/09"; |
 
 VI - o item 44 ao Anexo 88, produzindo efeitos a partir de 01/03/2011:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA</p> </td> </tr> <tr> <td> <p>"44</p> </td> <td> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>Suportes elásticos para cama - NCM-SH 9404.10.00</p> </td> <td colspan="2"> <p>Interna: 143,06 % Alíq. origem 7%: 172,34% Alíq. origem 12%: 157,70%</p> </td> </tr> <tr> <td> <p>Colchões, inclusive box, NCM-SH 9404.2</p> </td> <td colspan="2"> <p>Interna : 76,87 % Alíq. origem 7%: 98,18% Alíq. origem 12%: 87,52%</p> </td> </tr> <tr> <td> <p>Travesseiros e pillow, NCM-SH 9404.90.00</p> </td> <td colspan="2"> <p>Interna : 83,54 % Alíq. origem 7%: 105,65% Alíq. origem 12%: 94,60%";</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA</td></tr>
+<tr><td>"44</td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>Suportes elásticos para cama - NCM-SH 9404.10.00</td><td colspan="2">Interna: 143,06 % Alíq. origem 7%: 172,34% Alíq. origem 12%: 157,70%</td></tr>
+<tr><td>Colchões, inclusive box, NCM-SH 9404.2</td><td colspan="2">Interna : 76,87 % Alíq. origem 7%: 98,18% Alíq. origem 12%: 87,52%</td></tr>
+<tr><td>Travesseiros e pillow, NCM-SH 9404.90.00</td><td colspan="2">Interna : 83,54 % Alíq. origem 7%: 105,65% Alíq. origem 12%: 94,60%";</td></tr>
+</table>
 
 VII - o código 4729-6/02 ao anexo 96:
 
-<table> <tbody> <tr> <td> <p>CNAE-Fiscal</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr> <tr> <td> <p>4729-6/02</p> </td> <td> <p>Comércio varejista de mercadorias em lojas de conveniência</p> </td> </tr> </tbody> </table>
+| CNAE-Fiscal | DESCRIÇÃO |
+| --- | --- |
+| 4729-6/02 | Comércio varejista de mercadorias em lojas de conveniência |
 
 **Art. 3º** - Os contribuintes atacadistas, revendedores e varejistas, deverão, a fim de ajustar seus estoques de suportes elásticos para cama; colchões, inclusive box; travesseiros e pillow, incluídos na substituição tributária por meio deste Decreto, adotar as seguintes providências:
 

@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Caixa de Quebra Pressão de São Miguel das Matas<br> 			MUNICÍPIO: São Miguel das Matas - Bahia<br> 			LOCALIDADE: Sítio Coqueiro, Zona Rural de São Miguel das Matas, s/n</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>450.970,7997</p> 			</td> 			<td> 			<p>8.560.186,1077</p> 			</td> 			<td> 			<p>302°01'19"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>450.966,5605</p> 			</td> 			<td> 			<p>8.560.188,7589</p> 			</td> 			<td> 			<p>212°01'19"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>450.963,9093</p> 			</td> 			<td> 			<p>8.560.184,5197</p> 			</td> 			<td> 			<p>122°01'19"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>450.968,1485</p> 			</td> 			<td> 			<p>8.560.181,8685</p> 			</td> 			<td> 			<p>32°01'19"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 25,00m²<br> 			Perímetro: 20,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Caixa de Quebra Pressão de São Miguel das Matas<br>MUNICÍPIO: São Miguel das Matas - Bahia<br>LOCALIDADE: Sítio Coqueiro, Zona Rural de São Miguel das Matas, s/n</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>450.970,7997</td><td>8.560.186,1077</td><td>302°01'19"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>450.966,5605</td><td>8.560.188,7589</td><td>212°01'19"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>450.963,9093</td><td>8.560.184,5197</td><td>122°01'19"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>450.968,1485</td><td>8.560.181,8685</td><td>32°01'19"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 25,00m²<br>Perímetro: 20,00m</td></tr>
+</table>

@@ -22,15 +22,51 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Ministério Público, o crédito suplementar no valor de R$184.100,00 (cento e oitenta e quatro mil e cem reais),a ser consignado aos projetos e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>08.02</p>   </td>   <td>   <p>02070202.001</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>5.900</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070232.012</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070212.014</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>68.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040141.127</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>12.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>8.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070241.128</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>43.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>21.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040141.129</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>15.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>184.100</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 08.02 | 02070202.001 | 3.4.00.00 | 5.900 |
+|  | 02070232.012 | 3.4.00.00 | 1.200 |
+|  | 02070212.014 | 3.4.00.00 | 68.000 |
+|  | 02040141.127 | 3.4.00.00 | 12.000 |
+|  |  | 4.5.00.00 | 8.000 |
+|  | 02070241.128 | 3.4.00.00 | 43.000 |
+|  |  | 4.5.00.00 | 21.000 |
+|  | 02040141.129 | 3.4.00.00 | 10.000 |
+|  |  | 4.5.00.00 | 15.000 |
+|  |  | TOTAL | 184.100 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementaçào de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR        (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>08.02</p>   </td>   <td>   <p>02070202.001</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070232.012</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070212.014</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>68.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040141.127</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070241.128</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>35.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>21.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040141.129</p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>15.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>184.100</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 08.02 | 02070202.001 | 3.4.90.30 | 00 | 400 |
+|  |  | 3.4.90.36 | 00 | 3.000 |
+|  |  | 3.4.90.39 | 00 | 2.500 |
+|  | 02070232.012 | 3.4.90.39 | 00 | 1.200 |
+|  | 02070212.014 | 3.4.90.39 | 00 | 68.000 |
+|  | 02040141.127 | 3.4.90.30 | 00 | 3.000 |
+|  |  | 3.4.90.33 | 00 | 1.000 |
+|  |  | 3.4.90.36 | 00 | 3.000 |
+|  |  | 3.4.90.39 | 00 | 5.000 |
+|  |  | 4.5.90.52 | 00 | 8.000 |
+|  | 02070241.128 | 3.4.90.33 | 00 | 3.000 |
+|  |  | 3.4.90.36 | 00 | 5.000 |
+|  |  | 3.4.90.39 | 00 | 35.000 |
+|  |  | 4.5.90.52 | 00 | 21.000 |
+|  | 02040141.129 | 3.4.90.36 | 00 | 5.000 |
+|  |  | 3.4.90.39 | 00 | 5.000 |
+|  |  | 4.5.90.52 | 00 | 15.000 |
+|  |  |  | TOTAL | 184.100 |
 
 **Art. 2** º - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo às atividades a seguir mencionada:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>08.02</p>   </td>   <td>   <p>02070212.007</p>   </td>   <td>   <p>4.6.90.64</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.900</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02040212.006</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>500</p>   </td>  </tr>  <tr>   <td>   <p>90.00</p>   </td>   <td>   <p>98989989.000</p>   </td>   <td>   <p>9.0.00.00</p>   </td>   <td>   <p>39</p>   </td>   <td>   <p>177.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>184.100</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 08.02 | 02070212.007 | 4.6.90.64 | 00 | 5.900 |
+|  | 02040212.006 | 3.4.90.92 | 00 | 700 |
+|  |  | 4.5.90.92 | 00 | 500 |
+| 90.00 | 98989989.000 | 9.0.00.00 | 39 | 177.000 |
+|  |  |  | TOTAL | 184.100 |
 
 **Art. 3º** - Este decreto entra em vigor na data da sua publicação.
 

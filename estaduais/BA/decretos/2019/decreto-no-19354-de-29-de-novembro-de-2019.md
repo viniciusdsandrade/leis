@@ -42,4 +42,11 @@ Fábio Vilas-Boas Pinto
 
 Secretário da Saúde
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			DESCRIÇÃO / COORDENADAS<br> 			Área de interesse 13.000m2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VÉRTICES</p> 			</td> 			<td> 			<p>X</p> 			</td> 			<td> 			<p> Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>-11,666328</p> 			</td> 			<td> 			<p>-39,010556</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>-11,666270</p> 			</td> 			<td> 			<p>-39,009451</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>-11,665356</p> 			</td> 			<td> 			<p>-39,009519</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>-11,665246</p> 			</td> 			<td> 			<p>-39,010466</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>DESCRIÇÃO / COORDENADAS<br>Área de interesse 13.000m2</td></tr>
+<tr><td>VÉRTICES</td><td>X</td><td>Y</td></tr>
+<tr><td>P1</td><td>-11,666328</td><td>-39,010556</td></tr>
+<tr><td>P2</td><td>-11,666270</td><td>-39,009451</td></tr>
+<tr><td>P3</td><td>-11,665356</td><td>-39,009519</td></tr>
+<tr><td>P4</td><td>-11,665246</td><td>-39,010466</td></tr>
+</table>

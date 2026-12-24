@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>IBIRAPUÃ/NELSON DA SOMBRA</p>   <p>ÁREA - 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>379235,5</p>   </td>   <td>   <p>8040512,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>379228,5</p>   </td>   <td>   <p>8040512,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>379228,5</p>   </td>   <td>   <p>8040505,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>379235,5</p>   </td>   <td>   <p>8040505,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IBIRAPUÃ/NELSON DA SOMBRA<br>ÁREA - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>379235,5</td><td>8040512,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>379228,5</td><td>8040512,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>379228,5</td><td>8040505,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>379235,5</td><td>8040505,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>IBIRAPUÃ/NELSON DA SOMBRA</p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>379934,5</p>   </td>   <td>   <p>8040310,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>379927,5</p>   </td>   <td>   <p>8040310,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>379927,5</p>   </td>   <td>   <p>8040303,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>379934,5</p>   </td>   <td>   <p>8040303,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IBIRAPUÃ/NELSON DA SOMBRA<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>379934,5</td><td>8040310,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>379927,5</td><td>8040310,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>379927,5</td><td>8040303,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>379934,5</td><td>8040303,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>IBIRAPUÃ/CHAPADINHA</p>   <p>ÁREA - 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>381979,5</p>   </td>   <td>   <p>8047325,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>381972,5</p>   </td>   <td>   <p>8047325,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>381972,5</p>   </td>   <td>   <p>8047318,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>381979,5</p>   </td>   <td>   <p>8047318,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IBIRAPUÃ/CHAPADINHA<br>ÁREA - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>381979,5</td><td>8047325,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>381972,5</td><td>8047325,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>381972,5</td><td>8047318,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>381979,5</td><td>8047318,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>IBIRAPUÃ/CHAPADINHA</p>   <p>ÁREA - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>382459,5</p>   </td>   <td>   <p>8047847,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>382452,5</p>   </td>   <td>   <p>8047847,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>382452,5</p>   </td>   <td>   <p>8047840,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º00'00</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>382459,5</p>   </td>   <td>   <p>8047840,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º00'00</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IBIRAPUÃ/CHAPADINHA<br>ÁREA - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>382459,5</td><td>8047847,5</td><td>7,00m</td><td>90º00'00</td></tr>
+<tr><td>M 02</td><td>382452,5</td><td>8047847,5</td><td>7,00m</td><td>180º00'00</td></tr>
+<tr><td>M 03</td><td>382452,5</td><td>8047840,5</td><td>7,00m</td><td>270º00'00</td></tr>
+<tr><td>M 04</td><td>382459,5</td><td>8047840,5</td><td>7,00m</td><td>360º00'00</td></tr>
+</table>

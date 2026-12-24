@@ -44,8 +44,32 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DA ELEVATÓRIA </th>   </tr>  <tr>  <td> MUNICÍPIO : PIRIPÁ </td>   </tr>  <tr>  <td> LOCALIDADE : VEREDA GRANDE - OLHOS D'ÁGUA </td>   </tr>  <tr>  <td> DATUM : WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL : 39º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8343352,5 </td>   <td> 207228,5 </td>   <td> 90 º00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8343352,5 </td>   <td> 207235,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8343345,5 </td>   <td> 207235,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8343345,5 </td>   <td> 207228,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00m </td>   </tr>  <tr>  <td> Área total= 49.00m²    - 0.00490 ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DA ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO : PIRIPÁ |  |  |  |  |  |
+| LOCALIDADE : VEREDA GRANDE - OLHOS D'ÁGUA |  |  |  |  |  |
+| DATUM : WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL : 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8343352,5 | 207228,5 | 90 º00' 00'' | 7.00 m |
+| M02 | M03 | 8343352,5 | 207235,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8343345,5 | 207235,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8343345,5 | 207228,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00m |  |  |  |  |  |
+| Área total= 49.00m² - 0.00490 ha |  |  |  |  |  |
 
 ## ANEXO II
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DO RESERVATÓRIO </th>   </tr>  <tr>  <td> MUNICÍPIO : PIRIPÁ </td>   </tr>  <tr>  <td> LOCALIDADE : VEREDA GRANDE - OLHOS D'ÁGUA </td>   </tr>  <tr>  <td> DATUM : WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL : 39º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8316983,5 </td>   <td> 226908,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8316983,5 </td>   <td> 226915,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8316976,5 </td>   <td> 226915,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8316976,5 </td>   <td> 226908,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00m </td>   </tr>  <tr>  <td> Área total= 49.00m²    - 0.00490 ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DO RESERVATÓRIO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO : PIRIPÁ |  |  |  |  |  |
+| LOCALIDADE : VEREDA GRANDE - OLHOS D'ÁGUA |  |  |  |  |  |
+| DATUM : WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL : 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8316983,5 | 226908,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8316983,5 | 226915,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8316976,5 | 226915,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8316976,5 | 226908,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00m |  |  |  |  |  |
+| Área total= 49.00m² - 0.00490 ha |  |  |  |  |  |

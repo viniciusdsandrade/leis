@@ -43,4 +43,12 @@ Roberta Silva de Carvalho Santana
 
 Secretária da Saúde
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			Imóvel: Implantação de Hospital e Maternidade<br> 			Município: Serrinha                                         UF: Bahia<br> 			Localidade: Rodovia BA-409<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39[º]WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>497.395,55</p> 			</td> 			<td> 			<p>8.710.555,26</p> 			</td> 			<td> 			<p>124º04'10"</p> 			</td> 			<td> 			<p>198,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p> P-03</p> 			</td> 			<td> 			<p>497.560,32</p> 			</td> 			<td> 			<p>8.710.443,83</p> 			</td> 			<td> 			<p>214º55'39"</p> 			</td> 			<td> 			<p>242,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>497.421,57</p> 			</td> 			<td> 			<p>8.710.245,14</p> 			</td> 			<td> 			<p>304º55'41"</p> 			</td> 			<td> 			<p>193,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>497.262,55</p> 			</td> 			<td> 			<p>8.710.356,19</p> 			</td> 			<td> 			<p>33º44'50"</p> 			</td> 			<td> 			<p>239,41</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 47.311,49m²<br> 			Perímetro: 874,61m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>Imóvel: Implantação de Hospital e Maternidade<br>Município: Serrinha UF: Bahia<br>Localidade: Rodovia BA-409<br>Datum: SIRGAS 2000<br>Meridiano Central: 39[º]WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P-01</td><td>P-02</td><td>497.395,55</td><td>8.710.555,26</td><td>124º04'10"</td><td>198,91</td></tr>
+<tr><td>P-02</td><td>P-03</td><td>497.560,32</td><td>8.710.443,83</td><td>214º55'39"</td><td>242,34</td></tr>
+<tr><td>P-03</td><td>P-04</td><td>497.421,57</td><td>8.710.245,14</td><td>304º55'41"</td><td>193,96</td></tr>
+<tr><td>P-04</td><td>P-01</td><td>497.262,55</td><td>8.710.356,19</td><td>33º44'50"</td><td>239,41</td></tr>
+<tr><td colspan="6">Área: 47.311,49m²<br>Perímetro: 874,61m</td></tr>
+</table>

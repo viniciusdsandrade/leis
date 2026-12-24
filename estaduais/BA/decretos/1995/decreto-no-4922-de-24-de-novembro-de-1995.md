@@ -22,7 +22,10 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro anexo que integra este Decreto, o Plano de Aplicação de Recursos do Fundo abaixo indicado:
 
-<table>  <tr>   <td>   <p>ANEXO</p>   </td>   <td>   <p>DISCRIMINAÇÃO</p>   </td>   <td>   <p>TOTAL (R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>I</p>   </td>   <td>   <p>Fundo de Assistência Educacional - FAED</p>   </td>   <td>   <p>15.360.235,82</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>TOTAL ACUMULADO DO ESTADO</p>   </td>   <td>   <p>101.306.702,62</p>   </td>  </tr> </table>
+| ANEXO | DISCRIMINAÇÃO | TOTAL (R$ 1,00) |
+| --- | --- | --- |
+| I | Fundo de Assistência Educacional - FAED | 15.360.235,82 |
+|  | TOTAL ACUMULADO DO ESTADO | 101.306.702,62 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 16 de novembro do corrente ano.
 

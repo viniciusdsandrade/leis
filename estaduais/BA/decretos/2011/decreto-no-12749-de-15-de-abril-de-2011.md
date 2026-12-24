@@ -44,4 +44,11 @@ Secretário do Meio Ambiente
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td colspan="6">   <p>NOVO HORIZONTE - BREJINHO   ÁREA 49,00m²   POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>819089,5</p>   </td>   <td>   <p>8581135,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>819082,5</p>   </td>   <td>   <p>8581135,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>819082,5</p>   </td>   <td>   <p>8581128,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>819089,5</p>   </td>   <td>   <p>8581128,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">NOVO HORIZONTE - BREJINHO ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>819089,5</td><td>8581135,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>819082,5</td><td>8581135,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>819082,5</td><td>8581128,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>819089,5</td><td>8581128,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

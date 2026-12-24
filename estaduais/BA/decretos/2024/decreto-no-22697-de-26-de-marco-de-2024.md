@@ -43,4 +43,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Barra do Choça - Bahia<br> 			LOCALIDADE: Fazenda Maracujá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>329.437,9120</p> 			</td> 			<td> 			<p>8.354.806,5380</p> 			</td> 			<td> 			<p>31[º]18'17"</p> 			</td> 			<td> 			<p>40,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>329.458,8290</p> 			</td> 			<td> 			<p>8.354.840,9340</p> 			</td> 			<td> 			<p>28[º]04'32"</p> 			</td> 			<td> 			<p>71,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>329.492,4680</p> 			</td> 			<td> 			<p>8.354.903,9990</p> 			</td> 			<td> 			<p>296[º]58'11"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>329.488,0110</p> 			</td> 			<td> 			<p>8.354.906,2670</p> 			</td> 			<td> 			<p>208[º]04'31"</p> 			</td> 			<td> 			<p>71,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>329.454,4840</p> 			</td> 			<td> 			<p>8.354.843,4110</p> 			</td> 			<td> 			<p>211[º]16'06"</p> 			</td> 			<td> 			<p>40,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>329.433,3990</p> 			</td> 			<td> 			<p>8.354.808,6890</p> 			</td> 			<td> 			<p>115[º]29'01"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 558,42m²<br> 			Perímetro: 233,60m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Barra do Choça - Bahia<br>LOCALIDADE: Fazenda Maracujá</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>329.437,9120</td><td>8.354.806,5380</td><td>31[º]18'17"</td><td>40,26</td></tr>
+<tr><td>V2</td><td>V3</td><td>329.458,8290</td><td>8.354.840,9340</td><td>28[º]04'32"</td><td>71,48</td></tr>
+<tr><td>V3</td><td>V4</td><td>329.492,4680</td><td>8.354.903,9990</td><td>296[º]58'11"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>329.488,0110</td><td>8.354.906,2670</td><td>208[º]04'31"</td><td>71,24</td></tr>
+<tr><td>V5</td><td>V6</td><td>329.454,4840</td><td>8.354.843,4110</td><td>211[º]16'06"</td><td>40,62</td></tr>
+<tr><td>V6</td><td>V1</td><td>329.433,3990</td><td>8.354.808,6890</td><td>115[º]29'01"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 558,42m²<br>Perímetro: 233,60m</td></tr>
+</table>

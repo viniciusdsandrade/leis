@@ -102,4 +102,16 @@ ANEXO ÚNICO
 
 VALOR LIMITE POR EQUIPAMENTO, KIT OU ACESSÓRIO
 
-<table>  <tr>   <td>   <p>EQUIPAMENTO</p>   </td>   <td>   <p>VALOR MÁXIMO (R$)</p>   </td>  </tr>  <tr>   <td>   <p> ECF-MR</p>   </td>   <td>   <p>1.600,00</p>   </td>  </tr>  <tr>   <td>   <p> ECF-IF</p>   </td>   <td>   <p>1.300,00</p>   </td>  </tr>  <tr>   <td>   <p> ECF-PDV</p>   </td>   <td>   <p>3.500,00</p>   </td>  </tr>  <tr>   <td>   <p> <em>Kit</em> para   conversão de equipamento em ECF</p>   </td>   <td>   <p>600,00</p>   </td>  </tr>  <tr>   <td>   <p> Leitor de   código de barras (<em>scanner</em>)</p>   </td>   <td>   <p>300,00</p>   </td>  </tr>  <tr>   <td>   <p> Balança   acoplada ao ECF</p>   </td>   <td>   <p>500,00</p>   </td>  </tr>  <tr>   <td>   <p> Gaveta para   dinheiro</p>   </td>   <td>   <p>200,00</p>   </td>  </tr>  <tr>   <td>   <p>Computador, acoplado ao ECF-IF, com respectivos   teclado,     vídeo e programa de   sistema operacional</p>   </td>   <td>   <p>1.200,00</p>   </td>  </tr>  <tr>   <td>   <p> Leitor de   cartão de crédito, com ou sem teclado</p>   </td>   <td>   <p>300,00</p>   </td>  </tr>  <tr>   <td>   <p> Programa de   informática para emissão de comprovante de     pagamento com cartão de crédito ou de débito em conta   corrente, no ECF</p>   </td>   <td>   <p>1.200,00</p>   </td>  </tr>  <tr>   <td>   <p> <em>Point Of   Sales</em> (POS) com <em>pinpad </em>acoplado</p>   </td>   <td>   <p>1.500,00</p>   </td>  </tr> </table>
+| EQUIPAMENTO | VALOR MÁXIMO (R$) |
+| --- | --- |
+| ECF-MR | 1.600,00 |
+| ECF-IF | 1.300,00 |
+| ECF-PDV | 3.500,00 |
+| *Kit* para conversão de equipamento em ECF | 600,00 |
+| Leitor de código de barras (*scanner*) | 300,00 |
+| Balança acoplada ao ECF | 500,00 |
+| Gaveta para dinheiro | 200,00 |
+| Computador, acoplado ao ECF-IF, com respectivos teclado, vídeo e programa de sistema operacional | 1.200,00 |
+| Leitor de cartão de crédito, com ou sem teclado | 300,00 |
+| Programa de informática para emissão de comprovante de pagamento com cartão de crédito ou de débito em conta corrente, no ECF | 1.200,00 |
+| *Point Of Sales* (POS) com *pinpad* acoplado | 1.500,00 |

@@ -49,4 +49,14 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 13.070,00m²<br> 			LOCALIDADE: Avenida Brasil, s/n, Centro<br> 			MUNICÍPIO: Tabocas do Brejo Velho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8595897,83</p> 			</td> 			<td> 			<p>607522,40</p> 			</td> 			<td> 			<p>169°28'0,23''</p> 			</td> 			<td> 			<p>106,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8595793,28</p> 			</td> 			<td> 			<p>607541,84</p> 			</td> 			<td> 			<p>265°42'28,21''</p> 			</td> 			<td> 			<p>28,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8595791,15</p> 			</td> 			<td> 			<p>607513,46</p> 			</td> 			<td> 			<p>156°47'39,08''</p> 			</td> 			<td> 			<p>41,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8595752,85</p> 			</td> 			<td> 			<p>607529,88</p> 			</td> 			<td> 			<p>258°31'6,42''</p> 			</td> 			<td> 			<p>59,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8595740,99</p> 			</td> 			<td> 			<p>607471,49</p> 			</td> 			<td> 			<p>338°39'28,79''</p> 			</td> 			<td> 			<p>158,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8595888,97</p> 			</td> 			<td> 			<p>607413,67</p> 			</td> 			<td> 			<p>85°20'29,31''</p> 			</td> 			<td> 			<p>109,09</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 504,02m<br> 			Área Total: 13.070,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 13.070,00m²<br>LOCALIDADE: Avenida Brasil, s/n, Centro<br>MUNICÍPIO: Tabocas do Brejo Velho</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8595897,83</td><td>607522,40</td><td>169°28'0,23''</td><td>106,34</td></tr>
+<tr><td>P-02</td><td>8595793,28</td><td>607541,84</td><td>265°42'28,21''</td><td>28,46</td></tr>
+<tr><td>P-03</td><td>8595791,15</td><td>607513,46</td><td>156°47'39,08''</td><td>41,67</td></tr>
+<tr><td>P-04</td><td>8595752,85</td><td>607529,88</td><td>258°31'6,42''</td><td>59,58</td></tr>
+<tr><td>P-05</td><td>8595740,99</td><td>607471,49</td><td>338°39'28,79''</td><td>158,87</td></tr>
+<tr><td>P-06</td><td>8595888,97</td><td>607413,67</td><td>85°20'29,31''</td><td>109,09</td></tr>
+<tr><td colspan="5">Perímetro: 504,02m<br>Área Total: 13.070,00m²</td></tr>
+</table>

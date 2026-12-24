@@ -68,7 +68,12 @@ e) nas aquisições de produtos não alcançados pela substituição tributária
 
 VI - os itens 15 e 16 ao Anexo 69:
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA /PRODUTO</p>   </td>   <td colspan="2">   <p>PERCENTUAIS</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>NA IND.</p>   </td>   <td>   <p>NO ATAC.</p>   </td>  </tr>  <tr>   <td>   <p>15</p>   </td>   <td>   <p>Medicamentos, inclusive derivados de plantas   medicinais, soros e vacinas, absorventes higiênicos, fraldas, algodão, gaze,   esparadrapo e atadura, mamadeira, preservativos, seringas, escovas e pastas   dentifrícias</p>   </td>   <td>   <p></p>   <p></p>   <p>42,85</p>   </td>   <td>   <p></p>   <p></p>   <p>42,85</p>   </td>  </tr>  <tr>   <td>   <p>16</p>   </td>   <td>   <p>Pneumáticos, câmaras de ar e protetores de borracha</p>   </td>   <td>   <p>50</p>   </td>   <td>   <p>50</p>   </td>  </tr> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA /PRODUTO</td><td colspan="2">PERCENTUAIS</td></tr>
+<tr><td></td><td></td><td>NA IND.</td><td>NO ATAC.</td></tr>
+<tr><td>15</td><td>Medicamentos, inclusive derivados de plantas medicinais, soros e vacinas, absorventes higiênicos, fraldas, algodão, gaze, esparadrapo e atadura, mamadeira, preservativos, seringas, escovas e pastas dentifrícias</td><td>42,85</td><td>42,85</td></tr>
+<tr><td>16</td><td>Pneumáticos, câmaras de ar e protetores de borracha</td><td>50</td><td>50</td></tr>
+</table>
 
 **Art. 3º** - Este Decreto entrará em vigor na data da sua publicação, produzindo efeitos a partir de 1º de janeiro de 1994.
 

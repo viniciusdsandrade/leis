@@ -44,8 +44,18 @@ Secretário do Meio Ambiente
 
 ## ANEXO I — GAVIÃO - TERRA VERMELHA ÁREA 49,00m² POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>404663,5</p>   </td>   <td>   <p>8726834,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>404656,5</p>   </td>   <td>   <p>8726834,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>404656,5</p>   </td>   <td>   <p>8726827,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>404663,5</p>   </td>   <td>   <p>8726827,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 404663,5 | 8726834,5 | 7,00m | 90º |
+| M 02 | 404656,5 | 8726834,5 | 7,00m | 180º |
+| M 03 | 404656,5 | 8726827,5 | 7,00m | 270º |
+| M 04 | 404663,5 | 8726827,5 | 7,00m | 360º |
 
 ## ANEXO II — GAVIÃO - CALDEIRA ÁREA 49,00m² POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>628820,5</p>   </td>   <td>   <p>8720023,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>628813,5</p>   </td>   <td>   <p>8720023,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>628813,5</p>   </td>   <td>   <p>8720016,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>628820,5</p>   </td>   <td>   <p>8720016,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 628820,5 | 8720023,5 | 7,00m | 90º |
+| M 02 | 628813,5 | 8720023,5 | 7,00m | 180º |
+| M 03 | 628813,5 | 8720016,5 | 7,00m | 270º |
+| M 04 | 628820,5 | 8720016,5 | 7,00m | 360º |

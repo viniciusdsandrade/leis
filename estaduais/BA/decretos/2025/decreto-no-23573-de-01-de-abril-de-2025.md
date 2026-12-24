@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto – MA<br> 			MUNICÍPIO: Mata de São João – Bahia<br> 			LOCALIDADE: Rua do Meliponário, s\n, Malhadas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>607.176,007</p> 			</td> 			<td> 			<p>8.614.723,302</p> 			</td> 			<td> 			<p>43°40'50"</p> 			</td> 			<td> 			<p>22,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>607.191,235</p> 			</td> 			<td> 			<p>8.614.739,248</p> 			</td> 			<td> 			<p>130°58'23"</p> 			</td> 			<td> 			<p>21,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>607.207,542</p> 			</td> 			<td> 			<p>8.614.725,086</p> 			</td> 			<td> 			<p>222°18'26"</p> 			</td> 			<td> 			<p>26,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>607.189,439</p> 			</td> 			<td> 			<p>8.614.705,196</p> 			</td> 			<td> 			<p>318°45'04"</p> 			</td> 			<td> 			<p>9,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>607.183,004</p> 			</td> 			<td> 			<p>8.614.712,534</p> 			</td> 			<td> 			<p>326°59'04"</p> 			</td> 			<td> 			<p>12,84</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 544,29m²<br> 			Perímetro: 93,14m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto – MA<br>MUNICÍPIO: Mata de São João – Bahia<br>LOCALIDADE: Rua do Meliponário, s\n, Malhadas</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>607.176,007</td><td>8.614.723,302</td><td>43°40'50"</td><td>22,05</td></tr>
+<tr><td>V2</td><td>V3</td><td>607.191,235</td><td>8.614.739,248</td><td>130°58'23"</td><td>21,60</td></tr>
+<tr><td>V3</td><td>V4</td><td>607.207,542</td><td>8.614.725,086</td><td>222°18'26"</td><td>26,89</td></tr>
+<tr><td>V4</td><td>V5</td><td>607.189,439</td><td>8.614.705,196</td><td>318°45'04"</td><td>9,76</td></tr>
+<tr><td>V5</td><td>V1</td><td>607.183,004</td><td>8.614.712,534</td><td>326°59'04"</td><td>12,84</td></tr>
+<tr><td colspan="6">Área: 544,29m²<br>Perímetro: 93,14m</td></tr>
+</table>

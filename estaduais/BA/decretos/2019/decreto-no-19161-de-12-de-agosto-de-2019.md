@@ -45,4 +45,13 @@ Fábio Vilas-Boas Pinto
 
 Secretário da Saúde
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO (D</strong>e acordo com o Decreto nº 19.338 de 20 de novembro de 2019.)<br> 			Memorial Descritivo<br> 			Poligonal com 4.796,75m²<br> 			Referenciadas ao SIRGAS 2000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VÉRTICES</p> 			</td> 			<td> 			<p><strong>POINT X </strong></p> 			</td> 			<td> 			<p><strong>POINT Y</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>-14,878169</p> 			</td> 			<td> 			<p>-40,851507</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>-14,878417</p> 			</td> 			<td> 			<p>-40,851044</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>-14,879244</p> 			</td> 			<td> 			<p>-40,851583</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>04</p> 			</td> 			<td> 			<p>-14,879116</p> 			</td> 			<td> 			<p>-40,851787</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>05</p> 			</td> 			<td> 			<p>-14,878899</p> 			</td> 			<td> 			<p>-40,851655</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>06</p> 			</td> 			<td> 			<p>-14,878753</p> 			</td> 			<td> 			<p>-40,851856</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO (D</strong>e acordo com o Decreto nº 19.338 de 20 de novembro de 2019.)<br>Memorial Descritivo<br>Poligonal com 4.796,75m²<br>Referenciadas ao SIRGAS 2000</td></tr>
+<tr><td>VÉRTICES</td><td><strong>POINT X</strong></td><td><strong>POINT Y</strong></td></tr>
+<tr><td>01</td><td>-14,878169</td><td>-40,851507</td></tr>
+<tr><td>02</td><td>-14,878417</td><td>-40,851044</td></tr>
+<tr><td>03</td><td>-14,879244</td><td>-40,851583</td></tr>
+<tr><td>04</td><td>-14,879116</td><td>-40,851787</td></tr>
+<tr><td>05</td><td>-14,878899</td><td>-40,851655</td></tr>
+<tr><td>06</td><td>-14,878753</td><td>-40,851856</td></tr>
+</table>

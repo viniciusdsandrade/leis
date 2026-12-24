@@ -30,4 +30,132 @@ D E C R E T A:
 
 **Art. 1º** - Fica reconhecida situação de emergência nas áreas abrangidas pelos municípios a seguir:
 
-<table> <tbody> <tr> <td colspan="4"> <p>LITORAL NORTE</p> </td> <td> <p>.Ibicoara</p> </td> </tr> <tr> <td colspan="4"> <p>. Água Fria</p> </td> <td> <p>. Ibiquera</p> </td> </tr> <tr> <td colspan="4"> <p>. Alagoinhas</p> </td> <td> <p>.Ichu</p> </td> </tr> <tr> <td colspan="4"> <p>. Aporá</p> </td> <td> <p>. Ipecaetá</p> </td> </tr> <tr> <td colspan="4"> <p>. Aramari</p> </td> <td> <p>. Ipirá</p> </td> </tr> <tr> <td colspan="4"> <p>. Crisópolis</p> </td> <td> <p>. Iramaia</p> </td> </tr> <tr> <td colspan="4"> <p>. Inbambupe</p> </td> <td> <p>. Iraquara</p> </td> </tr> <tr> <td colspan="4"> <p>. Irará</p> </td> <td> <p>. Itaberaba</p> </td> </tr> <tr> <td colspan="4"> <p>. Ouriçangas</p> </td> <td> <p>. Itaeté</p> </td> </tr> <tr> <td colspan="4"> <p>. Pedrão</p> </td> <td> <p>. Lajedinho</p> </td> </tr> <tr> <td colspan="4"> <p> .Sátiro Dias</p> </td> <td> <p>. Lamarão</p> </td> </tr> <tr> <td colspan="4"> <p> </p> </td> <td> <p>. Lençóis</p> </td> </tr> <tr> <td colspan="4"> <p>NORDESTE</p> </td> <td> <p>. Macajuba</p> </td> </tr> <tr> <td colspan="4"> <p>. Abaré</p> </td> <td> <p>Hairi</p> </td> </tr> <tr> <td colspan="4"> <p>. Antas</p> </td> <td> <p>Marcionilio Souza</p> </td> </tr> <tr> <td colspan="4"> <p>. Antonio Gonçalves</p> </td> <td> <p>Milagres</p> </td> </tr> <tr> <td colspan="4"> <p>. Araci</p> </td> <td> <p>Mucugê</p> </td> </tr> <tr> <td colspan="4"> <p>. Biritinga</p> </td> <td> <p>Mundo Novo</p> </td> </tr> <tr> <td colspan="4"> <p>. Caem</p> </td> <td> <p>Palmeiras</p> </td> </tr> <tr> <td colspan="4"> <p>. Caldeirão Grande</p> </td> <td> <p>. Piatã</p> </td> </tr> <tr> <td colspan="4"> <p>. Cansanção</p> </td> <td> <p>. Pé de Serra</p> </td> </tr> <tr> <td colspan="4"> <p>. Canudos</p> </td> <td> <p>. Pintadas</p> </td> </tr> <tr> <td colspan="4"> <p>. Chorrocho</p> </td> <td> <p>. Piritiba</p> </td> </tr> <tr> <td colspan="4"> <p>. Cícero Dantas</p> </td> <td> <p>. Rafael Jambeiro</p> </td> </tr> <tr> <td colspan="4"> <p>. Cipó.</p> </td> <td> <p>. Riachão do Jacuipe</p> </td> </tr> <tr> <td colspan="4"> <p>. Conceição do Coité</p> </td> <td> <p>. Rui Barbosa</p> </td> </tr> <tr> <td colspan="4"> <p>. Coronel João Sá</p> </td> <td> <p>Santanopolis</p> </td> </tr> <tr> <td colspan="4"> <p>. Curaça</p> </td> <td> <p>. Santa Barbara</p> </td> </tr> <tr> <td colspan="4"> <p>. Euclides da Cunha</p> </td> <td> <p>. Santa Terezinha</p> </td> </tr> <tr> <td colspan="4"> <p>. Filadélfia</p> </td> <td> <p>. Santo Estevão</p> </td> </tr> <tr> <td colspan="4"> <p>. Gloria</p> </td> <td> <p>. Seabra</p> </td> </tr> <tr> <td colspan="4"> <p>. Heliopólis</p> </td> <td> <p>. Serra Preta</p> </td> </tr> <tr> <td colspan="4"> <p>. Itapicuru</p> </td> <td> <p>. Serrinha</p> </td> </tr> <tr> <td colspan="4"> <p>. Itiuba</p> </td> <td> <p>. Souto Soares</p> </td> </tr> <tr> <td colspan="4"> <p>. Jaguarari</p> </td> <td> <p>. Tanquinho</p> </td> </tr> <tr> <td colspan="4"> <p>. Jeremoabo</p> </td> <td> <p>. Tapiramutá</p> </td> </tr> <tr> <td colspan="4"> <p>. Juazeiro</p> </td> <td> <p>. Utinga</p> </td> </tr> <tr> <td colspan="4"> <p>. Macurure</p> </td> <td> <p>. Várzea da Roça</p> </td> </tr> <tr> <td colspan="4"> <p>. Monte Santo</p> </td> <td> <p>. Wagner</p> </td> </tr> <tr> <td colspan="4"> <p>. Nordestina</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>. Nova Soure</p> </td> <td> <p>IRECE</p> </td> </tr> <tr> <td colspan="4"> <p>. Olindina</p> </td> <td> <p>America Dourado</p> </td> </tr> <tr> <td colspan="4"> <p>. Paulo Afonso</p> </td> <td> <p>. Barra do Mendes</p> </td> </tr> <tr> <td colspan="4"> <p>. Paripiranga</p> </td> <td> <p>. Barro Alto</p> </td> </tr> <tr> <td colspan="4"> <p>. Pedro Alexandre</p> </td> <td> <p>. Canarana</p> </td> </tr> <tr> <td colspan="4"> <p>. Pindobaçu</p> </td> <td> <p>. Campo Formoso</p> </td> </tr> <tr> <td colspan="4"> <p>. Queimadas</p> </td> <td> <p>. Capim Grosso</p> </td> </tr> <tr> <td colspan="4"> <p>. Quijingue</p> </td> <td> <p>. Central</p> </td> </tr> <tr> <td colspan="3"> <p>. Retirolândia</p> </td> <td colspan="2"> <p>. Gentio do Ouro</p> </td> </tr> <tr> <td colspan="3"> <p>. Ribeira do Amparo</p> </td> <td colspan="2"> <p>. Ibipeba</p> </td> </tr> <tr> <td colspan="3"> <p>. Ribeira do Pombal</p> </td> <td colspan="2"> <p>. Ibititá</p> </td> </tr> <tr> <td colspan="3"> <p>. Rodelas</p> </td> <td colspan="2"> <p>. Irecê</p> </td> </tr> <tr> <td colspan="3"> <p>. Santa Brígida</p> </td> <td colspan="2"> <p>. Jacobina</p> </td> </tr> <tr> <td colspan="3"> <p>. Santa Luz</p> </td> <td colspan="2"> <p>. João Dourado</p> </td> </tr> <tr> <td colspan="3"> <p>. Saúde</p> </td> <td colspan="2"> <p>. Jussara</p> </td> </tr> <tr> <td colspan="3"> <p>. Senhor do Bonfim</p> </td> <td colspan="2"> <p>. Lapão</p> </td> </tr> <tr> <td colspan="3"> <p>. Teofilândia</p> </td> <td colspan="2"> <p>. Miguel Calmon</p> </td> </tr> <tr> <td colspan="3"> <p>. Tucano</p> </td> <td colspan="2"> <p>. Mirangaba</p> </td> </tr> <tr> <td colspan="3"> <p>. Uauá</p> </td> <td colspan="2"> <p>. Morro do Chapéu</p> </td> </tr> <tr> <td colspan="3"> <p>. Valente</p> </td> <td colspan="2"> <p>. Presidente Dutra</p> </td> </tr> <tr> <td colspan="3"> <p>. Fátima</p> </td> <td colspan="2"> <p>. São Gabriel</p> </td> </tr> <tr> <td colspan="3"> <p>PARAGUAÇU</p> </td> <td colspan="2"> <p>. Serrolândia</p> </td> </tr> <tr> <td colspan="3"> <p>. Abaira</p> </td> <td colspan="2"> <p>. Uibaí</p> </td> </tr> <tr> <td colspan="3"> <p>. Amargosa</p> </td> <td colspan="2"> <p>. Varzea do Poço</p> </td> </tr> <tr> <td colspan="3"> <p>. Andarai</p> </td> <td colspan="2"> <p>. Varzea Nova</p> </td> </tr> <tr> <td colspan="3"> <p>. Anguera</p> </td> <td colspan="2"> <p>. Xique-Xique</p> </td> </tr> <tr> <td colspan="3"> <p>. Antonio Cardoso</p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>. Baixa Grande</p> </td> <td colspan="2"> <p>. SUDOESTE</p> </td> </tr> <tr> <td colspan="3"> <p>. Barra da Estiva</p> </td> <td colspan="2"> <p>. Anagé</p> </td> </tr> <tr> <td colspan="3"> <p>. Barrocas</p> </td> <td colspan="2"> <p>? Belo Campo</p> </td> </tr> <tr> <td colspan="3"> <p>. Boa Vista do Tupim</p> </td> <td colspan="2"> <p>. Brejões</p> </td> </tr> <tr> <td colspan="3"> <p>. Boninal</p> </td> <td colspan="2"> <p>? Boa Nova</p> </td> </tr> <tr> <td colspan="3"> <p>. Cafarnaum</p> </td> <td colspan="2"> <p>? Cândido Sales</p> </td> </tr> <tr> <td colspan="3"> <p>. Candeal</p> </td> <td colspan="2"> <p>. Cravolândia</p> </td> </tr> <tr> <td colspan="3"> <p>. Capela do Alto Alegre</p> </td> <td colspan="2"> <p>? Irajuba</p> </td> </tr> <tr> <td colspan="3"> <p>. Castro Alves</p> </td> <td colspan="2"> <p>. Itaquara</p> </td> </tr> <tr> <td colspan="3"> <p>. Elisio Medrado</p> </td> <td colspan="2"> <p>. Itiruçu</p> </td> </tr> <tr> <td colspan="3"> <p>. Feira de Santana</p> </td> <td colspan="2"> <p>. Jaguaquara</p> </td> </tr> <tr> <td colspan="3"> <p>. Gavião</p> </td> <td colspan="2"> <p>? Jequié</p> </td> </tr> <tr> <td colspan="3"> <p>. Iaçu</p> </td> <td colspan="2"> <p>Lafaiete Coutinho</p> </td> </tr> <tr> <td colspan="3"> <p>. Manoel Vitorino</p> </td> <td colspan="2"> <p>Oliveira dos Brejinhos</p> </td> </tr> <tr> <td colspan="3"> <p>. Maracás</p> </td> <td colspan="2"> <p>. Palmas de Monte Alto</p> </td> </tr> <tr> <td colspan="2"> <p>. Nova Itarana</p> </td> <td colspan="3"> <p>. Paranirim</p> </td> </tr> <tr> <td colspan="2"> <p>. Planaltino</p> </td> <td colspan="3"> <p>. Pindaí</p> </td> </tr> <tr> <td colspan="2"> <p>. Planalto</p> </td> <td colspan="3"> <p>. Piripá</p> </td> </tr> <tr> <td colspan="2"> <p>. Poções</p> </td> <td colspan="3"> <p>. Presidente Jânio Quadros</p> </td> </tr> <tr> <td colspan="2"> <p>. Santa Inês</p> </td> <td colspan="3"> <p>. Riacho de Santana</p> </td> </tr> <tr> <td colspan="2"> <p>. Vitoria da Conquista</p> </td> <td colspan="3"> <p>. Rio do Antonio</p> </td> </tr> <tr> <td colspan="2"> <p> </p> </td> <td colspan="3"> <p>. Rio de Contas</p> </td> </tr> <tr> <td colspan="2"> <p>SOBRADINHO</p> </td> <td colspan="3"> <p>. Rio do Pires</p> </td> </tr> <tr> <td colspan="2"> <p>. Campo Alegre de Lourdes</p> </td> <td colspan="3"> <p>. Sebastião Laranjeiras</p> </td> </tr> <tr> <td colspan="2"> <p>. Casa Nova</p> </td> <td colspan="3"> <p>? Tanhaçu</p> </td> </tr> <tr> <td colspan="2"> <p>. Pilão Arcado</p> </td> <td colspan="3"> <p>. Tremedal</p> </td> </tr> <tr> <td colspan="2"> <p>. Remanso</p> </td> <td colspan="3"> <p>? Urandi</p> </td> </tr> <tr> <td colspan="2"> <p>. Senta Sé</p> </td> <td colspan="3"> <p> </p> </td> </tr> <tr> <td colspan="2"> <p>. SERRA GERAL</p> </td> <td colspan="3"> <p> </p> </td> </tr> <tr> <td colspan="2"> <p>. Agua Quente</p> </td> <td colspan="3"> <p>OESTE</p> </td> </tr> <tr> <td colspan="2"> <p>. Aracatu</p> </td> <td colspan="3"> <p>? Angical</p> </td> </tr> <tr> <td colspan="2"> <p>. Boquirá</p> </td> <td colspan="3"> <p>. Baianópolis</p> </td> </tr> <tr> <td colspan="2"> <p>. Botuporã</p> </td> <td colspan="3"> <p>. Barra</p> </td> </tr> <tr> <td colspan="2"> <p>. Brotas de Macaubas</p> </td> <td colspan="3"> <p>. Barreiras</p> </td> </tr> <tr> <td colspan="2"> <p>. Brumado</p> </td> <td colspan="3"> <p>. Bom Jesus da Lapa</p> </td> </tr> <tr> <td colspan="2"> <p>. Cacule</p> </td> <td colspan="3"> <p>. Brejolândia</p> </td> </tr> <tr> <td colspan="2"> <p>. Caetité</p> </td> <td colspan="3"> <p>. Buritirama</p> </td> </tr> <tr> <td colspan="2"> <p>. Candiba</p> </td> <td colspan="3"> <p>. Canápolis</p> </td> </tr> <tr> <td colspan="2"> <p>. Condeuba</p> </td> <td colspan="3"> <p>. Carinhanha</p> </td> </tr> <tr> <td colspan="2"> <p>. Contendas do Sincorá</p> </td> <td colspan="3"> <p>. Catolândia</p> </td> </tr> <tr> <td colspan="2"> <p>. Cordeiros</p> </td> <td colspan="3"> <p>. Cocos</p> </td> </tr> <tr> <td colspan="2"> <p>. D. Basilio</p> </td> <td colspan="3"> <p>. Coribe</p> </td> </tr> <tr> <td colspan="2"> <p>. Guajerú</p> </td> <td colspan="3"> <p>. Corretina</p> </td> </tr> <tr> <td colspan="2"> <p>. Guanambi</p> </td> <td colspan="3"> <p>. Cotegipe</p> </td> </tr> <tr> <td colspan="2"> <p>. Ibiassucê</p> </td> <td colspan="3"> <p>. Cristópolis</p> </td> </tr> <tr> <td colspan="2"> <p>. Ibitiara</p> </td> <td colspan="3"> <p>. Formosa do Rio Preto</p> </td> </tr> <tr> <td colspan="2"> <p>. Ibipitanga</p> </td> <td colspan="3"> <p>. Ibotirama</p> </td> </tr> <tr> <td colspan="2"> <p>. Igaporá</p> </td> <td colspan="3"> <p>. Jaborandi</p> </td> </tr> <tr> <td colspan="2"> <p>. Ipupiara</p> </td> <td colspan="3"> <p>. Malhada</p> </td> </tr> <tr> <td> <p>. Ituaçu</p> </td> <td colspan="4"> <p>. Mansidão</p> </td> </tr> <tr> <td> <p>. Jacaraci</p> </td> <td colspan="4"> <p>. Paratinga</p> </td> </tr> <tr> <td> <p>. Jussiape</p> </td> <td colspan="4"> <p>. Riachão das Neves</p> </td> </tr> <tr> <td> <p>. Licinio de Almeida</p> </td> <td colspan="4"> <p>. São Desidério</p> </td> </tr> <tr> <td> <p>. Livramento do Brumado</p> </td> <td colspan="4"> <p>. Santana</p> </td> </tr> <tr> <td> <p>. Macaubas</p> </td> <td colspan="4"> <p>. Santa Maria da Vitória</p> </td> </tr> <tr> <td> <p>. Maetinga</p> </td> <td colspan="4"> <p>. Santa Rita de Cássia</p> </td> </tr> <tr> <td> <p>. Malhada de Pedra</p> </td> <td colspan="4"> <p>. Serra Dourada</p> </td> </tr> <tr> <td> <p>. Morpará</p> </td> <td colspan="4"> <p>. Tabocas do Brejo Velho</p> </td> </tr> <tr> <td> <p>. Mortugaba</p> </td> <td colspan="4"> <p>. Wanderley</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">LITORAL NORTE</td><td>.Ibicoara</td></tr>
+<tr><td colspan="4">. Água Fria</td><td>. Ibiquera</td></tr>
+<tr><td colspan="4">. Alagoinhas</td><td>.Ichu</td></tr>
+<tr><td colspan="4">. Aporá</td><td>. Ipecaetá</td></tr>
+<tr><td colspan="4">. Aramari</td><td>. Ipirá</td></tr>
+<tr><td colspan="4">. Crisópolis</td><td>. Iramaia</td></tr>
+<tr><td colspan="4">. Inbambupe</td><td>. Iraquara</td></tr>
+<tr><td colspan="4">. Irará</td><td>. Itaberaba</td></tr>
+<tr><td colspan="4">. Ouriçangas</td><td>. Itaeté</td></tr>
+<tr><td colspan="4">. Pedrão</td><td>. Lajedinho</td></tr>
+<tr><td colspan="4">.Sátiro Dias</td><td>. Lamarão</td></tr>
+<tr><td colspan="4"></td><td>. Lençóis</td></tr>
+<tr><td colspan="4">NORDESTE</td><td>. Macajuba</td></tr>
+<tr><td colspan="4">. Abaré</td><td>Hairi</td></tr>
+<tr><td colspan="4">. Antas</td><td>Marcionilio Souza</td></tr>
+<tr><td colspan="4">. Antonio Gonçalves</td><td>Milagres</td></tr>
+<tr><td colspan="4">. Araci</td><td>Mucugê</td></tr>
+<tr><td colspan="4">. Biritinga</td><td>Mundo Novo</td></tr>
+<tr><td colspan="4">. Caem</td><td>Palmeiras</td></tr>
+<tr><td colspan="4">. Caldeirão Grande</td><td>. Piatã</td></tr>
+<tr><td colspan="4">. Cansanção</td><td>. Pé de Serra</td></tr>
+<tr><td colspan="4">. Canudos</td><td>. Pintadas</td></tr>
+<tr><td colspan="4">. Chorrocho</td><td>. Piritiba</td></tr>
+<tr><td colspan="4">. Cícero Dantas</td><td>. Rafael Jambeiro</td></tr>
+<tr><td colspan="4">. Cipó.</td><td>. Riachão do Jacuipe</td></tr>
+<tr><td colspan="4">. Conceição do Coité</td><td>. Rui Barbosa</td></tr>
+<tr><td colspan="4">. Coronel João Sá</td><td>Santanopolis</td></tr>
+<tr><td colspan="4">. Curaça</td><td>. Santa Barbara</td></tr>
+<tr><td colspan="4">. Euclides da Cunha</td><td>. Santa Terezinha</td></tr>
+<tr><td colspan="4">. Filadélfia</td><td>. Santo Estevão</td></tr>
+<tr><td colspan="4">. Gloria</td><td>. Seabra</td></tr>
+<tr><td colspan="4">. Heliopólis</td><td>. Serra Preta</td></tr>
+<tr><td colspan="4">. Itapicuru</td><td>. Serrinha</td></tr>
+<tr><td colspan="4">. Itiuba</td><td>. Souto Soares</td></tr>
+<tr><td colspan="4">. Jaguarari</td><td>. Tanquinho</td></tr>
+<tr><td colspan="4">. Jeremoabo</td><td>. Tapiramutá</td></tr>
+<tr><td colspan="4">. Juazeiro</td><td>. Utinga</td></tr>
+<tr><td colspan="4">. Macurure</td><td>. Várzea da Roça</td></tr>
+<tr><td colspan="4">. Monte Santo</td><td>. Wagner</td></tr>
+<tr><td colspan="4">. Nordestina</td><td></td></tr>
+<tr><td colspan="4">. Nova Soure</td><td>IRECE</td></tr>
+<tr><td colspan="4">. Olindina</td><td>America Dourado</td></tr>
+<tr><td colspan="4">. Paulo Afonso</td><td>. Barra do Mendes</td></tr>
+<tr><td colspan="4">. Paripiranga</td><td>. Barro Alto</td></tr>
+<tr><td colspan="4">. Pedro Alexandre</td><td>. Canarana</td></tr>
+<tr><td colspan="4">. Pindobaçu</td><td>. Campo Formoso</td></tr>
+<tr><td colspan="4">. Queimadas</td><td>. Capim Grosso</td></tr>
+<tr><td colspan="4">. Quijingue</td><td>. Central</td></tr>
+<tr><td colspan="3">. Retirolândia</td><td colspan="2">. Gentio do Ouro</td></tr>
+<tr><td colspan="3">. Ribeira do Amparo</td><td colspan="2">. Ibipeba</td></tr>
+<tr><td colspan="3">. Ribeira do Pombal</td><td colspan="2">. Ibititá</td></tr>
+<tr><td colspan="3">. Rodelas</td><td colspan="2">. Irecê</td></tr>
+<tr><td colspan="3">. Santa Brígida</td><td colspan="2">. Jacobina</td></tr>
+<tr><td colspan="3">. Santa Luz</td><td colspan="2">. João Dourado</td></tr>
+<tr><td colspan="3">. Saúde</td><td colspan="2">. Jussara</td></tr>
+<tr><td colspan="3">. Senhor do Bonfim</td><td colspan="2">. Lapão</td></tr>
+<tr><td colspan="3">. Teofilândia</td><td colspan="2">. Miguel Calmon</td></tr>
+<tr><td colspan="3">. Tucano</td><td colspan="2">. Mirangaba</td></tr>
+<tr><td colspan="3">. Uauá</td><td colspan="2">. Morro do Chapéu</td></tr>
+<tr><td colspan="3">. Valente</td><td colspan="2">. Presidente Dutra</td></tr>
+<tr><td colspan="3">. Fátima</td><td colspan="2">. São Gabriel</td></tr>
+<tr><td colspan="3">PARAGUAÇU</td><td colspan="2">. Serrolândia</td></tr>
+<tr><td colspan="3">. Abaira</td><td colspan="2">. Uibaí</td></tr>
+<tr><td colspan="3">. Amargosa</td><td colspan="2">. Varzea do Poço</td></tr>
+<tr><td colspan="3">. Andarai</td><td colspan="2">. Varzea Nova</td></tr>
+<tr><td colspan="3">. Anguera</td><td colspan="2">. Xique-Xique</td></tr>
+<tr><td colspan="3">. Antonio Cardoso</td><td colspan="2"></td></tr>
+<tr><td colspan="3">. Baixa Grande</td><td colspan="2">. SUDOESTE</td></tr>
+<tr><td colspan="3">. Barra da Estiva</td><td colspan="2">. Anagé</td></tr>
+<tr><td colspan="3">. Barrocas</td><td colspan="2">? Belo Campo</td></tr>
+<tr><td colspan="3">. Boa Vista do Tupim</td><td colspan="2">. Brejões</td></tr>
+<tr><td colspan="3">. Boninal</td><td colspan="2">? Boa Nova</td></tr>
+<tr><td colspan="3">. Cafarnaum</td><td colspan="2">? Cândido Sales</td></tr>
+<tr><td colspan="3">. Candeal</td><td colspan="2">. Cravolândia</td></tr>
+<tr><td colspan="3">. Capela do Alto Alegre</td><td colspan="2">? Irajuba</td></tr>
+<tr><td colspan="3">. Castro Alves</td><td colspan="2">. Itaquara</td></tr>
+<tr><td colspan="3">. Elisio Medrado</td><td colspan="2">. Itiruçu</td></tr>
+<tr><td colspan="3">. Feira de Santana</td><td colspan="2">. Jaguaquara</td></tr>
+<tr><td colspan="3">. Gavião</td><td colspan="2">? Jequié</td></tr>
+<tr><td colspan="3">. Iaçu</td><td colspan="2">Lafaiete Coutinho</td></tr>
+<tr><td colspan="3">. Manoel Vitorino</td><td colspan="2">Oliveira dos Brejinhos</td></tr>
+<tr><td colspan="3">. Maracás</td><td colspan="2">. Palmas de Monte Alto</td></tr>
+<tr><td colspan="2">. Nova Itarana</td><td colspan="3">. Paranirim</td></tr>
+<tr><td colspan="2">. Planaltino</td><td colspan="3">. Pindaí</td></tr>
+<tr><td colspan="2">. Planalto</td><td colspan="3">. Piripá</td></tr>
+<tr><td colspan="2">. Poções</td><td colspan="3">. Presidente Jânio Quadros</td></tr>
+<tr><td colspan="2">. Santa Inês</td><td colspan="3">. Riacho de Santana</td></tr>
+<tr><td colspan="2">. Vitoria da Conquista</td><td colspan="3">. Rio do Antonio</td></tr>
+<tr><td colspan="2"></td><td colspan="3">. Rio de Contas</td></tr>
+<tr><td colspan="2">SOBRADINHO</td><td colspan="3">. Rio do Pires</td></tr>
+<tr><td colspan="2">. Campo Alegre de Lourdes</td><td colspan="3">. Sebastião Laranjeiras</td></tr>
+<tr><td colspan="2">. Casa Nova</td><td colspan="3">? Tanhaçu</td></tr>
+<tr><td colspan="2">. Pilão Arcado</td><td colspan="3">. Tremedal</td></tr>
+<tr><td colspan="2">. Remanso</td><td colspan="3">? Urandi</td></tr>
+<tr><td colspan="2">. Senta Sé</td><td colspan="3"></td></tr>
+<tr><td colspan="2">. SERRA GERAL</td><td colspan="3"></td></tr>
+<tr><td colspan="2">. Agua Quente</td><td colspan="3">OESTE</td></tr>
+<tr><td colspan="2">. Aracatu</td><td colspan="3">? Angical</td></tr>
+<tr><td colspan="2">. Boquirá</td><td colspan="3">. Baianópolis</td></tr>
+<tr><td colspan="2">. Botuporã</td><td colspan="3">. Barra</td></tr>
+<tr><td colspan="2">. Brotas de Macaubas</td><td colspan="3">. Barreiras</td></tr>
+<tr><td colspan="2">. Brumado</td><td colspan="3">. Bom Jesus da Lapa</td></tr>
+<tr><td colspan="2">. Cacule</td><td colspan="3">. Brejolândia</td></tr>
+<tr><td colspan="2">. Caetité</td><td colspan="3">. Buritirama</td></tr>
+<tr><td colspan="2">. Candiba</td><td colspan="3">. Canápolis</td></tr>
+<tr><td colspan="2">. Condeuba</td><td colspan="3">. Carinhanha</td></tr>
+<tr><td colspan="2">. Contendas do Sincorá</td><td colspan="3">. Catolândia</td></tr>
+<tr><td colspan="2">. Cordeiros</td><td colspan="3">. Cocos</td></tr>
+<tr><td colspan="2">. D. Basilio</td><td colspan="3">. Coribe</td></tr>
+<tr><td colspan="2">. Guajerú</td><td colspan="3">. Corretina</td></tr>
+<tr><td colspan="2">. Guanambi</td><td colspan="3">. Cotegipe</td></tr>
+<tr><td colspan="2">. Ibiassucê</td><td colspan="3">. Cristópolis</td></tr>
+<tr><td colspan="2">. Ibitiara</td><td colspan="3">. Formosa do Rio Preto</td></tr>
+<tr><td colspan="2">. Ibipitanga</td><td colspan="3">. Ibotirama</td></tr>
+<tr><td colspan="2">. Igaporá</td><td colspan="3">. Jaborandi</td></tr>
+<tr><td colspan="2">. Ipupiara</td><td colspan="3">. Malhada</td></tr>
+<tr><td>. Ituaçu</td><td colspan="4">. Mansidão</td></tr>
+<tr><td>. Jacaraci</td><td colspan="4">. Paratinga</td></tr>
+<tr><td>. Jussiape</td><td colspan="4">. Riachão das Neves</td></tr>
+<tr><td>. Licinio de Almeida</td><td colspan="4">. São Desidério</td></tr>
+<tr><td>. Livramento do Brumado</td><td colspan="4">. Santana</td></tr>
+<tr><td>. Macaubas</td><td colspan="4">. Santa Maria da Vitória</td></tr>
+<tr><td>. Maetinga</td><td colspan="4">. Santa Rita de Cássia</td></tr>
+<tr><td>. Malhada de Pedra</td><td colspan="4">. Serra Dourada</td></tr>
+<tr><td>. Morpará</td><td colspan="4">. Tabocas do Brejo Velho</td></tr>
+<tr><td>. Mortugaba</td><td colspan="4">. Wanderley</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

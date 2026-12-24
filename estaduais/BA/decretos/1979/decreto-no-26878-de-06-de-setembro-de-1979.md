@@ -393,7 +393,19 @@ Seção de Multimeios:
 
 **Art. 5º** - Fica acrescido ao Anexo 01, do Regimento da Secretaria da Educação e Cultura, o quadro de Funções Gratificadas abaixo discriminado:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Quantidade</p> 			</td> 			<td> 			<p>Discriminação</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Secretário Assistente</p> 			</td> 			<td> 			<p>2-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Chefe da Seção de Apoio Administrativo</p> 			</td> 			<td> 			<p>4-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Chefe da Seção de Execução Orçamentária</p> 			</td> 			<td> 			<p>4-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Chefe da Seção de Programação e Avaliação</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Chefe da Seção de Exames Supletivos</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Chefe da Seção de Apoio e Organização Escola</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Chefe da Seção de Currículo</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Chefe da Seção de Supervisão</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Chefe da Seção de Suprimento</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Chefe da Seção de Profissionalização</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Chefe da Seção de Multimeios</p> 			</td> 			<td> 			<p>7-F</p> 			</td> 		</tr> 	</tbody> </table>
+| Quantidade | Discriminação | Símbolo |
+| --- | --- | --- |
+| 01 | Secretário Assistente | 2-F |
+| 01 | Chefe da Seção de Apoio Administrativo | 4-F |
+| 01 | Chefe da Seção de Execução Orçamentária | 4-F |
+| 01 | Chefe da Seção de Programação e Avaliação | 7-F |
+| 01 | Chefe da Seção de Exames Supletivos | 7-F |
+| 01 | Chefe da Seção de Apoio e Organização Escola | 7-F |
+| 01 | Chefe da Seção de Currículo | 7-F |
+| 01 | Chefe da Seção de Supervisão | 7-F |
+| 01 | Chefe da Seção de Suprimento | 7-F |
+| 01 | Chefe da Seção de Profissionalização | 7-F |
+| 01 | Chefe da Seção de Multimeios | 7-F |
 
 **Art. 6º** - Este Decreto entrara em vigor na data de sua publicação, revogadas as disposições em contrario.
 

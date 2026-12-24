@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado e via de acesso ao Reservatório<br> 			MUNICÍPIO: Tanhaçu - Bahia<br> 			LOCALIDADE: Estrada para Povoado dos Laços, às margens da BA-142</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>256.450,6493</p> 			</td> 			<td> 			<p>8.452.121,8042</p> 			</td> 			<td> 			<p>93°19'06"</p> 			</td> 			<td> 			<p>40,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>256.490,8381</p> 			</td> 			<td> 			<p>8.452.119,4740</p> 			</td> 			<td> 			<p>176°48'00"</p> 			</td> 			<td> 			<p>74,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>256.494,9967</p> 			</td> 			<td> 			<p>8.452.045,0938</p> 			</td> 			<td> 			<p>265°28'06"</p> 			</td> 			<td> 			<p>40,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>256.455,1249</p> 			</td> 			<td> 			<p>8.452.041,9337</p> 			</td> 			<td> 			<p>356°47'34"</p> 			</td> 			<td> 			<p>80,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 3.089,14m²<br> 			Perímetro: 234,75m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado e via de acesso ao Reservatório<br>MUNICÍPIO: Tanhaçu - Bahia<br>LOCALIDADE: Estrada para Povoado dos Laços, às margens da BA-142</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>256.450,6493</td><td>8.452.121,8042</td><td>93°19'06"</td><td>40,26</td></tr>
+<tr><td>V2</td><td>V3</td><td>256.490,8381</td><td>8.452.119,4740</td><td>176°48'00"</td><td>74,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>256.494,9967</td><td>8.452.045,0938</td><td>265°28'06"</td><td>40,00</td></tr>
+<tr><td>V5</td><td>V1</td><td>256.455,1249</td><td>8.452.041,9337</td><td>356°47'34"</td><td>80,00</td></tr>
+<tr><td colspan="6">Área: 3.089,14m²<br>Perímetro: 234,75m</td></tr>
+</table>

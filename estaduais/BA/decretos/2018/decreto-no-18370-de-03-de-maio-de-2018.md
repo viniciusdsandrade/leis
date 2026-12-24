@@ -34,6 +34,16 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, *em 03 de maio de 2018.*
 
 *Governador*
 
-<table> <tbody> <tr> <td> <p>Bruno Dauster</p>  <p>Secretário da Casa Civil </p> </td> <td> <p>Cássio Ramos Peixoto</p>  <p>Secretário de Infraestrutura Hídrica e Saneamento</p> </td> </tr> </tbody> </table>
+| Bruno Dauster<br>Secretário da Casa Civil | Cássio Ramos Peixoto<br>Secretário de Infraestrutura Hídrica e Saneamento |
+| --- | --- |
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM:<br> IMÓVEL: Estação Elevatória de Água Bruta - EEAB<br> MUNICÍPIO: Caculé - Bahia<br> LOCALIDADE: Fazenda Comocoxico, Estrada Caculé a Comocoxico</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.389.544,260</p> </td> <td> <p>794.081,690</p> </td> <td> <p>234°33'43,9148"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.389.538,460</p> </td> <td> <p>794.073,540</p> </td> <td> <p>144°30'56,0113"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.389.530,310</p> </td> <td> <p>794.079,350</p> </td> <td> <p>  54°28'56,2877"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C5</p> </td> <td> <p>8.389.536,120</p> </td> <td> <p>794.087,490</p> </td> <td> <p>324°30'24,3792"</p> </td> <td> <p>   6,00</p> </td> </tr> <tr> <td> <p>C5</p> </td> <td> <p>C1</p> </td> <td> <p>8.389.541,000</p> </td> <td> <p>794.084,010</p> </td> <td> <p>324°33'43,9147"</p> </td> <td> <p>   4,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área = 100,00m²<br> Perímetro = 40,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM:<br>IMÓVEL: Estação Elevatória de Água Bruta - EEAB<br>MUNICÍPIO: Caculé - Bahia<br>LOCALIDADE: Fazenda Comocoxico, Estrada Caculé a Comocoxico</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.389.544,260</td><td>794.081,690</td><td>234°33'43,9148"</td><td>10,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.389.538,460</td><td>794.073,540</td><td>144°30'56,0113"</td><td>10,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.389.530,310</td><td>794.079,350</td><td>54°28'56,2877"</td><td>10,00</td></tr>
+<tr><td>C4</td><td>C5</td><td>8.389.536,120</td><td>794.087,490</td><td>324°30'24,3792"</td><td>6,00</td></tr>
+<tr><td>C5</td><td>C1</td><td>8.389.541,000</td><td>794.084,010</td><td>324°33'43,9147"</td><td>4,00</td></tr>
+<tr><td colspan="6">Área = 100,00m²<br>Perímetro = 40,00m</td></tr>
+</table>

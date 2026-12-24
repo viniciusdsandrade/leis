@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>Boquira - Cabaceira   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>764211,5</p>   </td>   <td>   <p>8589501,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>764204,5</p>   </td>   <td>   <p>8589501,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>764204,5</p>   </td>   <td>   <p>8589494,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>764211,5</p>   </td>   <td>   <p>8589494,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Boquira - Cabaceira Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>764211,5</td><td>8589501,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>764204,5</td><td>8589501,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>764204,5</td><td>8589494,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>764211,5</td><td>8589494,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>Boquira - Cabaceira   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>762767,5</p>   </td>   <td>   <p>8590344,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>762760,5</p>   </td>   <td>   <p>8590344,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>762760,5</p>   </td>   <td>   <p>8590337,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>762767,5</p>   </td>   <td>   <p>8590337,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Boquira - Cabaceira Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>762767,5</td><td>8590344,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>762760,5</td><td>8590344,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>762760,5</td><td>8590337,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>762767,5</td><td>8590337,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

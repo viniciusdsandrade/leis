@@ -22,27 +22,39 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Indústria, Comércio e Turismo, o crédito suplementar no valor de CR$10.000.000,00 (dez milhões de cruzeiros reais), a ser consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>09531835.445</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>10.000.000.00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(CR$) |
+| --- | --- | --- | --- |
+| 15.02 | 09531835.445 | 3.4.00.00 | 10.000.000.00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>09531835.445</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>09</p>   </td>   <td>   <p>10.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(CR$) |
+| --- | --- | --- | --- | --- |
+| 15.02 | 09531835.445 | 3.4.11.41 | 09 | 10.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11533465.443</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>09</p>   </td>   <td>   <p>10.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(CR$) |
+| --- | --- | --- | --- | --- |
+| 15.02 | 11533465.443 | 3.4.11.41 | 09 | 10.000.000,00 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente da Superintendência de Geologia e Recursos Minerais - SGM, o crédito suplementar que será consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE </p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>15.61</p>   </td>   <td>   <p>09531833.543</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>10.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(CR$) |
+| --- | --- | --- | --- |
+| 15.61 | 09531833.543 | 3.4.00.00 | 10.000.000,00 |
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE </p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>15.61</p>   </td>   <td>   <p>09531833.543</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>09</p>   </td>   <td>   <p>10.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(CR$) |
+| --- | --- | --- | --- | --- |
+| 15.61 | 09531833.543 | 3.4.90.39 | 09 | 10.000.000,00 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade, ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE </p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>15.61</p>   </td>   <td>   <p>1153463.541</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>09</p>   </td>   <td>   <p>10.000.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(CR$) |
+| --- | --- | --- | --- | --- |
+| 15.61 | 1153463.541 | 3.4.90.39 | 09 | 10.000.000,00 |
 
 **Art. 4º** - Este Decreto entra em vigor na data da sua publicação.
 

@@ -39,4 +39,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			 Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT Piabanha<br> 			MUNICÍPIO: Aracatu - Bahia<br> 			LOCALIDADE: Povoado de Piabanha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>         239.621,370</p> 			</td> 			<td> 			<p>     8.405.325,712</p> 			</td> 			<td> 			<p>102°52'00,9352"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>         239.635,993</p> 			</td> 			<td> 			<p>     8.405.322,371</p> 			</td> 			<td> 			<p>12°52'01,9696"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>         239.639,333</p> 			</td> 			<td> 			<p>     8.405.336,995</p> 			</td> 			<td> 			<p>282°52'00,6290"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>         239.624,710</p> 			</td> 			<td> 			<p>     8.405.340,335</p> 			</td> 			<td> 			<p>192°52'00,6290"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 225,00m²<br> 			Perímetro: 60,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT Piabanha<br>MUNICÍPIO: Aracatu - Bahia<br>LOCALIDADE: Povoado de Piabanha</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>239.621,370</td><td>8.405.325,712</td><td>102°52'00,9352"</td><td>15,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>239.635,993</td><td>8.405.322,371</td><td>12°52'01,9696"</td><td>15,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>239.639,333</td><td>8.405.336,995</td><td>282°52'00,6290"</td><td>15,00</td></tr>
+<tr><td>C4</td><td>C1</td><td>239.624,710</td><td>8.405.340,335</td><td>192°52'00,6290"</td><td>15,00</td></tr>
+<tr><td colspan="6">Área: 225,00m²<br>Perímetro: 60,00m</td></tr>
+</table>

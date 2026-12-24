@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço 18<br> 			MUNICÍPIO: Seabra - Bahia<br> 			LOCALIDADE: Rio das Pedras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>193.057,6527</p> 			</td> 			<td> 			<p>8.621.510,1028</p> 			</td> 			<td> 			<p>136°18'54"</p> 			</td> 			<td> 			<p>7,50 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>193.062,8329</p> 			</td> 			<td> 			<p>8.621.504,6792</p> 			</td> 			<td> 			<p>252°1'36"</p> 			</td> 			<td> 			<p>18,01 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>193.045,6990</p> 			</td> 			<td> 			<p>8.621.499,1208</p> 			</td> 			<td> 			<p>342°40'41"</p> 			</td> 			<td> 			<p>10,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>193.042,7216</p> 			</td> 			<td> 			<p>8.621.508,6673</p> 			</td> 			<td> 			<p>84°30'30"</p> 			</td> 			<td> 			<p>15,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 134,27m²<br> 			Perímetro: 50,51m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço 18<br>MUNICÍPIO: Seabra - Bahia<br>LOCALIDADE: Rio das Pedras</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>193.057,6527</td><td>8.621.510,1028</td><td>136°18'54"</td><td>7,50</td></tr>
+<tr><td>V2</td><td>V3</td><td>193.062,8329</td><td>8.621.504,6792</td><td>252°1'36"</td><td>18,01</td></tr>
+<tr><td>V3</td><td>V4</td><td>193.045,6990</td><td>8.621.499,1208</td><td>342°40'41"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>193.042,7216</td><td>8.621.508,6673</td><td>84°30'30"</td><td>15,00</td></tr>
+<tr><td colspan="6">Área: 134,27m²<br>Perímetro: 50,51m</td></tr>
+</table>

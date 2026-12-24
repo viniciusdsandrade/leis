@@ -43,4 +43,16 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Execução de obras de contenção e estabilização de encostas.<br> 			MUNICÍPIO: Salvador - Bahia.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice </p> 			</td> 			<td> 			<p>E(m) </p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>560358,87</p> 			</td> 			<td> 			<p>8571293,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>560383,94</p> 			</td> 			<td> 			<p>8571332,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>560405,63</p> 			</td> 			<td> 			<p>8571320,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>560413,08</p> 			</td> 			<td> 			<p>8571313,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>560406,17</p> 			</td> 			<td> 			<p>8571291,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>560403,16</p> 			</td> 			<td> 			<p>8571270,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>560397,60</p> 			</td> 			<td> 			<p>8571269,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>560358,38</p> 			</td> 			<td> 			<p>8571267,48</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24<br> 			Área: 2.459,36m²<br> 			Perímetro: 196,68m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Execução de obras de contenção e estabilização de encostas.<br>MUNICÍPIO: Salvador - Bahia.</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>560358,87</td><td>8571293,83</td></tr>
+<tr><td>2</td><td>560383,94</td><td>8571332,88</td></tr>
+<tr><td>3</td><td>560405,63</td><td>8571320,26</td></tr>
+<tr><td>4</td><td>560413,08</td><td>8571313,59</td></tr>
+<tr><td>5</td><td>560406,17</td><td>8571291,07</td></tr>
+<tr><td>6</td><td>560403,16</td><td>8571270,97</td></tr>
+<tr><td>7</td><td>560397,60</td><td>8571269,99</td></tr>
+<tr><td>8</td><td>560358,38</td><td>8571267,48</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24<br>Área: 2.459,36m²<br>Perímetro: 196,68m</td></tr>
+</table>

@@ -43,4 +43,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Parque de Operações de Esgoto<br> 			MUNICÍPIO: Vitória da Conquista - Bahia<br> 			LOCALIDADE: Fazenda Davitha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>305.773,69</p> 			</td> 			<td> 			<p>8.351.946,02</p> 			</td> 			<td> 			<p>151º06'55"</p> 			</td> 			<td> 			<p>66,85 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>305.805,98</p> 			</td> 			<td> 			<p>8.351.887,49</p> 			</td> 			<td> 			<p>241º07'18"</p> 			</td> 			<td> 			<p>20,83 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>305.787,74</p> 			</td> 			<td> 			<p>8.351.877,43</p> 			</td> 			<td> 			<p>340º00'21"</p> 			</td> 			<td> 			<p>61,59 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>305.766,68</p> 			</td> 			<td> 			<p>8.351.935,31</p> 			</td> 			<td> 			<p>343º57'45"</p> 			</td> 			<td> 			<p>5,97 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>305.765,03</p> 			</td> 			<td> 			<p>8.351.941,05</p> 			</td> 			<td> 			<p>60º08'54"</p> 			</td> 			<td> 			<p>9,98 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.040,81m²<br> 			Perímetro: 165,23m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Parque de Operações de Esgoto<br>MUNICÍPIO: Vitória da Conquista - Bahia<br>LOCALIDADE: Fazenda Davitha</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>305.773,69</td><td>8.351.946,02</td><td>151º06'55"</td><td>66,85</td></tr>
+<tr><td>V2</td><td>V3</td><td>305.805,98</td><td>8.351.887,49</td><td>241º07'18"</td><td>20,83</td></tr>
+<tr><td>V3</td><td>V4</td><td>305.787,74</td><td>8.351.877,43</td><td>340º00'21"</td><td>61,59</td></tr>
+<tr><td>V4</td><td>V5</td><td>305.766,68</td><td>8.351.935,31</td><td>343º57'45"</td><td>5,97</td></tr>
+<tr><td>V5</td><td>V1</td><td>305.765,03</td><td>8.351.941,05</td><td>60º08'54"</td><td>9,98</td></tr>
+<tr><td colspan="6">Área: 1.040,81m²<br>Perímetro: 165,23m</td></tr>
+</table>

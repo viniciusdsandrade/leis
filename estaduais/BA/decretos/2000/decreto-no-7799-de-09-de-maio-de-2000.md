@@ -82,4 +82,21 @@ Secretário da Fazenda
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p>Código</p> </td> <td> <p>Atividade Econômica</p> </td> </tr> <tr> <td> <p>5030-0/01</p> </td> <td> <p>comércio por atacado de peças e acessórios para veículos automotores</p> </td> </tr> <tr> <td> <p>5131-4/00</p> </td> <td> <p>comércio atacadista de leite e produtos do leite</p> </td> </tr> <tr> <td> <p>5132-2/02</p> </td> <td> <p>comércio atacadista de farinhas, amidos e féculas</p> </td> </tr> <tr> <td> <p>5133-0/01</p> </td> <td> <p>comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos</p> </td> </tr> <tr> <td> <p>5133-0/02</p> </td> <td> <p>comércio atacadista de aves vivas e ovos</p> </td> </tr> <tr> <td> <p>5134-9/00</p> </td> <td> <p>comércio atacadista de carnes e produtos de carnes</p> </td> </tr> <tr> <td> <p>5135-7/00</p> </td> <td> <p>comércio atacadista de pescados e frutos do mar</p> </td> </tr> <tr> <td> <p>5139-0/05</p> </td> <td> <p>comércio atacadista de massas alimentícias em geral</p> </td> </tr> <tr> <td> <p>5139-0/99</p> </td> <td> <p>comércio atacadista de outros produtos alimentícios</p> </td> </tr> <tr> <td> <p>5144-6/01</p> </td> <td> <p>comércio atacadista de máquinas, aparelhos e equipamentos elétricos de uso pessoal e doméstico</p> </td> </tr> <tr> <td> <p>5144-6/02</p> </td> <td> <p>comércio atacadista de aparelhos eletrônicos de uso pessoal e doméstico</p> </td> </tr> <tr> <td> <p>5146-2/02</p> </td> <td> <p>comércio atacadista de produtos de higiene pessoal</p> </td> </tr> <tr> <td> <p>5149-7/03</p> </td> <td> <p>comércio atacadista de móveis</p> </td> </tr> <tr> <td> <p>5159-4/01</p> </td> <td> <p>comércio atacadista de embalagens</p> </td> </tr> <tr> <td> <p>5163-2/02</p> </td> <td> <p>comércio atacadista de equipamentos de informática e comunicação</p> </td> </tr> <tr> <td> <p>5191-8/00</p> </td> <td> <p>comércio atacadista de mercadorias em geral</p> </td> </tr> </tbody> </table>
+| Código | Atividade Econômica |
+| --- | --- |
+| 5030-0/01 | comércio por atacado de peças e acessórios para veículos automotores |
+| 5131-4/00 | comércio atacadista de leite e produtos do leite |
+| 5132-2/02 | comércio atacadista de farinhas, amidos e féculas |
+| 5133-0/01 | comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos |
+| 5133-0/02 | comércio atacadista de aves vivas e ovos |
+| 5134-9/00 | comércio atacadista de carnes e produtos de carnes |
+| 5135-7/00 | comércio atacadista de pescados e frutos do mar |
+| 5139-0/05 | comércio atacadista de massas alimentícias em geral |
+| 5139-0/99 | comércio atacadista de outros produtos alimentícios |
+| 5144-6/01 | comércio atacadista de máquinas, aparelhos e equipamentos elétricos de uso pessoal e doméstico |
+| 5144-6/02 | comércio atacadista de aparelhos eletrônicos de uso pessoal e doméstico |
+| 5146-2/02 | comércio atacadista de produtos de higiene pessoal |
+| 5149-7/03 | comércio atacadista de móveis |
+| 5159-4/01 | comércio atacadista de embalagens |
+| 5163-2/02 | comércio atacadista de equipamentos de informática e comunicação |
+| 5191-8/00 | comércio atacadista de mercadorias em geral |

@@ -43,4 +43,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada<br> 			MUNICÍPIO: Campo Formoso – Bahia<br> 			LOCALIDADE: Fazenda Canastro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Noret (m)</p> 			</td> 			<td> 			<p>Azimutes</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>343.159,0409</p> 			</td> 			<td> 			<p>8.841.028,8484</p> 			</td> 			<td> 			<p>322°13'23"</p> 			</td> 			<td> 			<p>2,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>343.157,6005</p> 			</td> 			<td> 			<p>8.841.030,7069</p> 			</td> 			<td> 			<p>322°13'26"</p> 			</td> 			<td> 			<p>3,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>343.155,4565</p> 			</td> 			<td> 			<p>8.841.033,4733</p> 			</td> 			<td> 			<p>322°13'24"</p> 			</td> 			<td> 			<p>9,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>343.149,5543</p> 			</td> 			<td> 			<p>8.841.041,0888</p> 			</td> 			<td> 			<p>51°12'09"</p> 			</td> 			<td> 			<p>16,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>343.162,5145</p> 			</td> 			<td> 			<p>8.841.051,5081</p> 			</td> 			<td> 			<p>141°12'23"</p> 			</td> 			<td> 			<p>15,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>343.172,2160</p> 			</td> 			<td> 			<p>8.841.039,4391</p> 			</td> 			<td> 			<p>231°12'22"</p> 			</td> 			<td> 			<p>16,90</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 259,62m²<br> 			Perímetro: 64,50m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada<br>MUNICÍPIO: Campo Formoso – Bahia<br>LOCALIDADE: Fazenda Canastro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Noret (m)</td><td>Azimutes</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>343.159,0409</td><td>8.841.028,8484</td><td>322°13'23"</td><td>2,35</td></tr>
+<tr><td>V2</td><td>V3</td><td>343.157,6005</td><td>8.841.030,7069</td><td>322°13'26"</td><td>3,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>343.155,4565</td><td>8.841.033,4733</td><td>322°13'24"</td><td>9,63</td></tr>
+<tr><td>V4</td><td>V5</td><td>343.149,5543</td><td>8.841.041,0888</td><td>51°12'09"</td><td>16,63</td></tr>
+<tr><td>V5</td><td>V6</td><td>343.162,5145</td><td>8.841.051,5081</td><td>141°12'23"</td><td>15,48</td></tr>
+<tr><td>V6</td><td>V1</td><td>343.172,2160</td><td>8.841.039,4391</td><td>231°12'22"</td><td>16,90</td></tr>
+<tr><td colspan="6">Área: 259,62m²<br>Perímetro: 64,50m</td></tr>
+</table>

@@ -47,4 +47,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 2.144,75m²<br> 			LOCALIDADE: Avenida Adno Musser, nº 2.896, Mirante das Caravelas<br> 			MUNICÍPIO: Porto Seguro - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8182955,37</p> 			</td> 			<td> 			<p>489923,87</p> 			</td> 			<td> 			<p>143°26'11,34''</p> 			</td> 			<td> 			<p>63,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8182904,00</p> 			</td> 			<td> 			<p>489961,97</p> 			</td> 			<td> 			<p>230°24'16,96''</p> 			</td> 			<td> 			<p>23,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8182888,88</p> 			</td> 			<td> 			<p>489943,69</p> 			</td> 			<td> 			<p>289°43'52,04''</p> 			</td> 			<td> 			<p>14,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8182893,93</p> 			</td> 			<td> 			<p>489929,61</p> 			</td> 			<td> 			<p>315°33'3,91''</p> 			</td> 			<td> 			<p>21,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8182909,15</p> 			</td> 			<td> 			<p>489914,68</p> 			</td> 			<td> 			<p>333°13'44,78''</p> 			</td> 			<td> 			<p>36,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8182941,38</p> 			</td> 			<td> 			<p>489898,42</p> 			</td> 			<td> 			<p>61°12'7,82''</p> 			</td> 			<td> 			<p>29,04</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 2.114,75m²<br> 			Perímetro: 189,11m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 2.144,75m²<br>LOCALIDADE: Avenida Adno Musser, nº 2.896, Mirante das Caravelas<br>MUNICÍPIO: Porto Seguro - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8182955,37</td><td>489923,87</td><td>143°26'11,34''</td><td>63,96</td></tr>
+<tr><td>P-02</td><td>8182904,00</td><td>489961,97</td><td>230°24'16,96''</td><td>23,72</td></tr>
+<tr><td>P-03</td><td>8182888,88</td><td>489943,69</td><td>289°43'52,04''</td><td>14,96</td></tr>
+<tr><td>P-04</td><td>8182893,93</td><td>489929,61</td><td>315°33'3,91''</td><td>21,32</td></tr>
+<tr><td>P-05</td><td>8182909,15</td><td>489914,68</td><td>333°13'44,78''</td><td>36,10</td></tr>
+<tr><td>P-06</td><td>8182941,38</td><td>489898,42</td><td>61°12'7,82''</td><td>29,04</td></tr>
+<tr><td colspan="5">Área Total: 2.114,75m²<br>Perímetro: 189,11m</td></tr>
+</table>

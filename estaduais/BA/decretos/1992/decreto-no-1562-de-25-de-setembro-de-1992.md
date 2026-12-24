@@ -22,15 +22,21 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Ministério Público, o crédito suplementar no valor de Cr$50.000.000,00 (cinqüenta milhões de cruzeiros), a ser consignado à atividade a seguir mencionada:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>08.02</p>   </td>   <td>   <p>02042172.203</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>50.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(Cr$) |
+| --- | --- | --- | --- |
+| 08.02 | 02042172.203 | 3.4.00.00 | 50.000.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>08.02</p>   </td>   <td>   <p>02042172.203</p>   </td>   <td>   <p>3.4.90.43</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(Cr$) |
+| --- | --- | --- | --- | --- |
+| 08.02 | 02042172.203 | 3.4.90.43 | 00 | 50.000.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo à atividade a seguir mencionada:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>08.02</p>   </td>   <td>   <p>02040142.201</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE<br>ORÇAMENTÁRIA | PROJETO/<br>ATIVIDADE | NATUREZA<br>DA DESPESA | FONTE DE<br>RECURSOS | VALOR<br>(Cr$) |
+| --- | --- | --- | --- | --- |
+| 08.02 | 02040142.201 | 3.4.90.30 | 00 | 50.000.000,00 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

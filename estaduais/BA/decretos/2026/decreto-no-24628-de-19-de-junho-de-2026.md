@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada 1 - Salgado<br> 			MUNICÍPIO: Jequié - Bahia<br> 			LOCALIDADE: Fazenda Salgado, lado direito do Rio de Contas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>382.233,5796</p> 			</td> 			<td> 			<p>8.463.763,9905</p> 			</td> 			<td> 			<p>279°21'40"</p> 			</td> 			<td> 			<p>26,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>382.207,8831</p> 			</td> 			<td> 			<p>8.463.768,2266</p> 			</td> 			<td> 			<p>6°03'34"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>382.209,4665</p> 			</td> 			<td> 			<p>8.463.783,1428</p> 			</td> 			<td> 			<p>88°23'33"</p> 			</td> 			<td> 			<p>26,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>382.235,6907</p> 			</td> 			<td> 			<p>8.463.783,8788</p> 			</td> 			<td> 			<p>186°03'33"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 455,00m²<br> 			Perímetro: 87,28m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada 1 - Salgado<br>MUNICÍPIO: Jequié - Bahia<br>LOCALIDADE: Fazenda Salgado, lado direito do Rio de Contas</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>382.233,5796</td><td>8.463.763,9905</td><td>279°21'40"</td><td>26,04</td></tr>
+<tr><td>V2</td><td>V3</td><td>382.207,8831</td><td>8.463.768,2266</td><td>6°03'34"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>382.209,4665</td><td>8.463.783,1428</td><td>88°23'33"</td><td>26,23</td></tr>
+<tr><td>V4</td><td>V1</td><td>382.235,6907</td><td>8.463.783,8788</td><td>186°03'33"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 455,00m²<br>Perímetro: 87,28m</td></tr>
+</table>

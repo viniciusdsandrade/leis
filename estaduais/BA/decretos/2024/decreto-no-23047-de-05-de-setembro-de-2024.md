@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Tanque de Amortecimento Unidirecional - TAU 01<br> 			MUNICÍPIO: Uauá - Bahia<br> 			LOCALIDADE: Fazenda Pau de Colher</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste(m)</p> 			</td> 			<td> 			<p>Coor. Norte(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>470.305,0656</p> 			</td> 			<td> 			<p>8.899.794,0077</p> 			</td> 			<td> 			<p>34°57'46''</p> 			</td> 			<td> 			<p>11,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>470.311,7129</p> 			</td> 			<td> 			<p>8.899.803,5142</p> 			</td> 			<td> 			<p>124°57'45''</p> 			</td> 			<td> 			<p>13,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>470.323,0499</p> 			</td> 			<td> 			<p>8.899.795,5870</p> 			</td> 			<td> 			<p>198°06'44''</p> 			</td> 			<td> 			<p>12,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>470.319,2914</p> 			</td> 			<td> 			<p>8.899,784,0961</p> 			</td> 			<td> 			<p>304°51'58''</p> 			</td> 			<td> 			<p>17,34</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 180,59m²<br> 			Perímetro: 54,86m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Tanque de Amortecimento Unidirecional - TAU 01<br>MUNICÍPIO: Uauá - Bahia<br>LOCALIDADE: Fazenda Pau de Colher</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste(m)</td><td>Coor. Norte(m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>470.305,0656</td><td>8.899.794,0077</td><td>34°57'46''</td><td>11,60</td></tr>
+<tr><td>V2</td><td>V3</td><td>470.311,7129</td><td>8.899.803,5142</td><td>124°57'45''</td><td>13,83</td></tr>
+<tr><td>V3</td><td>V4</td><td>470.323,0499</td><td>8.899.795,5870</td><td>198°06'44''</td><td>12,09</td></tr>
+<tr><td>V4</td><td>V1</td><td>470.319,2914</td><td>8.899,784,0961</td><td>304°51'58''</td><td>17,34</td></tr>
+<tr><td colspan="6">Área: 180,59m²<br>Perímetro: 54,86m</td></tr>
+</table>

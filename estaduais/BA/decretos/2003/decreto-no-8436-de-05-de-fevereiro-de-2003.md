@@ -22,7 +22,10 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Riachão do Jacuípe</p>   </td>   <td>   <p>832, de 01 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Cabaceiras do Paraguaçu</p>   </td>   <td>   <p>106, de 10 de janeiro de 2003</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Riachão do Jacuípe | 832, de 01 de novembro de 2002 |
+| Cabaceiras do Paraguaçu | 106, de 10 de janeiro de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

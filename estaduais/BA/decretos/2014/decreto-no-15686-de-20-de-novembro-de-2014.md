@@ -42,4 +42,34 @@ Manuel Ribeiro Filho
 
 Secretário de Desenvolvimento Urbano
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO<br> Coordenadas Área de Intervenção<br> PIS COBRE - PIF ENCOSTA DE PIRAJÁ<br> ÁREA: 10.939,83m²</p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557625,703</p> </td> <td> <p>8573659,5642</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557625,3948</p> </td> <td> <p>8573665,5596</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557591,7114</p> </td> <td> <p>8573743,5471</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557609,8307</p> </td> <td> <p>8573773,6761</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557619,3119</p> </td> <td> <p>8573794,9562</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557606,1203</p> </td> <td> <p>8573821,6796</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557619,2756</p> </td> <td> <p>8573828,3616</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>557616,456</p> </td> <td> <p>8573831,1416</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>557624,4395</p> </td> <td> <p>8573835,4081</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>557654,8307</p> </td> <td> <p>8573799,2865</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>557605,0096</p> </td> <td> <p>8573759,2578</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>557664,0549</p> </td> <td> <p>8573684,9345</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>557713,7403</p> </td> <td> <p>8573725,719</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>557738,1548</p> </td> <td> <p>8573695,2629</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>557747,701</p> </td> <td> <p>8573688,0504</p> </td> </tr> <tr> <td> <p>16</p> </td> <td> <p>557791,8335</p> </td> <td> <p>8573667,0953</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>557773,4185</p> </td> <td> <p>8573650,5853</p> </td> </tr> <tr> <td> <p>18</p> </td> <td> <p>557759,766</p> </td> <td> <p>8573646,4578</p> </td> </tr> <tr> <td> <p>19</p> </td> <td> <p>557731,8259</p> </td> <td> <p>8573668,6829</p> </td> </tr> <tr> <td> <p>20</p> </td> <td> <p>557716,5859</p> </td> <td> <p>8573682,9704</p> </td> </tr> <tr> <td> <p>21</p> </td> <td> <p>557702,3669</p> </td> <td> <p>8573669,215</p> </td> </tr> <tr> <td> <p>22</p> </td> <td> <p>557717,2224</p> </td> <td> <p>8573654,9825</p> </td> </tr> <tr> <td> <p>23</p> </td> <td> <p>557711,5577</p> </td> <td> <p>8573652,2283</p> </td> </tr> <tr> <td> <p>24</p> </td> <td> <p>557696,9009</p> </td> <td> <p>8573658,0466</p> </td> </tr> <tr> <td> <p>25</p> </td> <td> <p>557693,7435</p> </td> <td> <p>8573651,0357</p> </td> </tr> <tr> <td> <p>26</p> </td> <td> <p>557642,9223</p> </td> <td> <p>8573625,3728</p> </td> </tr> <tr> <td> <p>27</p> </td> <td> <p>557637,6585</p> </td> <td> <p>8573642,0135</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Coordenadas Área de Intervenção<br>PIS COBRE - PIF ENCOSTA DE PIRAJÁ<br>ÁREA: 10.939,83m²</td></tr>
+<tr><td>PONTO</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557625,703</td><td>8573659,5642</td></tr>
+<tr><td>2</td><td>557625,3948</td><td>8573665,5596</td></tr>
+<tr><td>3</td><td>557591,7114</td><td>8573743,5471</td></tr>
+<tr><td>4</td><td>557609,8307</td><td>8573773,6761</td></tr>
+<tr><td>5</td><td>557619,3119</td><td>8573794,9562</td></tr>
+<tr><td>6</td><td>557606,1203</td><td>8573821,6796</td></tr>
+<tr><td>7</td><td>557619,2756</td><td>8573828,3616</td></tr>
+<tr><td>8</td><td>557616,456</td><td>8573831,1416</td></tr>
+<tr><td>9</td><td>557624,4395</td><td>8573835,4081</td></tr>
+<tr><td>10</td><td>557654,8307</td><td>8573799,2865</td></tr>
+<tr><td>11</td><td>557605,0096</td><td>8573759,2578</td></tr>
+<tr><td>12</td><td>557664,0549</td><td>8573684,9345</td></tr>
+<tr><td>13</td><td>557713,7403</td><td>8573725,719</td></tr>
+<tr><td>14</td><td>557738,1548</td><td>8573695,2629</td></tr>
+<tr><td>15</td><td>557747,701</td><td>8573688,0504</td></tr>
+<tr><td>16</td><td>557791,8335</td><td>8573667,0953</td></tr>
+<tr><td>17</td><td>557773,4185</td><td>8573650,5853</td></tr>
+<tr><td>18</td><td>557759,766</td><td>8573646,4578</td></tr>
+<tr><td>19</td><td>557731,8259</td><td>8573668,6829</td></tr>
+<tr><td>20</td><td>557716,5859</td><td>8573682,9704</td></tr>
+<tr><td>21</td><td>557702,3669</td><td>8573669,215</td></tr>
+<tr><td>22</td><td>557717,2224</td><td>8573654,9825</td></tr>
+<tr><td>23</td><td>557711,5577</td><td>8573652,2283</td></tr>
+<tr><td>24</td><td>557696,9009</td><td>8573658,0466</td></tr>
+<tr><td>25</td><td>557693,7435</td><td>8573651,0357</td></tr>
+<tr><td>26</td><td>557642,9223</td><td>8573625,3728</td></tr>
+<tr><td>27</td><td>557637,6585</td><td>8573642,0135</td></tr>
+</table>

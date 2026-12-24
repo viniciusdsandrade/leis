@@ -44,12 +44,34 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="6"> <p>Ibicoara/Cascavel</p> <p>Área - 376,36m²</p> <p>Reservatório de Distribuição da Zona Baixa de 600m³</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> </td> <td> <p>242.487,493</p> </td> <td> <p>8.530.613,334</p> </td> <td> <p>19,40m</p> </td> <td> <p>107º14'30</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> </td> <td> <p>242.506,022</p> </td> <td> <p>8.530.607,584</p> </td> <td> <p>19,40m</p> </td> <td> <p>197º26'21</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> </td> <td> <p>242.500,208</p> </td> <td> <p>8.530.589,076</p> </td> <td> <p>19,40m</p> </td> <td> <p>287º14'30</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> </td> <td> <p>242.481,679</p> </td> <td> <p>8.530.594,826</p> </td> <td> <p>19,40m</p> </td> <td> <p>17º26'19</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Ibicoara/Cascavel<br>Área - 376,36m²<br>Reservatório de Distribuição da Zona Baixa de 600m³</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>V1</td><td></td><td>242.487,493</td><td>8.530.613,334</td><td>19,40m</td><td>107º14'30</td></tr>
+<tr><td>V2</td><td></td><td>242.506,022</td><td>8.530.607,584</td><td>19,40m</td><td>197º26'21</td></tr>
+<tr><td>V3</td><td></td><td>242.500,208</td><td>8.530.589,076</td><td>19,40m</td><td>287º14'30</td></tr>
+<tr><td>V4</td><td></td><td>242.481,679</td><td>8.530.594,826</td><td>19,40m</td><td>17º26'19</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="6"> <p>Ibicoara/Cascavel</p> <p>Área - 251,56m²</p> <p>Estação Elevatória de Água Tratada II</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> </td> <td> <p>241.127,344</p> </td> <td> <p>8.530.829,707</p> </td> <td> <p>12,50m</p> </td> <td> <p>135º49'52</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> </td> <td> <p>241.136,053</p> </td> <td> <p>8.530.820,741</p> </td> <td> <p>20,13m</p> </td> <td> <p>225º49'52</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> </td> <td> <p>241.121,618</p> </td> <td> <p>8.530,806,719</p> </td> <td> <p>12,50m</p> </td> <td> <p>315º49'52</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> </td> <td> <p>241.112,908</p> </td> <td> <p>8.530.815,685</p> </td> <td> <p>20,13m</p> </td> <td> <p>45º49'52</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Ibicoara/Cascavel<br>Área - 251,56m²<br>Estação Elevatória de Água Tratada II</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>V1</td><td></td><td>241.127,344</td><td>8.530.829,707</td><td>12,50m</td><td>135º49'52</td></tr>
+<tr><td>V2</td><td></td><td>241.136,053</td><td>8.530.820,741</td><td>20,13m</td><td>225º49'52</td></tr>
+<tr><td>V3</td><td></td><td>241.121,618</td><td>8.530,806,719</td><td>12,50m</td><td>315º49'52</td></tr>
+<tr><td>V4</td><td></td><td>241.112,908</td><td>8.530.815,685</td><td>20,13m</td><td>45º49'52</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="6"> <p>Ibicoara/Cascavel</p> <p>Área - 7.450,29m²</p> <p>Área de Produção</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> </td> <td> <p>242.721,391</p> </td> <td> <p>8.531.163,915</p> </td> <td> <p>63,87m</p> </td> <td> <p>131º34'32</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> </td> <td> <p>242.769,175</p> </td> <td> <p>8.531.121,527</p> </td> <td> <p>37,92m</p> </td> <td> <p>218º38'11</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> </td> <td> <p>242.745,501</p> </td> <td> <p>8.531.091,910</p> </td> <td> <p>75,89m</p> </td> <td> <p>221º34'32</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> </td> <td> <p>242.695,142</p> </td> <td> <p>8.531.035,140</p> </td> <td> <p>65,82m</p> </td> <td> <p>311º34'32</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> </td> <td> <p>242.645,904</p> </td> <td> <p>8.531.078,818</p> </td> <td> <p>113,75m</p> </td> <td> <p>41º34'32</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Ibicoara/Cascavel<br>Área - 7.450,29m²<br>Área de Produção</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>V1</td><td></td><td>242.721,391</td><td>8.531.163,915</td><td>63,87m</td><td>131º34'32</td></tr>
+<tr><td>V2</td><td></td><td>242.769,175</td><td>8.531.121,527</td><td>37,92m</td><td>218º38'11</td></tr>
+<tr><td>V3</td><td></td><td>242.745,501</td><td>8.531.091,910</td><td>75,89m</td><td>221º34'32</td></tr>
+<tr><td>V4</td><td></td><td>242.695,142</td><td>8.531.035,140</td><td>65,82m</td><td>311º34'32</td></tr>
+<tr><td>V5</td><td></td><td>242.645,904</td><td>8.531.078,818</td><td>113,75m</td><td>41º34'32</td></tr>
+</table>

@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Salvador - Bahia<br> 			LOCALIDADE: Rua Santa Clara, 15 A, 1º andar, Bairro Pernambués</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>558.620,6614</p> 			</td> 			<td> 			<p>8.566.171,1950</p> 			</td> 			<td> 			<p>55º16'22"</p> 			</td> 			<td> 			<p>0,71 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>558.621,2457</p> 			</td> 			<td> 			<p>8.566.171,6000</p> 			</td> 			<td> 			<p>135º24'04"</p> 			</td> 			<td> 			<p>21,53 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>558.636,3594</p> 			</td> 			<td> 			<p>8.566.156,2732</p> 			</td> 			<td> 			<p>223º26'17"</p> 			</td> 			<td> 			<p>0,70 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>558.635,8778</p> 			</td> 			<td> 			<p>8.566.155,7646</p> 			</td> 			<td> 			<p>315º24'00"</p> 			</td> 			<td> 			<p>21,67 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 15,12m²<br> 			Perímetro: 44,61m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Salvador - Bahia<br>LOCALIDADE: Rua Santa Clara, 15 A, 1º andar, Bairro Pernambués</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>558.620,6614</td><td>8.566.171,1950</td><td>55º16'22"</td><td>0,71</td></tr>
+<tr><td>V2</td><td>V3</td><td>558.621,2457</td><td>8.566.171,6000</td><td>135º24'04"</td><td>21,53</td></tr>
+<tr><td>V3</td><td>V4</td><td>558.636,3594</td><td>8.566.156,2732</td><td>223º26'17"</td><td>0,70</td></tr>
+<tr><td>V4</td><td>V1</td><td>558.635,8778</td><td>8.566.155,7646</td><td>315º24'00"</td><td>21,67</td></tr>
+<tr><td colspan="6">Área: 15,12m²<br>Perímetro: 44,61m</td></tr>
+</table>

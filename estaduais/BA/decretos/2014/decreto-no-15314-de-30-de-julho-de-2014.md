@@ -48,4 +48,344 @@ Secretário de Desenvolvimento Urbano
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO II</strong></p> <p>Benfeitorias inseridas na poligonal da Matrícula nº 93.772/05</p> <p>Coordenadas dos lotes que incluem as benfeitorias para desapropriação</p> <p>Lote                 :        1.5</p> <p>Unidades (benfeitorias):    1.5.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557158,3969</p> </td> <td> <p>8573820,3648</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557154,1575</p> </td> <td> <p>8573815,9472</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557153,0803</p> </td> <td> <p>8573817,0224</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557153,6496</p> </td> <td> <p>8573818,2758</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557151,2187</p> </td> <td> <p>8573821,3130</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557154,1821</p> </td> <td> <p>8573824,6185</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557158,3969</p> </td> <td> <p>8573820,3648</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote     : 1.12</p> <p>Unidades (benfeitorias) : 1.12.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557197,9438</p> </td> <td> <p>8573848,7398</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557194,2738</p> </td> <td> <p>8573845,1497</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557189,9341</p> </td> <td> <p>8573848,8781</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557185,5943</p> </td> <td> <p>8573852,6064</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557188,5926</p> </td> <td> <p>8573856,1167</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557193,2682</p> </td> <td> <p>8573852,4283</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557197,9438</p> </td> <td> <p>8573848,7398</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote     : 1.18</p> <p>Unidades (benfeitorias) : 1.18.1.1</p> <p>1.18.1.2</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557200,3051</p> </td> <td> <p>8573870,5244</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557208,1264</p> </td> <td> <p>8573878,7758</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557211,9951</p> </td> <td> <p>8573875,7673</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557214,4015</p> </td> <td> <p>8573873,4469</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557206,2873</p> </td> <td> <p>8573864,1961</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557203,7396</p> </td> <td> <p>8573866,7417</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557200,3051</p> </td> <td> <p>8573870,5244</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 1.20</p> <p>Unidades (benfeitorias) : 1.20.1.1</p> <p>1.20.1.2</p> <p>1.20.1.3</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557216,2697</p> </td> <td> <p>8573862,5995</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557214,0964</p> </td> <td> <p>8573860,3356</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557210,6557</p> </td> <td> <p>8573863,4793</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557213,0410</p> </td> <td> <p>8573865,6658</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557215,4262</p> </td> <td> <p>8573867,8523</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557218,2026</p> </td> <td> <p>8573870,3974</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557221,1620</p> </td> <td> <p>8573867,6961</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>557218,4429</p> </td> <td> <p>8573864,8635</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>557216,2697</p> </td> <td> <p>8573862,5995</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 1.22</p> <p>Unidades (benfeitorias) : 1.22.1.1</p> <p>1.22.1.101</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557226,5441</p> </td> <td> <p>8573864,7204</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557229,9847</p> </td> <td> <p>8573860,5977</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557225,6115</p> </td> <td> <p>8573857,1160</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557221,4262</p> </td> <td> <p>8573853,7840</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557217,9056</p> </td> <td> <p>8573858,0173</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557222,4985</p> </td> <td> <p>8573861,5812</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557226,5441</p> </td> <td> <p>8573864,7204</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote    : 1.23</p> <p>Unidades (benfeitorias) : 1.23.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557228,2276</p> </td> <td> <p>8573850,7766</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557222,7082</p> </td> <td> <p>8573846,6550</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557219,8758</p> </td> <td> <p>8573850,6342</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557221,5245</p> </td> <td> <p>8573851,8876</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557220,6295</p> </td> <td> <p>8573853,0345</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557224,7068</p> </td> <td> <p>8573856,1808</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557230,1998</p> </td> <td> <p>8573860,4196</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>557233,7469</p> </td> <td> <p>8573854,8982</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>557228,2276</p> </td> <td> <p>8573850,7766</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote    : 1.30</p> <p>Unidades (benfeitorias) : 1.30.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557181,1680</p> </td> <td> <p>8573821,7005</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557184,5680</p> </td> <td> <p>8573819,0622</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557178,5260</p> </td> <td> <p>8573812,1604</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557175,8684</p> </td> <td> <p>8573814,7062</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557178,5267</p> </td> <td> <p>8573817,4013</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557174,9435</p> </td> <td> <p>8573820,4898</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557175,2563</p> </td> <td> <p>8573820,9159</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>557177,3501</p> </td> <td> <p>8573823,7687</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>557177,7687</p> </td> <td> <p>8573824,3388</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>557181,1685</p> </td> <td> <p>8573821,7006</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote     : 1.31</p> <p>Unidades (benfeitorias) : 1.31.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557174,1214</p> </td> <td> <p>8573815,7691</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557167,3610</p> </td> <td> <p>8573822,1875</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557169,6773</p> </td> <td> <p>8573825,0363</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557170,0409</p> </td> <td> <p>8573825,4574</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557174,3704</p> </td> <td> <p>8573821,7005</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557173,6966</p> </td> <td> <p>8573820,8973</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557176,4766</p> </td> <td> <p>8573818,5421</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>557174,1214</p> </td> <td> <p>8573815,7691</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote    : 1.37</p> <p>Unidades (benfeitorias) : 1.37.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557125,5818</p> </td> <td> <p>8573794,4371</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557122,0613</p> </td> <td> <p>8573798,0518</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557132,9054</p> </td> <td> <p>8573809,7643</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557135,2975</p> </td> <td> <p>8573808,3164</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557133,4994</p> </td> <td> <p>8573806,6739</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557135,2279</p> </td> <td> <p>8573805,4512</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557125,5818</p> </td> <td> <p>8573794,4371</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote    : 1.45</p> <p>Unidades (benfeitorias) : 1.45.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557055,6528</p> </td> <td> <p>8573814,3498</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557052,6750</p> </td> <td> <p>8573811,6608</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557048,6835</p> </td> <td> <p>8573815,7957</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557051,8313</p> </td> <td> <p>8573818,5912</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557055,6528</p> </td> <td> <p>8573814,3498</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 1.48</p> <p>Unidades (benfeitorias) : 1.48.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557068,7375</p> </td> <td> <p>8573821,8393</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557067,4514</p> </td> <td> <p>8573821,6960</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557065,5723</p> </td> <td> <p>8573824,2990</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557063,6933</p> </td> <td> <p>8573826,9020</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557066,4970</p> </td> <td> <p>8573828,3622</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557069,2761</p> </td> <td> <p>8573828,3274</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557069,0068</p> </td> <td> <p>8573825,0834</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>557068,7375</p> </td> <td> <p>8573821,8393</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote    : 1.49</p> <p>Unidades (benfeitorias) : 1.49.1.2</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557069,0222</p> </td> <td> <p>8573821,7001</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557070,2981</p> </td> <td> <p>8573827,6577</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557078,3590</p> </td> <td> <p>8573825,4274</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557077,4292</p> </td> <td> <p>8573819,7012</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557076,6203</p> </td> <td> <p>8573816,2893</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557074,2487</p> </td> <td> <p>8573816,9815</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557073,5544</p> </td> <td> <p>8573815,5663</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>557071,3241</p> </td> <td> <p>8573816,0333</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>557072,8622</p> </td> <td> <p>8573820,7867</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>557069,0222</p> </td> <td> <p>8573821,7001</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 1.53 </p> <p>Unidades (benfeitorias) : 1.53.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557114,4366</p> </td> <td> <p>8573828,1820</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557114,4263</p> </td> <td> <p>8573828,1656</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557111,9954</p> </td> <td> <p>8573824,4280</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557111,2909</p> </td> <td> <p>8573824,9441</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557109,6484</p> </td> <td> <p>8573821,7513</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557106,8590</p> </td> <td> <p>8573824,2621</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557106,8324</p> </td> <td> <p>8573824,2867</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>557107,3607</p> </td> <td> <p>8573825,1837</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>557107,3669</p> </td> <td> <p>8573825,1940</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>557106,5743</p> </td> <td> <p>8573826,0869</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>557106,5497</p> </td> <td> <p>8573826,1176</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>557107,0269</p> </td> <td> <p>8573826,6050</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>557110,9529</p> </td> <td> <p>8573830,5986</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>557114,4366</p> </td> <td> <p>8573828,1820</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote    : 1.68</p> <p>Unidades (benfeitorias) : 1.68.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557152,0055</p> </td> <td> <p>8573802,3485</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557154,5455</p> </td> <td> <p>8573799,9672</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557152,4024</p> </td> <td> <p>8573797,6654</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557150,1005</p> </td> <td> <p>8573800,1259</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557152,0055</p> </td> <td> <p>8573802,3485</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 2.5</p> <p>Unidades (benfeitorias) : 2.5.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557109,1568</p> </td> <td> <p>8573836,3187</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557110,5679</p> </td> <td> <p>8573836,6894</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557113,0665</p> </td> <td> <p>8573839,2248</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557115,0776</p> </td> <td> <p>8573838,8930</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557113,2139</p> </td> <td> <p>8573831,4342</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557108,4667</p> </td> <td> <p>8573832,4848</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557109,1568</p> </td> <td> <p>8573836,3187</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote    : 2.18</p> <p>Unidades (benfeitorias) : 2.18.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557125,9545</p> </td> <td> <p>8573882,9271</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557127,4291</p> </td> <td> <p>8573891,0454</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557132,5778</p> </td> <td> <p>8573891,2440</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557131,9183</p> </td> <td> <p>8573882,8185</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557125,9545</p> </td> <td> <p>8573882,9271</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 2.35</p> <p>Unidades (benfeitorias) : 2.35.2.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557083,0206</p> </td> <td> <p>8573916,6313</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557100,2439</p> </td> <td> <p>8573918,5725</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557100,0350</p> </td> <td> <p>8573897,8038</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557098,5728</p> </td> <td> <p>8573876,1144</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557098,5728</p> </td> <td> <p>8573871,1932</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557099,3551</p> </td> <td> <p>8573852,4999</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557086,8307</p> </td> <td> <p>8573852,0728</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>557083,0206</p> </td> <td> <p>8573916,6313</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 2.36</p> <p>Unidades (benfeitorias) : 2.35.2.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557069,8071</p> </td> <td> <p>8573915,6403</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557083,0206</p> </td> <td> <p>8573916,6313</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557086,8307</p> </td> <td> <p>8573852,0728</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557074,1156</p> </td> <td> <p>8573852,2112</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557074,0772</p> </td> <td> <p>8573858,4765</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557072,5447</p> </td> <td> <p>8573890,4822</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557071,2955</p> </td> <td> <p>8573901,5024</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>557069,8071</p> </td> <td> <p>8573915,6403</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 2.88</p> <p>Unidades (benfeitorias) : 2.88.1.1</p> <p>2.88.1.101</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557100,4508</p> </td> <td> <p>8573838,0165</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557100,6451</p> </td> <td> <p>8573835,0169</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557100,7737</p> </td> <td> <p>8573833,0320</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557100,9287</p> </td> <td> <p>8573830,6392</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557101,0379</p> </td> <td> <p>8573828,9540</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557101,1471</p> </td> <td> <p>8573827,2686</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557094,6775</p> </td> <td> <p>8573827,1826</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>557094,6456</p> </td> <td> <p>8573828,9412</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>557094,6137</p> </td> <td> <p>8573830,6996</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>557094,5726</p> </td> <td> <p>8573832,9604</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>557094,5322</p> </td> <td> <p>8573835,1865</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>557094,5075</p> </td> <td> <p>8573836,5481</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>557096,8197</p> </td> <td> <p>8573836,5133</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>557096,7828</p> </td> <td> <p>8573837,8322</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>557100,4508</p> </td> <td> <p>8573838,0165</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 4.7</p> <p>Unidades (benfeitorias) : 4.7.1.101</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557003,9716</p> </td> <td> <p>8573829,0524</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557006,3677</p> </td> <td> <p>8573831,2110</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557008,5427</p> </td> <td> <p>8573833,1689</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557012,4708</p> </td> <td> <p>8573828,2803</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557010,0726</p> </td> <td> <p>8573826,1954</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557007,5126</p> </td> <td> <p>8573823,9713</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557003,9716</p> </td> <td> <p>8573829,0524</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 4.22</p> <p>Unidades (benfeitorias) : 4.22.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557028,4718</p> </td> <td> <p>8573774,8173</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557024,2099</p> </td> <td> <p>8573766,7399</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557019,4995</p> </td> <td> <p>8573769,0460</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557022,6022</p> </td> <td> <p>8573777,0352</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557022,6718</p> </td> <td> <p>8573777,2175</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>557024,9799</p> </td> <td> <p>8573782,0242</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>557030,6509</p> </td> <td> <p>8573780,1011</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>557028,6295</p> </td> <td> <p>8573775,1183</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>557028,4718</p> </td> <td> <p>8573774,8173</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote    : 4.30</p> <p>Unidades (benfeitorias) : 4.30.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556980,0960</p> </td> <td> <p>8573802,8933</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556984,9374</p> </td> <td> <p>8573802,2809</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556982,2935</p> </td> <td> <p>8573792,7659</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556976,6185</p> </td> <td> <p>8573794,6296</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556980,0960</p> </td> <td> <p>8573802,8933</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 4.38</p> <p>Unidades (benfeitorias) : 4.38.1.101</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556944,2928</p> </td> <td> <p>8573788,4119</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556946,1115</p> </td> <td> <p>8573793,3394</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556955,7391</p> </td> <td> <p>8573789,8475</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556960,6809</p> </td> <td> <p>8573788,2726</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556957,8506</p> </td> <td> <p>8573783,3881</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>556953,7177</p> </td> <td> <p>8573784,9671</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>556944,2928</p> </td> <td> <p>8573788,4119</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote    : 4.39</p> <p>Unidades (benfeitorias) : 4.39.1.1</p> <p>4.39.1.101</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556946,0029</p> </td> <td> <p>8573793,7142</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556946,9593</p> </td> <td> <p>8573796,4421</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556947,9649</p> </td> <td> <p>8573798,8342</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556956,1303</p> </td> <td> <p>8573795,9076</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556955,1206</p> </td> <td> <p>8573793,4233</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>556953,9410</p> </td> <td> <p>8573790,7261</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>556946,0029</p> </td> <td> <p>8573793,7142</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 4.40</p> <p>Unidades (benfeitorias) : 4.40.1.1</p> <p>4.40.1.2</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556962,2456</p> </td> <td> <p>8573799,6554</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556960,6666</p> </td> <td> <p>8573794,7750</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556956,3469</p> </td> <td> <p>8573796,2038</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556952,0270</p> </td> <td> <p>8573797,6326</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556948,2270</p> </td> <td> <p>8573798,8894</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>556950,6662</p> </td> <td> <p>8573805,4922</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>556954,2798</p> </td> <td> <p>8573804,2881</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>556957,7129</p> </td> <td> <p>8573803,1442</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>556961,1458</p> </td> <td> <p>8573802,0004</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>556960,6195</p> </td> <td> <p>8573800,3251</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>556962,2456</p> </td> <td> <p>8573799,6554</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 4.53</p> <p>Unidades (benfeitorias) : 4.53.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556983,0717</p> </td> <td> <p>8573820,5696</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556983,4608</p> </td> <td> <p>8573811,8758</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556975,4839</p> </td> <td> <p>8573811,6976</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556975,3630</p> </td> <td> <p>8573820,5409</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556983,0717</p> </td> <td> <p>8573820,5696</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 4.54</p> <p>Unidades (benfeitorias) : 4.54.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556985,4085</p> </td> <td> <p>8573822,4025</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556995,8349</p> </td> <td> <p>8573822,9391</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556996,1687</p> </td> <td> <p>8573815,0523</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556985,6420</p> </td> <td> <p>8573814,7184</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556985,4085</p> </td> <td> <p>8573822,4025</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote    : 4.95</p> <p>Unidades (benfeitorias) : 4.95.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>557000,6085</p> </td> <td> <p>8573824,2712</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>557003,5961</p> </td> <td> <p>8573826,3707</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557006,4278</p> </td> <td> <p>8573821,8927</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>557004,0334</p> </td> <td> <p>8573819,7502</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>557000,6085</p> </td> <td> <p>8573824,2712</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote    : 7.4</p> <p>Unidades (benfeitorias) : 7.4.1.101</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556981,8409</p> </td> <td> <p>8573789,9499</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556979,9239</p> </td> <td> <p>8573785,1658</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556972,8203</p> </td> <td> <p>8573788,8499</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556965,7166</p> </td> <td> <p>8573792,5341</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556967,3765</p> </td> <td> <p>8573795,5860</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>556974,2803</p> </td> <td> <p>8573793,3071</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>556981,8409</p> </td> <td> <p>8573789,9499</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 7.6</p> <p>Unidades (benfeitorias) : 7.6.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556995,1590</p> </td> <td> <p>8573783,0932</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556988,7611</p> </td> <td> <p>8573773,5352</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556984,7122</p> </td> <td> <p>8573776,5314</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556982,9611</p> </td> <td> <p>8573774,2233</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556980,0612</p> </td> <td> <p>8573776,3614</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>556985,4740</p> </td> <td> <p>8573785,4157</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>556989,6069</p> </td> <td> <p>8573783,5090</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>556990,6575</p> </td> <td> <p>8573785,2539</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>556995,1590</p> </td> <td> <p>8573783,0932</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 7.16</p> <p>Unidades (benfeitorias) : 7.16.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556995,2327</p> </td> <td> <p>8573752,1787</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556999,1813</p> </td> <td> <p>8573757,4379</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>557002,5543</p> </td> <td> <p>8573755,1360</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556998,3600</p> </td> <td> <p>8573749,4651</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556995,2327</p> </td> <td> <p>8573752,1787</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Lote   : 7.22</p> <p>Unidades (benfeitorias) : 7.22.1.1</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>556970,2048</p> </td> <td> <p>8573781,2134</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>556966,6567</p> </td> <td> <p>8573776,1029</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>556964,4489</p> </td> <td> <p>8573778,2104</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>556967,8168</p> </td> <td> <p>8573782,3616</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>556967,9654</p> </td> <td> <p>8573782,5689</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>556970,2048</p> </td> <td> <p>8573781,2134</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO II</strong><br>Benfeitorias inseridas na poligonal da Matrícula nº 93.772/05<br>Coordenadas dos lotes que incluem as benfeitorias para desapropriação<br>Lote : 1.5<br>Unidades (benfeitorias): 1.5.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557158,3969</td><td>8573820,3648</td></tr>
+<tr><td>2</td><td>557154,1575</td><td>8573815,9472</td></tr>
+<tr><td>3</td><td>557153,0803</td><td>8573817,0224</td></tr>
+<tr><td>4</td><td>557153,6496</td><td>8573818,2758</td></tr>
+<tr><td>5</td><td>557151,2187</td><td>8573821,3130</td></tr>
+<tr><td>6</td><td>557154,1821</td><td>8573824,6185</td></tr>
+<tr><td>7</td><td>557158,3969</td><td>8573820,3648</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.12<br>Unidades (benfeitorias) : 1.12.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557197,9438</td><td>8573848,7398</td></tr>
+<tr><td>2</td><td>557194,2738</td><td>8573845,1497</td></tr>
+<tr><td>3</td><td>557189,9341</td><td>8573848,8781</td></tr>
+<tr><td>4</td><td>557185,5943</td><td>8573852,6064</td></tr>
+<tr><td>5</td><td>557188,5926</td><td>8573856,1167</td></tr>
+<tr><td>6</td><td>557193,2682</td><td>8573852,4283</td></tr>
+<tr><td>7</td><td>557197,9438</td><td>8573848,7398</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.18<br>Unidades (benfeitorias) : 1.18.1.1<br>1.18.1.2</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557200,3051</td><td>8573870,5244</td></tr>
+<tr><td>2</td><td>557208,1264</td><td>8573878,7758</td></tr>
+<tr><td>3</td><td>557211,9951</td><td>8573875,7673</td></tr>
+<tr><td>4</td><td>557214,4015</td><td>8573873,4469</td></tr>
+<tr><td>5</td><td>557206,2873</td><td>8573864,1961</td></tr>
+<tr><td>6</td><td>557203,7396</td><td>8573866,7417</td></tr>
+<tr><td>7</td><td>557200,3051</td><td>8573870,5244</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.20<br>Unidades (benfeitorias) : 1.20.1.1<br>1.20.1.2<br>1.20.1.3</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557216,2697</td><td>8573862,5995</td></tr>
+<tr><td>2</td><td>557214,0964</td><td>8573860,3356</td></tr>
+<tr><td>3</td><td>557210,6557</td><td>8573863,4793</td></tr>
+<tr><td>4</td><td>557213,0410</td><td>8573865,6658</td></tr>
+<tr><td>5</td><td>557215,4262</td><td>8573867,8523</td></tr>
+<tr><td>6</td><td>557218,2026</td><td>8573870,3974</td></tr>
+<tr><td>7</td><td>557221,1620</td><td>8573867,6961</td></tr>
+<tr><td>8</td><td>557218,4429</td><td>8573864,8635</td></tr>
+<tr><td>9</td><td>557216,2697</td><td>8573862,5995</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.22<br>Unidades (benfeitorias) : 1.22.1.1<br>1.22.1.101</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557226,5441</td><td>8573864,7204</td></tr>
+<tr><td>2</td><td>557229,9847</td><td>8573860,5977</td></tr>
+<tr><td>3</td><td>557225,6115</td><td>8573857,1160</td></tr>
+<tr><td>4</td><td>557221,4262</td><td>8573853,7840</td></tr>
+<tr><td>5</td><td>557217,9056</td><td>8573858,0173</td></tr>
+<tr><td>6</td><td>557222,4985</td><td>8573861,5812</td></tr>
+<tr><td>7</td><td>557226,5441</td><td>8573864,7204</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.23<br>Unidades (benfeitorias) : 1.23.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557228,2276</td><td>8573850,7766</td></tr>
+<tr><td>2</td><td>557222,7082</td><td>8573846,6550</td></tr>
+<tr><td>3</td><td>557219,8758</td><td>8573850,6342</td></tr>
+<tr><td>4</td><td>557221,5245</td><td>8573851,8876</td></tr>
+<tr><td>5</td><td>557220,6295</td><td>8573853,0345</td></tr>
+<tr><td>6</td><td>557224,7068</td><td>8573856,1808</td></tr>
+<tr><td>7</td><td>557230,1998</td><td>8573860,4196</td></tr>
+<tr><td>8</td><td>557233,7469</td><td>8573854,8982</td></tr>
+<tr><td>9</td><td>557228,2276</td><td>8573850,7766</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.30<br>Unidades (benfeitorias) : 1.30.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557181,1680</td><td>8573821,7005</td></tr>
+<tr><td>2</td><td>557184,5680</td><td>8573819,0622</td></tr>
+<tr><td>3</td><td>557178,5260</td><td>8573812,1604</td></tr>
+<tr><td>4</td><td>557175,8684</td><td>8573814,7062</td></tr>
+<tr><td>5</td><td>557178,5267</td><td>8573817,4013</td></tr>
+<tr><td>6</td><td>557174,9435</td><td>8573820,4898</td></tr>
+<tr><td>7</td><td>557175,2563</td><td>8573820,9159</td></tr>
+<tr><td>8</td><td>557177,3501</td><td>8573823,7687</td></tr>
+<tr><td>9</td><td>557177,7687</td><td>8573824,3388</td></tr>
+<tr><td>10</td><td>557181,1685</td><td>8573821,7006</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.31<br>Unidades (benfeitorias) : 1.31.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557174,1214</td><td>8573815,7691</td></tr>
+<tr><td>2</td><td>557167,3610</td><td>8573822,1875</td></tr>
+<tr><td>3</td><td>557169,6773</td><td>8573825,0363</td></tr>
+<tr><td>4</td><td>557170,0409</td><td>8573825,4574</td></tr>
+<tr><td>5</td><td>557174,3704</td><td>8573821,7005</td></tr>
+<tr><td>6</td><td>557173,6966</td><td>8573820,8973</td></tr>
+<tr><td>7</td><td>557176,4766</td><td>8573818,5421</td></tr>
+<tr><td>8</td><td>557174,1214</td><td>8573815,7691</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.37<br>Unidades (benfeitorias) : 1.37.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557125,5818</td><td>8573794,4371</td></tr>
+<tr><td>2</td><td>557122,0613</td><td>8573798,0518</td></tr>
+<tr><td>3</td><td>557132,9054</td><td>8573809,7643</td></tr>
+<tr><td>4</td><td>557135,2975</td><td>8573808,3164</td></tr>
+<tr><td>5</td><td>557133,4994</td><td>8573806,6739</td></tr>
+<tr><td>6</td><td>557135,2279</td><td>8573805,4512</td></tr>
+<tr><td>7</td><td>557125,5818</td><td>8573794,4371</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.45<br>Unidades (benfeitorias) : 1.45.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557055,6528</td><td>8573814,3498</td></tr>
+<tr><td>2</td><td>557052,6750</td><td>8573811,6608</td></tr>
+<tr><td>3</td><td>557048,6835</td><td>8573815,7957</td></tr>
+<tr><td>4</td><td>557051,8313</td><td>8573818,5912</td></tr>
+<tr><td>5</td><td>557055,6528</td><td>8573814,3498</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.48<br>Unidades (benfeitorias) : 1.48.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557068,7375</td><td>8573821,8393</td></tr>
+<tr><td>2</td><td>557067,4514</td><td>8573821,6960</td></tr>
+<tr><td>3</td><td>557065,5723</td><td>8573824,2990</td></tr>
+<tr><td>4</td><td>557063,6933</td><td>8573826,9020</td></tr>
+<tr><td>5</td><td>557066,4970</td><td>8573828,3622</td></tr>
+<tr><td>6</td><td>557069,2761</td><td>8573828,3274</td></tr>
+<tr><td>7</td><td>557069,0068</td><td>8573825,0834</td></tr>
+<tr><td>8</td><td>557068,7375</td><td>8573821,8393</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.49<br>Unidades (benfeitorias) : 1.49.1.2</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557069,0222</td><td>8573821,7001</td></tr>
+<tr><td>2</td><td>557070,2981</td><td>8573827,6577</td></tr>
+<tr><td>3</td><td>557078,3590</td><td>8573825,4274</td></tr>
+<tr><td>4</td><td>557077,4292</td><td>8573819,7012</td></tr>
+<tr><td>5</td><td>557076,6203</td><td>8573816,2893</td></tr>
+<tr><td>6</td><td>557074,2487</td><td>8573816,9815</td></tr>
+<tr><td>7</td><td>557073,5544</td><td>8573815,5663</td></tr>
+<tr><td>8</td><td>557071,3241</td><td>8573816,0333</td></tr>
+<tr><td>9</td><td>557072,8622</td><td>8573820,7867</td></tr>
+<tr><td>10</td><td>557069,0222</td><td>8573821,7001</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.53<br>Unidades (benfeitorias) : 1.53.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557114,4366</td><td>8573828,1820</td></tr>
+<tr><td>2</td><td>557114,4263</td><td>8573828,1656</td></tr>
+<tr><td>3</td><td>557111,9954</td><td>8573824,4280</td></tr>
+<tr><td>4</td><td>557111,2909</td><td>8573824,9441</td></tr>
+<tr><td>5</td><td>557109,6484</td><td>8573821,7513</td></tr>
+<tr><td>6</td><td>557106,8590</td><td>8573824,2621</td></tr>
+<tr><td>7</td><td>557106,8324</td><td>8573824,2867</td></tr>
+<tr><td>8</td><td>557107,3607</td><td>8573825,1837</td></tr>
+<tr><td>9</td><td>557107,3669</td><td>8573825,1940</td></tr>
+<tr><td>10</td><td>557106,5743</td><td>8573826,0869</td></tr>
+<tr><td>11</td><td>557106,5497</td><td>8573826,1176</td></tr>
+<tr><td>12</td><td>557107,0269</td><td>8573826,6050</td></tr>
+<tr><td>13</td><td>557110,9529</td><td>8573830,5986</td></tr>
+<tr><td>14</td><td>557114,4366</td><td>8573828,1820</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 1.68<br>Unidades (benfeitorias) : 1.68.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557152,0055</td><td>8573802,3485</td></tr>
+<tr><td>2</td><td>557154,5455</td><td>8573799,9672</td></tr>
+<tr><td>3</td><td>557152,4024</td><td>8573797,6654</td></tr>
+<tr><td>4</td><td>557150,1005</td><td>8573800,1259</td></tr>
+<tr><td>5</td><td>557152,0055</td><td>8573802,3485</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 2.5<br>Unidades (benfeitorias) : 2.5.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557109,1568</td><td>8573836,3187</td></tr>
+<tr><td>2</td><td>557110,5679</td><td>8573836,6894</td></tr>
+<tr><td>3</td><td>557113,0665</td><td>8573839,2248</td></tr>
+<tr><td>4</td><td>557115,0776</td><td>8573838,8930</td></tr>
+<tr><td>5</td><td>557113,2139</td><td>8573831,4342</td></tr>
+<tr><td>6</td><td>557108,4667</td><td>8573832,4848</td></tr>
+<tr><td>7</td><td>557109,1568</td><td>8573836,3187</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 2.18<br>Unidades (benfeitorias) : 2.18.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557125,9545</td><td>8573882,9271</td></tr>
+<tr><td>2</td><td>557127,4291</td><td>8573891,0454</td></tr>
+<tr><td>3</td><td>557132,5778</td><td>8573891,2440</td></tr>
+<tr><td>4</td><td>557131,9183</td><td>8573882,8185</td></tr>
+<tr><td>5</td><td>557125,9545</td><td>8573882,9271</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 2.35<br>Unidades (benfeitorias) : 2.35.2.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557083,0206</td><td>8573916,6313</td></tr>
+<tr><td>2</td><td>557100,2439</td><td>8573918,5725</td></tr>
+<tr><td>3</td><td>557100,0350</td><td>8573897,8038</td></tr>
+<tr><td>4</td><td>557098,5728</td><td>8573876,1144</td></tr>
+<tr><td>5</td><td>557098,5728</td><td>8573871,1932</td></tr>
+<tr><td>6</td><td>557099,3551</td><td>8573852,4999</td></tr>
+<tr><td>7</td><td>557086,8307</td><td>8573852,0728</td></tr>
+<tr><td>8</td><td>557083,0206</td><td>8573916,6313</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 2.36<br>Unidades (benfeitorias) : 2.35.2.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557069,8071</td><td>8573915,6403</td></tr>
+<tr><td>2</td><td>557083,0206</td><td>8573916,6313</td></tr>
+<tr><td>3</td><td>557086,8307</td><td>8573852,0728</td></tr>
+<tr><td>4</td><td>557074,1156</td><td>8573852,2112</td></tr>
+<tr><td>5</td><td>557074,0772</td><td>8573858,4765</td></tr>
+<tr><td>6</td><td>557072,5447</td><td>8573890,4822</td></tr>
+<tr><td>7</td><td>557071,2955</td><td>8573901,5024</td></tr>
+<tr><td>8</td><td>557069,8071</td><td>8573915,6403</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 2.88<br>Unidades (benfeitorias) : 2.88.1.1<br>2.88.1.101</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557100,4508</td><td>8573838,0165</td></tr>
+<tr><td>2</td><td>557100,6451</td><td>8573835,0169</td></tr>
+<tr><td>3</td><td>557100,7737</td><td>8573833,0320</td></tr>
+<tr><td>4</td><td>557100,9287</td><td>8573830,6392</td></tr>
+<tr><td>5</td><td>557101,0379</td><td>8573828,9540</td></tr>
+<tr><td>6</td><td>557101,1471</td><td>8573827,2686</td></tr>
+<tr><td>7</td><td>557094,6775</td><td>8573827,1826</td></tr>
+<tr><td>8</td><td>557094,6456</td><td>8573828,9412</td></tr>
+<tr><td>9</td><td>557094,6137</td><td>8573830,6996</td></tr>
+<tr><td>10</td><td>557094,5726</td><td>8573832,9604</td></tr>
+<tr><td>11</td><td>557094,5322</td><td>8573835,1865</td></tr>
+<tr><td>12</td><td>557094,5075</td><td>8573836,5481</td></tr>
+<tr><td>13</td><td>557096,8197</td><td>8573836,5133</td></tr>
+<tr><td>14</td><td>557096,7828</td><td>8573837,8322</td></tr>
+<tr><td>15</td><td>557100,4508</td><td>8573838,0165</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 4.7<br>Unidades (benfeitorias) : 4.7.1.101</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557003,9716</td><td>8573829,0524</td></tr>
+<tr><td>2</td><td>557006,3677</td><td>8573831,2110</td></tr>
+<tr><td>3</td><td>557008,5427</td><td>8573833,1689</td></tr>
+<tr><td>4</td><td>557012,4708</td><td>8573828,2803</td></tr>
+<tr><td>5</td><td>557010,0726</td><td>8573826,1954</td></tr>
+<tr><td>6</td><td>557007,5126</td><td>8573823,9713</td></tr>
+<tr><td>7</td><td>557003,9716</td><td>8573829,0524</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 4.22<br>Unidades (benfeitorias) : 4.22.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557028,4718</td><td>8573774,8173</td></tr>
+<tr><td>2</td><td>557024,2099</td><td>8573766,7399</td></tr>
+<tr><td>3</td><td>557019,4995</td><td>8573769,0460</td></tr>
+<tr><td>4</td><td>557022,6022</td><td>8573777,0352</td></tr>
+<tr><td>5</td><td>557022,6718</td><td>8573777,2175</td></tr>
+<tr><td>6</td><td>557024,9799</td><td>8573782,0242</td></tr>
+<tr><td>7</td><td>557030,6509</td><td>8573780,1011</td></tr>
+<tr><td>8</td><td>557028,6295</td><td>8573775,1183</td></tr>
+<tr><td>9</td><td>557028,4718</td><td>8573774,8173</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 4.30<br>Unidades (benfeitorias) : 4.30.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556980,0960</td><td>8573802,8933</td></tr>
+<tr><td>2</td><td>556984,9374</td><td>8573802,2809</td></tr>
+<tr><td>3</td><td>556982,2935</td><td>8573792,7659</td></tr>
+<tr><td>4</td><td>556976,6185</td><td>8573794,6296</td></tr>
+<tr><td>5</td><td>556980,0960</td><td>8573802,8933</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 4.38<br>Unidades (benfeitorias) : 4.38.1.101</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556944,2928</td><td>8573788,4119</td></tr>
+<tr><td>2</td><td>556946,1115</td><td>8573793,3394</td></tr>
+<tr><td>3</td><td>556955,7391</td><td>8573789,8475</td></tr>
+<tr><td>4</td><td>556960,6809</td><td>8573788,2726</td></tr>
+<tr><td>5</td><td>556957,8506</td><td>8573783,3881</td></tr>
+<tr><td>6</td><td>556953,7177</td><td>8573784,9671</td></tr>
+<tr><td>7</td><td>556944,2928</td><td>8573788,4119</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 4.39<br>Unidades (benfeitorias) : 4.39.1.1<br>4.39.1.101</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556946,0029</td><td>8573793,7142</td></tr>
+<tr><td>2</td><td>556946,9593</td><td>8573796,4421</td></tr>
+<tr><td>3</td><td>556947,9649</td><td>8573798,8342</td></tr>
+<tr><td>4</td><td>556956,1303</td><td>8573795,9076</td></tr>
+<tr><td>5</td><td>556955,1206</td><td>8573793,4233</td></tr>
+<tr><td>6</td><td>556953,9410</td><td>8573790,7261</td></tr>
+<tr><td>7</td><td>556946,0029</td><td>8573793,7142</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 4.40<br>Unidades (benfeitorias) : 4.40.1.1<br>4.40.1.2</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556962,2456</td><td>8573799,6554</td></tr>
+<tr><td>2</td><td>556960,6666</td><td>8573794,7750</td></tr>
+<tr><td>3</td><td>556956,3469</td><td>8573796,2038</td></tr>
+<tr><td>4</td><td>556952,0270</td><td>8573797,6326</td></tr>
+<tr><td>5</td><td>556948,2270</td><td>8573798,8894</td></tr>
+<tr><td>6</td><td>556950,6662</td><td>8573805,4922</td></tr>
+<tr><td>7</td><td>556954,2798</td><td>8573804,2881</td></tr>
+<tr><td>8</td><td>556957,7129</td><td>8573803,1442</td></tr>
+<tr><td>9</td><td>556961,1458</td><td>8573802,0004</td></tr>
+<tr><td>10</td><td>556960,6195</td><td>8573800,3251</td></tr>
+<tr><td>11</td><td>556962,2456</td><td>8573799,6554</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 4.53<br>Unidades (benfeitorias) : 4.53.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556983,0717</td><td>8573820,5696</td></tr>
+<tr><td>2</td><td>556983,4608</td><td>8573811,8758</td></tr>
+<tr><td>3</td><td>556975,4839</td><td>8573811,6976</td></tr>
+<tr><td>4</td><td>556975,3630</td><td>8573820,5409</td></tr>
+<tr><td>5</td><td>556983,0717</td><td>8573820,5696</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 4.54<br>Unidades (benfeitorias) : 4.54.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556985,4085</td><td>8573822,4025</td></tr>
+<tr><td>2</td><td>556995,8349</td><td>8573822,9391</td></tr>
+<tr><td>3</td><td>556996,1687</td><td>8573815,0523</td></tr>
+<tr><td>4</td><td>556985,6420</td><td>8573814,7184</td></tr>
+<tr><td>5</td><td>556985,4085</td><td>8573822,4025</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 4.95<br>Unidades (benfeitorias) : 4.95.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>557000,6085</td><td>8573824,2712</td></tr>
+<tr><td>2</td><td>557003,5961</td><td>8573826,3707</td></tr>
+<tr><td>3</td><td>557006,4278</td><td>8573821,8927</td></tr>
+<tr><td>4</td><td>557004,0334</td><td>8573819,7502</td></tr>
+<tr><td>5</td><td>557000,6085</td><td>8573824,2712</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 7.4<br>Unidades (benfeitorias) : 7.4.1.101</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556981,8409</td><td>8573789,9499</td></tr>
+<tr><td>2</td><td>556979,9239</td><td>8573785,1658</td></tr>
+<tr><td>3</td><td>556972,8203</td><td>8573788,8499</td></tr>
+<tr><td>4</td><td>556965,7166</td><td>8573792,5341</td></tr>
+<tr><td>5</td><td>556967,3765</td><td>8573795,5860</td></tr>
+<tr><td>6</td><td>556974,2803</td><td>8573793,3071</td></tr>
+<tr><td>7</td><td>556981,8409</td><td>8573789,9499</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 7.6<br>Unidades (benfeitorias) : 7.6.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556995,1590</td><td>8573783,0932</td></tr>
+<tr><td>2</td><td>556988,7611</td><td>8573773,5352</td></tr>
+<tr><td>3</td><td>556984,7122</td><td>8573776,5314</td></tr>
+<tr><td>4</td><td>556982,9611</td><td>8573774,2233</td></tr>
+<tr><td>5</td><td>556980,0612</td><td>8573776,3614</td></tr>
+<tr><td>6</td><td>556985,4740</td><td>8573785,4157</td></tr>
+<tr><td>7</td><td>556989,6069</td><td>8573783,5090</td></tr>
+<tr><td>8</td><td>556990,6575</td><td>8573785,2539</td></tr>
+<tr><td>9</td><td>556995,1590</td><td>8573783,0932</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 7.16<br>Unidades (benfeitorias) : 7.16.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556995,2327</td><td>8573752,1787</td></tr>
+<tr><td>2</td><td>556999,1813</td><td>8573757,4379</td></tr>
+<tr><td>3</td><td>557002,5543</td><td>8573755,1360</td></tr>
+<tr><td>4</td><td>556998,3600</td><td>8573749,4651</td></tr>
+<tr><td>5</td><td>556995,2327</td><td>8573752,1787</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Lote : 7.22<br>Unidades (benfeitorias) : 7.22.1.1</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556970,2048</td><td>8573781,2134</td></tr>
+<tr><td>2</td><td>556966,6567</td><td>8573776,1029</td></tr>
+<tr><td>3</td><td>556964,4489</td><td>8573778,2104</td></tr>
+<tr><td>4</td><td>556967,8168</td><td>8573782,3616</td></tr>
+<tr><td>5</td><td>556967,9654</td><td>8573782,5689</td></tr>
+<tr><td>6</td><td>556970,2048</td><td>8573781,2134</td></tr>
+</table>

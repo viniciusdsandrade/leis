@@ -44,4 +44,12 @@ Secretário do Meio Ambiente
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td colspan="5">   <p>CORRENTINA - SÃO MANOEL   ETA</p>   </td>     </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td colspan="2">   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>554193,5</p>   </td>   <td>   <p>8515125,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td colspan="2">   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>554186,5</p>   </td>   <td>   <p>8515125,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td colspan="2">   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>554186,5</p>   </td>   <td>   <p>8515118,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td colspan="2">   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>554193,5</p>   </td>   <td>   <p>8515118,5</p>   </td>   <td>   <p>7,00</p>   </td>   <td colspan="2">   <p>360º</p>   </td>  </tr>   <tr>             </tr>  </table>
+<table>
+<tr><td colspan="5">CORRENTINA - SÃO MANOEL ETA</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td colspan="2">AZIMUTES</td></tr>
+<tr><td>M 01</td><td>554193,5</td><td>8515125,5</td><td>7,00</td><td colspan="2">90º</td></tr>
+<tr><td>M 02</td><td>554186,5</td><td>8515125,5</td><td>7,00</td><td colspan="2">180º</td></tr>
+<tr><td>M 03</td><td>554186,5</td><td>8515118,5</td><td>7,00</td><td colspan="2">270º</td></tr>
+<tr><td>M 04</td><td>554193,5</td><td>8515118,5</td><td>7,00</td><td colspan="2">360º</td></tr>
+<tr></tr>
+</table>

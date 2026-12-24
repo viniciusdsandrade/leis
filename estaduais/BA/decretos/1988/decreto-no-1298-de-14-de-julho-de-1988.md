@@ -362,4 +362,13 @@ II - acompanhamento sistemático das condições do mercado de trabalho, tendo e
 
 **Art. 34** - O presente Estatuto vigorará após aprovação do Governador do Estado e averbaçaõ no cartório competente, na forma da legislação civil e processual em vigor, revogadas as disposições em contrário.
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO<br> CARGOS DE PROVIMENTO TEMPORÁRIO DA FUNDAÇAO DE ASSITENCIA A MENORES DO ESTADO DA BAHIA - FAMEB</p> </td> </tr> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Diretor Superintendente</p> </td> <td> <p>FC-1</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>FC-2</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Chefe de Gabinete</p> </td> <td> <p>FC-2</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Chefe de Assessoria</p> </td> <td> <p>FC-2</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador</p> </td> <td> <p>FC-2</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Assessor</p> </td> <td> <p>FC-3</p> </td> <td> <p>04</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>CARGOS DE PROVIMENTO TEMPORÁRIO DA FUNDAÇAO DE ASSITENCIA A MENORES DO ESTADO DA BAHIA - FAMEB</td></tr>
+<tr><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td>Diretor Superintendente</td><td>FC-1</td><td>01</td></tr>
+<tr><td>Diretor</td><td>FC-2</td><td>02</td></tr>
+<tr><td>Chefe de Gabinete</td><td>FC-2</td><td>01</td></tr>
+<tr><td>Chefe de Assessoria</td><td>FC-2</td><td>02</td></tr>
+<tr><td>Coordenador</td><td>FC-2</td><td>03</td></tr>
+<tr><td>Assessor</td><td>FC-3</td><td>04</td></tr>
+</table>

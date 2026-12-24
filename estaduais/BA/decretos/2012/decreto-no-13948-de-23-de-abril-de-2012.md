@@ -154,4 +154,222 @@ Luiz Alberto Bastos Petitinga
 
 Secretário da Fazenda
 
-<table>  <tr>   <td>   <p>ANEXO ÚNICO</p>   </td>  </tr>  <tr>   <td>   <p>ÁREAS PARA ENQUADRAMENTO DE PROPOSTAS DE INCENTIVO   ATRAVÉS DO FAZCULTURA</p>   </td>  </tr>  <tr>   <td>   <p>1.                           acervos públicos e de   interesse público;</p>   </td>  </tr>  <tr>   <td>   <p>2.                           antiquários;</p>   </td>  </tr>  <tr>   <td>   <p>3.                           arquitetura e urbanismo;</p>   </td>  </tr>  <tr>   <td>   <p>4.                           arquivos;</p>   </td>  </tr>  <tr>   <td>   <p>5.                           arte digital;</p>   </td>  </tr>  <tr>   <td>   <p>6.                           arte-educação;</p>   </td>  </tr>  <tr>   <td>   <p>7.                           arte pública;</p>   </td>  </tr>  <tr>   <td>   <p>8.                           artes artesanais;</p>   </td>  </tr>  <tr>   <td>   <p>9.                           artes cênicas;</p>   </td>  </tr>  <tr>   <td>   <p>10.                        artes gráficas;</p>   </td>  </tr>  <tr>   <td>   <p>11.                        artes plásticas;</p>   </td>  </tr>  <tr>   <td>   <p>12.                        artes visuais;</p>   </td>  </tr>  <tr>   <td>   <p>13.                        artesanato;</p>   </td>  </tr>  <tr>   <td>   <p>14.                        associações culturais; </p>   </td>  </tr>  <tr>   <td>   <p>15.                        audiovisual;</p>   </td>  </tr>  <tr>   <td>   <p>16.                        bens culturais;</p>   </td>  </tr>  <tr>   <td>   <p>17.                        bibliotecas;</p>   </td>  </tr>  <tr>   <td>   <p>18.                        capacitação cultural;</p>   </td>  </tr>  <tr>   <td>   <p>19.                        capoeira;</p>   </td>  </tr>  <tr>   <td>   <p>20.                        centros culturais;</p>   </td>  </tr>  <tr>   <td>   <p>21.                        cibercultura;</p>   </td>  </tr>  <tr>   <td>   <p>22.                        cinema;</p>   </td>  </tr>  <tr>   <td>   <p>23.                        circo;</p>   </td>  </tr>  <tr>   <td>   <p>24.                        cooperação cultural;</p>   </td>  </tr>  <tr>   <td>   <p>25.                        cosmologia;</p>   </td>  </tr>  <tr>   <td>   <p>26.                        culturas digitais;</p>   </td>  </tr>  <tr>   <td>   <p>27.                        culturas urbanas;</p>   </td>  </tr>  <tr>   <td>   <p>28.                        dança;</p>   </td>  </tr>  <tr>   <td>   <p>29.                        desenho industrial;</p>   </td>  </tr>  <tr>   <td>   <p>30.                        design;</p>   </td>  </tr>  <tr>   <td>   <p>31.                        economia criativa;</p>   </td>  </tr>  <tr>   <td>   <p>32.                        economia da cultura;</p>   </td>  </tr>  <tr>   <td>   <p>33.                        educação cultural;</p>   </td>  </tr>  <tr>   <td>   <p>34.                        ensino da cultura;</p>   </td>  </tr>  <tr>   <td>   <p>35.                        ensino das artes;</p>   </td>  </tr>  <tr>   <td>   <p>36.                        equipamentos culturais;</p>   </td>  </tr>  <tr>   <td>   <p>37.                        espaços culturais;</p>   </td>  </tr>  <tr>   <td>   <p>38.                        espaços preservados;</p>   </td>  </tr>  <tr>   <td>   <p>39.                        estudos da cultura;</p>   </td>  </tr>  <tr>   <td>   <p>40.                        falares;</p>   </td>  </tr>  <tr>   <td>   <p>41.                        feiras;</p>   </td>  </tr>  <tr>   <td>   <p>42.                        festas populares;</p>   </td>  </tr>  <tr>   <td>   <p>43.                        formação artística;</p>   </td>  </tr>  <tr>   <td>   <p>44.                        formação cultural;</p>   </td>  </tr>  <tr>   <td>   <p>45.                        formação de públicos   culturais;</p>   </td>  </tr>  <tr>   <td>   <p>46.                        formação de usuários de bens   culturais;</p>   </td>  </tr>  <tr>   <td>   <p>47.                        fotografia;</p>   </td>  </tr>  <tr>   <td>   <p>48.                        gastronomia;</p>   </td>  </tr>  <tr>   <td>   <p>49.                        gestão cultural;</p>   </td>  </tr>  <tr>   <td>   <p>50.                        impressos e outros suportes;</p>   </td>  </tr>  <tr>   <td>   <p>51.                        indústrias culturais;</p>   </td>  </tr>  <tr>   <td>   <p>52.                        indústrias criativas;</p>   </td>  </tr>  <tr>   <td>   <p>53.                        intercâmbio cultural;</p>   </td>  </tr>  <tr>   <td>   <p>54.                        jogos eletrônicos;</p>   </td>  </tr>  <tr>   <td>   <p>55.                        jornais;</p>   </td>  </tr>  <tr>   <td>   <p>56.                        leitura;</p>   </td>  </tr>  <tr>   <td>   <p>57.                        linguagem;</p>   </td>  </tr>  <tr>   <td>   <p>58.                        línguas;</p>   </td>  </tr>  <tr>   <td>   <p>59.                        livrarias;</p>   </td>  </tr>  <tr>   <td>   <p>60.                        livro;</p>   </td>  </tr>  <tr>   <td>   <p>61.                        literatura;</p>   </td>  </tr>  <tr>   <td>   <p>62.                        manifestações culturais de   gênero;</p>   </td>  </tr>  <tr>   <td>   <p>63.                        manifestações culturais de   orientação sexual;</p>   </td>  </tr>  <tr>   <td>   <p>64.                        manifestações culturais   etárias;</p>   </td>  </tr>  <tr>   <td>   <p>65.                        manifestações   étnico-culturais;</p>   </td>  </tr>  <tr>   <td>   <p>66.                        manifestações populares;</p>   </td>  </tr>  <tr>   <td>   <p>67.                        memória;</p>   </td>  </tr>  <tr>   <td>   <p>68.                        memória artística;</p>   </td>  </tr>  <tr>   <td>   <p>69.                        memória cultural;</p>   </td>  </tr>  <tr>   <td>   <p>70.                        memória histórica;</p>   </td>  </tr>  <tr>   <td>   <p>71.                        memoriais;</p>   </td>  </tr>  <tr>   <td>   <p>72.                        mídias colaborativas;</p>   </td>  </tr>  <tr>   <td>   <p>73.                        mídias interativas;</p>   </td>  </tr>  <tr>   <td>   <p>74.                        mitos;</p>   </td>  </tr>  <tr>   <td>   <p>75.                        moda;</p>   </td>  </tr>  <tr>   <td>   <p>76.                        mostras culturais;</p>   </td>  </tr>  <tr>   <td>   <p>77.                        museus;</p>   </td>  </tr>  <tr>   <td>   <p>78.                        música;</p>   </td>  </tr>  <tr>   <td>   <p>79.                        ópera;</p>   </td>  </tr>  <tr>   <td>   <p>80.                        paisagens naturais;</p>   </td>  </tr>  <tr>   <td>   <p>81.                        paisagens tradicionais;</p>   </td>  </tr>  <tr>   <td>   <p>82.                        patrimônio imaterial;</p>   </td>  </tr>  <tr>   <td>   <p>83.                        patrimônio material;</p>   </td>  </tr>  <tr>   <td>   <p>84.                        patrimônio natural;</p>   </td>  </tr>  <tr>   <td>   <p>85.                        periódicos especializados;</p>   </td>  </tr>  <tr>   <td>   <p>86.                        pesquisa em cultura;</p>   </td>  </tr>  <tr>   <td>   <p>87.                        políticas culturais;</p>   </td>  </tr>  <tr>   <td>   <p>88.                        produção cultural;</p>   </td>  </tr>  <tr>   <td>   <p>89.                        produção de conteúdo para   rádio, televisão, telecomunicações e outras mídias;</p>   </td>  </tr>  <tr>   <td>   <p>90.                        publicidade;</p>   </td>  </tr>  <tr>   <td>   <p>91.                        redes culturais;</p>   </td>  </tr>  <tr>   <td>   <p>92.                        redes sociais;</p>   </td>  </tr>  <tr>   <td>   <p>93.                        restauração;</p>   </td>  </tr>  <tr>   <td>   <p>94.                        revistas;</p>   </td>  </tr>  <tr>   <td>   <p>95.                        ritos;</p>   </td>  </tr>  <tr>   <td>   <p>96.                        saberes;</p>   </td>  </tr>  <tr>   <td>   <p>97.                        salas de cinema;</p>   </td>  </tr>  <tr>   <td>   <p>98.                        salas de teatro;</p>   </td>  </tr>  <tr>   <td>   <p>99.                        sebos;</p>   </td>  </tr>  <tr>   <td>   <p>100.                      serviços criativos;</p>   </td>  </tr>  <tr>   <td>   <p>101.                      sistemas culturais;</p>   </td>  </tr>  <tr>   <td>   <p>102.                      sistemas de informação   culturais;</p>   </td>  </tr>  <tr>   <td>   <p>103.                      sítios arqueológicos;</p>   </td>  </tr>  <tr>   <td>   <p>104.                      teatro;</p>   </td>  </tr>  <tr>   <td>   <p>105.                      técnicas;</p>   </td>  </tr>  <tr>   <td>   <p>106.                      tecnologias culturais;</p>   </td>  </tr>  <tr>   <td>   <p>107.                      tradições;</p>   </td>  </tr>  <tr>   <td>   <p>108.                      vídeo.</p>   </td>  </tr>   </table>
+ANEXO ÚNICO
+
+ÁREAS PARA ENQUADRAMENTO DE PROPOSTAS DE INCENTIVO ATRAVÉS DO FAZCULTURA
+
+1. acervos públicos e de interesse público;
+
+2. antiquários;
+
+3. arquitetura e urbanismo;
+
+4. arquivos;
+
+5. arte digital;
+
+6. arte-educação;
+
+7. arte pública;
+
+8. artes artesanais;
+
+9. artes cênicas;
+
+10. artes gráficas;
+
+11. artes plásticas;
+
+12. artes visuais;
+
+13. artesanato;
+
+14. associações culturais;
+
+15. audiovisual;
+
+16. bens culturais;
+
+17. bibliotecas;
+
+18. capacitação cultural;
+
+19. capoeira;
+
+20. centros culturais;
+
+21. cibercultura;
+
+22. cinema;
+
+23. circo;
+
+24. cooperação cultural;
+
+25. cosmologia;
+
+26. culturas digitais;
+
+27. culturas urbanas;
+
+28. dança;
+
+29. desenho industrial;
+
+30. design;
+
+31. economia criativa;
+
+32. economia da cultura;
+
+33. educação cultural;
+
+34. ensino da cultura;
+
+35. ensino das artes;
+
+36. equipamentos culturais;
+
+37. espaços culturais;
+
+38. espaços preservados;
+
+39. estudos da cultura;
+
+40. falares;
+
+41. feiras;
+
+42. festas populares;
+
+43. formação artística;
+
+44. formação cultural;
+
+45. formação de públicos culturais;
+
+46. formação de usuários de bens culturais;
+
+47. fotografia;
+
+48. gastronomia;
+
+49. gestão cultural;
+
+50. impressos e outros suportes;
+
+51. indústrias culturais;
+
+52. indústrias criativas;
+
+53. intercâmbio cultural;
+
+54. jogos eletrônicos;
+
+55. jornais;
+
+56. leitura;
+
+57. linguagem;
+
+58. línguas;
+
+59. livrarias;
+
+60. livro;
+
+61. literatura;
+
+62. manifestações culturais de gênero;
+
+63. manifestações culturais de orientação sexual;
+
+64. manifestações culturais etárias;
+
+65. manifestações étnico-culturais;
+
+66. manifestações populares;
+
+67. memória;
+
+68. memória artística;
+
+69. memória cultural;
+
+70. memória histórica;
+
+71. memoriais;
+
+72. mídias colaborativas;
+
+73. mídias interativas;
+
+74. mitos;
+
+75. moda;
+
+76. mostras culturais;
+
+77. museus;
+
+78. música;
+
+79. ópera;
+
+80. paisagens naturais;
+
+81. paisagens tradicionais;
+
+82. patrimônio imaterial;
+
+83. patrimônio material;
+
+84. patrimônio natural;
+
+85. periódicos especializados;
+
+86. pesquisa em cultura;
+
+87. políticas culturais;
+
+88. produção cultural;
+
+89. produção de conteúdo para rádio, televisão, telecomunicações e outras mídias;
+
+90. publicidade;
+
+91. redes culturais;
+
+92. redes sociais;
+
+93. restauração;
+
+94. revistas;
+
+95. ritos;
+
+96. saberes;
+
+97. salas de cinema;
+
+98. salas de teatro;
+
+99. sebos;
+
+100. serviços criativos;
+
+101. sistemas culturais;
+
+102. sistemas de informação culturais;
+
+103. sítios arqueológicos;
+
+104. teatro;
+
+105. técnicas;
+
+106. tecnologias culturais;
+
+107. tradições;
+
+108. vídeo.

@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA <br> 			Imóvel: CAIXA DE QUEBRA PRESSÃO - CQP3<br> 			Município: JAGUARARI<br> 			Localidade:  MACAMBIRA                                                                  UF: Bahia<br> 			Datum: Sirgas 2000<br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8877388,60</p> 			</td> 			<td> 			<p>374490,37</p> 			</td> 			<td> 			<p>119°26'34"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8877385,71</p> 			</td> 			<td> 			<p>374495,49</p> 			</td> 			<td> 			<p>217°13'18"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8877381,30</p> 			</td> 			<td> 			<p>374492,14</p> 			</td> 			<td> 			<p>298°41'16"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8877384,14</p> 			</td> 			<td> 			<p>374486,95</p> 			</td> 			<td> 			<p>37°28'54"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 24,00m<br> 			Área Total: 36,00m² - 0,0036ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br>Imóvel: CAIXA DE QUEBRA PRESSÃO - CQP3<br>Município: JAGUARARI<br>Localidade: MACAMBIRA UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8877388,60</td><td>374490,37</td><td>119°26'34"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8877385,71</td><td>374495,49</td><td>217°13'18"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8877381,30</td><td>374492,14</td><td>298°41'16"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8877384,14</td><td>374486,95</td><td>37°28'54"</td><td>6,00</td></tr>
+<tr><td colspan="6">Perímetro: 24,00m<br>Área Total: 36,00m² - 0,0036ha</td></tr>
+</table>

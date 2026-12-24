@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 12.351,07m²<br> 			LOCALIDADE: Rodovia BA 270, s/n<br> 			MUNICÍPIO: Itarantim - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8269942,9469</p> 			</td> 			<td> 			<p>386421,4387</p> 			</td> 			<td> 			<p>168º48'2,80"</p> 			</td> 			<td> 			<p>117,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8269827,6120</p> 			</td> 			<td> 			<p>386444,2740</p> 			</td> 			<td> 			<p>259º43'58,62"</p> 			</td> 			<td> 			<p>107,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8269808,5131</p> 			</td> 			<td> 			<p>386338,8349</p> 			</td> 			<td> 			<p>351º26'35,29"</p> 			</td> 			<td> 			<p>119,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8269926,2362</p> 			</td> 			<td> 			<p>386321,1216</p> 			</td> 			<td> 			<p>80º32'33,28"</p> 			</td> 			<td> 			<p>101,70</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 445,47m<br> 			Área Total: 12.351,07m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 12.351,07m²<br>LOCALIDADE: Rodovia BA 270, s/n<br>MUNICÍPIO: Itarantim - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8269942,9469</td><td>386421,4387</td><td>168º48'2,80"</td><td>117,57</td></tr>
+<tr><td>P-02</td><td>8269827,6120</td><td>386444,2740</td><td>259º43'58,62"</td><td>107,15</td></tr>
+<tr><td>P-03</td><td>8269808,5131</td><td>386338,8349</td><td>351º26'35,29"</td><td>119,05</td></tr>
+<tr><td>P-04</td><td>8269926,2362</td><td>386321,1216</td><td>80º32'33,28"</td><td>101,70</td></tr>
+<tr><td colspan="5">Perímetro: 445,47m<br>Área Total: 12.351,07m²</td></tr>
+</table>

@@ -47,4 +47,12 @@ Nelson Vicente Portela Pellegrino
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 22.531,2877m²<br> 			LOCALIDADE: Avenida Guanabara<br> 			MUNICÍPIO: Eunápolis - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Ponto</strong></p> 			</td> 			<td> 			<p><strong>Coord.Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Distância(m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>8.191.180,200</p> 			</td> 			<td> 			<p>438.142,076</p> 			</td> 			<td> 			<p>10º16'38"</p> 			</td> 			<td> 			<p>139,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.191.317,775</p> 			</td> 			<td> 			<p>438.167,021</p> 			</td> 			<td> 			<p>97º19'59"</p> 			</td> 			<td> 			<p>166,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.191.296,527</p> 			</td> 			<td> 			<p>438.332,133</p> 			</td> 			<td> 			<p>193º09'03"</p> 			</td> 			<td> 			<p>137,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.191.162,578</p> 			</td> 			<td> 			<p>438.300,837</p> 			</td> 			<td> 			<p>276º20'02"</p> 			</td> 			<td> 			<p>159,74</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 603,58m<br> 			Área total: 22.531,2877m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 22.531,2877m²<br>LOCALIDADE: Avenida Guanabara<br>MUNICÍPIO: Eunápolis - Bahia</td></tr>
+<tr><td><strong>Ponto</strong></td><td><strong>Coord.Norte (m)</strong></td><td><strong>Coord.Leste (m)</strong></td><td><strong>Azimute</strong></td><td><strong>Distância(m)</strong></td></tr>
+<tr><td>0</td><td>8.191.180,200</td><td>438.142,076</td><td>10º16'38"</td><td>139,82</td></tr>
+<tr><td>1</td><td>8.191.317,775</td><td>438.167,021</td><td>97º19'59"</td><td>166,47</td></tr>
+<tr><td>2</td><td>8.191.296,527</td><td>438.332,133</td><td>193º09'03"</td><td>137,56</td></tr>
+<tr><td>3</td><td>8.191.162,578</td><td>438.300,837</td><td>276º20'02"</td><td>159,74</td></tr>
+<tr><td colspan="5">Perímetro: 603,58m<br>Área total: 22.531,2877m²</td></tr>
+</table>

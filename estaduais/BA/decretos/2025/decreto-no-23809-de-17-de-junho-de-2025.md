@@ -47,4 +47,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 9.881,95m²<br> 			LOCALIDADE: Rodovia BA-863, s/n, Distrito de Geolândia<br> 			MUNICÍPIO: Cabaceiras do Paraguaçu - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8614352,72</p> 			</td> 			<td> 			<p>489434,08</p> 			</td> 			<td> 			<p>131°40'27''</p> 			</td> 			<td> 			<p>92,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8614291,05</p> 			</td> 			<td> 			<p>489503,36</p> 			</td> 			<td> 			<p>235°17'39''</p> 			</td> 			<td> 			<p>116,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8614224,59</p> 			</td> 			<td> 			<p>489407,40</p> 			</td> 			<td> 			<p>323°41'23''</p> 			</td> 			<td> 			<p>94,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8614300,51</p> 			</td> 			<td> 			<p>489351,61</p> 			</td> 			<td> 			<p>56°59'34''</p> 			</td> 			<td> 			<p>24,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8614313,95</p> 			</td> 			<td> 			<p>489372,30</p> 			</td> 			<td> 			<p>58°07'24''</p> 			</td> 			<td> 			<p>13,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8614321,17</p> 			</td> 			<td> 			<p>489383,91</p> 			</td> 			<td> 			<p>57°03'4''</p> 			</td> 			<td> 			<p>52,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8614349,74</p> 			</td> 			<td> 			<p>489427,99</p> 			</td> 			<td> 			<p>63°55'35''</p> 			</td> 			<td> 			<p>6,78</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 9.881,95m²<br> 			Perímetro: 401,35m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 9.881,95m²<br>LOCALIDADE: Rodovia BA-863, s/n, Distrito de Geolândia<br>MUNICÍPIO: Cabaceiras do Paraguaçu - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8614352,72</td><td>489434,08</td><td>131°40'27''</td><td>92,75</td></tr>
+<tr><td>P-02</td><td>8614291,05</td><td>489503,36</td><td>235°17'39''</td><td>116,73</td></tr>
+<tr><td>P-03</td><td>8614224,59</td><td>489407,40</td><td>323°41'23''</td><td>94,21</td></tr>
+<tr><td>P-04</td><td>8614300,51</td><td>489351,61</td><td>56°59'34''</td><td>24,67</td></tr>
+<tr><td>P-05</td><td>8614313,95</td><td>489372,30</td><td>58°07'24''</td><td>13,67</td></tr>
+<tr><td>P-06</td><td>8614321,17</td><td>489383,91</td><td>57°03'4''</td><td>52,53</td></tr>
+<tr><td>P-07</td><td>8614349,74</td><td>489427,99</td><td>63°55'35''</td><td>6,78</td></tr>
+<tr><td colspan="5">Área Total: 9.881,95m²<br>Perímetro: 401,35m</td></tr>
+</table>

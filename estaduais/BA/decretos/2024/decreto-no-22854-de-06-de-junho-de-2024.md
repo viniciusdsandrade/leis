@@ -45,8 +45,26 @@ Secretária de Infraestrutura Hídrica e Saneamento
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: JACARACI<br> 			Localidade: SÃO JOSÉ            UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 45ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8348954,23</p> 			</td> 			<td> 			<p>762455,25</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8348954,23</p> 			</td> 			<td> 			<p>762469,25</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8348947,23</p> 			</td> 			<td> 			<p>762469,25</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8348947,23</p> 			</td> 			<td> 			<p>762455,25</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8348954,23</p> 			</td> 			<td> 			<p>762455,25</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 42,00m<br> 			Área Total: 98,00m² - 0,0098ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: JACARACI<br>Localidade: SÃO JOSÉ UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 45ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8348954,23</td><td>762455,25</td><td>90°00'00"</td><td>14,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8348954,23</td><td>762469,25</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8348947,23</td><td>762469,25</td><td>270°00'00"</td><td>14,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8348947,23</td><td>762455,25</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td>V1</td><td>V2</td><td>8348954,23</td><td>762455,25</td><td>90°00'00"</td><td>14,00</td></tr>
+<tr><td colspan="6">Perímetro: 42,00m<br>Área Total: 98,00m² - 0,0098ha</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA<br> 			Município: JACARACI<br> 			Localidade: SÃO JOSÉ           UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 45ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8350586,02</p> 			</td> 			<td> 			<p>763368,97</p> 			</td> 			<td> 			<p>154°36'25"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8350579,70</p> 			</td> 			<td> 			<p>763371,97</p> 			</td> 			<td> 			<p>244°31'59"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8350576,69</p> 			</td> 			<td> 			<p>763365,65</p> 			</td> 			<td> 			<p>334°38'32"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8350583,02</p> 			</td> 			<td> 			<p>763362,65</p> 			</td> 			<td> 			<p>64°36'25"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8350586,02</p> 			</td> 			<td> 			<p>763368,97</p> 			</td> 			<td> 			<p>154°36'25"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA<br>Município: JACARACI<br>Localidade: SÃO JOSÉ UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 45ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8350586,02</td><td>763368,97</td><td>154°36'25"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8350579,70</td><td>763371,97</td><td>244°31'59"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8350576,69</td><td>763365,65</td><td>334°38'32"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8350583,02</td><td>763362,65</td><td>64°36'25"</td><td>7,00</td></tr>
+<tr><td>V1</td><td>V2</td><td>8350586,02</td><td>763368,97</td><td>154°36'25"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>

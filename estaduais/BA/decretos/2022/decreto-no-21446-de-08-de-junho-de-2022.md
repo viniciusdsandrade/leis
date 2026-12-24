@@ -43,4 +43,14 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Tanque de Amortecimento Unidirecional - TAU E 3278<br> 			MUNICÍPIO: Maracás - Bahia<br> 			LOCALIDADE: Estrada Vicinal </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>344.785,0862</p> 			</td> 			<td> 			<p>8.515.521,7605</p> 			</td> 			<td> 			<p>15º11'20"</p> 			</td> 			<td> 			<p>2,58 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>344.785,7632</p> 			</td> 			<td> 			<p>8.515.524,2542</p> 			</td> 			<td> 			<p>75º05'06"</p> 			</td> 			<td> 			<p>15,10 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>344.800,3531</p> 			</td> 			<td> 			<p>8.515.528,1363</p> 			</td> 			<td> 			<p>135º11'18"</p> 			</td> 			<td> 			<p>1,70 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>344.801,5512</p> 			</td> 			<td> 			<p>8.515.526,9303</p> 			</td> 			<td> 			<p>195º06'00"</p> 			</td> 			<td> 			<p>15,10 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>344.797,6182</p> 			</td> 			<td> 			<p>8.515.512,3540</p> 			</td> 			<td> 			<p>255º11'15"</p> 			</td> 			<td> 			<p>2,38 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>344.795,3164</p> 			</td> 			<td> 			<p>8.515.511,7453</p> 			</td> 			<td> 			<p>314º23'30"</p> 			</td> 			<td> 			<p>14,32 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 154,38m²<br> 			Perímetro: 51,18m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Tanque de Amortecimento Unidirecional - TAU E 3278<br>MUNICÍPIO: Maracás - Bahia<br>LOCALIDADE: Estrada Vicinal</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>344.785,0862</td><td>8.515.521,7605</td><td>15º11'20"</td><td>2,58</td></tr>
+<tr><td>V2</td><td>V3</td><td>344.785,7632</td><td>8.515.524,2542</td><td>75º05'06"</td><td>15,10</td></tr>
+<tr><td>V3</td><td>V4</td><td>344.800,3531</td><td>8.515.528,1363</td><td>135º11'18"</td><td>1,70</td></tr>
+<tr><td>V4</td><td>V5</td><td>344.801,5512</td><td>8.515.526,9303</td><td>195º06'00"</td><td>15,10</td></tr>
+<tr><td>V5</td><td>V6</td><td>344.797,6182</td><td>8.515.512,3540</td><td>255º11'15"</td><td>2,38</td></tr>
+<tr><td>V6</td><td>V1</td><td>344.795,3164</td><td>8.515.511,7453</td><td>314º23'30"</td><td>14,32</td></tr>
+<tr><td colspan="6">Área: 154,38m²<br>Perímetro: 51,18m</td></tr>
+</table>

@@ -42,7 +42,13 @@ D E C R E T A
 
 **Art. 3º** - A Delegacia Especial de Terra tem a seguinte estrutura:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>1 Delegado Titular</p> 			</td> 			<td> 			<p>10-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1 Delegado Assistente</p> 			</td> 			<td> 			<p>8-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1 Chefe de Cartório</p> 			</td> 			<td> 			<p>5-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1 Chefe de SVI</p> 			</td> 			<td> 			<p>5-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1 Chefe de Custodia</p> 			</td> 			<td> 			<p>3-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1 Chefe de Expediente</p> 			</td> 			<td> 			<p>3-F</p> 			</td> 		</tr> 	</tbody> </table>
+| 1 Delegado Titular | 10-F |
+| --- | --- |
+| 1 Delegado Assistente | 8-F |
+| 1 Chefe de Cartório | 5-F |
+| 1 Chefe de SVI | 5-F |
+| 1 Chefe de Custodia | 3-F |
+| 1 Chefe de Expediente | 3-F |
 
 **Parágrafo 1º** - Fica a Secretaria da Segurança Pública autorizada a contratar, pela sua Polícia Civil, Assessores Jurídicos, até o máximo de 4 (quatro), selecionados através de prova de habilitação, os quais passarão a integrar o efetivo pessoal da Delegacia ora criada.
 

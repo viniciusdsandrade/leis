@@ -23,7 +23,18 @@ baixado_em: 2026-10-13
 
 **Art. 1º** Fica concedido um aumento de vinte por cento sobre os atuais vencimentos dos funcionários do Quadro Permanente do Pessoal da Secretaria da Assembléia Legislativa, a contar de 1º de fevereiro do corrente ano, conforme tabela abaixo:
 
-<table>   <tbody>     <tr>       <td>         <p>PL</p>       </td>       <td>         <p> 	CR$	 1.620,00</p>       </td>     </tr>     <tr>       <td>         <p>PL-1</p>       </td>       <td>         <p> 		  1.188,00</p>       </td>     </tr>     <tr>       <td>         <p>PL-2</p>       </td>       <td>         <p> 		         864,00</p>       </td>     </tr>     <tr>       <td>         <p>PL-3</p>       </td>       <td>         <p> 		         691.20</p>       </td>     </tr>     <tr>       <td>         <p>PL-4</p>       </td>       <td>         <p> 		 540,00</p>       </td>     </tr>     <tr>       <td>         <p>PL-5</p>       </td>       <td>         <p> 		 507,16</p>       </td>     </tr>     <tr>       <td>         <p>PL-6</p>       </td>       <td>         <p> 		 475,20</p>       </td>     </tr>     <tr>       <td>         <p>PL-7</p>       </td>       <td>         <p>		 410,40</p>       </td>     </tr>     <tr>       <td>         <p>PL-8</p>       </td>       <td>         <p> 		 388,80</p>       </td>     </tr>     <tr>       <td>         <p>PL-9</p>       </td>       <td>         <p> 		 345.60</p>       </td>     </tr>     <tr>       <td>         <p>PL-10</p>       </td>       <td>         <p> 		 302,40</p>       </td>     </tr>   </tbody> </table>
+| PL | CR$ 1.620,00 |
+| --- | --- |
+| PL-1 | 1.188,00 |
+| PL-2 | 864,00 |
+| PL-3 | 691.20 |
+| PL-4 | 540,00 |
+| PL-5 | 507,16 |
+| PL-6 | 475,20 |
+| PL-7 | 410,40 |
+| PL-8 | 388,80 |
+| PL-9 | 345.60 |
+| PL-10 | 302,40 |
 
 **§ 1º** As funções gratificadas Símbolo FG passarão a ter o valor de CR$ 712,80 (setecentos e doze cruzeiros e oitenta centavos).
 

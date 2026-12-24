@@ -42,4 +42,18 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>  <th> ANEXO ÚNICO </th>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: ETA - ESTAÇÃO DE TRATAMENTO DE ÁGUA PROPRIETÁRIO: JESUÍNO CERQUEIRA FILHO MUNICÍPIO: JEQUIÉ LOCALIDADE: BOAÇÚ DATUM: WGS84 MERID. CENTRAL: 39º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância(m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8444018,84 </td>   <td> 381627,37 </td>   <td> 117º52'26" </td>   <td> 13,15 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8444014,79 </td>   <td> 381635,03 </td>   <td> 117º52'26" </td>   <td> 8,66 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8444010,74 </td>   <td> 381642,69 </td>   <td> 117º52'26" </td>   <td> 8,66 </td>   </tr>  <tr>  <td> M04 </td>   <td> M05 </td>   <td> 8444003,62 </td>   <td> 381655,03 </td>   <td> 119º58'48" </td>   <td> 14,25 </td>   </tr>  <tr>  <td> M05 </td>   <td> M06 </td>   <td> 8443996,50 </td>   <td> 381667,38 </td>   <td> 119º58'48" </td>   <td> 14,25 </td>   </tr>  <tr>  <td> M06 </td>   <td> M07 </td>   <td> 8443989,80 </td>   <td> 381665,38 </td>   <td> 196º36'50" </td>   <td> 6,99 </td>   </tr>  <tr>  <td> M07 </td>   <td> M08 </td>   <td> 8443949,04 </td>   <td> 381643,84 </td>   <td> 207º51'38" </td>   <td> 46,10 </td>   </tr>  <tr>  <td> M08 </td>   <td> M09 </td>   <td> 8443979,98 </td>   <td> 381589,82 </td>   <td> 299º48'16" </td>   <td> 62,25 </td>   </tr>  <tr>  <td> M09 </td>   <td> M01 </td>   <td> 8444024,99 </td>   <td> 381615,75 </td>   <td> 29º56'27" </td>   <td> 51,94 </td>   </tr>  <tr>  <td> Perímetro: 226,26m </td>   </tr>  <tr>  <td> Área Total: 3.224,00m² </td>   <td> 0,322400Ha </td>   </tr>  </table>
+| ANEXO ÚNICO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: ETA - ESTAÇÃO DE TRATAMENTO DE ÁGUA PROPRIETÁRIO: JESUÍNO CERQUEIRA FILHO MUNICÍPIO: JEQUIÉ LOCALIDADE: BOAÇÚ DATUM: WGS84 MERID. CENTRAL: 39º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância(m) |
+| M01 | M02 | 8444018,84 | 381627,37 | 117º52'26" | 13,15 |
+| M02 | M03 | 8444014,79 | 381635,03 | 117º52'26" | 8,66 |
+| M03 | M04 | 8444010,74 | 381642,69 | 117º52'26" | 8,66 |
+| M04 | M05 | 8444003,62 | 381655,03 | 119º58'48" | 14,25 |
+| M05 | M06 | 8443996,50 | 381667,38 | 119º58'48" | 14,25 |
+| M06 | M07 | 8443989,80 | 381665,38 | 196º36'50" | 6,99 |
+| M07 | M08 | 8443949,04 | 381643,84 | 207º51'38" | 46,10 |
+| M08 | M09 | 8443979,98 | 381589,82 | 299º48'16" | 62,25 |
+| M09 | M01 | 8444024,99 | 381615,75 | 29º56'27" | 51,94 |
+| Perímetro: 226,26m |  |  |  |  |  |
+| Área Total: 3.224,00m² | 0,322400Ha |  |  |  |  |

@@ -66,11 +66,17 @@ IX - a coluna "ESTADOS SIGNATÁRIOS" do item 10 do Anexo 86, produzindo efeitos 
 
 X - o item 29 do Anexo 86, produzindo efeitos a partir de 01/06/2011 (Protocolo ICMS 26/11):
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA</p>   </td>   <td>   <p>ACORDO</p>   </td>   <td>   <p>ESTADOS</p>   <p>SIGNATÁRIOS</p>   </td>   <td>   <p>BASE DE</p>   <p>CÁLCULO</p>   </td>   <td>   <p>MVA</p>   </td>  </tr>  <tr>   <td>   <p>29</p>   </td>   <td>   <p>Suportes elásticos para cama - NCM-SH 9404.10.00;   colchões, inclusive box - NCM-SH 9404.2; travesseiros e pillow  ?  NCM-SH   9404.90.00</p>   </td>   <td>   <p>Protocolo ICMS 190/09</p>   </td>   <td>   <p>BA, MG, PR, RJ, SC, MT, MS, RS</p>   </td>   <td>   <p>Cláusula terceira</p>   </td>   <td>   <p>De acordo com a Cláusula terceira e o Anexo Único do   Protocolo ICMS 190/09</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>Protocolo</p>   <p>ICMS</p>   <p>26/11</p>   </td>   <td>   <p>BA e SP</p>   </td>   <td>   <p>Cláusula quarta</p>   </td>   <td>   <p>De acordo com a Cláusula quarta do Protocolo ICMS   26/11;</p>   </td>  </tr> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS<br>SIGNATÁRIOS | BASE DE<br>CÁLCULO | MVA |
+| --- | --- | --- | --- | --- | --- |
+| 29 | Suportes elásticos para cama - NCM-SH 9404.10.00; colchões, inclusive box - NCM-SH 9404.2; travesseiros e pillow ? NCM-SH 9404.90.00 | Protocolo ICMS 190/09 | BA, MG, PR, RJ, SC, MT, MS, RS | Cláusula terceira | De acordo com a Cláusula terceira e o Anexo Único do Protocolo ICMS 190/09 |
+|  |  | Protocolo<br>ICMS<br>26/11 | BA e SP | Cláusula quarta | De acordo com a Cláusula quarta do Protocolo ICMS 26/11; |
 
 XI - o subitem 12.1 do Anexo 88:
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA</p>   </td>   <td>   <p>MVA (%)</p>   </td>  </tr>  <tr>   <td>   <p>12.1</p>   </td>   <td>   <p>- lançamento do ICMS no momento da entrada do trigo em   grão oriundo do exterior ou de unidade federada não-signatária do Prot. ICMS   46/00</p>   </td>   <td>   <p>Exterior: 94,12%;</p>   <p>Interestadual 7%: 80,53%</p>   <p>Interestadual 12%: 70,83%</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>- lançamento do ICMS no momento da entrada de farinha   de trigo ou mistura de farinha de trigo do exterior ou de unidade federada   não-signatária do Prot. ICMS 46/00</p>   </td>   <td>   <p>Exterior: 76,48%;</p>   <p>Interestadual 7%: 64,12%</p>   <p>Interestadual 12%: 55,29%.</p>   </td>  </tr> </table>
+| ITEM | MERCADORIA | MVA (%) |
+| --- | --- | --- |
+| 12.1 | - lançamento do ICMS no momento da entrada do trigo em grão oriundo do exterior ou de unidade federada não-signatária do Prot. ICMS 46/00 | Exterior: 94,12%;<br>Interestadual 7%: 80,53%<br>Interestadual 12%: 70,83% |
+|  | - lançamento do ICMS no momento da entrada de farinha de trigo ou mistura de farinha de trigo do exterior ou de unidade federada não-signatária do Prot. ICMS 46/00 | Exterior: 76,48%;<br>Interestadual 7%: 64,12%<br>Interestadual 12%: 55,29%. |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, os seguintes dispositivos:
 

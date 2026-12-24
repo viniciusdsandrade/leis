@@ -44,8 +44,24 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DA ELEVATÓRIA MUNICÍPIO : RIO DO ANTÔNIO LOCALIDADE : TÀBUA DE CIMA  - JARDIM DATUM : WGS-84 MERIDIANO CENTRAL : 45º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8423230,5 </td>   <td> 807021,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8423230,5 </td>   <td> 807028,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8423223,5 </td>   <td> 807028,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8423223,5 </td>   <td> 807021,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DA ELEVATÓRIA MUNICÍPIO : RIO DO ANTÔNIO LOCALIDADE : TÀBUA DE CIMA - JARDIM DATUM : WGS-84 MERIDIANO CENTRAL : 45º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8423230,5 | 807021,5 | 90º 00' 00" | 7.00m |
+| M02 | M03 | 8423230,5 | 807028,5 | 180º 00' 00" | 7.00m |
+| M03 | M04 | 8423223,5 | 807028,5 | 270º 00' 00" | 7.00m |
+| M04 | M01 | 8423223,5 | 807021,5 | 360º 00' 00" | 7.00m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |
 
 ## ANEXO II
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : RIO DO ANTÔNIO LOCALIDADE : TÀBUA DE CIMA  - JARDIM DATUM : WGS-84 MERIDIANO CENTRAL : 45º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8422696,5 </td>   <td> 807447,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8422696,5 </td>   <td> 807454,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8422689,5 </td>   <td> 807454,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8422689,5 </td>   <td> 807447,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : RIO DO ANTÔNIO LOCALIDADE : TÀBUA DE CIMA - JARDIM DATUM : WGS-84 MERIDIANO CENTRAL : 45º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8422696,5 | 807447,5 | 90º 00' 00" | 7.00m |
+| M02 | M03 | 8422696,5 | 807454,5 | 180º 00' 00" | 7.00m |
+| M03 | M04 | 8422689,5 | 807454,5 | 270º 00' 00" | 7.00m |
+| M04 | M01 | 8422689,5 | 807447,5 | 360º 00' 00" | 7.00m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |

@@ -52,4 +52,218 @@ ANEXO ÚNICO
 
 MUNICÍPIOS
 
-<table> <tbody> <tr><th> 1</th><th> Capela do Alto Alegre</th></tr> <tr> <td> 2</td> <td> Gavião</td> </tr> <tr> <td> 3</td> <td> Ipirá</td> </tr> <tr> <td> 4</td> <td> Mairi</td> </tr> <tr> <td> 5</td> <td> Nova Fátima</td> </tr> <tr> <td> 6</td> <td> Pé de Serra</td> </tr> <tr> <td> 7</td> <td> Pintadas</td> </tr> <tr> <td> 8</td> <td> Quixabeira</td> </tr> <tr> <td> 9</td> <td> Riachão do Jacuípe</td> </tr> <tr> <td> 10</td> <td> São José do Jacuípe</td> </tr> <tr> <td> 11</td> <td> Serra Preta</td> </tr> <tr> <td> 12</td> <td> Várzea da Roça</td> </tr> <tr> <td> 13</td> <td> Várzea do Poço</td> </tr> <tr> <td> 14</td> <td> Boquira</td> </tr> <tr> <td> 15</td> <td> Caturama</td> </tr> <tr> <td> 16</td> <td> Érico Cardoso</td> </tr> <tr> <td> 17</td> <td> Ibipitanga</td> </tr> <tr> <td> 18</td> <td> Macaúbas</td> </tr> <tr> <td> 19</td> <td> Paramirim</td> </tr> <tr> <td> 20</td> <td> Rio do Pires</td> </tr> <tr> <td> 21</td> <td> Tanque Novo</td> </tr> <tr> <td> 22</td> <td> Abaíra</td> </tr> <tr> <td> 23</td> <td> Andaraí</td> </tr> <tr> <td> 24</td> <td> Barra da Estiva</td> </tr> <tr> <td> 25</td> <td> Boninal</td> </tr> <tr> <td> 26</td> <td> Bonito</td> </tr> <tr> <td> 27</td> <td> Ibicoara</td> </tr> <tr> <td> 28</td> <td> Ibitiara</td> </tr> <tr> <td> 29</td> <td> Iramaia</td> </tr> <tr> <td> 30</td> <td> Iraquara</td> </tr> <tr> <td> 31</td> <td> Itaetê</td> </tr> <tr> <td> 32</td> <td> Jussiape</td> </tr> <tr> <td> 33</td> <td> Marcionílio Souza</td> </tr> <tr> <td> 34</td> <td> Morro do Chapéu</td> </tr> <tr> <td> 35</td> <td> Mucugê</td> </tr> <tr> <td> 36</td> <td> Nova Redenção</td> </tr> <tr> <td> 37</td> <td> Novo Horizonte</td> </tr> <tr> <td> 38</td> <td> Palmeiras</td> </tr> <tr> <td> 39</td> <td> Piatã</td> </tr> <tr> <td> 40</td> <td> Rio de Contas</td> </tr> <tr> <td> 41</td> <td> Seabra</td> </tr> <tr> <td> 42</td> <td> Souto Soares</td> </tr> <tr> <td> 43</td> <td> Wagner</td> </tr> <tr> <td> 44</td> <td> América Dourada</td> </tr> <tr> <td> 45</td> <td> Barra do Mendes</td> </tr> <tr> <td> 46</td> <td> Barro Alto</td> </tr> <tr> <td> 47</td> <td> Cafarnaum</td> </tr> <tr> <td> 48</td> <td> Canarana</td> </tr> <tr> <td> 49</td> <td> Central</td> </tr> <tr> <td> 50</td> <td> Ibipeba</td> </tr> <tr> <td> 51</td> <td> Ibititá</td> </tr> <tr> <td> 52</td> <td> Ipupiara</td> </tr> <tr> <td> 53</td> <td> Irecê</td> </tr> <tr> <td> 54</td> <td> Itaguaçu da Bahia</td> </tr> <tr> <td> 55</td> <td> João Dourado</td> </tr> <tr> <td> 56</td> <td> Jussara</td> </tr> <tr> <td> 57</td> <td> Lapão</td> </tr> <tr> <td> 58</td> <td> Mulungu do Morro</td> </tr> <tr> <td> 59</td> <td> São Gabriel</td> </tr> <tr> <td> 60</td> <td> Uibaí</td> </tr> <tr> <td> 61</td> <td> Abaré</td> </tr> <tr> <td> 62</td> <td> Chorrochó</td> </tr> <tr> <td> 63</td> <td> Glória</td> </tr> <tr> <td> 64</td> <td> Macururé</td> </tr> <tr> <td> 65</td> <td> Rodelas</td> </tr> <tr> <td> 66</td> <td> Aramari</td> </tr> <tr> <td> 67</td> <td> Entre Rios</td> </tr> <tr> <td> 68</td> <td> Inhambupe</td> </tr> <tr> <td> 69</td> <td> Itapicuru</td> </tr> <tr> <td> 70</td> <td> Ouriçangas</td> </tr> <tr> <td> 71</td> <td> Pedrão</td> </tr> <tr> <td> 72</td> <td> Sátiro Dias</td> </tr> <tr> <td> 73</td> <td> Crisópolis</td> </tr> <tr> <td> 74</td> <td> Boa Nova</td> </tr> <tr> <td> 75</td> <td> Manoel Vitorino</td> </tr> <tr> <td> 76</td> <td> Caém</td> </tr> <tr> <td> 77</td> <td> Capim Grosso</td> </tr> <tr> <td> 78</td> <td> Jacobina</td> </tr> <tr> <td> 79</td> <td> Miguel Calmon</td> </tr> <tr> <td> 80</td> <td> Mirangaba</td> </tr> <tr> <td> 81</td> <td> Ourolândia</td> </tr> <tr> <td> 82</td> <td> Saúde</td> </tr> <tr> <td> 83</td> <td> Serrolândia</td> </tr> <tr> <td> 84</td> <td> Umburanas</td> </tr> <tr> <td> 85</td> <td> Várzea Nova</td> </tr> <tr> <td> 86</td> <td> Boa Vista do Tupim</td> </tr> <tr> <td> 87</td> <td> Ibiquera</td> </tr> <tr> <td> 88</td> <td> Itaberaba</td> </tr> <tr> <td> 89</td> <td> Itatim</td> </tr> <tr> <td> 90</td> <td> Lajedinho</td> </tr> <tr> <td> 91</td> <td> Macajuba</td> </tr> <tr> <td> 92</td> <td> Mundo Novo</td> </tr> <tr> <td> 93</td> <td> Piritiba</td> </tr> <tr> <td> 94</td> <td> Rafael Jambeiro</td> </tr> <tr> <td> 95</td> <td> Ruy Barbosa</td> </tr> <tr> <td> 96</td> <td> Santa Teresinha</td> </tr> <tr> <td> 97</td> <td> Tapiramutá</td> </tr> <tr> <td> 98</td> <td> Andorinha</td> </tr> <tr> <td> 99</td> <td> Antônio Gonçalves</td> </tr> <tr> <td> 100</td> <td> Caldeirão Grande</td> </tr> <tr> <td> 101</td> <td> Campo Formoso</td> </tr> <tr> <td> 102</td> <td> Filadéldia</td> </tr> <tr> <td> 103</td> <td> Jaguarari</td> </tr> <tr> <td> 104</td> <td> Pindobaçu</td> </tr> <tr> <td> 105</td> <td> Ponto Novo</td> </tr> <tr> <td> 106</td> <td> Senhor do Bonfim</td> </tr> <tr> <td> 107</td> <td> Água Fria</td> </tr> <tr> <td> 108</td> <td> Anguera</td> </tr> <tr> <td> 109</td> <td> Antônio Cardoso</td> </tr> <tr> <td> 110</td> <td> Coração de Maria</td> </tr> <tr> <td> 111</td> <td> Ipecaetá</td> </tr> <tr> <td> 112</td> <td> Irará</td> </tr> <tr> <td> 113</td> <td> Santa Bárbara</td> </tr> <tr> <td> 114</td> <td> Santanópolis</td> </tr> <tr> <td> 115</td> <td> Santo Estêvão</td> </tr> <tr> <td> 116</td> <td> Tanquinho</td> </tr> <tr> <td> 117</td> <td> Cabaceiras do Paraguaçu</td> </tr> <tr> <td> 118</td> <td> Castro Alves</td> </tr> <tr> <td> 119</td> <td> Governador Mangabeira</td> </tr> <tr> <td> 120</td> <td> Adustina</td> </tr> <tr> <td> 121</td> <td> Antas</td> </tr> <tr> <td> 122</td> <td> Banzaê</td> </tr> <tr> <td> 123</td> <td> Cícero Dantas</td> </tr> <tr> <td> 124</td> <td> Cipó</td> </tr> <tr> <td> 125</td> <td> Coronel João Sá</td> </tr> <tr> <td> 126</td> <td> Euclides da Cunha</td> </tr> <tr> <td> 127</td> <td> Fátima</td> </tr> <tr> <td> 128</td> <td> Heliópolis</td> </tr> <tr> <td> 129</td> <td> Jeremoabo</td> </tr> <tr> <td> 130</td> <td> Nova Soure</td> </tr> <tr> <td> 131</td> <td> Novo Triunfo</td> </tr> <tr> <td> 132</td> <td> Pedro Alexandre</td> </tr> <tr> <td> 133</td> <td> Ribeira do Amparo</td> </tr> <tr> <td> 134</td> <td> Ribeira do Pombal</td> </tr> <tr> <td> 135</td> <td> Santa Brígida</td> </tr> <tr> <td> 136</td> <td> Sítio do Quinto</td> </tr> <tr> <td> 137</td> <td> Campo Alegre de Lourdes</td> </tr> <tr> <td> 138</td> <td> Canudos</td> </tr> <tr> <td> 139</td> <td> Casa Nova</td> </tr> <tr> <td> 140</td> <td> Curaçá</td> </tr> <tr> <td> 141</td> <td> Juazeiro</td> </tr> <tr> <td> 142</td> <td> Pilão Arcado</td> </tr> <tr> <td> 143</td> <td> Remanso</td> </tr> <tr> <td> 144</td> <td> Sento Sé</td> </tr> <tr> <td> 145</td> <td> Sobradinho</td> </tr> <tr> <td> 146</td> <td> Uauá</td> </tr> <tr> <td> 147</td> <td> Brumado</td> </tr> <tr> <td> 148</td> <td> Candiba</td> </tr> <tr> <td> 149</td> <td> Contendas do Sincorá</td> </tr> <tr> <td> 150</td> <td> Dom Basílio</td> </tr> <tr> <td> 151</td> <td> Ibiassucê</td> </tr> <tr> <td> 152</td> <td> Ituaçu</td> </tr> <tr> <td> 153</td> <td> Iuiú</td> </tr> <tr> <td> 154</td> <td> Lagoa Real</td> </tr> <tr> <td> 155</td> <td> Livramento de Nossa Senhora</td> </tr> <tr> <td> 156</td> <td> Malhada de Pedras</td> </tr> <tr> <td> 157</td> <td> Pindaí</td> </tr> <tr> <td> 158</td> <td> Sebastião Laranjeiras</td> </tr> <tr> <td> 159</td> <td> Tanhaçu</td> </tr> <tr> <td> 160</td> <td> Araci</td> </tr> <tr> <td> 161</td> <td> Barrocas</td> </tr> <tr> <td> 162</td> <td> Biritinga</td> </tr> <tr> <td> 163</td> <td> Candeal</td> </tr> <tr> <td> 164</td> <td> Cansanção</td> </tr> <tr> <td> 165</td> <td> Conceição do Coité</td> </tr> <tr> <td> 166</td> <td> Ichu</td> </tr> <tr> <td> 167</td> <td> Itiúba</td> </tr> <tr> <td> 168</td> <td> Lamarão</td> </tr> <tr> <td> 169</td> <td> Monte Santo</td> </tr> <tr> <td> 170</td> <td> Nordestina</td> </tr> <tr> <td> 171</td> <td> Queimadas</td> </tr> <tr> <td> 172</td> <td> Quijingue</td> </tr> <tr> <td> 173</td> <td> Retirolândia</td> </tr> <tr> <td> 174</td> <td> Santa Luz</td> </tr> <tr> <td> 175</td> <td> São Domingos</td> </tr> <tr> <td> 176</td> <td> Serrinha</td> </tr> <tr> <td> 177</td> <td> Teofilândia</td> </tr> <tr> <td> 178</td> <td> Tucano</td> </tr> <tr> <td> 179</td> <td> Valente</td> </tr> <tr> <td> 180</td> <td> Cravolândia</td> </tr> <tr> <td> 181</td> <td> Itiruçu</td> </tr> <tr> <td> 182</td> <td> Lagedo do Tabocal</td> </tr> <tr> <td> 183</td> <td> Amargosa</td> </tr> <tr> <td> 184</td> <td> Elísio Medrado</td> </tr> <tr> <td> 185</td> <td> Irajuba</td> </tr> <tr> <td> 186</td> <td> Lafaiete Coutinho</td> </tr> <tr> <td> 187</td> <td> Maracás</td> </tr> <tr> <td> 188</td> <td> Nova Itarana</td> </tr> <tr> <td> 189</td> <td> Planaltino</td> </tr> <tr> <td> 190</td> <td> Santa Inês</td> </tr> <tr> <td> 191</td> <td> Barra</td> </tr> <tr> <td> 192</td> <td> Muquém do São Francisco</td> </tr> <tr> <td> 193</td> <td> Oliveira dos Brejinhos</td> </tr> <tr> <td> 194</td> <td> Paratinga</td> </tr> <tr> <td> 195</td> <td> Serra do Ramalho</td> </tr> <tr> <td> 196</td> <td> Anagé</td> </tr> <tr> <td> 197</td> <td> Aracatu</td> </tr> <tr> <td> 198</td> <td> Belo Campo</td> </tr> <tr> <td> 199</td> <td> Bom Jesus da Serra</td> </tr> <tr> <td> 200</td> <td> Caetanos</td> </tr> <tr> <td> 201</td> <td> Caraíbas</td> </tr> <tr> <td> 202</td> <td> Condeúba</td> </tr> <tr> <td> 203</td> <td> Cordeiros</td> </tr> <tr> <td> 204</td> <td> Encruzilhada</td> </tr> <tr> <td> 205</td> <td> Guajerú</td> </tr> <tr> <td> 206</td> <td> Maetinga</td> </tr> <tr> <td> 207</td> <td> Mirante</td> </tr> <tr> <td> 208</td> <td> Mortugaba</td> </tr> <tr> <td> 209</td> <td> Piripá</td> </tr> <tr> <td> 210</td> <td> Planalto</td> </tr> <tr> <td> 211</td> <td> Poções</td> </tr> <tr> <td> 212</td> <td> Presidente Jânio Quadros</td> </tr> <tr> <td> 213</td> <td> Ribeirão do Largo</td> </tr> <tr> <td> 214</td> <td> Tremedal</td> </tr> </tbody> </table>
+| 1 | Capela do Alto Alegre |
+| --- | --- |
+| 2 | Gavião |
+| 3 | Ipirá |
+| 4 | Mairi |
+| 5 | Nova Fátima |
+| 6 | Pé de Serra |
+| 7 | Pintadas |
+| 8 | Quixabeira |
+| 9 | Riachão do Jacuípe |
+| 10 | São José do Jacuípe |
+| 11 | Serra Preta |
+| 12 | Várzea da Roça |
+| 13 | Várzea do Poço |
+| 14 | Boquira |
+| 15 | Caturama |
+| 16 | Érico Cardoso |
+| 17 | Ibipitanga |
+| 18 | Macaúbas |
+| 19 | Paramirim |
+| 20 | Rio do Pires |
+| 21 | Tanque Novo |
+| 22 | Abaíra |
+| 23 | Andaraí |
+| 24 | Barra da Estiva |
+| 25 | Boninal |
+| 26 | Bonito |
+| 27 | Ibicoara |
+| 28 | Ibitiara |
+| 29 | Iramaia |
+| 30 | Iraquara |
+| 31 | Itaetê |
+| 32 | Jussiape |
+| 33 | Marcionílio Souza |
+| 34 | Morro do Chapéu |
+| 35 | Mucugê |
+| 36 | Nova Redenção |
+| 37 | Novo Horizonte |
+| 38 | Palmeiras |
+| 39 | Piatã |
+| 40 | Rio de Contas |
+| 41 | Seabra |
+| 42 | Souto Soares |
+| 43 | Wagner |
+| 44 | América Dourada |
+| 45 | Barra do Mendes |
+| 46 | Barro Alto |
+| 47 | Cafarnaum |
+| 48 | Canarana |
+| 49 | Central |
+| 50 | Ibipeba |
+| 51 | Ibititá |
+| 52 | Ipupiara |
+| 53 | Irecê |
+| 54 | Itaguaçu da Bahia |
+| 55 | João Dourado |
+| 56 | Jussara |
+| 57 | Lapão |
+| 58 | Mulungu do Morro |
+| 59 | São Gabriel |
+| 60 | Uibaí |
+| 61 | Abaré |
+| 62 | Chorrochó |
+| 63 | Glória |
+| 64 | Macururé |
+| 65 | Rodelas |
+| 66 | Aramari |
+| 67 | Entre Rios |
+| 68 | Inhambupe |
+| 69 | Itapicuru |
+| 70 | Ouriçangas |
+| 71 | Pedrão |
+| 72 | Sátiro Dias |
+| 73 | Crisópolis |
+| 74 | Boa Nova |
+| 75 | Manoel Vitorino |
+| 76 | Caém |
+| 77 | Capim Grosso |
+| 78 | Jacobina |
+| 79 | Miguel Calmon |
+| 80 | Mirangaba |
+| 81 | Ourolândia |
+| 82 | Saúde |
+| 83 | Serrolândia |
+| 84 | Umburanas |
+| 85 | Várzea Nova |
+| 86 | Boa Vista do Tupim |
+| 87 | Ibiquera |
+| 88 | Itaberaba |
+| 89 | Itatim |
+| 90 | Lajedinho |
+| 91 | Macajuba |
+| 92 | Mundo Novo |
+| 93 | Piritiba |
+| 94 | Rafael Jambeiro |
+| 95 | Ruy Barbosa |
+| 96 | Santa Teresinha |
+| 97 | Tapiramutá |
+| 98 | Andorinha |
+| 99 | Antônio Gonçalves |
+| 100 | Caldeirão Grande |
+| 101 | Campo Formoso |
+| 102 | Filadéldia |
+| 103 | Jaguarari |
+| 104 | Pindobaçu |
+| 105 | Ponto Novo |
+| 106 | Senhor do Bonfim |
+| 107 | Água Fria |
+| 108 | Anguera |
+| 109 | Antônio Cardoso |
+| 110 | Coração de Maria |
+| 111 | Ipecaetá |
+| 112 | Irará |
+| 113 | Santa Bárbara |
+| 114 | Santanópolis |
+| 115 | Santo Estêvão |
+| 116 | Tanquinho |
+| 117 | Cabaceiras do Paraguaçu |
+| 118 | Castro Alves |
+| 119 | Governador Mangabeira |
+| 120 | Adustina |
+| 121 | Antas |
+| 122 | Banzaê |
+| 123 | Cícero Dantas |
+| 124 | Cipó |
+| 125 | Coronel João Sá |
+| 126 | Euclides da Cunha |
+| 127 | Fátima |
+| 128 | Heliópolis |
+| 129 | Jeremoabo |
+| 130 | Nova Soure |
+| 131 | Novo Triunfo |
+| 132 | Pedro Alexandre |
+| 133 | Ribeira do Amparo |
+| 134 | Ribeira do Pombal |
+| 135 | Santa Brígida |
+| 136 | Sítio do Quinto |
+| 137 | Campo Alegre de Lourdes |
+| 138 | Canudos |
+| 139 | Casa Nova |
+| 140 | Curaçá |
+| 141 | Juazeiro |
+| 142 | Pilão Arcado |
+| 143 | Remanso |
+| 144 | Sento Sé |
+| 145 | Sobradinho |
+| 146 | Uauá |
+| 147 | Brumado |
+| 148 | Candiba |
+| 149 | Contendas do Sincorá |
+| 150 | Dom Basílio |
+| 151 | Ibiassucê |
+| 152 | Ituaçu |
+| 153 | Iuiú |
+| 154 | Lagoa Real |
+| 155 | Livramento de Nossa Senhora |
+| 156 | Malhada de Pedras |
+| 157 | Pindaí |
+| 158 | Sebastião Laranjeiras |
+| 159 | Tanhaçu |
+| 160 | Araci |
+| 161 | Barrocas |
+| 162 | Biritinga |
+| 163 | Candeal |
+| 164 | Cansanção |
+| 165 | Conceição do Coité |
+| 166 | Ichu |
+| 167 | Itiúba |
+| 168 | Lamarão |
+| 169 | Monte Santo |
+| 170 | Nordestina |
+| 171 | Queimadas |
+| 172 | Quijingue |
+| 173 | Retirolândia |
+| 174 | Santa Luz |
+| 175 | São Domingos |
+| 176 | Serrinha |
+| 177 | Teofilândia |
+| 178 | Tucano |
+| 179 | Valente |
+| 180 | Cravolândia |
+| 181 | Itiruçu |
+| 182 | Lagedo do Tabocal |
+| 183 | Amargosa |
+| 184 | Elísio Medrado |
+| 185 | Irajuba |
+| 186 | Lafaiete Coutinho |
+| 187 | Maracás |
+| 188 | Nova Itarana |
+| 189 | Planaltino |
+| 190 | Santa Inês |
+| 191 | Barra |
+| 192 | Muquém do São Francisco |
+| 193 | Oliveira dos Brejinhos |
+| 194 | Paratinga |
+| 195 | Serra do Ramalho |
+| 196 | Anagé |
+| 197 | Aracatu |
+| 198 | Belo Campo |
+| 199 | Bom Jesus da Serra |
+| 200 | Caetanos |
+| 201 | Caraíbas |
+| 202 | Condeúba |
+| 203 | Cordeiros |
+| 204 | Encruzilhada |
+| 205 | Guajerú |
+| 206 | Maetinga |
+| 207 | Mirante |
+| 208 | Mortugaba |
+| 209 | Piripá |
+| 210 | Planalto |
+| 211 | Poções |
+| 212 | Presidente Jânio Quadros |
+| 213 | Ribeirão do Largo |
+| 214 | Tremedal |

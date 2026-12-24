@@ -44,8 +44,18 @@ Secretário do Meio Ambiente
 
 ## ANEXO I — ITANAGRA - SAPÉ ÁREA 49,00m² POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>601727,5</p>   </td>   <td>   <p>8654564,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>601720,5</p>   </td>   <td>   <p>8654564,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>601720,5</p>   </td>   <td>   <p>8654557,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>601727,5</p>   </td>   <td>   <p>8654557,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 601727,5 | 8654564,5 | 7,00m | 90º |
+| M 02 | 601720,5 | 8654564,5 | 7,00m | 180º |
+| M 03 | 601720,5 | 8654557,5 | 7,00m | 270º |
+| M 04 | 601727,5 | 8654557,5 | 7,00m | 360º |
 
 ## ANEXO II — ITANAGRA - VILA MARGARIDA ÁREA 49,00m² POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>604424,5</p>   </td>   <td>   <p>8627695,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>604417,5</p>   </td>   <td>   <p>8627695,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>604417,5</p>   </td>   <td>   <p>8627688,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>604424,5</p>   </td>   <td>   <p>8627688,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 604424,5 | 8627695,5 | 7,00m | 90º |
+| M 02 | 604417,5 | 8627695,5 | 7,00m | 180º |
+| M 03 | 604417,5 | 8627688,5 | 7,00m | 270º |
+| M 04 | 604424,5 | 8627688,5 | 7,00m | 360º |

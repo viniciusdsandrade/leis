@@ -47,4 +47,12 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 8.737,73m²<br> 			LOCALIDADE: Na saída de Santaluz/Queimadas, entre a Rua Projetada e a Rodovia BA-120<br> 			MUNICÍPIO: Santaluz - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>8756657,6056153</p> 			</td> 			<td> 			<p>458188,5078086</p> 			</td> 			<td> 			<p>148º8'25"</p> 			</td> 			<td> 			<p>76,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>8756718,9568073</p> 			</td> 			<td> 			<p>458127,78643964</p> 			</td> 			<td> 			<p>63º43'52"</p> 			</td> 			<td> 			<p>108,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>8756645,4107933</p> 			</td> 			<td> 			<p>458023,27634859</p> 			</td> 			<td> 			<p>157º1'23"</p> 			</td> 			<td> 			<p>75,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>8756575,724666</p> 			</td> 			<td> 			<p>458051,86890153</p> 			</td> 			<td> 			<p>116º16'8"</p> 			</td> 			<td> 			<p>121,16</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 382,63m<br> 			Área Total: 8.737,73m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 8.737,73m²<br>LOCALIDADE: Na saída de Santaluz/Queimadas, entre a Rua Projetada e a Rodovia BA-120<br>MUNICÍPIO: Santaluz - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P1</td><td>8756657,6056153</td><td>458188,5078086</td><td>148º8'25"</td><td>76,16</td></tr>
+<tr><td>P2</td><td>8756718,9568073</td><td>458127,78643964</td><td>63º43'52"</td><td>108,25</td></tr>
+<tr><td>P3</td><td>8756645,4107933</td><td>458023,27634859</td><td>157º1'23"</td><td>75,93</td></tr>
+<tr><td>P4</td><td>8756575,724666</td><td>458051,86890153</td><td>116º16'8"</td><td>121,16</td></tr>
+<tr><td colspan="5">Perímetro: 382,63m<br>Área Total: 8.737,73m²</td></tr>
+</table>

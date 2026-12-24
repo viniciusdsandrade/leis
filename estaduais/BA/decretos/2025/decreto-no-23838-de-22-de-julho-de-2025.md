@@ -51,4 +51,13 @@ Edelvino da Silva Góes Filho
 
 Secretário da Administração
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CLASSIFICAÇÃO</p> 			</td> 			<td> 			<p>VALOR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1º</p> 			</td> 			<td> 			<p>R$36.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2º</p> 			</td> 			<td> 			<p>R$25.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3º</p> 			</td> 			<td> 			<p>R$18.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4º</p> 			</td> 			<td> 			<p>R$11.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5º</p> 			</td> 			<td> 			<p>R$7.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6º ao 10º</p> 			</td> 			<td> 			<p>R$3.600,00 (por classificação)</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td></tr>
+<tr><td>CLASSIFICAÇÃO</td><td>VALOR</td></tr>
+<tr><td>1º</td><td>R$36.000,00</td></tr>
+<tr><td>2º</td><td>R$25.000,00</td></tr>
+<tr><td>3º</td><td>R$18.000,00</td></tr>
+<tr><td>4º</td><td>R$11.000,00</td></tr>
+<tr><td>5º</td><td>R$7.000,00</td></tr>
+<tr><td>6º ao 10º</td><td>R$3.600,00 (por classificação)</td></tr>
+</table>

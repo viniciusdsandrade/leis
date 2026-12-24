@@ -145,4 +145,34 @@ Recursos Ordinários Não Vinculados do Tesouro Estadual
 
 Grupos-Fonte de Recursos: 100 e 160
 
-<table> <tbody> <tr> <td colspan="3"> <p>R$ 1,00</p> </td> </tr> <tr> <td> <p><strong>Órgão</strong></p> </td> <td> <p><strong>Valor</strong></p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Casa Militar do Governador</p> </td> <td> <p>14.938.597,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Procuradoria Geral do Estado</p> </td> <td> <p>5.858.570,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Gabinete do Vice Governador</p> </td> <td> <p>377.951,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria da Administração</p> </td> <td> <p>99.896.717,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria da Agricultura, Pecuária, Irrigação, Reforma Agrária, Pesca e Aquicultura</p> </td> <td> <p>63.184.317,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria da Fazenda</p> </td> <td> <p>76.475.629,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Casa Civil</p> </td> <td> <p>10.549.345,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria da Indústria, Comércio e Mineração</p> </td> <td> <p>23.816.398,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria da Justiça, Cidadania e Direitos Humanos</p> </td> <td> <p>19.362.566,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria do Planejamento</p> </td> <td> <p>115.891.141,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria da Segurança Pública</p> </td> <td> <p>431.692.804,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria do Trabalho, Emprego, Renda e Esporte</p> </td> <td> <p>107.241.911,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria de Cultura</p> </td> <td> <p>72.185.962,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria de Infra-Estrutura</p> </td> <td> <p>56.360.880,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento Social e Combate à Pobreza</p> </td> <td> <p>51.490.410,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento Urbano</p> </td> <td> <p>91.397.517,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria do Meio Ambiente</p> </td> <td> <p>22.755.141,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria de Ciência, Tecnologia e Inovação</p> </td> <td> <p>100.370.218,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria de Relações Institucionais</p> </td> <td> <p>2.831.433,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria de Promoção da Igualdade Racial</p> </td> <td> <p>5.074.382,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento e Integração Regional</p> </td> <td> <p>12.254.794,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria de Turismo</p> </td> <td> <p>58.439.485,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Gabinete do Governador</p> </td> <td> <p>9.821.373,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria de Políticas para as Mulheres</p> </td> <td> <p>6.471.514,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria de Administração Penitenciária e Ressocialização</p> </td> <td> <p>127.749.804,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria de Comunicação Social</p> </td> <td> <p>76.451.607,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Secretaria Estadual para Assuntos da Copa do Mundo da FIFA Brasil 2014</p> </td> <td> <p>10.238.769,00</p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">R$ 1,00</td></tr>
+<tr><td><strong>Órgão</strong></td><td><strong>Valor</strong></td><td></td></tr>
+<tr><td>Casa Militar do Governador</td><td>14.938.597,00</td><td></td></tr>
+<tr><td>Procuradoria Geral do Estado</td><td>5.858.570,00</td><td></td></tr>
+<tr><td>Gabinete do Vice Governador</td><td>377.951,00</td><td></td></tr>
+<tr><td>Secretaria da Administração</td><td>99.896.717,00</td><td></td></tr>
+<tr><td>Secretaria da Agricultura, Pecuária, Irrigação, Reforma Agrária, Pesca e Aquicultura</td><td>63.184.317,00</td><td></td></tr>
+<tr><td>Secretaria da Fazenda</td><td>76.475.629,00</td><td></td></tr>
+<tr><td>Casa Civil</td><td>10.549.345,00</td><td></td></tr>
+<tr><td>Secretaria da Indústria, Comércio e Mineração</td><td>23.816.398,00</td><td></td></tr>
+<tr><td>Secretaria da Justiça, Cidadania e Direitos Humanos</td><td>19.362.566,00</td><td></td></tr>
+<tr><td>Secretaria do Planejamento</td><td>115.891.141,00</td><td></td></tr>
+<tr><td>Secretaria da Segurança Pública</td><td>431.692.804,00</td><td></td></tr>
+<tr><td>Secretaria do Trabalho, Emprego, Renda e Esporte</td><td>107.241.911,00</td><td></td></tr>
+<tr><td>Secretaria de Cultura</td><td>72.185.962,00</td><td></td></tr>
+<tr><td>Secretaria de Infra-Estrutura</td><td>56.360.880,00</td><td></td></tr>
+<tr><td>Secretaria de Desenvolvimento Social e Combate à Pobreza</td><td>51.490.410,00</td><td></td></tr>
+<tr><td>Secretaria de Desenvolvimento Urbano</td><td>91.397.517,00</td><td></td></tr>
+<tr><td>Secretaria do Meio Ambiente</td><td>22.755.141,00</td><td></td></tr>
+<tr><td>Secretaria de Ciência, Tecnologia e Inovação</td><td>100.370.218,00</td><td></td></tr>
+<tr><td>Secretaria de Relações Institucionais</td><td>2.831.433,00</td><td></td></tr>
+<tr><td>Secretaria de Promoção da Igualdade Racial</td><td>5.074.382,00</td><td></td></tr>
+<tr><td>Secretaria de Desenvolvimento e Integração Regional</td><td>12.254.794,00</td><td></td></tr>
+<tr><td>Secretaria de Turismo</td><td>58.439.485,00</td><td></td></tr>
+<tr><td>Gabinete do Governador</td><td>9.821.373,00</td><td></td></tr>
+<tr><td>Secretaria de Políticas para as Mulheres</td><td>6.471.514,00</td><td></td></tr>
+<tr><td>Secretaria de Administração Penitenciária e Ressocialização</td><td>127.749.804,00</td><td></td></tr>
+<tr><td>Secretaria de Comunicação Social</td><td>76.451.607,00</td><td></td></tr>
+<tr><td>Secretaria Estadual para Assuntos da Copa do Mundo da FIFA Brasil 2014</td><td>10.238.769,00</td><td></td></tr>
+</table>

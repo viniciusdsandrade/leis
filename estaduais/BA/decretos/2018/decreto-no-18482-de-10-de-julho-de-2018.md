@@ -48,4 +48,36 @@ Bruno Dauster
 
 Secretário da Casa Civil
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO</p> </td> </tr> <tr> <td> <p>Nº</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>TERRITÓRIO DE IDENTIDADE</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>Anagé</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>Aracatu</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>Belo Campo</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>Boa Nova</p> </td> <td> <p>Médio Rio de Contas</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>Bom Jesus da Serra</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>Caetanos</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>Cândido Sales</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>Caraíbas</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>Carinhanha</p> </td> <td> <p>Velho Chico</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>Condeúba</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>Cordeiros</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>Coribe</p> </td> <td> <p>Bacia do Rio Corrente</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>Encruzilhada</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>Guajeru</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>Iuiú</p> </td> <td> <p>Sertão Produtivo</p> </td> </tr> <tr> <td> <p>16</p> </td> <td> <p>Jacaraci</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>Licínio de Almeida</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>18</p> </td> <td> <p>Maetinga</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>19</p> </td> <td> <p>Malhada</p> </td> <td> <p>Velho Chico</p> </td> </tr> <tr> <td> <p>20</p> </td> <td> <p>Mirante</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>21</p> </td> <td> <p>Piripá</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>22</p> </td> <td> <p>Planalto</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>23</p> </td> <td> <p>Poções</p> </td> <td> <p>Médio Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>24</p> </td> <td> <p>Sebastião Laranjeiras</p> </td> <td> <p>Sertão Produtivo</p> </td> </tr> <tr> <td> <p>25</p> </td> <td> <p>Tanhaçu</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>26</p> </td> <td> <p>Tremedal</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> <tr> <td> <p>27</p> </td> <td> <p>Urandi</p> </td> <td> <p>Sertão Produtivo</p> </td> </tr> <tr> <td> <p><em>28</em></p> </td> <td> <p><em>Presidente Jânio Quadros</em></p> </td> <td> <p><em>Sudoeste Baiano</em></p> </td> </tr> <tr> <td> <p>29</p> </td> <td> <p>Vitória da Conquista</p> </td> <td> <p>Sudoeste Baiano</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td>Nº</td><td>MUNICÍPIO</td><td>TERRITÓRIO DE IDENTIDADE</td></tr>
+<tr><td>1</td><td>Anagé</td><td>Sudoeste Baiano</td></tr>
+<tr><td>2</td><td>Aracatu</td><td>Sudoeste Baiano</td></tr>
+<tr><td>3</td><td>Belo Campo</td><td>Sudoeste Baiano</td></tr>
+<tr><td>4</td><td>Boa Nova</td><td>Médio Rio de Contas</td></tr>
+<tr><td>5</td><td>Bom Jesus da Serra</td><td>Sudoeste Baiano</td></tr>
+<tr><td>6</td><td>Caetanos</td><td>Sudoeste Baiano</td></tr>
+<tr><td>7</td><td>Cândido Sales</td><td>Sudoeste Baiano</td></tr>
+<tr><td>8</td><td>Caraíbas</td><td>Sudoeste Baiano</td></tr>
+<tr><td>9</td><td>Carinhanha</td><td>Velho Chico</td></tr>
+<tr><td>10</td><td>Condeúba</td><td>Sudoeste Baiano</td></tr>
+<tr><td>11</td><td>Cordeiros</td><td>Sudoeste Baiano</td></tr>
+<tr><td>12</td><td>Coribe</td><td>Bacia do Rio Corrente</td></tr>
+<tr><td>13</td><td>Encruzilhada</td><td>Sudoeste Baiano</td></tr>
+<tr><td>14</td><td>Guajeru</td><td>Sudoeste Baiano</td></tr>
+<tr><td>15</td><td>Iuiú</td><td>Sertão Produtivo</td></tr>
+<tr><td>16</td><td>Jacaraci</td><td>Sudoeste Baiano</td></tr>
+<tr><td>17</td><td>Licínio de Almeida</td><td>Sudoeste Baiano</td></tr>
+<tr><td>18</td><td>Maetinga</td><td>Sudoeste Baiano</td></tr>
+<tr><td>19</td><td>Malhada</td><td>Velho Chico</td></tr>
+<tr><td>20</td><td>Mirante</td><td>Sudoeste Baiano</td></tr>
+<tr><td>21</td><td>Piripá</td><td>Sudoeste Baiano</td></tr>
+<tr><td>22</td><td>Planalto</td><td>Sudoeste Baiano</td></tr>
+<tr><td>23</td><td>Poções</td><td>Médio Sudoeste Baiano</td></tr>
+<tr><td>24</td><td>Sebastião Laranjeiras</td><td>Sertão Produtivo</td></tr>
+<tr><td>25</td><td>Tanhaçu</td><td>Sudoeste Baiano</td></tr>
+<tr><td>26</td><td>Tremedal</td><td>Sudoeste Baiano</td></tr>
+<tr><td>27</td><td>Urandi</td><td>Sertão Produtivo</td></tr>
+<tr><td><em>28</em></td><td><em>Presidente Jânio Quadros</em></td><td><em>Sudoeste Baiano</em></td></tr>
+<tr><td>29</td><td>Vitória da Conquista</td><td>Sudoeste Baiano</td></tr>
+</table>

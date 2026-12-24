@@ -142,6 +142,35 @@ CARLOS MEIRELLES
 
 Republicado por haver saldo com incorreção.
 
-<table> <tbody> <tr> <td colspan="2"> <p>ANEXO I</p> </td> </tr> <tr> <td colspan="2"> <p>1. DESEMPENHO ARTÍSTICO</p> </td> </tr> <tr> <td> <p>Nível Técnico</p> </td> <td> <p>de 0 a 60 pontos</p> </td> </tr> <tr> <td> <p>Nível Interpretativo</p> </td> <td> <p>de 0 a 60 pontos</p> </td> </tr> <tr> <td> <p>Rendimento em aulas e ensaios</p> </td> <td> <p>de 0 a 60 pontos</p> </td> </tr> <tr> <td> <p>Rendimento Cênico</p> </td> <td> <p>de 0 a 60 pontos</p> </td> </tr> <tr> <td> <p>Comportamento disciplinar</p> </td> <td> <p>de 0 a 60 pontos</p> </td> </tr> <tr> <td> <p>2. SOLOS</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>I - 10 desempenhos de solo C ou 3 desempenhos de solo B ou 1 desempenho de solo A</p> </td> <td> <p>35 pontos</p> </td> </tr> <tr> <td> <p>II - 15 desempenhos de solo C ou 6 desempenhos de solo B ou 2 desempenhos de solo A</p> </td> <td> <p>70 pontos</p> </td> </tr> <tr> <td> <p>III - 20 desempenhos de solo C ou 9 desempenhos de solo B ou 3 desempenhos de solo A</p> </td> <td> <p>100 pontos</p> </td> </tr> <tr> <td colspan="2"> <p>3. PARTICIPAÇÃO EM PROJETOS</p> </td> </tr> <tr> <td> <p>Ate 2 projetos</p> </td> <td> <p>25 pontos</p> </td> </tr> <tr> <td> <p>Acima de 2 projetos</p> </td> <td> <p>50 pontos</p> </td> </tr> <tr> <td> <p>4. DESEMPENHO DE OUTRAS FUNÇÕES</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="2"> <p>Em função de Assistente de Coreografia</p> </td> </tr> <tr> <td> <p>Ate 6 meses</p> </td> <td> <p>20 pontos</p> </td> </tr> <tr> <td> <p>Acima de 6 meses</p> </td> <td> <p>50 pontos</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO I</td></tr>
+<tr><td colspan="2">1. DESEMPENHO ARTÍSTICO</td></tr>
+<tr><td>Nível Técnico</td><td>de 0 a 60 pontos</td></tr>
+<tr><td>Nível Interpretativo</td><td>de 0 a 60 pontos</td></tr>
+<tr><td>Rendimento em aulas e ensaios</td><td>de 0 a 60 pontos</td></tr>
+<tr><td>Rendimento Cênico</td><td>de 0 a 60 pontos</td></tr>
+<tr><td>Comportamento disciplinar</td><td>de 0 a 60 pontos</td></tr>
+<tr><td>2. SOLOS</td><td></td></tr>
+<tr><td>I - 10 desempenhos de solo C ou 3 desempenhos de solo B ou 1 desempenho de solo A</td><td>35 pontos</td></tr>
+<tr><td>II - 15 desempenhos de solo C ou 6 desempenhos de solo B ou 2 desempenhos de solo A</td><td>70 pontos</td></tr>
+<tr><td>III - 20 desempenhos de solo C ou 9 desempenhos de solo B ou 3 desempenhos de solo A</td><td>100 pontos</td></tr>
+<tr><td colspan="2">3. PARTICIPAÇÃO EM PROJETOS</td></tr>
+<tr><td>Ate 2 projetos</td><td>25 pontos</td></tr>
+<tr><td>Acima de 2 projetos</td><td>50 pontos</td></tr>
+<tr><td>4. DESEMPENHO DE OUTRAS FUNÇÕES</td><td></td></tr>
+<tr><td colspan="2">Em função de Assistente de Coreografia</td></tr>
+<tr><td>Ate 6 meses</td><td>20 pontos</td></tr>
+<tr><td>Acima de 6 meses</td><td>50 pontos</td></tr>
+</table>
 
-<table> <tbody> <tr> <td> <p>ANEXO II<br> DESEMPENHO ESPECÍFICO</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="2"> <p>1 - DESEMPENHO ARTÍSTICO DE CÂMARA</p> </td> </tr> <tr> <td> <p>Até 5 apresentações</p> </td> <td> <p>350 pontos</p> </td> </tr> <tr> <td> <p>Acima de 5 apresentações</p> </td> <td> <p>375 pontos</p> </td> </tr> <tr> <td colspan="2"> <p>2 - DESEMPENHO COMO SPALLA E REGENTE EM OUTRAS</p> </td> </tr> <tr> <td> <p>ORQUESTRAS SINFÔNICAS</p> </td> <td> <p>50 pontos</p> </td> </tr> <tr> <td colspan="2"> <p>3 - POSIÇÃO NA ORQUESTRA HÃ MAIS DE 1 ANO</p> </td> </tr> <tr> <td> <p>1a. Estante ou Podium</p> </td> <td> <p>75 pontos para o responsável pelo desempenho do naipe</p> </td> </tr> <tr> <td> <p>Para o substituto pelo desempenho do naipe</p> </td> <td> <p>25 pontos</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ANEXO II<br>DESEMPENHO ESPECÍFICO</td><td></td></tr>
+<tr><td colspan="2">1 - DESEMPENHO ARTÍSTICO DE CÂMARA</td></tr>
+<tr><td>Até 5 apresentações</td><td>350 pontos</td></tr>
+<tr><td>Acima de 5 apresentações</td><td>375 pontos</td></tr>
+<tr><td colspan="2">2 - DESEMPENHO COMO SPALLA E REGENTE EM OUTRAS</td></tr>
+<tr><td>ORQUESTRAS SINFÔNICAS</td><td>50 pontos</td></tr>
+<tr><td colspan="2">3 - POSIÇÃO NA ORQUESTRA HÃ MAIS DE 1 ANO</td></tr>
+<tr><td>1a. Estante ou Podium</td><td>75 pontos para o responsável pelo desempenho do naipe</td></tr>
+<tr><td>Para o substituto pelo desempenho do naipe</td><td>25 pontos</td></tr>
+</table>

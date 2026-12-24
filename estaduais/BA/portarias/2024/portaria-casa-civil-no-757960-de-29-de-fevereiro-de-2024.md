@@ -17,4 +17,6 @@ PORTARIA Nº 00757960 DE 29 DE FEVEREIRO DE 2024
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL**, no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994, resolve averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) CASA CIVIL, o tempo de serviço prestado à Administração Pública:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Poder/Esfera</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92110011</p> 			</td> 			<td> 			<p>Ricardo Pereira da Silva</p> 			</td> 			<td> 			<p>Assistente II</p> 			</td> 			<td> 			<p>EDBA</p> 			</td> 			<td> 			<p>Executivo/Estado</p> 			</td> 			<td> 			<p>26.06.2015</p> 			</td> 			<td> 			<p>31.08.2016</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim |
+| --- | --- | --- | --- | --- | --- | --- |
+| 92110011 | Ricardo Pereira da Silva | Assistente II | EDBA | Executivo/Estado | 26.06.2015 | 31.08.2016 |

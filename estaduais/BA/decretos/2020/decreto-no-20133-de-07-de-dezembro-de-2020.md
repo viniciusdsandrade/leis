@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			IMÓVEL: Estação de Tratamento de Água de Barreiras<br> 			MUNICÍPIO: Barreiras - Bahia<br> 			LOCALIDADE: Lotes 37 e 78 do Plano 2, do Loteamento Chácaras Candeias.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>494.693,6163</p> 			</td> 			<td> 			<p>8.660.256,8045</p> 			</td> 			<td> 			<p>64°20'15"</p> 			</td> 			<td> 			<p>    50,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>494.738,6843</p> 			</td> 			<td> 			<p>8.660.278,4578</p> 			</td> 			<td> 			<p>334°20'15"</p> 			</td> 			<td> 			<p>  200,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>494.652,0700</p> 			</td> 			<td> 			<p>8.660.458,7300</p> 			</td> 			<td> 			<p>244°20'14"</p> 			</td> 			<td> 			<p>    50,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>494.607,0020</p> 			</td> 			<td> 			<p>8.660.437,0764</p> 			</td> 			<td> 			<p>154°20'15"</p> 			</td> 			<td> 			<p>  200,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 10.000,00m²<br> 			Perímetro: 500,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>IMÓVEL: Estação de Tratamento de Água de Barreiras<br>MUNICÍPIO: Barreiras - Bahia<br>LOCALIDADE: Lotes 37 e 78 do Plano 2, do Loteamento Chácaras Candeias.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>494.693,6163</td><td>8.660.256,8045</td><td>64°20'15"</td><td>50,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>494.738,6843</td><td>8.660.278,4578</td><td>334°20'15"</td><td>200,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>494.652,0700</td><td>8.660.458,7300</td><td>244°20'14"</td><td>50,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>494.607,0020</td><td>8.660.437,0764</td><td>154°20'15"</td><td>200,00</td></tr>
+<tr><td colspan="6">Área: 10.000,00m²<br>Perímetro: 500,00m</td></tr>
+</table>

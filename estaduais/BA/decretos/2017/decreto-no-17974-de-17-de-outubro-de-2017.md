@@ -45,12 +45,80 @@ Isabella Paim Andrade
 
 Secretária da Educação em exercício
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ANEXO I (</strong>Redação de acordo com o Decreto nº 19.048 de 29 de maio de 2019.)<br> OBJETO: UNIDADE ESCOLAR BAIRRO DE VILA CANÁRIA<br> ÁREA: 10.695,23m²<br> LOCALIDADE: RUA DIREITA DO YPIRANGA, S/N, VILA CANÁRIA<br> MUNICÍPIO: SALVADOR</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord.Norte</p> </td> <td> <p>Coord.Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância  </p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>(m)</p> </td> <td> <p>(m)</p> </td> <td> <p></p> </td> <td> <p>(m)</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>8.572.461,430</p> </td> <td> <p>560.345,080</p> </td> <td> <p>0°47'28,78"</p> </td> <td> <p>3,62</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>8.572.465,050</p> </td> <td> <p>560.345,130</p> </td> <td> <p>45°09'14,26"</p> </td> <td> <p>135,94</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>8.572.560,916</p> </td> <td> <p>560.441,513</p> </td> <td> <p>133°56'10,08"</p> </td> <td> <p>40,22</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>8.572.533,006</p> </td> <td> <p>560.470,479</p> </td> <td> <p>191°01'46,00"</p> </td> <td> <p>25,45</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>8.572.508,029</p> </td> <td> <p>560.465,611</p> </td> <td> <p>148°30'45,18"</p> </td> <td> <p>19,86</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>8.572.491,096</p> </td> <td> <p>560.475,982</p> </td> <td> <p>191°25'37,83"</p> </td> <td> <p>20,30</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>8.572.471,199</p> </td> <td> <p>560.471,961</p> </td> <td> <p>199°02'17,08"</p> </td> <td> <p>31,80</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>8.572.441,142</p> </td> <td> <p>560.461,589</p> </td> <td> <p>175°00'22,55"</p> </td> <td> <p>21,88</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>8.572.419,341</p> </td> <td> <p>560.463,494</p> </td> <td> <p>289°49'01,73"</p> </td> <td> <p>24,97</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>8.572.427,807</p> </td> <td> <p>560.439,999</p> </td> <td> <p>236°39'32,46"</p> </td> <td> <p>19,26</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>8.572.417,224</p> </td> <td> <p>560.423,912</p> </td> <td> <p>279°30'38,47"</p> </td> <td> <p>22,90</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>8.572.421,009</p> </td> <td> <p>560.401,323</p> </td> <td> <p>350°31'14,89"</p> </td> <td> <p>15,69</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>8.572.436,480</p> </td> <td> <p>560.398,740</p> </td> <td> <p>294°56'12,33"</p> </td> <td> <p>59,18</p> </td> </tr> <tr> <td colspan="5"> <p>Área: 10.695,23m²<br> Perímetro: 441,07m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO I (</strong>Redação de acordo com o Decreto nº 19.048 de 29 de maio de 2019.)<br>OBJETO: UNIDADE ESCOLAR BAIRRO DE VILA CANÁRIA<br>ÁREA: 10.695,23m²<br>LOCALIDADE: RUA DIREITA DO YPIRANGA, S/N, VILA CANÁRIA<br>MUNICÍPIO: SALVADOR</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte</td><td>Coord.Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td><td></td><td>(m)</td></tr>
+<tr><td>1</td><td>8.572.461,430</td><td>560.345,080</td><td>0°47'28,78"</td><td>3,62</td></tr>
+<tr><td>2</td><td>8.572.465,050</td><td>560.345,130</td><td>45°09'14,26"</td><td>135,94</td></tr>
+<tr><td>3</td><td>8.572.560,916</td><td>560.441,513</td><td>133°56'10,08"</td><td>40,22</td></tr>
+<tr><td>4</td><td>8.572.533,006</td><td>560.470,479</td><td>191°01'46,00"</td><td>25,45</td></tr>
+<tr><td>5</td><td>8.572.508,029</td><td>560.465,611</td><td>148°30'45,18"</td><td>19,86</td></tr>
+<tr><td>6</td><td>8.572.491,096</td><td>560.475,982</td><td>191°25'37,83"</td><td>20,30</td></tr>
+<tr><td>7</td><td>8.572.471,199</td><td>560.471,961</td><td>199°02'17,08"</td><td>31,80</td></tr>
+<tr><td>8</td><td>8.572.441,142</td><td>560.461,589</td><td>175°00'22,55"</td><td>21,88</td></tr>
+<tr><td>9</td><td>8.572.419,341</td><td>560.463,494</td><td>289°49'01,73"</td><td>24,97</td></tr>
+<tr><td>10</td><td>8.572.427,807</td><td>560.439,999</td><td>236°39'32,46"</td><td>19,26</td></tr>
+<tr><td>11</td><td>8.572.417,224</td><td>560.423,912</td><td>279°30'38,47"</td><td>22,90</td></tr>
+<tr><td>12</td><td>8.572.421,009</td><td>560.401,323</td><td>350°31'14,89"</td><td>15,69</td></tr>
+<tr><td>13</td><td>8.572.436,480</td><td>560.398,740</td><td>294°56'12,33"</td><td>59,18</td></tr>
+<tr><td colspan="5">Área: 10.695,23m²<br>Perímetro: 441,07m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ANEXO II</strong><br> OBJETO: UNIDADE ESCOLAR BAIRRO DE SÃO CRISTÓVÃO<br> ÁREA: 5.296,320m²<br> LOCALIDADE: RUA PEDRO CACHOEIRA, SÃO CRISTÓVÃO<br> MUNICÍPIO: SALVADOR</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord.Norte</p> </td> <td> <p>Coord.Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td>  </td> <td> <p>(m)</p> </td> <td> <p>(m)</p> </td> <td>  </td> <td> <p>(m)</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>8.572.570,993</p> </td> <td> <p>569.962,140</p> </td> <td> <p>93°23'12"</p> </td> <td> <p>48,662</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>8.572.568,118</p> </td> <td> <p>570.010,718</p> </td> <td> <p>98°26'43"</p> </td> <td> <p>26,661</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>8.572.564,203</p> </td> <td> <p>570.037,089</p> </td> <td> <p>197°11'57"</p> </td> <td> <p>41,640</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>8.572.524,425</p> </td> <td> <p>570.024,777</p> </td> <td> <p>199°06'02"</p> </td> <td> <p>36,428</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>8.572.490,002</p> </td> <td> <p>570.012,856</p> </td> <td> <p>306°08'33"</p> </td> <td> <p>7,355</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>8.572.494,340</p> </td> <td> <p>570.006,917</p> </td> <td> <p>301°48'18"</p> </td> <td> <p>16,529</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>8.572.503,051</p> </td> <td> <p>569.992,870</p> </td> <td> <p>206°30'32"</p> </td> <td> <p>23,518</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>8.572.482,006</p> </td> <td> <p>569.982,373</p> </td> <td> <p>304°00'40"</p> </td> <td> <p>41,966</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>8.572.505,480</p> </td> <td> <p>569.947,586</p> </td> <td> <p>12°29'28"</p> </td> <td> <p>16,288</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>8.572.521,383</p> </td> <td> <p>569.951,109</p> </td> <td> <p>8°58'06"</p> </td> <td> <p>12,845</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>8.572.534,071</p> </td> <td> <p>569.953,111</p> </td> <td> <p>91°10'42"</p> </td> <td> <p>2,228</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>8.572.534,025</p> </td> <td> <p>569.955,339</p> </td> <td> <p>7°52'15"</p> </td> <td> <p>2,590</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>8.572.536,591</p> </td> <td> <p>569.955,694</p> </td> <td> <p>97°09'31"</p> </td> <td> <p>5,412</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>8.572.535,917</p> </td> <td> <p>569.961,064</p> </td> <td> <p>1°45'29"</p> </td> <td> <p>35,093</p> </td> </tr> <tr> <td> <p>Perímetro:</p> </td> <td> <p>317,216m</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>Área total:</p> </td> <td> <p>5.296,320m²</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO II</strong><br>OBJETO: UNIDADE ESCOLAR BAIRRO DE SÃO CRISTÓVÃO<br>ÁREA: 5.296,320m²<br>LOCALIDADE: RUA PEDRO CACHOEIRA, SÃO CRISTÓVÃO<br>MUNICÍPIO: SALVADOR</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte</td><td>Coord.Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td><td></td><td>(m)</td></tr>
+<tr><td>1</td><td>8.572.570,993</td><td>569.962,140</td><td>93°23'12"</td><td>48,662</td></tr>
+<tr><td>2</td><td>8.572.568,118</td><td>570.010,718</td><td>98°26'43"</td><td>26,661</td></tr>
+<tr><td>3</td><td>8.572.564,203</td><td>570.037,089</td><td>197°11'57"</td><td>41,640</td></tr>
+<tr><td>4</td><td>8.572.524,425</td><td>570.024,777</td><td>199°06'02"</td><td>36,428</td></tr>
+<tr><td>5</td><td>8.572.490,002</td><td>570.012,856</td><td>306°08'33"</td><td>7,355</td></tr>
+<tr><td>6</td><td>8.572.494,340</td><td>570.006,917</td><td>301°48'18"</td><td>16,529</td></tr>
+<tr><td>7</td><td>8.572.503,051</td><td>569.992,870</td><td>206°30'32"</td><td>23,518</td></tr>
+<tr><td>8</td><td>8.572.482,006</td><td>569.982,373</td><td>304°00'40"</td><td>41,966</td></tr>
+<tr><td>9</td><td>8.572.505,480</td><td>569.947,586</td><td>12°29'28"</td><td>16,288</td></tr>
+<tr><td>10</td><td>8.572.521,383</td><td>569.951,109</td><td>8°58'06"</td><td>12,845</td></tr>
+<tr><td>11</td><td>8.572.534,071</td><td>569.953,111</td><td>91°10'42"</td><td>2,228</td></tr>
+<tr><td>12</td><td>8.572.534,025</td><td>569.955,339</td><td>7°52'15"</td><td>2,590</td></tr>
+<tr><td>13</td><td>8.572.536,591</td><td>569.955,694</td><td>97°09'31"</td><td>5,412</td></tr>
+<tr><td>14</td><td>8.572.535,917</td><td>569.961,064</td><td>1°45'29"</td><td>35,093</td></tr>
+<tr><td>Perímetro:</td><td>317,216m</td><td></td><td></td><td></td></tr>
+<tr><td>Área total:</td><td>5.296,320m²</td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ANEXO III</strong><br> OBJETO: UNIDADE ESCOLAR LOCALIDADE DE VIA DE BRONZE<br> ÁREA: 7.200,000m²<br> LOCALIDADE: VIA BRONZE, BAIRRO DE MORADA DA LAGOA<br> MUNICÍPIO: SALVADOR</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord.Norte</p> </td> <td> <p>Coord.Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td>  </td> <td> <p>(m)</p> </td> <td> <p>(m)</p> </td> <td>  </td> <td> <p>(m)</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>8.579.854,807</p> </td> <td> <p>559.328,168</p> </td> <td> <p>99°22'09"</p> </td> <td> <p>60,000</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>8.579.845,039</p> </td> <td> <p>559.387,368</p> </td> <td> <p>189°22'09"</p> </td> <td> <p>120,000</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>8.579.726,640</p> </td> <td> <p>559.367,833</p> </td> <td> <p>279°22'09"</p> </td> <td> <p>60,000</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>8.579.736,408</p> </td> <td> <p>559.308,633</p> </td> <td> <p>9°22'09"</p> </td> <td> <p>120,000</p> </td> </tr> <tr> <td> <p>Perímetro:</p> </td> <td> <p>360,000m</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>Área total:</p> </td> <td> <p>7.200,000m²</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO III</strong><br>OBJETO: UNIDADE ESCOLAR LOCALIDADE DE VIA DE BRONZE<br>ÁREA: 7.200,000m²<br>LOCALIDADE: VIA BRONZE, BAIRRO DE MORADA DA LAGOA<br>MUNICÍPIO: SALVADOR</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte</td><td>Coord.Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td><td></td><td>(m)</td></tr>
+<tr><td>1</td><td>8.579.854,807</td><td>559.328,168</td><td>99°22'09"</td><td>60,000</td></tr>
+<tr><td>2</td><td>8.579.845,039</td><td>559.387,368</td><td>189°22'09"</td><td>120,000</td></tr>
+<tr><td>3</td><td>8.579.726,640</td><td>559.367,833</td><td>279°22'09"</td><td>60,000</td></tr>
+<tr><td>4</td><td>8.579.736,408</td><td>559.308,633</td><td>9°22'09"</td><td>120,000</td></tr>
+<tr><td>Perímetro:</td><td>360,000m</td><td></td><td></td><td></td></tr>
+<tr><td>Área total:</td><td>7.200,000m²</td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ANEXO IV</strong><br> OBJETO: UNIDADE ESCOLAR DE NOVO TRIUNFO<br> ÁREA: 6.300,000m²<br> LOCALIDADE: RUA DA JAQUEIRA, Nº 86, CENTRO<br> MUNICÍPIO: NOVO TRIUNFO</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord.Norte</p> </td> <td> <p>Coord.Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td>  </td> <td> <p>(m)</p> </td> <td> <p>(m)</p> </td> <td>  </td> <td> <p>(m)</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>8.856.929,373</p> </td> <td> <p>563.599,825</p> </td> <td> <p>107°58'52"</p> </td> <td> <p>70,000</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>8.856.907,764</p> </td> <td> <p>563.666,406</p> </td> <td> <p>197°58'52"</p> </td> <td> <p>90,000</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>8.856.822,160</p> </td> <td> <p>563.638,623</p> </td> <td> <p>287°58'52"</p> </td> <td> <p>70,000</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>8.856.843,769</p> </td> <td> <p>563.572,042</p> </td> <td> <p>17°58'52"</p> </td> <td> <p>90,000</p> </td> </tr> <tr> <td> <p>Perímetro:</p> </td> <td> <p>320,000m</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>Área total:</p> </td> <td> <p>6.300,000m²</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO IV</strong><br>OBJETO: UNIDADE ESCOLAR DE NOVO TRIUNFO<br>ÁREA: 6.300,000m²<br>LOCALIDADE: RUA DA JAQUEIRA, Nº 86, CENTRO<br>MUNICÍPIO: NOVO TRIUNFO</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte</td><td>Coord.Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td><td></td><td>(m)</td></tr>
+<tr><td>1</td><td>8.856.929,373</td><td>563.599,825</td><td>107°58'52"</td><td>70,000</td></tr>
+<tr><td>2</td><td>8.856.907,764</td><td>563.666,406</td><td>197°58'52"</td><td>90,000</td></tr>
+<tr><td>3</td><td>8.856.822,160</td><td>563.638,623</td><td>287°58'52"</td><td>70,000</td></tr>
+<tr><td>4</td><td>8.856.843,769</td><td>563.572,042</td><td>17°58'52"</td><td>90,000</td></tr>
+<tr><td>Perímetro:</td><td>320,000m</td><td></td><td></td><td></td></tr>
+<tr><td>Área total:</td><td>6.300,000m²</td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ANEXO V</strong><br> OBJETO: UNIDADE ESCOLAR LOCALIDADE DE MONTE GORDO<br> ÁREA: 5.400,000m²<br> LOCALIDADE: MONTE GORDO<br> MUNICÍPIO: CAMAÇARI</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord.Norte</p> </td> <td> <p>Coord.Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td>  </td> <td> <p>(m)</p> </td> <td> <p>(m)</p> </td> <td>  </td> <td> <p>(m)</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>8.600.267,542</p> </td> <td> <p>596.937,798</p> </td> <td> <p>229°33'52"</p> </td> <td> <p>90,000</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>8.600.209,169</p> </td> <td> <p>596.869,296</p> </td> <td> <p>319°33'52"</p> </td> <td> <p>60,000</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>8.600.254,837</p> </td> <td> <p>596.830,380</p> </td> <td> <p>49°33'52"</p> </td> <td> <p>90,000</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>8.600.313,210</p> </td> <td> <p>596.898,883</p> </td> <td> <p>139°33'52"</p> </td> <td> <p>60,000</p> </td> </tr> <tr> <td> <p>Perímetro:</p> </td> <td> <p>300,000m</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td> <p>Área total:</p> </td> <td> <p>5.400,000m²</p> </td> <td>  </td> <td>  </td> <td>  </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO V</strong><br>OBJETO: UNIDADE ESCOLAR LOCALIDADE DE MONTE GORDO<br>ÁREA: 5.400,000m²<br>LOCALIDADE: MONTE GORDO<br>MUNICÍPIO: CAMAÇARI</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte</td><td>Coord.Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td><td></td><td>(m)</td></tr>
+<tr><td>1</td><td>8.600.267,542</td><td>596.937,798</td><td>229°33'52"</td><td>90,000</td></tr>
+<tr><td>2</td><td>8.600.209,169</td><td>596.869,296</td><td>319°33'52"</td><td>60,000</td></tr>
+<tr><td>3</td><td>8.600.254,837</td><td>596.830,380</td><td>49°33'52"</td><td>90,000</td></tr>
+<tr><td>4</td><td>8.600.313,210</td><td>596.898,883</td><td>139°33'52"</td><td>60,000</td></tr>
+<tr><td>Perímetro:</td><td>300,000m</td><td></td><td></td><td></td></tr>
+<tr><td>Área total:</td><td>5.400,000m²</td><td></td><td></td><td></td></tr>
+</table>

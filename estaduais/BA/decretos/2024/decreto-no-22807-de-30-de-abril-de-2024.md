@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Centro de Reservação de Água<br> 			MUNICÍPIO: Mata de São João – Bahia<br> 			LOCALIDADE: Via Tronco I, Loteamento Quintas do Castelo da Torre - 1ª Etapa, Quadra 08, Lote 20 - Açu da Torre<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>605.423,9450</p> 			</td> 			<td> 			<p>8.611.776,9410</p> 			</td> 			<td> 			<p>32°14'33''</p> 			</td> 			<td> 			<p>154,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>605.506,1050</p> 			</td> 			<td> 			<p>8.611.907,1940</p> 			</td> 			<td> 			<p>116°22'09''</p> 			</td> 			<td> 			<p>39,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>605.541,4950</p> 			</td> 			<td> 			<p>8.611.889,6500</p> 			</td> 			<td> 			<p>203°53'33''</p> 			</td> 			<td> 			<p>146,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>605.482,3460</p> 			</td> 			<td> 			<p>8.611.756,1260</p> 			</td> 			<td> 			<p>289°37'00''</p> 			</td> 			<td> 			<p>62,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 7.540,00m²<br> 			Perímetro: 401,54m<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Centro de Reservação de Água<br>MUNICÍPIO: Mata de São João – Bahia<br>LOCALIDADE: Via Tronco I, Loteamento Quintas do Castelo da Torre - 1ª Etapa, Quadra 08, Lote 20 - Açu da Torre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>605.423,9450</td><td>8.611.776,9410</td><td>32°14'33''</td><td>154,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>605.506,1050</td><td>8.611.907,1940</td><td>116°22'09''</td><td>39,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>605.541,4950</td><td>8.611.889,6500</td><td>203°53'33''</td><td>146,04</td></tr>
+<tr><td>V4</td><td>V1</td><td>605.482,3460</td><td>8.611.756,1260</td><td>289°37'00''</td><td>62,00</td></tr>
+<tr><td colspan="6">Área: 7.540,00m²<br>Perímetro: 401,54m</td></tr>
+</table>

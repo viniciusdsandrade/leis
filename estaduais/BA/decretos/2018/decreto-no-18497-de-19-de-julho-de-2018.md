@@ -52,7 +52,12 @@ MUNICÍPIO: Prado - Bahia
 
 LOCALIDADE: Rodovia Prado - Itamaraju, Residencial Village.
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>P1</p> </td> <td> <p>P2</p> </td> <td> <p>8.085.229,4530</p> </td> <td> <p>473.920,6760</p> </td> <td> <p>244°00'00"</p> </td> <td> <p>112,00</p> </td> </tr> <tr> <td> <p>P2</p> </td> <td> <p>P3</p> </td> <td> <p>8.085.236,1590</p> </td> <td> <p>473.916,3150</p> </td> <td> <p>327°00'00"</p> </td> <td> <p>8,00</p> </td> </tr> <tr> <td> <p>P3</p> </td> <td> <p>P4</p> </td> <td> <p>8.085.283,3530</p> </td> <td> <p>474.014,8190</p> </td> <td> <p>64°00'00"</p> </td> <td> <p>112,00</p> </td> </tr> <tr> <td> <p>P4</p> </td> <td> <p>P1</p> </td> <td> <p>8.085.276,6470</p> </td> <td> <p>474.019,1810</p> </td> <td> <p>147°00'00"</p> </td> <td> <p>8,00</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Leste (m) | Azimute | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| P1 | P2 | 8.085.229,4530 | 473.920,6760 | 244°00'00" | 112,00 |
+| P2 | P3 | 8.085.236,1590 | 473.916,3150 | 327°00'00" | 8,00 |
+| P3 | P4 | 8.085.283,3530 | 474.014,8190 | 64°00'00" | 112,00 |
+| P4 | P1 | 8.085.276,6470 | 474.019,1810 | 147°00'00" | 8,00 |
 
 Área Total: 896,00m²
 

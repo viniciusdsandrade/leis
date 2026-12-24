@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação de Tratamento de Água - ETA<br> 			MUNICÍPIO: Caraíbas - Bahia<br> 			LOCALIDADE: Rua Padre Valdemar</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>256.691,80</p> 			</td> 			<td> 			<p>8.371.262,60</p> 			</td> 			<td> 			<p>141°40'32"</p> 			</td> 			<td> 			<p>20,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>256.704,21</p> 			</td> 			<td> 			<p>8.371.246,90</p> 			</td> 			<td> 			<p>233°54'24"</p> 			</td> 			<td> 			<p>19,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>256.688,71</p> 			</td> 			<td> 			<p>8.371.235,60</p> 			</td> 			<td> 			<p>323°54'34"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>256.676,93</p> 			</td> 			<td> 			<p>8.371.251,76</p> 			</td> 			<td> 			<p>53°54'31"</p> 			</td> 			<td> 			<p>18,40</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 375,79m²</p>  			<p>Perímetro: 77,59m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação de Tratamento de Água - ETA<br>MUNICÍPIO: Caraíbas - Bahia<br>LOCALIDADE: Rua Padre Valdemar</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>256.691,80</td><td>8.371.262,60</td><td>141°40'32"</td><td>20,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>256.704,21</td><td>8.371.246,90</td><td>233°54'24"</td><td>19,18</td></tr>
+<tr><td>V3</td><td>V4</td><td>256.688,71</td><td>8.371.235,60</td><td>323°54'34"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>256.676,93</td><td>8.371.251,76</td><td>53°54'31"</td><td>18,40</td></tr>
+<tr><td colspan="6">Área: 375,79m²<br>Perímetro: 77,59m</td></tr>
+</table>

@@ -47,4 +47,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 14.972,11m²<br> 			LOCALIDADE:  Rua José Alberto, BA-130, Km 598,221<br> 			MUNICÍPIO:  Firmino Alves - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8342593,00</p> 			</td> 			<td> 			<p>400425,98</p> 			</td> 			<td> 			<p>170°12'10''</p> 			</td> 			<td> 			<p>155,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8342439,42</p> 			</td> 			<td> 			<p>400452,50</p> 			</td> 			<td> 			<p>259°27'30''</p> 			</td> 			<td> 			<p>71,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8342426,31</p> 			</td> 			<td> 			<p>400382,05</p> 			</td> 			<td> 			<p>349°58'35''</p> 			</td> 			<td> 			<p>42,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8342467,95</p> 			</td> 			<td> 			<p>400374,69</p> 			</td> 			<td> 			<p>259°06'25''</p> 			</td> 			<td> 			<p>40,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8342460,21</p> 			</td> 			<td> 			<p>400334,47</p> 			</td> 			<td> 			<p>351°22'46''</p> 			</td> 			<td> 			<p>100,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8342559,55</p> 			</td> 			<td> 			<p>400319,41</p> 			</td> 			<td> 			<p>72°34'27''</p> 			</td> 			<td> 			<p>111,70</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 14.972,11m²<br> 			Perímetro: 522,90m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 14.972,11m²<br>LOCALIDADE: Rua José Alberto, BA-130, Km 598,221<br>MUNICÍPIO: Firmino Alves - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte</strong><br><strong>(m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8342593,00</td><td>400425,98</td><td>170°12'10''</td><td>155,85</td></tr>
+<tr><td>P-02</td><td>8342439,42</td><td>400452,50</td><td>259°27'30''</td><td>71,66</td></tr>
+<tr><td>P-03</td><td>8342426,31</td><td>400382,05</td><td>349°58'35''</td><td>42,29</td></tr>
+<tr><td>P-04</td><td>8342467,95</td><td>400374,69</td><td>259°06'25''</td><td>40,96</td></tr>
+<tr><td>P-05</td><td>8342460,21</td><td>400334,47</td><td>351°22'46''</td><td>100,48</td></tr>
+<tr><td>P-06</td><td>8342559,55</td><td>400319,41</td><td>72°34'27''</td><td>111,70</td></tr>
+<tr><td colspan="5">Área Total: 14.972,11m²<br>Perímetro: 522,90m</td></tr>
+</table>

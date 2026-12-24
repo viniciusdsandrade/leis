@@ -71,4 +71,15 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Abaré</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Chorrochó</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Glória</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Jeremoabo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Macururé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Paulo Afonso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Pedro Alexandre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Rodelas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Santa Brígida</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td></tr>
+<tr><td>1</td><td>Abaré</td></tr>
+<tr><td>2</td><td>Chorrochó</td></tr>
+<tr><td>3</td><td>Glória</td></tr>
+<tr><td>4</td><td>Jeremoabo</td></tr>
+<tr><td>5</td><td>Macururé</td></tr>
+<tr><td>6</td><td>Paulo Afonso</td></tr>
+<tr><td>7</td><td>Pedro Alexandre</td></tr>
+<tr><td>8</td><td>Rodelas</td></tr>
+<tr><td>9</td><td>Santa Brígida</td></tr>
+</table>

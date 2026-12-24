@@ -50,4 +50,63 @@ DO REGIMENTO DA SECRETARIA DA CULTURA E TURISMO
 
 QUADRO DE CARGOS EM COMISSÃO DA SECRETARIA DA CULTURA E TURISMO
 
-<table> <tbody> <tr> <td> <p>UNIDADE</p> </td> <td> <p>SÍMBOLO</p> </td> <td colspan="3"> <p>QUANTIDADE</p> </td> </tr> <tr> <td colspan="5"> <p>1.GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td> <p>Chefe de Gabinete</p> </td> <td> <p>DAS-2</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Especial</p> </td> <td> <p>DAS-2C</p> </td> <td colspan="3"> <p>03</p> </td> </tr> <tr> <td> <p>Assessor Técnico</p> </td> <td> <p>DAS-3</p> </td> <td colspan="3"> <p>06</p> </td> </tr> <tr> <td> <p>Assessor de Comunicação Social I</p> </td> <td> <p>DAS-3</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Secretário de Gabinete</p> </td> <td> <p>DAS-3</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Oficial de Gabinete</p> </td> <td> <p>DAI-5 </p> </td> <td colspan="3"> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>04</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td colspan="5"> <p>2.DIRETORIA GERAL</p> </td> </tr> <tr> <td> <p>Diretor Geral</p> </td> <td> <p>DAS-2B</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td colspan="3"> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td colspan="3"> <p>07</p> </td> </tr> <tr> <td> <p>Assessor Técnico</p> </td> <td> <p>DAS-3</p> </td> <td colspan="3"> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td colspan="3"> <p>06</p> </td> </tr> <tr> <td> <p>Assistente Orçamentário</p> </td> <td> <p>DAI-4</p> </td> <td colspan="3"> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>02</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td colspan="3"> <p>03</p> </td> </tr> <tr> <td colspan="3"> <p>3.SUPERINTENDÊNCIA DE CULTURA</p> </td> </tr> <tr> <td> <p>Superintendente</p> </td> <td> <p>DAS-2A</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td colspan="3"> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td colspan="3"> <p>05</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Assistente de Execução Orçamentário</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>04</p> </td> </tr> <tr> <td> <p>Assistente IV</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td colspan="3"> <p>02</p> </td> </tr> <tr> <td colspan="4"> <p>4.SUPERINTENDÊNCIA DE DESENVOLVIMENTO DO TURISMO</p> </td> </tr> <tr> <td> <p>Superintendente</p> </td> <td> <p>DAS-2A</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td colspan="3"> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td colspan="3"> <p>04</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Assistente de Execução Orçamentária</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>04</p> </td> </tr> <tr> <td> <p>Assistente IV</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td colspan="3"> <p>02</p> </td> </tr> <tr> <td colspan="4"> <p>5.SUPERINTENDÊNCIA DE INVESTIMENTOS EM PÓLOS TURÍSTICOS</p> </td> </tr> <tr> <td> <p>Superintendente</p> </td> <td> <p>DAS-2A</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td colspan="3"> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td colspan="3"> <p>04</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td> <p>DAI-4</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>03</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td colspan="3"> <p>02</p> </td> </tr> <tr> <td colspan="5"> <p>6.CONSELHO ESTADUAL DE CULTURA</p> </td> </tr> <tr> <td> <p>Assistente do Conselho I</p> </td> <td> <p>DAS-3</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Secretário de Câmara</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>04</p> </td> </tr> <tr> <td> <p>Secretário de Comissão</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td colspan="3"> <p>02</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td colspan="3"> <p>02</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td>UNIDADE</td><td>SÍMBOLO</td><td colspan="3">QUANTIDADE</td></tr>
+<tr><td colspan="5">1.GABINETE DO SECRETÁRIO</td></tr>
+<tr><td>Chefe de Gabinete</td><td>DAS-2</td><td colspan="3">01</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td colspan="3">01</td></tr>
+<tr><td>Assessor Especial</td><td>DAS-2C</td><td colspan="3">03</td></tr>
+<tr><td>Assessor Técnico</td><td>DAS-3</td><td colspan="3">06</td></tr>
+<tr><td>Assessor de Comunicação Social I</td><td>DAS-3</td><td colspan="3">01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td colspan="3">01</td></tr>
+<tr><td>Secretário de Gabinete</td><td>DAS-3</td><td colspan="3">01</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td colspan="3">01</td></tr>
+<tr><td>Oficial de Gabinete</td><td>DAI-5</td><td colspan="3">02</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td colspan="3">01</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td colspan="3">04</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td colspan="3">01</td></tr>
+<tr><td colspan="5">2.DIRETORIA GERAL</td></tr>
+<tr><td>Diretor Geral</td><td>DAS-2B</td><td colspan="3">01</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td colspan="3">03</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td colspan="3">01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td colspan="3">07</td></tr>
+<tr><td>Assessor Técnico</td><td>DAS-3</td><td colspan="3">02</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td colspan="3">06</td></tr>
+<tr><td>Assistente Orçamentário</td><td>DAI-4</td><td colspan="3">02</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td colspan="3">02</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td colspan="3">01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td colspan="3">03</td></tr>
+<tr><td colspan="3">3.SUPERINTENDÊNCIA DE CULTURA</td></tr>
+<tr><td>Superintendente</td><td>DAS-2A</td><td colspan="3">01</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td colspan="3">03</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td colspan="3">05</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td colspan="3">01</td></tr>
+<tr><td>Assistente de Execução Orçamentário</td><td>DAI-5</td><td colspan="3">01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td colspan="3">04</td></tr>
+<tr><td>Assistente IV</td><td>DAI-5</td><td colspan="3">01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td colspan="3">02</td></tr>
+<tr><td colspan="4">4.SUPERINTENDÊNCIA DE DESENVOLVIMENTO DO TURISMO</td></tr>
+<tr><td>Superintendente</td><td>DAS-2A</td><td colspan="3">01</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td colspan="3">02</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td colspan="3">04</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td colspan="3">01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td colspan="3">01</td></tr>
+<tr><td>Assistente de Execução Orçamentária</td><td>DAI-5</td><td colspan="3">01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td colspan="3">04</td></tr>
+<tr><td>Assistente IV</td><td>DAI-5</td><td colspan="3">01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td colspan="3">02</td></tr>
+<tr><td colspan="4">5.SUPERINTENDÊNCIA DE INVESTIMENTOS EM PÓLOS TURÍSTICOS</td></tr>
+<tr><td>Superintendente</td><td>DAS-2A</td><td colspan="3">01</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td colspan="3">02</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td colspan="3">04</td></tr>
+<tr><td>Assessor Administrativo</td><td>DAI-4</td><td colspan="3">01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td colspan="3">03</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td colspan="3">02</td></tr>
+<tr><td colspan="5">6.CONSELHO ESTADUAL DE CULTURA</td></tr>
+<tr><td>Assistente do Conselho I</td><td>DAS-3</td><td colspan="3">01</td></tr>
+<tr><td>Secretário de Câmara</td><td>DAI-5</td><td colspan="3">04</td></tr>
+<tr><td>Secretário de Comissão</td><td>DAI-5</td><td colspan="3">01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td colspan="3">02</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td colspan="3">02</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

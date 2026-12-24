@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-01<br> 			MUNICÍPIO: Senhor do Bonfim - Bahia<br> 			LOCALIDADE: Km 0+800 da BA-131, sentido Campo Formoso, margem esquerda</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>371.343,2530</p> 			</td> 			<td> 			<p>8.841.435,6987</p> 			</td> 			<td> 			<p>149°38'35"</p> 			</td> 			<td> 			<p>25,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>371.355,8877</p> 			</td> 			<td> 			<p>8.841.414,1264</p> 			</td> 			<td> 			<p>239°38'35"</p> 			</td> 			<td> 			<p>40,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>371.321,3720</p> 			</td> 			<td> 			<p>8.841.393,9109</p> 			</td> 			<td> 			<p>329°38'35"</p> 			</td> 			<td> 			<p>25,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>371.308,7373</p> 			</td> 			<td> 			<p>8.841.415,4833</p> 			</td> 			<td> 			<p>  59°38'35"</p> 			</td> 			<td> 			<p>40,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área:1.000,00m²<br> 			Perímetro: 130,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>IMÓVEL: Estação Elevatória de Esgoto - EEE-01<br>MUNICÍPIO: Senhor do Bonfim - Bahia<br>LOCALIDADE: Km 0+800 da BA-131, sentido Campo Formoso, margem esquerda</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>371.343,2530</td><td>8.841.435,6987</td><td>149°38'35"</td><td>25,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>371.355,8877</td><td>8.841.414,1264</td><td>239°38'35"</td><td>40,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>371.321,3720</td><td>8.841.393,9109</td><td>329°38'35"</td><td>25,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>371.308,7373</td><td>8.841.415,4833</td><td>59°38'35"</td><td>40,00</td></tr>
+<tr><td colspan="6">Área:1.000,00m²<br>Perímetro: 130,00m</td></tr>
+</table>

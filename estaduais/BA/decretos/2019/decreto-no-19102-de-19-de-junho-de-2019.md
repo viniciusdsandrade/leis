@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: <em>Stand Pipe - </em>Reservatório Apoiado<br> 			MUNICÍPIO: Ipirá - Bahia<br> 			LOCALIDADE: Lagoa da Serra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>416.878,2944</p> 			</td> 			<td> 			<p>8.637.814,2404</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>416.908,2944</p> 			</td> 			<td> 			<p>8.637.814,2404</p> 			</td> 			<td> 			<p>   180°00'00"               </p> 			</td> 			<td> 			<p><br> 			20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>416.908,2944</p> 			</td> 			<td> 			<p>8.637.794,2307</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>416.878,2944</p> 			</td> 			<td> 			<p>8.637.794,2307</p> 			</td> 			<td> 			<p>00°00'00"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 600,00m²<br> 			Perímetro: 100,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: <em>Stand Pipe -</em> Reservatório Apoiado<br>MUNICÍPIO: Ipirá - Bahia<br>LOCALIDADE: Lagoa da Serra</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>416.878,2944</td><td>8.637.814,2404</td><td>90°00'00"</td><td>30,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>416.908,2944</td><td>8.637.814,2404</td><td>180°00'00"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>416.908,2944</td><td>8.637.794,2307</td><td>270°00'00"</td><td>30,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>416.878,2944</td><td>8.637.794,2307</td><td>00°00'00"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 600,00m²<br>Perímetro: 100,00m</td></tr>
+</table>

@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 2.973,07m²<br> 			LOCALIDADE: Rua Ambrósio Domingues do Amaral, s/n<br> 			MUNICÍPIO: Rio do Pires - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8547223,32</p> 			</td> 			<td> 			<p>793435,20</p> 			</td> 			<td> 			<p>147º11'47,70''</p> 			</td> 			<td> 			<p>30,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8547197,86</p> 			</td> 			<td> 			<p>793451,61</p> 			</td> 			<td> 			<p>233º17'31,33''</p> 			</td> 			<td> 			<p>94,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8547141,18</p> 			</td> 			<td> 			<p>793375,59</p> 			</td> 			<td> 			<p>323º15'35,44''</p> 			</td> 			<td> 			<p>31,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8547166,66</p> 			</td> 			<td> 			<p>793356,57</p> 			</td> 			<td> 			<p>54º13'25,87''</p> 			</td> 			<td> 			<p>96,92</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 253,83m</p>  			<p>Área Total: 2.973,07m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 2.973,07m²<br>LOCALIDADE: Rua Ambrósio Domingues do Amaral, s/n<br>MUNICÍPIO: Rio do Pires - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8547223,32</td><td>793435,20</td><td>147º11'47,70''</td><td>30,29</td></tr>
+<tr><td>P-02</td><td>8547197,86</td><td>793451,61</td><td>233º17'31,33''</td><td>94,82</td></tr>
+<tr><td>P-03</td><td>8547141,18</td><td>793375,59</td><td>323º15'35,44''</td><td>31,80</td></tr>
+<tr><td>P-04</td><td>8547166,66</td><td>793356,57</td><td>54º13'25,87''</td><td>96,92</td></tr>
+<tr><td colspan="5">Perímetro: 253,83m<br>Área Total: 2.973,07m²</td></tr>
+</table>

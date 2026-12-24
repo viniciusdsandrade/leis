@@ -54,4 +54,30 @@ CARACTERIZAÇÃO DAS DIRES, HOSPITAIS, CENTROS E UNIDADES
 
 .............................................................................................................................................................................
 
-<table> <tbody> <tr> <td> <p>3. HOSPITAIS ESPECIALIZADOS</p> </td> </tr> <tr> <td> <p>Saúde Mental</p> </td> </tr> <tr> <td> <p>Mário Leal</p> </td> </tr> <tr> <td> <p>Juliano Moreira</p> </td> </tr> <tr> <td> <p>Lopes Rodrigues</p> </td> </tr> <tr> <td> <p>Afrânio Peixoto</p> </td> </tr> <tr> <td> <p>Obstetrícia</p> </td> </tr> <tr> <td> <p>Instituto de Perinatologia da Bahia IPERBA</p> </td> </tr> <tr> <td> <p>Albert Sabin</p> </td> </tr> <tr> <td> <p>Tsylla Balbino</p> </td> </tr> <tr> <td> <p>Infectologia</p> </td> </tr> <tr> <td> <p>Couto Maia</p> </td> </tr> <tr> <td> <p>D. Rodrigues de Menezes</p> </td> </tr> <tr> <td> <p>Otávio Mangabeira</p> </td> </tr> </tbody> </table>
+3. HOSPITAIS ESPECIALIZADOS
+
+Saúde Mental
+
+Mário Leal
+
+Juliano Moreira
+
+Lopes Rodrigues
+
+Afrânio Peixoto
+
+Obstetrícia
+
+Instituto de Perinatologia da Bahia IPERBA
+
+Albert Sabin
+
+Tsylla Balbino
+
+Infectologia
+
+Couto Maia
+
+D. Rodrigues de Menezes
+
+Otávio Mangabeira

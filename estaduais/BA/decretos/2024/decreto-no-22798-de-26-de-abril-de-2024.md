@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br> 			IMÓVEL: Emissário Final - Área 2<br> 			MUNICÍPIO: Conceição do Coité - BA<br> 			LOCALIDADE: Fazenda Itaurandi, estrada Conceição do Coité para Boa Vista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>469.277,7484</p> 			</td> 			<td> 			<p>8.725.194,7649</p> 			</td> 			<td> 			<p>310º02'19"</p> 			</td> 			<td> 			<p>33,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>469.252,3180</p> 			</td> 			<td> 			<p>8.725.216,1328</p> 			</td> 			<td> 			<p>41º55'54"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>469.259,0004</p> 			</td> 			<td> 			<p>8.725.223,5722</p> 			</td> 			<td> 			<p>131º56'54"</p> 			</td> 			<td> 			<p>24,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>469.277,2953</p> 			</td> 			<td> 			<p>8.725.207,1292</p> 			</td> 			<td> 			<p>177º54'05"</p> 			</td> 			<td> 			<p>12,37</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 275,36m²Perímetro: 80,19m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br>IMÓVEL: Emissário Final - Área 2<br>MUNICÍPIO: Conceição do Coité - BA<br>LOCALIDADE: Fazenda Itaurandi, estrada Conceição do Coité para Boa Vista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>469.277,7484</td><td>8.725.194,7649</td><td>310º02'19"</td><td>33,22</td></tr>
+<tr><td>V2</td><td>V3</td><td>469.252,3180</td><td>8.725.216,1328</td><td>41º55'54"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>469.259,0004</td><td>8.725.223,5722</td><td>131º56'54"</td><td>24,60</td></tr>
+<tr><td>V4</td><td>V1</td><td>469.277,2953</td><td>8.725.207,1292</td><td>177º54'05"</td><td>12,37</td></tr>
+<tr><td colspan="6">Área: 275,36m²Perímetro: 80,19m</td></tr>
+</table>

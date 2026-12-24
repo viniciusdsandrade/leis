@@ -30,7 +30,20 @@ art1
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table> <tbody> <tr> <td> <p>MUNICÍPIO</p> </td> <td> <p>DECRETO</p> </td> </tr> <tr> <td> <p>Abaré</p> </td> <td> <p>011, de 25 de outubro de 2002</p> </td> </tr> <tr> <td> <p>Água Fria</p> </td> <td> <p>040, de 31 de outubro de 2002</p> </td> </tr> <tr> <td> <p>Barra do Mendes</p> </td> <td> <p>516, de 23 de outubro de 2002</p> </td> </tr> <tr> <td> <p>Ituaçu</p> </td> <td> <p>090, de 07 de novembro de 2002</p> </td> </tr> <tr> <td> <p>Lagoa Real</p> </td> <td> <p>07, de 14 de setembro de 2002</p> </td> </tr> <tr> <td> <p>Lamarão</p> </td> <td> <p>0008, de 25 de outubro de 2002</p> </td> </tr> <tr> <td> <p>Ourolândia</p> </td> <td> <p>15, de 14 de outubro de 2002</p> </td> </tr> <tr> <td> <p>Rafael Jambeiro</p> </td> <td> <p>924, de 29 de outubro de 2002</p> </td> </tr> <tr> <td> <p>Santanópolis</p> </td> <td> <p>046, de 18 de outubro de 2002</p> </td> </tr> <tr> <td> <p>Santa Terezinha</p> </td> <td> <p>188, 08 de novembro de 2002</p> </td> </tr> <tr> <td> <p>Sátiro Dias</p> </td> <td> <p>08, 08 de novembro de 2002</p> </td> </tr> <tr> <td> <p>Souto Soares</p> </td> <td> <p>0067, 30 de outubro de 2002</p> </td> </tr> </tbody> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Abaré | 011, de 25 de outubro de 2002 |
+| Água Fria | 040, de 31 de outubro de 2002 |
+| Barra do Mendes | 516, de 23 de outubro de 2002 |
+| Ituaçu | 090, de 07 de novembro de 2002 |
+| Lagoa Real | 07, de 14 de setembro de 2002 |
+| Lamarão | 0008, de 25 de outubro de 2002 |
+| Ourolândia | 15, de 14 de outubro de 2002 |
+| Rafael Jambeiro | 924, de 29 de outubro de 2002 |
+| Santanópolis | 046, de 18 de outubro de 2002 |
+| Santa Terezinha | 188, 08 de novembro de 2002 |
+| Sátiro Dias | 08, 08 de novembro de 2002 |
+| Souto Soares | 0067, 30 de outubro de 2002 |
 
 art2
 

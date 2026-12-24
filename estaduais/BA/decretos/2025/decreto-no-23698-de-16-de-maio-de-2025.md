@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE C Campinhos<br> 			MUNICÍPIO: Vitória da Conquista - Bahia<br> 			LOCALIDADE: Travessa São Jorge, nº 02-A, Bairro Campinhos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>296.700,1684</p> 			</td> 			<td> 			<p>8.353.916,0225</p> 			</td> 			<td> 			<p>144°24'54"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>296.711,8081</p> 			</td> 			<td> 			<p>8.353.899,7553</p> 			</td> 			<td> 			<p>266°52'18"</p> 			</td> 			<td> 			<p>47,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>296.664,0215</p> 			</td> 			<td> 			<p>8.353.897,1436</p> 			</td> 			<td> 			<p>332°06'25"</p> 			</td> 			<td> 			<p>21,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>296.653,7856</p> 			</td> 			<td> 			<p>8.353.916,4816</p> 			</td> 			<td> 			<p>90°34'02"</p> 			</td> 			<td> 			<p>27,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>296.681,0029</p> 			</td> 			<td> 			<p>8.353.916,2122</p> 			</td> 			<td> 			<p>90°34'02"</p> 			</td> 			<td> 			<p>19,17</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 850,00m²<br> 			Perímetro: 136,13m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE C Campinhos<br>MUNICÍPIO: Vitória da Conquista - Bahia<br>LOCALIDADE: Travessa São Jorge, nº 02-A, Bairro Campinhos</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>296.700,1684</td><td>8.353.916,0225</td><td>144°24'54"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>296.711,8081</td><td>8.353.899,7553</td><td>266°52'18"</td><td>47,86</td></tr>
+<tr><td>V3</td><td>V4</td><td>296.664,0215</td><td>8.353.897,1436</td><td>332°06'25"</td><td>21,88</td></tr>
+<tr><td>V4</td><td>V5</td><td>296.653,7856</td><td>8.353.916,4816</td><td>90°34'02"</td><td>27,22</td></tr>
+<tr><td>V5</td><td>V1</td><td>296.681,0029</td><td>8.353.916,2122</td><td>90°34'02"</td><td>19,17</td></tr>
+<tr><td colspan="6">Área: 850,00m²<br>Perímetro: 136,13m</td></tr>
+</table>

@@ -47,4 +47,12 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo de Área, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.024,00m²<br> 			LOCALIDADE: ao lado do Estádio Municipal Valdomiro Pinheiro - ITA, na BA-220<br> 			MUNICÍPIO: Fátima - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Ponto</strong></p> 			</td> 			<td> 			<p><strong>Coord.Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Distância</strong><br><strong> 			(m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>8.828.638,310</p> 			</td> 			<td> 			<p>587.594,610</p> 			</td> 			<td> 			<p> 110°25'22"</p> 			</td> 			<td> 			<p>87,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p> 8.828.607,947</p> 			</td> 			<td> 			<p> 587.676,154</p> 			</td> 			<td> 			<p> 188°59'43"</p> 			</td> 			<td> 			<p>153,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p> 8.828.456,483</p> 			</td> 			<td> 			<p> 587.652,177</p> 			</td> 			<td> 			<p> 279°14'54"</p> 			</td> 			<td> 			<p>99,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p> 8.828.472,506</p> 			</td> 			<td> 			<p> 587.553,773</p> 			</td> 			<td> 			<p> 13°50'11"</p> 			</td> 			<td> 			<p>170,76</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 510,82m<br> 			Área total: 15.024,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.024,00m²<br>LOCALIDADE: ao lado do Estádio Municipal Valdomiro Pinheiro - ITA, na BA-220<br>MUNICÍPIO: Fátima - Bahia</td></tr>
+<tr><td><strong>Ponto</strong></td><td><strong>Coord.Norte (m)</strong></td><td><strong>Coord.Leste (m)</strong></td><td><strong>Azimute</strong></td><td><strong>Distância</strong><br><strong>(m)</strong></td></tr>
+<tr><td>0</td><td>8.828.638,310</td><td>587.594,610</td><td>110°25'22"</td><td>87,01</td></tr>
+<tr><td>1</td><td>8.828.607,947</td><td>587.676,154</td><td>188°59'43"</td><td>153,35</td></tr>
+<tr><td>2</td><td>8.828.456,483</td><td>587.652,177</td><td>279°14'54"</td><td>99,70</td></tr>
+<tr><td>3</td><td>8.828.472,506</td><td>587.553,773</td><td>13°50'11"</td><td>170,76</td></tr>
+<tr><td colspan="5">Perímetro: 510,82m<br>Área total: 15.024,00m²</td></tr>
+</table>

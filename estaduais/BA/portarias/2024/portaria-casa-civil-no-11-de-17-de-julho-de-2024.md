@@ -34,4 +34,7 @@ GABINETE DO SECRETÁRIO, em 17 de julho de 2024.
 
 **ANEXO ÚNICO**
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Nº</strong></p> 			</td> 			<td> 			<p><strong>MATRÍCULA</strong></p> 			</td> 			<td> 			<p><strong>NOME</strong></p> 			</td> 			<td> 			<p><strong>PERÍODO AQUISITIVO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>09.380.007</p> 			</td> 			<td> 			<p>RITA DE CÁSSIA OLIVEIRA LUCATELLI DÓRIA</p> 			</td> 			<td> 			<p>2017 a 2022</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>09.379.973</p> 			</td> 			<td> 			<p>LEILA PONDÉ DE MELLO</p> 			</td> 			<td> 			<p>2017 a 2022</p> 			</td> 		</tr> 	</tbody> </table>
+| **Nº** | **MATRÍCULA** | **NOME** | **PERÍODO AQUISITIVO** |
+| --- | --- | --- | --- |
+| 01 | 09.380.007 | RITA DE CÁSSIA OLIVEIRA LUCATELLI DÓRIA | 2017 a 2022 |
+| 02 | 09.379.973 | LEILA PONDÉ DE MELLO | 2017 a 2022 |

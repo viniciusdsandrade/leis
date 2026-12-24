@@ -43,8 +43,52 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO I<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br> 			Localidade: Bairro Amoreiras, Ilha de Itaparica<br> 			Município: Itaparica - Bahia<br> 			Área: 9.026,59m²<br> 			Perímetro: 426,62m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>537.938,48</p> 			</td> 			<td> 			<p>8.573.466,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>537.987,40</p> 			</td> 			<td> 			<p>8.573.496,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>537.998,13</p> 			</td> 			<td> 			<p>8.573.466,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>538.022,60</p> 			</td> 			<td> 			<p>8.573.451,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>538.032,71</p> 			</td> 			<td> 			<p>8.573.439,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>538.043,61</p> 			</td> 			<td> 			<p>8.573.413,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>538.032,97</p> 			</td> 			<td> 			<p>8.573.398,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>538.025,96</p> 			</td> 			<td> 			<p>8.573.363,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>538.029,01</p> 			</td> 			<td> 			<p>8.573.338,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>537.979,95</p> 			</td> 			<td> 			<p>8.573.347,85</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>537.975,78</p> 			</td> 			<td> 			<p>8.573.382,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>537.958,99</p> 			</td> 			<td> 			<p>8.573.432,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>537.939,81</p> 			</td> 			<td> 			<p>8.573.440,42</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br>Localidade: Bairro Amoreiras, Ilha de Itaparica<br>Município: Itaparica - Bahia<br>Área: 9.026,59m²<br>Perímetro: 426,62m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>537.938,48</td><td>8.573.466,35</td></tr>
+<tr><td>2</td><td>537.987,40</td><td>8.573.496,93</td></tr>
+<tr><td>3</td><td>537.998,13</td><td>8.573.466,57</td></tr>
+<tr><td>4</td><td>538.022,60</td><td>8.573.451,74</td></tr>
+<tr><td>5</td><td>538.032,71</td><td>8.573.439,43</td></tr>
+<tr><td>6</td><td>538.043,61</td><td>8.573.413,25</td></tr>
+<tr><td>7</td><td>538.032,97</td><td>8.573.398,12</td></tr>
+<tr><td>8</td><td>538.025,96</td><td>8.573.363,47</td></tr>
+<tr><td>9</td><td>538.029,01</td><td>8.573.338,28</td></tr>
+<tr><td>10</td><td>537.979,95</td><td>8.573.347,85</td></tr>
+<tr><td>11</td><td>537.975,78</td><td>8.573.382,32</td></tr>
+<tr><td>12</td><td>537.958,99</td><td>8.573.432,97</td></tr>
+<tr><td>13</td><td>537.939,81</td><td>8.573.440,42</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO II<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br> 			Localidade: Bairro Amoreiras, Ilha de Itaparica<br> 			Município: Itaparica - Bahia<br> 			Área: 6.144,58m²<br> 			Perímetro: 301,79m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>537.870,28</p> 			</td> 			<td> 			<p>8.573.359,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>537.837,81</p> 			</td> 			<td> 			<p>8.573.339,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>537.829,77</p> 			</td> 			<td> 			<p>8.573.331,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>537.805,55</p> 			</td> 			<td> 			<p>8.573.356,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>537.791,42</p> 			</td> 			<td> 			<p>8.573.375,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>537.783,20</p> 			</td> 			<td> 			<p>8.573.389,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>537.794,04</p> 			</td> 			<td> 			<p>8.573.396,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>537.801,42</p> 			</td> 			<td> 			<p>8.573.404,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>537.819,91</p> 			</td> 			<td> 			<p>8.573.428,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>537.850,11</p> 			</td> 			<td> 			<p>8.573.427,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>537.889,98</p> 			</td> 			<td> 			<p>8.573.396,99</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO II<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br>Localidade: Bairro Amoreiras, Ilha de Itaparica<br>Município: Itaparica - Bahia<br>Área: 6.144,58m²<br>Perímetro: 301,79m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>537.870,28</td><td>8.573.359,18</td></tr>
+<tr><td>2</td><td>537.837,81</td><td>8.573.339,86</td></tr>
+<tr><td>3</td><td>537.829,77</td><td>8.573.331,10</td></tr>
+<tr><td>4</td><td>537.805,55</td><td>8.573.356,83</td></tr>
+<tr><td>5</td><td>537.791,42</td><td>8.573.375,51</td></tr>
+<tr><td>6</td><td>537.783,20</td><td>8.573.389,15</td></tr>
+<tr><td>7</td><td>537.794,04</td><td>8.573.396,71</td></tr>
+<tr><td>8</td><td>537.801,42</td><td>8.573.404,62</td></tr>
+<tr><td>9</td><td>537.819,91</td><td>8.573.428,60</td></tr>
+<tr><td>10</td><td>537.850,11</td><td>8.573.427,60</td></tr>
+<tr><td>11</td><td>537.889,98</td><td>8.573.396,99</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO III<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br> 			Localidade: Bairro Amoreiras, Ilha de Itaparica<br> 			Município: Itaparica - Bahia<br> 			Área: 1.595,28m²<br> 			Perímetro: 155,92m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>537.723,03</p> 			</td> 			<td> 			<p>8.573.458,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>537.704,86</p> 			</td> 			<td> 			<p>8.573.452,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>537.691,00</p> 			</td> 			<td> 			<p>8.573.443,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>537.671,89</p> 			</td> 			<td> 			<p>8.573.453,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>537.680,16</p> 			</td> 			<td> 			<p>8.573.472,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>537.682,71</p> 			</td> 			<td> 			<p>8.573.484,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>537.699,57</p> 			</td> 			<td> 			<p>8.573.490,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>537.724,13</p> 			</td> 			<td> 			<p>8.573.479,13</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO III<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br>Localidade: Bairro Amoreiras, Ilha de Itaparica<br>Município: Itaparica - Bahia<br>Área: 1.595,28m²<br>Perímetro: 155,92m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>537.723,03</td><td>8.573.458,25</td></tr>
+<tr><td>2</td><td>537.704,86</td><td>8.573.452,90</td></tr>
+<tr><td>3</td><td>537.691,00</td><td>8.573.443,41</td></tr>
+<tr><td>4</td><td>537.671,89</td><td>8.573.453,62</td></tr>
+<tr><td>5</td><td>537.680,16</td><td>8.573.472,93</td></tr>
+<tr><td>6</td><td>537.682,71</td><td>8.573.484,64</td></tr>
+<tr><td>7</td><td>537.699,57</td><td>8.573.490,09</td></tr>
+<tr><td>8</td><td>537.724,13</td><td>8.573.479,13</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

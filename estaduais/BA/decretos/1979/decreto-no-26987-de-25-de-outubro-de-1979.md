@@ -42,4 +42,16 @@ Secretário de Fazenda
 
 MUNICÍPIOS DA CIRCUNSCRIÇÃO DA DELEGACIA FISCAL REGIONAL DE JEQUIÉ
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>AIQUARA</p> 			</td> 			<td> 			<p>BARBA ESTIVA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BREJÕES</p> 			</td> 			<td> 			<p>CONTENDAS SINCURÁ</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CRAVOLÂNDIA</p> 			</td> 			<td> 			<p>DÁRIO MEIRA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IBIRATAIA</p> 			</td> 			<td> 			<p>IPIAÚ</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>IRAJUBA</p> 			</td> 			<td> 			<p>IRAMAIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITUAÇU</p> 			</td> 			<td> 			<p>ITAGI</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITAGIBÁ</p> 			</td> 			<td> 			<p>ITAQUARA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ITIRUÇU</p> 			</td> 			<td> 			<p>JAGUAQUARA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>JITAUNA</p> 			</td> 			<td> 			<p>LAFAIETE COUTINHO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MANOEL VITORINO</p> 			</td> 			<td> 			<p>MARACÁS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MILAGRES</p> 			</td> 			<td> 			<p>NOVA ITARANA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PLANALTINO</p> 			</td> 			<td> 			<p>SANTA INÊS</p> 			</td> 		</tr> 	</tbody> </table>
+| AIQUARA | BARBA ESTIVA |
+| --- | --- |
+| BREJÕES | CONTENDAS SINCURÁ |
+| CRAVOLÂNDIA | DÁRIO MEIRA |
+| IBIRATAIA | IPIAÚ |
+| IRAJUBA | IRAMAIA |
+| ITUAÇU | ITAGI |
+| ITAGIBÁ | ITAQUARA |
+| ITIRUÇU | JAGUAQUARA |
+| JITAUNA | LAFAIETE COUTINHO |
+| MANOEL VITORINO | MARACÁS |
+| MILAGRES | NOVA ITARANA |
+| PLANALTINO | SANTA INÊS |

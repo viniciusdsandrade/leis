@@ -42,8 +42,35 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO I</p> <p> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: BARRA DA ESTIVA</p> <p>LOCALIDADE: CAPÃO DO CURRAL</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8495770,2</p> </td> <td> <p>249217,69</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8495770,2</p> </td> <td> <p>249224,69</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8495763,2</p> </td> <td> <p>249224,69</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8495763,2</p> </td> <td> <p>249217,69</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: BARRA DA ESTIVA<br>LOCALIDADE: CAPÃO DO CURRAL<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8495770,2</td><td>249217,69</td><td>90º00'00"</td><td>7.00m</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8495770,2</td><td>249224,69</td><td>180º00'00"</td><td>7.00m</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8495763,2</td><td>249224,69</td><td>270º00'00"</td><td>7.00m</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8495763,2</td><td>249217,69</td><td>360º00'00"</td><td>7.00m</td><td></td></tr>
+<tr><td colspan="7">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO II</p> <p> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: BARRA DA ESTIVA</p> <p>LOCALIDADE: CAPÃO DO CURRAL</p> <p>DATUM: WGS-84                                           </p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8496554,19</p> </td> <td> <p>248566,34</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8496554,19</p> </td> <td> <p>248573,34</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8496547,19</p> </td> <td> <p>248573,34</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8496547,19</p> </td> <td> <p>248566,34</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: BARRA DA ESTIVA<br>LOCALIDADE: CAPÃO DO CURRAL<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8496554,19</td><td>248566,34</td><td>90º00'00"</td><td>7.00m</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8496554,19</td><td>248573,34</td><td>180º00'00"</td><td>7.00m</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8496547,19</td><td>248573,34</td><td>270º00'00"</td><td>7.00m</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8496547,19</td><td>248566,34</td><td>360º00'00"</td><td>7.00m</td><td></td></tr>
+<tr><td colspan="7">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO III</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: CAIXA DE QUEBRA</p> <p>PRESSÃO</p> <p>MUNICÍPIO: BARRA DA ESTIVA</p> <p>LOCALIDADE: CAPÃO DO CURRAL</p> <p>DATUM : WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8496136,94</p> </td> <td> <p>248988,28</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8496136,94</p> </td> <td> <p>248995,28</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8496129,94</p> </td> <td> <p>248995,28</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8496129,94</p> </td> <td> <p>248988,28</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28.00m</p> <p>Área total =  49.00m² - 0.00490 ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: CAIXA DE QUEBRA<br>PRESSÃO<br>MUNICÍPIO: BARRA DA ESTIVA<br>LOCALIDADE: CAPÃO DO CURRAL<br>DATUM : WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8496136,94</td><td>248988,28</td><td>90º00'00"</td><td>7.00m</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8496136,94</td><td>248995,28</td><td>180º00'00"</td><td>7.00m</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8496129,94</td><td>248995,28</td><td>270º00'00"</td><td>7.00m</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8496129,94</td><td>248988,28</td><td>360º00'00"</td><td>7.00m</td><td></td></tr>
+<tr><td colspan="7">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490 ha</td></tr>
+</table>

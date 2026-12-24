@@ -42,6 +42,24 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</p> <p>MUNICÍPIO: TABOCAS DO BREJO VELHO</p> <p>LOCALIDADE: NEGRA MINAS</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8603130,75</p> </td> <td> <p>583284,34</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8603130,75</p> </td> <td> <p>583291,34</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8603123,75</p> </td> <td> <p>583291,34</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8603123,75</p> </td> <td> <p>583284,34</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: TABOCAS DO BREJO VELHO<br>LOCALIDADE: NEGRA MINAS<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8603130,75</td><td>583284,34</td><td>90º00'00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8603130,75</td><td>583291,34</td><td>180º00'00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8603123,75</td><td>583291,34</td><td>270º00'00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8603123,75</td><td>583284,34</td><td>360º00'00"</td><td>7.00 m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</p> <p>MUNICÍPIO: TABOCAS DO BREJO VELHO</p> <p>LOCALIDADE: NEGRA MINHAS</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8602890,16</p> </td> <td> <p>582565,65</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8602890,16</p> </td> <td> <p>582572,65</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8602883,16</p> </td> <td> <p>582572,65</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8602883,16</p> </td> <td> <p>582565,65</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: TABOCAS DO BREJO VELHO<br>LOCALIDADE: NEGRA MINHAS<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8602890,16</td><td>582565,65</td><td>90º00'00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8602890,16</td><td>582572,65</td><td>180º00'00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8602883,16</td><td>582572,65</td><td>270º00'00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8602883,16</td><td>582565,65</td><td>360º00'00"</td><td>7.00 m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>

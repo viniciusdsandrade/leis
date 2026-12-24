@@ -48,4 +48,30 @@ Secretário de Desenvolvimento Urbano
 
 ANEXO ÚNICO
 
-<table>  <tr>  <th> RELAÇÃO DOS IMÓVEIS PARA DESAPROPRIAÇÃOPOLIGONAL DO CENTRO ANTIGO DE SALVADORÁREA DA POLIGONAL: 7km² </th>   </tr>  <tr>  <td> Rua Conselheiro Dantas, números de porta 01, 09 e 13/13A </td>   </tr>  <tr>  <td> Rua Conselheiro Lafayete, números de porta 1, 2, 3, 5, 6, 7, 21 e 23 </td>   </tr>  <tr>  <td> Rua do Julião, número de porta 2  </td>   </tr>  <tr>  <td> Rua dos Algibebes, números de porta 05, 07, 09 e 14 </td>   </tr>  <tr>  <td> Rua dos Ourives números de porta 01, 02 e 17 </td>   </tr>  <tr>  <td> Rua Francisco Gonçalves, números de porta 01, 03 e 05 </td>   </tr>  <tr>  <td> Rua Guindaste dos Padres, números de  01, 03, 05, 06, 07, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 e 24 </td>   </tr>  <tr>  <td> Rua José Pires da Albuquerque, número de porta 06 </td>   </tr>  <tr>  <td> Rua Rodrigues Alves, números de porta 01, 03, 06, 10, 11, 17 e 19 </td>   </tr>  <tr>  <td> Rua Santos Dumond, números de porta 06, 07, 08, 09, 10,12, 18, 21, 23, 29, 31 </td>   </tr>  <tr>  <td> Rua do Corpo Santo, números de porta 28 e 30 </td>   </tr>  <tr>  <td> Rua Visconde do Rosário, número de porta 01  </td>   </tr>  <tr>  <td> Rua Pinto Martins, número de porta  26 </td>   </tr>  </table>
+RELAÇÃO DOS IMÓVEIS PARA DESAPROPRIAÇÃOPOLIGONAL DO CENTRO ANTIGO DE SALVADORÁREA DA POLIGONAL: 7km²
+
+Rua Conselheiro Dantas, números de porta 01, 09 e 13/13A
+
+Rua Conselheiro Lafayete, números de porta 1, 2, 3, 5, 6, 7, 21 e 23
+
+Rua do Julião, número de porta 2
+
+Rua dos Algibebes, números de porta 05, 07, 09 e 14
+
+Rua dos Ourives números de porta 01, 02 e 17
+
+Rua Francisco Gonçalves, números de porta 01, 03 e 05
+
+Rua Guindaste dos Padres, números de 01, 03, 05, 06, 07, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 e 24
+
+Rua José Pires da Albuquerque, número de porta 06
+
+Rua Rodrigues Alves, números de porta 01, 03, 06, 10, 11, 17 e 19
+
+Rua Santos Dumond, números de porta 06, 07, 08, 09, 10,12, 18, 21, 23, 29, 31
+
+Rua do Corpo Santo, números de porta 28 e 30
+
+Rua Visconde do Rosário, número de porta 01
+
+Rua Pinto Martins, número de porta 26

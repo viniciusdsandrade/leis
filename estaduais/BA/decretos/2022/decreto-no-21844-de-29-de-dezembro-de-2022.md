@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Tanque Unidirecional Simplificado - TUS 05<br> 			MUNICÍPIO: Maetinga - Bahia<br> 			LOCALIDADE: Fazenda Alagadiço</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>239.027,6383 </p> 			</td> 			<td> 			<p>8.370.879,7146 </p> 			</td> 			<td> 			<p>178º13'09"</p> 			</td> 			<td> 			<p>13,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>239.028,0709 </p> 			</td> 			<td> 			<p>8.370.865,8012 </p> 			</td> 			<td> 			<p>267º16'03"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>239.022,0764 </p> 			</td> 			<td> 			<p>8.370.865,5151 </p> 			</td> 			<td> 			<p>358º12'46"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>239.021,6397 </p> 			</td> 			<td> 			<p>8.370.879,5096 </p> 			</td> 			<td> 			<p>88º02'34"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 83,78m²<br> 			Perímetro: 39,92m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Tanque Unidirecional Simplificado - TUS 05<br>MUNICÍPIO: Maetinga - Bahia<br>LOCALIDADE: Fazenda Alagadiço</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>239.027,6383</td><td>8.370.879,7146</td><td>178º13'09"</td><td>13,92</td></tr>
+<tr><td>V2</td><td>V3</td><td>239.028,0709</td><td>8.370.865,8012</td><td>267º16'03"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>239.022,0764</td><td>8.370.865,5151</td><td>358º12'46"</td><td>14,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>239.021,6397</td><td>8.370.879,5096</td><td>88º02'34"</td><td>6,00</td></tr>
+<tr><td colspan="6">Área: 83,78m²<br>Perímetro: 39,92m</td></tr>
+</table>

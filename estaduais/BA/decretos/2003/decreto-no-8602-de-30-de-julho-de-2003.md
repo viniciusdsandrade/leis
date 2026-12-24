@@ -46,7 +46,16 @@ Anexo I do Decreto nº 7.907/2001
 
 MULTIPLICADORES
 
-<table> <tbody> <tr> <td> <p>SÍMBOLO OU FUNÇÃO</p> </td> <td colspan="2"> <p>MULTIPLICADOR</p> </td> </tr> <tr> <td> </td> <td> <p>PARA SERVIDOR COM GRATIFICAÇÃO DE ATIVIDADE FISCAL INCLUÍDA NA BASE DE CÁLCULO</p> </td> <td> <p>PARA SERVIDOR SEM GRATIFICAÇÃO DE ATIVIDADE FISCAL INCLUÍDA NA BASE DE CÁLCULO</p> </td> </tr> <tr> <td> <p>DAS 1</p> </td> <td> <p>1,40</p> </td> <td> <p>1,50</p> </td> </tr> <tr> <td> <p>DAS 2A</p> </td> <td> <p>1,35</p> </td> <td> <p>1,50</p> </td> </tr> <tr> <td> <p>DAS 2B</p> </td> <td> <p>1,25</p> </td> <td> <p>1,40</p> </td> </tr> <tr> <td> <p>DAS 2C</p> </td> <td> <p>1,15</p> </td> <td> <p>1,30</p> </td> </tr> <tr> <td> <p>DAS 2D</p> </td> <td> <p>1,10</p> </td> <td> <p>1,25</p> </td> </tr> <tr> <td> <p>DAS 3 e servidores fiscais, inclusive supervisores, quando em atividade em Inspetoria de Fiscalização de Empresas de Grande Porte e Coordenações de Fiscalização de Empresas de Grande Porte.</p> </td> <td> <p>1,05</p> </td> <td> <p>1,20</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>SÍMBOLO OU FUNÇÃO</td><td colspan="2">MULTIPLICADOR</td></tr>
+<tr><td></td><td>PARA SERVIDOR COM GRATIFICAÇÃO DE ATIVIDADE FISCAL INCLUÍDA NA BASE DE CÁLCULO</td><td>PARA SERVIDOR SEM GRATIFICAÇÃO DE ATIVIDADE FISCAL INCLUÍDA NA BASE DE CÁLCULO</td></tr>
+<tr><td>DAS 1</td><td>1,40</td><td>1,50</td></tr>
+<tr><td>DAS 2A</td><td>1,35</td><td>1,50</td></tr>
+<tr><td>DAS 2B</td><td>1,25</td><td>1,40</td></tr>
+<tr><td>DAS 2C</td><td>1,15</td><td>1,30</td></tr>
+<tr><td>DAS 2D</td><td>1,10</td><td>1,25</td></tr>
+<tr><td>DAS 3 e servidores fiscais, inclusive supervisores, quando em atividade em Inspetoria de Fiscalização de Empresas de Grande Porte e Coordenações de Fiscalização de Empresas de Grande Porte.</td><td>1,05</td><td>1,20</td></tr>
+</table>
 
 8.602
 

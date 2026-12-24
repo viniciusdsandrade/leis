@@ -22,7 +22,17 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das secretarias e órgão abaixo indicados:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRTETARIA/ÓRGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 4º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>08.00</p>   </td>   <td>   <p>Ministério Público</p>   </td>   <td>   <p>709.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>709.000</p>   </td>  </tr>  <tr>   <td>   <p>10.00</p>   </td>   <td>   <p>Agricultura, Irrigação e Reforma Agrária</p>   </td>   <td>   <p>                      4.823.000</p>   </td>   <td>   <p>                         174.000</p>   </td>   <td>   <p>                   4.997.000</p>   </td>  </tr>  <tr>   <td>   <p>12.00</p>   </td>   <td>   <p>Energia, Transportes e Comunicações</p>   </td>   <td>   <p>16.270.000</p>   </td>   <td>   <p>15.771.481</p>   </td>   <td>   <p>32.041.481</p>   </td>  </tr>  <tr>   <td>   <p>13.00</p>   </td>   <td>   <p>Fazenda</p>   </td>   <td>   <p>7.450.733</p>   </td>   <td>   <p></p>   </td>   <td>   <p>7.450.733</p>   </td>  </tr>  <tr>   <td>   <p>14.00</p>   </td>   <td>   <p>Governo</p>   </td>   <td>   <p>2.800.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.800.000</p>   </td>  </tr>  <tr>   <td>   <p>17.00</p>   </td>   <td>   <p>Planejamento, Ciência e Tecnologia</p>   </td>   <td>   <p>12.400.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>12.400.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>132.450.405</p>   </td>   <td>   <p>41.193.395</p>   </td>   <td>   <p>173.643.800</p>   </td>  </tr> </table>
+|  |  |  |  | (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRTETARIA/ÓRGÃO | RECURSOS | ACUMULADOS | DO 4º PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 08.00 | Ministério Público | 709.000 |  | 709.000 |
+| 10.00 | Agricultura, Irrigação e Reforma Agrária | 4.823.000 | 174.000 | 4.997.000 |
+| 12.00 | Energia, Transportes e Comunicações | 16.270.000 | 15.771.481 | 32.041.481 |
+| 13.00 | Fazenda | 7.450.733 |  | 7.450.733 |
+| 14.00 | Governo | 2.800.000 |  | 2.800.000 |
+| 17.00 | Planejamento, Ciência e Tecnologia | 12.400.000 |  | 12.400.000 |
+|  | ACUMULADO DO ESTADO | 132.450.405 | 41.193.395 | 173.643.800 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

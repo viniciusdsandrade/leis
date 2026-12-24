@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 16.471,824m²<br> 			LOCALIDADE: BA-046, s/n<br> 			MUNICÍPIO: Ipupiara - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Ponto</strong></p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Distância. (m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8692459,78</p> 			</td> 			<td> 			<p>761264,77</p> 			</td> 			<td> 			<p>105°51'40''</p> 			</td> 			<td> 			<p>101,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8692431,97</p> 			</td> 			<td> 			<p>761362,65</p> 			</td> 			<td> 			<p>176°42'2''</p> 			</td> 			<td> 			<p>175,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8692256,60</p> 			</td> 			<td> 			<p>761372,76</p> 			</td> 			<td> 			<p>289°28'2''</p> 			</td> 			<td> 			<p>103,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8692291,00</p> 			</td> 			<td> 			<p>761275,44</p> 			</td> 			<td> 			<p>356°22'58''</p> 			</td> 			<td> 			<p>169,12</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 549,761m<br> 			Área Total: 16.471,824m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 16.471,824m²<br>LOCALIDADE: BA-046, s/n<br>MUNICÍPIO: Ipupiara - Bahia</td></tr>
+<tr><td><strong>Ponto</strong></td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td><strong>Distância. (m)</strong></td></tr>
+<tr><td>P-01</td><td>8692459,78</td><td>761264,77</td><td>105°51'40''</td><td>101,75</td></tr>
+<tr><td>P-02</td><td>8692431,97</td><td>761362,65</td><td>176°42'2''</td><td>175,66</td></tr>
+<tr><td>P-03</td><td>8692256,60</td><td>761372,76</td><td>289°28'2''</td><td>103,22</td></tr>
+<tr><td>P-04</td><td>8692291,00</td><td>761275,44</td><td>356°22'58''</td><td>169,12</td></tr>
+<tr><td colspan="5">Perímetro: 549,761m<br>Área Total: 16.471,824m²</td></tr>
+</table>

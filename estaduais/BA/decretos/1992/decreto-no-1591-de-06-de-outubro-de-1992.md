@@ -22,11 +22,19 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Fundação Cultural do Estado da Bahia - FCEBA, o crédito suplementar no valor de Cr$ 53.300.000,00 (cinquenta e três milhões e trezentos mil cruzeiros ), a ser consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td>   <p>11.71</p>   </td>   <td>   <p>08482473.094</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>53.300.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/<br>ATIVIDADE | GRUPO DE<br>DESPESA | VALOR<br>(Cr$) |
+| --- | --- | --- | --- |
+| 11.71 | 08482473.094 | 3.4.00.00 | 53.300.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(Cr$)</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>11.71</p>   </td>   <td rowspan="3">   <p>08482473.094</p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>500.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>52.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.4.90.93</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>800.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>53.300.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(Cr$)</td></tr>
+<tr><td rowspan="3">11.71</td><td rowspan="3">08482473.094</td><td>3.4.90.33</td><td>62</td><td>500.000,00</td></tr>
+<tr><td>3.4.90.39</td><td>62</td><td>52.000.000,00</td></tr>
+<tr><td>3.4.90.93</td><td>62</td><td>800.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>53.300.000,00</td></tr>
+</table>
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do processo nº 26453/92 - SEPLANTEC.
 

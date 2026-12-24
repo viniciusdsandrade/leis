@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.220,23m²<br> 			LOCALIDADE: Km 54 da BA-026, s/n<br> 			MUNICÍPIO:  Varzedo - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8566220,50</p> 			</td> 			<td> 			<p>456706,08</p> 			</td> 			<td> 			<p>113°52'4''</p> 			</td> 			<td> 			<p>145,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8566161,63</p> 			</td> 			<td> 			<p>456839,13</p> 			</td> 			<td> 			<p>206°20'38''</p> 			</td> 			<td> 			<p>106,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8566066,09</p> 			</td> 			<td> 			<p>456791,82</p> 			</td> 			<td> 			<p>294°45'43''</p> 			</td> 			<td> 			<p>143,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8566126,10</p> 			</td> 			<td> 			<p>456661,72</p> 			</td> 			<td> 			<p>25°10'10''</p> 			</td> 			<td> 			<p>104,30</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 15.220,23m²<br> 			Perímetro 499,68m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.220,23m²<br>LOCALIDADE: Km 54 da BA-026, s/n<br>MUNICÍPIO: Varzedo - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8566220,50</td><td>456706,08</td><td>113°52'4''</td><td>145,49</td></tr>
+<tr><td>P-02</td><td>8566161,63</td><td>456839,13</td><td>206°20'38''</td><td>106,61</td></tr>
+<tr><td>P-03</td><td>8566066,09</td><td>456791,82</td><td>294°45'43''</td><td>143,27</td></tr>
+<tr><td>P-04</td><td>8566126,10</td><td>456661,72</td><td>25°10'10''</td><td>104,30</td></tr>
+<tr><td colspan="5">Área Total: 15.220,23m²<br>Perímetro 499,68m</td></tr>
+</table>

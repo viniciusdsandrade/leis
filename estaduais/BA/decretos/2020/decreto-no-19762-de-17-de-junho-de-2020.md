@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório e Escritório<br> 			MUNICÍPIO: Malhada<br> 			LOCALIDADE: Fazenda Canabrava, localidade de Julião.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>642.768,524</p> 			</td> 			<td> 			<p>8.419.308,158</p> 			</td> 			<td> 			<p>189°07'56,4006"</p> 			</td> 			<td> 			<p>    69,92 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>642.757,427</p> 			</td> 			<td> 			<p>8.419.239,125</p> 			</td> 			<td> 			<p>94°11'40,2657"</p> 			</td> 			<td> 			<p>    70,86 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>642.828,099</p> 			</td> 			<td> 			<p>8.419.233,942</p> 			</td> 			<td> 			<p>9°24'40,1173"</p> 			</td> 			<td> 			<p>    70,07 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>642.839,556</p> 			</td> 			<td> 			<p>8.419.303,066</p> 			</td> 			<td> 			<p>274°06'02,3076"</p> 			</td> 			<td> 			<p>    71,21 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 4.952,31m²<br> 			Perímetro: 282,06m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório e Escritório<br>MUNICÍPIO: Malhada<br>LOCALIDADE: Fazenda Canabrava, localidade de Julião.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>642.768,524</td><td>8.419.308,158</td><td>189°07'56,4006"</td><td>69,92</td></tr>
+<tr><td>C2</td><td>C3</td><td>642.757,427</td><td>8.419.239,125</td><td>94°11'40,2657"</td><td>70,86</td></tr>
+<tr><td>C3</td><td>C4</td><td>642.828,099</td><td>8.419.233,942</td><td>9°24'40,1173"</td><td>70,07</td></tr>
+<tr><td>C4</td><td>C1</td><td>642.839,556</td><td>8.419.303,066</td><td>274°06'02,3076"</td><td>71,21</td></tr>
+<tr><td colspan="6">Área: 4.952,31m²<br>Perímetro: 282,06m</td></tr>
+</table>

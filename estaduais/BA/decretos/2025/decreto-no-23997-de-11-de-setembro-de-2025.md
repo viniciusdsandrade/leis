@@ -47,4 +47,12 @@ Rowenna dos Santos Brito
 
 Secretária da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.970,93m²<br> 			LOCALIDADE: Rodovia BA-120, s/n<br> 			MUNICÍPIO: Valente - BA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8737788,09</p> 			</td> 			<td> 			<p>450149,24</p> 			</td> 			<td> 			<p>166°25'11''</p> 			</td> 			<td> 			<p>141,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8737650,07</p> 			</td> 			<td> 			<p>450182,58</p> 			</td> 			<td> 			<p>255°59'17''</p> 			</td> 			<td> 			<p>114,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8737622,42</p> 			</td> 			<td> 			<p>450071,78</p> 			</td> 			<td> 			<p>347°05'15''</p> 			</td> 			<td> 			<p>139,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8737758,64</p> 			</td> 			<td> 			<p>450040,55</p> 			</td> 			<td> 			<p>74°50'22''</p> 			</td> 			<td> 			<p>112,61</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 15.970,93m²<br> 			Perímetro: 508,57m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.970,93m²<br>LOCALIDADE: Rodovia BA-120, s/n<br>MUNICÍPIO: Valente - BA</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8737788,09</td><td>450149,24</td><td>166°25'11''</td><td>141,99</td></tr>
+<tr><td>P-02</td><td>8737650,07</td><td>450182,58</td><td>255°59'17''</td><td>114,20</td></tr>
+<tr><td>P-03</td><td>8737622,42</td><td>450071,78</td><td>347°05'15''</td><td>139,75</td></tr>
+<tr><td>P-04</td><td>8737758,64</td><td>450040,55</td><td>74°50'22''</td><td>112,61</td></tr>
+<tr><td colspan="5">Área Total: 15.970,93m²<br>Perímetro: 508,57m</td></tr>
+</table>

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Rede Coletora de Esgoto - C02B<br> 			MUNICÍPIO: Riachão do Jacuípe - Bahia<br> 			LOCALIDADE: Av. Lomanto Júnior, s/n, Centro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>456.604,5391</p> 			</td> 			<td> 			<p>8.695.407,3063</p> 			</td> 			<td> 			<p>108°55'03''</p> 			</td> 			<td> 			<p>13,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>456.616,9718</p> 			</td> 			<td> 			<p>8.695.403,0454</p> 			</td> 			<td> 			<p>205°36'17''</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>456.614,8110</p> 			</td> 			<td> 			<p>8.695.398,5364</p> 			</td> 			<td> 			<p>289°01'36"</p> 			</td> 			<td> 			<p>13,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>456.602,2136</p> 			</td> 			<td> 			<p>8.695.402,8806</p> 			</td> 			<td> 			<p>27°43'11"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 65,56m²<br> 			Perímetro: 36,47m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Rede Coletora de Esgoto - C02B<br>MUNICÍPIO: Riachão do Jacuípe - Bahia<br>LOCALIDADE: Av. Lomanto Júnior, s/n, Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>456.604,5391</td><td>8.695.407,3063</td><td>108°55'03''</td><td>13,14</td></tr>
+<tr><td>V2</td><td>V3</td><td>456.616,9718</td><td>8.695.403,0454</td><td>205°36'17''</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>456.614,8110</td><td>8.695.398,5364</td><td>289°01'36"</td><td>13,33</td></tr>
+<tr><td>V4</td><td>V1</td><td>456.602,2136</td><td>8.695.402,8806</td><td>27°43'11"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 65,56m²<br>Perímetro: 36,47m</td></tr>
+</table>

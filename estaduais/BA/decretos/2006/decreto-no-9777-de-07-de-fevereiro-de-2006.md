@@ -54,4 +54,11 @@ Secretário da Indústria, Comércio e Mineração
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p>GRUPO DE CARGOS</p> </td> <td> <p>ÍNDICE DE PONDERAÇÃO</p> </td> </tr> <tr> <td> <p>Cargos em comissão com símbolos DAS-2B e DAS-2C e ocupantes dos cargos efetivos de Especialista em Fiscalização.</p> </td> <td> <p>50</p> </td> </tr> <tr> <td> <p>Cargos em comissão com símbolos DAS-3 e DAI-4 e ocupantes dos cargos efetivos de Técnico em Fiscalização e Analista Técnico.</p> </td> <td> <p>40</p> </td> </tr> <tr> <td> <p>Cargo efetivo de Técnico Administrativo</p> </td> <td> <p>30</p> </td> </tr> <tr> <td> <p>Demais cargos efetivos cuja investidura exija cumprimento do requisito de escolaridade superior.</p> </td> <td> <p>20</p> </td> </tr> <tr> <td> <p>Cargos em comissão com símbolos DAI-5 e DAI-6 e demais cargos efetivos cuja investidura exija cumprimento do requisito de escolaridade média.</p> </td> <td> <p>15</p> </td> </tr> <tr> <td> <p>Demais servidores do IBAMETRO.</p> </td> <td> <p>10</p> </td> </tr> </tbody> </table>
+| GRUPO DE CARGOS | ÍNDICE DE PONDERAÇÃO |
+| --- | --- |
+| Cargos em comissão com símbolos DAS-2B e DAS-2C e ocupantes dos cargos efetivos de Especialista em Fiscalização. | 50 |
+| Cargos em comissão com símbolos DAS-3 e DAI-4 e ocupantes dos cargos efetivos de Técnico em Fiscalização e Analista Técnico. | 40 |
+| Cargo efetivo de Técnico Administrativo | 30 |
+| Demais cargos efetivos cuja investidura exija cumprimento do requisito de escolaridade superior. | 20 |
+| Cargos em comissão com símbolos DAI-5 e DAI-6 e demais cargos efetivos cuja investidura exija cumprimento do requisito de escolaridade média. | 15 |
+| Demais servidores do IBAMETRO. | 10 |

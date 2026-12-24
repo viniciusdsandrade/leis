@@ -45,4 +45,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAD de São Judas Tadeu - 250m³<br> 			MUNICÍPIO: Jequié – Bahia<br> 			LOCALIDADE: Fazendas Reunidas Nova Paqueta e Talismã, Gleba 2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>382.770,55</p> 			</td> 			<td> 			<p>8.469.923,83</p> 			</td> 			<td> 			<p>175°31'59"</p> 			</td> 			<td> 			<p>29,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>382.772,84</p> 			</td> 			<td> 			<p>8.469.894,52</p> 			</td> 			<td> 			<p>265°33'29"</p> 			</td> 			<td> 			<p>24,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>382.748,51</p> 			</td> 			<td> 			<p>8.469.892,63</p> 			</td> 			<td> 			<p>355°33'07"</p> 			</td> 			<td> 			<p>29,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>382.746,23</p> 			</td> 			<td> 			<p>8.469.921,94</p> 			</td> 			<td> 			<p>85°33'22"</p> 			</td> 			<td> 			<p>24,39</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 717,28m²<br> 			Perímetro: 107,59m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD de São Judas Tadeu - 250m³<br>MUNICÍPIO: Jequié – Bahia<br>LOCALIDADE: Fazendas Reunidas Nova Paqueta e Talismã, Gleba 2</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>382.770,55</td><td>8.469.923,83</td><td>175°31'59"</td><td>29,40</td></tr>
+<tr><td>V2</td><td>V3</td><td>382.772,84</td><td>8.469.894,52</td><td>265°33'29"</td><td>24,40</td></tr>
+<tr><td>V3</td><td>V4</td><td>382.748,51</td><td>8.469.892,63</td><td>355°33'07"</td><td>29,40</td></tr>
+<tr><td>V4</td><td>V1</td><td>382.746,23</td><td>8.469.921,94</td><td>85°33'22"</td><td>24,39</td></tr>
+<tr><td colspan="6">Área: 717,28m²<br>Perímetro: 107,59m²</td></tr>
+</table>

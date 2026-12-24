@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			IMÓVEL: Poço 8<br> 			MUNICÍPIO: Candeias - Bahia<br> 			LOCALIDADE: Zona Rural, Distrito de Matoim.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M12</p> 			</td> 			<td> 			<p>M11</p> 			</td> 			<td> 			<p>8.597.052,7224</p> 			</td> 			<td> 			<p>562.519,0415</p> 			</td> 			<td> 			<p>77[º]42'10"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M11</p> 			</td> 			<td> 			<p>M10</p> 			</td> 			<td> 			<p>8.597.056,9820</p> 			</td> 			<td> 			<p>562.538,5827</p> 			</td> 			<td> 			<p>167[º]42'10"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M10</p> 			</td> 			<td> 			<p>M9</p> 			</td> 			<td> 			<p>8.597.037,4409</p> 			</td> 			<td> 			<p>562.542,8423</p> 			</td> 			<td> 			<p>257[º]42'10"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M9</p> 			</td> 			<td> 			<p>M12</p> 			</td> 			<td> 			<p>8.597.033,1812</p> 			</td> 			<td> 			<p>562.523,3012</p> 			</td> 			<td> 			<p>347[º]42'10"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>IMÓVEL: Poço 8<br>MUNICÍPIO: Candeias - Bahia<br>LOCALIDADE: Zona Rural, Distrito de Matoim.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Norte (m)</td><td>Coor. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>M12</td><td>M11</td><td>8.597.052,7224</td><td>562.519,0415</td><td>77[º]42'10"</td><td>20,00</td></tr>
+<tr><td>M11</td><td>M10</td><td>8.597.056,9820</td><td>562.538,5827</td><td>167[º]42'10"</td><td>20,00</td></tr>
+<tr><td>M10</td><td>M9</td><td>8.597.037,4409</td><td>562.542,8423</td><td>257[º]42'10"</td><td>20,00</td></tr>
+<tr><td>M9</td><td>M12</td><td>8.597.033,1812</td><td>562.523,3012</td><td>347[º]42'10"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

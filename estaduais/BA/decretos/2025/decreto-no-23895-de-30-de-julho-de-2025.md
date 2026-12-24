@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto 01 - EEE – 01<br> 			MUNICÍPIO: Brejolândia – Bahia<br> 			LOCALIDADE: Loteamento Cidade Nova, Lote 01 e Lote 24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>613.393,9351</p> 			</td> 			<td> 			<p>8.619.146,7410</p> 			</td> 			<td> 			<p>140°48'13"</p> 			</td> 			<td> 			<p>15,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>613.403,8350</p> 			</td> 			<td> 			<p>8.619.134,6010</p> 			</td> 			<td> 			<p>243°11'38"</p> 			</td> 			<td> 			<p>24,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>613.382,4141</p> 			</td> 			<td> 			<p>8.619.123,7776</p> 			</td> 			<td> 			<p>334°08'05"</p> 			</td> 			<td> 			<p>15,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>613.375,7651</p> 			</td> 			<td> 			<p>8.619.137,4918</p> 			</td> 			<td> 			<p>63°01'21"</p> 			</td> 			<td> 			<p>9,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>613.384,6064</p> 			</td> 			<td> 			<p>8.619.141,9923</p> 			</td> 			<td> 			<p>63°01'19"</p> 			</td> 			<td> 			<p>10,47</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 338,94m²<br> 			Perímetro: 75,29m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto 01 - EEE – 01<br>MUNICÍPIO: Brejolândia – Bahia<br>LOCALIDADE: Loteamento Cidade Nova, Lote 01 e Lote 24</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>613.393,9351</td><td>8.619.146,7410</td><td>140°48'13"</td><td>15,66</td></tr>
+<tr><td>V2</td><td>V3</td><td>613.403,8350</td><td>8.619.134,6010</td><td>243°11'38"</td><td>24,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>613.382,4141</td><td>8.619.123,7776</td><td>334°08'05"</td><td>15,24</td></tr>
+<tr><td>V4</td><td>V5</td><td>613.375,7651</td><td>8.619.137,4918</td><td>63°01'21"</td><td>9,92</td></tr>
+<tr><td>V5</td><td>V1</td><td>613.384,6064</td><td>8.619.141,9923</td><td>63°01'19"</td><td>10,47</td></tr>
+<tr><td colspan="6">Área: 338,94m²<br>Perímetro: 75,29m</td></tr>
+</table>

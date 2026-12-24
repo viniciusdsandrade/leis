@@ -22,7 +22,14 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO  4º  PTA</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>VALOR</p>   </td>  </tr>  <tr>   <td>   <p>09.00</p>   </td>   <td>   <p>Administração</p>   </td>   <td>   <p>6.025.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>6.025.000</p>   </td>  </tr>  <tr>   <td>   <p>20.00</p>   </td>   <td>   <p>Segurança Pública</p>   </td>   <td>   <p>7.654.000</p>   </td>   <td>   <p>237.680</p>   </td>   <td>   <p>7.891.680</p>   </td>  </tr>  <tr>   <td>   <p>21.00</p>   </td>   <td>   <p>Trabalho e Ação Social</p>   </td>   <td>   <p>7.723.000</p>   </td>   <td>   <p>4.468.965</p>   </td>   <td>   <p>12.191.965</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>131.656.920</p>   </td>   <td>   <p>39.093.395</p>   </td>   <td>   <p>170.750.315</p>   </td>  </tr> </table>
+|  |  |  |  | (R$1,00) |
+| --- | --- | --- | --- | --- |
+|  |  | RECURSOS | ACUMULADOS | DO 4º PTA |
+| CÓDIGO | SECRETARIA/ÓRGÃO | ORDINÁRIOS | VINCULADOS | VALOR |
+| 09.00 | Administração | 6.025.000 |  | 6.025.000 |
+| 20.00 | Segurança Pública | 7.654.000 | 237.680 | 7.891.680 |
+| 21.00 | Trabalho e Ação Social | 7.723.000 | 4.468.965 | 12.191.965 |
+|  | ACUMULADO DO ESTADO | 131.656.920 | 39.093.395 | 170.750.315 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

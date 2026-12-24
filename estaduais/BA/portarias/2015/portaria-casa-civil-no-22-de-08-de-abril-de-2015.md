@@ -21,7 +21,11 @@ baixado_em: 2026-11-14
 
 alterar a Portaria nº 17 de 24 de fevereiro de 2015, designando o servidor respectivamente indicado, para substituir o titular do cargo da Diretoria Geral, abaixo relacionado, em suas ausências e impedimentos eventuais.
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>TITULAR</strong></p> 			</td> 			<td colspan="2"> 			<p><strong>SUBSTITUTO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ALEXSANDRO OLIVEIRA DA SILVA</p> 			</td> 			<td> 			<p>Coordenador de Transportes</p> 			</td> 			<td> 			<p>UBIRAJARA DOURADO GOMES</p> 			</td> 			<td> 			<p>Assistente III</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>TITULAR</strong></td><td colspan="2"><strong>SUBSTITUTO</strong></td></tr>
+<tr><td><strong>Nome</strong></td><td><strong>Cargo</strong></td><td><strong>Nome</strong></td><td><strong>Cargo</strong></td></tr>
+<tr><td>ALEXSANDRO OLIVEIRA DA SILVA</td><td>Coordenador de Transportes</td><td>UBIRAJARA DOURADO GOMES</td><td>Assistente III</td></tr>
+</table>
 
 GABINETE DO SECRETÁRIO, em 08 de abril de 2015.
 

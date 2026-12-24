@@ -24,7 +24,10 @@ D E C R E T A
 
 **Art. 2º** - A remuneração dos dirigentes das entidades referidas no artigo anterior não poderá exceder aos seguintes percentuais calculados sobre o subsídio de Secretário de Estado:
 
-<table> <tbody> <tr> <td> <p>Grupo de Entidades</p> </td> <td> <p>Dirigente Máximo</p> </td> <td> <p>Demais Diretores</p> </td> </tr> <tr> <td> <p>A</p> </td> <td> <p>90%</p> </td> <td> <p>85%</p> </td> </tr> <tr> <td> <p>B</p> </td> <td> <p>85%</p> </td> <td> <p>75%</p> </td> </tr> </tbody> </table>
+| Grupo de Entidades | Dirigente Máximo | Demais Diretores |
+| --- | --- | --- |
+| A | 90% | 85% |
+| B | 85% | 75% |
 
 **Art. 3º** - Compete à Procuradoria Geral do Estado, nos termos do art. 2º, inciso XIII, da Lei nº 8.207, de 04 de fevereiro de 2002 , fazer cumprir o disposto neste Decreto.
 

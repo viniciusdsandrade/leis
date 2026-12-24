@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Estação Elevatória de Água Tratada – EEAT<br> MUNICÍPIO: Tanque Novo – Bahia<br> LOCALIDADE: Zona urbana, Bairro Tio João.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.502.227,891</p> </td> <td> <p>771433,200</p> </td> <td> <p>183°05'36,818"</p> </td> <td> <p>6,84</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.502.221,063</p> </td> <td> <p>771432,831</p> </td> <td> <p>282°05'3,1142"</p> </td> <td> <p>9,63</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.502.223,078</p> </td> <td> <p>771423,418</p> </td> <td> <p>14°17'44,2906"</p> </td> <td> <p>6,94</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C1</p> </td> <td> <p>8.502.229,806</p> </td> <td> <p>771425,133</p> </td> <td> <p>103°21'27,0453"</p> </td> <td> <p>8,29</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 61,29m²<br> Perímetro: 31,69m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Estação Elevatória de Água Tratada – EEAT<br>MUNICÍPIO: Tanque Novo – Bahia<br>LOCALIDADE: Zona urbana, Bairro Tio João.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.502.227,891</td><td>771433,200</td><td>183°05'36,818"</td><td>6,84</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.502.221,063</td><td>771432,831</td><td>282°05'3,1142"</td><td>9,63</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.502.223,078</td><td>771423,418</td><td>14°17'44,2906"</td><td>6,94</td></tr>
+<tr><td>C4</td><td>C1</td><td>8.502.229,806</td><td>771425,133</td><td>103°21'27,0453"</td><td>8,29</td></tr>
+<tr><td colspan="6">Área Total: 61,29m²<br>Perímetro: 31,69m</td></tr>
+</table>

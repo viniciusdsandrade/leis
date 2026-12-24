@@ -23,7 +23,9 @@ convocar a candidata adiante relacionada, integrante do cadastro de reserva, con
 
 O não comparecimento da candidata no período acima determinado implicará a eliminação da mesma no Processo Seletivo Simplificado.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Candidata</p> 			</td> 			<td> 			<p>Classificação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gicelle Silva Oliveira</p> 			</td> 			<td> 			<p>2º</p> 			</td> 		</tr> 	</tbody> </table>
+| Candidata | Classificação |
+| --- | --- |
+| Gicelle Silva Oliveira | 2º |
 
 GABINETE DO SECRETÁRIO, em 11 de abril de 2014.
 

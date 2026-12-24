@@ -43,4 +43,24 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br> 			MUNICÍPIO: Nazaré - Bahia<br> 			ÁREA: 9.366,45m²<br> 			PERÍMETRO: 421,89m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>499.221,06</p> 			</td> 			<td> 			<p>8.559.208,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>499.219,55</p> 			</td> 			<td> 			<p>8.559.222,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>499.229,13</p> 			</td> 			<td> 			<p>8.559.227,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>499.226,20</p> 			</td> 			<td> 			<p>8.559.252,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>499.240,76</p> 			</td> 			<td> 			<p>8.559.286,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>499.247,39</p> 			</td> 			<td> 			<p>8.559.286,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>499.253,21</p> 			</td> 			<td> 			<p>8.559.291,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>499.265,34</p> 			</td> 			<td> 			<p>8.559.314,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>499.267,92</p> 			</td> 			<td> 			<p>8.559.324,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>499.270,19</p> 			</td> 			<td> 			<p>8.559.328,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>499.282,65</p> 			</td> 			<td> 			<p>8.559.319,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>499.299,00</p> 			</td> 			<td> 			<p>8.559.320,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>499.304,83</p> 			</td> 			<td> 			<p>8.559.323,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>499.313,84</p> 			</td> 			<td> 			<p>8.559.297,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>499.348,96</p> 			</td> 			<td> 			<p>8.559.218,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>499.283,31</p> 			</td> 			<td> 			<p>8.559.216,38</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br>MUNICÍPIO: Nazaré - Bahia<br>ÁREA: 9.366,45m²<br>PERÍMETRO: 421,89m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>499.221,06</td><td>8.559.208,51</td></tr>
+<tr><td>2</td><td>499.219,55</td><td>8.559.222,69</td></tr>
+<tr><td>3</td><td>499.229,13</td><td>8.559.227,18</td></tr>
+<tr><td>4</td><td>499.226,20</td><td>8.559.252,69</td></tr>
+<tr><td>5</td><td>499.240,76</td><td>8.559.286,02</td></tr>
+<tr><td>6</td><td>499.247,39</td><td>8.559.286,19</td></tr>
+<tr><td>7</td><td>499.253,21</td><td>8.559.291,18</td></tr>
+<tr><td>8</td><td>499.265,34</td><td>8.559.314,48</td></tr>
+<tr><td>9</td><td>499.267,92</td><td>8.559.324,36</td></tr>
+<tr><td>10</td><td>499.270,19</td><td>8.559.328,31</td></tr>
+<tr><td>11</td><td>499.282,65</td><td>8.559.319,99</td></tr>
+<tr><td>12</td><td>499.299,00</td><td>8.559.320,00</td></tr>
+<tr><td>13</td><td>499.304,83</td><td>8.559.323,04</td></tr>
+<tr><td>14</td><td>499.313,84</td><td>8.559.297,68</td></tr>
+<tr><td>15</td><td>499.348,96</td><td>8.559.218,73</td></tr>
+<tr><td>16</td><td>499.283,31</td><td>8.559.216,38</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

@@ -40,4 +40,20 @@ Francisco de Souza Andrade Netto
 
 Secretário da Segurança Pública
 
-<table>  <tr>   <td>   <p>/#DEC_2_922_Anexo_I#/ANEXO I   ÁREA DE ATUAÇÃO DA 1ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS   INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>1ª Circunscrição Regional de Trânsito - 1ª CIRETRAN   SEDE: Cidade de Santo Amaro</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/01   SEDE: Cidade de Santo Amaro   MUNICÍPIO DE: Saubara</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/01   SEDE: Cidade de São Félix</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/01   SEDE: Cidade de Cachoeira   MUNICÍPIO DE: Conceição de Feira</p>   </td>  </tr>  <tr>   <td>   <p>4ª Região de Trânsito - RETRAN 04/01   SEDE: Cidade de Muritiba   MUNICÍPIO DE: Cabaceiras do Praguaçú</p>   </td>  </tr>  <tr>   <td>   <p>5ª Região de Trânsito - RETRAN 05/01   SEDE: Cidade de Teodoro Sampaio   MUNICÍPIO DE: Terra Nova</p>   </td>  </tr>  <tr>   <td>   <p>6ª Região de Trânsito - RETRAN 06/01   SEDE: Cidade de Governador Mangabeira</p>   </td>  </tr>  <tr>   <td>   <p>7ª Região de Trânsito - RETRAN 07/01   SEDE: Cidade de Maragogipe</p>   </td>  </tr> </table>
+/#DEC\_2\_922\_Anexo\_I#/ANEXO I ÁREA DE ATUAÇÃO DA 1ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
+
+1ª Circunscrição Regional de Trânsito - 1ª CIRETRAN SEDE: Cidade de Santo Amaro
+
+1ª Região de Trânsito - RETRAN 01/01 SEDE: Cidade de Santo Amaro MUNICÍPIO DE: Saubara
+
+2ª Região de Trânsito - RETRAN 02/01 SEDE: Cidade de São Félix
+
+3ª Região de Trânsito - RETRAN 03/01 SEDE: Cidade de Cachoeira MUNICÍPIO DE: Conceição de Feira
+
+4ª Região de Trânsito - RETRAN 04/01 SEDE: Cidade de Muritiba MUNICÍPIO DE: Cabaceiras do Praguaçú
+
+5ª Região de Trânsito - RETRAN 05/01 SEDE: Cidade de Teodoro Sampaio MUNICÍPIO DE: Terra Nova
+
+6ª Região de Trânsito - RETRAN 06/01 SEDE: Cidade de Governador Mangabeira
+
+7ª Região de Trânsito - RETRAN 07/01 SEDE: Cidade de Maragogipe

@@ -22,15 +22,30 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria de Recursos Hídricos, Saneamento e Habitação, o crédito suplementar no valor de Cr$ 2.675.358,00 (dois milhões, seiscentos e setenta e cinco mil, trezentos e cinquenta e oito reais), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>18.02</p>   </td>   <td>   <p>10573166.610</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>1.328.239</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13764476.618</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>1.347.119</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>2.675.358</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 18.02 | 10573166.610 | 3.1.00.00 | 1.328.239 |
+|  | 13764476.618 | 3.1.00.00 | 1.347.119 |
+|  |  | TOTAL | 2.675.358 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>18.02</p>   </td>   <td>   <p>10573166.610</p>   </td>   <td>   <p>3.1.14.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.328.239</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13764476.618</p>   </td>   <td>   <p>3.1.13.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.347.119</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>2.675.358</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 18.02 | 10573166.610 | 3.1.14.44 | 00 | 1.328.239 |
+|  | 13764476.618 | 3.1.13.44 | 00 | 1.347.119 |
+|  |  |  | TOTAL | 2.675.358 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo, aos projetos a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>18.03</p>   </td>   <td>   <p>13764475.627</p>   </td>   <td>   <p>4.5.13.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>528.239</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13764475.638</p>   </td>   <td>   <p>3.4.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13764475.635</p>   </td>   <td>   <p>4.5.13.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>570.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13764485.626</p>   </td>   <td>   <p>4.5.14.42</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>777.119</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>2.675.358</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 18.03 | 13764475.627 | 4.5.13.42 | 00 | 528.239 |
+|  | 13764475.638 | 3.4.11.41 | 00 | 400.000 |
+|  |  | 4.5.11.42 | 00 | 400.000 |
+|  | 13764475.635 | 4.5.13.42 | 00 | 570.000 |
+|  | 13764485.626 | 4.5.14.42 | 01 | 777.119 |
+|  |  |  | TOTAL | 2.675.358 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

@@ -102,4 +102,18 @@ ANEXO ÚNICO
 
 ITENS DE CUSTO PARA ANÁLISE
 
-<table>  <tr>   <td>   <p>39.28-4</p>   </td>   <td>   <p>EXPOSIÇÕES, CONGRESSOS, CONFERÊNCIASESIMPÓSIOS</p>   </td>  </tr>  <tr>   <td>   <p>14.01-0</p>   </td>   <td>   <p>DIÁRIASNOPAÍS-CIVIL</p>   </td>  </tr>  <tr>   <td>   <p>33.01-4</p>   </td>   <td>   <p>PASSAGENSNOPAÍS,TAXASDEEMBARQUEESEGUROS</p>   </td>  </tr>  <tr>   <td>   <p>39.05-5</p>   </td>   <td>   <p>SERVIÇOSDECOMUNICAÇÕESETELECOMUNICAÇÕES</p>   </td>  </tr>  <tr>   <td>   <p>39.24-1</p>   </td>   <td>   <p>CORREIOSETELÉGRAFOS</p>   </td>  </tr>  <tr>   <td>   <p>39.41-1</p>   </td>   <td>   <p>SERVIÇOSREPROGRÁFICOS</p>   </td>  </tr>  <tr>   <td>   <p>39.02-0</p>   </td>   <td>   <p>ASSINATURA DE JORNAIS, REVISTAS, PERIÓDICOSETV</p>   </td>  </tr>  <tr>   <td>   <p>39.12-8</p>   </td>   <td>   <p>REPARO,ADAPTAÇÃOECONSERVAÇÃODEVEÍCULOS</p>   </td>  </tr>  <tr>   <td>   <p>39.01-2</p>   </td>   <td>   <p>ÁGUAEESGOTO</p>   </td>  </tr>  <tr>   <td>   <p>39.03-9</p>   </td>   <td>   <p>ENERGIAELÉTRICA</p>   </td>  </tr>  <tr>   <td>   <p>37.14-1</p>   </td>   <td>   <p>APOIO TÉCNICO E ADMINISTRATIVO</p>   </td>  </tr>  <tr>   <td>   <p>37.01-0</p>   </td>   <td>   <p>LIMPEZA E CONSERVAÇÃO</p>   </td>  </tr>  <tr>   <td>   <p>37.02-8</p>   </td>   <td>   <p>SEGURANÇA E VIGILÂNCIA</p>   </td>  </tr>  <tr>   <td>   <p>37.06-0</p>   </td>   <td>   <p>COPA E COZINHA</p>   </td>  </tr>   </table>
+| 39.28-4 | EXPOSIÇÕES, CONGRESSOS, CONFERÊNCIASESIMPÓSIOS |
+| --- | --- |
+| 14.01-0 | DIÁRIASNOPAÍS-CIVIL |
+| 33.01-4 | PASSAGENSNOPAÍS,TAXASDEEMBARQUEESEGUROS |
+| 39.05-5 | SERVIÇOSDECOMUNICAÇÕESETELECOMUNICAÇÕES |
+| 39.24-1 | CORREIOSETELÉGRAFOS |
+| 39.41-1 | SERVIÇOSREPROGRÁFICOS |
+| 39.02-0 | ASSINATURA DE JORNAIS, REVISTAS, PERIÓDICOSETV |
+| 39.12-8 | REPARO,ADAPTAÇÃOECONSERVAÇÃODEVEÍCULOS |
+| 39.01-2 | ÁGUAEESGOTO |
+| 39.03-9 | ENERGIAELÉTRICA |
+| 37.14-1 | APOIO TÉCNICO E ADMINISTRATIVO |
+| 37.01-0 | LIMPEZA E CONSERVAÇÃO |
+| 37.02-8 | SEGURANÇA E VIGILÂNCIA |
+| 37.06-0 | COPA E COZINHA |

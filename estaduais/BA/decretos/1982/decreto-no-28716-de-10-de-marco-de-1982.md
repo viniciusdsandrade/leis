@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam prorrogados, no exercício de 1982, os prazos para entrega da Guia de Informação e Apuração do ICM, previstos no § 4º do artigo 173 do Regulamento do ICM, aprovado pelo Decreto nº 28.593 de 30 de dezembro 1981, com a nova redação dada pelo artigo 1º do Decreto nº 28.690 de 12 de fevereiro de 1982, que passam a ser os seguintes :
 
-<table> <tbody> <tr> <td> <p>NUMERO FINAL DA INSCRIÇÃO ESTADUAL</p> </td> <td> <p>PRAZO DE ENTREGA</p> </td> </tr> <tr> <td> <p>0 e 1</p> </td> <td> <p>até 01.04.82</p> </td> </tr> <tr> <td> <p>2 e 3</p> </td> <td> <p>até 02.04.82</p> </td> </tr> <tr> <td> <p>4 e 5</p> </td> <td> <p>até 05.04.82</p> </td> </tr> <tr> <td> <p>6 e 7</p> </td> <td> <p>até 06.04.82</p> </td> </tr> <tr> <td> <p>8 e 9</p> </td> <td> <p>até 07.04.82</p> </td> </tr> </tbody> </table>
+| NUMERO FINAL DA INSCRIÇÃO ESTADUAL | PRAZO DE ENTREGA |
+| --- | --- |
+| 0 e 1 | até 01.04.82 |
+| 2 e 3 | até 02.04.82 |
+| 4 e 5 | até 05.04.82 |
+| 6 e 7 | até 06.04.82 |
+| 8 e 9 | até 07.04.82 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação, revogadas as disposições em contrario.
 

@@ -42,4 +42,14 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Poço tubular<br> MUNICÍPIO: Maetinga - BA<br> LOCALIDADE: Travessa Cândido Vieira Filho, s/n</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.377.300,4144</p> </td> <td> <p>231.238,6881</p> </td> <td> <p>308°43'30"</p> </td> <td> <p>18,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.377.307,1332</p> </td> <td> <p>231.242,6388</p> </td> <td> <p>30°27'21"</p> </td> <td> <p>7,79</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.377.302,6621</p> </td> <td> <p>231.254,8457</p> </td> <td> <p>110°07'00"</p> </td> <td> <p>13,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.377.299,0323</p> </td> <td> <p>231.253,8355</p> </td> <td> <p>195°33'08"</p> </td> <td> <p>3,77</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.377.296,6685</p> </td> <td> <p>231.257,8368</p> </td> <td> <p>120°34'22"</p> </td> <td> <p>4,65</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V1</p> </td> <td> <p>8.377.289,1539</p> </td> <td> <p>231.252,7309</p> </td> <td> <p>214°11'41"</p> </td> <td> <p>9,09</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 174,68m²<br> Perímetro: 56,29m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço tubular<br>MUNICÍPIO: Maetinga - BA<br>LOCALIDADE: Travessa Cândido Vieira Filho, s/n</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.377.300,4144</td><td>231.238,6881</td><td>308°43'30"</td><td>18,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.377.307,1332</td><td>231.242,6388</td><td>30°27'21"</td><td>7,79</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.377.302,6621</td><td>231.254,8457</td><td>110°07'00"</td><td>13,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.377.299,0323</td><td>231.253,8355</td><td>195°33'08"</td><td>3,77</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.377.296,6685</td><td>231.257,8368</td><td>120°34'22"</td><td>4,65</td></tr>
+<tr><td>V6</td><td>V1</td><td>8.377.289,1539</td><td>231.252,7309</td><td>214°11'41"</td><td>9,09</td></tr>
+<tr><td colspan="6">Área Total: 174,68m²<br>Perímetro: 56,29m</td></tr>
+</table>

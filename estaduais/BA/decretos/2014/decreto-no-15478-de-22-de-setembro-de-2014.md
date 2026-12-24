@@ -54,4 +54,46 @@ ANEXO ÚNICO
 
 MUNICÍPIOS
 
-<table> <tbody> <tr> <td> <p>1.     Água Fria</p> </td> </tr> <tr> <td> <p>2.     Barra da Estiva</p> </td> </tr> <tr> <td> <p>3.     Biritinga</p> </td> </tr> <tr> <td> <p>4.     Boninal</p> </td> </tr> <tr> <td> <p>5.     Brotas de Macaúbas</p> </td> </tr> <tr> <td> <p>6.     Candeal</p> </td> </tr> <tr> <td> <p>7.     Coronel João Sá</p> </td> </tr> <tr> <td> <p>8.     Ipirá</p> </td> </tr> <tr> <td> <p>9.     Iramaia</p> </td> </tr> <tr> <td> <p>10.  Morro do Chapéu</p> </td> </tr> <tr> <td> <p>11.  Muquém de São Francisco</p> </td> </tr> <tr> <td> <p>12.  Ourolândia</p> </td> </tr> <tr> <td> <p>13.  Pilão Arcado</p> </td> </tr> <tr> <td> <p>14.  Planaltino</p> </td> </tr> <tr> <td> <p>15.  Santa Bárbara</p> </td> </tr> <tr> <td> <p>16.  São Félix do Coribe</p> </td> </tr> <tr> <td> <p>17.  Saúde</p> </td> </tr> <tr> <td> <p>18.  Serra Preta</p> </td> </tr> <tr> <td> <p>19.  Tanquinho</p> </td> </tr> <tr> <td> <p>20.  Valente</p> </td> </tr> <tr> <td> <p>21.  Vitória da Conquista</p> </td> </tr> <tr> <td> <p>22.  Xique-Xique</p> </td> </tr> </tbody> </table>
+1. Água Fria
+
+2. Barra da Estiva
+
+3. Biritinga
+
+4. Boninal
+
+5. Brotas de Macaúbas
+
+6. Candeal
+
+7. Coronel João Sá
+
+8. Ipirá
+
+9. Iramaia
+
+10. Morro do Chapéu
+
+11. Muquém de São Francisco
+
+12. Ourolândia
+
+13. Pilão Arcado
+
+14. Planaltino
+
+15. Santa Bárbara
+
+16. São Félix do Coribe
+
+17. Saúde
+
+18. Serra Preta
+
+19. Tanquinho
+
+20. Valente
+
+21. Vitória da Conquista
+
+22. Xique-Xique

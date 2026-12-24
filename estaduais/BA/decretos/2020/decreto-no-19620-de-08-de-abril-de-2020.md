@@ -132,4 +132,73 @@ Secretário de Administração Penitenciária e Ressocialização
 
 **ANEXO ÚNICO**
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Adustina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Alagoinhas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Araci</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Aurelino Leal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Barra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Barra do Choça</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Barra do Rocha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Barreiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Belmonte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Bom Jesus da Lapa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Brumado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Cachoeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Camaçari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Campo Formoso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Canarana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Candeias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Catu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Coaraci</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Conceição do Coité</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Conceição do Jacuípe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Conde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>Correntina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>Dias d’Ávila</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>Entre Rios</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>Euclides da Cunha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>Eunápolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>Feira de Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>Gandu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>Gongogi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>Guanambi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>Ibirataia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>Ibotirama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>Ilhéus</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>Ipiaú</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>Itabuna</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36</p> 			</td> 			<td> 			<p>Itacaré</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>37</p> 			</td> 			<td> 			<p>Itagi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>38</p> 			</td> 			<td> 			<p>Itagibá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>39</p> 			</td> 			<td> 			<p>Itajuípe </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>40</p> 			</td> 			<td> 			<p>Itamaraju</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>41</p> 			</td> 			<td> 			<p>Itaparica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>42</p> 			</td> 			<td> 			<p>Itapetinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>43</p> 			</td> 			<td> 			<p>Itarantim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44</p> 			</td> 			<td> 			<p>Itatim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>45</p> 			</td> 			<td> 			<p>Itororó </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>46</p> 			</td> 			<td> 			<p>Jequié</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>47</p> 			</td> 			<td> 			<p>Juazeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>48</p> 			</td> 			<td> 			<p>Lauro de Freitas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>49</p> 			</td> 			<td> 			<p>Luís Eduardo Magalhães</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>50</p> 			</td> 			<td> 			<p>Medeiros Neto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>51</p> 			</td> 			<td> 			<p>Nova Soure</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>52</p> 			</td> 			<td> 			<p>Palmeiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>53</p> 			</td> 			<td> 			<p>Piripá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>54</p> 			</td> 			<td> 			<p>Pojuca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>55</p> 			</td> 			<td> 			<p>Porto Seguro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>56</p> 			</td> 			<td> 			<p>Prado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>57</p> 			</td> 			<td> 			<p>Salvador</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>58</p> 			</td> 			<td> 			<p>Santa Cruz Cabrália</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>59</p> 			</td> 			<td> 			<p>Santa Maria da Vitória</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>60</p> 			</td> 			<td> 			<p>São Domingos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>61</p> 			</td> 			<td> 			<p>São Félix</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>62</p> 			</td> 			<td> 			<p>São Francisco do Conde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>63</p> 			</td> 			<td> 			<p>Serrinha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>64</p> 			</td> 			<td> 			<p>Simões Filho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>65</p> 			</td> 			<td> 			<p>Teixeira de Freitas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>66</p> 			</td> 			<td> 			<p>Uruçuca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>67</p> 			</td> 			<td> 			<p>Utinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>68</p> 			</td> 			<td> 			<p>Vera Cruz</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>69</p> 			</td> 			<td> 			<p>Vitória da Conquista</p> 			</td> 		</tr> 	</tbody> </table>
+| 1 | Adustina |
+| --- | --- |
+| 2 | Alagoinhas |
+| 3 | Araci |
+| 4 | Aurelino Leal |
+| 5 | Barra |
+| 6 | Barra do Choça |
+| 7 | Barra do Rocha |
+| 8 | Barreiras |
+| 9 | Belmonte |
+| 10 | Bom Jesus da Lapa |
+| 11 | Brumado |
+| 12 | Cachoeira |
+| 13 | Camaçari |
+| 14 | Campo Formoso |
+| 15 | Canarana |
+| 16 | Candeias |
+| 17 | Catu |
+| 18 | Coaraci |
+| 19 | Conceição do Coité |
+| 20 | Conceição do Jacuípe |
+| 21 | Conde |
+| 22 | Correntina |
+| 23 | Dias d’Ávila |
+| 24 | Entre Rios |
+| 25 | Euclides da Cunha |
+| 26 | Eunápolis |
+| 27 | Feira de Santana |
+| 28 | Gandu |
+| 29 | Gongogi |
+| 30 | Guanambi |
+| 31 | Ibirataia |
+| 32 | Ibotirama |
+| 33 | Ilhéus |
+| 34 | Ipiaú |
+| 35 | Itabuna |
+| 36 | Itacaré |
+| 37 | Itagi |
+| 38 | Itagibá |
+| 39 | Itajuípe |
+| 40 | Itamaraju |
+| 41 | Itaparica |
+| 42 | Itapetinga |
+| 43 | Itarantim |
+| 44 | Itatim |
+| 45 | Itororó |
+| 46 | Jequié |
+| 47 | Juazeiro |
+| 48 | Lauro de Freitas |
+| 49 | Luís Eduardo Magalhães |
+| 50 | Medeiros Neto |
+| 51 | Nova Soure |
+| 52 | Palmeiras |
+| 53 | Piripá |
+| 54 | Pojuca |
+| 55 | Porto Seguro |
+| 56 | Prado |
+| 57 | Salvador |
+| 58 | Santa Cruz Cabrália |
+| 59 | Santa Maria da Vitória |
+| 60 | São Domingos |
+| 61 | São Félix |
+| 62 | São Francisco do Conde |
+| 63 | Serrinha |
+| 64 | Simões Filho |
+| 65 | Teixeira de Freitas |
+| 66 | Uruçuca |
+| 67 | Utinga |
+| 68 | Vera Cruz |
+| 69 | Vitória da Conquista |

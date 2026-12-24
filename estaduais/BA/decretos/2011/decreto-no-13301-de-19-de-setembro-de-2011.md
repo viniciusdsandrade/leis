@@ -80,4 +80,54 @@ ANEXO ÚNICO
 
 LISTA DOS POLOS UAB/BAHIA
 
-<table>  <tr>   <td>   <p>1. Alagoinhas </p>   </td>  </tr>  <tr>   <td>   <p>2. Barreiras </p>   </td>  </tr>  <tr>   <td>   <p>3. Conceição do Coité </p>   </td>  </tr>  <tr>   <td>   <p>4. Euclides da Cunha </p>   </td>  </tr>  <tr>   <td>   <p>5. Feira de Santana </p>   </td>  </tr>  <tr>   <td>   <p>6. Ilhéus </p>   </td>  </tr>  <tr>   <td>   <p>7. Ipiaú </p>   </td>  </tr>  <tr>   <td>   <p>8. Itaberaba </p>   </td>  </tr>  <tr>   <td>   <p>9. Itabuna </p>   </td>  </tr>  <tr>   <td>   <p>10. Itapetinga </p>   </td>  </tr>  <tr>   <td>   <p>11. Paulo Afonso </p>   </td>  </tr>  <tr>   <td>   <p>12. Seabra </p>   </td>  </tr>  <tr>   <td>   <p>13. Serrinha </p>   </td>  </tr>  <tr>   <td>   <p>14. Vitória da Conquista </p>   </td>  </tr>  <tr>   <td>   <p>15. Guanambi </p>   </td>  </tr>  <tr>   <td>   <p>16. Eunápolis </p>   </td>  </tr>  <tr>   <td>   <p>17. Santa Maria da Vitória</p>   </td>  </tr>  <tr>   <td>   <p>18. Juazeiro </p>   </td>  </tr>  <tr>   <td>   <p>19. Campo Alegre de Lourdes </p>   </td>  </tr>  <tr>   <td>   <p>20. Teixeira de Freitas </p>   </td>  </tr>  <tr>   <td>   <p>21. Barra </p>   </td>  </tr>  <tr>   <td>   <p>22. Pintadas </p>   </td>  </tr>  <tr>   <td>   <p>23. Ribeira do Pombal </p>   </td>  </tr>  <tr>   <td>   <p>24. Salvador (IAT) </p>   </td>  </tr>  <tr>   <td>   <p>25.Salvador(Subúrbio Ferroviário) </p>   </td>  </tr>  <tr>   <td>   <p>26. Macaúbas </p>   </td>  </tr> </table>
+1. Alagoinhas
+
+2. Barreiras
+
+3. Conceição do Coité
+
+4. Euclides da Cunha
+
+5. Feira de Santana
+
+6. Ilhéus
+
+7. Ipiaú
+
+8. Itaberaba
+
+9. Itabuna
+
+10. Itapetinga
+
+11. Paulo Afonso
+
+12. Seabra
+
+13. Serrinha
+
+14. Vitória da Conquista
+
+15. Guanambi
+
+16. Eunápolis
+
+17. Santa Maria da Vitória
+
+18. Juazeiro
+
+19. Campo Alegre de Lourdes
+
+20. Teixeira de Freitas
+
+21. Barra
+
+22. Pintadas
+
+23. Ribeira do Pombal
+
+24. Salvador (IAT)
+
+25.Salvador(Subúrbio Ferroviário)
+
+26. Macaúbas

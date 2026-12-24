@@ -66,4 +66,28 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Caculé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>Caetité</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>Candiba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>04</p> 			</td> 			<td> 			<p>Carinhanha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>05</p> 			</td> 			<td> 			<p>Feira da Mata</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>06</p> 			</td> 			<td> 			<p>Guanambi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>07</p> 			</td> 			<td> 			<p>Ibiassucê</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>08</p> 			</td> 			<td> 			<p>Igaporã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>09</p> 			</td> 			<td> 			<p>Iuiú</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Jacaraci</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Lagoa Real</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Licínio de Almeida</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Malhada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Matina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Mortugaba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Palmas de Monte Alto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Pindaí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Riacho de Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Rio do Antônio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Sebastião Laranjeiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Tanque Novo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>Urandi</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>01</td><td>Caculé</td></tr>
+<tr><td>02</td><td>Caetité</td></tr>
+<tr><td>03</td><td>Candiba</td></tr>
+<tr><td>04</td><td>Carinhanha</td></tr>
+<tr><td>05</td><td>Feira da Mata</td></tr>
+<tr><td>06</td><td>Guanambi</td></tr>
+<tr><td>07</td><td>Ibiassucê</td></tr>
+<tr><td>08</td><td>Igaporã</td></tr>
+<tr><td>09</td><td>Iuiú</td></tr>
+<tr><td>10</td><td>Jacaraci</td></tr>
+<tr><td>11</td><td>Lagoa Real</td></tr>
+<tr><td>12</td><td>Licínio de Almeida</td></tr>
+<tr><td>13</td><td>Malhada</td></tr>
+<tr><td>14</td><td>Matina</td></tr>
+<tr><td>15</td><td>Mortugaba</td></tr>
+<tr><td>16</td><td>Palmas de Monte Alto</td></tr>
+<tr><td>17</td><td>Pindaí</td></tr>
+<tr><td>18</td><td>Riacho de Santana</td></tr>
+<tr><td>19</td><td>Rio do Antônio</td></tr>
+<tr><td>20</td><td>Sebastião Laranjeiras</td></tr>
+<tr><td>21</td><td>Tanque Novo</td></tr>
+<tr><td>22</td><td>Urandi</td></tr>
+</table>

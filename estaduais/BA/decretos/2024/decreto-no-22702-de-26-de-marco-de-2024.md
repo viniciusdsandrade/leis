@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 14.401,41m²<br> 			LOCALIDADE:  Rua Manoel Fraga Rios, s/n<br> 			MUNICÍPIO: Várzea Nova - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p>  			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8754655,12</p> 			</td> 			<td> 			<p>287380,99</p> 			</td> 			<td> 			<p>123[º]43'21''</p> 			</td> 			<td> 			<p>102,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8754598,11</p> 			</td> 			<td> 			<p>287466,40</p> 			</td> 			<td> 			<p>215[º]03'26''</p> 			</td> 			<td> 			<p>106,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8754511,05</p> 			</td> 			<td> 			<p>287405,31</p> 			</td> 			<td> 			<p>269[º]57'14''</p> 			</td> 			<td> 			<p>124,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8754510,95</p> 			</td> 			<td> 			<p>287281,19</p> 			</td> 			<td> 			<p>34[º]41'33''</p> 			</td> 			<td> 			<p>175,34</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 14.401,41m²<br> 			Perímetro: 508,51m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 14.401,41m²<br>LOCALIDADE: Rua Manoel Fraga Rios, s/n<br>MUNICÍPIO: Várzea Nova - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8754655,12</td><td>287380,99</td><td>123[º]43'21''</td><td>102,69</td></tr>
+<tr><td>P-02</td><td>8754598,11</td><td>287466,40</td><td>215[º]03'26''</td><td>106,36</td></tr>
+<tr><td>P-03</td><td>8754511,05</td><td>287405,31</td><td>269[º]57'14''</td><td>124,12</td></tr>
+<tr><td>P-04</td><td>8754510,95</td><td>287281,19</td><td>34[º]41'33''</td><td>175,34</td></tr>
+<tr><td colspan="5">Área Total: 14.401,41m²<br>Perímetro: 508,51m</td></tr>
+</table>

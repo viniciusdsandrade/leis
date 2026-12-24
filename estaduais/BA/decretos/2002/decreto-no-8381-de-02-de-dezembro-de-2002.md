@@ -28,7 +28,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Conceição do Coité</p>   </td>   <td>   <p>176, de 26 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Ipirá</p>   </td>   <td>   <p>282, de 13 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Manoel Vitorino</p>   </td>   <td>   <p>28, de 03 de setembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Pintadas</p>   </td>   <td>   <p>19, de 22 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Remanso</p>   </td>   <td>   <p>027, de 25 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Tabocas do Brejo Velho</p>   </td>   <td>   <p>011, de 11 de novembro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Conceição do Coité | 176, de 26 de novembro de 2002 |
+| Ipirá | 282, de 13 de novembro de 2002 |
+| Manoel Vitorino | 28, de 03 de setembro de 2002 |
+| Pintadas | 19, de 22 de novembro de 2002 |
+| Remanso | 027, de 25 de novembro de 2002 |
+| Tabocas do Brejo Velho | 011, de 11 de novembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

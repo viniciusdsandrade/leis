@@ -42,4 +42,14 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Acesso aos Poços<br> MUNICÍPIO: Macaúbas - Bahia<br> LOCALIDADE: Sítio Bela Vista, Povoado de Açude</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute </p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.559.935,560</p> </td> <td> <p>767.621,030</p> </td> <td> <p>186°06'55,7426"</p> </td> <td> <p>177,36</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.559.759,209</p> </td> <td> <p>767.602,135</p> </td> <td> <p>93°47'12,5908"</p> </td> <td> <p>277,70</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.559.740,868</p> </td> <td> <p>767.879,231</p> </td> <td> <p>3°09'04,2772"</p> </td> <td> <p>4,01</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C5</p> </td> <td> <p>8.559.744,868</p> </td> <td> <p>767.879,451</p> </td> <td> <p>273°47'08,5105"</p> </td> <td> <p>273,51</p> </td> </tr> <tr> <td> <p>C5</p> </td> <td> <p>C6</p> </td> <td> <p>8.559.762,927</p> </td> <td> <p>767.606,534</p> </td> <td> <p>6°07'22,0883"</p> </td> <td> <p>174,26</p> </td> </tr> <tr> <td> <p>C6</p> </td> <td> <p>C1</p> </td> <td> <p>8.559.936,189</p> </td> <td> <p>767.625,120</p> </td> <td> <p>261°15'51,3326"</p> </td> <td> <p>4,14</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 1.804,44m²<br> Perímetro: 910,98m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Acesso aos Poços<br>MUNICÍPIO: Macaúbas - Bahia<br>LOCALIDADE: Sítio Bela Vista, Povoado de Açude</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.559.935,560</td><td>767.621,030</td><td>186°06'55,7426"</td><td>177,36</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.559.759,209</td><td>767.602,135</td><td>93°47'12,5908"</td><td>277,70</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.559.740,868</td><td>767.879,231</td><td>3°09'04,2772"</td><td>4,01</td></tr>
+<tr><td>C4</td><td>C5</td><td>8.559.744,868</td><td>767.879,451</td><td>273°47'08,5105"</td><td>273,51</td></tr>
+<tr><td>C5</td><td>C6</td><td>8.559.762,927</td><td>767.606,534</td><td>6°07'22,0883"</td><td>174,26</td></tr>
+<tr><td>C6</td><td>C1</td><td>8.559.936,189</td><td>767.625,120</td><td>261°15'51,3326"</td><td>4,14</td></tr>
+<tr><td colspan="6">Área: 1.804,44m²<br>Perímetro: 910,98m</td></tr>
+</table>

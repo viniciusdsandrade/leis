@@ -52,7 +52,8 @@ VII -o § 4º do art. 332:
 
 VIII -o item 8 do Anexo 1, produzindo efeitos a partir de 01/03/2013:
 
-<table> <tbody> <tr><th> "8</th><th> Café torrado ou moído - 0901.2</th><th> Não tem</th><th> Não tem</th><th> 42,27% (Alíq. 4%) 37,82% (Alíq. 7%) 30,41% (Alíq.12%)</th><th> 23%"</th></tr> </tbody> </table>
+| "8 | Café torrado ou moído - 0901.2 | Não tem | Não tem | 42,27% (Alíq. 4%) 37,82% (Alíq. 7%) 30,41% (Alíq.12%) | 23%" |
+| --- | --- | --- | --- | --- | --- |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, publicado pelo Decreto nº 13.780, de 16 de março de 2012, os seguintes dispositivos:
 
@@ -172,7 +173,8 @@ II -o art. 5º:
 
 **Art. 6º** - O item 4.1 do Anexo único do Decreto nº 14.213, de 22 de novembro de 2012, passa a vigorar com a seguinte redação, produzindo efeitos a partir de 01/01/2013:
 
-<table> <tbody> <tr><th> 4.1</th><th> Mercadorias importadas</th><th> Crédito presumido de 5 % sobre o imposto devido, acrescido do incentivo cumulativo no montante de 2,2 % da base de cálculo de que decorrer a saída da mercadoria - Art. 926 das Disposições Transitórias do RICMS/ES.</th><th> 0 % sobre a base de cálculo.</th></tr> </tbody> </table>
+| 4.1 | Mercadorias importadas | Crédito presumido de 5 % sobre o imposto devido, acrescido do incentivo cumulativo no montante de 2,2 % da base de cálculo de que decorrer a saída da mercadoria - Art. 926 das Disposições Transitórias do RICMS/ES. | 0 % sobre a base de cálculo. |
+| --- | --- | --- | --- |
 
 **Art. 7º** - Revogam-se as disposições em contrário, em especial o § 7º do art. 202 do Regulamento do ICMS, publicado pelo Decreto nº 13.780, de 16 de março de 2012.
 

@@ -28,7 +28,10 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais indicados, que declararam a Situação de Emergência nos respectivos Municípios:
 
-<table>  <tr>   <td>   <p>Cícero Dantas</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>002/95</p>   </td>  </tr>  <tr>   <td>   <p>Feira da Mata</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>004/95</p>   </td>  </tr>  <tr>   <td>   <p>Milagres</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>03/95</p>   </td>  </tr> </table>
+| Cícero Dantas | Dec. nº | 002/95 |
+| --- | --- | --- |
+| Feira da Mata | Dec. nº | 004/95 |
+| Milagres | Dec. nº | 03/95 |
 
 **Art. 2º** - Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

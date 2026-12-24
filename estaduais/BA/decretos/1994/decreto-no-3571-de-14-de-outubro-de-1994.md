@@ -22,15 +22,30 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Casa Militar do Governador, o crédito suplementar no valor de R$440.000,00 (quatrocentos e quarenta mil reais ), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                   (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>05.01</p>   </td>   <td>   <p>06875252.134</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>220.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06070212.014</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>88.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06070212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>132.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>440.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 05.01 | 06875252.134 | 3.4.00.00 | 220.000 |
+|  | 06070212.014 | 3.4.00.00 | 88.000 |
+|  | 06070212.003 | 3.4.00.00 | 132.000 |
+|  |  | TOTAL | 440.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>05.01</p>   </td>   <td>   <p>06875252.134</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>70.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>80.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>70.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06070212.014</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>88.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>06070212.003</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>82.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>440.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 05.01 | 06875252.134 | 3.4.90.30 | 00 | 70.000 |
+|  |  | 3.4.90.33 | 00 | 80.000 |
+|  |  | 3.4.90.39 | 00 | 70.000 |
+|  | 06070212.014 | 3.4.90.39 | 00 | 88.000 |
+|  | 06070212.003 | 3.4.90.30 | 00 | 82.000 |
+|  |  | 3.4.90.39 | 00 | 50.000 |
+|  |  |  | TOTAL | 440.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao projeto a seguir mencionado:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>18.02</p>   </td>   <td>   <p>13764485.626</p>   </td>   <td>   <p>4.5.14.42</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>440.000</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 18.02 | 13764485.626 | 4.5.14.42 | 01 | 440.000 |
 
 **Art. 3º** - Este decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de outubro do corrente ano.
 

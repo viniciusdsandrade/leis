@@ -17,7 +17,9 @@ PORTARIA Nº 01109890 DE 05 DE AGOSTO DE 2026
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL**, no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994, resolve averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) CASA CIVIL, o tempo de serviço prestado à Administração Pública:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Poder/Esfera</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92189090</p> 			</td> 			<td> 			<p>FRANCISCO PAULO NEVES DE JESUS</p> 			</td> 			<td> 			<p>Secretário Administrativo I</p> 			</td> 			<td> 			<p>FUNCEP</p> 			</td> 			<td> 			<p>Executivo/ Estado</p> 			</td> 			<td> 			<p>01.10.2016</p> 			</td> 			<td> 			<p>08.06.2017</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim |
+| --- | --- | --- | --- | --- | --- | --- |
+| 92189090 | FRANCISCO PAULO NEVES DE JESUS | Secretário Administrativo I | FUNCEP | Executivo/ Estado | 01.10.2016 | 08.06.2017 |
 
 Finalidade: ADICIONAL DE TEMPO DE SERVIÇO
 

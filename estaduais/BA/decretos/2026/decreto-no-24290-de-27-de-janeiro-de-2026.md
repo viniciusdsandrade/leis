@@ -43,4 +43,29 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			Objeto: Intervenções para conter encostas no Município de Salvador.<br> 			Município: Salvador - Bahia.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>558.349,69</p> 			</td> 			<td> 			<p>8.566.160,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>558.364,84</p> 			</td> 			<td> 			<p>8.566.326,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>558.383,06</p> 			</td> 			<td> 			<p>8.566.325,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>558.415,66</p> 			</td> 			<td> 			<p>8.566.323,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>558.459,39</p> 			</td> 			<td> 			<p>8.566.319,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>558.455,11</p> 			</td> 			<td> 			<p>8.566.303,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>558.453,31</p> 			</td> 			<td> 			<p>8.566.274,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>558.439,82</p> 			</td> 			<td> 			<p>8.566.249,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>558.452,36</p> 			</td> 			<td> 			<p>8.566.233,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>558.452,36</p> 			</td> 			<td> 			<p>8.566.233,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>558.445,88</p> 			</td> 			<td> 			<p>8.566.221,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>558.437,30</p> 			</td> 			<td> 			<p>8.566.211,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>558.422,18</p> 			</td> 			<td> 			<p>8.566.202,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>558.401,36</p> 			</td> 			<td> 			<p>8.566.184,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>558.416,96</p> 			</td> 			<td> 			<p>8.566.167,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>558.429,10</p> 			</td> 			<td> 			<p>8.566.150,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>558.437,40</p> 			</td> 			<td> 			<p>8.566.139,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>558.421,94</p> 			</td> 			<td> 			<p>8.566.127,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>558.399,55</p> 			</td> 			<td> 			<p>8.566.123,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>558.352,47</p> 			</td> 			<td> 			<p>8.566.157,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>558.350,52</p> 			</td> 			<td> 			<p>8.566.159,24</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24<br> 			Área: 15.355,02m²<br> 			Perímetro: 590,20m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>Objeto: Intervenções para conter encostas no Município de Salvador.<br>Município: Salvador - Bahia.</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>558.349,69</td><td>8.566.160,13</td></tr>
+<tr><td>2</td><td>558.364,84</td><td>8.566.326,79</td></tr>
+<tr><td>3</td><td>558.383,06</td><td>8.566.325,58</td></tr>
+<tr><td>4</td><td>558.415,66</td><td>8.566.323,36</td></tr>
+<tr><td>5</td><td>558.459,39</td><td>8.566.319,79</td></tr>
+<tr><td>6</td><td>558.455,11</td><td>8.566.303,34</td></tr>
+<tr><td>7</td><td>558.453,31</td><td>8.566.274,88</td></tr>
+<tr><td>8</td><td>558.439,82</td><td>8.566.249,54</td></tr>
+<tr><td>9</td><td>558.452,36</td><td>8.566.233,40</td></tr>
+<tr><td>10</td><td>558.452,36</td><td>8.566.233,12</td></tr>
+<tr><td>11</td><td>558.445,88</td><td>8.566.221,44</td></tr>
+<tr><td>12</td><td>558.437,30</td><td>8.566.211,60</td></tr>
+<tr><td>13</td><td>558.422,18</td><td>8.566.202,01</td></tr>
+<tr><td>14</td><td>558.401,36</td><td>8.566.184,82</td></tr>
+<tr><td>15</td><td>558.416,96</td><td>8.566.167,51</td></tr>
+<tr><td>16</td><td>558.429,10</td><td>8.566.150,64</td></tr>
+<tr><td>17</td><td>558.437,40</td><td>8.566.139,84</td></tr>
+<tr><td>18</td><td>558.421,94</td><td>8.566.127,98</td></tr>
+<tr><td>19</td><td>558.399,55</td><td>8.566.123,67</td></tr>
+<tr><td>20</td><td>558.352,47</td><td>8.566.157,75</td></tr>
+<tr><td>21</td><td>558.350,52</td><td>8.566.159,24</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24<br>Área: 15.355,02m²<br>Perímetro: 590,20m</td></tr>
+</table>

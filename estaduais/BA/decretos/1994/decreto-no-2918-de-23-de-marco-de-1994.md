@@ -38,8 +38,6 @@ PROTOCOLO DE ENTENDIMENTOS
 
 Aos sete dias do mês de Março do ano de hum mil novecentos e noventa e quatro, às 14:00 horas, em reunião no Palácio de Ondina contando com a participação de: a) pelo lado do Governo: Governador Antonio Carlos MAGALHÃES, Secretário da Indústria, Comércio e Turismo, Paulo Ganem Souto, Secretário da Fazenda, Rodolpho Tourinho Neto e Diretoria de Operações da BAHIATURSA, Tânia Redig Lisboa Simões de Freitas; b) pelo lado dos artistas e entidades a seguir qualificados:
 
-<table> <tbody> <tr> <td> <p></p> </td> </tr> <tr> <td> <p></p> </td> </tr> <tr> <td> <p></p> </td> </tr> <tr> <td> <p></p> </td> </tr> <tr> <td> <p></p> </td> </tr> <tr> <td> <p></p> </td> </tr> </tbody> </table>
-
 doravante denominados SIGNATÁRIOS b, ficou acordado entre as partes o que segue:  
 Considerando:
 

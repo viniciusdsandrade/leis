@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: Poço (Captação)<br> 			Município: Itiúba<br> 			Localidade: Piaus                                               UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39[º]WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8832218,78</p> 			</td> 			<td> 			<p>414735,55</p> 			</td> 			<td> 			<p>167[º]52'15"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8832211,94</p> 			</td> 			<td> 			<p>414737,02</p> 			</td> 			<td> 			<p>257[º]53'17"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8832210,47</p> 			</td> 			<td> 			<p>414730,17</p> 			</td> 			<td> 			<p>347[º]57'04"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8832217,31</p> 			</td> 			<td> 			<p>414728,71</p> 			</td> 			<td> 			<p>77[º]52'15"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: Poço (Captação)<br>Município: Itiúba<br>Localidade: Piaus UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39[º]WGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8832218,78</td><td>414735,55</td><td>167[º]52'15"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8832211,94</td><td>414737,02</td><td>257[º]53'17"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8832210,47</td><td>414730,17</td><td>347[º]57'04"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8832217,31</td><td>414728,71</td><td>77[º]52'15"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>

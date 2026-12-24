@@ -42,4 +42,12 @@ Wilson Alves de Brito Filho
 
 Secretário de Infraestrutura Hídrica e Saneamento em exercício
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Mata de São João - Bahia<br> LOCALIDADE: Açu da Torre</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1 </p> </td> <td> <p>V2 </p> </td> <td> <p>8.611.720,0700</p> </td> <td> <p>607.002,4970</p> </td> <td> <p>294º38'2,3"</p> </td> <td> <p>65,60</p> </td> </tr> <tr> <td> <p>V2 </p> </td> <td> <p>V3 </p> </td> <td> <p>8.611.747,4100</p> </td> <td> <p>606.942,8670</p> </td> <td> <p>24º38'2,3"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V3 </p> </td> <td> <p>V4 </p> </td> <td> <p>8.611.748,3200</p> </td> <td> <p>606.943,2840</p> </td> <td> <p>114º38'2,3"</p> </td> <td> <p>65,60</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V1 </p> </td> <td> <p>8.611.720,9800</p> </td> <td> <p>607.002,9140</p> </td> <td> <p>204º38'2,3"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total:65,60m²<br> Perímetro: 133,20m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Açu da Torre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.611.720,0700</td><td>607.002,4970</td><td>294º38'2,3"</td><td>65,60</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.611.747,4100</td><td>606.942,8670</td><td>24º38'2,3"</td><td>1,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.611.748,3200</td><td>606.943,2840</td><td>114º38'2,3"</td><td>65,60</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.611.720,9800</td><td>607.002,9140</td><td>204º38'2,3"</td><td>1,00</td></tr>
+<tr><td colspan="6">Área Total:65,60m²<br>Perímetro: 133,20m</td></tr>
+</table>

@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="6"> <p>WANDERLEY - LAGOA DA ONÇA</p> <p>ÁREA 49,00m²</p> <p>POÇO</p> <p> </p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> </td> <td> <p>609782,5</p> </td> <td> <p>8676792,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> </td> <td> <p>609775,5</p> </td> <td> <p>8676792,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> </td> <td> <p>609775,5</p> </td> <td> <p>8676785,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> </td> <td> <p>609782,5</p> </td> <td> <p>8676785,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">WANDERLEY - LAGOA DA ONÇA<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>609782,5</td><td>8676792,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>609775,5</td><td>8676792,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>609775,5</td><td>8676785,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>609782,5</td><td>8676785,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="6"> <p>WANDERLEY - LAGOA DA ONÇA</p> <p>ÁREA 49,00m²</p> <p>RESERVATÓRIO</p> <p> </p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> </td> <td> <p>609667,5</p> </td> <td> <p>8676768,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> </td> <td> <p>609660,5</p> </td> <td> <p>8676768,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> </td> <td> <p>609660,5</p> </td> <td> <p>8676761,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> </td> <td> <p>609667,5</p> </td> <td> <p>8676761,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">WANDERLEY - LAGOA DA ONÇA<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>609667,5</td><td>8676768,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>609660,5</td><td>8676768,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>609660,5</td><td>8676761,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>609667,5</td><td>8676761,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

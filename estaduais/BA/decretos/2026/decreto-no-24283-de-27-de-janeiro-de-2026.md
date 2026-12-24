@@ -47,4 +47,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 1.582,07m²<br> 			LOCALIDADE: Avenida José Antônio Castro Alves, Rodovia-BA 491<br> 			MUNICÍPIO: Cabaceiras do Paraguaçu - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8613795,54</p> 			</td> 			<td> 			<p>479595,08</p> 			</td> 			<td> 			<p>134°18'4''</p> 			</td> 			<td> 			<p>21,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8613780,56</p> 			</td> 			<td> 			<p>479610,43</p> 			</td> 			<td> 			<p>134°18'31''</p> 			</td> 			<td> 			<p>15,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8613769,51</p> 			</td> 			<td> 			<p>479621,75</p> 			</td> 			<td> 			<p>155°16'22''</p> 			</td> 			<td> 			<p>14,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8613756,59</p> 			</td> 			<td> 			<p>479627,70</p> 			</td> 			<td> 			<p>246°21'14''</p> 			</td> 			<td> 			<p>31,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8613744,05</p> 			</td> 			<td> 			<p>479599,06</p> 			</td> 			<td> 			<p>311°21'55''</p> 			</td> 			<td> 			<p>40,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8613770,66</p> 			</td> 			<td> 			<p>479568,84</p> 			</td> 			<td> 			<p>46°31'26''</p> 			</td> 			<td> 			<p>36,16</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área: 1.582,07m²</p>  			<p>Perímetro: 159,18m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 1.582,07m²<br>LOCALIDADE: Avenida José Antônio Castro Alves, Rodovia-BA 491<br>MUNICÍPIO: Cabaceiras do Paraguaçu - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8613795,54</td><td>479595,08</td><td>134°18'4''</td><td>21,45</td></tr>
+<tr><td>P-02</td><td>8613780,56</td><td>479610,43</td><td>134°18'31''</td><td>15,82</td></tr>
+<tr><td>P-03</td><td>8613769,51</td><td>479621,75</td><td>155°16'22''</td><td>14,22</td></tr>
+<tr><td>P-04</td><td>8613756,59</td><td>479627,70</td><td>246°21'14''</td><td>31,27</td></tr>
+<tr><td>P-05</td><td>8613744,05</td><td>479599,06</td><td>311°21'55''</td><td>40,27</td></tr>
+<tr><td>P-06</td><td>8613770,66</td><td>479568,84</td><td>46°31'26''</td><td>36,16</td></tr>
+<tr><td colspan="5">Área: 1.582,07m²<br>Perímetro: 159,18m</td></tr>
+</table>

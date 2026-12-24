@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Estação Elevatória de Água Tratada - EEAT-03<br> MUNICÍPIO: Santa Cruz da Vitória - Bahia<br> LOCALIDADE: Fazenda Santa Maria</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>P1 - P2</p> </td> <td> <p>8.361373,6222</p> </td> <td> <p>410442,1178</p> </td> <td> <p>155°34'48"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>P2 - P3</p> </td> <td> <p>8.361365,3537</p> </td> <td> <p>410423,9070</p> </td> <td> <p>245°34'48"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>P3 - P4</p> </td> <td> <p>8.361374,4591</p> </td> <td> <p>410419,7728</p> </td> <td> <p>335°34'48"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>P4 - P5</p> </td> <td> <p>8.361382,7276</p> </td> <td> <p>410437,9836</p> </td> <td> <p>65°34'48"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td colspan="5"> <p>Área Total: 200,00m²<br> Perímetro: 60,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT-03<br>MUNICÍPIO: Santa Cruz da Vitória - Bahia<br>LOCALIDADE: Fazenda Santa Maria</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P1 - P2</td><td>8.361373,6222</td><td>410442,1178</td><td>155°34'48"</td><td>10,00</td></tr>
+<tr><td>P2 - P3</td><td>8.361365,3537</td><td>410423,9070</td><td>245°34'48"</td><td>20,00</td></tr>
+<tr><td>P3 - P4</td><td>8.361374,4591</td><td>410419,7728</td><td>335°34'48"</td><td>10,00</td></tr>
+<tr><td>P4 - P5</td><td>8.361382,7276</td><td>410437,9836</td><td>65°34'48"</td><td>20,00</td></tr>
+<tr><td colspan="5">Área Total: 200,00m²<br>Perímetro: 60,00m</td></tr>
+</table>

@@ -42,6 +42,26 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: ÁREA DE PRODUÇÃO</p> <p>MUNICÍPIO: PORTO SEGURO</p> <p>LOCALIDADE: CARAÍVA NOVA</p> <p>DATUM: SAD-69</p> <p>MERID. CENTRAL: 39º EGr</p> </td> </tr> <tr> <td> <p>Marco</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte</p> <p>(m)</p> </td> <td> <p>Coord. Este</p> <p>(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> <p>(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8142872,76</p> </td> <td> <p>483877,20</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>25,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8142872,76</p> </td> <td> <p>483807,20</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>70,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8142897,76</p> </td> <td> <p>483807,20</p> </td> <td> <p>0º00'00"</p> </td> <td> <p>25,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8142897,76</p> </td> <td> <p>483877,20</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>70,00</p> </td> </tr> <tr> <td> <p>Perímetro</p> </td> <td colspan="5"> <p>190,00m</p> </td> </tr> <tr> <td> <p>Área Total:</p> </td> <td> <p>1.750,00m²</p> </td> <td colspan="4"> <p>0,175000Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: ÁREA DE PRODUÇÃO<br>MUNICÍPIO: PORTO SEGURO<br>LOCALIDADE: CARAÍVA NOVA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8142872,76</td><td>483877,20</td><td>180º00'00"</td><td>25,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8142872,76</td><td>483807,20</td><td>270º00'00"</td><td>70,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8142897,76</td><td>483807,20</td><td>0º00'00"</td><td>25,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8142897,76</td><td>483877,20</td><td>90º00'00"</td><td>70,00</td></tr>
+<tr><td>Perímetro</td><td colspan="5">190,00m</td></tr>
+<tr><td>Área Total:</td><td>1.750,00m²</td><td colspan="4">0,175000Ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: CAPTAÇÃO (EEAB II)</p> <p>MUNICÍPIO: PORTO SEGURO</p> <p>LOCALIDADE: CARAÍVA NOVA</p> <p>DATUM: SAD-69</p> <p>MERID. CENTRAL: 39º EGr</p> </td> </tr> <tr> <td> <p>Marco</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte</p> <p>(m)</p> </td> <td> <p>Coord. Este</p> <p>(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> <p>(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8142187,46</p> </td> <td> <p>484029,34</p> </td> <td> <p>134º00'26"</p> </td> <td> <p>3,50</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8142185,30</p> </td> <td> <p>484027,26</p> </td> <td> <p>223º58'08"</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8142187,74</p> </td> <td> <p>484024,74</p> </td> <td> <p>314º00'26"</p> </td> <td> <p>3,50</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8142189,89</p> </td> <td> <p>484026,82</p> </td> <td> <p>44º00'26"</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>Perímetro</p> </td> <td> <p>13,00m</p> </td> <td colspan="4"> <p> </p> </td> </tr> <tr> <td> <p>Área Total:</p> </td> <td> <p>10,50m²</p> </td> <td colspan="4"> <p>0,001050Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: CAPTAÇÃO (EEAB II)<br>MUNICÍPIO: PORTO SEGURO<br>LOCALIDADE: CARAÍVA NOVA<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Marco</td><td>Vante</td><td>Coord. Norte<br>(m)</td><td>Coord. Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8142187,46</td><td>484029,34</td><td>134º00'26"</td><td>3,50</td></tr>
+<tr><td>M02</td><td>M03</td><td>8142185,30</td><td>484027,26</td><td>223º58'08"</td><td>3,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8142187,74</td><td>484024,74</td><td>314º00'26"</td><td>3,50</td></tr>
+<tr><td>M04</td><td>M01</td><td>8142189,89</td><td>484026,82</td><td>44º00'26"</td><td>3,00</td></tr>
+<tr><td>Perímetro</td><td>13,00m</td><td colspan="4"></td></tr>
+<tr><td>Área Total:</td><td>10,50m²</td><td colspan="4">0,001050Ha</td></tr>
+</table>

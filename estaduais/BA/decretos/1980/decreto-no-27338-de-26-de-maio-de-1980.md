@@ -310,4 +310,10 @@ Secretário
 
 ## ANEXO I — TABELA DE PESSOAL VINCULADO AO FUNRESPOL
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>NOMENCLATURA</p> 			</td> 			<td> 			<p>QUANTIDADE</p> 			</td> 			<td> 			<p>SÍMBOLO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>5-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Chefe Seção Financeira</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>8-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Chefe Seção Cadastro</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>8-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Chefe Seção Fiscalização</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>8-F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenador</p> 			</td> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>10-F</p> 			</td> 		</tr> 	</tbody> </table>
+| NOMENCLATURA | QUANTIDADE | SÍMBOLO |
+| --- | --- | --- |
+| Secretário-Assistente | 01 | 5-F |
+| Chefe Seção Financeira | 01 | 8-F |
+| Chefe Seção Cadastro | 01 | 8-F |
+| Chefe Seção Fiscalização | 01 | 8-F |
+| Coordenador | 01 | 10-F |

@@ -44,48 +44,132 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Coração de Maria - Sta. Rosa</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>530898,5</p>   </td>   <td>   <p>8652710,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>530891,5</p>   </td>   <td>   <p>8652710,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>530891,5</p>   </td>   <td>   <p>8652703,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>530898,5</p>   </td>   <td>   <p>8652703,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Coração de Maria - Sta. Rosa<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>530898,5</td><td>8652710,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>530891,5</td><td>8652710,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>530891,5</td><td>8652703,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>530898,5</td><td>8652703,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Coração de Maria - Sta. Rosa</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>529733,5</p>   </td>   <td>   <p>8651366,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>529726,5</p>   </td>   <td>   <p>8651366,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>529726,5</p>   </td>   <td>   <p>8651359,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>529733,5</p>   </td>   <td>   <p>8651359,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Coração de Maria - Sta. Rosa<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>529733,5</td><td>8651366,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>529726,5</td><td>8651366,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>529726,5</td><td>8651359,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>529733,5</td><td>8651359,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Coração de Maria - Roçado II</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>529923,5</p>   </td>   <td>   <p>8651560,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>529916,5</p>   </td>   <td>   <p>8651560,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>529916,5</p>   </td>   <td>   <p>8651553,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>529923,5</p>   </td>   <td>   <p>8651553,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Coração de Maria - Roçado II<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>529923,5</td><td>8651560,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>529916,5</td><td>8651560,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>529916,5</td><td>8651553,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>529923,5</td><td>8651553,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>Coração de Maria - Roçado II</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>529733,5</p>   </td>   <td>   <p>8651366,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>529726,5</p>   </td>   <td>   <p>8651366,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>529726,5</p>   </td>   <td>   <p>8651359,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>529733,5</p>   </td>   <td>   <p>8651359,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Coração de Maria - Roçado II<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>529733,5</td><td>8651366,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>529726,5</td><td>8651366,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>529726,5</td><td>8651359,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>529733,5</td><td>8651359,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="6">   <p>Coração de Maria - Retiro</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520930,5</p>   </td>   <td>   <p>8659093,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520923,5</p>   </td>   <td>   <p>8659093,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520923,5</p>   </td>   <td>   <p>8659086,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520930,5</p>   </td>   <td>   <p>8659086,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Coração de Maria - Retiro<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>520930,5</td><td>8659093,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>520923,5</td><td>8659093,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>520923,5</td><td>8659086,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>520930,5</td><td>8659086,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="6">   <p>Coração de Maria - Retiro</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520021,5</p>   </td>   <td>   <p>8659524,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520014,5</p>   </td>   <td>   <p>8659524,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520014,5</p>   </td>   <td>   <p>8659517,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520021,5</p>   </td>   <td>   <p>8659517,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Coração de Maria - Retiro<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>520021,5</td><td>8659524,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>520014,5</td><td>8659524,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>520014,5</td><td>8659517,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>520021,5</td><td>8659517,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table>  <tr>   <td colspan="6">   <p>Coração de Maria - Mocambinho</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>516631,5</p>   </td>   <td>   <p>8657753,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>516624,5</p>   </td>   <td>   <p>8657753,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>516624,5</p>   </td>   <td>   <p>8657746,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>516631,5</p>   </td>   <td>   <p>8657746,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Coração de Maria - Mocambinho<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>516631,5</td><td>8657753,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>516624,5</td><td>8657753,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>516624,5</td><td>8657746,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>516631,5</td><td>8657746,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table>  <tr>   <td colspan="6">   <p>Coração de Maria - Mocambinho</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520003,5</p>   </td>   <td>   <p>8659527,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519996,5</p>   </td>   <td>   <p>8659527,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519996,5</p>   </td>   <td>   <p>8659520,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520003,5</p>   </td>   <td>   <p>8659520,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Coração de Maria - Mocambinho<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>520003,5</td><td>8659527,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>519996,5</td><td>8659527,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>519996,5</td><td>8659520,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>520003,5</td><td>8659520,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IX
 
-<table>  <tr>   <td colspan="6">   <p>Coração de Maria - Mata da Ladeira</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>521817,5</p>   </td>   <td>   <p>8656091,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>521810,5</p>   </td>   <td>   <p>8656091,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>521810,5</p>   </td>   <td>   <p>8656084,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>521817,5</p>   </td>   <td>   <p>8656084,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Coração de Maria - Mata da Ladeira<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>521817,5</td><td>8656091,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>521810,5</td><td>8656091,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>521810,5</td><td>8656084,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>521817,5</td><td>8656084,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO X
 
-<table>  <tr>   <td colspan="6">   <p>Coração de Maria - Mata da Ladeira</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>522148,5</p>   </td>   <td>   <p>8657814,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>522141,5</p>   </td>   <td>   <p>8657814,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>522141,5</p>   </td>   <td>   <p>8657807,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>522148,5</p>   </td>   <td>   <p>8657807,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Coração de Maria - Mata da Ladeira<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>522148,5</td><td>8657814,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>522141,5</td><td>8657814,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>522141,5</td><td>8657807,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>522148,5</td><td>8657807,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO XI
 
-<table>  <tr>   <td colspan="6">   <p>Coração de Maria - Dois Caminhos</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519653,5</p>   </td>   <td>   <p>8651989,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519646,5</p>   </td>   <td>   <p>8651989,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519646,5</p>   </td>   <td>   <p>8651982,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>519653,5</p>   </td>   <td>   <p>8651982,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Coração de Maria - Dois Caminhos<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>519653,5</td><td>8651989,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>519646,5</td><td>8651989,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>519646,5</td><td>8651982,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>519653,5</td><td>8651982,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO XII
 
-<table>  <tr>   <td colspan="6">   <p>Coração de Maria - Dois Caminhos</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520578,5</p>   </td>   <td>   <p>8651604,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520571,5</p>   </td>   <td>   <p>8651604,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520571,5</p>   </td>   <td>   <p>8651597,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>520578,5</p>   </td>   <td>   <p>8651597,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Coração de Maria - Dois Caminhos<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>520578,5</td><td>8651604,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>520571,5</td><td>8651604,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>520571,5</td><td>8651597,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>520578,5</td><td>8651597,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

@@ -54,7 +54,12 @@ MUNICÍPIO: Várzea da Roça - Bahia
 
 LOCALIDADE: Rodovia BA 130, Km 27
 
-<table> <tbody> <tr> <td> <p>Vértices</p> </td> <td> <p>Vértices</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Ângulos </p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>380.365,7199</p> </td> <td> <p>8.717.821,2391</p> </td> <td> <p>90°37'60"</p> </td> <td> <p>9,90</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>380.368,8609</p> </td> <td> <p>8.717.811,8707</p> </td> <td> <p>91°23'74"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>380.359,4756</p> </td> <td> <p>8.717.808,4053</p> </td> <td> <p>89°19'21"</p> </td> <td> <p>10,20</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>380.356,2386</p> </td> <td> <p>8.717.818,0603</p> </td> <td> <p>89°19'45"</p> </td> <td> <p>10,00</p> </td> </tr> </tbody> </table>
+| Vértices | Vértices | Coord. Este (m) | Coord. Norte (m) | Ângulos | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 380.365,7199 | 8.717.821,2391 | 90°37'60" | 9,90 |
+| V2 | V3 | 380.368,8609 | 8.717.811,8707 | 91°23'74" | 10,00 |
+| V3 | V4 | 380.359,4756 | 8.717.808,4053 | 89°19'21" | 10,20 |
+| V4 | V1 | 380.356,2386 | 8.717.818,0603 | 89°19'45" | 10,00 |
 
 Área Total: 100,50m²
 

@@ -52,7 +52,12 @@ MUNICÍPIO:Caetité - Bahia
 
 LOCALIDADE:Rodovia BR 030, Sítio Lacraia
 
-<table> <tbody> <tr> <td> <p>Vértice</p> </td> <td> <p>Vértice</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Ângulo</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M.1</p> </td> <td> <p>M.2</p> </td> <td> <p>8.435.606,67</p> </td> <td> <p>782.471,46</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>8,80</p> </td> </tr> <tr> <td> <p>M.2</p> </td> <td> <p>M.3</p> </td> <td> <p>8.435.605,62</p> </td> <td> <p>782.479,84</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>3,70</p> </td> </tr> <tr> <td> <p>M.3</p> </td> <td> <p>M.4</p> </td> <td> <p>8.435.602,04</p> </td> <td> <p>782.479,44</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>8,80</p> </td> </tr> <tr> <td> <p>M.4</p> </td> <td> <p>M.1</p> </td> <td> <p>8.435.602,43</p> </td> <td> <p>782.470,48</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>3,70</p> </td> </tr> </tbody> </table>
+| Vértice | Vértice | Coord. Norte (m) | Coord. Este (m) | Ângulo | Distância (m) |
+| --- | --- | --- | --- | --- | --- |
+| M.1 | M.2 | 8.435.606,67 | 782.471,46 | 90°00'00" | 8,80 |
+| M.2 | M.3 | 8.435.605,62 | 782.479,84 | 90°00'00" | 3,70 |
+| M.3 | M.4 | 8.435.602,04 | 782.479,44 | 90°00'00" | 8,80 |
+| M.4 | M.1 | 8.435.602,43 | 782.470,48 | 90°00'00" | 3,70 |
 
 Área = 32,56m²
 
@@ -68,7 +73,12 @@ MUNICÍPIO: Caetité - Bahia
 
 LOCALIDADE:Rodovia BR 030, Sítio Lacraia
 
-<table> <tbody> <tr> <td> <p>Vértice</p> </td> <td> <p>Vértice</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Ângulo</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M.1</p> </td> <td> <p>M.7</p> </td> <td> <p>8.435.605,46</p> </td> <td> <p>782.470,80</p> </td> <td> <p>89°00'00"</p> </td> <td> <p>2,50</p> </td> </tr> <tr> <td> <p>M.7</p> </td> <td> <p>M.6</p> </td> <td> <p>8.435.602,43</p> </td> <td> <p>782.470,48</p> </td> <td> <p>87°00'00"</p> </td> <td> <p>8,55</p> </td> </tr> <tr> <td> <p>M.6</p> </td> <td> <p>M.5</p> </td> <td> <p>8.435.601,13</p> </td> <td> <p>782.467,13</p> </td> <td> <p>87°00'00"</p> </td> <td> <p>2,50</p> </td> </tr> <tr> <td> <p>M.5</p> </td> <td> <p>M.4</p> </td> <td> <p>8.435.601,13</p> </td> <td> <p>782.467,13</p> </td> <td> <p>85°00'00"</p> </td> <td> <p>4,65</p> </td> </tr> </tbody> </table>
+| Vértice | Vértice | Coord. Norte (m) | Coord. Este (m) | Ângulo | Distância (m) |
+| --- | --- | --- | --- | --- | --- |
+| M.1 | M.7 | 8.435.605,46 | 782.470,80 | 89°00'00" | 2,50 |
+| M.7 | M.6 | 8.435.602,43 | 782.470,48 | 87°00'00" | 8,55 |
+| M.6 | M.5 | 8.435.601,13 | 782.467,13 | 87°00'00" | 2,50 |
+| M.5 | M.4 | 8.435.601,13 | 782.467,13 | 85°00'00" | 4,65 |
 
 Área = 16,50m²
 

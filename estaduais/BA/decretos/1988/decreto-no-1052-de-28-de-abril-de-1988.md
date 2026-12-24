@@ -365,4 +365,25 @@ RAYMUNDO DA SILVA VASCONCELLOS
 
 SERGIO GAUDENZI
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO UNICO<br> QUADRO DE FUNÇÕES GRATIFICADAS DA SUPERINTENDÊNCIA DE APOIO AS AÇÕES CULTURAIS - SAAC</p> </td> </tr> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td colspan="3"> <p>I - GABINETE</p> </td> </tr> <tr> <td> <p>. Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>II - ASSESSOR!A TÉCNICA</p> </td> </tr> <tr> <td> <p>. Assistente</p> </td> <td> <p>3-F</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>. Coordenador de Grupo de Trabalho</p> </td> <td> <p>3-F</p> </td> <td> <p>64</p> </td> </tr> <tr> <td> <p>. Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>III - GERENCLA ADMINISTRATIVA-FINANCEIRA</p> </td> </tr> <tr> <td> <p>. Subgerente</p> </td> <td> <p>3-F</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>. Chefe de Seção</p> </td> <td> <p>2-F</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>. Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>IV - GERENCIA DE ESTUDOS E PESQUISAS</p> </td> </tr> <tr> <td> <p>. Coordenador de Grupo de Trabalho</p> </td> <td> <p>3-F</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>. Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>V - GERENCIA DE EQUIPAMENTOS CULTURAIS</p> </td> </tr> <tr> <td> <p>. Coordenador de Grupo de Trabalho</p> </td> <td> <p>3-F</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>. Chefe de Seção</p> </td> <td> <p>3-F</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>. Chefe de Setor</p> </td> <td> <p>2-F</p> </td> <td> <p>07</p> </td> </tr> <tr> <td> <p>. Secretário-Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO UNICO<br>QUADRO DE FUNÇÕES GRATIFICADAS DA SUPERINTENDÊNCIA DE APOIO AS AÇÕES CULTURAIS - SAAC</td></tr>
+<tr><td>DENOMINAÇÃO</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td colspan="3">I - GABINETE</td></tr>
+<tr><td>. Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td colspan="3">II - ASSESSOR!A TÉCNICA</td></tr>
+<tr><td>. Assistente</td><td>3-F</td><td>05</td></tr>
+<tr><td>. Coordenador de Grupo de Trabalho</td><td>3-F</td><td>64</td></tr>
+<tr><td>. Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td colspan="3">III - GERENCLA ADMINISTRATIVA-FINANCEIRA</td></tr>
+<tr><td>. Subgerente</td><td>3-F</td><td>02</td></tr>
+<tr><td>. Chefe de Seção</td><td>2-F</td><td>06</td></tr>
+<tr><td>. Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td colspan="3">IV - GERENCIA DE ESTUDOS E PESQUISAS</td></tr>
+<tr><td>. Coordenador de Grupo de Trabalho</td><td>3-F</td><td>05</td></tr>
+<tr><td>. Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+<tr><td colspan="3">V - GERENCIA DE EQUIPAMENTOS CULTURAIS</td></tr>
+<tr><td>. Coordenador de Grupo de Trabalho</td><td>3-F</td><td>03</td></tr>
+<tr><td>. Chefe de Seção</td><td>3-F</td><td>02</td></tr>
+<tr><td>. Chefe de Setor</td><td>2-F</td><td>07</td></tr>
+<tr><td>. Secretário-Administrativo</td><td>2-F</td><td>01</td></tr>
+</table>

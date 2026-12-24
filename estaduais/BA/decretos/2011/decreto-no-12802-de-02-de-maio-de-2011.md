@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>ANDARAÍ - UMBURANAS</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>276789,5</p>   </td>   <td>   <p>8600675,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>276782,5</p>   </td>   <td>   <p>8600675,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>276782,5</p>   </td>   <td>   <p>8600668,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>276789,5</p>   </td>   <td>   <p>8600668,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ANDARAÍ - UMBURANAS<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>276789,5</td><td>8600675,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>276782,5</td><td>8600675,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>276782,5</td><td>8600668,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>276789,5</td><td>8600668,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>ANDARAÍ - UMBURANAS</p>   <p>ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>275681,5</p>   </td>   <td>   <p>8600620,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>275674,5</p>   </td>   <td>   <p>8600620,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>275674,5</p>   </td>   <td>   <p>8600613,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>275681,5</p>   </td>   <td>   <p>8600613,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ANDARAÍ - UMBURANAS<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>275681,5</td><td>8600620,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>275674,5</td><td>8600620,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>275674,5</td><td>8600613,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>275681,5</td><td>8600613,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>ANDARAÍ - CIPÓ</p>   <p>ÁREA 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>186370,5</p>   </td>   <td>   <p>8536998,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>186363,5</p>   </td>   <td>   <p>8536998,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>186363,5</p>   </td>   <td>   <p>8536991,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>186370,5</p>   </td>   <td>   <p>8536991,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ANDARAÍ - CIPÓ<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>186370,5</td><td>8536998,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>186363,5</td><td>8536998,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>186363,5</td><td>8536991,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>186370,5</td><td>8536991,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>ANDARAÍ - CIPÓ</p>   <p>ÁREA 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>267054,5</p>   </td>   <td>   <p>8597326,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>267047,5</p>   </td>   <td>   <p>8597326,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>267047,5</p>   </td>   <td>   <p>8597319,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>267054,5</p>   </td>   <td>   <p>8597319,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">ANDARAÍ - CIPÓ<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>267054,5</td><td>8597326,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>267047,5</td><td>8597326,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>267047,5</td><td>8597319,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>267054,5</td><td>8597319,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

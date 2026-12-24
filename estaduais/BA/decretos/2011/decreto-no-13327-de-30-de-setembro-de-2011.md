@@ -44,72 +44,234 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: CENTRO DE RESERVAÇÃO - 01</p>   <p>MUNICÍPIO: PILÃO ARCADO</p>   <p>LOCALIDADE: TANQUE VELHO</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 45º EGr</p>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02     </p>   </td>   <td>   <p>761976,67</p>   </td>   <td>   <p>8914606,07</p>   </td>   <td>   <p>96º30'38"</p>   </td>   <td>   <p>18,29</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>761994,84</p>   </td>   <td>   <p>8914604,00</p>   </td>   <td>   <p>186º46'06"</p>   </td>   <td>   <p>30,06</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>761991,29</p>   </td>   <td>   <p>8914574,15</p>   </td>   <td>   <p>276º46'25"</p>   </td>   <td>   <p>19,07</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>761972,35</p>   </td>   <td>   <p>8914576,40</p>   </td>   <td>   <p>8º15'58"            </p>   </td>   <td>   <p>29,98</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>97,40m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>560,63m²</p>   </td>   <td colspan="3">   <p>0,056073ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: CENTRO DE RESERVAÇÃO - 01<br>MUNICÍPIO: PILÃO ARCADO<br>LOCALIDADE: TANQUE VELHO<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>761976,67</td><td>8914606,07</td><td>96º30'38"</td><td>18,29</td></tr>
+<tr><td>M02 - M03</td><td>761994,84</td><td>8914604,00</td><td>186º46'06"</td><td>30,06</td></tr>
+<tr><td>M03 - M04</td><td>761991,29</td><td>8914574,15</td><td>276º46'25"</td><td>19,07</td></tr>
+<tr><td>M04 - M01</td><td>761972,35</td><td>8914576,40</td><td>8º15'58"</td><td>29,98</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">97,40m</td></tr>
+<tr><td>Área Total:</td><td>560,63m²</td><td colspan="3">0,056073ha</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA - 01</p>   <p>MUNICÍPIO: PILÃO ARCADO</p>   <p>LOCALIDADE: PASSAGEM</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 45º EGr</p>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)               </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>780627,18</p>   </td>   <td>   <p>8885361,64</p>   </td>   <td>   <p>166º40'41"</p>   </td>   <td>   <p>20,81</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>780631,98</p>   </td>   <td>   <p>8885341,39</p>   </td>   <td>   <p>256º40'41"</p>   </td>   <td>   <p>25,34</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>780607,32</p>   </td>   <td>   <p>8885335,55</p>   </td>   <td>   <p>346º25'31"</p>   </td>   <td>   <p>20,70</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>780602,46</p>   </td>   <td>   <p>8885355,66</p>   </td>   <td>   <p>76º24'45"</p>   </td>   <td>   <p>25,43</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>92,28m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>526,87m²</p>   </td>   <td colspan="3">   <p>0,052687ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA - 01<br>MUNICÍPIO: PILÃO ARCADO<br>LOCALIDADE: PASSAGEM<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>780627,18</td><td>8885361,64</td><td>166º40'41"</td><td>20,81</td></tr>
+<tr><td>M02 - M03</td><td>780631,98</td><td>8885341,39</td><td>256º40'41"</td><td>25,34</td></tr>
+<tr><td>M03 - M04</td><td>780607,32</td><td>8885335,55</td><td>346º25'31"</td><td>20,70</td></tr>
+<tr><td>M04 - M01</td><td>780602,46</td><td>8885355,66</td><td>76º24'45"</td><td>25,43</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">92,28m</td></tr>
+<tr><td>Área Total:</td><td>526,87m²</td><td colspan="3">0,052687ha</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA - 02</p>   <p>MUNICÍPIO: PILÃO ARCADO</p>   <p>LOCALIDADE: CAMPO GRANDE</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 45º EGr</p>   <p></p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>768325,92</p>   </td>   <td>   <p>8904207,57</p>   </td>   <td>   <p>169º35'17"</p>   </td>   <td>   <p>18,12</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>768329,19</p>   </td>   <td>   <p>8904189,75</p>   </td>   <td>   <p>259º51'13"</p>   </td>   <td>   <p>14,00</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>768315,41</p>   </td>   <td>   <p>8904187,29</p>   </td>   <td>   <p>349º35'17"</p>   </td>   <td>   <p>18,05</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>768312,15</p>   </td>   <td>   <p>8904205,04</p>   </td>   <td>   <p>79º35'19"</p>   </td>   <td>   <p>14,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>64,17m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>253,20m²</p>   </td>   <td colspan="3">   <p>0,025320ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA - 02<br>MUNICÍPIO: PILÃO ARCADO<br>LOCALIDADE: CAMPO GRANDE<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>768325,92</td><td>8904207,57</td><td>169º35'17"</td><td>18,12</td></tr>
+<tr><td>M02 - M03</td><td>768329,19</td><td>8904189,75</td><td>259º51'13"</td><td>14,00</td></tr>
+<tr><td>M03 - M04</td><td>768315,41</td><td>8904187,29</td><td>349º35'17"</td><td>18,05</td></tr>
+<tr><td>M04 - M01</td><td>768312,15</td><td>8904205,04</td><td>79º35'19"</td><td>14,00</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">64,17m</td></tr>
+<tr><td>Área Total:</td><td>253,20m²</td><td colspan="3">0,025320ha</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: CENTRO DE TRATAMENTO - 02</p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: LAGOINHA</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 45º EGr </p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>752939,72</p>   </td>   <td>   <p>8923789,47</p>   </td>   <td>   <p>122º41'39"</p>   </td>   <td>   <p>50,38</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>752982,12</p>   </td>   <td>   <p>8923762,26</p>   </td>   <td>   <p>213º43'49"</p>   </td>   <td>   <p>45,00</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>752957,13</p>   </td>   <td>   <p>8923724,84</p>   </td>   <td>   <p>303º58'56"</p>   </td>   <td>   <p>49,78</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>752915,85</p>   </td>   <td>   <p>8923752,66</p>   </td>   <td>   <p>32º57'14"</p>   </td>   <td>   <p>43,87</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>189,03 m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>2.225,09m²</p>   </td>   <td colspan="3">   <p>0,222509ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: CENTRO DE TRATAMENTO - 02<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: LAGOINHA<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>752939,72</td><td>8923789,47</td><td>122º41'39"</td><td>50,38</td></tr>
+<tr><td>M02 - M03</td><td>752982,12</td><td>8923762,26</td><td>213º43'49"</td><td>45,00</td></tr>
+<tr><td>M03 - M04</td><td>752957,13</td><td>8923724,84</td><td>303º58'56"</td><td>49,78</td></tr>
+<tr><td>M04 - M01</td><td>752915,85</td><td>8923752,66</td><td>32º57'14"</td><td>43,87</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">189,03 m</td></tr>
+<tr><td>Área Total:</td><td>2.225,09m²</td><td colspan="3">0,222509ha</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: CENTRO DE RESERVAÇÃO - 03</p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: TAPAGEM</p>   <p>DATUM: SAD-69</p>   <p>MERID CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>729916,51</p>   </td>   <td>   <p>8939658,97</p>   </td>   <td>   <p>112º52'47"</p>   </td>   <td>   <p>27,75</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>729942,07</p>   </td>   <td>   <p>8939648,18</p>   </td>   <td>   <p>202º45'00"</p>   </td>   <td>   <p>35,48</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>729928,35</p>   </td>   <td>   <p>8939615,45</p>   </td>   <td>   <p>292º44'59"</p>   </td>   <td>   <p>27,75</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>729902,76</p>   </td>   <td>   <p>8939626,18</p>   </td>   <td>   <p>22º45'00"</p>   </td>   <td>   <p>35,55</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>126,53m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>985,61m²</p>   </td>   <td colspan="3">   <p>0,098561ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: CENTRO DE RESERVAÇÃO - 03<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: TAPAGEM<br>DATUM: SAD-69<br>MERID CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>729916,51</td><td>8939658,97</td><td>112º52'47"</td><td>27,75</td></tr>
+<tr><td>M02 - M03</td><td>729942,07</td><td>8939648,18</td><td>202º45'00"</td><td>35,48</td></tr>
+<tr><td>M03 - M04</td><td>729928,35</td><td>8939615,45</td><td>292º44'59"</td><td>27,75</td></tr>
+<tr><td>M04 - M01</td><td>729902,76</td><td>8939626,18</td><td>22º45'00"</td><td>35,55</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">126,53m</td></tr>
+<tr><td>Área Total:</td><td>985,61m²</td><td colspan="3">0,098561ha</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: CENTRO DE TRATAMENTO - 04</p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: SEDE MUNICIPAL</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>719806,44</p>   </td>   <td>   <p>8946546,43</p>   </td>   <td>   <p>144º55'47"</p>   </td>   <td>   <p>149,86</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>719892,54</p>   </td>   <td>   <p>8946423,78</p>   </td>   <td>   <p>250º32'43"</p>   </td>   <td>   <p>82,98</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>719814,30</p>   </td>   <td>   <p>8946396,14</p>   </td>   <td>   <p>322º45'59"</p>   </td>   <td>   <p>124,63</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>719738,88</p>   </td>   <td>   <p>8946495,37</p>   </td>   <td>   <p>52º54'54"</p>   </td>   <td>   <p>84,68</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>442,16m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>11.265,37m²</p>   </td>   <td colspan="3">   <p>1,126537ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: CENTRO DE TRATAMENTO - 04<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: SEDE MUNICIPAL<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>719806,44</td><td>8946546,43</td><td>144º55'47"</td><td>149,86</td></tr>
+<tr><td>M02 - M03</td><td>719892,54</td><td>8946423,78</td><td>250º32'43"</td><td>82,98</td></tr>
+<tr><td>M03 - M04</td><td>719814,30</td><td>8946396,14</td><td>322º45'59"</td><td>124,63</td></tr>
+<tr><td>M04 - M01</td><td>719738,88</td><td>8946495,37</td><td>52º54'54"</td><td>84,68</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">442,16m</td></tr>
+<tr><td>Área Total:</td><td>11.265,37m²</td><td colspan="3">1,126537ha</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: CENTRO DE RESERVAÇÃO - 05</p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: CACIMBINHA</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>693608,73</p>   </td>   <td>   <p>8952015,84</p>   </td>   <td>   <p>107º05'23"</p>   </td>   <td>   <p>22,00</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>693629,76</p>   </td>   <td>   <p>8952009,37</p>   </td>   <td>   <p>197º05'23"</p>   </td>   <td>   <p>29,55</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>693621,07</p>   </td>   <td>   <p>8951981,13</p>   </td>   <td>   <p>287º05'23"</p>   </td>   <td>   <p>22,00</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>693600,02</p>   </td>   <td>   <p>8951987,63</p>   </td>   <td>   <p>17º05'23"</p>   </td>   <td>   <p>29,55</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>103,11m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>650,17m²</p>   </td>   <td colspan="3">   <p>0,065017ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: CENTRO DE RESERVAÇÃO - 05<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: CACIMBINHA<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>693608,73</td><td>8952015,84</td><td>107º05'23"</td><td>22,00</td></tr>
+<tr><td>M02 - M03</td><td>693629,76</td><td>8952009,37</td><td>197º05'23"</td><td>29,55</td></tr>
+<tr><td>M03 - M04</td><td>693621,07</td><td>8951981,13</td><td>287º05'23"</td><td>22,00</td></tr>
+<tr><td>M04 - M01</td><td>693600,02</td><td>8951987,63</td><td>17º05'23"</td><td>29,55</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">103,11m</td></tr>
+<tr><td>Área Total:</td><td>650,17m²</td><td colspan="3">0,065017ha</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: CENTRO DE RESERVAÇÃO - 06</p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: FIDALGO</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02     </p>   </td>   <td>   <p>683037,38</p>   </td>   <td>   <p>8955223,16</p>   </td>   <td>   <p>97º46'10"</p>   </td>   <td>   <p>38,80</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>683075,82</p>   </td>   <td>   <p>8955217,91</p>   </td>   <td>   <p>187º39'30"</p>   </td>   <td>   <p>38,99</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>683070,63</p>   </td>   <td>   <p>8955179,27</p>   </td>   <td>   <p>275º08'57"</p>   </td>   <td>   <p>37,60</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>683033,17</p>   </td>   <td>   <p>8955182,64</p>   </td>   <td>   <p>5º55'40"</p>   </td>   <td>   <p>40,73</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>156,13m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>1.522,29m²</p>   </td>   <td colspan="3">   <p>0,152229ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: CENTRO DE RESERVAÇÃO - 06<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: FIDALGO<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>683037,38</td><td>8955223,16</td><td>97º46'10"</td><td>38,80</td></tr>
+<tr><td>M02 - M03</td><td>683075,82</td><td>8955217,91</td><td>187º39'30"</td><td>38,99</td></tr>
+<tr><td>M03 - M04</td><td>683070,63</td><td>8955179,27</td><td>275º08'57"</td><td>37,60</td></tr>
+<tr><td>M04 - M01</td><td>683033,17</td><td>8955182,64</td><td>5º55'40"</td><td>40,73</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">156,13m</td></tr>
+<tr><td>Área Total:</td><td>1.522,29m²</td><td colspan="3">0,152229ha</td></tr>
+</table>
 
 ## ANEXO IX
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: CENTRO DE RESERVAÇÃO - 07</p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: ANGICO DOS DIAS</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02     </p>   </td>   <td>   <p>676401,60</p>   </td>   <td>   <p>8968155,16</p>   </td>   <td>   <p>136º01'29"</p>   </td>   <td>   <p>35,00</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>676425,90</p>   </td>   <td>   <p>8968129,97</p>   </td>   <td>   <p>226º01'15"</p>   </td>   <td>   <p>39,98</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>676397,13</p>   </td>   <td>   <p>8968102,21</p>   </td>   <td>   <p>315º56'04"</p>   </td>   <td>   <p>35,00</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>676372,79</p>   </td>   <td>   <p>8968127,36</p>   </td>   <td>   <p>46º01'29"</p>   </td>   <td>   <p>40,03</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>150,02m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>1.400,31m²</p>   </td>   <td colspan="3">   <p>0,140031ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: CENTRO DE RESERVAÇÃO - 07<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: ANGICO DOS DIAS<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>676401,60</td><td>8968155,16</td><td>136º01'29"</td><td>35,00</td></tr>
+<tr><td>M02 - M03</td><td>676425,90</td><td>8968129,97</td><td>226º01'15"</td><td>39,98</td></tr>
+<tr><td>M03 - M04</td><td>676397,13</td><td>8968102,21</td><td>315º56'04"</td><td>35,00</td></tr>
+<tr><td>M04 - M01</td><td>676372,79</td><td>8968127,36</td><td>46º01'29"</td><td>40,03</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">150,02m</td></tr>
+<tr><td>Área Total:</td><td>1.400,31m²</td><td colspan="3">0,140031ha</td></tr>
+</table>
 
 ## ANEXO X
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA - 03</p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: PEDRA COMPRIDA</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>708422,05</p>   </td>   <td>   <p>8952082,15</p>   </td>   <td>   <p>304º47'35"</p>   </td>   <td>   <p>19,30</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>708437,90</p>   </td>   <td>   <p>8952071,14</p>   </td>   <td>   <p>34º47'35"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>708429,34</p>   </td>   <td>   <p>8952058,82</p>   </td>   <td>   <p>124º45'21"</p>   </td>   <td>   <p>19,30</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>708413,49</p>   </td>   <td>   <p>8952069,82</p>   </td>   <td>   <p>214º47'35"</p>   </td>   <td>   <p>15,01</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>68,62m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>289,65m²</p>   </td>   <td colspan="3">   <p>0,028965ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA - 03<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: PEDRA COMPRIDA<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>708422,05</td><td>8952082,15</td><td>304º47'35"</td><td>19,30</td></tr>
+<tr><td>M02 - M03</td><td>708437,90</td><td>8952071,14</td><td>34º47'35"</td><td>15,00</td></tr>
+<tr><td>M03 - M04</td><td>708429,34</td><td>8952058,82</td><td>124º45'21"</td><td>19,30</td></tr>
+<tr><td>M04 - M01</td><td>708413,49</td><td>8952069,82</td><td>214º47'35"</td><td>15,01</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">68,62m</td></tr>
+<tr><td>Área Total:</td><td>289,65m²</td><td colspan="3">0,028965ha</td></tr>
+</table>
 
 ## ANEXO XI
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: RESERVATÓRIO ELEVADO </p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: SANTA ÚRSULA </p>   <p>DATUM: SAD-69</p>   <p>MERID CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>684485,21</p>   </td>   <td>   <p>8947737,47</p>   </td>   <td>   <p>139º55'00"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>684491,65</p>   </td>   <td>   <p>8947729,81</p>   </td>   <td>   <p>229º55'00"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>684483,99</p>   </td>   <td>   <p>8947723,37</p>   </td>   <td>   <p>319º54'59"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>684477,56</p>   </td>   <td>   <p>8947731,03</p>   </td>   <td>   <p>49º54'59"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>40,00m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>100,00m²</p>   </td>   <td colspan="3">   <p>0,010000ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: RESERVATÓRIO ELEVADO<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: SANTA ÚRSULA<br>DATUM: SAD-69<br>MERID CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>684485,21</td><td>8947737,47</td><td>139º55'00"</td><td>10,00</td></tr>
+<tr><td>M02 - M03</td><td>684491,65</td><td>8947729,81</td><td>229º55'00"</td><td>10,00</td></tr>
+<tr><td>M03 - M04</td><td>684483,99</td><td>8947723,37</td><td>319º54'59"</td><td>10,00</td></tr>
+<tr><td>M04 - M01</td><td>684477,56</td><td>8947731,03</td><td>49º54'59"</td><td>10,00</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">40,00m</td></tr>
+<tr><td>Área Total:</td><td>100,00m²</td><td colspan="3">0,010000ha</td></tr>
+</table>
 
 ## ANEXO XII
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: ÁREA DO RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO </p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: AROEIRA</p>   <p>DATUM: SAD-69</p>   <p>MERID CENTRAL: 45º EGr </p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>669481,95</p>   </td>   <td>   <p>8965537,74</p>   </td>   <td>   <p>298º16'01"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>669495,17</p>   </td>   <td>   <p>8965530,63</p>   </td>   <td>   <p>28º16'01"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>669488,06</p>   </td>   <td>   <p>8965517,42</p>   </td>   <td>   <p>118º16'01"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>669474,85</p>   </td>   <td>   <p>8965524,52</p>   </td>   <td>   <p>208º16'01"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>60,00m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>225,00m²</p>   </td>   <td colspan="3">   <p>0,022500ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: ÁREA DO RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: AROEIRA<br>DATUM: SAD-69<br>MERID CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>669481,95</td><td>8965537,74</td><td>298º16'01"</td><td>15,00</td></tr>
+<tr><td>M02 - M03</td><td>669495,17</td><td>8965530,63</td><td>28º16'01"</td><td>15,00</td></tr>
+<tr><td>M03 - M04</td><td>669488,06</td><td>8965517,42</td><td>118º16'01"</td><td>15,00</td></tr>
+<tr><td>M04 - M01</td><td>669474,85</td><td>8965524,52</td><td>208º16'01"</td><td>15,00</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">60,00m</td></tr>
+<tr><td>Área Total:</td><td>225,00m²</td><td colspan="3">0,022500ha</td></tr>
+</table>
 
 ## ANEXO XIII
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA - 05</p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: SANTA ÚRSULA</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>726936,96</p>   </td>   <td>   <p>8940671,92</p>   </td>   <td>   <p>95º58'00"</p>   </td>   <td>   <p>19,14</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>726956,00</p>   </td>   <td>   <p>8940669,93</p>   </td>   <td>   <p>186º06'45"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>726953,87</p>   </td>   <td>   <p>8940650,04</p>   </td>   <td>   <p>275º58'11"</p>   </td>   <td>   <p>19,13</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>726934,84</p>   </td>   <td>   <p>8940652,03</p>   </td>   <td>   <p>6º05'02"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>78,28m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>382,83m²</p>   </td>   <td colspan="3">   <p>0,038283ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA - 05<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: SANTA ÚRSULA<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>726936,96</td><td>8940671,92</td><td>95º58'00"</td><td>19,14</td></tr>
+<tr><td>M02 - M03</td><td>726956,00</td><td>8940669,93</td><td>186º06'45"</td><td>20,00</td></tr>
+<tr><td>M03 - M04</td><td>726953,87</td><td>8940650,04</td><td>275º58'11"</td><td>19,13</td></tr>
+<tr><td>M04 - M01</td><td>726934,84</td><td>8940652,03</td><td>6º05'02"</td><td>20,00</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">78,28m</td></tr>
+<tr><td>Área Total:</td><td>382,83m²</td><td colspan="3">0,038283ha</td></tr>
+</table>
 
 ## ANEXO XIV
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO </p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: ANGICO DO REMANSO</p>   <p>DATUM: SAD-69</p>   <p>MERID CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>746565,27</p>   </td>   <td>   <p>8935710,30</p>   </td>   <td>   <p>144º55'18"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>746576,77</p>   </td>   <td>   <p>8935693,94</p>   </td>   <td>   <p>234º55'18"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>746560,40</p>   </td>   <td>   <p>8935682,44</p>   </td>   <td>   <p>324º55'18"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>746548,91</p>   </td>   <td>   <p>8935698,81</p>   </td>   <td>   <p>54º55'18"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>80,00m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>400,00m²</p>   </td>   <td colspan="3">   <p>0,040000ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: ANGICO DO REMANSO<br>DATUM: SAD-69<br>MERID CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>746565,27</td><td>8935710,30</td><td>144º55'18"</td><td>20,00</td></tr>
+<tr><td>M02 - M03</td><td>746576,77</td><td>8935693,94</td><td>234º55'18"</td><td>20,00</td></tr>
+<tr><td>M03 - M04</td><td>746560,40</td><td>8935682,44</td><td>324º55'18"</td><td>20,00</td></tr>
+<tr><td>M04 - M01</td><td>746548,91</td><td>8935698,81</td><td>54º55'18"</td><td>20,00</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">80,00m</td></tr>
+<tr><td>Área Total:</td><td>400,00m²</td><td colspan="3">0,040000ha</td></tr>
+</table>
 
 ## ANEXO XV
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO </p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: LAGOA DO ARROZ/BAIXÃO DOS BOIS</p>   <p>DATUM: SAD-69</p>   <p>MERID CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>703924,49</p>   </td>   <td>   <p>8950927,80</p>   </td>   <td>   <p>106º20'10"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>703938,88</p>   </td>   <td>   <p>8950923,58</p>   </td>   <td>   <p>196º20'10"</p>   </td>   <td>   <p>14,99</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>703934,67</p>   </td>   <td>   <p>8950909,20</p>   </td>   <td>   <p>286º17'21"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>703920,27</p>   </td>   <td>   <p>8950913,41</p>   </td>   <td>   <p>16º20'10"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>59,99m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>224,92m²</p>   </td>   <td colspan="3">   <p>0,022492ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: LAGOA DO ARROZ/BAIXÃO DOS BOIS<br>DATUM: SAD-69<br>MERID CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>703924,49</td><td>8950927,80</td><td>106º20'10"</td><td>15,00</td></tr>
+<tr><td>M02 - M03</td><td>703938,88</td><td>8950923,58</td><td>196º20'10"</td><td>14,99</td></tr>
+<tr><td>M03 - M04</td><td>703934,67</td><td>8950909,20</td><td>286º17'21"</td><td>15,00</td></tr>
+<tr><td>M04 - M01</td><td>703920,27</td><td>8950913,41</td><td>16º20'10"</td><td>15,00</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">59,99m</td></tr>
+<tr><td>Área Total:</td><td>224,92m²</td><td colspan="3">0,022492ha</td></tr>
+</table>
 
 ## ANEXO XVI
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO </p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: AÇU</p>   <p>DATUM: SAD-69</p>   <p>MERID CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)                </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>676248,13</p>   </td>   <td>   <p>8968714,44</p>   </td>   <td>   <p>118º33'04"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>676261,31</p>   </td>   <td>   <p>8968707,27</p>   </td>   <td>   <p>208º33'04"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>676254,14</p>   </td>   <td>   <p>8968694,10</p>   </td>   <td>   <p>298º33'04"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>676240,96</p>   </td>   <td>   <p>8968701,27</p>   </td>   <td>   <p>28º33'04"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>60,00m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>225,00m²</p>   </td>   <td colspan="3">   <p>0,022500ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: AÇU<br>DATUM: SAD-69<br>MERID CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>676248,13</td><td>8968714,44</td><td>118º33'04"</td><td>15,00</td></tr>
+<tr><td>M02 - M03</td><td>676261,31</td><td>8968707,27</td><td>208º33'04"</td><td>15,00</td></tr>
+<tr><td>M03 - M04</td><td>676254,14</td><td>8968694,10</td><td>298º33'04"</td><td>15,00</td></tr>
+<tr><td>M04 - M01</td><td>676240,96</td><td>8968701,27</td><td>28º33'04"</td><td>15,00</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">60,00m</td></tr>
+<tr><td>Área Total:</td><td>225,00m²</td><td colspan="3">0,022500ha</td></tr>
+</table>
 
 ## ANEXO XVII
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: ÁREA DO BOOSTER</p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: ANGICO DO REMANSO</p>   <p>DATUM: SAD-69</p>   <p>MERID CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)               </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>748294,59</p>   </td>   <td>   <p>8932187,19</p>   </td>   <td>   <p>139º52'17"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>748304,26</p>   </td>   <td>   <p>8932175,72</p>   </td>   <td>   <p>229º57'33"</p>   </td>   <td>   <p> 15,00</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>748292,78            </p>   </td>   <td>   <p>8932166,07</p>   </td>   <td>   <p>319º52'17"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>748283,11</p>   </td>   <td>   <p>8932177,54</p>   </td>   <td>   <p>49º57'33"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>60,00m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>225,00m²</p>   </td>   <td colspan="3">   <p>0,022500ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: ÁREA DO BOOSTER<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: ANGICO DO REMANSO<br>DATUM: SAD-69<br>MERID CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>748294,59</td><td>8932187,19</td><td>139º52'17"</td><td>15,00</td></tr>
+<tr><td>M02 - M03</td><td>748304,26</td><td>8932175,72</td><td>229º57'33"</td><td>15,00</td></tr>
+<tr><td>M03 - M04</td><td>748292,78</td><td>8932166,07</td><td>319º52'17"</td><td>15,00</td></tr>
+<tr><td>M04 - M01</td><td>748283,11</td><td>8932177,54</td><td>49º57'33"</td><td>15,00</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">60,00m</td></tr>
+<tr><td>Área Total:</td><td>225,00m²</td><td colspan="3">0,022500ha</td></tr>
+</table>
 
 ## ANEXO XVIII
 
-<table>  <tr>   <td colspan="5">   <p>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO </p>   <p>MUNICÍPIO: CAMPO ALEGRE DE LOURDES</p>   <p>LOCALIDADE: BAIXÃO DO CALIXTO</p>   <p>DATUM: SAD-69</p>   <p>MERID CENTRAL: 45º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Marco</p>   </td>   <td>   <p>Coord. Este (m)</p>   </td>   <td>   <p>Coord. Norte (m)</p>   </td>   <td>   <p>Azimute (m)               </p>   </td>   <td>   <p>Distância (m)</p>   </td>  </tr>  <tr>   <td>   <p>M01 - M02</p>   </td>   <td>   <p>698628,16</p>   </td>   <td>   <p>8955023,83</p>   </td>   <td>   <p>92º28'11"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M02 - M03</p>   </td>   <td>   <p>698648,14</p>   </td>   <td>   <p>8955022,97</p>   </td>   <td>   <p>182º28'11"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M03 - M04</p>   </td>   <td>   <p>698647,28</p>   </td>   <td>   <p>8955002,99</p>   </td>   <td>   <p>272º28'11"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>M04 - M01</p>   </td>   <td>   <p>698627,29</p>   </td>   <td>   <p>8955003,85</p>   </td>   <td>   <p>2º28'11"</p>   </td>   <td>   <p>20,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="4">   <p>80,00m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>400,00m²</p>   </td>   <td colspan="3">   <p>0,040000ha</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO<br>MUNICÍPIO: CAMPO ALEGRE DE LOURDES<br>LOCALIDADE: BAIXÃO DO CALIXTO<br>DATUM: SAD-69<br>MERID CENTRAL: 45º EGr</td></tr>
+<tr><td>Marco</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute (m)</td><td>Distância (m)</td></tr>
+<tr><td>M01 - M02</td><td>698628,16</td><td>8955023,83</td><td>92º28'11"</td><td>20,00</td></tr>
+<tr><td>M02 - M03</td><td>698648,14</td><td>8955022,97</td><td>182º28'11"</td><td>20,00</td></tr>
+<tr><td>M03 - M04</td><td>698647,28</td><td>8955002,99</td><td>272º28'11"</td><td>20,00</td></tr>
+<tr><td>M04 - M01</td><td>698627,29</td><td>8955003,85</td><td>2º28'11"</td><td>20,00</td></tr>
+<tr><td>Perímetro:</td><td colspan="4">80,00m</td></tr>
+<tr><td>Área Total:</td><td>400,00m²</td><td colspan="3">0,040000ha</td></tr>
+</table>

@@ -85,12 +85,12 @@ def _celula(pedacos, marcas):
 def tabelas_enxutas(md):
     """Sem célula mesclada, a tabela vira tabela de Markdown; com mescla, HTML só com o que a forma pede. A de uma coluna só é moldura: ficam os parágrafos.
     Nenhuma letra muda."""
-    def troca(m):
+    def troca(html):
         t = _Tabela()
-        t.feed(m[0])
+        t.feed(html)
         t.close()
-        if not t.simples or m[0].count("<table") != 1:
-            return re.sub(r"\s{2,}", " ", re.sub(r"<col(?:group)?\b[^>]*>|</colgroup>", "", m[0]))
+        if not t.simples or html.count("<table") != 1:
+            return re.sub(r"\s{2,}", " ", re.sub(r"<col(?:group)?\b[^>]*>|</colgroup>", "", html))
         linhas = [[(tag, c, li, pedacos) for tag, c, li, pedacos in linha] for linha in t.linhas]
         tem = [any(isinstance(p, str) and p.strip() for cel in linha for p in cel[3]) for linha in linhas]
         mescla = any(cel[1] > 1 or cel[2] > 1 for linha in linhas for cel in linha)
@@ -109,4 +109,19 @@ def tabelas_enxutas(md):
         corpo = "\n".join("<tr>" + "".join(f"<{tag}" + (f' colspan="{c}"' if c > 1 else "") + (f' rowspan="{li}"' if li > 1 else "") + f">{_celula(p, etiquetas)}</{tag}>"
                                            for tag, c, li, p in linha) + "</tr>" for linha in linhas)
         return f"<table>\n{corpo}\n</table>"
-    return re.sub(r"\n{3,}", "\n\n", re.sub(r"<table\b.*?</table>", troca, md, flags=re.S))
+    saida, fim, comeco, fundo = [], 0, 0, 0
+    for m in re.finditer(r"<table\b|</table>", md):  # a tabela de dentro de outra fica com a de fora: em Markdown, quebraria o HTML em volta
+        if m[0] != "</table>":
+            comeco = comeco if fundo else m.start()
+            fundo += 1
+        elif fundo:
+            fundo -= 1
+            if not fundo:
+                antes, nova = md[fim:comeco], troca(md[comeco:m.end()])
+                fim = m.end()
+                if nova and not nova.startswith("<table"):  # a tabela de Markdown pede linha em branco em volta, e recuo faria dela código
+                    antes = antes.rstrip(" \t")
+                    antes += "\n\n" if antes.strip() and not antes.endswith("\n\n") else ""
+                    nova += "" if re.match(r"[ \t]*(?:\n[ \t]*\n|\n?\Z)", md[fim:]) else "\n\n"
+                saida += antes, nova
+    return re.sub(r"\n{3,}", "\n\n", "".join(saida) + md[fim:])

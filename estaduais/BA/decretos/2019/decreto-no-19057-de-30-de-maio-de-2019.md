@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Usina Fotovoltaica<br> MUNICÍPIO: Itaguaçu - Bahia<br> LOCALIDADE: Fazenda Santa Fé, s/n, Povoado de Rio Verde </p> </td> </tr> <tr> <td> <p>VÉRTICE</p> </td> <td> <p>VÉRTICE</p> </td> <td> <p>E (m)</p> </td> <td> <p>N (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>788354,9993</p> </td> <td> <p>8785165,8387</p> </td> <td> <p>304°33'33"</p> </td> <td> <p>200,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>788190,2911</p> </td> <td> <p>8785279,2900</p> </td> <td> <p>214°33'33"</p> </td> <td> <p>200,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>788076,8398</p> </td> <td> <p>8785114,5818</p> </td> <td> <p>124°33'33"</p> </td> <td> <p>200,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>788241,5480</p> </td> <td> <p>8785001,1305</p> </td> <td> <p>34°33'33"</p> </td> <td> <p>200,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total: 40.000,00m² <br> Perímetro: 800,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Usina Fotovoltaica<br>MUNICÍPIO: Itaguaçu - Bahia<br>LOCALIDADE: Fazenda Santa Fé, s/n, Povoado de Rio Verde</td></tr>
+<tr><td>VÉRTICE</td><td>VÉRTICE</td><td>E (m)</td><td>N (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>788354,9993</td><td>8785165,8387</td><td>304°33'33"</td><td>200,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>788190,2911</td><td>8785279,2900</td><td>214°33'33"</td><td>200,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>788076,8398</td><td>8785114,5818</td><td>124°33'33"</td><td>200,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>788241,5480</td><td>8785001,1305</td><td>34°33'33"</td><td>200,00</td></tr>
+<tr><td colspan="6">Área total: 40.000,00m²<br>Perímetro: 800,00m</td></tr>
+</table>

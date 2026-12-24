@@ -42,4 +42,13 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO ÚNICO</p>   <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas   Geográficas e UTM</p>   <p>IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO IV   - ÁREA 1</p>   <p>MUNICÍPIO: MONTE SANTO</p>   <p>LOCALIDADE: CONTENDAS</p>   <p>DATUM: WGS84</p>   <p>MERID. CENTRAL: 39º EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8842895.74</p>   </td>   <td>   <p>485011.94</p>   </td>   <td>   <p>107º17'33"</p>   </td>   <td>   <p>9.99</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8842892.77</p>   </td>   <td>   <p>485021.48</p>   </td>   <td>   <p>197º12'14"</p>   </td>   <td>   <p>5.00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8842887.99</p>   </td>   <td>   <p>485020.00</p>   </td>   <td>   <p>287º19'48"</p>   </td>   <td>   <p>10.00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8842890.97</p>   </td>   <td>   <p>485010.45</p>   </td>   <td>   <p>17º20'50"</p>   </td>   <td>   <p>5.00</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro: 30,00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 50,00m²        0,0050Ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO IV - ÁREA 1<br>MUNICÍPIO: MONTE SANTO<br>LOCALIDADE: CONTENDAS<br>DATUM: WGS84<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8842895.74</td><td>485011.94</td><td>107º17'33"</td><td>9.99</td></tr>
+<tr><td>M02</td><td>M03</td><td>8842892.77</td><td>485021.48</td><td>197º12'14"</td><td>5.00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8842887.99</td><td>485020.00</td><td>287º19'48"</td><td>10.00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8842890.97</td><td>485010.45</td><td>17º20'50"</td><td>5.00</td></tr>
+<tr><td colspan="2">Perímetro: 30,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área Total: 50,00m² 0,0050Ha</td><td></td><td></td><td></td></tr>
+</table>

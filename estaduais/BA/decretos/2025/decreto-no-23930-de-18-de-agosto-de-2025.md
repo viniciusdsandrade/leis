@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Casa de Comando do Booster 02<br> 			MUNICÍPIO: Simões Filho - Bahia<br> 			LOCALIDADE: Avenida Walter de Aragão Souza, Centro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>         565.492,620 </p> 			</td> 			<td> 			<p>      8.586.109,233 </p> 			</td> 			<td> 			<p>136°52'49"</p> 			</td> 			<td> 			<p>11,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>         565.500,633 </p> 			</td> 			<td> 			<p>      8.586.100,676 </p> 			</td> 			<td> 			<p>226°53'03"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>         565.496,253 </p> 			</td> 			<td> 			<p>      8.586.096,575 </p> 			</td> 			<td> 			<p>316°52'56"</p> 			</td> 			<td> 			<p>13,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>         565.487,350 </p> 			</td> 			<td> 			<p>      8.586.106,083 </p> 			</td> 			<td> 			<p>61°43'43"</p> 			</td> 			<td> 			<p>2,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>         565.489,797 </p> 			</td> 			<td> 			<p>      8.586.107,399 </p> 			</td> 			<td> 			<p>56°59'23"</p> 			</td> 			<td> 			<p>3,37</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 73,86m²<br> 			Perímetro: 36,89m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Casa de Comando do Booster 02<br>MUNICÍPIO: Simões Filho - Bahia<br>LOCALIDADE: Avenida Walter de Aragão Souza, Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>565.492,620</td><td>8.586.109,233</td><td>136°52'49"</td><td>11,72</td></tr>
+<tr><td>V2</td><td>V3</td><td>565.500,633</td><td>8.586.100,676</td><td>226°53'03"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>565.496,253</td><td>8.586.096,575</td><td>316°52'56"</td><td>13,03</td></tr>
+<tr><td>V4</td><td>V5</td><td>565.487,350</td><td>8.586.106,083</td><td>61°43'43"</td><td>2,78</td></tr>
+<tr><td>V5</td><td>V1</td><td>565.489,797</td><td>8.586.107,399</td><td>56°59'23"</td><td>3,37</td></tr>
+<tr><td colspan="6">Área: 73,86m²<br>Perímetro: 36,89m</td></tr>
+</table>

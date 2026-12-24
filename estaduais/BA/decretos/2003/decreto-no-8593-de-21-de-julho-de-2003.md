@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p><strong>MUNICÍPIO</strong></p>   </td>   <td>   <p><strong>DECRETO N</strong><strong>os</strong></p>   </td>  </tr>  <tr>   <td>   <p>Caturama</p>   </td>   <td>   <p>03, de 01 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Condeúba</p>   </td>   <td>   <p>170, de 18 de junho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Mirante</p>   </td>   <td>   <p>017, de 30 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Utinga</p>   </td>   <td>   <p>022, de 07 de julho de 2003</p>   </td>  </tr>   </table>
+| **MUNICÍPIO** | **DECRETO Nos** |
+| --- | --- |
+| Caturama | 03, de 01 de julho de 2003 |
+| Condeúba | 170, de 18 de junho de 2003 |
+| Mirante | 017, de 30 de abril de 2003 |
+| Utinga | 022, de 07 de julho de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

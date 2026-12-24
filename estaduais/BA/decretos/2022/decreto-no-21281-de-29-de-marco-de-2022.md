@@ -45,4 +45,12 @@ Secretário de Infraestrutura Hídrica e Saneamento
 
 em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT 7<br> 			MUNICÍPIO: Rio do Antônio - Bahia<br> 			LOCALIDADE: Fazenda Barbosa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>176.895,142</p> 			</td> 			<td> 			<p>8.429.158,858</p> 			</td> 			<td> 			<p>224°59'02"</p> 			</td> 			<td> 			<p>19,99 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>176.881,008</p> 			</td> 			<td> 			<p>8.429.144,716</p> 			</td> 			<td> 			<p>314°59'02"</p> 			</td> 			<td> 			<p>20,01 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>176.866,858</p> 			</td> 			<td> 			<p>8.429.158,858</p> 			</td> 			<td> 			<p>45°01'06"</p> 			</td> 			<td> 			<p>20,01 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>176.881,009</p> 			</td> 			<td> 			<p>8.429.173,000</p> 			</td> 			<td> 			<p>135°01'06"</p> 			</td> 			<td> 			<p>19,99 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 399,99m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT 7<br>MUNICÍPIO: Rio do Antônio - Bahia<br>LOCALIDADE: Fazenda Barbosa</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>176.895,142</td><td>8.429.158,858</td><td>224°59'02"</td><td>19,99</td></tr>
+<tr><td>C2</td><td>C3</td><td>176.881,008</td><td>8.429.144,716</td><td>314°59'02"</td><td>20,01</td></tr>
+<tr><td>C3</td><td>C4</td><td>176.866,858</td><td>8.429.158,858</td><td>45°01'06"</td><td>20,01</td></tr>
+<tr><td>C4</td><td>C1</td><td>176.881,009</td><td>8.429.173,000</td><td>135°01'06"</td><td>19,99</td></tr>
+<tr><td colspan="6">Área: 399,99m²<br>Perímetro: 80,00m</td></tr>
+</table>

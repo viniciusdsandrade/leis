@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço 03<br> 			MUNICÍPIO: Camaçari - Bahia<br> 			LOCALIDADE: Estrada dos Tropeiros Km 7,5, Comunidade Canto dos Pássaros, Barra do Jacuípe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>591.331,22</p> 			</td> 			<td> 			<p>8.598.210,91</p> 			</td> 			<td> 			<p>167°50'38"</p> 			</td> 			<td> 			<p>13,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>591.334,10</p> 			</td> 			<td> 			<p>8.598.197,54</p> 			</td> 			<td> 			<p>222°14'29"</p> 			</td> 			<td> 			<p>15,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>591.323,63</p> 			</td> 			<td> 			<p>8.598.186,01</p> 			</td> 			<td> 			<p>312°45'10"</p> 			</td> 			<td> 			<p>11,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>591.315,42</p> 			</td> 			<td> 			<p>8.598.193,60</p> 			</td> 			<td> 			<p>42°22'40"</p> 			</td> 			<td> 			<p>23,44</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 217,61m²<br> 			Perímetro: 63,87m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 03<br>MUNICÍPIO: Camaçari - Bahia<br>LOCALIDADE: Estrada dos Tropeiros Km 7,5, Comunidade Canto dos Pássaros, Barra do Jacuípe</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>591.331,22</td><td>8.598.210,91</td><td>167°50'38"</td><td>13,68</td></tr>
+<tr><td>V2</td><td>V3</td><td>591.334,10</td><td>8.598.197,54</td><td>222°14'29"</td><td>15,57</td></tr>
+<tr><td>V3</td><td>V4</td><td>591.323,63</td><td>8.598.186,01</td><td>312°45'10"</td><td>11,18</td></tr>
+<tr><td>V4</td><td>V1</td><td>591.315,42</td><td>8.598.193,60</td><td>42°22'40"</td><td>23,44</td></tr>
+<tr><td colspan="6">Área: 217,61m²<br>Perímetro: 63,87m</td></tr>
+</table>

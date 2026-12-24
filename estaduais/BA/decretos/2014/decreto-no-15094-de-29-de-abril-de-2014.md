@@ -42,6 +42,24 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO I</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: MORRINHOS</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8349820,97</p> </td> <td> <p>324939,99</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8349820,97</p> </td> <td> <p>324946,99</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8349813,97</p> </td> <td> <p>324946,99</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8349813,97</p> </td> <td> <p>324939,99</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: MORRINHOS<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8349820,97</td><td>324939,99</td><td>90º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8349820,97</td><td>324946,99</td><td>180º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8349813,97</td><td>324946,99</td><td>270º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8349813,97</td><td>324939,99</td><td>360º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td colspan="7">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO II</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="7"> <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</p> <p>MUNICÍPIO: BARRA DO CHOÇA</p> <p>LOCALIDADE: MORRINHOS</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8349616,59</p> </td> <td> <p>324726,43</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8349616,59</p> </td> <td> <p>324733,43</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8349609,59</p> </td> <td> <p>324733,43</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8349609,59</p> </td> <td> <p>324726,43</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00 m</p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="7"> <p>Perímetro = 28.00m</p> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: BARRA DO CHOÇA<br>LOCALIDADE: MORRINHOS<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td><td></td></tr>
+<tr><td>M01</td><td>M02</td><td>8349616,59</td><td>324726,43</td><td>90º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M02</td><td>M03</td><td>8349616,59</td><td>324733,43</td><td>180º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M03</td><td>M04</td><td>8349609,59</td><td>324733,43</td><td>270º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td>M04</td><td>M01</td><td>8349609,59</td><td>324726,43</td><td>360º00'00"</td><td>7.00 m</td><td></td></tr>
+<tr><td colspan="7">Perímetro = 28.00m<br>Área total = 49.00m² - 0.00490ha</td></tr>
+</table>

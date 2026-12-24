@@ -32,7 +32,22 @@ D E C R E T A
 
 **Art. 1º** - Fica declarada de utilidade pública, para fins de desapropriação a área inscrita na poligonal a seguir descrita, coordenadas "N" e "E" em metros, referenciadas no Sistema Coordenadas UTM, e representada graficamente pela planta na escala 1:5.000, executada pela PLANAVE S.A. - Estudos e Projetos de Engenharia para a Fundação CPE - Centro de Projetos e Estudos, desenho nº 1.88.075-DE-200-111-004, com suas respectivas benfeitorias, situada no Município de Juzeiro, Estado da Bahia, estimada em 2.237.679m² (dois milhões, duzentos e trinta e sete mil, seiscentos e setenta e nove metros quadrados).
 
-<table> <tbody> <tr> <td colspan="3"> <p>Novo Porto de Juazeiro<br> Decreto Estadual<br> Linha Demarcatória de Limites/Pontos da Poligonal Coordenadas UTM</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>Coordenadas</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Pontos</p> </td> <td> <p>N</p> </td> <td> <p>E</p> </td> </tr> <tr> <td> <p>A</p> </td> <td> <p>8.956,955</p> </td> <td> <p>330,975</p> </td> </tr> <tr> <td> <p>B</p> </td> <td> <p>8.956,805</p> </td> <td> <p>331,383</p> </td> </tr> <tr> <td> <p>C</p> </td> <td> <p>8.956,235</p> </td> <td> <p>331,180</p> </td> </tr> <tr> <td> <p>D</p> </td> <td> <p>8.955,390</p> </td> <td> <p>333,300</p> </td> </tr> <tr> <td> <p>E</p> </td> <td> <p>8.954,180</p> </td> <td> <p>332,945</p> </td> </tr> <tr> <td> <p>F</p> </td> <td> <p>8.955,145</p> </td> <td> <p>332,335</p> </td> </tr> <tr> <td> <p>G</p> </td> <td> <p>8.955,235</p> </td> <td> <p>332,035</p> </td> </tr> <tr> <td> <p>H</p> </td> <td> <p>8.955,130</p> </td> <td> <p>331,850</p> </td> </tr> <tr> <td> <p>I</p> </td> <td> <p>8.955,450</p> </td> <td> <p>330,890</p> </td> </tr> <tr> <td> <p>J</p> </td> <td> <p>8.954,675</p> </td> <td> <p>330,605</p> </td> </tr> <tr> <td> <p>K</p> </td> <td> <p>8.954,780</p> </td> <td> <p>330,305</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">Novo Porto de Juazeiro<br>Decreto Estadual<br>Linha Demarcatória de Limites/Pontos da Poligonal Coordenadas UTM</td></tr>
+<tr><td></td><td>Coordenadas</td><td></td></tr>
+<tr><td>Pontos</td><td>N</td><td>E</td></tr>
+<tr><td>A</td><td>8.956,955</td><td>330,975</td></tr>
+<tr><td>B</td><td>8.956,805</td><td>331,383</td></tr>
+<tr><td>C</td><td>8.956,235</td><td>331,180</td></tr>
+<tr><td>D</td><td>8.955,390</td><td>333,300</td></tr>
+<tr><td>E</td><td>8.954,180</td><td>332,945</td></tr>
+<tr><td>F</td><td>8.955,145</td><td>332,335</td></tr>
+<tr><td>G</td><td>8.955,235</td><td>332,035</td></tr>
+<tr><td>H</td><td>8.955,130</td><td>331,850</td></tr>
+<tr><td>I</td><td>8.955,450</td><td>330,890</td></tr>
+<tr><td>J</td><td>8.954,675</td><td>330,605</td></tr>
+<tr><td>K</td><td>8.954,780</td><td>330,305</td></tr>
+</table>
 
 **Art. 2º** - A área ora declarada de utilidade pública destina-se a implantação do Novo Porto de Juazeiro.
 

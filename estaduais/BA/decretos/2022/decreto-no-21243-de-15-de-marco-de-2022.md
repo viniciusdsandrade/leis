@@ -50,4 +50,14 @@ Eures Ribeiro Pereira
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			<strong>(Alterado pelo Decreto 21.443 de 08 de junho de 2022)</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 6.643,06m²<br> 			LOCALIDADE: Travessa Getúlio Vargas, s/n<br> 			MUNICÍPIO: Brejões - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8554223,3264</p> 			</td> 			<td> 			<p>395899,1879</p> 			</td> 			<td> 			<p>93º48'2,89''</p> 			</td> 			<td> 			<p>38,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8554220,7489</p> 			</td> 			<td> 			<p>395937,9858</p> 			</td> 			<td> 			<p>185º13'20,30''</p> 			</td> 			<td> 			<p>16,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8554204,0147</p> 			</td> 			<td> 			<p>395936,4563</p> 			</td> 			<td> 			<p>92º19'9,69''</p> 			</td> 			<td> 			<p>47,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8554202,1067</p> 			</td> 			<td> 			<p>395983,5644</p> 			</td> 			<td> 			<p>183º15'38,79''</p> 			</td> 			<td> 			<p>70,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8554131,9311</p> 			</td> 			<td> 			<p>395979,5663</p> 			</td> 			<td> 			<p>273º36'31,22''</p> 			</td> 			<td> 			<p>86,68</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8554137,3870</p> 			</td> 			<td> 			<p>395893,0562</p> 			</td> 			<td> 			<p>4º04'51,91''</p> 			</td> 			<td> 			<p>86,16</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 345,96m<br> 			Área Total: 6.643,06m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br><strong>(Alterado pelo Decreto 21.443 de 08 de junho de 2022)</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 6.643,06m²<br>LOCALIDADE: Travessa Getúlio Vargas, s/n<br>MUNICÍPIO: Brejões - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8554223,3264</td><td>395899,1879</td><td>93º48'2,89''</td><td>38,88</td></tr>
+<tr><td>P-02</td><td>8554220,7489</td><td>395937,9858</td><td>185º13'20,30''</td><td>16,80</td></tr>
+<tr><td>P-03</td><td>8554204,0147</td><td>395936,4563</td><td>92º19'9,69''</td><td>47,15</td></tr>
+<tr><td>P-04</td><td>8554202,1067</td><td>395983,5644</td><td>183º15'38,79''</td><td>70,29</td></tr>
+<tr><td>P-05</td><td>8554131,9311</td><td>395979,5663</td><td>273º36'31,22''</td><td>86,68</td></tr>
+<tr><td>P-06</td><td>8554137,3870</td><td>395893,0562</td><td>4º04'51,91''</td><td>86,16</td></tr>
+<tr><td colspan="5">Perímetro: 345,96m<br>Área Total: 6.643,06m²</td></tr>
+</table>

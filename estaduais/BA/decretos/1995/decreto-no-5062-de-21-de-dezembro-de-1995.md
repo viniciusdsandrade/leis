@@ -22,7 +22,17 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 4º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>09.00</p>   </td>   <td>   <p>ADMINISTRAÇÃO</p>   </td>   <td>   <p>6.171.400</p>   </td>   <td>   <p></p>   </td>   <td>   <p>6.171.400</p>   </td>  </tr>  <tr>   <td>   <p>14.00</p>   </td>   <td>   <p>GOVERNO</p>   </td>   <td>   <p>3.650.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.650.000</p>   </td>  </tr>  <tr>   <td>   <p>16.00</p>   </td>   <td>   <p>JUSTIÇA E DIREITOS HUMANOS</p>   </td>   <td>   <p> 4.359.300</p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.359.300</p>   </td>  </tr>  <tr>   <td>   <p>15.00</p>   </td>   <td>   <p>INDÚSTRIA, COMÉRCIO E MINERAÇÃO</p>   </td>   <td>   <p>                    2.950.000</p>   </td>   <td>   <p>                     1.646.904</p>   </td>   <td>   <p>                4.596.904</p>   </td>  </tr>  <tr>   <td>   <p>17.00</p>   </td>   <td>   <p>PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</p>   </td>   <td>   <p>                    12.400.000</p>   </td>   <td>   <p>                          25.000</p>   </td>   <td>   <p>                12.425.000</p>   </td>  </tr>  <tr>   <td>   <p>18.00</p>   </td>   <td>   <p>RECURSOS HÍDRICOS, SANEAMENTO E HABITAÇÃO</p>   </td>   <td>   <p>                     21.418.476</p>   </td>   <td>   <p>                     5.707.239</p>   </td>   <td>   <p>                27.125.595</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>134.587.476</p>   </td>   <td>   <p>108.711.453</p>   </td>   <td>   <p>243.298.929</p>   </td>  </tr> </table>
+|  |  |  |  | (R$1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA/ÓRGÃO | RECURSOS | ACUMULADOS | DO 4º PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 09.00 | ADMINISTRAÇÃO | 6.171.400 |  | 6.171.400 |
+| 14.00 | GOVERNO | 3.650.000 |  | 3.650.000 |
+| 16.00 | JUSTIÇA E DIREITOS HUMANOS | 4.359.300 |  | 4.359.300 |
+| 15.00 | INDÚSTRIA, COMÉRCIO E MINERAÇÃO | 2.950.000 | 1.646.904 | 4.596.904 |
+| 17.00 | PLANEJAMENTO, CIÊNCIA E TECNOLOGIA | 12.400.000 | 25.000 | 12.425.000 |
+| 18.00 | RECURSOS HÍDRICOS, SANEAMENTO E HABITAÇÃO | 21.418.476 | 5.707.239 | 27.125.595 |
+|  | ACUMULADO DO ESTADO | 134.587.476 | 108.711.453 | 243.298.929 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

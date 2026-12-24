@@ -22,7 +22,15 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo , que integram o presente Decreto, o 3º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 3º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>15.00</p>   </td>   <td>   <p>INDÚSTRIA, COMÉRCIO E MINE-RAÇÃO</p>   </td>   <td>   <p>2.535.000</p>   </td>   <td>   <p>2.483.135</p>   </td>   <td>   <p>5.018.135</p>   </td>  </tr>  <tr>   <td>   <p>16.00</p>   </td>   <td>   <p>JUSTIÇA E DIREITOS HUMANOS</p>   </td>   <td>   <p>                     3.091.500</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                 3.091.500</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>16.632.115</p>   </td>   <td>   <p>33.452.073</p>   </td>   <td>   <p>50.084.188</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>139.295.225</p>   </td>   <td>   <p>85.821.946</p>   </td>   <td>   <p>225.117.171</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td></td><td></td><td>(R$1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 3º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>15.00</td><td>INDÚSTRIA, COMÉRCIO E MINE-RAÇÃO</td><td>2.535.000</td><td>2.483.135</td><td>5.018.135</td></tr>
+<tr><td>16.00</td><td>JUSTIÇA E DIREITOS HUMANOS</td><td>3.091.500</td><td></td><td>3.091.500</td></tr>
+<tr><td>19.00</td><td>SAÚDE</td><td>16.632.115</td><td>33.452.073</td><td>50.084.188</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>139.295.225</td><td>85.821.946</td><td>225.117.171</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores:
 

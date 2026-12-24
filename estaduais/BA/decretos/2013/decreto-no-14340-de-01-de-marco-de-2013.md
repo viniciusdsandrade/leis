@@ -42,4 +42,124 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>  <th> ANEXO I </th>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 1 - ÁREA 1 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:FAZ. MALHADA GRANDE DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8391534,72 </td>   <td> 782093,11 </td>   <td> 173º44'53" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8391533,63 </td>   <td> 782083,17 </td>   <td> 263º44'53" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8391538,60 </td>   <td> 782082,62 </td>   <td> 353º44'53" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8391539,69 </td>   <td> 782092,56 </td>   <td> 83º44'53" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO II </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 1 - ÁREA 2 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:FAZ. MALHADA GRANDE DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8391532,54 </td>   <td> 782073,18 </td>   <td> 173º44'53" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8391531,45 </td>   <td> 782063,24 </td>   <td> 263º44'53" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8391536,42 </td>   <td> 782062,69 </td>   <td> 353º44'53" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8391537,51 </td>   <td> 782072,63 </td>   <td> 83º44'53" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO III </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 2 - ÁREA 1 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8385806,64 </td>   <td> 778424,63 </td>   <td> 128º45'45" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8385798,84 </td>   <td> 778418,37 </td>   <td> 218º45'45" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8385801,97 </td>   <td> 778414,47 </td>   <td> 308º45'45" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8385809,77 </td>   <td> 778420,73 </td>   <td> 38º45'45" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO IV </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 2 - ÁREA 2 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8385791,83 </td>   <td> 778414,88 </td>   <td> 117º00'57" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8385782,92 </td>   <td> 778410,34 </td>   <td> 207º00'57" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8385785,19 </td>   <td> 778405,89 </td>   <td> 297º00'57" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8385794,10 </td>   <td> 778410,43 </td>   <td> 27º00'57" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO V </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 3 - ÁREA 1 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8386174,24 </td>   <td> 776294,87 </td>   <td> 168º17'24" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8386173,22 </td>   <td> 776289,98 </td>   <td> 258º17'24" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8386183,01 </td>   <td> 776287,95 </td>   <td> 348º17'24" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8386184,03 </td>   <td> 776292,84 </td>   <td> 78º17'24" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO VI </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 3 - ÁREA 2 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8386156,21 </td>   <td> 776297,84 </td>   <td> 174º02'19" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8386155,69 </td>   <td> 776292,86 </td>   <td> 264º02'19" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8386165,64 </td>   <td> 776291,82 </td>   <td> 354º02'19" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8386166,16 </td>   <td> 776296,80 </td>   <td> 84º02'19" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO VII </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 4 - ÁREA 1 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8387081,07 </td>   <td> 776147,56 </td>   <td> 179º03'37" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8387080,90 </td>   <td> 776137,57 </td>   <td> 269º03'37" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8387085,90 </td>   <td> 776137,48 </td>   <td> 359º03'37" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8387086,07 </td>   <td> 776147,48 </td>   <td> 89º03'37" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO VIII </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 4 - ÁREA 2 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8387086,02 </td>   <td> 776132,77 </td>   <td> 93º05'34" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8387081,02 </td>   <td> 776132,50 </td>   <td> 183º05'34" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8387081,56 </td>   <td> 776122,51 </td>   <td> 273º05'34" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8387086,56 </td>   <td> 776122,78 </td>   <td> 3º05'34" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO IX </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 5 - ÁREA 1 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:JUREMA DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8398549,57 </td>   <td> 774268,28 </td>   <td> 137º21'28" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8398542,79 </td>   <td> 774260,92 </td>   <td> 227º21'28" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8398546,47 </td>   <td> 774257,53 </td>   <td> 317º21'28" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8398553,25 </td>   <td> 774264,89 </td>   <td> 47º21'28" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO X </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 5 - ÁREA 2 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:JUREMA DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8398539,55 </td>   <td> 774257,54 </td>   <td> 133º59'46" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8398532,35 </td>   <td> 774250,59 </td>   <td> 223º59'46" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8398535,83 </td>   <td> 774246,99 </td>   <td> 313º59'46" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8398543,02 </td>   <td> 774253,94 </td>   <td> 43º59'46" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO XI </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 6 - ÁREA 1 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:JUREMA DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8398671,31 </td>   <td> 774411,68 </td>   <td> 170º45'38" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8398669,71 </td>   <td> 774401,81 </td>   <td> 260º45'38" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8398674,64 </td>   <td> 774401,01 </td>   <td> 350º45'38" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8398676,25 </td>   <td> 774410,88 </td>   <td> 80º45'38" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  <tr>  <td> ANEXO XII </td>   </tr>  <tr>  <td> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM </td>   </tr>  <tr>  <td> IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 6 - ÁREA 2 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:JUREMA DATUM:WGS84 MERID. CENTRAL:45º EGr </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte (m) </td>   <td> Coord. Este (m) </td>   <td> Azimute </td>   <td> Distância (m) </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8398674,43 </td>   <td> 774398,75 </td>   <td> 93º30'03" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8398669,43 </td>   <td> 774398,45 </td>   <td> 183º30'03" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8398670,05 </td>   <td> 774388,47 </td>   <td> 273º30'03" </td>   <td> 10,00 </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8398675,04 </td>   <td> 774388,77 </td>   <td> 3º30'03" </td>   <td> 5,00 </td>   </tr>  <tr>  <td> Perímetro:30,00 </td>   </tr>  <tr>  <td> Área Total:50,00m² </td>   <td> 0,005000Ha </td>   </tr>  </table>
+| ANEXO I |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 1 - ÁREA 1 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:FAZ. MALHADA GRANDE DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8391534,72 | 782093,11 | 173º44'53" | 5,00 |
+| M02 | M03 | 8391533,63 | 782083,17 | 263º44'53" | 10,00 |
+| M03 | M04 | 8391538,60 | 782082,62 | 353º44'53" | 5,00 |
+| M04 | M01 | 8391539,69 | 782092,56 | 83º44'53" | 10,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO II |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 1 - ÁREA 2 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:FAZ. MALHADA GRANDE DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8391532,54 | 782073,18 | 173º44'53" | 5,00 |
+| M02 | M03 | 8391531,45 | 782063,24 | 263º44'53" | 10,00 |
+| M03 | M04 | 8391536,42 | 782062,69 | 353º44'53" | 5,00 |
+| M04 | M01 | 8391537,51 | 782072,63 | 83º44'53" | 10,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO III |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 2 - ÁREA 1 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8385806,64 | 778424,63 | 128º45'45" | 5,00 |
+| M02 | M03 | 8385798,84 | 778418,37 | 218º45'45" | 10,00 |
+| M03 | M04 | 8385801,97 | 778414,47 | 308º45'45" | 5,00 |
+| M04 | M01 | 8385809,77 | 778420,73 | 38º45'45" | 10,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO IV |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 2 - ÁREA 2 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8385791,83 | 778414,88 | 117º00'57" | 5,00 |
+| M02 | M03 | 8385782,92 | 778410,34 | 207º00'57" | 10,00 |
+| M03 | M04 | 8385785,19 | 778405,89 | 297º00'57" | 5,00 |
+| M04 | M01 | 8385794,10 | 778410,43 | 27º00'57" | 10,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO V |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 3 - ÁREA 1 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8386174,24 | 776294,87 | 168º17'24" | 10,00 |
+| M02 | M03 | 8386173,22 | 776289,98 | 258º17'24" | 5,00 |
+| M03 | M04 | 8386183,01 | 776287,95 | 348º17'24" | 10,00 |
+| M04 | M01 | 8386184,03 | 776292,84 | 78º17'24" | 5,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO VI |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 3 - ÁREA 2 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8386156,21 | 776297,84 | 174º02'19" | 10,00 |
+| M02 | M03 | 8386155,69 | 776292,86 | 264º02'19" | 5,00 |
+| M03 | M04 | 8386165,64 | 776291,82 | 354º02'19" | 10,00 |
+| M04 | M01 | 8386166,16 | 776296,80 | 84º02'19" | 5,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO VII |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 4 - ÁREA 1 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8387081,07 | 776147,56 | 179º03'37" | 5,00 |
+| M02 | M03 | 8387080,90 | 776137,57 | 269º03'37" | 10,00 |
+| M03 | M04 | 8387085,90 | 776137,48 | 359º03'37" | 5,00 |
+| M04 | M01 | 8387086,07 | 776147,48 | 89º03'37" | 10,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO VIII |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 4 - ÁREA 2 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:TAUAPE DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8387086,02 | 776132,77 | 93º05'34" | 10,00 |
+| M02 | M03 | 8387081,02 | 776132,50 | 183º05'34" | 5,00 |
+| M03 | M04 | 8387081,56 | 776122,51 | 273º05'34" | 10,00 |
+| M04 | M01 | 8387086,56 | 776122,78 | 3º05'34" | 5,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO IX |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 5 - ÁREA 1 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:JUREMA DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8398549,57 | 774268,28 | 137º21'28" | 5,00 |
+| M02 | M03 | 8398542,79 | 774260,92 | 227º21'28" | 10,00 |
+| M03 | M04 | 8398546,47 | 774257,53 | 317º21'28" | 5,00 |
+| M04 | M01 | 8398553,25 | 774264,89 | 47º21'28" | 10,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO X |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 5 - ÁREA 2 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:JUREMA DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8398539,55 | 774257,54 | 133º59'46" | 5,00 |
+| M02 | M03 | 8398532,35 | 774250,59 | 223º59'46" | 10,00 |
+| M03 | M04 | 8398535,83 | 774246,99 | 313º59'46" | 5,00 |
+| M04 | M01 | 8398543,02 | 774253,94 | 43º59'46" | 10,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO XI |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 6 - ÁREA 1 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:JUREMA DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8398671,31 | 774411,68 | 170º45'38" | 5,00 |
+| M02 | M03 | 8398669,71 | 774401,81 | 260º45'38" | 10,00 |
+| M03 | M04 | 8398674,64 | 774401,01 | 350º45'38" | 5,00 |
+| M04 | M01 | 8398676,25 | 774410,88 | 80º45'38" | 10,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO XII |  |  |  |  |  |
+| Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM |  |  |  |  |  |
+| IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 6 - ÁREA 2 MUNICÍPIO:LICÍNIO ALMEIDA LOCALIDADE:JUREMA DATUM:WGS84 MERID. CENTRAL:45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8398674,43 | 774398,75 | 93º30'03" | 10,00 |
+| M02 | M03 | 8398669,43 | 774398,45 | 183º30'03" | 5,00 |
+| M03 | M04 | 8398670,05 | 774388,47 | 273º30'03" | 10,00 |
+| M04 | M01 | 8398675,04 | 774388,77 | 3º30'03" | 5,00 |
+| Perímetro:30,00 |  |  |  |  |  |
+| Área Total:50,00m² | 0,005000Ha |  |  |  |  |

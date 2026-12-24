@@ -42,6 +42,22 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I<br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Adutora de interligação entre os poços e linha de recalque - Trecho 1<br> MUNICÍPIO: Presidente Jânio Quadros - Bahia<br> LOCALIDADE: Fazenda Tabuleiro Grande </p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.377.800,8739</p> </td> <td> <p>208.949,9129</p> </td> <td> <p>289°40'28"</p> </td> <td> <p>23,65</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.377.804,6145</p> </td> <td> <p>208.951,3472</p> </td> <td> <p>20°58'44"</p> </td> <td> <p>4,01</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.377.796,5192</p> </td> <td> <p>208.973,9731</p> </td> <td> <p>109°41'12"</p> </td> <td> <p>24,03</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V1</p> </td> <td> <p>8.377.792,9110</p> </td> <td> <p>208.972,1838</p> </td> <td> <p>206°22'36"</p> </td> <td> <p>4,03</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 95,43m²<br> Perímetro: 55,72m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de interligação entre os poços e linha de recalque - Trecho 1<br>MUNICÍPIO: Presidente Jânio Quadros - Bahia<br>LOCALIDADE: Fazenda Tabuleiro Grande</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.377.800,8739</td><td>208.949,9129</td><td>289°40'28"</td><td>23,65</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.377.804,6145</td><td>208.951,3472</td><td>20°58'44"</td><td>4,01</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.377.796,5192</td><td>208.973,9731</td><td>109°41'12"</td><td>24,03</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.377.792,9110</td><td>208.972,1838</td><td>206°22'36"</td><td>4,03</td></tr>
+<tr><td colspan="6">Área Total: 95,43m²<br>Perímetro: 55,72m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II<br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Adutora de interligação entre os poços e linha de recalque - Trecho 2<br> MUNICÍPIO: Presidente Jânio Quadros - Bahia<br> LOCALIDADE: Fazenda Tabuleiro Grande </p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.377.789,8438</p> </td> <td> <p>208.987,4059</p> </td> <td> <p>26°22'39"</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V7</p> </td> <td> <p>8.377.761,2370</p> </td> <td> <p>209.038,8718</p> </td> <td> <p>119°04'01"</p> </td> <td> <p>58,88</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.377.761,1036</p> </td> <td> <p>209.033,4594</p> </td> <td> <p>268°35'17"</p> </td> <td> <p>5,41</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V5</p> </td> <td> <p>8.377.786,2579</p> </td> <td> <p>208.985,6276</p> </td> <td> <p>297°44'22"</p> </td> <td> <p>54,04</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 188,97m²<br> Perímetro: 122,34m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de interligação entre os poços e linha de recalque - Trecho 2<br>MUNICÍPIO: Presidente Jânio Quadros - Bahia<br>LOCALIDADE: Fazenda Tabuleiro Grande</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.377.789,8438</td><td>208.987,4059</td><td>26°22'39"</td><td>4,00</td></tr>
+<tr><td>V6</td><td>V7</td><td>8.377.761,2370</td><td>209.038,8718</td><td>119°04'01"</td><td>58,88</td></tr>
+<tr><td>V7</td><td>V8</td><td>8.377.761,1036</td><td>209.033,4594</td><td>268°35'17"</td><td>5,41</td></tr>
+<tr><td>V8</td><td>V5</td><td>8.377.786,2579</td><td>208.985,6276</td><td>297°44'22"</td><td>54,04</td></tr>
+<tr><td colspan="6">Área Total: 188,97m²<br>Perímetro: 122,34m</td></tr>
+</table>

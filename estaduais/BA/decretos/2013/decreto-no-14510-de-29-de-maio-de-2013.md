@@ -44,8 +44,32 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>  <th> IMÓVEL: LOCAÇÃO DA ELEVATÓRIA </th>   </tr>  <tr>  <td> MUNICÍPIO: ABAÍRA </td>   </tr>  <tr>  <td> LOCALIDADE:ENGENHOS </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8528078,5 </td>   <td> 195890,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8528078,5 </td>   <td> 195897,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8528071,5 </td>   <td> 195897,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8528071,5 </td>   <td> 195890,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00m </td>   </tr>  <tr>  <td> Área total= 49.00m²    - 0.00490 há </td>   </tr>  </table>
+| IMÓVEL: LOCAÇÃO DA ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: ABAÍRA |  |  |  |  |  |
+| LOCALIDADE:ENGENHOS |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8528078,5 | 195890,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8528078,5 | 195897,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8528071,5 | 195897,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8528071,5 | 195890,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00m |  |  |  |  |  |
+| Área total= 49.00m² - 0.00490 há |  |  |  |  |  |
 
 ## ANEXO II
 
-<table>  <tr>  <th> IMÓVEL: LOCAÇÃO DOS RESERVATÓRIO E FILTRO </th>   </tr>  <tr>  <td> MUNICÍPIO: ABAÍRA </td>   </tr>  <tr>  <td> LOCALIDADE:ENGENHOS </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8526994,5 </td>   <td> 195475 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8526994,5 </td>   <td> 195489 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8526987,5 </td>   <td> 195489 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8526987,5 </td>   <td> 195475 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00m </td>   </tr>  <tr>  <td> Área total= 49.00m²    - 0.00490 há </td>   </tr>  </table>
+| IMÓVEL: LOCAÇÃO DOS RESERVATÓRIO E FILTRO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: ABAÍRA |  |  |  |  |  |
+| LOCALIDADE:ENGENHOS |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8526994,5 | 195475 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8526994,5 | 195489 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8526987,5 | 195489 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8526987,5 | 195475 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00m |  |  |  |  |  |
+| Área total= 49.00m² - 0.00490 há |  |  |  |  |  |

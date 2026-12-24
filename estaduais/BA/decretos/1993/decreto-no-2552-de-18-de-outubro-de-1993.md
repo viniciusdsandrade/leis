@@ -22,15 +22,34 @@ DECRETA
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Departamento Estadual de Trânsito - DETRAN, o crédito suplementar no valor de CR$143.839.000,00 (cento e quarenta e três milhões, oitocentos e trinta e nove mil cruzeiros reais), a ser consignado aos seguintes projetos e atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE</p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>20.60</p>   </td>   <td>   <p>06915733.957</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>22.129.000,00</p>   </td>  </tr>  <tr>   <td>   <p>06910214.012</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>33.194.000,00</p>   </td>  </tr>  <tr>   <td>   <p>06915733.959</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>88.516.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>143.839.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO DE<br>DESPESA</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td rowspan="4">20.60</td><td>06915733.957</td><td>3.4.00.00</td><td>22.129.000,00</td></tr>
+<tr><td>06910214.012</td><td>3.4.00.00</td><td>33.194.000,00</td></tr>
+<tr><td>06915733.959</td><td>3.4.00.00</td><td>88.516.000,00</td></tr>
+<tr><td></td><td>TOTAL</td><td>143.839.000,00</td></tr>
+</table>
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA </p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>20.60</p>   </td>   <td>   <p>06915733.957</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>22.129.000,00</p>   </td>  </tr>  <tr>   <td>   <p>06910214.012</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>33.194.000,00</p>   </td>  </tr>  <tr>   <td>   <p>06915733.959</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>88.516.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>143.839.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td rowspan="4">20.60</td><td>06915733.957</td><td>3.4.90.39</td><td>40</td><td>22.129.000,00</td></tr>
+<tr><td>06910214.012</td><td>3.4.90.39</td><td>40</td><td>33.194.000,00</td></tr>
+<tr><td>06915733.959</td><td>3.4.90.39</td><td>40</td><td>88.516.000,00</td></tr>
+<tr><td></td><td></td><td>TOTAL</td><td>143.839.000,00</td></tr>
+</table>
 
 Art. 2º- As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   <p></p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA </p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>20.60</p>   </td>   <td>   <p>06915734.786</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>22.129.000,00</p>   </td>  </tr>  <tr>   <td>   <p>06910234.011</p>   </td>   <td>   <p>3.4.90.34</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>33.194.000,00</p>   </td>  </tr>  <tr>   <td>   <p>06910214.005</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>22.129.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>4.9.90.92</p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>66.387.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>143.839.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>ENTIDADE</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td rowspan="4">20.60</td><td>06915734.786</td><td>3.4.90.39</td><td>40</td><td>22.129.000,00</td></tr>
+<tr><td>06910234.011</td><td>3.4.90.34</td><td>40</td><td>33.194.000,00</td></tr>
+<tr><td>06910214.005</td><td>3.4.90.92</td><td>40</td><td>22.129.000,00</td></tr>
+<tr><td></td><td>4.9.90.92</td><td>40</td><td>66.387.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>143.839.000,00</td></tr>
+</table>
 
 Art. 3º- Este Decreto entra em vigor na data da sua publicação.
 

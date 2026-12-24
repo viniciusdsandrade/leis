@@ -70,7 +70,8 @@ VIII - o § 4º ao art. 315:
 
 IX - o item 6.6.11 ao Anexo 1:
 
-<table> <tbody> <tr> <td> <p>6.6.11.</p> </td> <td> <p>06.006.11</p> </td> <td> <p>2710.19.22</p> </td> <td> <p>Óleo combustível pesado</p> </td> <td> <p>Conv. ICMS 110/07 - Todos</p> </td> <td> <p>As indicadas no Ato COTEPE 42/13</p> </td> <td> <p>---------------------</p> </td> <td> <p>As indicadas no Ato COTEPE 42/13</p> </td> </tr> </tbody> </table>
+| 6.6.11. | 06.006.11 | 2710.19.22 | Óleo combustível pesado | Conv. ICMS 110/07 - Todos | As indicadas no Ato COTEPE 42/13 | --------------------- | As indicadas no Ato COTEPE 42/13 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 **Art. 2º** - Os dispositivos do Regulamento do ICMS, regulamentado pelo Decreto nº 13.780, de 16 de março de 2012, a seguir indicados, passam a vigorar com as seguintes redações:
 
@@ -100,7 +101,8 @@ V - o inciso V do caput do art. 312:
 
 VI - o item 6.1 do Anexo 1:
 
-<table> <tbody> <tr> <td> <p>6.1</p> </td> <td> <p>06.001.01</p> </td> <td> <p>2207.10.9</p> </td> <td> <p>Álcool etílico não desnaturado, com um teor alcoólico em volume igual ou superior a 80% vol - outros (álcool etílico hidratado combustível)</p> </td> <td> <p>Conv. ICMS 110/07 ? Todos</p> </td> <td> <p>As indicadas no Ato COTEPE 42/13 ou o PMPF, o que for maior</p> </td> <td> <p>--------------------</p> </td> <td> <p>As indicadas no Ato COTEPE 42/13 ou o PMPF, o que for maior</p> </td> </tr> </tbody> </table>
+| 6.1 | 06.001.01 | 2207.10.9 | Álcool etílico não desnaturado, com um teor alcoólico em volume igual ou superior a 80% vol - outros (álcool etílico hidratado combustível) | Conv. ICMS 110/07 ? Todos | As indicadas no Ato COTEPE 42/13 ou o PMPF, o que for maior | -------------------- | As indicadas no Ato COTEPE 42/13 ou o PMPF, o que for maior |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 **Art. 3º** - O inciso II do caput do art. 1º do Decreto nº 4.316, de 19 de junho de 1995, passa a vigorar com a seguinte redação:
 

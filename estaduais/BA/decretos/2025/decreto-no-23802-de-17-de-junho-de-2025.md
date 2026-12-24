@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto C - EEE – C<br> 			MUNICÍPIO: Rio Real – Bahia<br> 			LOCALIDADE: Estrada da Palmeira</p><p></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p><p></p> 			</td> 			<td> 			<p>Vante</p><p></p> 			</td> 			<td> 			<p>Coord. Leste (m)</p><p></p> 			</td> 			<td> 			<p>Coord. Norte (m)</p><p></p> 			</td> 			<td> 			<p>Azimute</p><p></p> 			</td> 			<td> 			<p>Dist. (m)</p><p></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p><p></p> 			</td> 			<td> 			<p>V2</p><p></p> 			</td> 			<td> 			<p>616.885,94</p><p></p> 			</td> 			<td> 			<p>8.728.425,39</p><p></p> 			</td> 			<td> 			<p>148°23'33''</p><p></p> 			</td> 			<td> 			<p>20,00</p><p></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p><p></p> 			</td> 			<td> 			<p>V3</p><p></p> 			</td> 			<td> 			<p>616.896,42</p><p></p> 			</td> 			<td> 			<p>8.728.408,36</p><p></p> 			</td> 			<td> 			<p>251°23'02"</p><p></p> 			</td> 			<td> 			<p>30,01</p><p></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p><p></p> 			</td> 			<td> 			<p>V4</p><p></p> 			</td> 			<td> 			<p>616.867,98</p><p></p> 			</td> 			<td> 			<p>8.728.398,78</p><p></p> 			</td> 			<td> 			<p>328°25'55"</p><p></p> 			</td> 			<td> 			<p>20,00</p><p></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p><p></p> 			</td> 			<td> 			<p>V1</p><p></p> 			</td> 			<td> 			<p>616.857,51</p><p></p> 			</td> 			<td> 			<p>8.728.415,82</p><p></p> 			</td> 			<td> 			<p>71°23'45"</p><p></p> 			</td> 			<td> 			<p>30,00</p><p></p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 584,69m²<br> 			Perímetro: 100,01m</p><p></p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto C - EEE – C<br>MUNICÍPIO: Rio Real – Bahia<br>LOCALIDADE: Estrada da Palmeira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>616.885,94</td><td>8.728.425,39</td><td>148°23'33''</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>616.896,42</td><td>8.728.408,36</td><td>251°23'02"</td><td>30,01</td></tr>
+<tr><td>V3</td><td>V4</td><td>616.867,98</td><td>8.728.398,78</td><td>328°25'55"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>616.857,51</td><td>8.728.415,82</td><td>71°23'45"</td><td>30,00</td></tr>
+<tr><td colspan="6">Área: 584,69m²<br>Perímetro: 100,01m</td></tr>
+</table>

@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Extravasor da EEE-2<br> 			MUNICÍPIO: Itiúba - Bahia<br> 			LOCALIDADE: Fazenda Queimada Grande, a 2 km do centro da cidade</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>404.634,3442</p> 			</td> 			<td> 			<p>8.818.184,9336</p> 			</td> 			<td> 			<p>161°04'24"</p> 			</td> 			<td> 			<p>156,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>404.685,2293</p> 			</td> 			<td> 			<p>8.818.036,5355</p> 			</td> 			<td> 			<p>261°54'46"</p> 			</td> 			<td> 			<p>3,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>404.682,2052</p> 			</td> 			<td> 			<p>8.818.036,1058</p> 			</td> 			<td> 			<p>341°04'24"</p> 			</td> 			<td> 			<p>155,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>404.631,6129</p> 			</td> 			<td> 			<p>8.818.183,6501</p> 			</td> 			<td> 			<p>64°49'48"</p> 			</td> 			<td> 			<p>3,02</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 469,28m²<br> 			Perímetro: 318,93m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Extravasor da EEE-2<br>MUNICÍPIO: Itiúba - Bahia<br>LOCALIDADE: Fazenda Queimada Grande, a 2 km do centro da cidade</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>404.634,3442</td><td>8.818.184,9336</td><td>161°04'24"</td><td>156,88</td></tr>
+<tr><td>V2</td><td>V3</td><td>404.685,2293</td><td>8.818.036,5355</td><td>261°54'46"</td><td>3,05</td></tr>
+<tr><td>V3</td><td>V4</td><td>404.682,2052</td><td>8.818.036,1058</td><td>341°04'24"</td><td>155,98</td></tr>
+<tr><td>V4</td><td>V1</td><td>404.631,6129</td><td>8.818.183,6501</td><td>64°49'48"</td><td>3,02</td></tr>
+<tr><td colspan="6">Área: 469,28m²<br>Perímetro: 318,93m</td></tr>
+</table>

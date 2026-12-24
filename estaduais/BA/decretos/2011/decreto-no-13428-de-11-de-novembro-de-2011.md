@@ -44,4 +44,16 @@ Secretário de Infra-Estrutura
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td colspan="5"> <p>Teixeira de Freitas Área - 5.531.473,872m²</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA(m)</p> </td> <td colspan="2"> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>426.257,4630</p> </td> <td> <p>8.062.574,0710</p> </td> <td> <p>1.851,7045</p> </td> <td colspan="2"> <p>85º07'43"</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>428.102,4790</p> </td> <td> <p>8.062.731,3140</p> </td> <td> <p>345,2674</p> </td> <td colspan="2"> <p>110º49'05"</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>428.425,2050</p> </td> <td> <p>8.062.608,6050</p> </td> <td> <p>2.006,5886</p> </td> <td colspan="2"> <p>91º13'49"</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>430.431,3310</p> </td> <td> <p>8.062.565,5200</p> </td> <td> <p>494,6395</p> </td> <td colspan="2"> <p>68º59'09"</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>430.893,0730</p> </td> <td> <p>8.062.742,8970</p> </td> <td> <p>1.151,6180</p> </td> <td colspan="2"> <p>100º56'45"</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>432.023,7400</p> </td> <td> <p>8.062.524,2280</p> </td> <td> <p>836,5587</p> </td> <td colspan="2"> <p>181º24'10"</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>432.003,2620</p> </td> <td> <p>8.061.687,9200</p> </td> <td> <p>5.951,5849</p> </td> <td colspan="2"> <p>269º53'25"</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>426.051,6880</p> </td> <td> <p>8.061.676,5250</p> </td> <td> <p>920,8323</p> </td> <td colspan="2"> <p>12º54'46"</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">Teixeira de Freitas Área - 5.531.473,872m²</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA(m)</td><td colspan="2">AZIMUTES</td></tr>
+<tr><td>01</td><td>426.257,4630</td><td>8.062.574,0710</td><td>1.851,7045</td><td colspan="2">85º07'43"</td></tr>
+<tr><td>02</td><td>428.102,4790</td><td>8.062.731,3140</td><td>345,2674</td><td colspan="2">110º49'05"</td></tr>
+<tr><td>03</td><td>428.425,2050</td><td>8.062.608,6050</td><td>2.006,5886</td><td colspan="2">91º13'49"</td></tr>
+<tr><td>04</td><td>430.431,3310</td><td>8.062.565,5200</td><td>494,6395</td><td colspan="2">68º59'09"</td></tr>
+<tr><td>05</td><td>430.893,0730</td><td>8.062.742,8970</td><td>1.151,6180</td><td colspan="2">100º56'45"</td></tr>
+<tr><td>06</td><td>432.023,7400</td><td>8.062.524,2280</td><td>836,5587</td><td colspan="2">181º24'10"</td></tr>
+<tr><td>07</td><td>432.003,2620</td><td>8.061.687,9200</td><td>5.951,5849</td><td colspan="2">269º53'25"</td></tr>
+<tr><td>08</td><td>426.051,6880</td><td>8.061.676,5250</td><td>920,8323</td><td colspan="2">12º54'46"</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

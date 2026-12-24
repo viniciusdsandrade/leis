@@ -42,4 +42,84 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr><th> ANEXO I <br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 1 - ÁREA 1 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr</th></tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte (m)</td> <td> Coord. Este (m)</td> <td> Azimute</td> <td> Distância (m)</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8484743,89</td> <td> 546396,76</td> <td> 90º00'00"</td> <td> 10,00</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8484743,89</td> <td> 546396,76</td> <td> 180º00'00"</td> <td> 5,00</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8484743,89</td> <td> 546396,76</td> <td> 270º00'00"</td> <td> 10,00</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8484743,89</td> <td> 546396,76</td> <td> 0º00'00"</td> <td> 5,00</td> </tr> <tr> <td> Perímetro: 30,00</td> </tr> <tr> <td> Área Total: 50,00m²</td> <td> 0,005000Ha</td> </tr> <tr> <td> ANEXO II <br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 1 - ÁREA 2 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr</td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte (m)</td> <td> Coord. Este (m)</td> <td> Azimute</td> <td> Distância (m)</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8484743,89</td> <td> 546396,76</td> <td> 90º00'00"</td> <td> 10,00</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8484743,89</td> <td> 546396,76</td> <td> 180º00'00"</td> <td> 5,00</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8484743,89</td> <td> 546396,76</td> <td> 270º00'00"</td> <td> 10,00</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8484743,89</td> <td> 546396,76</td> <td> 0º00'00"</td> <td> 5,00</td> </tr> <tr> <td> Perímetro: 30,00</td> </tr> <tr> <td> Área Total: 50,00m²</td> <td> 0,005000Ha</td> </tr> <tr> <td> ANEXO III <br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 2 - ÁREA 1 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr</td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte (m)</td> <td> Coord. Este (m)</td> <td> Azimute</td> <td> Distância (m)</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8484349,07</td> <td> 547788,02</td> <td> 121º42'37"</td> <td> 10,00</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8484344,81</td> <td> 547785,40</td> <td> 211º42'37"</td> <td> 5,00</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8484350,07</td> <td> 547776,89</td> <td> 301º42'37"</td> <td> 10,00</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8484354,32</td> <td> 547779,52</td> <td> 31º42'37"</td> <td> 5,00</td> </tr> <tr> <td> Perímetro: 30,00</td> </tr> <tr> <td> Área Total: 50,00m²</td> <td> 0,005000Ha</td> </tr> <tr> <td> ANEXO IV<br> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 2 - ÁREA 2 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr</td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte (m)</td> <td> Coord. Este (m)</td> <td> Azimute</td> <td> Distância (m)</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8484354,32</td> <td> 547779,52</td> <td> 121º42'37"</td> <td> 10,00</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8484350,07</td> <td> 547776,89</td> <td> 211º42'37"</td> <td> 5,00</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8484355,32</td> <td> 547768,38</td> <td> 301º42'37"</td> <td> 10,00</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8484359,58</td> <td> 547771,01</td> <td> 31º42'37"</td> <td> 5,00</td> </tr> <tr> <td> Perímetro: 30,00</td> </tr> <tr> <td> Área Total: 50,00m²</td> <td> 0,005000Ha</td> </tr> <tr> <td> ANEXO V <br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 3 - ÁREA 1 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr</td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte (m)</td> <td> Coord. Este (m)</td> <td> Azimute</td> <td> Distância (m)</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8484021,32</td> <td> 548654,12</td> <td> 128º20'01"</td> <td> 10,00</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8484017,40</td> <td> 548651,02</td> <td> 218º20'01"</td> <td> 5,00</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8484023,60</td> <td> 548643,18</td> <td> 308º20'01"</td> <td> 10,00</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8484027,53</td> <td> 548646,28</td> <td> 38º20'01"</td> <td> 5,00</td> </tr> <tr> <td> Perímetro: 30,00</td> </tr> <tr> <td> Área Total: 50,00m²</td> <td> 0,005000Ha</td> </tr> <tr> <td> ANEXO VI<br> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 3 - ÁREA 2 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr</td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte (m)</td> <td> Coord. Este (m)</td> <td> Azimute</td> <td> Distância (m)</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8484027,53</td> <td> 548646,28</td> <td> 128º20'01"</td> <td> 10,00</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8484023,60</td> <td> 548643,18</td> <td> 218º20'01"</td> <td> 5,00</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8484029,81</td> <td> 548635,33</td> <td> 308º20'01"</td> <td> 10,00</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8484033,73</td> <td> 548638,43</td> <td> 38º20'01"</td> <td> 5,00</td> </tr> <tr> <td> Perímetro: 30,00</td> </tr> <tr> <td> Área Total: 50,00m²</td> <td> 0,005000Ha</td> </tr> <tr> <td> ANEXO VII <br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 4 - ÁREA 1 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr</td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte (m)</td> <td> Coord. Este (m)</td> <td> Azimute</td> <td> Distância (m)</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8481100,00</td> <td> 552799,69</td> <td> 134º06'19"</td> <td> 10,00</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8481096,41</td> <td> 552796,21</td> <td> 224º06'19"</td> <td> 5,00</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8481103,37</td> <td> 552789,03</td> <td> 314º06'19"</td> <td> 10,00</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8481106,96</td> <td> 552792,51</td> <td> 44º06'19"</td> <td> 5,00</td> </tr> <tr> <td> Perímetro: 30,00</td> </tr> <tr> <td> Área Total: 50,00m²</td> <td> 0,005000Ha</td> </tr> <tr> <td> ANEXO VIII <br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 4 - ÁREA 2 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr</td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte (m)</td> <td> Coord. Este (m)</td> <td> Azimute</td> <td> Distância (m)</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8481106,96</td> <td> 552792,51</td> <td> 134º06'19"</td> <td> 10,00</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8481103,37</td> <td> 552789,03</td> <td> 224º06'19"</td> <td> 5,00</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8481110,33</td> <td> 552781,85</td> <td> 314º06'19"</td> <td> 10,00</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8481113,92</td> <td> 552785,33</td> <td> 44º06'19"</td> <td> 5,00</td> </tr> <tr> <td> Perímetro: 30,00</td> </tr> <tr> <td> Área Total: 50,00m²</td> <td> 0,005000Ha</td> </tr> <tr> <td> ANEXO IX <br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 5 - ÁREA 1 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr</td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte (m)</td> <td> Coord. Este (m)</td> <td> Azimute</td> <td> Distância (m)</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8472914,80</td> <td> 555539,26</td> <td> 136º29'49"</td> <td> 10,00</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8472911,36</td> <td> 555535,64</td> <td> 226º29'49"</td> <td> 5,00</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8472918,61</td> <td> 555528,75</td> <td> 316º29'49"</td> <td> 10,00</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8472922,06</td> <td> 555532,38</td> <td> 46º49'49"</td> <td> 5,00</td> </tr> <tr> <td> Perímetro: 30,00</td> </tr> <tr> <td> Área Total: 50,00m²</td> <td> 0,005000Ha</td> </tr> <tr> <td> ANEXO X<br> Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA_TRAVESSIA EM CORPO HÍDRICO 5 - ÁREA 2 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr</td> </tr> <tr> <td> Estação</td> <td> Vante</td> <td> Coord. Norte (m)</td> <td> Coord. Este (m)</td> <td> Azimute</td> <td> Distância (m)</td> </tr> <tr> <td> M01</td> <td> M02</td> <td> 8472922,06</td> <td> 555532,38</td> <td> 136º29'49"</td> <td> 10,00</td> </tr> <tr> <td> M02</td> <td> M03</td> <td> 8472918,61</td> <td> 555528,75</td> <td> 226º29'49"</td> <td> 5,00</td> </tr> <tr> <td> M03</td> <td> M04</td> <td> 8472925,87</td> <td> 555521,87</td> <td> 316º29'49"</td> <td> 10,00</td> </tr> <tr> <td> M04</td> <td> M01</td> <td> 8472929,31</td> <td> 555525,50</td> <td> 46º49'49"</td> <td> 5,00</td> </tr> <tr> <td> Perímetro: 30,00</td> </tr> <tr> <td> Área Total: 50,00m²</td> <td> 0,005000Ha</td> </tr> </tbody> </table>
+| ANEXO I<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 1 - ÁREA 1 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8484743,89 | 546396,76 | 90º00'00" | 10,00 |
+| M02 | M03 | 8484743,89 | 546396,76 | 180º00'00" | 5,00 |
+| M03 | M04 | 8484743,89 | 546396,76 | 270º00'00" | 10,00 |
+| M04 | M01 | 8484743,89 | 546396,76 | 0º00'00" | 5,00 |
+| Perímetro: 30,00 |  |  |  |  |  |
+| Área Total: 50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO II<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 1 - ÁREA 2 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8484743,89 | 546396,76 | 90º00'00" | 10,00 |
+| M02 | M03 | 8484743,89 | 546396,76 | 180º00'00" | 5,00 |
+| M03 | M04 | 8484743,89 | 546396,76 | 270º00'00" | 10,00 |
+| M04 | M01 | 8484743,89 | 546396,76 | 0º00'00" | 5,00 |
+| Perímetro: 30,00 |  |  |  |  |  |
+| Área Total: 50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO III<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 2 - ÁREA 1 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8484349,07 | 547788,02 | 121º42'37" | 10,00 |
+| M02 | M03 | 8484344,81 | 547785,40 | 211º42'37" | 5,00 |
+| M03 | M04 | 8484350,07 | 547776,89 | 301º42'37" | 10,00 |
+| M04 | M01 | 8484354,32 | 547779,52 | 31º42'37" | 5,00 |
+| Perímetro: 30,00 |  |  |  |  |  |
+| Área Total: 50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO IV<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 2 - ÁREA 2 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8484354,32 | 547779,52 | 121º42'37" | 10,00 |
+| M02 | M03 | 8484350,07 | 547776,89 | 211º42'37" | 5,00 |
+| M03 | M04 | 8484355,32 | 547768,38 | 301º42'37" | 10,00 |
+| M04 | M01 | 8484359,58 | 547771,01 | 31º42'37" | 5,00 |
+| Perímetro: 30,00 |  |  |  |  |  |
+| Área Total: 50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO V<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 3 - ÁREA 1 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8484021,32 | 548654,12 | 128º20'01" | 10,00 |
+| M02 | M03 | 8484017,40 | 548651,02 | 218º20'01" | 5,00 |
+| M03 | M04 | 8484023,60 | 548643,18 | 308º20'01" | 10,00 |
+| M04 | M01 | 8484027,53 | 548646,28 | 38º20'01" | 5,00 |
+| Perímetro: 30,00 |  |  |  |  |  |
+| Área Total: 50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO VI<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 3 - ÁREA 2 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8484027,53 | 548646,28 | 128º20'01" | 10,00 |
+| M02 | M03 | 8484023,60 | 548643,18 | 218º20'01" | 5,00 |
+| M03 | M04 | 8484029,81 | 548635,33 | 308º20'01" | 10,00 |
+| M04 | M01 | 8484033,73 | 548638,43 | 38º20'01" | 5,00 |
+| Perímetro: 30,00 |  |  |  |  |  |
+| Área Total: 50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO VII<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 4 - ÁREA 1 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8481100,00 | 552799,69 | 134º06'19" | 10,00 |
+| M02 | M03 | 8481096,41 | 552796,21 | 224º06'19" | 5,00 |
+| M03 | M04 | 8481103,37 | 552789,03 | 314º06'19" | 10,00 |
+| M04 | M01 | 8481106,96 | 552792,51 | 44º06'19" | 5,00 |
+| Perímetro: 30,00 |  |  |  |  |  |
+| Área Total: 50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO VIII<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 4 - ÁREA 2 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8481106,96 | 552792,51 | 134º06'19" | 10,00 |
+| M02 | M03 | 8481103,37 | 552789,03 | 224º06'19" | 5,00 |
+| M03 | M04 | 8481110,33 | 552781,85 | 314º06'19" | 10,00 |
+| M04 | M01 | 8481113,92 | 552785,33 | 44º06'19" | 5,00 |
+| Perímetro: 30,00 |  |  |  |  |  |
+| Área Total: 50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO IX<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 5 - ÁREA 1 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8472914,80 | 555539,26 | 136º29'49" | 10,00 |
+| M02 | M03 | 8472911,36 | 555535,64 | 226º29'49" | 5,00 |
+| M03 | M04 | 8472918,61 | 555528,75 | 316º29'49" | 10,00 |
+| M04 | M01 | 8472922,06 | 555532,38 | 46º49'49" | 5,00 |
+| Perímetro: 30,00 |  |  |  |  |  |
+| Área Total: 50,00m² | 0,005000Ha |  |  |  |  |
+| ANEXO X<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM IMÓVEL: FAIXA DE ADUTORA\_TRAVESSIA EM CORPO HÍDRICO 5 - ÁREA 2 MUNICÍPIO: CORIBE LOCALIDADE: RANCHINHO DATUM: WGS84 MERID. CENTRAL: 45º EGr |  |  |  |  |  |
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| M01 | M02 | 8472922,06 | 555532,38 | 136º29'49" | 10,00 |
+| M02 | M03 | 8472918,61 | 555528,75 | 226º29'49" | 5,00 |
+| M03 | M04 | 8472925,87 | 555521,87 | 316º29'49" | 10,00 |
+| M04 | M01 | 8472929,31 | 555525,50 | 46º49'49" | 5,00 |
+| Perímetro: 30,00 |  |  |  |  |  |
+| Área Total: 50,00m² | 0,005000Ha |  |  |  |  |

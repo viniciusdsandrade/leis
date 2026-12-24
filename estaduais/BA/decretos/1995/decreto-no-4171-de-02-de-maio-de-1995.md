@@ -22,7 +22,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria da Indústria, Comércio e Mineração, na forma abaixo indicada, os custos das seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNI. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$1,00</p>   </td>   <td>   <p>VALOR DA    REDUÇÃO  R$1,00</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11070212.003</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>13.068</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>10.068</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>11070212.004</p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.244</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.244</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>15.312</p>   </td>   <td>   <p>15.312</p>   </td>  </tr> </table>
+| UNI. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$1,00 | VALOR DA REDUÇÃO R$1,00 |
+| --- | --- | --- | --- | --- | --- |
+| 15.02 | 11070212.003 | 3.4.90.30 | 00 | 13.068 |  |
+|  |  | 3.4.90.33 | 00 |  | 3.000 |
+|  |  | 3.4.90.39 | 00 |  | 10.068 |
+|  | 11070212.004 | 3.1.90.14 | 00 | 2.244 |  |
+|  |  | 3.1.90.11 | 00 |  | 2.244 |
+|  |  | TOTAL |  | 15.312 | 15.312 |
 
 **Art. 2º** - Este decreto entra em vigor na data da sua publicação.
 

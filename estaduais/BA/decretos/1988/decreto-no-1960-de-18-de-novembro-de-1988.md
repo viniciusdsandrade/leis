@@ -440,7 +440,23 @@ Cláusula terceira - Na GRQCC será recolhido o ICM sobre a parcela relativa a q
 
 Cláusula quarta - Os estados providenciarão para que os valores depositados, nas contas bancárias referidas na cláusula anterior sejam transferidos para as contas do Tesouro dos Estados, a seguir identificadas, no terceiro dia subsequente ao do recolhimento, nos percentuais indicados, que correspondem à participação na produção.
 
-<table> <tbody> <tr> <td> <p>ESTADO</p> </td> <td> <p>Participação</p> </td> <td colspan="3"> <p>CONTA DO TESOURO</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>NÚMERO</p> </td> <td> <p>Código da Agência</p> </td> <td> <p>BANCO</p> </td> </tr> <tr> <td> <p>Bahia</p> </td> <td> <p>2,97</p> </td> <td> <p>729.998-9</p> </td> <td> <p>067</p> </td> <td> <p>do Estado da Bahia</p> </td> </tr> <tr> <td> <p>Ceará</p> </td> <td> <p>0,10</p> </td> <td> <p>706.198-4</p> </td> <td> <p>035-0006</p> </td> <td> <p>do Estado do Ceará</p> </td> </tr> <tr> <td> <p>Espírito Santo</p> </td> <td> <p>16,83</p> </td> <td> <p>104-82-2-5</p> </td> <td> <p>104</p> </td> <td> <p>do Estado do Esp. Santo</p> </td> </tr> <tr> <td> <p>Goiás</p> </td> <td> <p>0,23</p> </td> <td> <p>070.001-1</p> </td> <td> <p>131</p> </td> <td> <p>do Estado de Goiás</p> </td> </tr> <tr> <td> <p>Mato Grosso</p> </td> <td> <p>0,54</p> </td> <td> <p>55.066-X</p> </td> <td> <p>0046</p> </td> <td> <p>do Brasil</p> </td> </tr> <tr> <td> <p>Mato G. do Sul</p> </td> <td> <p>0,19</p> </td> <td> <p>3.517-3</p> </td> <td> <p>0048</p> </td> <td> <p>do Brasil</p> </td> </tr> <tr> <td> <p>Minas Gerais</p> </td> <td> <p>36,61</p> </td> <td> <p>127.000-8</p> </td> <td> <p>002-6</p> </td> <td> <p>do Estado de M. Gerais</p> </td> </tr> <tr> <td> <p>Pará</p> </td> <td> <p>0,20</p> </td> <td> <p>180.001-9</p> </td> <td> <p>011</p> </td> <td> <p>do Estado do Pará</p> </td> </tr> <tr> <td> <p>Paraná</p> </td> <td> <p>17,08</p> </td> <td> <p>26.985-2</p> </td> <td> <p>0138</p> </td> <td> <p>do Estado do Paraná</p> </td> </tr> <tr> <td> <p>Pernambuco</p> </td> <td> <p>0,10</p> </td> <td> <p>15.000-16/3</p> </td> <td> <p>024</p> </td> <td> <p>do Estado de Pernambuco</p> </td> </tr> <tr> <td> <p>Rio de Janeiro</p> </td> <td> <p>0,65</p> </td> <td> <p>30.000</p> </td> <td> <p>097</p> </td> <td> <p>do Estado do R. de Janeiro</p> </td> </tr> <tr> <td> <p>Rondônia</p> </td> <td> <p>2,08</p> </td> <td> <p>405-5</p> </td> <td> <p>059</p> </td> <td> <p>do Estado de Rondônia</p> </td> </tr> <tr> <td> <p>são Paulo</p> </td> <td> <p>22,42</p> </td> <td> <p>43-000181-4</p> </td> <td> <p>001</p> </td> <td> <p>do Estado de São Paulo</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ESTADO</td><td>Participação</td><td colspan="3">CONTA DO TESOURO</td></tr>
+<tr><td></td><td></td><td>NÚMERO</td><td>Código da Agência</td><td>BANCO</td></tr>
+<tr><td>Bahia</td><td>2,97</td><td>729.998-9</td><td>067</td><td>do Estado da Bahia</td></tr>
+<tr><td>Ceará</td><td>0,10</td><td>706.198-4</td><td>035-0006</td><td>do Estado do Ceará</td></tr>
+<tr><td>Espírito Santo</td><td>16,83</td><td>104-82-2-5</td><td>104</td><td>do Estado do Esp. Santo</td></tr>
+<tr><td>Goiás</td><td>0,23</td><td>070.001-1</td><td>131</td><td>do Estado de Goiás</td></tr>
+<tr><td>Mato Grosso</td><td>0,54</td><td>55.066-X</td><td>0046</td><td>do Brasil</td></tr>
+<tr><td>Mato G. do Sul</td><td>0,19</td><td>3.517-3</td><td>0048</td><td>do Brasil</td></tr>
+<tr><td>Minas Gerais</td><td>36,61</td><td>127.000-8</td><td>002-6</td><td>do Estado de M. Gerais</td></tr>
+<tr><td>Pará</td><td>0,20</td><td>180.001-9</td><td>011</td><td>do Estado do Pará</td></tr>
+<tr><td>Paraná</td><td>17,08</td><td>26.985-2</td><td>0138</td><td>do Estado do Paraná</td></tr>
+<tr><td>Pernambuco</td><td>0,10</td><td>15.000-16/3</td><td>024</td><td>do Estado de Pernambuco</td></tr>
+<tr><td>Rio de Janeiro</td><td>0,65</td><td>30.000</td><td>097</td><td>do Estado do R. de Janeiro</td></tr>
+<tr><td>Rondônia</td><td>2,08</td><td>405-5</td><td>059</td><td>do Estado de Rondônia</td></tr>
+<tr><td>são Paulo</td><td>22,42</td><td>43-000181-4</td><td>001</td><td>do Estado de São Paulo</td></tr>
+</table>
 
 Cláusula quinta - A responsabilidade por eventuais repetições de indébito decorrentes de decisão judicial favorável ao não pagamento do ICM sobre a quota de contribuição do café será dos Estados exportadores e produtores na proporção indicada na Cláusula quarta.
 

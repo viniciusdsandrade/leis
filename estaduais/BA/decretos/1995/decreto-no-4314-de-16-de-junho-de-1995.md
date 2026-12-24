@@ -22,7 +22,15 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros em anexo, que integram o presente Decreto, o 2º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td colspan="2">   <p></p>   </td>   <td colspan="3">   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 2º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>09.00</p>   </td>   <td>   <p>ADMINISTRAÇÃO</p>   </td>   <td>   <p>5.987.110</p>   </td>   <td>   <p></p>   </td>   <td>   <p>5.987.110</p>   </td>  </tr>  <tr>   <td>   <p>14.00</p>   </td>   <td>   <p>GOVERNO</p>   </td>   <td>   <p>2.088.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.088.000</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>14.802.818</p>   </td>   <td>   <p>49.051.966</p>   </td>   <td>   <p>63.854.784</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>132.742.892</p>   </td>   <td>   <p>95.951.914</p>   </td>   <td>   <p>228.694.806</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="2"></td><td colspan="3">(R$1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 2º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>09.00</td><td>ADMINISTRAÇÃO</td><td>5.987.110</td><td></td><td>5.987.110</td></tr>
+<tr><td>14.00</td><td>GOVERNO</td><td>2.088.000</td><td></td><td>2.088.000</td></tr>
+<tr><td>19.00</td><td>SAÚDE</td><td>14.802.818</td><td>49.051.966</td><td>63.854.784</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>132.742.892</td><td>95.951.914</td><td>228.694.806</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

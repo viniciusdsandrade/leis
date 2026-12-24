@@ -42,6 +42,22 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: RESERVATÓRIO APOIADO DUPLO<br> MUNICÍPIO: BONINAL<br> LOCALIDADE: PALMEIRA DO CEDRO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8588449,94</p> </td> <td> <p>178451,17</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8588449,94</p> </td> <td> <p>178461,17</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8588439,94</p> </td> <td> <p>178461,17</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8588439,94</p> </td> <td> <p>178451,17</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 40,00m<br> Área total = 100,00m² - 0,01000ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO APOIADO DUPLO<br>MUNICÍPIO: BONINAL<br>LOCALIDADE: PALMEIRA DO CEDRO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8588449,94</td><td>178451,17</td><td>90°00'00"</td><td>10,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8588449,94</td><td>178461,17</td><td>180°00'00"</td><td>10,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8588439,94</td><td>178461,17</td><td>270°00'00"</td><td>10,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8588439,94</td><td>178451,17</td><td>360°00'00"</td><td>10,00m</td></tr>
+<tr><td colspan="6">Perímetro = 40,00m<br>Área total = 100,00m² - 0,01000ha</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: POÇO<br> MUNICÍPIO: BONINAL<br> LOCALIDADE: PALMEIRA DO CEDRO<br> DATUM: WGS-84<br> MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8588593,54</p> </td> <td> <p>179435,09</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>20,00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8588593,54</p> </td> <td> <p>179455,09</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8588583,54</p> </td> <td> <p>179455,09</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>20,00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8588583,54</p> </td> <td> <p>179435,09</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>10,00m</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro = 60,00m<br> Área total = 200,00m² - 0,02000ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: POÇO<br>MUNICÍPIO: BONINAL<br>LOCALIDADE: PALMEIRA DO CEDRO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8588593,54</td><td>179435,09</td><td>90°00'00"</td><td>20,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8588593,54</td><td>179455,09</td><td>180°00'00"</td><td>10,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8588583,54</td><td>179455,09</td><td>270°00'00"</td><td>20,00m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8588583,54</td><td>179435,09</td><td>360°00'00"</td><td>10,00m</td></tr>
+<tr><td colspan="6">Perímetro = 60,00m<br>Área total = 200,00m² - 0,02000ha</td></tr>
+</table>

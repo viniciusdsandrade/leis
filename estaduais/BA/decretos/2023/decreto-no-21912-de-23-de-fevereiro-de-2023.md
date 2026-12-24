@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação de Elevatória de Água Bruta do Açude do Sohem<br> 			MUNICÍPIO: Senhor do Bonfim - Bahia<br> 			LOCALIDADE: Propriedade Batatinha, Fazenda Canoa, estrada que liga a sede municipal ao Distrito de Igara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>376.889,0558 </p> 			</td> 			<td> 			<p>8.849.130,3163 </p> 			</td> 			<td> 			<p>306º55'19"</p> 			</td> 			<td> 			<p>19,92 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>376.873,1331 </p> 			</td> 			<td> 			<p>8.849.142,2810 </p> 			</td> 			<td> 			<p>37º12'24"</p> 			</td> 			<td> 			<p>26,36 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>376.889,0737 </p> 			</td> 			<td> 			<p>8.849.163,2769 </p> 			</td> 			<td> 			<p>126º55'19"</p> 			</td> 			<td> 			<p>19,92 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>376.904,9964 </p> 			</td> 			<td> 			<p>8.849.151,3123 </p> 			</td> 			<td> 			<p>217º12'24"</p> 			</td> 			<td> 			<p>26,36 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 525,04m²<br> 			Perímetro: 92,56m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação de Elevatória de Água Bruta do Açude do Sohem<br>MUNICÍPIO: Senhor do Bonfim - Bahia<br>LOCALIDADE: Propriedade Batatinha, Fazenda Canoa, estrada que liga a sede municipal ao Distrito de Igara</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>376.889,0558</td><td>8.849.130,3163</td><td>306º55'19"</td><td>19,92</td></tr>
+<tr><td>V2</td><td>V3</td><td>376.873,1331</td><td>8.849.142,2810</td><td>37º12'24"</td><td>26,36</td></tr>
+<tr><td>V3</td><td>V4</td><td>376.889,0737</td><td>8.849.163,2769</td><td>126º55'19"</td><td>19,92</td></tr>
+<tr><td>V4</td><td>V1</td><td>376.904,9964</td><td>8.849.151,3123</td><td>217º12'24"</td><td>26,36</td></tr>
+<tr><td colspan="6">Área: 525,04m²<br>Perímetro: 92,56m</td></tr>
+</table>

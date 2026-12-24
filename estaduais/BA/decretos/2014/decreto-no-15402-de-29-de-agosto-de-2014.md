@@ -42,4 +42,45 @@ Marcos Benício Foltz Cavalcanti
 
 Secretário de Infra-Estrutura
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO ÚNICO</strong><br> BA S/C - Contorno de Xique  -  Xique<br> Trecho: Entroncamento da BA.052 - Entroncamento da BA.160<br> Extensão: 5,72 km x 60,00m<br> PONTOS DA POLIGONAL DE DESAPROPRIAÇÃO</p> </td> </tr> <tr> <td> <p><strong>PONTO</strong></p> </td> <td> <p><strong>ESTE(m)</strong></p> </td> <td> <p><strong>NORTE(m)</strong></p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>751.789,345</p> </td> <td> <p>8.802.488,187</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>751.755,514</p> </td> <td> <p>8.802.466,750</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>751.715,733</p> </td> <td> <p>8.802.462,113</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>750.982,390</p> </td> <td> <p>8.800.936,887</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>750.965,600</p> </td> <td> <p>8.800.904,642</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>750.946,789</p> </td> <td> <p>8.800.873,534</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>750.295,807</p> </td> <td> <p>8.799.870,667</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>750.215,713</p> </td> <td> <p>8.799.772,918</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>750.115,980</p> </td> <td> <p>8.799.695,288</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>750.001,604</p> </td> <td> <p>8.799.641,514</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>749.875,443</p> </td> <td> <p>8.799.613,947</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>748.349,152</p> </td> <td> <p>8.799.458,534</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>748.331,101</p> </td> <td> <p>8.799.422,504</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>748.299,136</p> </td> <td> <p>8.799.397,963</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>748.239,374</p> </td> <td> <p>8.799.392,622</p> </td> </tr> <tr> <td> <p>16</p> </td> <td> <p>748.193,232</p> </td> <td> <p>8.799.421,398</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>748.172,087</p> </td> <td> <p>8.799.471,498</p> </td> </tr> <tr> <td> <p>18</p> </td> <td> <p>748.183,659</p> </td> <td> <p>8.799.524,633</p> </td> </tr> <tr> <td> <p>19</p> </td> <td> <p>748.223,723</p> </td> <td> <p>8.799.561,403</p> </td> </tr> <tr> <td> <p>20</p> </td> <td> <p>748.283,449</p> </td> <td> <p>8.799.567,142</p> </td> </tr> <tr> <td> <p>21</p> </td> <td> <p>748.318,775</p> </td> <td> <p>8.799.549,398</p> </td> </tr> <tr> <td> <p>22</p> </td> <td> <p>748.343,090</p> </td> <td> <p>8.799.518,227</p> </td> </tr> <tr> <td> <p>23</p> </td> <td> <p>749.869,373</p> </td> <td> <p>8.799.673,639</p> </td> </tr> <tr> <td> <p>24</p> </td> <td> <p>749.980,484</p> </td> <td> <p>8.799.697,691</p> </td> </tr> <tr> <td> <p>25</p> </td> <td> <p>750.083,514</p> </td> <td> <p>8.799.745,763</p> </td> </tr> <tr> <td> <p>26</p> </td> <td> <p>750.173,334</p> </td> <td> <p>8.799.815,466</p> </td> </tr> <tr> <td> <p>27</p> </td> <td> <p>750.245,480</p> </td> <td> <p>8.799.903,335</p> </td> </tr> <tr> <td> <p>28</p> </td> <td> <p>750.896,462</p> </td> <td> <p>8.800.906,202</p> </td> </tr> <tr> <td> <p>29</p> </td> <td> <p>750.913,293</p> </td> <td> <p>8.800.934,036</p> </td> </tr> <tr> <td> <p>30</p> </td> <td> <p>750.928,316</p> </td> <td> <p>8.800.962,886</p> </td> </tr> <tr> <td> <p>31</p> </td> <td> <p>751.661,659</p> </td> <td> <p>8.802.488,113</p> </td> </tr> <tr> <td> <p>32</p> </td> <td> <p>751.640,630</p> </td> <td> <p>8.802.521,536</p> </td> </tr> <tr> <td> <p>33</p> </td> <td> <p>751.635,932</p> </td> <td> <p>8.802.560,744</p> </td> </tr> <tr> <td> <p>34</p> </td> <td> <p>751.661,585</p> </td> <td> <p>8.802.614,984</p> </td> </tr> <tr> <td> <p>35</p> </td> <td> <p>751.709,911</p> </td> <td> <p>8.802.640,231</p> </td> </tr> <tr> <td> <p>36</p> </td> <td> <p>751.763,944</p> </td> <td> <p>8.802.632,945</p> </td> </tr> <tr> <td> <p>37</p> </td> <td> <p>751.803,856</p> </td> <td> <p>8.802.595,799</p> </td> </tr> <tr> <td> <p>38</p> </td> <td> <p>751.814,998</p> </td> <td> <p>8.802.542,426</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>BA S/C - Contorno de Xique - Xique<br>Trecho: Entroncamento da BA.052 - Entroncamento da BA.160<br>Extensão: 5,72 km x 60,00m<br>PONTOS DA POLIGONAL DE DESAPROPRIAÇÃO</td></tr>
+<tr><td><strong>PONTO</strong></td><td><strong>ESTE(m)</strong></td><td><strong>NORTE(m)</strong></td></tr>
+<tr><td>1</td><td>751.789,345</td><td>8.802.488,187</td></tr>
+<tr><td>2</td><td>751.755,514</td><td>8.802.466,750</td></tr>
+<tr><td>3</td><td>751.715,733</td><td>8.802.462,113</td></tr>
+<tr><td>4</td><td>750.982,390</td><td>8.800.936,887</td></tr>
+<tr><td>5</td><td>750.965,600</td><td>8.800.904,642</td></tr>
+<tr><td>6</td><td>750.946,789</td><td>8.800.873,534</td></tr>
+<tr><td>7</td><td>750.295,807</td><td>8.799.870,667</td></tr>
+<tr><td>8</td><td>750.215,713</td><td>8.799.772,918</td></tr>
+<tr><td>9</td><td>750.115,980</td><td>8.799.695,288</td></tr>
+<tr><td>10</td><td>750.001,604</td><td>8.799.641,514</td></tr>
+<tr><td>11</td><td>749.875,443</td><td>8.799.613,947</td></tr>
+<tr><td>12</td><td>748.349,152</td><td>8.799.458,534</td></tr>
+<tr><td>13</td><td>748.331,101</td><td>8.799.422,504</td></tr>
+<tr><td>14</td><td>748.299,136</td><td>8.799.397,963</td></tr>
+<tr><td>15</td><td>748.239,374</td><td>8.799.392,622</td></tr>
+<tr><td>16</td><td>748.193,232</td><td>8.799.421,398</td></tr>
+<tr><td>17</td><td>748.172,087</td><td>8.799.471,498</td></tr>
+<tr><td>18</td><td>748.183,659</td><td>8.799.524,633</td></tr>
+<tr><td>19</td><td>748.223,723</td><td>8.799.561,403</td></tr>
+<tr><td>20</td><td>748.283,449</td><td>8.799.567,142</td></tr>
+<tr><td>21</td><td>748.318,775</td><td>8.799.549,398</td></tr>
+<tr><td>22</td><td>748.343,090</td><td>8.799.518,227</td></tr>
+<tr><td>23</td><td>749.869,373</td><td>8.799.673,639</td></tr>
+<tr><td>24</td><td>749.980,484</td><td>8.799.697,691</td></tr>
+<tr><td>25</td><td>750.083,514</td><td>8.799.745,763</td></tr>
+<tr><td>26</td><td>750.173,334</td><td>8.799.815,466</td></tr>
+<tr><td>27</td><td>750.245,480</td><td>8.799.903,335</td></tr>
+<tr><td>28</td><td>750.896,462</td><td>8.800.906,202</td></tr>
+<tr><td>29</td><td>750.913,293</td><td>8.800.934,036</td></tr>
+<tr><td>30</td><td>750.928,316</td><td>8.800.962,886</td></tr>
+<tr><td>31</td><td>751.661,659</td><td>8.802.488,113</td></tr>
+<tr><td>32</td><td>751.640,630</td><td>8.802.521,536</td></tr>
+<tr><td>33</td><td>751.635,932</td><td>8.802.560,744</td></tr>
+<tr><td>34</td><td>751.661,585</td><td>8.802.614,984</td></tr>
+<tr><td>35</td><td>751.709,911</td><td>8.802.640,231</td></tr>
+<tr><td>36</td><td>751.763,944</td><td>8.802.632,945</td></tr>
+<tr><td>37</td><td>751.803,856</td><td>8.802.595,799</td></tr>
+<tr><td>38</td><td>751.814,998</td><td>8.802.542,426</td></tr>
+</table>

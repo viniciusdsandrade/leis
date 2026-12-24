@@ -43,4 +43,43 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			Objeto: Execução de Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			Município: Salvador - Bahia<br> 			Área:1.774,09m²<br> 			Perímetro: 242,43m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>557.290,499</p> 			</td> 			<td> 			<p>8.571.581,721</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>557.313,298</p> 			</td> 			<td> 			<p>8.571.586,755</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>557.318,003</p> 			</td> 			<td> 			<p>8.571.587,412</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>557.324,008</p> 			</td> 			<td> 			<p>8.571.589,338</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>557.333,231</p> 			</td> 			<td> 			<p>8.571.585,680</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>557.333,702</p> 			</td> 			<td> 			<p>8.571.591,942</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>557.334,262</p> 			</td> 			<td> 			<p>8.571.598,585</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>557.340,744</p> 			</td> 			<td> 			<p>8.571.598,470</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>557.354,636</p> 			</td> 			<td> 			<p>8.571.598,076</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>557.355,438</p> 			</td> 			<td> 			<p>8.571.587,723</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>557.355,692</p> 			</td> 			<td> 			<p>8.571.576,012</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>557.347,929</p> 			</td> 			<td> 			<p>8.571.576,754</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>557.347,121</p> 			</td> 			<td> 			<p>8.571.577,121</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>557.341,047</p> 			</td> 			<td> 			<p>8.571.574,618</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>557.328,842</p> 			</td> 			<td> 			<p>8.571.572,622</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>557.329,970</p> 			</td> 			<td> 			<p>8.571.565,319</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>557.323,153</p> 			</td> 			<td> 			<p>8.571.563,702</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>557.317,864</p> 			</td> 			<td> 			<p>8.571.561,529</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>557.317,452</p> 			</td> 			<td> 			<p>8.571.561,462</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>557.317,040</p> 			</td> 			<td> 			<p>8.571.561,326</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>557.316,765</p> 			</td> 			<td> 			<p>8.571.561,327</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>557.315,193</p> 			</td> 			<td> 			<p>8.571.563,853</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>557.314,851</p> 			</td> 			<td> 			<p>8.571.564,058</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>557.314,645</p> 			</td> 			<td> 			<p>8.571.564,263</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>557.309,837</p> 			</td> 			<td> 			<p>8.571.563,454</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>557.308,225</p> 			</td> 			<td> 			<p>8.571.565,377</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>557.300,882</p> 			</td> 			<td> 			<p>8.571.564,275</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>557.296,038</p> 			</td> 			<td> 			<p>8.571.564,914</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>557.294,038</p> 			</td> 			<td> 			<p>8.571.558,648</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>557.286,417</p> 			</td> 			<td> 			<p>8.571.558,934</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>557.283,053</p> 			</td> 			<td> 			<p>8.571.564,733</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>557.270,133</p> 			</td> 			<td> 			<p>8.571.563,667</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>557.269,860</p> 			</td> 			<td> 			<p>8.571.568,582</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>557.268,422</p> 			</td> 			<td> 			<p>8.571.577,651</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>557.280,860</p> 			</td> 			<td> 			<p>8.571.579,319</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>Objeto: Execução de Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>Município: Salvador - Bahia<br>Área:1.774,09m²<br>Perímetro: 242,43m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>557.290,499</td><td>8.571.581,721</td></tr>
+<tr><td>2</td><td>557.313,298</td><td>8.571.586,755</td></tr>
+<tr><td>3</td><td>557.318,003</td><td>8.571.587,412</td></tr>
+<tr><td>4</td><td>557.324,008</td><td>8.571.589,338</td></tr>
+<tr><td>5</td><td>557.333,231</td><td>8.571.585,680</td></tr>
+<tr><td>6</td><td>557.333,702</td><td>8.571.591,942</td></tr>
+<tr><td>7</td><td>557.334,262</td><td>8.571.598,585</td></tr>
+<tr><td>8</td><td>557.340,744</td><td>8.571.598,470</td></tr>
+<tr><td>9</td><td>557.354,636</td><td>8.571.598,076</td></tr>
+<tr><td>10</td><td>557.355,438</td><td>8.571.587,723</td></tr>
+<tr><td>11</td><td>557.355,692</td><td>8.571.576,012</td></tr>
+<tr><td>12</td><td>557.347,929</td><td>8.571.576,754</td></tr>
+<tr><td>13</td><td>557.347,121</td><td>8.571.577,121</td></tr>
+<tr><td>14</td><td>557.341,047</td><td>8.571.574,618</td></tr>
+<tr><td>15</td><td>557.328,842</td><td>8.571.572,622</td></tr>
+<tr><td>16</td><td>557.329,970</td><td>8.571.565,319</td></tr>
+<tr><td>17</td><td>557.323,153</td><td>8.571.563,702</td></tr>
+<tr><td>18</td><td>557.317,864</td><td>8.571.561,529</td></tr>
+<tr><td>19</td><td>557.317,452</td><td>8.571.561,462</td></tr>
+<tr><td>20</td><td>557.317,040</td><td>8.571.561,326</td></tr>
+<tr><td>21</td><td>557.316,765</td><td>8.571.561,327</td></tr>
+<tr><td>22</td><td>557.315,193</td><td>8.571.563,853</td></tr>
+<tr><td>23</td><td>557.314,851</td><td>8.571.564,058</td></tr>
+<tr><td>24</td><td>557.314,645</td><td>8.571.564,263</td></tr>
+<tr><td>25</td><td>557.309,837</td><td>8.571.563,454</td></tr>
+<tr><td>26</td><td>557.308,225</td><td>8.571.565,377</td></tr>
+<tr><td>27</td><td>557.300,882</td><td>8.571.564,275</td></tr>
+<tr><td>28</td><td>557.296,038</td><td>8.571.564,914</td></tr>
+<tr><td>29</td><td>557.294,038</td><td>8.571.558,648</td></tr>
+<tr><td>30</td><td>557.286,417</td><td>8.571.558,934</td></tr>
+<tr><td>31</td><td>557.283,053</td><td>8.571.564,733</td></tr>
+<tr><td>32</td><td>557.270,133</td><td>8.571.563,667</td></tr>
+<tr><td>33</td><td>557.269,860</td><td>8.571.568,582</td></tr>
+<tr><td>34</td><td>557.268,422</td><td>8.571.577,651</td></tr>
+<tr><td>35</td><td>557.280,860</td><td>8.571.579,319</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

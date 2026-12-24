@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL:  Rede Coletora de Esgoto<br> 			MUNICÍPIO: São Francisco do Conde – Bahia<br> 			LOCALIDADE: Rua São Jorge, s/n, Jabequara da Areia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Estação</strong></p> 			</td> 			<td> 			<p><strong>Vante</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Dist. (m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>548.834,4387</p> 			</td> 			<td> 			<p>8.602.372,7731</p> 			</td> 			<td> 			<p>66°20'25''</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>548.837,1865</p> 			</td> 			<td> 			<p>8.602.373,9770</p> 			</td> 			<td> 			<p>156°20'24"</p> 			</td> 			<td> 			<p>61,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>548.862,0377</p> 			</td> 			<td> 			<p>8.602.317,2571</p> 			</td> 			<td> 			<p>246°20'25"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>548.859,2899</p> 			</td> 			<td> 			<p>8.602.316,0532</p> 			</td> 			<td> 			<p>336°20'24"</p> 			</td> 			<td> 			<p>61,93</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 185,77m²<br> 			Perímetro: 129,85m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: São Francisco do Conde – Bahia<br>LOCALIDADE: Rua São Jorge, s/n, Jabequara da Areia</td></tr>
+<tr><td><strong>Estação</strong></td><td><strong>Vante</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Coord. Norte (m)</strong></td><td><strong>Azimute</strong></td><td><strong>Dist. (m)</strong></td></tr>
+<tr><td>V1</td><td>V2</td><td>548.834,4387</td><td>8.602.372,7731</td><td>66°20'25''</td><td>3,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>548.837,1865</td><td>8.602.373,9770</td><td>156°20'24"</td><td>61,93</td></tr>
+<tr><td>V3</td><td>V4</td><td>548.862,0377</td><td>8.602.317,2571</td><td>246°20'25"</td><td>3,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>548.859,2899</td><td>8.602.316,0532</td><td>336°20'24"</td><td>61,93</td></tr>
+<tr><td colspan="6">Área: 185,77m²<br>Perímetro: 129,85m</td></tr>
+</table>

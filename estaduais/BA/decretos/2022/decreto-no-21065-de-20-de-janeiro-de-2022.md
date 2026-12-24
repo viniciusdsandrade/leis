@@ -47,4 +47,15 @@ Eures Ribeiro Pereira
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 3.064,65m²<br> 			LOCALIDADE: BA-220 - Distrito de Pedra Vermelha<br> 			MUNICÍPIO: Monte Santo - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.854.991,57</p> 			</td> 			<td> 			<p>445.314,93</p> 			</td> 			<td> 			<p>285º28'57"</p> 			</td> 			<td> 			<p>40,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.855.002,26</p> 			</td> 			<td> 			<p>445.276,36</p> 			</td> 			<td> 			<p>285º26'20"</p> 			</td> 			<td> 			<p>24,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.855.008,86</p> 			</td> 			<td> 			<p>445.252,46</p> 			</td> 			<td> 			<p>21º35'43"</p> 			</td> 			<td> 			<p>7,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.855.015,77</p> 			</td> 			<td> 			<p>445.255,20</p> 			</td> 			<td> 			<p>14º36'27"</p> 			</td> 			<td> 			<p>41,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.855.055,73</p> 			</td> 			<td> 			<p>445.265,61</p> 			</td> 			<td> 			<p>104º50'14"</p> 			</td> 			<td> 			<p>60,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.855.040,27</p> 			</td> 			<td> 			<p>445.323,93</p> 			</td> 			<td> 			<p>189º34'45"</p> 			</td> 			<td> 			<p>42,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.854.998,67</p> 			</td> 			<td> 			<p>445.316,91</p> 			</td> 			<td> 			<p>195º37'10"</p> 			</td> 			<td> 			<p>7,36</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 223,44m<br> 			Área Total: 3.064,65m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 3.064,65m²<br>LOCALIDADE: BA-220 - Distrito de Pedra Vermelha<br>MUNICÍPIO: Monte Santo - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>1</td><td>8.854.991,57</td><td>445.314,93</td><td>285º28'57"</td><td>40,02</td></tr>
+<tr><td>2</td><td>8.855.002,26</td><td>445.276,36</td><td>285º26'20"</td><td>24,79</td></tr>
+<tr><td>3</td><td>8.855.008,86</td><td>445.252,46</td><td>21º35'43"</td><td>7,43</td></tr>
+<tr><td>4</td><td>8.855.015,77</td><td>445.255,20</td><td>14º36'27"</td><td>41,29</td></tr>
+<tr><td>5</td><td>8.855.055,73</td><td>445.265,61</td><td>104º50'14"</td><td>60,34</td></tr>
+<tr><td>6</td><td>8.855.040,27</td><td>445.323,93</td><td>189º34'45"</td><td>42,20</td></tr>
+<tr><td>7</td><td>8.854.998,67</td><td>445.316,91</td><td>195º37'10"</td><td>7,36</td></tr>
+<tr><td colspan="5">Perímetro: 223,44m<br>Área Total: 3.064,65m²</td></tr>
+</table>

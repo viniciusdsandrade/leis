@@ -22,15 +22,30 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria do Trabalho e Ação Social, o crédito suplementar no valor de R$ 506.200,00 (quinhentos e seis mil e duzentos reais), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>14800452.904</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>80.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>14070232.012</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>26.200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>14070212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>400.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>506.200</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 21.02 | 14800452.904 | 3.4.00.00 | 80.000 |
+|  | 14070232.012 | 3.4.00.00 | 26.200 |
+|  | 14070212.003 | 3.4.00.00 | 400.000 |
+|  |  | TOTAL | 506.200 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>14800452.904</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p>80.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>14070232.012</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>26.200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>14070212.003</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>400.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>506.200</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.02 | 14800452.904 | 3.4.90.39 | 31 | 80.000 |
+|  | 14070232.012 | 3.4.90.39 | 00 | 26.200 |
+|  | 14070212.003 | 3.4.90.39 | 00 | 400.000 |
+|  |  |  | TOTAL | 506.200 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo aos projetos e atividade a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15774587.465</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p>80.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15814832.978</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>26.200</p>   </td>  </tr>  <tr>   <td>   <p>12.02</p>   </td>   <td>   <p>16885375.281</p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p>400.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>506.200</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 21.02 | 15774587.465 | 4.5.90.99 | 31 | 80.000 |
+|  | 15814832.978 | 3.4.90.39 | 00 | 26.200 |
+| 12.02 | 16885375.281 | 4.5.11.42 | 31 | 400.000 |
+|  |  |  | TOTAL | 506.200 |
 
 **Art. 3º** - Este decreto entra em vigor na data da sua publicação.
 

@@ -47,4 +47,30 @@ Nelson Vicente Portela Pellegrino
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 1.689,3169m²<br> 			LOCALIDADE: Travessa Rita Dantas<br> 			MUNICÍPIO: Itabuna</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-1</p> 			</td> 			<td> 			<p>8.362.026,11</p> 			</td> 			<td> 			<p>470.239,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-2</p> 			</td> 			<td> 			<p>8.362.024,14</p> 			</td> 			<td> 			<p>470.252,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-3</p> 			</td> 			<td> 			<p>8.361.992,73</p> 			</td> 			<td> 			<p>470.248,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-4</p> 			</td> 			<td> 			<p>8.361.991,97</p> 			</td> 			<td> 			<p>470.248,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-5</p> 			</td> 			<td> 			<p>8.361.992,94</p> 			</td> 			<td> 			<p>470.239,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-6</p> 			</td> 			<td> 			<p>8.361.992,94</p> 			</td> 			<td> 			<p>470.239,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-7</p> 			</td> 			<td> 			<p>8.361.992,94</p> 			</td> 			<td> 			<p>470.239,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-8</p> 			</td> 			<td> 			<p>8.361.992,94</p> 			</td> 			<td> 			<p>470.239,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-9</p> 			</td> 			<td> 			<p>8.361.992,94</p> 			</td> 			<td> 			<p>470.239,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-10</p> 			</td> 			<td> 			<p>8.361.992,93</p> 			</td> 			<td> 			<p>470.239,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-11</p> 			</td> 			<td> 			<p>8.361.992,93</p> 			</td> 			<td> 			<p>470.239,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-12</p> 			</td> 			<td> 			<p>8.361.992,93</p> 			</td> 			<td> 			<p>470.239,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-13</p> 			</td> 			<td> 			<p>8.361.992,92</p> 			</td> 			<td> 			<p>470.239,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-14</p> 			</td> 			<td> 			<p>8.361.992,92</p> 			</td> 			<td> 			<p>470.239,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-15</p> 			</td> 			<td> 			<p>8.361.990,89</p> 			</td> 			<td> 			<p>470.222,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-16</p> 			</td> 			<td> 			<p>8.361.996,97</p> 			</td> 			<td> 			<p>470.190,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-17</p> 			</td> 			<td> 			<p>8.362.000,39</p> 			</td> 			<td> 			<p>470.190,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-18</p> 			</td> 			<td> 			<p>8.362.008,03</p> 			</td> 			<td> 			<p>470.190,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-19</p> 			</td> 			<td> 			<p>8.362.020,07</p> 			</td> 			<td> 			<p>470.191,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-20</p> 			</td> 			<td> 			<p>8.362.020,10</p> 			</td> 			<td> 			<p>470.191,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-21</p> 			</td> 			<td> 			<p>8.362.023,01</p> 			</td> 			<td> 			<p>470.200,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-22</p> 			</td> 			<td> 			<p>8.362.016,45</p> 			</td> 			<td> 			<p>470.223,49</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área Total: 1.689,3169m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 1.689,3169m²<br>LOCALIDADE: Travessa Rita Dantas<br>MUNICÍPIO: Itabuna</td></tr>
+<tr><td>Vértice</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td></tr>
+<tr><td>P-1</td><td>8.362.026,11</td><td>470.239,82</td></tr>
+<tr><td>P-2</td><td>8.362.024,14</td><td>470.252,15</td></tr>
+<tr><td>P-3</td><td>8.361.992,73</td><td>470.248,76</td></tr>
+<tr><td>P-4</td><td>8.361.991,97</td><td>470.248,67</td></tr>
+<tr><td>P-5</td><td>8.361.992,94</td><td>470.239,35</td></tr>
+<tr><td>P-6</td><td>8.361.992,94</td><td>470.239,32</td></tr>
+<tr><td>P-7</td><td>8.361.992,94</td><td>470.239,28</td></tr>
+<tr><td>P-8</td><td>8.361.992,94</td><td>470.239,25</td></tr>
+<tr><td>P-9</td><td>8.361.992,94</td><td>470.239,21</td></tr>
+<tr><td>P-10</td><td>8.361.992,93</td><td>470.239,18</td></tr>
+<tr><td>P-11</td><td>8.361.992,93</td><td>470.239,14</td></tr>
+<tr><td>P-12</td><td>8.361.992,93</td><td>470.239,11</td></tr>
+<tr><td>P-13</td><td>8.361.992,92</td><td>470.239,07</td></tr>
+<tr><td>P-14</td><td>8.361.992,92</td><td>470.239,07</td></tr>
+<tr><td>P-15</td><td>8.361.990,89</td><td>470.222,36</td></tr>
+<tr><td>P-16</td><td>8.361.996,97</td><td>470.190,00</td></tr>
+<tr><td>P-17</td><td>8.362.000,39</td><td>470.190,27</td></tr>
+<tr><td>P-18</td><td>8.362.008,03</td><td>470.190,93</td></tr>
+<tr><td>P-19</td><td>8.362.020,07</td><td>470.191,86</td></tr>
+<tr><td>P-20</td><td>8.362.020,10</td><td>470.191,94</td></tr>
+<tr><td>P-21</td><td>8.362.023,01</td><td>470.200,95</td></tr>
+<tr><td>P-22</td><td>8.362.016,45</td><td>470.223,49</td></tr>
+<tr><td colspan="3">Área Total: 1.689,3169m²</td></tr>
+</table>

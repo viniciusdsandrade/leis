@@ -51,4 +51,16 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 12.978,34m²<br> 			LOCALIDADE: Avenida Getúlio Vargas, s/n<br> 			MUNICÍPIO: Ipiaú - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>8.437.685,448</p> 			</td> 			<td> 			<p>420.812,071</p> 			</td> 			<td> 			<p>142º43'14"</p> 			</td> 			<td> 			<p>98,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>8.437.607,305</p> 			</td> 			<td> 			<p>420.871,555</p> 			</td> 			<td> 			<p>233º30'02"</p> 			</td> 			<td> 			<p>73,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P6</p> 			</td> 			<td> 			<p>8.437.563,525</p> 			</td> 			<td> 			<p>420.812,390</p> 			</td> 			<td> 			<p>233º32'21"</p> 			</td> 			<td> 			<p>29,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P7</p> 			</td> 			<td> 			<p>8.437.546,169</p> 			</td> 			<td> 			<p>420.788,901</p> 			</td> 			<td> 			<p>232º37'37"</p> 			</td> 			<td> 			<p>30,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P8</p> 			</td> 			<td> 			<p>8.437.527,804</p> 			</td> 			<td> 			<p>420.764,857</p> 			</td> 			<td> 			<p>323º00'53"</p> 			</td> 			<td> 			<p>97,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>8.437.606,074</p> 			</td> 			<td> 			<p>420.705,908</p> 			</td> 			<td> 			<p>53º33'15"</p> 			</td> 			<td> 			<p>61,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>8.437.642,462</p> 			</td> 			<td> 			<p>420.755,180</p> 			</td> 			<td> 			<p>54º09'42"</p> 			</td> 			<td> 			<p>2,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>8.437.644,019</p> 			</td> 			<td> 			<p>420.757,336</p> 			</td> 			<td> 			<p>52º52'40"</p> 			</td> 			<td> 			<p>68,65</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 461,81m<br> 			Área Total: 12.978,34m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 12.978,34m²<br>LOCALIDADE: Avenida Getúlio Vargas, s/n<br>MUNICÍPIO: Ipiaú - Bahia</td></tr>
+<tr><td>Vértice</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P4</td><td>8.437.685,448</td><td>420.812,071</td><td>142º43'14"</td><td>98,21</td></tr>
+<tr><td>P5</td><td>8.437.607,305</td><td>420.871,555</td><td>233º30'02"</td><td>73,60</td></tr>
+<tr><td>P6</td><td>8.437.563,525</td><td>420.812,390</td><td>233º32'21"</td><td>29,21</td></tr>
+<tr><td>P7</td><td>8.437.546,169</td><td>420.788,901</td><td>232º37'37"</td><td>30,26</td></tr>
+<tr><td>P8</td><td>8.437.527,804</td><td>420.764,857</td><td>323º00'53"</td><td>97,99</td></tr>
+<tr><td>P1</td><td>8.437.606,074</td><td>420.705,908</td><td>53º33'15"</td><td>61,25</td></tr>
+<tr><td>P2</td><td>8.437.642,462</td><td>420.755,180</td><td>54º09'42"</td><td>2,66</td></tr>
+<tr><td>P3</td><td>8.437.644,019</td><td>420.757,336</td><td>52º52'40"</td><td>68,65</td></tr>
+<tr><td colspan="5">Perímetro: 461,81m<br>Área Total: 12.978,34m²</td></tr>
+</table>

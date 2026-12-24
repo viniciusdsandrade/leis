@@ -44,24 +44,66 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Juazeiro - Fazenda Campestre </p>   <p>Área - 49,00m²</p>   <p>Reservatório </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>323576,5</p>   </td>   <td>   <p>8916401,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>323569,5</p>   </td>   <td>   <p>8916401,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>323569,5</p>   </td>   <td>   <p>8916394,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>323576,5</p>   </td>   <td>   <p>8916394,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Juazeiro - Fazenda Campestre<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>323576,5</td><td>8916401,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>323569,5</td><td>8916401,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>323569,5</td><td>8916394,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>323576,5</td><td>8916394,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Juazeiro - Goiabeira I </p>   <p>Área  ?  49,00m²</p>   <p>Reservatório </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>322973,5</p>   </td>   <td>   <p>8915230,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>322966,5</p>   </td>   <td>   <p>8915230,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>322966,5</p>   </td>   <td>   <p>8915223,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>322973,5</p>   </td>   <td>   <p>8915223,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Juazeiro - Goiabeira I<br>Área ? 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>322973,5</td><td>8915230,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>322966,5</td><td>8915230,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>322966,5</td><td>8915223,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>322973,5</td><td>8915223,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Juazeiro - Goiabeira II</p>   <p>Área - 49,00m²</p>   <p>Reservatório </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>324225,5</p>   </td>   <td>   <p>8914468,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>324218,5</p>   </td>   <td>   <p>8914468,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>324218,5</p>   </td>   <td>   <p>8914461,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>324225,5</p>   </td>   <td>   <p>8914461,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Juazeiro - Goiabeira II<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>324225,5</td><td>8914468,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>324218,5</td><td>8914468,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>324218,5</td><td>8914461,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>324225,5</td><td>8914461,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>Juazeiro - Marruá I</p>   <p>Área - 49,00m²</p>   <p>Reservatório </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>323990,5</p>   </td>   <td>   <p>8919260,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>323983,5</p>   </td>   <td>   <p>8919260,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>323983,5</p>   </td>   <td>   <p>8919253,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>323990,5</p>   </td>   <td>   <p>8919253,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Juazeiro - Marruá I<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>323990,5</td><td>8919260,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>323983,5</td><td>8919260,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>323983,5</td><td>8919253,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>323990,5</td><td>8919253,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="6">   <p>Juazeiro - Marruá II</p>   <p>Área - 49,00m²</p>   <p>Reservatório </p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>324145,5</p>   </td>   <td>   <p>8918554,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>324138,5</p>   </td>   <td>   <p>8918554,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>324138,5</p>   </td>   <td>   <p>8918547,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>324145,5</p>   </td>   <td>   <p>8918547,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Juazeiro - Marruá II<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>324145,5</td><td>8918554,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>324138,5</td><td>8918554,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>324138,5</td><td>8918547,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>324145,5</td><td>8918547,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="6">   <p>Juazeiro - Marruá I</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>321620,5</p>   </td>   <td>   <p>8920889,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>321613,5</p>   </td>   <td>   <p>8920889,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>321613,5</p>   </td>   <td>   <p>8920882,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>321620,5</p>   </td>   <td>   <p>8920882,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Juazeiro - Marruá I<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>321620,5</td><td>8920889,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>321613,5</td><td>8920889,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>321613,5</td><td>8920882,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>321620,5</td><td>8920882,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

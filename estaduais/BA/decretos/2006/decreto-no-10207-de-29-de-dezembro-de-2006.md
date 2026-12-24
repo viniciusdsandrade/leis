@@ -116,4 +116,29 @@ Recursos Próprios do Tesouro Estadual e FIES
 
 Valor em R$ 1,00
 
-<table> <tbody> <tr> <td> <p>SECRETARIAS E ÓRGÃOS</p> </td> <td colspan="2"> <p>Limites da Despesa</p> </td> </tr> <tr> <td> </td> <td> <p>Custeio Administrativo</p> </td> <td> <p>Projeto e Atividade Finalística</p> </td> </tr> <tr> <td> <p>Secretaria da Administração</p> </td> <td> <p>28.075.673,00</p> </td> <td> <p>31.263.233,00</p> </td> </tr> <tr> <td> <p>Secretaria da Agricultura, Irrigação e Reforma Agrária</p> </td> <td> <p>18.486.378,00</p> </td> <td> <p>56.914.916,00</p> </td> </tr> <tr> <td> <p>Secretaria de Ciência, Tecnologia e Inovação</p> </td> <td> <p>8.008.267,00</p> </td> <td> <p>47.014.563,00</p> </td> </tr> <tr> <td> <p>Secretaria de Combate à Pobreza e às Desigualdades Sociais</p> </td> <td> <p>3.086.727,00</p> </td> <td> <p>84.962.614,00</p> </td> </tr> <tr> <td> <p>Secretaria da Cultura e Turismo</p> </td> <td> <p>57.711.746,00</p> </td> <td> <p>56.087.277,00</p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento Urbano</p> </td> <td> <p>24.921.000,00</p> </td> <td> <p>120.338.703,00</p> </td> </tr> <tr> <td> <p>Secretaria da Educação</p> </td> <td> <p>236.329.482,00</p> </td> <td> <p>100.042.718,00</p> </td> </tr> <tr> <td> <p>Secretaria da Fazenda</p> </td> <td> <p>428.330.013,00</p> </td> <td> <p>37.088.666,00</p> </td> </tr> <tr> <td> <p>Secretaria de Governo</p> </td> <td> <p>13.825.929,00</p> </td> <td> <p>38.057.051,00</p> </td> </tr> <tr> <td> <p>Secretaria da Indústria, Comércio e Mineração</p> </td> <td> <p>5.304.822,00</p> </td> <td> <p>35.024.114,00</p> </td> </tr> <tr> <td> <p>Secretaria de Infra-Estrutura</p> </td> <td> <p>32.494.591,00</p> </td> <td> <p>142.467.532,00</p> </td> </tr> <tr> <td> <p>Secretaria da Justiça e Direitos Humanos</p> </td> <td> <p>57.179.473,00</p> </td> <td> <p>7.554.477,00</p> </td> </tr> <tr> <td> <p>Secretaria de Meio Ambiente e Recursos Hídricos</p> </td> <td> <p>1.552.343,00</p> </td> <td> <p>8.600.000,00</p> </td> </tr> <tr> <td> <p>Secretaria do Planejamento</p> </td> <td> <p>9.287.000,00</p> </td> <td> <p>35.962.773,00</p> </td> </tr> <tr> <td> <p>Secretaria da Saúde</p> </td> <td> <p>101.446.279,00</p> </td> <td> <p>450.041.148,00</p> </td> </tr> <tr> <td> <p>Secretaria da Segurança Pública</p> </td> <td> <p>146.360.728,00</p> </td> <td> <p>13.084.261,00</p> </td> </tr> <tr> <td> <p>Secretaria do Trabalho, Assistência Social e Esporte</p> </td> <td> <p>29.429.706,00</p> </td> <td> <p>73.236.220,00</p> </td> </tr> <tr> <td> <p>Casa Militar do Governador</p> </td> <td> <p>22.701.000,00</p> </td> <td> <p>0</p> </td> </tr> <tr> <td> <p>Procuradoria Geral do Estado</p> </td> <td> <p>2.434.000,00</p> </td> <td> <p>197.000,00</p> </td> </tr> <tr> <td> <p>Gabinete do Vice Governador</p> </td> <td> <p>353.000,00</p> </td> <td> <p>0</p> </td> </tr> <tr> <td> <p>Encargos Gerais</p> </td> <td> <p>154.967.000,00</p> </td> <td> <p>85.487.000,00</p> </td> </tr> <tr> <td> <p>TOTAL</p> </td> <td> <p>1.382.285.157,00</p> </td> <td> <p>1.423.424.266,00</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>SECRETARIAS E ÓRGÃOS</td><td colspan="2">Limites da Despesa</td></tr>
+<tr><td></td><td>Custeio Administrativo</td><td>Projeto e Atividade Finalística</td></tr>
+<tr><td>Secretaria da Administração</td><td>28.075.673,00</td><td>31.263.233,00</td></tr>
+<tr><td>Secretaria da Agricultura, Irrigação e Reforma Agrária</td><td>18.486.378,00</td><td>56.914.916,00</td></tr>
+<tr><td>Secretaria de Ciência, Tecnologia e Inovação</td><td>8.008.267,00</td><td>47.014.563,00</td></tr>
+<tr><td>Secretaria de Combate à Pobreza e às Desigualdades Sociais</td><td>3.086.727,00</td><td>84.962.614,00</td></tr>
+<tr><td>Secretaria da Cultura e Turismo</td><td>57.711.746,00</td><td>56.087.277,00</td></tr>
+<tr><td>Secretaria de Desenvolvimento Urbano</td><td>24.921.000,00</td><td>120.338.703,00</td></tr>
+<tr><td>Secretaria da Educação</td><td>236.329.482,00</td><td>100.042.718,00</td></tr>
+<tr><td>Secretaria da Fazenda</td><td>428.330.013,00</td><td>37.088.666,00</td></tr>
+<tr><td>Secretaria de Governo</td><td>13.825.929,00</td><td>38.057.051,00</td></tr>
+<tr><td>Secretaria da Indústria, Comércio e Mineração</td><td>5.304.822,00</td><td>35.024.114,00</td></tr>
+<tr><td>Secretaria de Infra-Estrutura</td><td>32.494.591,00</td><td>142.467.532,00</td></tr>
+<tr><td>Secretaria da Justiça e Direitos Humanos</td><td>57.179.473,00</td><td>7.554.477,00</td></tr>
+<tr><td>Secretaria de Meio Ambiente e Recursos Hídricos</td><td>1.552.343,00</td><td>8.600.000,00</td></tr>
+<tr><td>Secretaria do Planejamento</td><td>9.287.000,00</td><td>35.962.773,00</td></tr>
+<tr><td>Secretaria da Saúde</td><td>101.446.279,00</td><td>450.041.148,00</td></tr>
+<tr><td>Secretaria da Segurança Pública</td><td>146.360.728,00</td><td>13.084.261,00</td></tr>
+<tr><td>Secretaria do Trabalho, Assistência Social e Esporte</td><td>29.429.706,00</td><td>73.236.220,00</td></tr>
+<tr><td>Casa Militar do Governador</td><td>22.701.000,00</td><td>0</td></tr>
+<tr><td>Procuradoria Geral do Estado</td><td>2.434.000,00</td><td>197.000,00</td></tr>
+<tr><td>Gabinete do Vice Governador</td><td>353.000,00</td><td>0</td></tr>
+<tr><td>Encargos Gerais</td><td>154.967.000,00</td><td>85.487.000,00</td></tr>
+<tr><td>TOTAL</td><td>1.382.285.157,00</td><td>1.423.424.266,00</td></tr>
+</table>

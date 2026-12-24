@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Chaminé de Transição<br> 			MUNICÍPIO: Senhor do Bonfim - Bahia<br> 			LOCALIDADE: Fazenda Barro, Estrada Antiga do Barro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>370.789,956</p> 			</td> 			<td> 			<p>8.839.700,998</p> 			</td> 			<td> 			<p>169[º]04'20”</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>370.790,714</p> 			</td> 			<td> 			<p>8.839.697,072</p> 			</td> 			<td> 			<p>259[º]04'20”</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>370.786,788</p> 			</td> 			<td> 			<p>8.839.696,314</p> 			</td> 			<td> 			<p>349[º]04'20”</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>370.786,030</p> 			</td> 			<td> 			<p>8.839.700,240</p> 			</td> 			<td> 			<p>79[º]04'20”</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 16,00m²<br> 			Perímetro: 16,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Chaminé de Transição<br>MUNICÍPIO: Senhor do Bonfim - Bahia<br>LOCALIDADE: Fazenda Barro, Estrada Antiga do Barro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>370.789,956</td><td>8.839.700,998</td><td>169[º]04'20”</td><td>4,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>370.790,714</td><td>8.839.697,072</td><td>259[º]04'20”</td><td>4,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>370.786,788</td><td>8.839.696,314</td><td>349[º]04'20”</td><td>4,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>370.786,030</td><td>8.839.700,240</td><td>79[º]04'20”</td><td>4,00</td></tr>
+<tr><td colspan="6">Área: 16,00m²<br>Perímetro: 16,00m</td></tr>
+</table>

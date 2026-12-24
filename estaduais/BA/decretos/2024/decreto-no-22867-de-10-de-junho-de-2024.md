@@ -45,44 +45,132 @@ Secretária de Infraestrutura Hídrica e Saneamento
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: IPIAÚ<br> 			Localidade: ÁGUA VERMELHA                                    UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8444243,82</p> 			</td> 			<td> 			<p>420960,96</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8444243,82</p> 			</td> 			<td> 			<p>420967,96</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8444236,82</p> 			</td> 			<td> 			<p>420967,96</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8444236,82</p> 			</td> 			<td> 			<p>420960,96</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: IPIAÚ<br>Localidade: ÁGUA VERMELHA UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8444243,82</td><td>420960,96</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8444243,82</td><td>420967,96</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8444236,82</td><td>420967,96</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8444236,82</td><td>420960,96</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: IPIAÚ<br> 			Localidade: ÁGUA VERMELHA                                    UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8444019,20</p> 			</td> 			<td> 			<p>420877,64</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8444019,20</p> 			</td> 			<td> 			<p>420884,64</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8444012,20</p> 			</td> 			<td> 			<p>420884,64</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8444012,20</p> 			</td> 			<td> 			<p>420877,64</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: IPIAÚ<br>Localidade: ÁGUA VERMELHA UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8444019,20</td><td>420877,64</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8444019,20</td><td>420884,64</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8444012,20</td><td>420884,64</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8444012,20</td><td>420877,64</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: IPIAÚ<br> 			Localidade: BURI                                              UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8442974,03</p> 			</td> 			<td> 			<p>419759,63</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8442974,03</p> 			</td> 			<td> 			<p>419766,63</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8442967,03</p> 			</td> 			<td> 			<p>419766,63</p> 			</td> 			<td> 			<p> 270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8442967,03</p> 			</td> 			<td> 			<p>419759,63</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: IPIAÚ<br>Localidade: BURI UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8442974,03</td><td>419759,63</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8442974,03</td><td>419766,63</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8442967,03</td><td>419766,63</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8442967,03</td><td>419759,63</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: IPIAÚ<br> 			Localidade: BURI                                               UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8442705,56</p> 			</td> 			<td> 			<p>419390,58</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8442705,56</p> 			</td> 			<td> 			<p>419397,58</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8442698,56</p> 			</td> 			<td> 			<p>419397,58</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8442698,56</p> 			</td> 			<td> 			<p>419390,58</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: IPIAÚ<br>Localidade: BURI UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8442705,56</td><td>419390,58</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8442705,56</td><td>419397,58</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8442698,56</td><td>419397,58</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8442698,56</td><td>419390,58</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO V
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: IPIAÚ<br> 			Localidade: CENTRO DE ABASTECIMENTO                UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8437632,89</p> 			</td> 			<td> 			<p>421183,40</p> 			</td> 			<td> 			<p>137°53'50"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8437627,70</p> 			</td> 			<td> 			<p>421188,09</p> 			</td> 			<td> 			<p>227°50'11"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8437623,00</p> 			</td> 			<td> 			<p>421182,90</p> 			</td> 			<td> 			<p>317°50'11"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8437628,19</p> 			</td> 			<td> 			<p>421178,20</p> 			</td> 			<td> 			<p>47°53'29"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: IPIAÚ<br>Localidade: CENTRO DE ABASTECIMENTO UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8437632,89</td><td>421183,40</td><td>137°53'50"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8437627,70</td><td>421188,09</td><td>227°50'11"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8437623,00</td><td>421182,90</td><td>317°50'11"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8437628,19</td><td>421178,20</td><td>47°53'29"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: IPIAÚ<br> 			Localidade: CENTRO DE ABASTECIMENTO                UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8437758,12</p> 			</td> 			<td> 			<p>421311,27</p> 			</td> 			<td> 			<p>135°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8437753,17</p> 			</td> 			<td> 			<p>421316,22</p> 			</td> 			<td> 			<p>225°03'28"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8437748,22</p> 			</td> 			<td> 			<p>421311,26</p> 			</td> 			<td> 			<p>315°06'57"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8437753,18</p> 			</td> 			<td> 			<p>421306,32</p> 			</td> 			<td> 			<p>45°03'29"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: IPIAÚ<br>Localidade: CENTRO DE ABASTECIMENTO UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8437758,12</td><td>421311,27</td><td>135°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8437753,17</td><td>421316,22</td><td>225°03'28"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8437748,22</td><td>421311,26</td><td>315°06'57"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8437753,18</td><td>421306,32</td><td>45°03'29"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: IPIAÚ<br> 			Localidade: FAZENDA SANTO ANTÔNIO                   UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8448277,74</p> 			</td> 			<td> 			<p>425021,52</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8448277,74</p> 			</td> 			<td> 			<p>425028,52</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8448270,74</p> 			</td> 			<td> 			<p>425028,52</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8448270,74</p> 			</td> 			<td> 			<p>425021,52</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: IPIAÚ<br>Localidade: FAZENDA SANTO ANTÔNIO UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8448277,74</td><td>425021,52</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8448277,74</td><td>425028,52</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8448270,74</td><td>425028,52</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8448270,74</td><td>425021,52</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: IPIAÚ<br> 			Localidade: FAZENDA SANTO ANTÔNIO                   UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8448645,73</p> 			</td> 			<td> 			<p>424795,53</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8448645,73</p> 			</td> 			<td> 			<p>424802,53</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8448638,73</p> 			</td> 			<td> 			<p>424802,53</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8448638,73</p> 			</td> 			<td> 			<p>424795,53</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: IPIAÚ<br>Localidade: FAZENDA SANTO ANTÔNIO UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8448645,73</td><td>424795,53</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8448645,73</td><td>424802,53</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8448638,73</td><td>424802,53</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8448638,73</td><td>424795,53</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO IX
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: IPIAÚ<br> 			Localidade: FAZENDA SANTO ANTÔNIO                   UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8449510,82</p> 			</td> 			<td> 			<p>424325,04</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8449510,82</p> 			</td> 			<td> 			<p>424332,04</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8449503,82</p> 			</td> 			<td> 			<p>424332,04</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8449503,82</p> 			</td> 			<td> 			<p>424325,04</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: IPIAÚ<br>Localidade: FAZENDA SANTO ANTÔNIO UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8449510,82</td><td>424325,04</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8449510,82</td><td>424332,04</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8449503,82</td><td>424332,04</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8449503,82</td><td>424325,04</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO X
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: IPIAÚ<br> 			Localidade: FAZENDA VENCEDORA                          UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8446273,00</p> 			</td> 			<td> 			<p>417048,63</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8446273,00</p> 			</td> 			<td> 			<p>417055,63</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8446266,00</p> 			</td> 			<td> 			<p>417055,63</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8446266,00</p> 			</td> 			<td> 			<p>417048,63</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: IPIAÚ<br>Localidade: FAZENDA VENCEDORA UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8446273,00</td><td>417048,63</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8446273,00</td><td>417055,63</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8446266,00</td><td>417055,63</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8446266,00</td><td>417048,63</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO XI
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: IPIAÚ<br> 			Localidade: FAZENDA VENCEDORA                          UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8446348,20</p> 			</td> 			<td> 			<p>417064,15</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8446348,20</p> 			</td> 			<td> 			<p>417071,15</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8446341,20</p> 			</td> 			<td> 			<p>417071,15</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8446341,20</p> 			</td> 			<td> 			<p>417064,15</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: IPIAÚ<br>Localidade: FAZENDA VENCEDORA UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8446348,20</td><td>417064,15</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8446348,20</td><td>417071,15</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8446341,20</td><td>417071,15</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8446341,20</td><td>417064,15</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>

@@ -40,4 +40,12 @@ Francisco de Souza Andrade Netto
 
 Secretário da Segurança Pública
 
-<table>  <tr>   <td>   <p>/#DEC_2_908_Anexo_I#/ANEXO I   ÁREA DE ATUAÇÃO DA 8ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS   INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>8ª Circunscrição Regional de Trânsito - 8ª CIRETRAN   SEDE: Cidade de Juazeiro</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/08   SEDE: Cidade de Juazeiro   MUNICÍPIOS DE: Curaçá                                    Sento   Sé                                      Sobradinho</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/08   SEDE: Cidade de Remanso   MUNICÍPIOS DE: Campo Alegre de Lourdes                                    Pilão   Arcado</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/08   SEDE: Cidade de Casa Nova</p>   </td>  </tr> </table>
+/#DEC\_2\_908\_Anexo\_I#/ANEXO I ÁREA DE ATUAÇÃO DA 8ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
+
+8ª Circunscrição Regional de Trânsito - 8ª CIRETRAN SEDE: Cidade de Juazeiro
+
+1ª Região de Trânsito - RETRAN 01/08 SEDE: Cidade de Juazeiro MUNICÍPIOS DE: Curaçá Sento Sé Sobradinho
+
+2ª Região de Trânsito - RETRAN 02/08 SEDE: Cidade de Remanso MUNICÍPIOS DE: Campo Alegre de Lourdes Pilão Arcado
+
+3ª Região de Trânsito - RETRAN 03/08 SEDE: Cidade de Casa Nova

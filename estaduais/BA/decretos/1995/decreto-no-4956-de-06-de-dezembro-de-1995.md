@@ -22,15 +22,23 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Escola de Serviço Público - FUNDESP, o crédito especial no valor de R$ 10.200,00 (dez mil e duzentos reais), destinado à criação da atividade 15824954.004 - Encargos com Inativos e Pensionistas, que com este se cria da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>09.70</p>   </td>   <td>   <p>15824954.004</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>10.200</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 09.70 | 15824954.004 | 3.1.00.00 | 10.200 |
 
 **Parágrafo único** - Os valores resultantes do crédito especial de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>09.70</p>   </td>   <td>   <p>15824954.004</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>10.200</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 09.70 | 15824954.004 | 3.1.90.01 | 00 | 10.000 |
+|  |  | 3.1.90.09 | 00 | 200 |
+|  |  |  | TOTAL | 10.200 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito especial correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade, à seguinte atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>09.70</p>   </td>   <td>   <p>03070214.001</p>   </td>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.200</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 09.70 | 03070214.001 | 3.1.90.13 | 00 | 10.200 |
 
 **Art. 3º** - Este decreto entra em vigor na data da sua publicação.
 

@@ -46,4 +46,26 @@ Bruno Dauster
 
 Secretário da casa Civil
 
-<table> <tbody> <tr> <td> <p>ANEXO ÚNICO</p> <p>MUNICÍPIOS</p> </td> </tr> <tr> <td> <p>1. Campo Alegre de Lourdes</p> </td> </tr> <tr> <td> <p>2. Canudos</p> </td> </tr> <tr> <td> <p>3. Casa Nova</p> </td> </tr> <tr> <td> <p>4. Curaçá</p> </td> </tr> <tr> <td> <p>5. Juazeiro</p> </td> </tr> <tr> <td> <p>6. Pilão Arcado</p> </td> </tr> <tr> <td> <p>7. Remanso</p> </td> </tr> <tr> <td> <p>8. Sento Sé</p> </td> </tr> <tr> <td> <p>9. Sobradinho</p> </td> </tr> <tr> <td> <p>10. Uauá</p> </td> </tr> </tbody> </table>
+ANEXO ÚNICO
+
+MUNICÍPIOS
+
+1. Campo Alegre de Lourdes
+
+2. Canudos
+
+3. Casa Nova
+
+4. Curaçá
+
+5. Juazeiro
+
+6. Pilão Arcado
+
+7. Remanso
+
+8. Sento Sé
+
+9. Sobradinho
+
+10. Uauá

@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAD 50m³<br> 			MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br> 			LOCALIDADE: Fazenda Salobo, na localidade Iguatemi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>187.345,756</p> 			</td> 			<td> 			<p>8.458.923,777</p> 			</td> 			<td> 			<p>56º44'40"</p> 			</td> 			<td> 			<p>24,46 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>187.366,210</p> 			</td> 			<td> 			<p>8.458.937,190</p> 			</td> 			<td> 			<p>171º42'47"</p> 			</td> 			<td> 			<p>21,92 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>187.369,369</p> 			</td> 			<td> 			<p>8.458.915,501</p> 			</td> 			<td> 			<p>242º47'36"</p> 			</td> 			<td> 			<p>15,29 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>187.355,768</p> 			</td> 			<td> 			<p>8.458.908,509</p> 			</td> 			<td> 			<p>326º44'42"</p> 			</td> 			<td> 			<p>18,26 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 381,83m²<br> 			Perímetro: 79,93m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD 50m³<br>MUNICÍPIO: Livramento de Nossa Senhora - Bahia<br>LOCALIDADE: Fazenda Salobo, na localidade Iguatemi</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>187.345,756</td><td>8.458.923,777</td><td>56º44'40"</td><td>24,46</td></tr>
+<tr><td>C2</td><td>C3</td><td>187.366,210</td><td>8.458.937,190</td><td>171º42'47"</td><td>21,92</td></tr>
+<tr><td>C3</td><td>C4</td><td>187.369,369</td><td>8.458.915,501</td><td>242º47'36"</td><td>15,29</td></tr>
+<tr><td>C4</td><td>C1</td><td>187.355,768</td><td>8.458.908,509</td><td>326º44'42"</td><td>18,26</td></tr>
+<tr><td colspan="6">Área: 381,83m²<br>Perímetro: 79,93m</td></tr>
+</table>

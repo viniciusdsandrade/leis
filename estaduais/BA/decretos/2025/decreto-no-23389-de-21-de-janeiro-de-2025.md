@@ -43,4 +43,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Emissário Final<br> 			MUNICÍPIO: Capim Grosso - Bahia<br> 			LOCALIDADE: Fazenda Tapiroroca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>387.940,750</p> 			</td> 			<td> 			<p>8.746.930,350</p> 			</td> 			<td> 			<p>154°14'40"</p> 			</td> 			<td> 			<p>36,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>387.956,570</p> 			</td> 			<td> 			<p>8.746.897,560</p> 			</td> 			<td> 			<p>146°16'56"</p> 			</td> 			<td> 			<p>45,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>387.982,050</p> 			</td> 			<td> 			<p>8.746.859,380</p> 			</td> 			<td> 			<p>237°50'12"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>387.977,820</p> 			</td> 			<td> 			<p>8.746.856,720</p> 			</td> 			<td> 			<p>326°18'36"</p> 			</td> 			<td> 			<p>46,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>387.952,240</p> 			</td> 			<td> 			<p>8.746.895,090</p> 			</td> 			<td> 			<p>334°12'51"</p> 			</td> 			<td> 			<p>36,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>387.936,220</p> 			</td> 			<td> 			<p>8.746.928,250</p> 			</td> 			<td> 			<p>65°07'43"</p> 			</td> 			<td> 			<p>4,99</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 411,76m²<br> 			Perímetro: 175,25m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Emissário Final<br>MUNICÍPIO: Capim Grosso - Bahia<br>LOCALIDADE: Fazenda Tapiroroca</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>387.940,750</td><td>8.746.930,350</td><td>154°14'40"</td><td>36,41</td></tr>
+<tr><td>V2</td><td>V3</td><td>387.956,570</td><td>8.746.897,560</td><td>146°16'56"</td><td>45,90</td></tr>
+<tr><td>V3</td><td>V4</td><td>387.982,050</td><td>8.746.859,380</td><td>237°50'12"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>387.977,820</td><td>8.746.856,720</td><td>326°18'36"</td><td>46,12</td></tr>
+<tr><td>V5</td><td>V6</td><td>387.952,240</td><td>8.746.895,090</td><td>334°12'51"</td><td>36,83</td></tr>
+<tr><td>V6</td><td>V1</td><td>387.936,220</td><td>8.746.928,250</td><td>65°07'43"</td><td>4,99</td></tr>
+<tr><td colspan="6">Área: 411,76m²<br>Perímetro: 175,25m</td></tr>
+</table>

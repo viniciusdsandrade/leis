@@ -41,4 +41,17 @@ Secretário de Desenvolvimento Urbano
 
 **ANEXO ÚNICO Coordenadas UTM, DATUM – SAD 69**
 
-<table> <tbody> <tr> <td colspan="3"> <p>Poligonal 1 Área de 396,965m²</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>Coordenada Norte (Y)</p> </td> <td> <p>Coordenada Leste (X)</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>8575432,801</p> </td> <td> <p>574024,769</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>8575422,514</p> </td> <td> <p>574022,830</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>8575430,546</p> </td> <td> <p>573985,154</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>8575440,523</p> </td> <td> <p>573987,123</p> </td> </tr> <tr> <td colspan="3"> <p>Poligonal 2 Área de 327,395m²</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>Coordenada Norte (Y)</p> </td> <td> <p>Coordenada Leste (X)</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>8575513,673</p> </td> <td> <p>574002,266</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>8575494,255</p> </td> <td> <p>573976,044</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>8575501,983</p> </td> <td> <p>573969,656</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>8575521,406</p> </td> <td> <p>573995,771</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">Poligonal 1 Área de 396,965m²</td></tr>
+<tr><td>PONTOS</td><td>Coordenada Norte (Y)</td><td>Coordenada Leste (X)</td></tr>
+<tr><td>01</td><td>8575432,801</td><td>574024,769</td></tr>
+<tr><td>02</td><td>8575422,514</td><td>574022,830</td></tr>
+<tr><td>03</td><td>8575430,546</td><td>573985,154</td></tr>
+<tr><td>04</td><td>8575440,523</td><td>573987,123</td></tr>
+<tr><td colspan="3">Poligonal 2 Área de 327,395m²</td></tr>
+<tr><td>PONTOS</td><td>Coordenada Norte (Y)</td><td>Coordenada Leste (X)</td></tr>
+<tr><td>05</td><td>8575513,673</td><td>574002,266</td></tr>
+<tr><td>06</td><td>8575494,255</td><td>573976,044</td></tr>
+<tr><td>07</td><td>8575501,983</td><td>573969,656</td></tr>
+<tr><td>08</td><td>8575521,406</td><td>573995,771</td></tr>
+</table>

@@ -17,7 +17,9 @@ PORTARIA Nº 00038381 DE 08 DE MAIO DE 2019
 
 O(A) Chefe de Gabinete do Governador do(a) GABINETE DO GOVERNADOR - GAB GOV, no uso de suas atribuições e tendo em vista o disposto no(a) art. 116 da Lei nº 6.677, de 26 de setembro de 1994, resolve averbar, nos registros funcionais do(s) servidor(es) do Quadro de Pessoal do(a) GABINETE DO GOVERNADOR, o tempo de serviço prestado à Administração Pública:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Órgão</p> 			</td> 			<td> 			<p>Poder/Esfera</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 92008525</p> 			</td> 			<td> 			<p> BETANIA DE CARVALHO CAMERA</p> 			</td> 			<td> 			<p> Coordenador I</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> 15.02.2008</p> 			</td> 			<td> 			<p> 31.03.2015</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim |
+| --- | --- | --- | --- | --- | --- | --- |
+| 92008525 | BETANIA DE CARVALHO CAMERA | Coordenador I |  |  | 15.02.2008 | 31.03.2015 |
 
 Finalidade:
 

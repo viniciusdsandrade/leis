@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada<br> 			MUNICÍPIO: Caetité - Bahia<br> 			LOCALIDADE: Sítio Lagoa do Barro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>785.128,715</p> 			</td> 			<td> 			<p>8.467.437,293</p> 			</td> 			<td> 			<p>17[º]49'28"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>785.134,837</p> 			</td> 			<td> 			<p>8.467.456,333</p> 			</td> 			<td> 			<p>107[º]49'28"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>785.153,877</p> 			</td> 			<td> 			<p>8.467.450,211</p> 			</td> 			<td> 			<p>197[º]49'28"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>785.147,755</p> 			</td> 			<td> 			<p>8.467.431,171</p> 			</td> 			<td> 			<p>287[º]49'28"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada<br>MUNICÍPIO: Caetité - Bahia<br>LOCALIDADE: Sítio Lagoa do Barro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>785.128,715</td><td>8.467.437,293</td><td>17[º]49'28"</td><td>20,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>785.134,837</td><td>8.467.456,333</td><td>107[º]49'28"</td><td>20,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>785.153,877</td><td>8.467.450,211</td><td>197[º]49'28"</td><td>20,00</td></tr>
+<tr><td>C4</td><td>C1</td><td>785.147,755</td><td>8.467.431,171</td><td>287[º]49'28"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

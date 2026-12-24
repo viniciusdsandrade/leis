@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados no Ministério Público, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>NAT. DA</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR DO</p>   </td>   <td>   <p>VALOR DA</p>   </td>  </tr>  <tr>   <td>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACRÉSC. CR$</p>   </td>   <td>   <p>REDUÇÃO CR$</p>   </td>  </tr>  <tr>   <td>   <p>08.02</p>   </td>   <td>   <p>02070212.004</p>   </td>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>30.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>35.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>35.000.000,00</p>   </td>   <td>   <p>35.000.000,00</p>   </td>  </tr> </table>
+| UNIDADE | PROJETO | NAT. DA | FONTE DE | VALOR DO | VALOR DA |
+| --- | --- | --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDADE | DESPESA | RECURSOS | ACRÉSC. CR$ | REDUÇÃO CR$ |
+| 08.02 | 02070212.004 | 3.1.90.09 | 00 | 5.000.000,00 |  |
+|  |  | 3.1.90.13 | 00 | 30.000.000,00 |  |
+|  |  | 3.1.90.11 | 00 |  | 35.000.000,00 |
+|  |  |  | TOTAL | 35.000.000,00 | 35.000.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

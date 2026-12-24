@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-F<br> 			MUNICÍPIO: Serrinha - Bahia<br> 			LOCALIDADE: Avenida Antônio Carlos Magalhães, s/n, Bairro Cidade Nova</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>499.580,4499</p> 			</td> 			<td> 			<p>8.707.971,8346</p> 			</td> 			<td> 			<p>353°02'23"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>499.578,0262</p> 			</td> 			<td> 			<p>8.707.991,6872</p> 			</td> 			<td> 			<p>83°02'23"</p> 			</td> 			<td> 			<p>25,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>499.602,8420</p> 			</td> 			<td> 			<p>8.707.994,7167</p> 			</td> 			<td> 			<p>173°02'23"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>499.605,2656</p> 			</td> 			<td> 			<p>8.707.974,8641</p> 			</td> 			<td> 			<p>263°02'23"</p> 			</td> 			<td> 			<p>25,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 500,00m²<br> 			Perímetro: 90,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-F<br>MUNICÍPIO: Serrinha - Bahia<br>LOCALIDADE: Avenida Antônio Carlos Magalhães, s/n, Bairro Cidade Nova</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>499.580,4499</td><td>8.707.971,8346</td><td>353°02'23"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>499.578,0262</td><td>8.707.991,6872</td><td>83°02'23"</td><td>25,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>499.602,8420</td><td>8.707.994,7167</td><td>173°02'23"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>499.605,2656</td><td>8.707.974,8641</td><td>263°02'23"</td><td>25,00</td></tr>
+<tr><td colspan="6">Área: 500,00m²<br>Perímetro: 90,00m</td></tr>
+</table>

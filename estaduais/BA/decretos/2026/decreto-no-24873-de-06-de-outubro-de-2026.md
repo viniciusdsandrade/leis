@@ -43,4 +43,13 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Booster<br> 			MUNICÍPIO: Seabra - Bahia<br> 			LOCALIDADE: Fazenda Lagoa Grande</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 			<td> 			<p>Azimute </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>198.919,87</p> 			</td> 			<td> 			<p>8.624.173,98</p> 			</td> 			<td> 			<p>27,28</p> 			</td> 			<td> 			<p>98°30'58"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>198.946,85</p> 			</td> 			<td> 			<p>8.624.169,94</p> 			</td> 			<td> 			<p>9,69</p> 			</td> 			<td> 			<p>188°46'56"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>198.945,37</p> 			</td> 			<td> 			<p>8.624.160,36</p> 			</td> 			<td> 			<p>9,04</p> 			</td> 			<td> 			<p>242°57'11"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>198.937,32</p> 			</td> 			<td> 			<p>8.624.156,25</p> 			</td> 			<td> 			<p>19,96</p> 			</td> 			<td> 			<p>278°29'58"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>198.917,58</p> 			</td> 			<td> 			<p>8.624.159,20</p> 			</td> 			<td> 			<p>14,96</p> 			</td> 			<td> 			<p>8°48'26"</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 388,70m²<br> 			Perímetro: 80,93m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Booster<br>MUNICÍPIO: Seabra - Bahia<br>LOCALIDADE: Fazenda Lagoa Grande</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Dist. (m)</td><td>Azimute</td></tr>
+<tr><td>V1</td><td>V2</td><td>198.919,87</td><td>8.624.173,98</td><td>27,28</td><td>98°30'58"</td></tr>
+<tr><td>V2</td><td>V3</td><td>198.946,85</td><td>8.624.169,94</td><td>9,69</td><td>188°46'56"</td></tr>
+<tr><td>V3</td><td>V4</td><td>198.945,37</td><td>8.624.160,36</td><td>9,04</td><td>242°57'11"</td></tr>
+<tr><td>V4</td><td>V5</td><td>198.937,32</td><td>8.624.156,25</td><td>19,96</td><td>278°29'58"</td></tr>
+<tr><td>V5</td><td>V1</td><td>198.917,58</td><td>8.624.159,20</td><td>14,96</td><td>8°48'26"</td></tr>
+<tr><td colspan="6">Área: 388,70m²<br>Perímetro: 80,93m</td></tr>
+</table>

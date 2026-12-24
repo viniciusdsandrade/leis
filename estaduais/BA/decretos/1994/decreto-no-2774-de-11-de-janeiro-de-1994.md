@@ -22,7 +22,16 @@ D E C R E T A
 
 **Art. 1º** - Fica aprovado para o exercício de 1994, na conformidade dos quadros anexos que integram este Decreto, os Planos de Aplicação de Recursos dos Fundos seguintes:
 
-<table>  <tr>   <td>   <p>ANEXO </p>   </td>   <td>   <p>DISCRIMINAÇÃO</p>   </td>  </tr>  <tr>   <td>   <p>I</p>   </td>   <td>   <p>FUNDO DE ASSISTÊNCIA EDUCACIONAL - FAED, aprovado pelo   Decreto nº 2.033, de 05/03/93.</p>   </td>  </tr>  <tr>   <td>   <p>II</p>   </td>   <td>   <p>FUNDO DE RECURSOS PARA O MEIO AMBIENTE - FERFA,   aprovado pelo Decreto nº 1.875, de 29/01/93.</p>   </td>  </tr>  <tr>   <td>   <p>III</p>   </td>   <td>   <p>FUNDO ESPECIAL DE EQUIPAMENTOS DA REGIÃO METROPOLITANA   DE SALVADOR - FEREM, aprovado pelo Decreto nº 1.883, de 01/02/93.</p>   </td>  </tr>  <tr>   <td>   <p>IV</p>   </td>   <td>   <p>FUNDO ESPECIAL DE REEQUIPAMENTO POLICIAL  FUNRESPOL,   aprovado pelo Decreto nº 1.924, de 01/03/93.</p>   </td>  </tr>  <tr>   <td>   <p>V</p>   </td>   <td>   <p>FUNDO DE DESENVOLVIMENTO SOCIAL E ECONÔMICO - FUNDESE,   aprovado pelo Decreto nº 2.026, de 01/04/93.</p>   </td>  </tr>  <tr>   <td>   <p>VI</p>   </td>   <td>   <p>FUNDO DE PROMOÇÃO AO DESENVOLVIMENTO INDUSTRIAL -   PROIND, aprovado pelo Decreto nº 2.026, de 01/04/93.</p>   </td>  </tr>  <tr>   <td>   <p>VII</p>   </td>   <td>   <p>FUNDO DE DEFESA DA ECONOMIA BAIANA - FUNDECON, aprovado   pelo Decreto nº 2.026, de 01/04/93.</p>   </td>  </tr>  <tr>   <td>   <p>VIII</p>   </td>   <td>   <p>FUNDO DE PROMOÇÃO DO DESENVOLVIMENTO DA MICROEMPRESA NO   ESTADO DA BAHIA - FUNDOMICRO, aprovado pelo Decreto nº 2.026, de 01/04/93.</p>   </td>  </tr> </table>
+| ANEXO | DISCRIMINAÇÃO |
+| --- | --- |
+| I | FUNDO DE ASSISTÊNCIA EDUCACIONAL - FAED, aprovado pelo Decreto nº 2.033, de 05/03/93. |
+| II | FUNDO DE RECURSOS PARA O MEIO AMBIENTE - FERFA, aprovado pelo Decreto nº 1.875, de 29/01/93. |
+| III | FUNDO ESPECIAL DE EQUIPAMENTOS DA REGIÃO METROPOLITANA DE SALVADOR - FEREM, aprovado pelo Decreto nº 1.883, de 01/02/93. |
+| IV | FUNDO ESPECIAL DE REEQUIPAMENTO POLICIAL FUNRESPOL, aprovado pelo Decreto nº 1.924, de 01/03/93. |
+| V | FUNDO DE DESENVOLVIMENTO SOCIAL E ECONÔMICO - FUNDESE, aprovado pelo Decreto nº 2.026, de 01/04/93. |
+| VI | FUNDO DE PROMOÇÃO AO DESENVOLVIMENTO INDUSTRIAL - PROIND, aprovado pelo Decreto nº 2.026, de 01/04/93. |
+| VII | FUNDO DE DEFESA DA ECONOMIA BAIANA - FUNDECON, aprovado pelo Decreto nº 2.026, de 01/04/93. |
+| VIII | FUNDO DE PROMOÇÃO DO DESENVOLVIMENTO DA MICROEMPRESA NO ESTADO DA BAHIA - FUNDOMICRO, aprovado pelo Decreto nº 2.026, de 01/04/93. |
 
 **Art. 2º** - Este Decreto vigora de 01 de janeiro a 31 de dezembro do corrente ano.
 

@@ -42,12 +42,57 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO I</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</p> <p>MUNICÍPIO: UAUÁ</p> <p>LOCALIDADE: ARRAIAL</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td colspan="2"> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8882412,32</p> </td> <td colspan="2"> <p>459602,65</p> </td> <td> <p>90º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8882412,32</p> </td> <td colspan="2"> <p>459609,65</p> </td> <td> <p>180º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8882405,32</p> </td> <td colspan="2"> <p>459609,65</p> </td> <td> <p>270º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8882405,32</p> </td> <td colspan="2"> <p>459602,65</p> </td> <td> <p>360º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="4"> <p>Perímetro = 28.00m</p> </td> <td colspan="3"> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: UAUÁ<br>LOCALIDADE: ARRAIAL<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8882412,32</td><td colspan="2">459602,65</td><td>90º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8882412,32</td><td colspan="2">459609,65</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8882405,32</td><td colspan="2">459609,65</td><td>270º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8882405,32</td><td colspan="2">459602,65</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td colspan="4">Perímetro = 28.00m</td><td colspan="3">Área total = 49.00m² - 0.00490ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO II</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: LOCAÇÃO DOS RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÃO</p> <p>MUNICÍPIO: UAUÁ</p> <p>LOCALIDADE: ARRAIAL</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 33º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td colspan="2"> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8882812,36</p> </td> <td colspan="2"> <p>460338,05</p> </td> <td> <p>90º 00' 00"</p> </td> <td> <p>14.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8882812,36</p> </td> <td colspan="2"> <p>460352,05</p> </td> <td> <p>180º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8882805,36</p> </td> <td colspan="2"> <p>460352,05</p> </td> <td> <p>270º 00' 00"</p> </td> <td> <p>14.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8882805,36</p> </td> <td colspan="2"> <p>460338,05</p> </td> <td> <p>360º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="4"> <p>Perímetro = 42.00m</p> </td> <td colspan="3"> <p>Área total = 98.00m² - 0.00980ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DOS RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÃO<br>MUNICÍPIO: UAUÁ<br>LOCALIDADE: ARRAIAL<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 33º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8882812,36</td><td colspan="2">460338,05</td><td>90º 00' 00"</td><td>14.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8882812,36</td><td colspan="2">460352,05</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8882805,36</td><td colspan="2">460352,05</td><td>270º 00' 00"</td><td>14.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8882805,36</td><td colspan="2">460338,05</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td colspan="4">Perímetro = 42.00m</td><td colspan="3">Área total = 98.00m² - 0.00980ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO III</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</p> <p>MUNICÍPIO: UAUÁ</p> <p>LOCALIDADE: SERROTE DA ONÇA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td colspan="2"> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8880313,42</p> </td> <td colspan="2"> <p>458570,27</p> </td> <td> <p>90º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8880313,42</p> </td> <td colspan="2"> <p>458577,27</p> </td> <td> <p>180º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8880306,42</p> </td> <td colspan="2"> <p>458577,27</p> </td> <td> <p>270º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8880306,42</p> </td> <td colspan="2"> <p>458570,27</p> </td> <td> <p>360º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="4"> <p>Perímetro = 28.00m</p> </td> <td colspan="3"> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA<br>MUNICÍPIO: UAUÁ<br>LOCALIDADE: SERROTE DA ONÇA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8880313,42</td><td colspan="2">458570,27</td><td>90º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8880313,42</td><td colspan="2">458577,27</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8880306,42</td><td colspan="2">458577,27</td><td>270º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8880306,42</td><td colspan="2">458570,27</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td colspan="4">Perímetro = 28.00m</td><td colspan="3">Área total = 49.00m² - 0.00490ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO IV</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</p> <p>MUNICÍPIO: UAUÁ</p> <p>LOCALIDADE: SERROTE DA ONÇA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td colspan="2"> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8880220,13</p> </td> <td colspan="2"> <p>457605,82</p> </td> <td> <p>90º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8880220,13</p> </td> <td colspan="2"> <p>457612,82</p> </td> <td> <p>180º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8880213,13</p> </td> <td colspan="2"> <p>457612,82</p> </td> <td> <p>270º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8880213,13</p> </td> <td colspan="2"> <p>457605,82</p> </td> <td> <p>360º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="4"> <p>Perímetro = 28.00m</p> </td> <td colspan="3"> <p>Área total = 49.00m² - 0.00490ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO<br>MUNICÍPIO: UAUÁ<br>LOCALIDADE: SERROTE DA ONÇA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8880220,13</td><td colspan="2">457605,82</td><td>90º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8880220,13</td><td colspan="2">457612,82</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8880213,13</td><td colspan="2">457612,82</td><td>270º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8880213,13</td><td colspan="2">457605,82</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td colspan="4">Perímetro = 28.00m</td><td colspan="3">Área total = 49.00m² - 0.00490ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p>ANEXO V</p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: LOCAÇÃO DOS RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÂO</p> <p>MUNICÍPIO: UAUÁ</p> <p>LOCALIDADE: SERROTE DA ONÇA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td colspan="2"> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8880220,14</p> </td> <td colspan="2"> <p>457605,25</p> </td> <td> <p>90º 00' 00"</p> </td> <td> <p>14.00 m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8880220,14</p> </td> <td colspan="2"> <p>457619,25</p> </td> <td> <p>180º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8880213,14</p> </td> <td colspan="2"> <p>457619,25</p> </td> <td> <p>270º 00' 00"</p> </td> <td> <p>14.00 m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8880213,14</p> </td> <td colspan="2"> <p>457605,25</p> </td> <td> <p>360º 00' 00"</p> </td> <td> <p>7.00 m</p> </td> </tr> <tr> <td colspan="4"> <p>Perímetro = 42.00m</p> </td> <td colspan="3"> <p>Área total = 98.00m² - 0.00980ha</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7">ANEXO V<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: LOCAÇÃO DOS RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÂO<br>MUNICÍPIO: UAUÁ<br>LOCALIDADE: SERROTE DA ONÇA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td colspan="2">Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8880220,14</td><td colspan="2">457605,25</td><td>90º 00' 00"</td><td>14.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8880220,14</td><td colspan="2">457619,25</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8880213,14</td><td colspan="2">457619,25</td><td>270º 00' 00"</td><td>14.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8880213,14</td><td colspan="2">457605,25</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td colspan="4">Perímetro = 42.00m</td><td colspan="3">Área total = 98.00m² - 0.00980ha</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

@@ -44,4 +44,13 @@ Secretário do Meio Ambiente
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RAD - RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO 200m³</p> <p>MUNICÍPIO: RIBEIRA DO POMBAL</p> <p>COMARCA: PAU FERRO</p> <p>DATUM: SIRGAS 2000</p> <p>MERID. CENTRAL: 39º W</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8821297.00</p> </td> <td> <p>567877.00</p> </td> <td> <p>100º37'11"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8821291.00</p> </td> <td> <p>567909.00</p> </td> <td> <p>190º37'13"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8821261.00</p> </td> <td> <p>567903.00</p> </td> <td> <p>280º37'11"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8821267.00</p> </td> <td> <p>567871.00</p> </td> <td> <p>10º37'13"</p> </td> <td> <p>30,00</p> </td> </tr> <tr> <td colspan="2"> <p>Perímetro: 120,00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="3"> <p>Área Total: 900,00m²  0,0900Ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RAD - RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO 200m³<br>MUNICÍPIO: RIBEIRA DO POMBAL<br>COMARCA: PAU FERRO<br>DATUM: SIRGAS 2000<br>MERID. CENTRAL: 39º W</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8821297.00</td><td>567877.00</td><td>100º37'11"</td><td>30,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8821291.00</td><td>567909.00</td><td>190º37'13"</td><td>30,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8821261.00</td><td>567903.00</td><td>280º37'11"</td><td>30,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8821267.00</td><td>567871.00</td><td>10º37'13"</td><td>30,00</td></tr>
+<tr><td colspan="2">Perímetro: 120,00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área Total: 900,00m² 0,0900Ha</td><td></td><td></td><td></td></tr>
+</table>

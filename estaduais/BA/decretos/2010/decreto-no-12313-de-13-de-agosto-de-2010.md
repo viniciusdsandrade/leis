@@ -88,7 +88,9 @@ XIII - a descrição da coluna "MERCADORIA" do subitem 14.2 do Anexo 88 (Prot. I
 
 XIV - o item 160 do Anexo 93 (Conv. ICMS 96/10):
 
-<table> <tbody> <tr> <td> <p>ITENS</p> </td> <td> <p>NBM/SH</p> </td> <td> <p>EQUIPAMENTOS E INSUMOS</p> </td> </tr> <tr> <td> <p>160</p> </td> <td> <p>9021.39.30</p> </td> <td> <p>Enxerto arterial tubular inorgânico.</p> </td> </tr> </tbody> </table>
+| ITENS | NBM/SH | EQUIPAMENTOS E INSUMOS |
+| --- | --- | --- |
+| 160 | 9021.39.30 | Enxerto arterial tubular inorgânico. |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, os seguintes dispositivos:
 
@@ -136,7 +138,9 @@ VIII - o § 2º ao art. 897-B, renumerando seu parágrafo único para § 1º (Aj
 
 IX - o item 22-A ao Anexo 86, produzindo efeitos a partir de 01/09/2010 (Prot. ICMS 97/10):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. Ajustada</p> </td> </tr> <tr> <td> <p>22-A</p> </td> <td> <p>PEÇAS, COMPONENTES E ACESSÓRIOS PARA VEÍCULOS AUTOMOTORES</p> </td> <td> <p>Protocolo ICMS 97/10</p> </td> <td> <p>AC, AL, AP, BA, MA, MT,  PB, PR, PE, PI RN, RR, SE e TO</p> </td> <td> <p>Ver <em>caput</em> e § 1º da cláusula segunda do protocolo 97/10</p> </td> <td> <p>Ver § § 2º e 3º da cláusula segunda do protocolo 97/10.</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. Ajustada |
+| --- | --- | --- | --- | --- | --- |
+| 22-A | PEÇAS, COMPONENTES E ACESSÓRIOS PARA VEÍCULOS AUTOMOTORES | Protocolo ICMS 97/10 | AC, AL, AP, BA, MA, MT, PB, PR, PE, PI RN, RR, SE e TO | Ver *caput* e § 1º da cláusula segunda do protocolo 97/10 | Ver § § 2º e 3º da cláusula segunda do protocolo 97/10. |
 
 **Art. 3º** - Fica acrescentado o inciso XC ao caput do art. 3 º do , de setembro de 1997, com a seguinte redação:
 

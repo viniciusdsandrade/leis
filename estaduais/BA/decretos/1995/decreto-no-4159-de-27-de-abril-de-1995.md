@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais indicados, que declararam a Situação de Emergência nos respectivos Municípios:
 
-<table>  <tr>   <td>   <p>Aramari</p>   </td>   <td>   <p>Dec. nº - 06/95</p>   </td>  </tr>  <tr>   <td>   <p>Caculé</p>   </td>   <td>   <p>Dec. nº - 74/95</p>   </td>  </tr>  <tr>   <td>   <p>Dom Basílio</p>   </td>   <td>   <p>Dec. nº - 02/95</p>   </td>  </tr>  <tr>   <td>   <p>Euclides da Cunha</p>   </td>   <td>   <p>Dec. nº - 002/95</p>   </td>  </tr>  <tr>   <td>   <p>Manoel Vitorino</p>   </td>   <td>   <p>Dec. nº - 09/95</p>   </td>  </tr> </table>
+| Aramari | Dec. nº - 06/95 |
+| --- | --- |
+| Caculé | Dec. nº - 74/95 |
+| Dom Basílio | Dec. nº - 02/95 |
+| Euclides da Cunha | Dec. nº - 002/95 |
+| Manoel Vitorino | Dec. nº - 09/95 |
 
 **Art. 2º** - Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário..
 

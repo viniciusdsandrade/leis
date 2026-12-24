@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br> 			IMÓVEL: Rede Coletora de Esgoto - Bacia B<br> 			MUNICÍPIO: Rio do Antônio - Bahia<br> 			LOCALIDADE: Av. Engenheiro Emmanoel Dórea</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>    815.307,3940 </p> 			</td> 			<td> 			<p>  8.404.491,9570 </p> 			</td> 			<td> 			<p>85°49'24"</p> 			</td> 			<td> 			<p>     4,01 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>    815.311,3940 </p> 			</td> 			<td> 			<p>  8.404.492,2491 </p> 			</td> 			<td> 			<p>186°23'32"</p> 			</td> 			<td> 			<p>   20,29 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>    815.309,1350 </p> 			</td> 			<td> 			<p>  8.404.472,0850 </p> 			</td> 			<td> 			<p>270°02'34"</p> 			</td> 			<td> 			<p>     4,03 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>    815.305,1090 </p> 			</td> 			<td> 			<p>  8.404.472,0880 </p> 			</td> 			<td> 			<p>6°33'37"</p> 			</td> 			<td> 			<p>   20,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 80,00m²<br> 			Perímetro: 48,33m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br>IMÓVEL: Rede Coletora de Esgoto - Bacia B<br>MUNICÍPIO: Rio do Antônio - Bahia<br>LOCALIDADE: Av. Engenheiro Emmanoel Dórea</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>815.307,3940</td><td>8.404.491,9570</td><td>85°49'24"</td><td>4,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>815.311,3940</td><td>8.404.492,2491</td><td>186°23'32"</td><td>20,29</td></tr>
+<tr><td>V3</td><td>V4</td><td>815.309,1350</td><td>8.404.472,0850</td><td>270°02'34"</td><td>4,03</td></tr>
+<tr><td>V4</td><td>V1</td><td>815.305,1090</td><td>8.404.472,0880</td><td>6°33'37"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 80,00m²<br>Perímetro: 48,33m</td></tr>
+</table>

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Extravasor<br> 			MUNICÍPIO: Barra do Choça - Bahia<br> 			LOCALIDADE: Fazenda Barra do Choça</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>330.374,840 </p> 			</td> 			<td> 			<p>8.357.332,880 </p> 			</td> 			<td> 			<p>77º29'18"</p> 			</td> 			<td> 			<p>47,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>330.420,940 </p> 			</td> 			<td> 			<p>8.357.343,110 </p> 			</td> 			<td> 			<p>347º16'19"</p> 			</td> 			<td> 			<p>4,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>330.419,840 </p> 			</td> 			<td> 			<p>8.357.347,980 </p> 			</td> 			<td> 			<p>257º29'25"</p> 			</td> 			<td> 			<p>45,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>330.375,400 </p> 			</td> 			<td> 			<p>8.357.338,120 </p> 			</td> 			<td> 			<p>186º06'00"</p> 			</td> 			<td> 			<p>5,27</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 231,55m²<br> 			Perímetro: 103,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Extravasor<br>MUNICÍPIO: Barra do Choça - Bahia<br>LOCALIDADE: Fazenda Barra do Choça</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>330.374,840</td><td>8.357.332,880</td><td>77º29'18"</td><td>47,22</td></tr>
+<tr><td>V2</td><td>V3</td><td>330.420,940</td><td>8.357.343,110</td><td>347º16'19"</td><td>4,99</td></tr>
+<tr><td>V3</td><td>V4</td><td>330.419,840</td><td>8.357.347,980</td><td>257º29'25"</td><td>45,52</td></tr>
+<tr><td>V4</td><td>V1</td><td>330.375,400</td><td>8.357.338,120</td><td>186º06'00"</td><td>5,27</td></tr>
+<tr><td colspan="6">Área: 231,55m²<br>Perímetro: 103,00m</td></tr>
+</table>

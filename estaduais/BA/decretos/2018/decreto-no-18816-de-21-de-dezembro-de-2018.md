@@ -42,4 +42,13 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Reservatório Apoiado de Distribuição<br> MUNICÍPIO: Brumado - Bahia<br> LOCALIDADE: Fazenda Pé do Morro.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p><strong>Vante</strong></p> </td> <td> <p><strong>Coord. Norte (m)</strong></p> </td> <td> <p><strong>Coord. Este (m)</strong></p> </td> <td> <p><strong>Azimute</strong></p> </td> <td> <p><strong>Dist. (m)</strong></p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.429.170,613</p> </td> <td> <p>177.614,791</p> </td> <td> <p>280°45'55,7143"</p> </td> <td> <p>16,31</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.429.173,661</p> </td> <td> <p>177.598,759</p> </td> <td> <p>359°58'16,8676"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.429.193,661</p> </td> <td> <p>177.598,749</p> </td> <td> <p>101°22'04,067"</p> </td> <td> <p>20,39</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C5</p> </td> <td> <p>8.429.189,642</p> </td> <td> <p>177.618,739</p> </td> <td> <p>179°56'31,4801"</p> </td> <td> <p>19,78</p> </td> </tr> <tr> <td> <p>C5</p> </td> <td> <p>C1</p> </td> <td> <p>8.429.169,858</p> </td> <td> <p>177.618,759</p> </td> <td> <p>280°45'54,9183"</p> </td> <td> <p>4,03</p> </td> </tr> <tr> <td colspan="6"> <p>Área = 397,68m²<br> Perímetro = 80,53m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição<br>MUNICÍPIO: Brumado - Bahia<br>LOCALIDADE: Fazenda Pé do Morro.</td></tr>
+<tr><td>Estação</td><td><strong>Vante</strong></td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Este (m)</strong></td><td><strong>Azimute</strong></td><td><strong>Dist. (m)</strong></td></tr>
+<tr><td>C1</td><td>C2</td><td>8.429.170,613</td><td>177.614,791</td><td>280°45'55,7143"</td><td>16,31</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.429.173,661</td><td>177.598,759</td><td>359°58'16,8676"</td><td>20,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.429.193,661</td><td>177.598,749</td><td>101°22'04,067"</td><td>20,39</td></tr>
+<tr><td>C4</td><td>C5</td><td>8.429.189,642</td><td>177.618,739</td><td>179°56'31,4801"</td><td>19,78</td></tr>
+<tr><td>C5</td><td>C1</td><td>8.429.169,858</td><td>177.618,759</td><td>280°45'54,9183"</td><td>4,03</td></tr>
+<tr><td colspan="6">Área = 397,68m²<br>Perímetro = 80,53m</td></tr>
+</table>

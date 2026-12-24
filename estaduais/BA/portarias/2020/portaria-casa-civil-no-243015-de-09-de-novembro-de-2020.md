@@ -17,7 +17,9 @@ PORTARIA Nº 00243015 DE 09 DE NOVEMBRO DE 2020
 
 **O(A) SECRETÁRIO DE ESTADO DO(A) CASA CIVIL - CASA CIVIL**, no uso das suas atribuições, resolve exonerar, a pedido, com base no(a) art. 44, I, e art. 47, da Lei nº 6.677, de 26 de setembro de 1994, o(s) servidor(es) abaixo relacionado(s):
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Matrícula</strong></p> 			</td> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 			<td> 			<p><strong>Símbolo</strong></p> 			</td> 			<td> 			<p><strong>Unidade</strong></p> 			</td> 			<td> 			<p><strong>Data Início</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 92035788 </p> 			</td> 			<td> 			<p> RODRIGO DIAS DE CARVALHO</p> 			</td> 			<td> 			<p>Coordenador IV</p> 			</td> 			<td> 			<p> DAI-5</p> 			</td> 			<td> 			<p>CHEFIA DE GABINETE</p> 			</td> 			<td> 			<p>05.11.2020</p> 			</td> 		</tr> 	</tbody> </table>
+| **Matrícula** | **Nome** | **Cargo** | **Símbolo** | **Unidade** | **Data Início** |
+| --- | --- | --- | --- | --- | --- |
+| 92035788 | RODRIGO DIAS DE CARVALHO | Coordenador IV | DAI-5 | CHEFIA DE GABINETE | 05.11.2020 |
 
 CARLOS MELLO
 

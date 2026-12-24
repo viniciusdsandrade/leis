@@ -47,4 +47,16 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 10.717,00m²<br> 			LOCALIDADE: Loteamento João Gualberto<br> 			MUNICÍPIO: Caculé - Bahia<br> 			Coordenadas CNEC</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.394.173,21</p> 			</td> 			<td> 			<p>798.096,63</p> 			</td> 			<td> 			<p>145º43'57"</p> 			</td> 			<td> 			<p>133,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.394.062,82</p> 			</td> 			<td> 			<p>798.171,84</p> 			</td> 			<td> 			<p>275º37'35"</p> 			</td> 			<td> 			<p>123,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.394.074,88</p> 			</td> 			<td> 			<p>798.049,38</p> 			</td> 			<td> 			<p>285º53'02"</p> 			</td> 			<td> 			<p>10,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.394.077,72</p> 			</td> 			<td> 			<p>798.039,42</p> 			</td> 			<td> 			<p>300º59'06"</p> 			</td> 			<td> 			<p>6,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>8.394.081,05</p> 			</td> 			<td> 			<p>798.033,88</p> 			</td> 			<td> 			<p>314º26'49"</p> 			</td> 			<td> 			<p>9,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>8.394.087,82</p> 			</td> 			<td> 			<p>798.026,97</p> 			</td> 			<td> 			<p>324º58'40"</p> 			</td> 			<td> 			<p>12,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V7</p> 			</td> 			<td> 			<p>8.394.098,37</p> 			</td> 			<td> 			<p>798.019,58</p> 			</td> 			<td> 			<p>333º40'47"</p> 			</td> 			<td> 			<p>44,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V8</p> 			</td> 			<td> 			<p>8.394.138,36</p> 			</td> 			<td> 			<p>797.999,80</p> 			</td> 			<td> 			<p>70º12'21"</p> 			</td> 			<td> 			<p>102,91</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro:443,536m<br> 			Área Total: 10.717,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 10.717,00m²<br>LOCALIDADE: Loteamento João Gualberto<br>MUNICÍPIO: Caculé - Bahia<br>Coordenadas CNEC</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>8.394.173,21</td><td>798.096,63</td><td>145º43'57"</td><td>133,58</td></tr>
+<tr><td>V2</td><td>8.394.062,82</td><td>798.171,84</td><td>275º37'35"</td><td>123,05</td></tr>
+<tr><td>V3</td><td>8.394.074,88</td><td>798.049,38</td><td>285º53'02"</td><td>10,36</td></tr>
+<tr><td>V4</td><td>8.394.077,72</td><td>798.039,42</td><td>300º59'06"</td><td>6,46</td></tr>
+<tr><td>V5</td><td>8.394.081,05</td><td>798.033,88</td><td>314º26'49"</td><td>9,67</td></tr>
+<tr><td>V6</td><td>8.394.087,82</td><td>798.026,97</td><td>324º58'40"</td><td>12,88</td></tr>
+<tr><td>V7</td><td>8.394.098,37</td><td>798.019,58</td><td>333º40'47"</td><td>44,62</td></tr>
+<tr><td>V8</td><td>8.394.138,36</td><td>797.999,80</td><td>70º12'21"</td><td>102,91</td></tr>
+<tr><td colspan="5">Perímetro:443,536m<br>Área Total: 10.717,00m²</td></tr>
+</table>

@@ -40,4 +40,10 @@ RUBENS VAZ DA COSTA
 
 SECRETÁRIO DA FAZENDA
 
-<table> <tbody> <tr> <td colspan="4"> <p>ANEXO<br> TABELA A QUE SE REFERE O ARTIGO 17, II, DO DECRETO Nº 2.487, DE 16/6/1989 E ATUALIZADA NOS TERMOS DO ARTIGO 1º DESTE DECRETO.</p> </td> </tr> <tr> <td> <p>GRAU DE PARENTESCO</p> </td> <td> <p>À PARTIR DE 3.085 BTN's a 61.700 BTN's</p> </td> <td> <p>ENTRE 61.700 e 617.000 BTN's</p> </td> <td> <p>ACIMA DE 617.000 BTN's</p> </td> </tr> <tr> <td> <p>Linha reta, cônjuges, entre irmãos</p> </td> <td> <p>4%</p> </td> <td> <p>6%</p> </td> <td> <p>10%</p> </td> </tr> <tr> <td> <p>Entre tios e sobrinhos; entre avós netos e entre primos irmãos</p> </td> <td> <p>8%</p> </td> <td> <p>10%</p> </td> <td> <p>15%</p> </td> </tr> <tr> <td> <p>Além do 5º grau e não parentes</p> </td> <td> <p>15%</p> </td> <td> <p>20%</p> </td> <td> <p>25%</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">ANEXO<br>TABELA A QUE SE REFERE O ARTIGO 17, II, DO DECRETO Nº 2.487, DE 16/6/1989 E ATUALIZADA NOS TERMOS DO ARTIGO 1º DESTE DECRETO.</td></tr>
+<tr><td>GRAU DE PARENTESCO</td><td>À PARTIR DE 3.085 BTN's a 61.700 BTN's</td><td>ENTRE 61.700 e 617.000 BTN's</td><td>ACIMA DE 617.000 BTN's</td></tr>
+<tr><td>Linha reta, cônjuges, entre irmãos</td><td>4%</td><td>6%</td><td>10%</td></tr>
+<tr><td>Entre tios e sobrinhos; entre avós netos e entre primos irmãos</td><td>8%</td><td>10%</td><td>15%</td></tr>
+<tr><td>Além do 5º grau e não parentes</td><td>15%</td><td>20%</td><td>25%</td></tr>
+</table>

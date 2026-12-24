@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço<br> 			MUNICÍPIO: Nova Viçosa – Bahia<br> 			LOCALIDADE: Fazenda Santo Onofre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>409.022,8700</p> 			</td> 			<td> 			<p>8.012.234,5100</p> 			</td> 			<td> 			<p>183°56'06"</p> 			</td> 			<td> 			<p>12,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>409.022,0168</p> 			</td> 			<td> 			<p>8.012.222,1069</p> 			</td> 			<td> 			<p>270°00'57"</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>409.018,0163</p> 			</td> 			<td> 			<p>8.012.222,1080</p> 			</td> 			<td> 			<p>3°56'14"</p> 			</td> 			<td> 			<p>13,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>409.018,9150</p> 			</td> 			<td> 			<p>8.012.235,1657</p> 			</td> 			<td> 			<p>99°24'49"</p> 			</td> 			<td> 			<p>4,01</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 50,93m²<br> 			Perímetro: 33,53m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço<br>MUNICÍPIO: Nova Viçosa – Bahia<br>LOCALIDADE: Fazenda Santo Onofre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>409.022,8700</td><td>8.012.234,5100</td><td>183°56'06"</td><td>12,43</td></tr>
+<tr><td>V2</td><td>V3</td><td>409.022,0168</td><td>8.012.222,1069</td><td>270°00'57"</td><td>4,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>409.018,0163</td><td>8.012.222,1080</td><td>3°56'14"</td><td>13,09</td></tr>
+<tr><td>V4</td><td>V1</td><td>409.018,9150</td><td>8.012.235,1657</td><td>99°24'49"</td><td>4,01</td></tr>
+<tr><td colspan="6">Área: 50,93m²<br>Perímetro: 33,53m</td></tr>
+</table>

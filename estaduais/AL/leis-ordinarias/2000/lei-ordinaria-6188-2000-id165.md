@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 **LEI N.º 6.188, DE 14 DE AGOSTO DE 2000.**
 
-<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><strong>ESTABELECE AS DIRETRIZES ORÇAMENTÁRIAS DO ESTADO DE ALAGOAS PARA O EXERCÍCIO FINANCEIRO DE 2001, NOS TERMOS DO ARTIGO 176, ß 2º, DA CONSTITUIÇÃO DO ESTADO DE ALAGOAS.</strong></p>       </td>     </tr>   </tbody> </table>
+**ESTABELECE AS DIRETRIZES ORÇAMENTÁRIAS DO ESTADO DE ALAGOAS PARA O EXERCÍCIO FINANCEIRO DE 2001, NOS TERMOS DO ARTIGO 176, ß 2º, DA CONSTITUIÇÃO DO ESTADO DE ALAGOAS.**
 
 **O GOVERNADOR DO ESTADO DE ALAGOAS**
 
@@ -261,14 +261,402 @@ Governador
 
 **R$ milhões correntes**
 
-<table>   <tbody>     <tr>       <td rowspan="2">         <p><strong>Discriminação</strong></p>       </td>       <td>         <p>2001</p>       </td>       <td>         <p>2002</p>       </td>       <td>         <p>2003</p>       </td>     </tr>     <tr>       <td>         <p>Valor</p>       </td>       <td>         <p>Valor</p>       </td>       <td>         <p>Valor</p>       </td>     </tr>     <tr>       <td>         <p>RECEITA TOTAL (*)</p>         <p><br></p>         <p>DESPESA TOTAL (*)</p>         <p><br></p>         <p>RESULTADO PRIMÁRIO</p>         <p><br></p>         <p>RESULTADO NOMINAL</p>         <p><br></p>         <p>MONTANTE DA DÍVIDA  PÚBLICA</p>       </td>       <td>         <p>1.223.598.328</p>         <p><br></p>         <p>1.073.058.480</p>         <p><br></p>         <p>150.539.848</p>         <p><br></p>         <p>13.457.848</p>         <p><br></p>         <p>1.601.875.000</p>         <p><br></p>       </td>       <td>         <p>1.314.548.391</p>         <p><br></p>         <p>1.110.615.527</p>         <p><br></p>         <p>203.932.864</p>         <p><br></p>         <p>22.264.864</p>         <p><br></p>         <p>1.563.136.000</p>         <p><br></p>       </td>       <td>         <p>1.405.436.267</p>         <p><br></p>         <p>1.143.993.993</p>         <p><br></p>         <p>261.442.274</p>         <p><br></p>         <p>88.607.274</p>         <p><br></p>         <p>1.522.226.000</p>       </td>     </tr>   </tbody> </table>
+<table>
+<tr><td rowspan="2"><strong>Discriminação</strong></td><td>2001</td><td>2002</td><td>2003</td></tr>
+<tr><td>Valor</td><td>Valor</td><td>Valor</td></tr>
+<tr><td>RECEITA TOTAL (*)<br>DESPESA TOTAL (*)<br>RESULTADO PRIMÁRIO<br>RESULTADO NOMINAL<br>MONTANTE DA DÍVIDA PÚBLICA</td><td>1.223.598.328<br>1.073.058.480<br>150.539.848<br>13.457.848<br>1.601.875.000</td><td>1.314.548.391<br>1.110.615.527<br>203.932.864<br>22.264.864<br>1.563.136.000</td><td>1.405.436.267<br>1.143.993.993<br>261.442.274<br>88.607.274<br>1.522.226.000</td></tr>
+</table>
 
 **R$ milhões correntes**
 
-<table>   <tbody>     <tr>       <td rowspan="2">         <p><strong>Discriminação</strong></p>       </td>       <td>         <p>1998</p>       </td>       <td>         <p>1999</p>       </td>       <td>         <p>2000</p>       </td>     </tr>     <tr>       <td>         <p>Valor</p>       </td>       <td>         <p>Valor</p>       </td>       <td>         <p>Valor</p>       </td>     </tr>     <tr>       <td>         <p><strong>RECEITA TOTAL (*)</strong></p>         <p><br></p>         <p>DESPESA TOTAL (*)</p>         <p><br></p>         <p>RESULTADO PRIMÁRIO</p>         <p><br></p>         <p>RESULTADO NOMINAL</p>         <p><br></p>         <p>MONTANTE DA DÍVIDA PÚBLICA</p>       </td>       <td>         <p>1.185.856.000</p>         <p><br></p>         <p>951.151.000</p>         <p><br></p>         <p>234.705.000</p>         <p><br></p>         <p>178.273.577</p>         <p><br></p>         <p>2.151.888.000</p>       </td>       <td>         <p>1.082.155.000</p>         <p><br></p>         <p>1.031.787.000</p>         <p><br></p>         <p>50.368.000</p>         <p><br></p>         <p>(60.001.000)</p>         <p><br></p>         <p>2.528.024.000</p>       </td>       <td>         <p>1.141.965.744</p>         <p><br></p>         <p>1.047.263.805</p>         <p><br></p>         <p>94.701.939</p>         <p><br></p>         <p>(35.976.061)</p>         <p><br></p>         <p>1.628.272.000</p>         <p><br></p>       </td>     </tr>   </tbody> </table>
+<table>
+<tr><td rowspan="2"><strong>Discriminação</strong></td><td>1998</td><td>1999</td><td>2000</td></tr>
+<tr><td>Valor</td><td>Valor</td><td>Valor</td></tr>
+<tr><td><strong>RECEITA TOTAL (*)</strong><br>DESPESA TOTAL (*)<br>RESULTADO PRIMÁRIO<br>RESULTADO NOMINAL<br>MONTANTE DA DÍVIDA PÚBLICA</td><td>1.185.856.000<br>951.151.000<br>234.705.000<br>178.273.577<br>2.151.888.000</td><td>1.082.155.000<br>1.031.787.000<br>50.368.000<br>(60.001.000)<br>2.528.024.000</td><td>1.141.965.744<br>1.047.263.805<br>94.701.939<br>(35.976.061)<br>1.628.272.000</td></tr>
+</table>
 
 (\*) Valores estimativos.
 
 Anexo de Prioridades e Metas à Lei de Diretrizes Orçamentárias para o Exercício de 2001.
 
-<table>   <tbody>     <tr>       <td rowspan="27">         <p>DEMOCRATIZAÇÃO DO ACESSO À EDUCAÇÃO</p>       </td>       <td>         <p>- Construir/ Ampliar/ Recuperar/ Reformar e Equipar Escolas.</p>       </td>     </tr>     <tr>       <td>         <p>- Promover Atividades Educativas, Curricular e Cultural.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Eventos, Cursos, Seminários, Pesquisas e Campanhas Educativas.</p>       </td>     </tr>     <tr>       <td>         <p>- Produzir/ Distribuir Material Didático, Escolar, Educativo e Publicitário.</p>       </td>     </tr>     <tr>       <td>         <p>- Desenvolver/ Implantar Projetos Pedagógicos, de Pesquisa e Tecnológico.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Estudos e Projetos.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir/ Ampliar/ Recuperar/ Reformar Ginásios e Quadras Esportivas.</p>       </td>     </tr>     <tr>       <td>         <p>- Recuperar Campo de Futebol.</p>       </td>     </tr>     <tr>       <td>         <p>- Desapropriar Terrenos.</p>       </td>     </tr>     <tr>       <td>         <p>- Treinar Professor, Técnicos.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Visitas/ Supervisão/ Acompanhamento.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Veículos.</p>       </td>     </tr>     <tr>       <td>         <p>- Equipar Biblioteca.</p>       </td>     </tr>     <tr>       <td>         <p>- Conceder Bolsas.</p>       </td>     </tr>     <tr>       <td>         <p>- Desenvolver, Implantar e Apoiar Programas/ Projetos.</p>       </td>     </tr>     <tr>       <td>         <p>- Atender Alunos.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Classe Supletiva.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar/ Manter Núcleos.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Acervo (Em Vídeo).</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Crianças, Adolescente, Idosos e Pessoas Portadoras de Deficiência.</p>       </td>     </tr>     <tr>       <td>         <p>- Treinar Mão de Obra.</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Artesão.</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Empresas. </p>       </td>     </tr>     <tr>       <td>         <p>- Reformar/ Recuperar/ Manter Centro Sociais Urbanos.</p>       </td>     </tr>     <tr>       <td>         <p>- Recuperar/ Reformar Creches.</p>       </td>     </tr>     <tr>       <td>         <p>- Ampliar Sinais de Rádio e TV.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="9">         <p>GERAÇÃO DE EMPREGO E RENDA</p>       </td>       <td>         <p>- Atender Pequenos/ Médios Empreendimentos.</p>       </td>     </tr>     <tr>       <td>         <p>- Treinar/ Assistir Trabalhador.</p>       </td>     </tr>     <tr>       <td>         <p>- Criar Cooperativas de Trabalho.</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Empresas.</p>       </td>     </tr>     <tr>       <td>         <p>- Gerar Empregos.</p>       </td>     </tr>     <tr>       <td>         <p>- Manter Conselho.</p>       </td>     </tr>     <tr>       <td>         <p>- Criar Comissões Municipais de Trabalho.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Programas Alternativos de Trabalho.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="10">         <p>SEGURANÇA ALIMENTAR E NUTRICIONAL</p>       </td>       <td>         <p>- Assistir Entidades de Alimentação/ Nutrição.</p>       </td>     </tr>     <tr>       <td>         <p>- Atender Pessoas.</p>       </td>     </tr>     <tr>       <td>         <p>- Fiscalizar Estabelecimentos.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Programas de Produção de Alimentos Básicos.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Visitas/ Supervisão e Acompanhamento.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Cursos.</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Municípios.</p>       </td>     </tr>     <tr>       <td>         <p>- Ampliar Sistemas de Informações.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir/ Reparar/ Adaptar Estações de Tratamento d' Água.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="13">         <p>REDUÇÃO DAS PRINCIPAIS CAUSAS DE MORBI-MORTALIDADE</p>       </td>       <td>         <p>- Produzir, Comercializar e Distribuir Medicamentos.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Visitas/ Supervisão e Acompanhamento.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Material Médico.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Unidade de Vigilância Epidemiológica.</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Municípios.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Cursos, Eventos e Campanhas.</p>       </td>     </tr>     <tr>       <td>         <p>- Equipar/ Manter/ Supervisionar Unidades de Saúde.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Comitês de Saúde.</p>       </td>     </tr>     <tr>       <td>         <p>- Atender Comunidade (Pacientes).</p>       </td>     </tr>     <tr>       <td>         <p>- Instalar Leito Hospitalar.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Agenda.</p>       </td>     </tr>     <tr>       <td>         <p>- Treinar Trabalhador.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="17">         <p>SEGURANÇA INTERATIVO/ COMUNITÁRIA</p>       </td>       <td>         <p>- Adquirir Armamento/ Munição/ Coletes/ Equipamento de Comunicação, Informática, </p>       </td>     </tr>     <tr>       <td>         <p>  Segurança, Elétrico e Mobiliário.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Viaturas, Caminhão e Veículo.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir/ Recuperar/ Reformar/ Ampliar Quartel.</p>       </td>     </tr>     <tr>       <td>         <p>- Combater Tráfego de Drogas.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir/ Recuperar/ Reformar Delegacia.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Concurso.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Campanhas Educativas.</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Pessoas.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Estudos e Pesquisas.</p>       </td>     </tr>     <tr>       <td>         <p>- Equipar Penitenciárias.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir/ Reformar/ Recuperar/ Ampliar Presídio.</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Área Agrícola.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Unidade de Produção.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema Prisional.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Conselhos de Direito e Defesa da Criança/ Adolescente.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="12">         <p>PREVENÇÃO E COMBATE ÀS SITUAÇÕES DE RISCO E</p>         <p>EMERGÊNCIA</p>       </td>       <td>         <p>- Promover Campanha/ Atividade Educativa de Trânsito.</p>       </td>     </tr>     <tr>       <td>         <p>- Criar Comissão de Defesa Civil nos Municípios.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir Quartel.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir Posto salva-vidas.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Plano Diretor.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Equipamento de Segurança, Informática.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Viaturas.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir Prédio.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Embarcação.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Cursos.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Concurso.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="3">         <p>DESENVOLVIMENTO HABITACIONAL E URBANO</p>       </td>       <td>         <p>- Melhorar Habitações.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir Casa Popular.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="10">         <p>PROJETO INFRA-ESTRUTURA</p>       </td>       <td>         <p>- Construir/ Ampliar Adutora.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar/ Ampliar Sistema de Abastecimento d' Água.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar/ Ampliar/ Melhorar Sistema de Esgotamento Sanitário.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir Canal do Sertão.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema de Irrigação.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir Estação de Tratamento d' Água.</p>       </td>     </tr>     <tr>       <td>         <p>- Ampliar Rede d' Água.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir Reservatório.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Estudo de Impacto Ambiental.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="6">         <p>PROJETO MEIO AMBIENTE</p>       </td>       <td>         <p>- Assistir Municípios com Ações de Controle Ambiental e Vigilância Sanitária.</p>       </td>     </tr>     <tr>       <td>         <p>- Implementar Planos de Manejo.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Campanhas.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar/ Implementar Programa de Educação Ambiental.</p>       </td>     </tr>     <tr>       <td>         <p>- Implementar o Programa Nacional do Meio Ambiente em Alagoas.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="4">         <p>DESENVOLVIMENTO DE COMUNIDADES E MUNICÍPIOS SAUDÁVEIS</p>       </td>       <td>         <p>- Realizar Visita/ Supervisão/ Acompanhamento.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Comitê Intersetorial.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Eventos para Criar a Rede Estadual de Municípios Saudáveis.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="30">         <p>DESENVOLVIMENTO AGRÍCOLA INTEGRADO</p>       </td>       <td>         <p>- Assistir / Treinar Produtor Rural.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Unidade Agro-Industrial.</p>       </td>     </tr>     <tr>       <td>         <p>- Fiscalizar Muda.</p>       </td>     </tr>     <tr>       <td>         <p>- Produzir Semente.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Posto Fiscalização.</p>       </td>     </tr>     <tr>       <td>         <p>- Acompanhar Propriedade Agrícola</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Agropólos</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Rebanho.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Campanha Educativas.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Levantamento Agroecológico.</p>       </td>     </tr>     <tr>       <td>         <p>- Eletrificar Propriedade Rural.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Obra de Infra-estrutura.</p>       </td>     </tr>     <tr>       <td>         <p>- Atender Associação/ Grupo.</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Famílias / Produtores.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Pesquisa e Evento.</p>       </td>     </tr>     <tr>       <td>         <p>- Editar Publicação.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Relatório</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema de Informação.</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Município.</p>       </td>     </tr>     <tr>       <td>         <p>- Desenvolver Projeto Pesquisa.</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Produção e Plantel.</p>       </td>     </tr>     <tr>       <td>         <p>- Classificar Produto.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Banco de Semente e Núcleo de Produção Agrícola.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir e Ampliar Centro de Abastecimento.</p>       </td>     </tr>     <tr>       <td>         <p>- Recuperar e Construir Rodovia.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Equipamentos Agrícolas.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Projetos.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Veículo.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Equipamento e Material Permanente.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="5">         <p>PROJETO FUNDIÁRIO</p>       </td>       <td>         <p>- Adquirir / Desapropriar Imóveis.</p>       </td>     </tr>     <tr>       <td>         <p>- Assentar Famílias.</p>       </td>     </tr>     <tr>       <td>         <p>- Cadastrar Imóvel.</p>       </td>     </tr>     <tr>       <td>         <p>- Emitir Título Terra.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="5">         <p>PROJETO DE DESENVOLVIMENTO RURAL DE COMBATE A POBREZA EM ALAGOAS</p>       </td>       <td>         <p>- Realizar curso e seminário.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Equipamento/ Material Permanente.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Projetos Produtivos, de Infra-Estrutura e de Desenvolvimento Social.</p>       </td>     </tr>     <tr>       <td>         <p>- Beneficiar Família.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="14">         <p>PROGRAMA NACIONAL DE FORTALECIMENTO DE AGRICULTURA FAMILIAR</p>       </td>       <td>         <p>- Realizar cursos, Pesquisas e seminários.</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir / Treinar Produtor. </p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Unidade Didática.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Equipamento Informática.</p>       </td>     </tr>     <tr>       <td>         <p>- Treinar Técnico.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Equipamento/ Material Permanente.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Plano de Crédito.</p>       </td>     </tr>     <tr>       <td>         <p>- Fiscalizar Muda.</p>       </td>     </tr>     <tr>       <td>         <p>- Produzir Semente.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Estudo.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema de Produção Agro-Pecuária.</p>       </td>     </tr>     <tr>       <td>         <p>- Assistir Município. </p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Plano.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="16">         <p>PROGRAMA DE DESENVOLVIMENTO SUSTENTÁVEL DO SEMI-ÁRIDO ALAGOANO</p>       </td>       <td>         <p>- Implantar Irrigação.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir Açude, Barragem e Cisternas.</p>       </td>     </tr>     <tr>       <td>         <p>- Perfurar Poços.</p>       </td>     </tr>     <tr>       <td>         <p>- Beneficiar Localidades com esgotamento Sanitário.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema Energia Renovável Residencial.</p>       </td>     </tr>     <tr>       <td>         <p>- Eletrificar Propriedade Rural.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Farmácia Vivas.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir / reparar / Adaptar adutoras.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir Estação de Tratamento d'água.</p>       </td>     </tr>     <tr>       <td>         <p>- Construir reservatórios.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Ligação de Água.</p>       </td>     </tr>     <tr>       <td>         <p>- Ampliar e Implantar Rede de Água.</p>       </td>     </tr>     <tr>       <td>         <p>- Recuperar Sistema Viário.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Serviços de Comunicação.</p>       </td>     </tr>     <tr>       <td>         <p>- Recuperar e Instalar Rede Elétrica.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="8">         <p>DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO.</p>       </td>       <td>         <p>- Elaborar e Implementar Planos.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema de Informação.</p>       </td>     </tr>     <tr>       <td>         <p>- Conceder Bolsa.</p>       </td>     </tr>     <tr>       <td>         <p>- Desenvolver Projetos e Pesquisa.</p>       </td>     </tr>     <tr>       <td>         <p>- Conceder Auxílio à Pesquisa.</p>       </td>     </tr>     <tr>       <td>         <p>- Manter Biblioteca/ Laboratório e Estação Experimental.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Treinamento.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="4">         <p>PROMOÇÃO DO CONHECIMENTO CIENTÍFICO E TECNOLÓGICO.</p>       </td>       <td>         <p>- Elaborar Estudo e Pesquisa.</p>       </td>     </tr>     <tr>       <td>         <p>- Instalar Laboratório.</p>       </td>     </tr>     <tr>       <td>         <p>- Adaptar e Reparar Laboratório.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="8">         <p>ATRAÇÃO DE NOVOS INVESTIMENTOS INDUSTRIAIS.</p>       </td>       <td>         <p>- Realizar Pesquisa.</p>       </td>     </tr>     <tr>       <td>         <p>- Revisar e Implementar Lei de Incentivos.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Feira Promocional.</p>       </td>     </tr>     <tr>       <td>         <p>- Criar Agência Reguladora de Serviços Público.</p>       </td>     </tr>     <tr>       <td>         <p>- Criar Incubadoras de Base Tecnológica e Técnica.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Infra-Estrutura Industrial.</p>       </td>     </tr>     <tr>       <td>         <p>- Identificar Áreas.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="6">         <p>RECUPERAÇÃO E IMPLANTAÇÃO DA INFRA-ESTRUTURA DO ESTADO.</p>       </td>       <td>         <p>- Implantar Sistema.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Drenagem Urbana.</p>       </td>     </tr>     <tr>       <td>         <p>- Recuperar Rodovia</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Projeto de Engenharia.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Gasoduto.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="3">         <p>PROTEÇÃO AMBIENTAL.</p>       </td>       <td>         <p>- Elaborar Agenda.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Campanhas Educativas.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="9">         <p>MUNICIPALIZAÇÃO DAS AÇÕES DO TURISMO, CULTURA E MEIO AMBIENTE.</p>       </td>       <td>         <p>- Cadastrar Acervo.</p>       </td>     </tr>     <tr>       <td>         <p>- Processar e Divulgar Informações.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Estudos e Projetos.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Capacitação Turística.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Plano.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Curso</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Comitê.</p>       </td>     </tr>     <tr>       <td>         <p>- Revitalizar e Criar Roteiros Turísticos.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sinalização Informativa.</p>       </td>     </tr>     <tr>       <td rowspan="7">         <p>DESENVOLVIMENTO,  VALORIZAÇÃO E PRESERVAÇÃO DO PATRIMÔNIO HISTÓRICO/ ARTÍSTICO/ CULTURAL.</p>       </td>       <td>         <p>- Recuperar Museu.</p>       </td>     </tr>     <tr>       <td>         <p>- Reformar e Recuperar Prédio.</p>       </td>     </tr>     <tr>       <td>         <p>- Apoiar Atividades Artística / Culturais.</p>       </td>     </tr>     <tr>       <td>         <p>- Desenvolver Projeto Pedagógico.</p>       </td>     </tr>     <tr>       <td>         <p>- Criar Orquestra de Câmera e Corpo de Baile.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Projeto.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="6">         <p>MARKETING INSTITUCIONAL</p>       </td>       <td>         <p>- Capacitar Controle de Qualidade.</p>       </td>     </tr>     <tr>       <td>         <p>- Viabilizar o Centro de Convenção.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar o Selo Turístico.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Pesquisa, Feira Promocional, Evento e Campanha.</p>       </td>     </tr>     <tr>       <td>         <p>- Distribuir Material Turístico.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="3">         <p>FOMENTO AO TURISMO EM ALAGOAS</p>       </td>       <td>         <p>- Ampliar Aeroporto.</p>       </td>     </tr>     <tr>       <td>         <p>- Desenvolver CLUSTER Econômico.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="5">         <p>PROGRAMA DE DESENVOLVIMENTO TURÍSTICO DO ESTADO DE ALAGOAS</p>       </td>       <td>         <p>- Elaborar Projeto Viário.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Projeto Saneamento.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Projetos de Resíduos Sólidos.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Projeto de Desenvolvimento Institucional.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="17">         <p>GERENCIAMENTO PARTICIPATIVO DE RECURSOS HÍDRICOS.</p>       </td>       <td>         <p>- Implantar Sistema Estadual de gestão de Recursos Hídricos.</p>       </td>     </tr>     <tr>       <td>         <p>- Instituir o Sistema de Outorga do Uso da Água.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Plano.</p>       </td>     </tr>     <tr>       <td>         <p>- Regulamentar Lei Estadual Recursos Hídricos.</p>       </td>     </tr>     <tr>       <td>         <p>- Criar Associação Usuários e Comitês de Bacias.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema Estadual de Informação de Recursos Hídricos.</p>       </td>     </tr>     <tr>       <td>         <p>- Desenvolver Estudos / Projetos.</p>       </td>     </tr>     <tr>       <td>         <p>- Implementar Ações do PRO ÁGUA.</p>       </td>     </tr>     <tr>       <td>         <p>- Ampliar / Modernizar Rede Hidrometeorológica e Pluviométrica.</p>       </td>     </tr>     <tr>       <td>         <p>- Monitorar os Rios e Açudes Públicos.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema de Informações Geográfica da Rede Hidrometeorológica.</p>       </td>     </tr>     <tr>       <td>         <p>- Participar do Programa de Modernização da Meteorologia Hidrologia Brasileira.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Radar Meteorológico</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Irrigação</p>       </td>     </tr>     <tr>       <td>         <p>- Construir Açude, Barragem e Cisterna</p>       </td>     </tr>     <tr>       <td>         <p>- Perfurar Poços</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="9">         <p>RECUPERAÇÃO DOS SISTEMAS LAGUNARES</p>       </td>       <td>         <p>- Realizar Macrozoneamento</p>       </td>     </tr>     <tr>       <td>         <p>- Dragar Áreas dos Canais do CELMM.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema.</p>       </td>     </tr>     <tr>       <td>         <p>- Incentivar Ações de Educação Ambiental.</p>       </td>     </tr>     <tr>       <td>         <p>- Apoiar Pesca Artesanal.</p>       </td>     </tr>     <tr>       <td>         <p>- Apoiar Fiscalização Ambiental.</p>       </td>     </tr>     <tr>       <td>         <p>- Implementar Plano de Manejo.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Estudos Físicos Biológicos da Região CELMM.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="3">         <p>CADEIA PRODUTIVA DO FUMO</p>       </td>       <td>         <p>- Elaborar Estudo.</p>       </td>     </tr>     <tr>       <td>         <p>- Implementar/ Ação Programada.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="3">         <p>CADEIA PRODUTIVA DA CANA</p>       </td>       <td>         <p>- Elaborar Estudo.</p>       </td>     </tr>     <tr>       <td>         <p>- Implementar/ Ação Programada.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="2">         <p>CADEIA PRODUTIVA DA FRUTICULTURA</p>       </td>       <td>         <p>- Elaborar Estudo.</p>       </td>     </tr>     <tr>       <td>         <p>- Implementar/ Ação Programada.</p>       </td>     </tr>     <tr>       <td rowspan="3">         <p>CADEIA PRODUTIVA DO TURISMO</p>       </td>       <td>         <p>- Elaborar Estudo.</p>       </td>     </tr>     <tr>       <td>         <p>- Implementar/ Ação Programada.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="2">         <p>CADEIA PRODUTIVA DA AQUICULTURA</p>       </td>       <td>         <p>- Elaborar Estudo.</p>       </td>     </tr>     <tr>       <td>         <p>- Implementar/ Ação Programada.</p>       </td>     </tr>     <tr>       <td rowspan="2">         <p>CADEIA PRODUTIVA DA PROTEÍNA ANIMAL</p>       </td>       <td>         <p>- Elaborar Estudo.</p>       </td>     </tr>     <tr>       <td>         <p>- Implementar/ Ação Programada.</p>       </td>     </tr>     <tr>       <td rowspan="6">         <p>REDE ESTADUAL DE INFORMAÇÃO E INFORMÁTICA</p>       </td>       <td>         <p>- Realizar Pesquisa.</p>       </td>     </tr>     <tr>       <td>         <p>- Editar Publicação.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar/ Implantar Projetos de Informação e Informática.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Rede de Informação e Informática.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Central de Informação e Informática.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="13">         <p>MODERNIZAÇÃO DA GESTÃO ADMINISTRATIVA</p>       </td>       <td>         <p>- Consolidar/ Democratizar Legislação Estadual.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Reforma Organizacional.</p>       </td>     </tr>     <tr>       <td>         <p>- Implementar Plano de Cargos e Carreira.</p>       </td>     </tr>     <tr>       <td>         <p>- Implementar Plano de Formação, Capacitação e Desenvolvimento de RH.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema de Controle e Acompanhamento de Processos.</p>       </td>     </tr>     <tr>       <td>         <p>- Reformular e Implantar o Regime Jurídico Único.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Concurso.</p>       </td>     </tr>     <tr>       <td>         <p>- Descentralizar a Folha de Pagamento.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Projetos Previdenciário e Assistencial.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar Estudos/ Projetos.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Cursos, Eventos, Seminários.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar/ Acompanhar Programas.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="4">         <p>FORTALECIMENTO DO SISTEMA DE PLANEJAMENTO COMPARTILHADO</p>       </td>       <td>         <p>- Implantar Unidade de Serviço ao Cidadão.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Núcleos Regionais de Planejamento.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema de Acompanhamento, Monitoramento e Avaliação da Ação      Governamental</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="9">         <p>PROJETO ALAGOAS COMUNICAÇÃO</p>       </td>       <td>         <p>- Realizar Campanhas.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Evento/ Curso.</p>       </td>     </tr>     <tr>       <td>         <p>- Produzir Programa de Rádio.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema de Informática.</p>       </td>     </tr>     <tr>       <td>         <p>- Treinar Trabalhadores.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Software.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Equipamento de Informática.</p>       </td>     </tr>     <tr>       <td>         <p>- Editar Jornais de Divulgação.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="14">         <p>REESTRUTURAÇÃO DO APARELHO FISCAL DO ESTADO</p>       </td>       <td>         <p>- Implantar Central de Informação.</p>       </td>     </tr>     <tr>       <td>         <p>- Modernizar Órgão/ Entidade.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Software.</p>       </td>     </tr>     <tr>       <td>         <p>- Elaborar/ Implementar Código de Administração Financeira.</p>       </td>     </tr>     <tr>       <td>         <p>- Desenvolver Sistemática de Recuperação de Receita.</p>       </td>     </tr>     <tr>       <td>         <p>- Reformular Legislação Tributária.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Indicadores de Desenvolvimento.</p>       </td>     </tr>     <tr>       <td>         <p>- Adquirir Equipamentos de Informática e Comunicação.</p>       </td>     </tr>     <tr>       <td>         <p>- Treinar Servidores.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Pesquisa.</p>       </td>     </tr>     <tr>       <td>         <p>- Cadastrar e Fiscalizar Empresas.</p>       </td>     </tr>     <tr>       <td>         <p>- Realizar Campanhas Educativas.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantar Sistema de Informática.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>INFORMATIZAÇÃO DA ASSEMBLÉIA LEGISLATIVA</p>       </td>       <td>         <p>- Informatizar a Assembléia Legislativa.</p>       </td>     </tr>     <tr>       <td>         <p>REEQUIPAMENTO DA BIBLIOTECA E SISTEMA DE ANAIS</p>       </td>       <td>         <p>- Reequipar Biblioteca e Sistema de Anais.</p>       </td>     </tr>     <tr>       <td>         <p>DINAMIZAÇÃO DA FISCALIZAÇÃO MUNICIPAL</p>       </td>       <td>         <p>- Dinamizar Fiscalização nos Municípios do Estado.</p>       </td>     </tr>     <tr>       <td>         <p>OPERACIONALIZAÇÃO DA FISCALIZAÇÃO DA ADMINISTRAÇÃO FINANCEIRA</p>       </td>       <td>         <p>- Fiscalizar e Operacionalizar a Administração Financeira.</p>       </td>     </tr>     <tr>       <td>         <p>MODERNIZAÇÃO E INFORMATIZAÇÃO DO TRIBUNAL DE CONTAS</p>       </td>       <td>         <p>- Informatizar e Modernizar o Tribunal de Contas.</p>       </td>     </tr>     <tr>       <td>         <p>INFORMATIZAÇÃO DAS COMARCAS DA CAPITAL</p>       </td>       <td>         <p>- Informatizar Comarcas.</p>       </td>     </tr>     <tr>       <td>         <p>INFORMATIZAÇÃO DAS COMARCAS DO INTERIOR</p>       </td>       <td>         <p>- Informatizar Comarcas.</p>       </td>     </tr>     <tr>       <td>         <p>INFORMATIZAÇÃO DO TRIBUNAL DE JUSTIÇA</p>       </td>       <td>         <p>- Informatizar o Tribunal de Justiça.</p>       </td>     </tr>     <tr>       <td>         <p>CONSTRUÇÃO DOS FÓRUNS DO INTERIOR</p>       </td>       <td>         <p>- Construir Fóruns.</p>       </td>     </tr>     <tr>       <td>         <p>APOIO AO DESENVOLVIMENTO DAS AÇÕES MUNICIPAIS</p>       </td>       <td>         <p>- Realizar Acompanhamento.</p>       </td>     </tr>     <tr>       <td>         <p>INFORMATIZAÇÃO DA SEPLAN</p>       </td>       <td>         <p>- Adquirir Material Permanente/ Equipamento.</p>       </td>     </tr>     <tr>       <td>         <p>MODERNIZAÇÃO DO BANCO DE DADOS DA JUNTA COMERCIAL</p>       </td>       <td>         <p>- Implantar Central de Informação.</p>       </td>     </tr>     <tr>       <td>         <p>CADASTRAMENTO E ORGANIZAÇÃO DE ARQUIVOS DA JUNTA COMERCIAL</p>       </td>       <td>         <p>- Modernizar Arquivo.</p>       </td>     </tr>     <tr>       <td>         <p>REEQUIPAMENTO DA JUNTA COMERCIAL</p>       </td>       <td>         <p>- Adquirir Equipamento de Informática/ Mobiliário/ Material Permanente.</p>       </td>     </tr>     <tr>       <td>         <p>IMPLANTAÇÃO DO SISTEMA DE INFORMAÇÕES GERENCIAIS</p>       </td>       <td>         <p>- Instalar/ Adquirir/ Equipamento de Informática/ Computador.</p>       </td>     </tr>     <tr>       <td>         <p>INFORMATIZAÇÃO DO ÓRGÃO</p>       </td>       <td>         <p>- Informatizar Órgão.</p>       </td>     </tr>     <tr>       <td>         <p>REFORMA E RECUPERAÇÃO DE PRÉDIOS E ACERVOS</p>       </td>       <td>         <p>- Recuperar/ Reformar Teatro.</p>       </td>     </tr>     <tr>       <td>         <p>FOMENTO A PRODUÇÃO E CIRCULAÇÃO CULTURAL</p>       </td>       <td>         <p>- Assistir Atividade Cultural.</p>       </td>     </tr>     <tr>       <td>         <p>PROJETOS ARQUITETÔNICOS/ PROJETOS ELABORADOS</p>       </td>       <td>         <p>- Adquirir Equipamento/ Material Permanente.</p>       </td>     </tr>     <tr>       <td>         <p>INFORMATIZAÇÃO DA EMPRESA</p>       </td>       <td>         <p>- Adquirir/ Instalar/ Computador/ Equipamento/ Material Permanente.</p>       </td>     </tr>     <tr>       <td>         <p>PROJETO DE REFORMA E MANUTENÇÃO DO PRÉDIO- SEDE</p>       </td>       <td>         <p>- Recuperar/ Reformar Prédio.</p>       </td>     </tr>     <tr>       <td>         <p>IMPLANTAR BANCO DE DADOS INFORMATIZADO</p>       </td>       <td>         <p>- Implantar Sistema de Informação.</p>       </td>     </tr>     <tr>       <td>         <p>IMPLANTAR SISTEMA DE ACOMPANHAMENTO E AVALIAÇÃO</p>       </td>       <td>         <p>- Processar Indicador Econômico-Social.</p>       </td>     </tr>     <tr>       <td>         <p>REFORMA E RECUPERAÇÃO DO CENTRO DE REEDUCAÇÃO DO MENOR</p>       </td>       <td>         <p>- Construir Prédio.</p>       </td>     </tr>     <tr>       <td>         <p>CONSTRUÇÃO DO CENTRO DE ATENDIMENTO INFANTO-JUVENIL</p>       </td>       <td>         <p>- Construir Prédio.</p>       </td>     </tr>     <tr>       <td>         <p>CAPACITAR OS CONSELHOS TUTELARES-ACOMPANHAMENTO REALIZADO</p>       </td>       <td>         <p>- Realizar Curso.</p>       </td>     </tr>     <tr>       <td>         <p>INFORMATIZAÇÃO DO SISTEMA PENITENCIÁRIO</p>       </td>       <td>         <p>- Informatizar Sistema Penitenciário</p>       </td>     </tr>     <tr>       <td>         <p>INFORMATIZAÇÃO DAS ATIVIDADES</p>       </td>       <td>         <p>- Adquirir Software.</p>       </td>     </tr>     <tr>       <td>         <p>AMPLIAÇÃO DE EQUIPAMENTOS</p>       </td>       <td>         <p>- Adquirir/ Instalar/ Computador/ Adquirir Veículo/ Veículo Leve</p>       </td>     </tr>     <tr>       <td>         <p>CONSTRUÇÃO DE PRÉDIOS DE CIRETRANS</p>       </td>       <td>         <p>- Construir CIRETRAN</p>       </td>     </tr>     <tr>       <td>         <p>OBRAS DE REFORMAS E INSTALAÇÕES FÍSICAS NA SEDE.</p>       </td>       <td>         <p>- Reformar/ Recuperar/ Prédio.</p>       </td>     </tr>     <tr>       <td>         <p>INFORMATIZAÇÃO DA DIRETORIA CENTRAL DE DOCUMENTAÇÃO</p>       </td>       <td>         <p>- Informatizar Órgão. </p>       </td>     </tr>     <tr>       <td>         <p>DESCENTRALIZAÇÃO DA FOLHA DE PAGAMENTO DO ESTADO</p>       </td>       <td>         <p>- Implantar Sistema de Informação.</p>       </td>     </tr>     <tr>       <td>         <p>EXPANSÃO DAS AÇÕES DA DIRETORIA DE DESENVOLVIMENTO DE RH</p>       </td>       <td>         <p>- Modernizar/ Órgão/ Entidade.</p>       </td>     </tr>     <tr>       <td>         <p>IMPLANTAR SISTEMA DE INFORMAÇÕES JURÍDICAS</p>       </td>       <td>         <p>- Implantar Sistema.</p>       </td>     </tr>     <tr>       <td>         <p>REORGANIZAÇÃO DA BIBLIOTECA</p>       </td>       <td>         <p>- Manter Biblioteca.</p>       </td>     </tr>     <tr>       <td>         <p>TRATAMENTO DO LIXO HOSPITALAR</p>       </td>       <td>         <p>- Adquirir Incinerador de Lixo.</p>       </td>     </tr>     <tr>       <td>         <p>INFORMATIZAÇÃO DO COMPLEXO ADMINISTRATIVO E DAS UNIDADES MANTIDAS</p>       </td>       <td>         <p>- Adquirir Equipamento de Informática.</p>       </td>     </tr>     <tr>       <td>         <p>CONSTRUÇÃO DA UNIDADE FFPA EM PALMEIRA DOS ÍNDIOS</p>       </td>       <td>         <p>- Construir Sede/ Unidade Regional.</p>       </td>     </tr>     <tr>       <td>         <p>CAPACITAÇÃO E TREINAMENTO DE RECUROS HUMA- NOS</p>       </td>       <td>         <p>- Realizar Cursos.</p>       </td>     </tr>     <tr>       <td>         <p>REORGANIZAÇÃO DA BIBLIOTECA CENTRAL</p>       </td>       <td>         <p>- Adquirir Livro.</p>       </td>     </tr>     <tr>       <td>         <p>CONSTRUÇÃO E MELHORAMENTO DE EDIFÍCIOS PÚBLICOS</p>       </td>       <td>         <p>- Recuperar Edifício Público.</p>       </td>     </tr>     <tr>       <td>         <p>AMPLIAÇÃO DE EQUIPAMENTOS</p>       </td>       <td>         <p>- Adquirir Equipamento/ Material Permanente.</p>       </td>     </tr>     <tr>       <td>         <p>CONSTRUÇÃO E MELHORAMENTO DE AEROPORTOS</p>       </td>       <td>         <p>- Reformar/ Construir Aeroporto.</p>       </td>     </tr>     <tr>       <td rowspan="2">         <p>OBRAS DE ARTES ESPECIAIS</p>       </td>       <td>         <p>- Construir Ponte.</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td rowspan="6">         <p><br></p>         <p>REESTRUTURAÇÃO DA PARTE FÍSICA DO MINISTÉRIO PÚBLICO</p>         <p> E</p>         <p> INVESTIMENTO NA CAPACITAÇÃO DE SEUS MEMBROS</p>       </td>       <td>         <p>- Informatização do Ministério Público.</p>       </td>     </tr>     <tr>       <td>         <p>- Reequipamento do Ministério Público.</p>       </td>     </tr>     <tr>       <td>         <p>- Construção de Prédio-Sede para Promotorias de Justiça do interior do Estado.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantação da Biblioteca do Ministério Público.</p>       </td>     </tr>     <tr>       <td>         <p>- Implantação do Centro de Apoio e Aperfeiçoamento Funcional.</p>       </td>     </tr>     <tr>       <td>         <p>- Capacitação e Treinamento de Recursos Humanos.</p>       </td>     </tr>   </tbody> </table>
+<table>
+<tr><td rowspan="27">DEMOCRATIZAÇÃO DO ACESSO À EDUCAÇÃO</td><td>- Construir/ Ampliar/ Recuperar/ Reformar e Equipar Escolas.</td></tr>
+<tr><td>- Promover Atividades Educativas, Curricular e Cultural.</td></tr>
+<tr><td>- Realizar Eventos, Cursos, Seminários, Pesquisas e Campanhas Educativas.</td></tr>
+<tr><td>- Produzir/ Distribuir Material Didático, Escolar, Educativo e Publicitário.</td></tr>
+<tr><td>- Desenvolver/ Implantar Projetos Pedagógicos, de Pesquisa e Tecnológico.</td></tr>
+<tr><td>- Elaborar Estudos e Projetos.</td></tr>
+<tr><td>- Construir/ Ampliar/ Recuperar/ Reformar Ginásios e Quadras Esportivas.</td></tr>
+<tr><td>- Recuperar Campo de Futebol.</td></tr>
+<tr><td>- Desapropriar Terrenos.</td></tr>
+<tr><td>- Treinar Professor, Técnicos.</td></tr>
+<tr><td>- Realizar Visitas/ Supervisão/ Acompanhamento.</td></tr>
+<tr><td>- Adquirir Veículos.</td></tr>
+<tr><td>- Equipar Biblioteca.</td></tr>
+<tr><td>- Conceder Bolsas.</td></tr>
+<tr><td>- Desenvolver, Implantar e Apoiar Programas/ Projetos.</td></tr>
+<tr><td>- Atender Alunos.</td></tr>
+<tr><td>- Implantar Classe Supletiva.</td></tr>
+<tr><td>- Implantar/ Manter Núcleos.</td></tr>
+<tr><td>- Adquirir Acervo (Em Vídeo).</td></tr>
+<tr><td>- Assistir Crianças, Adolescente, Idosos e Pessoas Portadoras de Deficiência.</td></tr>
+<tr><td>- Treinar Mão de Obra.</td></tr>
+<tr><td>- Assistir Artesão.</td></tr>
+<tr><td>- Assistir Empresas.</td></tr>
+<tr><td>- Reformar/ Recuperar/ Manter Centro Sociais Urbanos.</td></tr>
+<tr><td>- Recuperar/ Reformar Creches.</td></tr>
+<tr><td>- Ampliar Sinais de Rádio e TV.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="9">GERAÇÃO DE EMPREGO E RENDA</td><td>- Atender Pequenos/ Médios Empreendimentos.</td></tr>
+<tr><td>- Treinar/ Assistir Trabalhador.</td></tr>
+<tr><td>- Criar Cooperativas de Trabalho.</td></tr>
+<tr><td>- Assistir Empresas.</td></tr>
+<tr><td>- Gerar Empregos.</td></tr>
+<tr><td>- Manter Conselho.</td></tr>
+<tr><td>- Criar Comissões Municipais de Trabalho.</td></tr>
+<tr><td>- Implantar Programas Alternativos de Trabalho.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="10">SEGURANÇA ALIMENTAR E NUTRICIONAL</td><td>- Assistir Entidades de Alimentação/ Nutrição.</td></tr>
+<tr><td>- Atender Pessoas.</td></tr>
+<tr><td>- Fiscalizar Estabelecimentos.</td></tr>
+<tr><td>- Implantar Programas de Produção de Alimentos Básicos.</td></tr>
+<tr><td>- Realizar Visitas/ Supervisão e Acompanhamento.</td></tr>
+<tr><td>- Realizar Cursos.</td></tr>
+<tr><td>- Assistir Municípios.</td></tr>
+<tr><td>- Ampliar Sistemas de Informações.</td></tr>
+<tr><td>- Construir/ Reparar/ Adaptar Estações de Tratamento d' Água.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="13">REDUÇÃO DAS PRINCIPAIS CAUSAS DE MORBI-MORTALIDADE</td><td>- Produzir, Comercializar e Distribuir Medicamentos.</td></tr>
+<tr><td>- Realizar Visitas/ Supervisão e Acompanhamento.</td></tr>
+<tr><td>- Adquirir Material Médico.</td></tr>
+<tr><td>- Implantar Unidade de Vigilância Epidemiológica.</td></tr>
+<tr><td>- Assistir Municípios.</td></tr>
+<tr><td>- Realizar Cursos, Eventos e Campanhas.</td></tr>
+<tr><td>- Equipar/ Manter/ Supervisionar Unidades de Saúde.</td></tr>
+<tr><td>- Implantar Comitês de Saúde.</td></tr>
+<tr><td>- Atender Comunidade (Pacientes).</td></tr>
+<tr><td>- Instalar Leito Hospitalar.</td></tr>
+<tr><td>- Elaborar Agenda.</td></tr>
+<tr><td>- Treinar Trabalhador.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="17">SEGURANÇA INTERATIVO/ COMUNITÁRIA</td><td>- Adquirir Armamento/ Munição/ Coletes/ Equipamento de Comunicação, Informática,</td></tr>
+<tr><td>Segurança, Elétrico e Mobiliário.</td></tr>
+<tr><td>- Adquirir Viaturas, Caminhão e Veículo.</td></tr>
+<tr><td>- Construir/ Recuperar/ Reformar/ Ampliar Quartel.</td></tr>
+<tr><td>- Combater Tráfego de Drogas.</td></tr>
+<tr><td>- Construir/ Recuperar/ Reformar Delegacia.</td></tr>
+<tr><td>- Realizar Concurso.</td></tr>
+<tr><td>- Realizar Campanhas Educativas.</td></tr>
+<tr><td>- Assistir Pessoas.</td></tr>
+<tr><td>- Elaborar Estudos e Pesquisas.</td></tr>
+<tr><td>- Equipar Penitenciárias.</td></tr>
+<tr><td>- Construir/ Reformar/ Recuperar/ Ampliar Presídio.</td></tr>
+<tr><td>- Assistir Área Agrícola.</td></tr>
+<tr><td>- Implantar Unidade de Produção.</td></tr>
+<tr><td>- Implantar Sistema Prisional.</td></tr>
+<tr><td>- Implantar Conselhos de Direito e Defesa da Criança/ Adolescente.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="12">PREVENÇÃO E COMBATE ÀS SITUAÇÕES DE RISCO E<br>EMERGÊNCIA</td><td>- Promover Campanha/ Atividade Educativa de Trânsito.</td></tr>
+<tr><td>- Criar Comissão de Defesa Civil nos Municípios.</td></tr>
+<tr><td>- Construir Quartel.</td></tr>
+<tr><td>- Construir Posto salva-vidas.</td></tr>
+<tr><td>- Elaborar Plano Diretor.</td></tr>
+<tr><td>- Adquirir Equipamento de Segurança, Informática.</td></tr>
+<tr><td>- Adquirir Viaturas.</td></tr>
+<tr><td>- Construir Prédio.</td></tr>
+<tr><td>- Adquirir Embarcação.</td></tr>
+<tr><td>- Realizar Cursos.</td></tr>
+<tr><td>- Realizar Concurso.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="3">DESENVOLVIMENTO HABITACIONAL E URBANO</td><td>- Melhorar Habitações.</td></tr>
+<tr><td>- Construir Casa Popular.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="10">PROJETO INFRA-ESTRUTURA</td><td>- Construir/ Ampliar Adutora.</td></tr>
+<tr><td>- Implantar/ Ampliar Sistema de Abastecimento d' Água.</td></tr>
+<tr><td>- Implantar/ Ampliar/ Melhorar Sistema de Esgotamento Sanitário.</td></tr>
+<tr><td>- Construir Canal do Sertão.</td></tr>
+<tr><td>- Implantar Sistema de Irrigação.</td></tr>
+<tr><td>- Construir Estação de Tratamento d' Água.</td></tr>
+<tr><td>- Ampliar Rede d' Água.</td></tr>
+<tr><td>- Construir Reservatório.</td></tr>
+<tr><td>- Elaborar Estudo de Impacto Ambiental.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="6">PROJETO MEIO AMBIENTE</td><td>- Assistir Municípios com Ações de Controle Ambiental e Vigilância Sanitária.</td></tr>
+<tr><td>- Implementar Planos de Manejo.</td></tr>
+<tr><td>- Realizar Campanhas.</td></tr>
+<tr><td>- Implantar/ Implementar Programa de Educação Ambiental.</td></tr>
+<tr><td>- Implementar o Programa Nacional do Meio Ambiente em Alagoas.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="4">DESENVOLVIMENTO DE COMUNIDADES E MUNICÍPIOS SAUDÁVEIS</td><td>- Realizar Visita/ Supervisão/ Acompanhamento.</td></tr>
+<tr><td>- Implantar Comitê Intersetorial.</td></tr>
+<tr><td>- Realizar Eventos para Criar a Rede Estadual de Municípios Saudáveis.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="30">DESENVOLVIMENTO AGRÍCOLA INTEGRADO</td><td>- Assistir / Treinar Produtor Rural.</td></tr>
+<tr><td>- Implantar Unidade Agro-Industrial.</td></tr>
+<tr><td>- Fiscalizar Muda.</td></tr>
+<tr><td>- Produzir Semente.</td></tr>
+<tr><td>- Implantar Posto Fiscalização.</td></tr>
+<tr><td>- Acompanhar Propriedade Agrícola</td></tr>
+<tr><td>- Implantar Agropólos</td></tr>
+<tr><td>- Assistir Rebanho.</td></tr>
+<tr><td>- Realizar Campanha Educativas.</td></tr>
+<tr><td>- Realizar Levantamento Agroecológico.</td></tr>
+<tr><td>- Eletrificar Propriedade Rural.</td></tr>
+<tr><td>- Realizar Obra de Infra-estrutura.</td></tr>
+<tr><td>- Atender Associação/ Grupo.</td></tr>
+<tr><td>- Assistir Famílias / Produtores.</td></tr>
+<tr><td>- Realizar Pesquisa e Evento.</td></tr>
+<tr><td>- Editar Publicação.</td></tr>
+<tr><td>- Elaborar Relatório</td></tr>
+<tr><td>- Implantar Sistema de Informação.</td></tr>
+<tr><td>- Assistir Município.</td></tr>
+<tr><td>- Desenvolver Projeto Pesquisa.</td></tr>
+<tr><td>- Assistir Produção e Plantel.</td></tr>
+<tr><td>- Classificar Produto.</td></tr>
+<tr><td>- Implantar Banco de Semente e Núcleo de Produção Agrícola.</td></tr>
+<tr><td>- Construir e Ampliar Centro de Abastecimento.</td></tr>
+<tr><td>- Recuperar e Construir Rodovia.</td></tr>
+<tr><td>- Adquirir Equipamentos Agrícolas.</td></tr>
+<tr><td>- Elaborar Projetos.</td></tr>
+<tr><td>- Adquirir Veículo.</td></tr>
+<tr><td>- Adquirir Equipamento e Material Permanente.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="5">PROJETO FUNDIÁRIO</td><td>- Adquirir / Desapropriar Imóveis.</td></tr>
+<tr><td>- Assentar Famílias.</td></tr>
+<tr><td>- Cadastrar Imóvel.</td></tr>
+<tr><td>- Emitir Título Terra.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="5">PROJETO DE DESENVOLVIMENTO RURAL DE COMBATE A POBREZA EM ALAGOAS</td><td>- Realizar curso e seminário.</td></tr>
+<tr><td>- Adquirir Equipamento/ Material Permanente.</td></tr>
+<tr><td>- Implantar Projetos Produtivos, de Infra-Estrutura e de Desenvolvimento Social.</td></tr>
+<tr><td>- Beneficiar Família.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="14">PROGRAMA NACIONAL DE FORTALECIMENTO DE AGRICULTURA FAMILIAR</td><td>- Realizar cursos, Pesquisas e seminários.</td></tr>
+<tr><td>- Assistir / Treinar Produtor.</td></tr>
+<tr><td>- Implantar Unidade Didática.</td></tr>
+<tr><td>- Adquirir Equipamento Informática.</td></tr>
+<tr><td>- Treinar Técnico.</td></tr>
+<tr><td>- Adquirir Equipamento/ Material Permanente.</td></tr>
+<tr><td>- Elaborar Plano de Crédito.</td></tr>
+<tr><td>- Fiscalizar Muda.</td></tr>
+<tr><td>- Produzir Semente.</td></tr>
+<tr><td>- Elaborar Estudo.</td></tr>
+<tr><td>- Implantar Sistema de Produção Agro-Pecuária.</td></tr>
+<tr><td>- Assistir Município.</td></tr>
+<tr><td>- Elaborar Plano.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="16">PROGRAMA DE DESENVOLVIMENTO SUSTENTÁVEL DO SEMI-ÁRIDO ALAGOANO</td><td>- Implantar Irrigação.</td></tr>
+<tr><td>- Construir Açude, Barragem e Cisternas.</td></tr>
+<tr><td>- Perfurar Poços.</td></tr>
+<tr><td>- Beneficiar Localidades com esgotamento Sanitário.</td></tr>
+<tr><td>- Implantar Sistema Energia Renovável Residencial.</td></tr>
+<tr><td>- Eletrificar Propriedade Rural.</td></tr>
+<tr><td>- Implantar Farmácia Vivas.</td></tr>
+<tr><td>- Construir / reparar / Adaptar adutoras.</td></tr>
+<tr><td>- Construir Estação de Tratamento d'água.</td></tr>
+<tr><td>- Construir reservatórios.</td></tr>
+<tr><td>- Realizar Ligação de Água.</td></tr>
+<tr><td>- Ampliar e Implantar Rede de Água.</td></tr>
+<tr><td>- Recuperar Sistema Viário.</td></tr>
+<tr><td>- Realizar Serviços de Comunicação.</td></tr>
+<tr><td>- Recuperar e Instalar Rede Elétrica.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="8">DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO.</td><td>- Elaborar e Implementar Planos.</td></tr>
+<tr><td>- Implantar Sistema de Informação.</td></tr>
+<tr><td>- Conceder Bolsa.</td></tr>
+<tr><td>- Desenvolver Projetos e Pesquisa.</td></tr>
+<tr><td>- Conceder Auxílio à Pesquisa.</td></tr>
+<tr><td>- Manter Biblioteca/ Laboratório e Estação Experimental.</td></tr>
+<tr><td>- Realizar Treinamento.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="4">PROMOÇÃO DO CONHECIMENTO CIENTÍFICO E TECNOLÓGICO.</td><td>- Elaborar Estudo e Pesquisa.</td></tr>
+<tr><td>- Instalar Laboratório.</td></tr>
+<tr><td>- Adaptar e Reparar Laboratório.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="8">ATRAÇÃO DE NOVOS INVESTIMENTOS INDUSTRIAIS.</td><td>- Realizar Pesquisa.</td></tr>
+<tr><td>- Revisar e Implementar Lei de Incentivos.</td></tr>
+<tr><td>- Realizar Feira Promocional.</td></tr>
+<tr><td>- Criar Agência Reguladora de Serviços Público.</td></tr>
+<tr><td>- Criar Incubadoras de Base Tecnológica e Técnica.</td></tr>
+<tr><td>- Implantar Infra-Estrutura Industrial.</td></tr>
+<tr><td>- Identificar Áreas.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="6">RECUPERAÇÃO E IMPLANTAÇÃO DA INFRA-ESTRUTURA DO ESTADO.</td><td>- Implantar Sistema.</td></tr>
+<tr><td>- Realizar Drenagem Urbana.</td></tr>
+<tr><td>- Recuperar Rodovia</td></tr>
+<tr><td>- Elaborar Projeto de Engenharia.</td></tr>
+<tr><td>- Implantar Gasoduto.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="3">PROTEÇÃO AMBIENTAL.</td><td>- Elaborar Agenda.</td></tr>
+<tr><td>- Realizar Campanhas Educativas.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="9">MUNICIPALIZAÇÃO DAS AÇÕES DO TURISMO, CULTURA E MEIO AMBIENTE.</td><td>- Cadastrar Acervo.</td></tr>
+<tr><td>- Processar e Divulgar Informações.</td></tr>
+<tr><td>- Elaborar Estudos e Projetos.</td></tr>
+<tr><td>- Realizar Capacitação Turística.</td></tr>
+<tr><td>- Elaborar Plano.</td></tr>
+<tr><td>- Realizar Curso</td></tr>
+<tr><td>- Implantar Comitê.</td></tr>
+<tr><td>- Revitalizar e Criar Roteiros Turísticos.</td></tr>
+<tr><td>- Implantar Sinalização Informativa.</td></tr>
+<tr><td rowspan="7">DESENVOLVIMENTO, VALORIZAÇÃO E PRESERVAÇÃO DO PATRIMÔNIO HISTÓRICO/ ARTÍSTICO/ CULTURAL.</td><td>- Recuperar Museu.</td></tr>
+<tr><td>- Reformar e Recuperar Prédio.</td></tr>
+<tr><td>- Apoiar Atividades Artística / Culturais.</td></tr>
+<tr><td>- Desenvolver Projeto Pedagógico.</td></tr>
+<tr><td>- Criar Orquestra de Câmera e Corpo de Baile.</td></tr>
+<tr><td>- Implantar Projeto.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="6">MARKETING INSTITUCIONAL</td><td>- Capacitar Controle de Qualidade.</td></tr>
+<tr><td>- Viabilizar o Centro de Convenção.</td></tr>
+<tr><td>- Implantar o Selo Turístico.</td></tr>
+<tr><td>- Realizar Pesquisa, Feira Promocional, Evento e Campanha.</td></tr>
+<tr><td>- Distribuir Material Turístico.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="3">FOMENTO AO TURISMO EM ALAGOAS</td><td>- Ampliar Aeroporto.</td></tr>
+<tr><td>- Desenvolver CLUSTER Econômico.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="5">PROGRAMA DE DESENVOLVIMENTO TURÍSTICO DO ESTADO DE ALAGOAS</td><td>- Elaborar Projeto Viário.</td></tr>
+<tr><td>- Elaborar Projeto Saneamento.</td></tr>
+<tr><td>- Elaborar Projetos de Resíduos Sólidos.</td></tr>
+<tr><td>- Elaborar Projeto de Desenvolvimento Institucional.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="17">GERENCIAMENTO PARTICIPATIVO DE RECURSOS HÍDRICOS.</td><td>- Implantar Sistema Estadual de gestão de Recursos Hídricos.</td></tr>
+<tr><td>- Instituir o Sistema de Outorga do Uso da Água.</td></tr>
+<tr><td>- Elaborar Plano.</td></tr>
+<tr><td>- Regulamentar Lei Estadual Recursos Hídricos.</td></tr>
+<tr><td>- Criar Associação Usuários e Comitês de Bacias.</td></tr>
+<tr><td>- Implantar Sistema Estadual de Informação de Recursos Hídricos.</td></tr>
+<tr><td>- Desenvolver Estudos / Projetos.</td></tr>
+<tr><td>- Implementar Ações do PRO ÁGUA.</td></tr>
+<tr><td>- Ampliar / Modernizar Rede Hidrometeorológica e Pluviométrica.</td></tr>
+<tr><td>- Monitorar os Rios e Açudes Públicos.</td></tr>
+<tr><td>- Implantar Sistema de Informações Geográfica da Rede Hidrometeorológica.</td></tr>
+<tr><td>- Participar do Programa de Modernização da Meteorologia Hidrologia Brasileira.</td></tr>
+<tr><td>- Implantar Radar Meteorológico</td></tr>
+<tr><td>- Implantar Irrigação</td></tr>
+<tr><td>- Construir Açude, Barragem e Cisterna</td></tr>
+<tr><td>- Perfurar Poços</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="9">RECUPERAÇÃO DOS SISTEMAS LAGUNARES</td><td>- Realizar Macrozoneamento</td></tr>
+<tr><td>- Dragar Áreas dos Canais do CELMM.</td></tr>
+<tr><td>- Implantar Sistema.</td></tr>
+<tr><td>- Incentivar Ações de Educação Ambiental.</td></tr>
+<tr><td>- Apoiar Pesca Artesanal.</td></tr>
+<tr><td>- Apoiar Fiscalização Ambiental.</td></tr>
+<tr><td>- Implementar Plano de Manejo.</td></tr>
+<tr><td>- Realizar Estudos Físicos Biológicos da Região CELMM.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="3">CADEIA PRODUTIVA DO FUMO</td><td>- Elaborar Estudo.</td></tr>
+<tr><td>- Implementar/ Ação Programada.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="3">CADEIA PRODUTIVA DA CANA</td><td>- Elaborar Estudo.</td></tr>
+<tr><td>- Implementar/ Ação Programada.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="2">CADEIA PRODUTIVA DA FRUTICULTURA</td><td>- Elaborar Estudo.</td></tr>
+<tr><td>- Implementar/ Ação Programada.</td></tr>
+<tr><td rowspan="3">CADEIA PRODUTIVA DO TURISMO</td><td>- Elaborar Estudo.</td></tr>
+<tr><td>- Implementar/ Ação Programada.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="2">CADEIA PRODUTIVA DA AQUICULTURA</td><td>- Elaborar Estudo.</td></tr>
+<tr><td>- Implementar/ Ação Programada.</td></tr>
+<tr><td rowspan="2">CADEIA PRODUTIVA DA PROTEÍNA ANIMAL</td><td>- Elaborar Estudo.</td></tr>
+<tr><td>- Implementar/ Ação Programada.</td></tr>
+<tr><td rowspan="6">REDE ESTADUAL DE INFORMAÇÃO E INFORMÁTICA</td><td>- Realizar Pesquisa.</td></tr>
+<tr><td>- Editar Publicação.</td></tr>
+<tr><td>- Elaborar/ Implantar Projetos de Informação e Informática.</td></tr>
+<tr><td>- Implantar Rede de Informação e Informática.</td></tr>
+<tr><td>- Implantar Central de Informação e Informática.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="13">MODERNIZAÇÃO DA GESTÃO ADMINISTRATIVA</td><td>- Consolidar/ Democratizar Legislação Estadual.</td></tr>
+<tr><td>- Implantar Reforma Organizacional.</td></tr>
+<tr><td>- Implementar Plano de Cargos e Carreira.</td></tr>
+<tr><td>- Implementar Plano de Formação, Capacitação e Desenvolvimento de RH.</td></tr>
+<tr><td>- Implantar Sistema de Controle e Acompanhamento de Processos.</td></tr>
+<tr><td>- Reformular e Implantar o Regime Jurídico Único.</td></tr>
+<tr><td>- Realizar Concurso.</td></tr>
+<tr><td>- Descentralizar a Folha de Pagamento.</td></tr>
+<tr><td>- Implantar Projetos Previdenciário e Assistencial.</td></tr>
+<tr><td>- Elaborar Estudos/ Projetos.</td></tr>
+<tr><td>- Realizar Cursos, Eventos, Seminários.</td></tr>
+<tr><td>- Realizar/ Acompanhar Programas.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="4">FORTALECIMENTO DO SISTEMA DE PLANEJAMENTO COMPARTILHADO</td><td>- Implantar Unidade de Serviço ao Cidadão.</td></tr>
+<tr><td>- Implantar Núcleos Regionais de Planejamento.</td></tr>
+<tr><td>- Implantar Sistema de Acompanhamento, Monitoramento e Avaliação da Ação Governamental</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="9">PROJETO ALAGOAS COMUNICAÇÃO</td><td>- Realizar Campanhas.</td></tr>
+<tr><td>- Realizar Evento/ Curso.</td></tr>
+<tr><td>- Produzir Programa de Rádio.</td></tr>
+<tr><td>- Implantar Sistema de Informática.</td></tr>
+<tr><td>- Treinar Trabalhadores.</td></tr>
+<tr><td>- Adquirir Software.</td></tr>
+<tr><td>- Adquirir Equipamento de Informática.</td></tr>
+<tr><td>- Editar Jornais de Divulgação.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="14">REESTRUTURAÇÃO DO APARELHO FISCAL DO ESTADO</td><td>- Implantar Central de Informação.</td></tr>
+<tr><td>- Modernizar Órgão/ Entidade.</td></tr>
+<tr><td>- Adquirir Software.</td></tr>
+<tr><td>- Elaborar/ Implementar Código de Administração Financeira.</td></tr>
+<tr><td>- Desenvolver Sistemática de Recuperação de Receita.</td></tr>
+<tr><td>- Reformular Legislação Tributária.</td></tr>
+<tr><td>- Implantar Indicadores de Desenvolvimento.</td></tr>
+<tr><td>- Adquirir Equipamentos de Informática e Comunicação.</td></tr>
+<tr><td>- Treinar Servidores.</td></tr>
+<tr><td>- Realizar Pesquisa.</td></tr>
+<tr><td>- Cadastrar e Fiscalizar Empresas.</td></tr>
+<tr><td>- Realizar Campanhas Educativas.</td></tr>
+<tr><td>- Implantar Sistema de Informática.</td></tr>
+<tr><td></td></tr>
+<tr><td>INFORMATIZAÇÃO DA ASSEMBLÉIA LEGISLATIVA</td><td>- Informatizar a Assembléia Legislativa.</td></tr>
+<tr><td>REEQUIPAMENTO DA BIBLIOTECA E SISTEMA DE ANAIS</td><td>- Reequipar Biblioteca e Sistema de Anais.</td></tr>
+<tr><td>DINAMIZAÇÃO DA FISCALIZAÇÃO MUNICIPAL</td><td>- Dinamizar Fiscalização nos Municípios do Estado.</td></tr>
+<tr><td>OPERACIONALIZAÇÃO DA FISCALIZAÇÃO DA ADMINISTRAÇÃO FINANCEIRA</td><td>- Fiscalizar e Operacionalizar a Administração Financeira.</td></tr>
+<tr><td>MODERNIZAÇÃO E INFORMATIZAÇÃO DO TRIBUNAL DE CONTAS</td><td>- Informatizar e Modernizar o Tribunal de Contas.</td></tr>
+<tr><td>INFORMATIZAÇÃO DAS COMARCAS DA CAPITAL</td><td>- Informatizar Comarcas.</td></tr>
+<tr><td>INFORMATIZAÇÃO DAS COMARCAS DO INTERIOR</td><td>- Informatizar Comarcas.</td></tr>
+<tr><td>INFORMATIZAÇÃO DO TRIBUNAL DE JUSTIÇA</td><td>- Informatizar o Tribunal de Justiça.</td></tr>
+<tr><td>CONSTRUÇÃO DOS FÓRUNS DO INTERIOR</td><td>- Construir Fóruns.</td></tr>
+<tr><td>APOIO AO DESENVOLVIMENTO DAS AÇÕES MUNICIPAIS</td><td>- Realizar Acompanhamento.</td></tr>
+<tr><td>INFORMATIZAÇÃO DA SEPLAN</td><td>- Adquirir Material Permanente/ Equipamento.</td></tr>
+<tr><td>MODERNIZAÇÃO DO BANCO DE DADOS DA JUNTA COMERCIAL</td><td>- Implantar Central de Informação.</td></tr>
+<tr><td>CADASTRAMENTO E ORGANIZAÇÃO DE ARQUIVOS DA JUNTA COMERCIAL</td><td>- Modernizar Arquivo.</td></tr>
+<tr><td>REEQUIPAMENTO DA JUNTA COMERCIAL</td><td>- Adquirir Equipamento de Informática/ Mobiliário/ Material Permanente.</td></tr>
+<tr><td>IMPLANTAÇÃO DO SISTEMA DE INFORMAÇÕES GERENCIAIS</td><td>- Instalar/ Adquirir/ Equipamento de Informática/ Computador.</td></tr>
+<tr><td>INFORMATIZAÇÃO DO ÓRGÃO</td><td>- Informatizar Órgão.</td></tr>
+<tr><td>REFORMA E RECUPERAÇÃO DE PRÉDIOS E ACERVOS</td><td>- Recuperar/ Reformar Teatro.</td></tr>
+<tr><td>FOMENTO A PRODUÇÃO E CIRCULAÇÃO CULTURAL</td><td>- Assistir Atividade Cultural.</td></tr>
+<tr><td>PROJETOS ARQUITETÔNICOS/ PROJETOS ELABORADOS</td><td>- Adquirir Equipamento/ Material Permanente.</td></tr>
+<tr><td>INFORMATIZAÇÃO DA EMPRESA</td><td>- Adquirir/ Instalar/ Computador/ Equipamento/ Material Permanente.</td></tr>
+<tr><td>PROJETO DE REFORMA E MANUTENÇÃO DO PRÉDIO- SEDE</td><td>- Recuperar/ Reformar Prédio.</td></tr>
+<tr><td>IMPLANTAR BANCO DE DADOS INFORMATIZADO</td><td>- Implantar Sistema de Informação.</td></tr>
+<tr><td>IMPLANTAR SISTEMA DE ACOMPANHAMENTO E AVALIAÇÃO</td><td>- Processar Indicador Econômico-Social.</td></tr>
+<tr><td>REFORMA E RECUPERAÇÃO DO CENTRO DE REEDUCAÇÃO DO MENOR</td><td>- Construir Prédio.</td></tr>
+<tr><td>CONSTRUÇÃO DO CENTRO DE ATENDIMENTO INFANTO-JUVENIL</td><td>- Construir Prédio.</td></tr>
+<tr><td>CAPACITAR OS CONSELHOS TUTELARES-ACOMPANHAMENTO REALIZADO</td><td>- Realizar Curso.</td></tr>
+<tr><td>INFORMATIZAÇÃO DO SISTEMA PENITENCIÁRIO</td><td>- Informatizar Sistema Penitenciário</td></tr>
+<tr><td>INFORMATIZAÇÃO DAS ATIVIDADES</td><td>- Adquirir Software.</td></tr>
+<tr><td>AMPLIAÇÃO DE EQUIPAMENTOS</td><td>- Adquirir/ Instalar/ Computador/ Adquirir Veículo/ Veículo Leve</td></tr>
+<tr><td>CONSTRUÇÃO DE PRÉDIOS DE CIRETRANS</td><td>- Construir CIRETRAN</td></tr>
+<tr><td>OBRAS DE REFORMAS E INSTALAÇÕES FÍSICAS NA SEDE.</td><td>- Reformar/ Recuperar/ Prédio.</td></tr>
+<tr><td>INFORMATIZAÇÃO DA DIRETORIA CENTRAL DE DOCUMENTAÇÃO</td><td>- Informatizar Órgão.</td></tr>
+<tr><td>DESCENTRALIZAÇÃO DA FOLHA DE PAGAMENTO DO ESTADO</td><td>- Implantar Sistema de Informação.</td></tr>
+<tr><td>EXPANSÃO DAS AÇÕES DA DIRETORIA DE DESENVOLVIMENTO DE RH</td><td>- Modernizar/ Órgão/ Entidade.</td></tr>
+<tr><td>IMPLANTAR SISTEMA DE INFORMAÇÕES JURÍDICAS</td><td>- Implantar Sistema.</td></tr>
+<tr><td>REORGANIZAÇÃO DA BIBLIOTECA</td><td>- Manter Biblioteca.</td></tr>
+<tr><td>TRATAMENTO DO LIXO HOSPITALAR</td><td>- Adquirir Incinerador de Lixo.</td></tr>
+<tr><td>INFORMATIZAÇÃO DO COMPLEXO ADMINISTRATIVO E DAS UNIDADES MANTIDAS</td><td>- Adquirir Equipamento de Informática.</td></tr>
+<tr><td>CONSTRUÇÃO DA UNIDADE FFPA EM PALMEIRA DOS ÍNDIOS</td><td>- Construir Sede/ Unidade Regional.</td></tr>
+<tr><td>CAPACITAÇÃO E TREINAMENTO DE RECUROS HUMA- NOS</td><td>- Realizar Cursos.</td></tr>
+<tr><td>REORGANIZAÇÃO DA BIBLIOTECA CENTRAL</td><td>- Adquirir Livro.</td></tr>
+<tr><td>CONSTRUÇÃO E MELHORAMENTO DE EDIFÍCIOS PÚBLICOS</td><td>- Recuperar Edifício Público.</td></tr>
+<tr><td>AMPLIAÇÃO DE EQUIPAMENTOS</td><td>- Adquirir Equipamento/ Material Permanente.</td></tr>
+<tr><td>CONSTRUÇÃO E MELHORAMENTO DE AEROPORTOS</td><td>- Reformar/ Construir Aeroporto.</td></tr>
+<tr><td rowspan="2">OBRAS DE ARTES ESPECIAIS</td><td>- Construir Ponte.</td></tr>
+<tr><td></td></tr>
+<tr><td rowspan="6">REESTRUTURAÇÃO DA PARTE FÍSICA DO MINISTÉRIO PÚBLICO<br>E<br>INVESTIMENTO NA CAPACITAÇÃO DE SEUS MEMBROS</td><td>- Informatização do Ministério Público.</td></tr>
+<tr><td>- Reequipamento do Ministério Público.</td></tr>
+<tr><td>- Construção de Prédio-Sede para Promotorias de Justiça do interior do Estado.</td></tr>
+<tr><td>- Implantação da Biblioteca do Ministério Público.</td></tr>
+<tr><td>- Implantação do Centro de Apoio e Aperfeiçoamento Funcional.</td></tr>
+<tr><td>- Capacitação e Treinamento de Recursos Humanos.</td></tr>
+</table>

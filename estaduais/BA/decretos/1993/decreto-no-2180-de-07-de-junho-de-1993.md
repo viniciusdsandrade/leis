@@ -44,4 +44,12 @@ Secretário da Justiça e Direitos Humanos
 
 ## ANEXO I
 
-<table>  <tr>   <td>   <p>RODOVIA</p>   </td>   <td>   <p>TRECHO</p>   </td>   <td>   <p>EXT. (KM)</p>   </td>   <td>   <p>MUNÍCIPIO</p>   </td>  </tr>  <tr>   <td>   <p>BR 242</p>   </td>   <td>   <p>Mimoso - Entroncamento BA 825</p>   </td>   <td>   <p>19,00</p>   </td>   <td>   <p>Barreiras</p>   </td>  </tr>  <tr>   <td>   <p>BA 825</p>   </td>   <td>   <p>Entroncamento BR 242 - Divisa BA/TO</p>   </td>   <td>   <p>55,00</p>   </td>   <td>   <p>Barreiras</p>   </td>  </tr>  <tr>   <td>   <p>BA S/C</p>   </td>   <td>   <p>BA 825 - Cotia </p>   </td>   <td>   <p>88,00</p>   </td>   <td>   <p>Barreiras</p>   </td>  </tr>  <tr>   <td>   <p>BA 225</p>   </td>   <td>   <p>BR 135 - Coaceral</p>   </td>   <td>   <p>78,00</p>   </td>   <td>   <p>Formosa do Rio Preto</p>   </td>  </tr>  <tr>   <td>   <p>BA 130</p>   </td>   <td>   <p>Mairi - BA 052 - Rui Barbosa - BR 242</p>   </td>   <td>   <p>111,00</p>   </td>   <td>   <p>Mairi, Baixa Grande, Macajuba, R. Barbosa e Itaberaba</p>   </td>  </tr>  <tr>   <td>   <p>BA 220 / BA 374</p>   </td>   <td>   <p>Senhor do Bonfim - Antonio Gonçalves Campo Formoso</p>   </td>   <td>   <p>26,00</p>   </td>   <td>   <p>Senhor do Bonfim, Antônio Gonçalves e Campo Formoso</p>   </td>  </tr>  <tr>   <td>   <p>BA 515</p>   </td>   <td>   <p>BR 324 - Teodoro Sampaio - Terra Nova - BR 101</p>   </td>   <td>   <p>33,00</p>   </td>   <td>   <p>Teodoro Sampaio e Terra Nova</p>   </td>  </tr> </table>
+| RODOVIA | TRECHO | EXT. (KM) | MUNÍCIPIO |
+| --- | --- | --- | --- |
+| BR 242 | Mimoso - Entroncamento BA 825 | 19,00 | Barreiras |
+| BA 825 | Entroncamento BR 242 - Divisa BA/TO | 55,00 | Barreiras |
+| BA S/C | BA 825 - Cotia | 88,00 | Barreiras |
+| BA 225 | BR 135 - Coaceral | 78,00 | Formosa do Rio Preto |
+| BA 130 | Mairi - BA 052 - Rui Barbosa - BR 242 | 111,00 | Mairi, Baixa Grande, Macajuba, R. Barbosa e Itaberaba |
+| BA 220 / BA 374 | Senhor do Bonfim - Antonio Gonçalves Campo Formoso | 26,00 | Senhor do Bonfim, Antônio Gonçalves e Campo Formoso |
+| BA 515 | BR 324 - Teodoro Sampaio - Terra Nova - BR 101 | 33,00 | Teodoro Sampaio e Terra Nova |

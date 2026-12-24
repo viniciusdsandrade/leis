@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Estação Elevatória de Água Tratada 01<br> MUNICÍPIO: Laje - Bahia<br> LOCALIDADE:  Estrada para Tourinho, Torres I e II</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimutes</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.541.952,3400</p> </td> <td> <p>454.980,8387</p> </td> <td> <p>180°03'02"</p> </td> <td> <p>8,99</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.541.943,3500</p> </td> <td> <p>454.980,8300</p> </td> <td> <p>90°03'26"</p> </td> <td> <p>10,01</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.541.943,3400</p> </td> <td> <p>454.990,8387</p> </td> <td> <p>359°56'41"</p> </td> <td> <p>9,01</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.541.952,3500</p> </td> <td> <p>454.990,8300</p> </td> <td> <p>246°56'34"</p> </td> <td> <p>9,99</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 90,00m²<br> Perímetro: 38,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada 01<br>MUNICÍPIO: Laje - Bahia<br>LOCALIDADE: Estrada para Tourinho, Torres I e II</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimutes</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.541.952,3400</td><td>454.980,8387</td><td>180°03'02"</td><td>8,99</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.541.943,3500</td><td>454.980,8300</td><td>90°03'26"</td><td>10,01</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.541.943,3400</td><td>454.990,8387</td><td>359°56'41"</td><td>9,01</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.541.952,3500</td><td>454.990,8300</td><td>246°56'34"</td><td>9,99</td></tr>
+<tr><td colspan="6">Área Total: 90,00m²<br>Perímetro: 38,00m</td></tr>
+</table>

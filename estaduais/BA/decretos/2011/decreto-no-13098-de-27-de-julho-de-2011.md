@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>203165,5</p>   </td>   <td>   <p>8698160,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>203158,5</p>   </td>   <td>   <p>8698160,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>203158,5</p>   </td>   <td>   <p>8698153,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>203165,5</p>   </td>   <td>   <p>8698153,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 203165,5 | 8698160,5 | 7,00m | 90º |
+| M 02 | 203158,5 | 8698160,5 | 7,00m | 180º |
+| M 03 | 203158,5 | 8698153,5 | 7,00m | 270º |
+| M 04 | 203165,5 | 8698153,5 | 7,00m | 360º |
 
 ## ANEXO II — CANARANA - DESCOBERTO I
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>207230,5</p>   </td>   <td>   <p>8682296,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>207223,5</p>   </td>   <td>   <p>8682296,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>207223,5</p>   </td>   <td>   <p>8682289,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>207230,5</p>   </td>   <td>   <p>8682289,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 207230,5 | 8682296,5 | 7,00m | 90º |
+| M 02 | 207223,5 | 8682296,5 | 7,00m | 180º |
+| M 03 | 207223,5 | 8682289,5 | 7,00m | 270º |
+| M 04 | 207230,5 | 8682289,5 | 7,00m | 360º |
 
 ## ANEXO III — CANARANA - LAGOA BONITA
 
@@ -64,7 +74,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>195946,5</p>   </td>   <td>   <p>8704148,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>195939,5</p>   </td>   <td>   <p>8704148,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>195939,5</p>   </td>   <td>   <p>8704141,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>195946,5</p>   </td>   <td>   <p>8704141,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 195946,5 | 8704148,5 | 7,00m | 90º |
+| M 02 | 195939,5 | 8704148,5 | 7,00m | 180º |
+| M 03 | 195939,5 | 8704141,5 | 7,00m | 270º |
+| M 04 | 195946,5 | 8704141,5 | 7,00m | 360º |
 
 ## ANEXO IV — CANARANA - LAGOA NOVA DE SALOBRO II
 
@@ -72,7 +87,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>202568,5</p>   </td>   <td>   <p>8686949,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>202561,5</p>   </td>   <td>   <p>8686949,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>202561,5</p>   </td>   <td>   <p>8686942,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>202568,5</p>   </td>   <td>   <p>8686942,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 202568,5 | 8686949,5 | 7,00m | 90º |
+| M 02 | 202561,5 | 8686949,5 | 7,00m | 180º |
+| M 03 | 202561,5 | 8686942,5 | 7,00m | 270º |
+| M 04 | 202568,5 | 8686942,5 | 7,00m | 360º |
 
 ## ANEXO V — CANARANA - LICURI DO SIMEÃO 2
 
@@ -80,7 +100,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>213896,5</p>   </td>   <td>   <p>8700200,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>213889,5</p>   </td>   <td>   <p>8700200,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>213889,5</p>   </td>   <td>   <p>8700193,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>213896,5</p>   </td>   <td>   <p>8700193,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 213896,5 | 8700200,5 | 7,00m | 90º |
+| M 02 | 213889,5 | 8700200,5 | 7,00m | 180º |
+| M 03 | 213889,5 | 8700193,5 | 7,00m | 270º |
+| M 04 | 213896,5 | 8700193,5 | 7,00m | 360º |
 
 ## ANEXO VI — CANARANA - QUEIMADA DO GIL
 
@@ -88,4 +113,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>205273,5</p>   </td>   <td>   <p>8688488,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>205266,5</p>   </td>   <td>   <p>8688488,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>205266,5</p>   </td>   <td>   <p>8688481,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>205273,5</p>   </td>   <td>   <p>8688481,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 205273,5 | 8688488,5 | 7,00m | 90º |
+| M 02 | 205266,5 | 8688488,5 | 7,00m | 180º |
+| M 03 | 205266,5 | 8688481,5 | 7,00m | 270º |
+| M 04 | 205273,5 | 8688481,5 | 7,00m | 360º |

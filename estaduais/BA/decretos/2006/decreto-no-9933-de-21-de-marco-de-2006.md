@@ -48,7 +48,13 @@ ESPECIFICAÇÃO DOS VEÍCULOS PARA USO EM
 
 SERVIÇO ADMINISTRATIVO
 
-<table> <tbody> <tr> <td> <p>SERVIÇO ADMINISTRATIVO</p> </td> <td> <p>MODELO</p> </td> <td> <p>MARCA</p> </td> </tr> <tr> <td> <p>Transporte pessoal urbano para 5 passageiros</p> </td> <td> <p>FIESTA Personalité 1.0, 04 portas, capacidade para 05 ocupantes, na cor branca, logomarca USO EXCLUSIVO EM SERVIÇO - GOVERNO DA BAHIA</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Transporte pessoal viagem para 5 passageiros</p> </td> <td> <p>PARATI 1.6, 04 portas, capacidade para 05 ocupantes, ar condicionado, direção hidráulica, na cor branca, logomarca USO EXCLUSIVO EM SERVIÇO - GOVERNO DA BAHIA</p> </td> <td> <p>VOLKSWAGEN</p> </td> </tr> <tr> <td> <p>Transporte pessoal urbano e viagem para 15 passageiros</p> </td> <td> <p>Daily 4013 MAXIVAN, movido a Diesel, capacidade para 15 ocupantes, na cor branca, logomarca USO EXCLUSIVO EM SERVIÇO -GOVERNO DA BAHIA</p> </td> <td> <p>IVECO</p> </td> </tr> <tr> <td> <p>Transporte de técnicos e equipamentos em viagem</p> </td> <td> <p>RANGER cabine dupla 3.0, tração 4x4, 04 portas, a diesel, direção hidráulica, ar condicionado, na cor branca, logomarca USO EXCLUSIVO EM SERVIÇO - GOVERNO DA BAHIA</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Transporte de carga leve carroceria aberta</p> </td> <td> <p>COURIER 1.6, tipo Pick-up, na cor branca, logomarca USO EXCLUSIVO EM SERVIÇO -GOVERNO DA BAHIA</p> </td> <td> <p>FORD</p> </td> </tr> </tbody> </table>
+| SERVIÇO ADMINISTRATIVO | MODELO | MARCA |
+| --- | --- | --- |
+| Transporte pessoal urbano para 5 passageiros | FIESTA Personalité 1.0, 04 portas, capacidade para 05 ocupantes, na cor branca, logomarca USO EXCLUSIVO EM SERVIÇO - GOVERNO DA BAHIA | FORD |
+| Transporte pessoal viagem para 5 passageiros | PARATI 1.6, 04 portas, capacidade para 05 ocupantes, ar condicionado, direção hidráulica, na cor branca, logomarca USO EXCLUSIVO EM SERVIÇO - GOVERNO DA BAHIA | VOLKSWAGEN |
+| Transporte pessoal urbano e viagem para 15 passageiros | Daily 4013 MAXIVAN, movido a Diesel, capacidade para 15 ocupantes, na cor branca, logomarca USO EXCLUSIVO EM SERVIÇO -GOVERNO DA BAHIA | IVECO |
+| Transporte de técnicos e equipamentos em viagem | RANGER cabine dupla 3.0, tração 4x4, 04 portas, a diesel, direção hidráulica, ar condicionado, na cor branca, logomarca USO EXCLUSIVO EM SERVIÇO - GOVERNO DA BAHIA | FORD |
+| Transporte de carga leve carroceria aberta | COURIER 1.6, tipo Pick-up, na cor branca, logomarca USO EXCLUSIVO EM SERVIÇO -GOVERNO DA BAHIA | FORD |
 
 ## ANEXO II
 
@@ -58,7 +64,16 @@ ESPECIFICAÇÃO DOS VEÍCULOS PARA USO EM
 
 SERVIÇO ESSENCIAL
 
-<table> <tbody> <tr> <td> <p>ATIVIDADE POLICIAL</p> </td> <td> <p>MODELO</p> </td> <td> <p>MARCA</p> </td> </tr> <tr> <td> <p>Policiamento velado</p> </td> <td> <p>FIESTA 1.6, 04 portas, capacidade para 05 ocupantes, qualquer cor exceto branco ou preto, com rádio transceptor</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Delegacia de 1ª e 2ª entrância e Departamento de Polícia Técnica</p> </td> <td> <p>FIESTA 1.6, 04 portas, capacidade para 05 ocupantes, com rádio transceptor, sinalizador acústico, na cor conforme grafismo padrão da Polícia Civil ou da Polícia Técnica</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Patrulhamento urbano e Delegacia de 3ª entrância na capital, região metropolitana, sedes de coordenadorias regionais (Polícia Militar e Civil)</p> </td> <td> <p>ECOSPORT 1.6, 04 portas, adaptado, capacidade para 05 ocupantes, com rádio transceptor, sinalizador acústico, na cor conforme grafismo da Polícia Civil ou da Polícia Militar</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Policiamento rodoviário</p> </td> <td> <p>ECOSPORT 2.0, 04 portas, adaptado, capacidade para 05 ocupantes, com rádio transceptor, sinalizador acústico, na cor conforme grafismo da Polícia Militar/Patrulhamento Rodoviário</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Policiamento tático móvel urbano (Polícia Militar)</p> </td> <td> <p>ECOSPORT 2.0, 04 portas, adaptado, capacidade para 05 ocupantes, com rádio transceptor, sinalizador acústico, na cor conforme grafismo da Polícia Militar/Patrulhamento Tático Móvel</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Policiamento tático móvel em vias de difícil acesso  (Policia Militar e Civil)</p> </td> <td> <p>RANGER Cabine dupla 3.0, tração 4x4, 04 portas, a diesel, direção hidráulica, com rádio transceptor, sinalizador acústico, na cor conforme grafismo da Polícia Civil ou da Polícia Militar</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>ATIVIDADE SAÚDE</p> </td> <td> <p>MODELO</p> </td> <td> <p>MARCA</p> </td> </tr> <tr> <td> <p>Ambulância</p> </td> <td> <p>COURIER 1.6, 02 portas, na cor branca, tipo ambulância simples remoção, grafismo conforme padrão da SESAB</p> </td> <td> <p>FORD</p> </td> </tr> </tbody> </table>
+| ATIVIDADE POLICIAL | MODELO | MARCA |
+| --- | --- | --- |
+| Policiamento velado | FIESTA 1.6, 04 portas, capacidade para 05 ocupantes, qualquer cor exceto branco ou preto, com rádio transceptor | FORD |
+| Delegacia de 1ª e 2ª entrância e Departamento de Polícia Técnica | FIESTA 1.6, 04 portas, capacidade para 05 ocupantes, com rádio transceptor, sinalizador acústico, na cor conforme grafismo padrão da Polícia Civil ou da Polícia Técnica | FORD |
+| Patrulhamento urbano e Delegacia de 3ª entrância na capital, região metropolitana, sedes de coordenadorias regionais (Polícia Militar e Civil) | ECOSPORT 1.6, 04 portas, adaptado, capacidade para 05 ocupantes, com rádio transceptor, sinalizador acústico, na cor conforme grafismo da Polícia Civil ou da Polícia Militar | FORD |
+| Policiamento rodoviário | ECOSPORT 2.0, 04 portas, adaptado, capacidade para 05 ocupantes, com rádio transceptor, sinalizador acústico, na cor conforme grafismo da Polícia Militar/Patrulhamento Rodoviário | FORD |
+| Policiamento tático móvel urbano (Polícia Militar) | ECOSPORT 2.0, 04 portas, adaptado, capacidade para 05 ocupantes, com rádio transceptor, sinalizador acústico, na cor conforme grafismo da Polícia Militar/Patrulhamento Tático Móvel | FORD |
+| Policiamento tático móvel em vias de difícil acesso (Policia Militar e Civil) | RANGER Cabine dupla 3.0, tração 4x4, 04 portas, a diesel, direção hidráulica, com rádio transceptor, sinalizador acústico, na cor conforme grafismo da Polícia Civil ou da Polícia Militar | FORD |
+| ATIVIDADE SAÚDE | MODELO | MARCA |
+| Ambulância | COURIER 1.6, 02 portas, na cor branca, tipo ambulância simples remoção, grafismo conforme padrão da SESAB | FORD |
 
 ## ANEXO III
 
@@ -68,7 +83,14 @@ ESPECIFICAÇÃO DOS VEÍCULOS PARA USO EM
 
 SERVIÇOS ESPECIAIS
 
-<table> <tbody> <tr> <td> <p>SERVIÇOS  ESPECIAIS</p> </td> <td> <p>MODELO</p> </td> <td> <p>MARCA</p> </td> </tr> <tr> <td> <p>Fiscalização fazendária em áreas urbanas</p> </td> <td> <p>FIESTA Personalité 1.0, 04 portas,   capacidade para 05 ocupantes, ar condicionado, sinalizador acústico, na cor branca e grafismo padrão da SEFAZ</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Fiscalização fazendária ostensiva em áreas urbanas</p> </td> <td> <p>FIESTA 1.6, 04 portas, capacidade para 05 ocupantes, ar condicionado, direção hidráulica, sinalizador acústico, na cor e grafismo padrão da SEFAZ</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Fiscalização fazendária ostensiva rodoviária e postos fiscais</p> </td> <td> <p>RANGER Cabine Dupla 3.0, tração 4x2, 04 portas, a diesel, direção hidráulica, ar condicionado, sinalizador acústico, na cor branca e grafismo padrão da SEFAZ</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Fiscalização em áreas urbanas</p> </td> <td> <p>FIESTA Personalité 1.0, 04 portas, capacidade para 05 ocupantes,    sinalizador acústico, na cor branca e grafismo padrão da unidade</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Fiscalização em área rural de fácil acesso</p> </td> <td> <p>FIESTA 1.6, 04 portas, capacidade para 05 ocupantes, direção hidráulica, ar condicionado, sinalizador acústico, na cor branca e grafismo padrão da unidade</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Fiscalização em área rural de difícil acesso</p> </td> <td> <p>RANGER, Cabine Dupla 3.0, tração 4x4, 04 portas, a diesel, direção hidráulica, ar condicionado, sinalizador acústico, na cor branca e grafismo padrão da unidade</p> </td> <td> <p>FORD</p> </td> </tr> </tbody> </table>
+| SERVIÇOS ESPECIAIS | MODELO | MARCA |
+| --- | --- | --- |
+| Fiscalização fazendária em áreas urbanas | FIESTA Personalité 1.0, 04 portas, capacidade para 05 ocupantes, ar condicionado, sinalizador acústico, na cor branca e grafismo padrão da SEFAZ | FORD |
+| Fiscalização fazendária ostensiva em áreas urbanas | FIESTA 1.6, 04 portas, capacidade para 05 ocupantes, ar condicionado, direção hidráulica, sinalizador acústico, na cor e grafismo padrão da SEFAZ | FORD |
+| Fiscalização fazendária ostensiva rodoviária e postos fiscais | RANGER Cabine Dupla 3.0, tração 4x2, 04 portas, a diesel, direção hidráulica, ar condicionado, sinalizador acústico, na cor branca e grafismo padrão da SEFAZ | FORD |
+| Fiscalização em áreas urbanas | FIESTA Personalité 1.0, 04 portas, capacidade para 05 ocupantes, sinalizador acústico, na cor branca e grafismo padrão da unidade | FORD |
+| Fiscalização em área rural de fácil acesso | FIESTA 1.6, 04 portas, capacidade para 05 ocupantes, direção hidráulica, ar condicionado, sinalizador acústico, na cor branca e grafismo padrão da unidade | FORD |
+| Fiscalização em área rural de difícil acesso | RANGER, Cabine Dupla 3.0, tração 4x4, 04 portas, a diesel, direção hidráulica, ar condicionado, sinalizador acústico, na cor branca e grafismo padrão da unidade | FORD |
 
 ## ANEXO IV
 
@@ -78,4 +100,10 @@ ESPECIFICAÇÃO DOS VEÍCULOS PARA USO EM
 
 REPRESENTAÇÃO FUNCIONAL
 
-<table> <tbody> <tr> <td> <p>REPRESENTAÇÃO FUNCIONAL</p> </td> <td> <p>MODELO</p> </td> <td> <p>MARCA</p> </td> </tr> <tr> <td> <p>Governador e Vice-Governador</p> </td> <td> <p>MONDEO 16V, preto, ar condicionado, direção hidráulica, CD-Player</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Secretário de Estado e equivalentes</p> </td> <td> <p>FOCUS sedan 2.0, preto, ar condicionado, direção hidráulica, CD-Player</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Comando Geral da PM, Delegado-Chefe da Polícia Civil, Substituto legal de Secretário de Estado ou Autoridades equivalentes, Dirigentes máximos de Autarquias, Fundações, Empresas Públicas e  Sociedades de Economia Mista e equivalentes</p> </td> <td> <p>FOCUS hatchback 2.0, branco, ar condicionado, direção hidráulica</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Escolta e acompanhamento do Governador</p> </td> <td> <p>FOCUS hatchback 2.0, preto, ar condicionado, direção hidráulica</p> </td> <td> <p>FORD</p> </td> </tr> <tr> <td> <p>Transporte pessoal em viagem de representação</p> </td> <td> <p>ECOSPORT 2.0, preto, ar condicionado, direção hidráulica, CD-Player</p> </td> <td> <p>FORD</p> </td> </tr> </tbody> </table>
+| REPRESENTAÇÃO FUNCIONAL | MODELO | MARCA |
+| --- | --- | --- |
+| Governador e Vice-Governador | MONDEO 16V, preto, ar condicionado, direção hidráulica, CD-Player | FORD |
+| Secretário de Estado e equivalentes | FOCUS sedan 2.0, preto, ar condicionado, direção hidráulica, CD-Player | FORD |
+| Comando Geral da PM, Delegado-Chefe da Polícia Civil, Substituto legal de Secretário de Estado ou Autoridades equivalentes, Dirigentes máximos de Autarquias, Fundações, Empresas Públicas e Sociedades de Economia Mista e equivalentes | FOCUS hatchback 2.0, branco, ar condicionado, direção hidráulica | FORD |
+| Escolta e acompanhamento do Governador | FOCUS hatchback 2.0, preto, ar condicionado, direção hidráulica | FORD |
+| Transporte pessoal em viagem de representação | ECOSPORT 2.0, preto, ar condicionado, direção hidráulica, CD-Player | FORD |

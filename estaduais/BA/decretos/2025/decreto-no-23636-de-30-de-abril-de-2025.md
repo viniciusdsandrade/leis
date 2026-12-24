@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição de Pindoba<br> 			MUNICÍPIO: Jiquiriçá - Bahia<br> 			LOCALIDADE: Sítio Alto da Boa Vista, Fazenda Pindoba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>437.407,1698</p> 			</td> 			<td> 			<p>8.532.414,6286</p> 			</td> 			<td> 			<p>00°44'31"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>437.407,4288</p> 			</td> 			<td> 			<p>8.532.434,6269</p> 			</td> 			<td> 			<p>90°44'30"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>437.427,4271</p> 			</td> 			<td> 			<p>8.532.434,3680</p> 			</td> 			<td> 			<p>180°44'30"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>437.427,1682</p> 			</td> 			<td> 			<p>8.532.414,3697</p> 			</td> 			<td> 			<p>270°44'30"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição de Pindoba<br>MUNICÍPIO: Jiquiriçá - Bahia<br>LOCALIDADE: Sítio Alto da Boa Vista, Fazenda Pindoba</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>437.407,1698</td><td>8.532.414,6286</td><td>00°44'31"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>437.407,4288</td><td>8.532.434,6269</td><td>90°44'30"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>437.427,4271</td><td>8.532.434,3680</td><td>180°44'30"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>437.427,1682</td><td>8.532.414,3697</td><td>270°44'30"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

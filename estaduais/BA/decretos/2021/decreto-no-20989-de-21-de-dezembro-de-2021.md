@@ -43,6 +43,24 @@ Eures Ribeiro Pereira
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO I</strong></p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TABELA DE COORDENADAS - ÁREA DESAPROPRIADA 1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTO </p> 			</td> 			<td> 			<p>NORTE </p> 			</td> 			<td> 			<p>LESTE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.574.501,498</p> 			</td> 			<td> 			<p>560.551,748</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.574.514,075</p> 			</td> 			<td> 			<p>560.530,540</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.574.499,824 </p> 			</td> 			<td> 			<p>560.519,983</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.574.495,908</p> 			</td> 			<td> 			<p>560.525,273</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.574.487,254</p> 			</td> 			<td> 			<p>560.534,650</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.574.484,597 </p> 			</td> 			<td> 			<p>560.536,739</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO I</strong></td></tr>
+<tr><td colspan="3">TABELA DE COORDENADAS - ÁREA DESAPROPRIADA 1</td></tr>
+<tr><td>PONTO</td><td>NORTE</td><td>LESTE</td></tr>
+<tr><td>1</td><td>8.574.501,498</td><td>560.551,748</td></tr>
+<tr><td>2</td><td>8.574.514,075</td><td>560.530,540</td></tr>
+<tr><td>3</td><td>8.574.499,824</td><td>560.519,983</td></tr>
+<tr><td>4</td><td>8.574.495,908</td><td>560.525,273</td></tr>
+<tr><td>5</td><td>8.574.487,254</td><td>560.534,650</td></tr>
+<tr><td>6</td><td>8.574.484,597</td><td>560.536,739</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO II</strong></p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TABELA DE COORDENADAS - ÁREA DESAPROPRIADA 2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTO </p> 			</td> 			<td> 			<p>NORTE </p> 			</td> 			<td> 			<p>LESTE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7 </p> 			</td> 			<td> 			<p>8.574.529,231 </p> 			</td> 			<td> 			<p>560.568,344</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8 </p> 			</td> 			<td> 			<p>8.574.540,828 </p> 			</td> 			<td> 			<p>560.547,650</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9 </p> 			</td> 			<td> 			<p>8.574.517,352 </p> 			</td> 			<td> 			<p>560.534,610</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10 </p> 			</td> 			<td> 			<p>8.574.506,739 </p> 			</td> 			<td> 			<p>560.554,448</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO II</strong></td></tr>
+<tr><td colspan="3">TABELA DE COORDENADAS - ÁREA DESAPROPRIADA 2</td></tr>
+<tr><td>PONTO</td><td>NORTE</td><td>LESTE</td></tr>
+<tr><td>7</td><td>8.574.529,231</td><td>560.568,344</td></tr>
+<tr><td>8</td><td>8.574.540,828</td><td>560.547,650</td></tr>
+<tr><td>9</td><td>8.574.517,352</td><td>560.534,610</td></tr>
+<tr><td>10</td><td>8.574.506,739</td><td>560.554,448</td></tr>
+</table>

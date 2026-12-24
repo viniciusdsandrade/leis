@@ -22,15 +22,27 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Procuradoria Geral do Estado, o crédito suplementar no valor de R$17.500,00 (dezessete mil e quinhentos reais), a ser consignado ao projeto e atividade a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE     DESPESA</p>   </td>   <td>   <p>VALOR           (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>06.02</p>   </td>   <td>   <p>02040222.156</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>9.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070241.099</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>8.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>17.500</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 06.02 | 02040222.156 | 4.5.00.00 | 9.000 |
+|  | 02070241.099 | 4.5.00.00 | 8.500 |
+|  |  | TOTAL | 17.500 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR   (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>06.02</p>   </td>   <td>   <p>02040222.156</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>9.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070241.099</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>17.500</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 06.02 | 02040222.156 | 4.5.90.52 | 00 | 9.000 |
+|  | 02070241.099 | 4.5.90.52 | 00 | 8.500 |
+|  |  |  | TOTAL | 17.500 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao projeto e atividade a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR   (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>06.02</p>   </td>   <td>   <p>02040222.156</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>9.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>02070212.006</p>   </td>   <td>   <p>4.5.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>17.500</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 06.02 | 02040222.156 | 3.4.90.39 | 00 | 9.000 |
+|  | 02070212.006 | 4.5.90.92 | 00 | 8.500 |
+|  |  |  | TOTAL | 17.500 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

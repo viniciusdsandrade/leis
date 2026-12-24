@@ -28,7 +28,14 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Cafarnaum</p>   </td>   <td>   <p>109, de 06 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Chorrochó</p>   </td>   <td>   <p>010, de 20 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Morpará</p>   </td>   <td>   <p>05, de 06 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Paratinga</p>   </td>   <td>   <p>1.078, de 19 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Tanhaçu</p>   </td>   <td>   <p>001, de 22 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Tucano</p>   </td>   <td>   <p>478, de 07 de maio de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Cafarnaum | 109, de 06 de maio de 2003 |
+| Chorrochó | 010, de 20 de maio de 2003 |
+| Morpará | 05, de 06 de maio de 2003 |
+| Paratinga | 1.078, de 19 de maio de 2003 |
+| Tanhaçu | 001, de 22 de maio de 2003 |
+| Tucano | 478, de 07 de maio de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

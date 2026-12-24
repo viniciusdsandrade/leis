@@ -22,15 +22,21 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Instituto de Radiodifusão Educativa da Bahia - IRDEB, o crédito suplementar no valor de R$150.000,00 (cento e cinqüenta mil reais), a ser consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR            (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.70</p>   </td>   <td>   <p>08221373.060</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>150.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 11.70 | 08221373.060 | 3.1.00.00 | 150.000 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR       (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.70</p>   </td>   <td>   <p>08221373.060</p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>150.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.70 | 08221373.060 | 3.1.90.16 | 01 | 150.000 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade, ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR       (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.70</p>   </td>   <td>   <p>08221373.060</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>150.000</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.70 | 08221373.060 | 4.5.90.52 | 01 | 150.000 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

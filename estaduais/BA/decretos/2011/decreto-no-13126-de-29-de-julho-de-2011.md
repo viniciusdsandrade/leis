@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>309985,5</p>   </td>   <td>   <p>8382104,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>309978,5</p>   </td>   <td>   <p>8382104,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>309978,5</p>   </td>   <td>   <p>8382097,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>309985,5</p>   </td>   <td>   <p>8382097,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 309985,5 | 8382104,5 | 7,00m | 90º |
+| M 02 | 309978,5 | 8382104,5 | 7,00m | 180º |
+| M 03 | 309978,5 | 8382097,5 | 7,00m | 270º |
+| M 04 | 309985,5 | 8382097,5 | 7,00m | 360º |
 
 ## ANEXO II — VITÓRIA DA CONQUISTA / FAZENDA BOA SORTE
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>302327,5</p>   </td>   <td>   <p>8383501,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>302320,5</p>   </td>   <td>   <p>8383501,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>302320,5</p>   </td>   <td>   <p>8383494,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>302327,5</p>   </td>   <td>   <p>8383494,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 302327,5 | 8383501,5 | 7,00m | 90º |
+| M 02 | 302320,5 | 8383501,5 | 7,00m | 180º |
+| M 03 | 302320,5 | 8383494,5 | 7,00m | 270º |
+| M 04 | 302327,5 | 8383494,5 | 7,00m | 360º |
 
 ## ANEXO III — VITÓRIA DA CONQUISTA / ASSENT. TIGRE
 
@@ -64,4 +74,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>301732,5</p>   </td>   <td>   <p>8370859,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>301725,5</p>   </td>   <td>   <p>8370859,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>301725,5</p>   </td>   <td>   <p>8370852,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>301732,5</p>   </td>   <td>   <p>8370852,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 301732,5 | 8370859,5 | 7,00m | 90º |
+| M 02 | 301725,5 | 8370859,5 | 7,00m | 180º |
+| M 03 | 301725,5 | 8370852,5 | 7,00m | 270º |
+| M 04 | 301732,5 | 8370852,5 | 7,00m | 360º |

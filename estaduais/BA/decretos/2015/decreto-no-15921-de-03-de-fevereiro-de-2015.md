@@ -80,7 +80,8 @@ X - o inciso I do art. 428 (Conv. ICMS nº 135/14):
 
 XI - o item 31 do Anexo 1 (Prot. ICMS nº 74/14):
 
-<table> <tbody> <tr> <td> <p>"31</p> </td> <td> <p>Produtos cerâmicos em cuja fabricação seja utilizada argila ou barro cozido; (tijolos, tijoleiras e tapa-vigas; blocos, inclusive blocos para lajes pré-moldadas; telhas; elementos de chaminés e condutores de fumaça; tubos, calhas, algerozes e manilhas) - 6904; 6905 e 6906</p> </td> <td> <p>Prot. ICMS 74/14 ? BA e SE</p> </td> <td> <p>60,77% (Alíq. 4%)</p> <p>55,75% (Alíq. 7%)</p> <p>47,37% (Alíq. 12%)</p> </td> <td> <p>60,77% (Alíq. 4%)</p> <p>55,75% (Alíq. 7%)</p> <p>47,37% (Alíq. 12%)</p> </td> <td> <p>39%";</p> </td> </tr> </tbody> </table>
+| "31 | Produtos cerâmicos em cuja fabricação seja utilizada argila ou barro cozido; (tijolos, tijoleiras e tapa-vigas; blocos, inclusive blocos para lajes pré-moldadas; telhas; elementos de chaminés e condutores de fumaça; tubos, calhas, algerozes e manilhas) - 6904; 6905 e 6906 | Prot. ICMS 74/14 ? BA e SE | 60,77% (Alíq. 4%)<br>55,75% (Alíq. 7%)<br>47,37% (Alíq. 12%) | 60,77% (Alíq. 4%)<br>55,75% (Alíq. 7%)<br>47,37% (Alíq. 12%) | 39%"; |
+| --- | --- | --- | --- | --- | --- |
 
 XII - a coluna "Mercadoria - NCM" do item 40.5 do Anexo 1 (Conv. ICMS 134/14):
 

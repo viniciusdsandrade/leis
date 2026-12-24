@@ -42,6 +42,34 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO I </p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:LOCAÇÃO DA ELEVATÓRIA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: IRAJUBA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: MANOEL RAIMUNDO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39°00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8530197,5</p>   </td>   <td>   <p>394384,5</p>   </td>   <td>   <p>90º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8530197,5</p>   </td>   <td>   <p>394391,5</p>   </td>   <td>   <p>180º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8530190,5</p>   </td>   <td>   <p>394391,5</p>   </td>   <td>   <p>270º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8530190,5</p>   </td>   <td>   <p>394384,5</p>   </td>   <td>   <p>360º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 28.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área total = 49.00m² - 0.00490ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL:LOCAÇÃO DA ELEVATÓRIA</td></tr>
+<tr><td colspan="6">MUNICÍPIO: IRAJUBA</td></tr>
+<tr><td colspan="6">LOCALIDADE: MANOEL RAIMUNDO</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8530197,5</td><td>394384,5</td><td>90º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8530197,5</td><td>394391,5</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8530190,5</td><td>394391,5</td><td>270º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8530190,5</td><td>394384,5</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO II </p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:LOCAÇÃO DOS RESERVATÓRIOS E UNIDADE DE   DESSALINIZAÇÃO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: IRAJUBA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: MANOEL RAIMUNDO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39°00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8530953,5</p>   </td>   <td>   <p>394335</p>   </td>   <td>   <p>90º 00' 00"</p>   </td>   <td>   <p>14.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8530953,5</p>   </td>   <td>   <p>394349</p>   </td>   <td>   <p>180º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8530946,5</p>   </td>   <td>   <p>394349</p>   </td>   <td>   <p>270º 00' 00"</p>   </td>   <td>   <p>14.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8530946,5</p>   </td>   <td>   <p>394335</p>   </td>   <td>   <p>360º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 42.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 98.00m² - 0.00980ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL:LOCAÇÃO DOS RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÃO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: IRAJUBA</td></tr>
+<tr><td colspan="6">LOCALIDADE: MANOEL RAIMUNDO</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8530953,5</td><td>394335</td><td>90º 00' 00"</td><td>14.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8530953,5</td><td>394349</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8530946,5</td><td>394349</td><td>270º 00' 00"</td><td>14.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8530946,5</td><td>394335</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 42.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 98.00m² - 0.00980ha</td><td></td><td></td></tr>
+</table>

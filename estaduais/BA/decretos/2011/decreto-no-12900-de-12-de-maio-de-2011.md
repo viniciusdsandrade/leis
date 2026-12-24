@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="5"> <p>TEOLÂNDIA - SÍTIO VILA NOVA ÁREA DE 49,00m²</p> <p>POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>450308,5</p> </td> <td> <p>8504452,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>450301,5</p> </td> <td> <p>8504452,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>450301,5</p> </td> <td> <p>8504445,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>450308,5</p> </td> <td> <p>8504445,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">TEOLÂNDIA - SÍTIO VILA NOVA ÁREA DE 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>450308,5</td><td>8504452,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>450301,5</td><td>8504452,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>450301,5</td><td>8504445,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>450308,5</td><td>8504445,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="5"> <p>TEOLÂNDIA - SÍTIO VILA NOVA ÁREA DE 49,00m²</p> <p>RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>449304,5</p> </td> <td> <p>8504328,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>449297,5</p> </td> <td> <p>8504328,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>449297,5</p> </td> <td> <p>8504321,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>449304,5</p> </td> <td> <p>8504321,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">TEOLÂNDIA - SÍTIO VILA NOVA ÁREA DE 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>449304,5</td><td>8504328,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>449297,5</td><td>8504328,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>449297,5</td><td>8504321,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>449304,5</td><td>8504321,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

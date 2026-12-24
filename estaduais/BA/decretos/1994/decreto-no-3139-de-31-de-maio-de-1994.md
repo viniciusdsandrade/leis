@@ -22,7 +22,15 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na Secretaria da Fazenda, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID.</p>   </td>   <td>   <p>PROJETO</p>   </td>   <td>   <p>NAT. DA</p>   </td>   <td>   <p>FONTE DE</p>   </td>   <td>   <p>VALOR DO</p>   </td>   <td>   <p>VALOR DA</p>   </td>  </tr>  <tr>   <td>   <p>ORÇ.</p>   </td>   <td>   <p>ATIVIDADE</p>   </td>   <td>   <p>DESPESA</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACRÉSC.</p>   </td>   <td>   <p>REDUÇÃO</p>   </td>  </tr>  <tr>   <td>   <p>13.02</p>   </td>   <td>   <p>03080302.416</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>150.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>30.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>50.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.38</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>20.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>50.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>150.000.000,00</p>   </td>   <td>   <p>150.000.000,00</p>   </td>  </tr> </table>
+| UNID. | PROJETO | NAT. DA | FONTE DE | VALOR DO | VALOR DA |
+| --- | --- | --- | --- | --- | --- |
+| ORÇ. | ATIVIDADE | DESPESA | RECURSOS | ACRÉSC. | REDUÇÃO |
+| 13.02 | 03080302.416 | 3.4.90.30 | 00 | 150.000.000,00 |  |
+|  |  | 3.4.90.33 | 00 |  | 30.000.000,00 |
+|  |  | 3.4.90.36 | 00 |  | 50.000.000,00 |
+|  |  | 3.4.90.38 | 00 |  | 20.000.000,00 |
+|  |  | 3.4.90.39 | 00 |  | 50.000.000,00 |
+|  |  |  | TOTAL | 150.000.000,00 | 150.000.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

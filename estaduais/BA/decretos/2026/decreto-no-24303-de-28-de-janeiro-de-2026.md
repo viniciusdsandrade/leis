@@ -47,4 +47,15 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 1.538,22m²<br> 			LOCALIDADE: Rua sem denominação, s/n<br> 			MUNICÍPIO: Ribeira do Pombal - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8817599,33</p> 			</td> 			<td> 			<p>551075,00</p> 			</td> 			<td> 			<p>165°46'22''</p> 			</td> 			<td> 			<p>64,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8817536,58</p> 			</td> 			<td> 			<p>551090,91</p> 			</td> 			<td> 			<p>266°37'22''</p> 			</td> 			<td> 			<p>12,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8817535,85</p> 			</td> 			<td> 			<p>551078,54</p> 			</td> 			<td> 			<p>273°17'44''</p> 			</td> 			<td> 			<p>12,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8817536,56</p> 			</td> 			<td> 			<p>551066,21</p> 			</td> 			<td> 			<p>275°28'32''</p> 			</td> 			<td> 			<p>4,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8817537,00</p> 			</td> 			<td> 			<p>551061,62</p> 			</td> 			<td> 			<p>353°35'41''</p> 			</td> 			<td> 			<p>29,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8817566,04</p> 			</td> 			<td> 			<p>551058,36</p> 			</td> 			<td> 			<p>353°37'8''</p> 			</td> 			<td> 			<p>30,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8817596,71</p> 			</td> 			<td> 			<p>551054,93</p> 			</td> 			<td> 			<p>82°33'45''</p> 			</td> 			<td> 			<p>20,24</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 1.538,22m²<br> 			Perímetro: 174,42m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 1.538,22m²<br>LOCALIDADE: Rua sem denominação, s/n<br>MUNICÍPIO: Ribeira do Pombal - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8817599,33</td><td>551075,00</td><td>165°46'22''</td><td>64,74</td></tr>
+<tr><td>P-02</td><td>8817536,58</td><td>551090,91</td><td>266°37'22''</td><td>12,39</td></tr>
+<tr><td>P-03</td><td>8817535,85</td><td>551078,54</td><td>273°17'44''</td><td>12,35</td></tr>
+<tr><td>P-04</td><td>8817536,56</td><td>551066,21</td><td>275°28'32''</td><td>4,61</td></tr>
+<tr><td>P-05</td><td>8817537,00</td><td>551061,62</td><td>353°35'41''</td><td>29,22</td></tr>
+<tr><td>P-06</td><td>8817566,04</td><td>551058,36</td><td>353°37'8''</td><td>30,86</td></tr>
+<tr><td>P-07</td><td>8817596,71</td><td>551054,93</td><td>82°33'45''</td><td>20,24</td></tr>
+<tr><td colspan="5">Área Total: 1.538,22m²<br>Perímetro: 174,42m</td></tr>
+</table>

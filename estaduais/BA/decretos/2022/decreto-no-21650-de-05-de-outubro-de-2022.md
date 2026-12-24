@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Implantação de Unidade Escolar<br> 			ÁREA: 4.326,04m²<br> 			LOCALIDADE: Av. São Cristovão, s/n<br> 			MUNICÍPIO: Salvador - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8571962,70</p> 			</td> 			<td> 			<p>570031,37</p> 			</td> 			<td> 			<p>96°33'41,33''</p> 			</td> 			<td> 			<p>62,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8571955,61</p> 			</td> 			<td> 			<p>570093,01</p> 			</td> 			<td> 			<p> 187°35'4,65''</p> 			</td> 			<td> 			<p>68,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8571888,17</p> 			</td> 			<td> 			<p>570084,03</p> 			</td> 			<td> 			<p>275°37'44,16''</p> 			</td> 			<td> 			<p>64,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8571894,47</p> 			</td> 			<td> 			<p>570020,11</p> 			</td> 			<td> 			<p>  9°22'15,82''</p> 			</td> 			<td> 			<p>69,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 263,45m<br> 			Área Total: 4.326,04m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Implantação de Unidade Escolar<br>ÁREA: 4.326,04m²<br>LOCALIDADE: Av. São Cristovão, s/n<br>MUNICÍPIO: Salvador - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8571962,70</td><td>570031,37</td><td>96°33'41,33''</td><td>62,05</td></tr>
+<tr><td>P-02</td><td>8571955,61</td><td>570093,01</td><td>187°35'4,65''</td><td>68,04</td></tr>
+<tr><td>P-03</td><td>8571888,17</td><td>570084,03</td><td>275°37'44,16''</td><td>64,23</td></tr>
+<tr><td>P-04</td><td>8571894,47</td><td>570020,11</td><td>9°22'15,82''</td><td>69,15</td></tr>
+<tr><td colspan="5">Perímetro: 263,45m<br>Área Total: 4.326,04m²</td></tr>
+</table>

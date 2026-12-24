@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Caixa de Passagem<br> 			MUNICÍPIO: Ibirataia – Bahia<br> 			LOCALIDADE: Fazenda Santa Fé, Zona da Sapucaia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>428.946,8200</p> 			</td> 			<td> 			<p>8.447.477,4800</p> 			</td> 			<td> 			<p>64°26'27"</p> 			</td> 			<td> 			<p>25,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>428.969,8000</p> 			</td> 			<td> 			<p>8.447.488,4700</p> 			</td> 			<td> 			<p>152°20'01"</p> 			</td> 			<td> 			<p>20,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>428.979,0900</p> 			</td> 			<td> 			<p>8.447.470,7500</p> 			</td> 			<td> 			<p>242°19'49"</p> 			</td> 			<td> 			<p>25,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>428.956,4900</p> 			</td> 			<td> 			<p>8.447.458,9000</p> 			</td> 			<td> 			<p>333°34'13"</p> 			</td> 			<td> 			<p>9,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>428.952,2800</p> 			</td> 			<td> 			<p>8.447.467,3700</p> 			</td> 			<td> 			<p>331°37'42"</p> 			</td> 			<td> 			<p>11,49</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 520,06m²<br> 			Perímetro: 91,95m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Caixa de Passagem<br>MUNICÍPIO: Ibirataia – Bahia<br>LOCALIDADE: Fazenda Santa Fé, Zona da Sapucaia</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>428.946,8200</td><td>8.447.477,4800</td><td>64°26'27"</td><td>25,47</td></tr>
+<tr><td>V2</td><td>V3</td><td>428.969,8000</td><td>8.447.488,4700</td><td>152°20'01"</td><td>20,01</td></tr>
+<tr><td>V3</td><td>V4</td><td>428.979,0900</td><td>8.447.470,7500</td><td>242°19'49"</td><td>25,52</td></tr>
+<tr><td>V4</td><td>V5</td><td>428.956,4900</td><td>8.447.458,9000</td><td>333°34'13"</td><td>9,46</td></tr>
+<tr><td>V5</td><td>V1</td><td>428.952,2800</td><td>8.447.467,3700</td><td>331°37'42"</td><td>11,49</td></tr>
+<tr><td colspan="6">Área: 520,06m²<br>Perímetro: 91,95m</td></tr>
+</table>

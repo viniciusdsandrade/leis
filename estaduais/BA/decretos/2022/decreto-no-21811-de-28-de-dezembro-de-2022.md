@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			IMÓVEL:  RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - RED<br> 			MUNICÍPIO: IBITIARA<br> 			LOCALIDADE: OLHOS D’ÁGUA DO SECO                       UF: Bahia<br> 			DATUM: Sirgas 2000<br> 			MERIDIANO CENTRAL: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8611651,44</p> 			</td> 			<td> 			<p>161553,22</p> 			</td> 			<td> 			<p>161°30'48"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8611644,80</p> 			</td> 			<td> 			<p>161555,44</p> 			</td> 			<td> 			<p>251°28'41"</p> 			</td> 			<td> 			<p>12,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8611640,83</p> 			</td> 			<td> 			<p>161543,59</p> 			</td> 			<td> 			<p>341°30'48"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8611647,47</p> 			</td> 			<td> 			<p>161541,37</p> 			</td> 			<td> 			<p>71°28'41"</p> 			</td> 			<td> 			<p>12,50</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 39,00m<br> 			Área Total: 87,50m² - 0,0087ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - RED<br>MUNICÍPIO: IBITIARA<br>LOCALIDADE: OLHOS D’ÁGUA DO SECO UF: Bahia<br>DATUM: Sirgas 2000<br>MERIDIANO CENTRAL: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8611651,44</td><td>161553,22</td><td>161°30'48"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8611644,80</td><td>161555,44</td><td>251°28'41"</td><td>12,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>8611640,83</td><td>161543,59</td><td>341°30'48"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8611647,47</td><td>161541,37</td><td>71°28'41"</td><td>12,50</td></tr>
+<tr><td colspan="6">Perímetro: 39,00m<br>Área Total: 87,50m² - 0,0087ha</td></tr>
+</table>

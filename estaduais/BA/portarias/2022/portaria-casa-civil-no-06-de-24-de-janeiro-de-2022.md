@@ -29,7 +29,16 @@ R E S O L V E
 
 Para se estipular o Índice Multiplicador **(IM)** deve-se aplicar a tabela a seguir:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>TIPO DE RODOVIA</strong></p> 			</td> 			<td colspan="2"> 			<p>ÍNDICE MULTIPLICADOR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>ATUAL</p> 			</td> 			<td> 			<p><strong>EM 01 JAN 22</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estrada com 100% de asfalto.</p> 			</td> 			<td> 			<p>0,56</p> 			</td> 			<td> 			<p>0,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estrada mista (mais asfalto do que chão).</p> 			</td> 			<td> 			<p>0,58</p> 			</td> 			<td> 			<p>0,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estrada mista (mais chão do que asfalto).</p> 			</td> 			<td> 			<p>0,60</p> 			</td> 			<td> 			<p>0,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estrada 100% sem asfalto (chão).</p> 			</td> 			<td> 			<p>0,65</p> 			</td> 			<td> 			<p>0,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Trechos economicamente inviáveis</p>  			<p>(situação extraordinária)</p> 			</td> 			<td> 			<p>0,98</p> 			</td> 			<td> 			<p>1,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estrada que exige uso de trator.</p> 			</td> 			<td> 			<p>1,22</p> 			</td> 			<td> 			<p>1,37</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td><strong>TIPO DE RODOVIA</strong></td><td colspan="2">ÍNDICE MULTIPLICADOR</td></tr>
+<tr><td></td><td>ATUAL</td><td><strong>EM 01 JAN 22</strong></td></tr>
+<tr><td>Estrada com 100% de asfalto.</td><td>0,56</td><td>0,62</td></tr>
+<tr><td>Estrada mista (mais asfalto do que chão).</td><td>0,58</td><td>0,65</td></tr>
+<tr><td>Estrada mista (mais chão do que asfalto).</td><td>0,60</td><td>0,67</td></tr>
+<tr><td>Estrada 100% sem asfalto (chão).</td><td>0,65</td><td>0,72</td></tr>
+<tr><td>Trechos economicamente inviáveis<br>(situação extraordinária)</td><td>0,98</td><td>1,09</td></tr>
+<tr><td>Estrada que exige uso de trator.</td><td>1,22</td><td>1,37</td></tr>
+</table>
 
 A distância a ser considerada será apenas a percorrida entre o manancial à cisterna georreferenciada, com o carro-pipa carregado.
 

@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE D13<br> 			MUNICÍPIO: Dias D’Ávila - Bahia<br> 			LOCALIDADE: Rua Padre Camilo Torrend, nº 1.281, Cristo Rei</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>576.434,35</p> 			</td> 			<td> 			<p>8.607.004,68</p> 			</td> 			<td> 			<p>313°50'01"</p> 			</td> 			<td> 			<p>29,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>576.412,80</p> 			</td> 			<td> 			<p>8.607.025,37</p> 			</td> 			<td> 			<p>223°49'23"</p> 			</td> 			<td> 			<p>31,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>576.390,87</p> 			</td> 			<td> 			<p>8.607.002,52</p> 			</td> 			<td> 			<p>133°49'13"</p> 			</td> 			<td> 			<p>29,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>576.412,43</p> 			</td> 			<td> 			<p>8.606.981,83</p> 			</td> 			<td> 			<p>43°48'36"</p> 			</td> 			<td> 			<p>31,66</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 946,16m²<br> 			Perímetro: 123,09m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Esgoto - EEE D13<br>MUNICÍPIO: Dias D’Ávila - Bahia<br>LOCALIDADE: Rua Padre Camilo Torrend, nº 1.281, Cristo Rei</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P1</td><td>P2</td><td>576.434,35</td><td>8.607.004,68</td><td>313°50'01"</td><td>29,87</td></tr>
+<tr><td>P2</td><td>P3</td><td>576.412,80</td><td>8.607.025,37</td><td>223°49'23"</td><td>31,67</td></tr>
+<tr><td>P3</td><td>P4</td><td>576.390,87</td><td>8.607.002,52</td><td>133°49'13"</td><td>29,88</td></tr>
+<tr><td>P4</td><td>P1</td><td>576.412,43</td><td>8.606.981,83</td><td>43°48'36"</td><td>31,66</td></tr>
+<tr><td colspan="6">Área: 946,16m²<br>Perímetro: 123,09m</td></tr>
+</table>

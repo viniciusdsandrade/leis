@@ -154,11 +154,19 @@ XIV - os itens 2, 3.2 e 9 do inciso II do caput do art. 353, produzindo efeitos 
 
 XV - os itens 3 e 4 do Anexo 86, produzindo efeitos a partir de 1º de setembro de 2005:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/indústria)</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>ÁGUAS MINERAIS E GELO Ver Nota 4 (Água Mineral)</p> </td> <td> <p>Protocolo ICMS 11/91</p> </td> <td> <p>AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG (exceto gelo), MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC (exceto água mineral), SE, SP, TO</p> </td> <td> <p>Ver Nota 1</p> </td> <td> <p>Ver Nota 8</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>ÁGUA POTÁVEL Ver Nota 4</p> </td> <td> <p>Protocolo ICMS 11/91</p> </td> <td> <p>AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG (exceto gelo), MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SE, SP, TO</p> </td> <td> <p>Ver Nota 1</p> </td> <td> <p>Ver Nota 8</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/indústria) |
+| --- | --- | --- | --- | --- | --- |
+| 3 | ÁGUAS MINERAIS E GELO Ver Nota 4 (Água Mineral) | Protocolo ICMS 11/91 | AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG (exceto gelo), MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC (exceto água mineral), SE, SP, TO | Ver Nota 1 | Ver Nota 8 |
+| 4 | ÁGUA POTÁVEL Ver Nota 4 | Protocolo ICMS 11/91 | AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG (exceto gelo), MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SE, SP, TO | Ver Nota 1 | Ver Nota 8 |
 
 XVI - os itens 6 e 10 do Anexo 88, mantidos os subitens do item 10, produzindo efeitos a partir de 1º de outubro de 2005:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA (%)</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>Iogurte</p> </td> <td> <p>40</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>10</p> </td> <td colspan="3"> <p>Produtos comestíveis resultantes do abate de gado bovino, bufalino, e suíno, em estado natural, refrigerados, congelados, defumados, secos, salgados ou temperados, exceto charque.</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>6</td><td>Iogurte</td><td>40</td><td>10</td></tr>
+<tr><td>10</td><td colspan="3">Produtos comestíveis resultantes do abate de gado bovino, bufalino, e suíno, em estado natural, refrigerados, congelados, defumados, secos, salgados ou temperados, exceto charque.</td></tr>
+</table>
 
 XVII - o Anexo 96:
 
@@ -166,7 +174,54 @@ XVII - o Anexo 96:
 
 ATIVIDADES COM FORMA DE PAGAMENTO EM FUNÇÃO DA RECEITA BRUTA
 
-<table> <tbody> <tr> <td> <p>CNAE-Fiscal</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr> <tr> <td> <p>1761-2/00</p> </td> <td> <p>Fabricação de artefatos têxteis a partir de tecidos, exclusive vestuário</p> </td> </tr> <tr> <td> <p>1764-7/00</p> </td> <td> <p>Fabricação de tecidos especiais inclusive artefatos</p> </td> </tr> <tr> <td> <p>1772-8/00</p> </td> <td> <p>Fabricação de meias</p> </td> </tr> <tr> <td> <p>1779-5/00</p> </td> <td> <p>Fabricação de outros artigos do vestuário produzidos em malharias (tricotagens)</p> </td> </tr> <tr> <td> <p>1811-2/01</p> </td> <td> <p>Confecção de peças íntimas, blusas, camisas e semelhantes, exceto sob medida</p> </td> </tr> <tr> <td> <p>1811-2/02</p> </td> <td> <p>Confecção, sob medida, de roupas íntimas, blusas, camisas e semelhantes</p> </td> </tr> <tr> <td> <p>1812-0/01</p> </td> <td> <p>Confecção de peças de vestuário, exceto roupas íntimas, blusas, camisas e semelhantes e as confeccionadas sob medida</p> </td> </tr> <tr> <td> <p>1812-0/02</p> </td> <td> <p>Confecção, sob medida, de outras peças do vestuário, exceto roupas íntimas, blusas, camisas e semelhantes</p> </td> </tr> <tr> <td> <p>1813-9/01</p> </td> <td> <p>Confecção de roupas profissionais, exclusive sob medida</p> </td> </tr> <tr> <td> <p>1813-9/02</p> </td> <td> <p>Confecção, sob medida, de roupas profissionais</p> </td> </tr> <tr> <td> <p>1821-0/00</p> </td> <td> <p>Fabricação de acessórios do vestuário</p> </td> </tr> <tr> <td> <p>1822-8/00</p> </td> <td> <p>Fabricação de acessórios para segurança industrial e pessoal</p> </td> </tr> <tr> <td> <p>1921-6/00</p> </td> <td> <p>Fabricação de malas, bolsas, valises e outros artefatos para viagem, de qualquer material</p> </td> </tr> <tr> <td> <p>1931-3/01</p> </td> <td> <p>Fabricação de calçados de couro</p> </td> </tr> <tr> <td> <p>1931-3/02</p> </td> <td> <p>Serviço de corte e acabamento de calçados</p> </td> </tr> <tr> <td> <p>1932-1/00</p> </td> <td> <p>Fabricação de tênis de qualquer material</p> </td> </tr> <tr> <td> <p>1933-0/00</p> </td> <td> <p>Fabricação de calçados de plástico</p> </td> </tr> <tr> <td> <p>1939-9/00</p> </td> <td> <p>Fabricação de calçados de outros materiais</p> </td> </tr> <tr> <td> <p>3699-4/99</p> </td> <td> <p>Fabricação de produtos diversos</p> </td> </tr> <tr> <td> <p>5214-0/00</p> </td> <td> <p>Comércio varejista de mercadorias em lojas de conveniência</p> </td> </tr> <tr> <td> <p>5221-3/01</p> </td> <td> <p>Comércio varejista de produtos de padaria e de confeitaria</p> </td> </tr> <tr> <td> <p>5221-3/02</p> </td> <td> <p>Comércio varejista de laticínios, frios e conservas</p> </td> </tr> <tr> <td> <p>5222-1/00</p> </td> <td> <p>Comércio varejista de doces, balas, bombons e semelhantes</p> </td> </tr> <tr> <td> <p>5229-9/99</p> </td> <td> <p>Comércio varejista de outros produtos alimentícios</p> </td> </tr> <tr> <td> <p>5513-1/01</p> </td> <td> <p>Hotel</p> </td> </tr> <tr> <td> <p>5513-1/02</p> </td> <td> <p>Apart-hotel</p> </td> </tr> <tr> <td> <p>5513-1/03</p> </td> <td> <p>Motel</p> </td> </tr> <tr> <td> <p>5519-0/05</p> </td> <td> <p>Pensão</p> </td> </tr> <tr> <td> <p>5519-0/01</p> </td> <td> <p>Albergues</p> </td> </tr> <tr> <td> <p>5519-0/02</p> </td> <td> <p>Camping</p> </td> </tr> <tr> <td> <p>5519-0/99</p> </td> <td> <p>Outros tipos de alojamento</p> </td> </tr> <tr> <td> <p>5521-2/01</p> </td> <td> <p>Restaurante</p> </td> </tr> <tr> <td> <p>5521-2/02</p> </td> <td> <p>Choperias, whiskeria e outros estabelecimentos especializados em servir bebidas</p> </td> </tr> <tr> <td> <p>5522-0/00</p> </td> <td> <p>Lanchonete, casas de chá, de sucos e similares</p> </td> </tr> <tr> <td> <p>5523-9/01</p> </td> <td> <p>Cantina (serviço de alimentação privativo) - exploração própria</p> </td> </tr> <tr> <td> <p>5523-9/02</p> </td> <td> <p>Cantina (serviço de alimentação privativo) - exploração por terceiros</p> </td> </tr> <tr> <td> <p>5524-7/01</p> </td> <td> <p>Fornecimento de alimentos preparados predominantemente para empresas</p> </td> </tr> <tr> <td> <p>5524-7/02</p> </td> <td> <p>Serviços de buffet</p> </td> </tr> <tr> <td> <p>5524-7/03</p> </td> <td> <p>Fornecimento de alimentos preparados predominantemente para consumo domiciliar</p> </td> </tr> <tr> <td> <p>5529-8/00</p> </td> <td> <p>Outros serviços de alimentação (em trailers, quiosques, veículos e outros equipamentos)</p> </td> </tr> <tr> <td> <p>6010-0/01</p> </td> <td> <p>Transporte ferroviário de passageiros, intermunicipal e interestadual</p> </td> </tr> <tr> <td> <p>6021-6/00</p> </td> <td> <p>Transporte ferroviário de passageiros municipal e intermunicipal metropolitano</p> </td> </tr> <tr> <td> <p>6023-2/02</p> </td> <td> <p>Transporte rodoviário de passageiros, regular, intermunicipal metropolitano</p> </td> </tr> <tr> <td> <p>6024-0/02</p> </td> <td> <p>Transporte rodoviário de passageiros, regular, intermunicipal</p> </td> </tr> <tr> <td> <p>6121-2/02</p> </td> <td> <p>Transporte por navegação interior de passageiros, intermunicipal não urbano, interestadual e internacional</p> </td> </tr> <tr> <td> <p>6123-9/02</p> </td> <td> <p>Transporte aquaviário intermunicipal, urbano</p> </td> </tr> </tbody> </table>
+| CNAE-Fiscal | DESCRIÇÃO |
+| --- | --- |
+| 1761-2/00 | Fabricação de artefatos têxteis a partir de tecidos, exclusive vestuário |
+| 1764-7/00 | Fabricação de tecidos especiais inclusive artefatos |
+| 1772-8/00 | Fabricação de meias |
+| 1779-5/00 | Fabricação de outros artigos do vestuário produzidos em malharias (tricotagens) |
+| 1811-2/01 | Confecção de peças íntimas, blusas, camisas e semelhantes, exceto sob medida |
+| 1811-2/02 | Confecção, sob medida, de roupas íntimas, blusas, camisas e semelhantes |
+| 1812-0/01 | Confecção de peças de vestuário, exceto roupas íntimas, blusas, camisas e semelhantes e as confeccionadas sob medida |
+| 1812-0/02 | Confecção, sob medida, de outras peças do vestuário, exceto roupas íntimas, blusas, camisas e semelhantes |
+| 1813-9/01 | Confecção de roupas profissionais, exclusive sob medida |
+| 1813-9/02 | Confecção, sob medida, de roupas profissionais |
+| 1821-0/00 | Fabricação de acessórios do vestuário |
+| 1822-8/00 | Fabricação de acessórios para segurança industrial e pessoal |
+| 1921-6/00 | Fabricação de malas, bolsas, valises e outros artefatos para viagem, de qualquer material |
+| 1931-3/01 | Fabricação de calçados de couro |
+| 1931-3/02 | Serviço de corte e acabamento de calçados |
+| 1932-1/00 | Fabricação de tênis de qualquer material |
+| 1933-0/00 | Fabricação de calçados de plástico |
+| 1939-9/00 | Fabricação de calçados de outros materiais |
+| 3699-4/99 | Fabricação de produtos diversos |
+| 5214-0/00 | Comércio varejista de mercadorias em lojas de conveniência |
+| 5221-3/01 | Comércio varejista de produtos de padaria e de confeitaria |
+| 5221-3/02 | Comércio varejista de laticínios, frios e conservas |
+| 5222-1/00 | Comércio varejista de doces, balas, bombons e semelhantes |
+| 5229-9/99 | Comércio varejista de outros produtos alimentícios |
+| 5513-1/01 | Hotel |
+| 5513-1/02 | Apart-hotel |
+| 5513-1/03 | Motel |
+| 5519-0/05 | Pensão |
+| 5519-0/01 | Albergues |
+| 5519-0/02 | Camping |
+| 5519-0/99 | Outros tipos de alojamento |
+| 5521-2/01 | Restaurante |
+| 5521-2/02 | Choperias, whiskeria e outros estabelecimentos especializados em servir bebidas |
+| 5522-0/00 | Lanchonete, casas de chá, de sucos e similares |
+| 5523-9/01 | Cantina (serviço de alimentação privativo) - exploração própria |
+| 5523-9/02 | Cantina (serviço de alimentação privativo) - exploração por terceiros |
+| 5524-7/01 | Fornecimento de alimentos preparados predominantemente para empresas |
+| 5524-7/02 | Serviços de buffet |
+| 5524-7/03 | Fornecimento de alimentos preparados predominantemente para consumo domiciliar |
+| 5529-8/00 | Outros serviços de alimentação (em trailers, quiosques, veículos e outros equipamentos) |
+| 6010-0/01 | Transporte ferroviário de passageiros, intermunicipal e interestadual |
+| 6021-6/00 | Transporte ferroviário de passageiros municipal e intermunicipal metropolitano |
+| 6023-2/02 | Transporte rodoviário de passageiros, regular, intermunicipal metropolitano |
+| 6024-0/02 | Transporte rodoviário de passageiros, regular, intermunicipal |
+| 6121-2/02 | Transporte por navegação interior de passageiros, intermunicipal não urbano, interestadual e internacional |
+| 6123-9/02 | Transporte aquaviário intermunicipal, urbano |
 
 NOTA: As atividades de comércio varejista previstas nos CNAEs - Fiscal: 5221-3/01, 5221-3/02, 5222-1/00 e 5229-9/99 somente farão jus ao tratamento previsto quando as vendas forem efetuadas por padarias, confeitarias, doçarias, bombonerias e sorveterias..
 
@@ -212,7 +267,9 @@ I - 65% (sessenta e cinco por cento), tratando-se de estabelecimento cuja receit
 
 **Art. 8º** - Fica acrescentado o item 8-A ao Anexo Único do Decreto nº 7.799, de 9 de maio de 2000 , com a seguinte redação, produzindo efeitos a partir de 1º de outubro de 2005:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>CÓDIGO</p> </td> <td> <p>ATIVIDADE ECONÔMICA</p> </td> </tr> <tr> <td> <p>8-A</p> </td> <td> <p>5139-0/07</p> </td> <td> <p>Comércio atacadista de produtos alimentícios para animais domésticos</p> </td> </tr> </tbody> </table>
+| ITEM | CÓDIGO | ATIVIDADE ECONÔMICA |
+| --- | --- | --- |
+| 8-A | 5139-0/07 | Comércio atacadista de produtos alimentícios para animais domésticos |
 
 **Art. 9º** - Ficam acrescentados ao Decreto nº 4.316, de 19 de junho de 1995 , com a redação a seguir, os seguintes dispositivos:
 

@@ -42,10 +42,42 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I </p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p>  <p>MUNICÍPIO: IBICUÍ</p>  <p>LOCALIDADE: RIACHÃO DOS LOPES</p>  <p>DATUM: WGS-84</p>  <p>MERIDIANO CENTRAL: 39°00"</p>  <p></p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8349022,92</p> </td> <td> <p>395605,27</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8349022,92</p> </td> <td> <p>395612,27</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8349015,92</p> </td> <td> <p>395612,27</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8349015,92</p> </td> <td> <p>395605,27</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha </p>  <p>Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: IBICUÍ<br>LOCALIDADE: RIACHÃO DOS LOPES<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8349022,92</td><td>395605,27</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8349022,92</td><td>395612,27</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8349015,92</td><td>395612,27</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8349015,92</td><td>395605,27</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II </p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p>  <p>MUNICÍPIO: IBICUÍ</p>  <p>LOCALIDADE: RIACHÃO DOS LOPES</p>  <p>DATUM: WGS-84</p>  <p>MERIDIANO CENTRAL: 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8350720,97</p> </td> <td> <p>396015,99</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8350720,97</p> </td> <td> <p>396022,99</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8350713,97</p> </td> <td> <p>396022,99</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8350713,97</p> </td> <td> <p>396015,99</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha </p>  <p>Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: IBICUÍ<br>LOCALIDADE: RIACHÃO DOS LOPES<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8350720,97</td><td>396015,99</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8350720,97</td><td>396022,99</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8350713,97</td><td>396022,99</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8350713,97</td><td>396015,99</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO III </p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p>  <p>MUNICÍPIO: IBICUÍ</p>  <p>LOCALIDADE: ROÇA COMUNITÁRIA</p>  <p>DATUM: WGS-84</p>  <p>MERIDIANO CENTRAL: 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8358661,70</p> </td> <td> <p>395491,48</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8358661,70</p> </td> <td> <p>395498,48</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8358654,70</p> </td> <td> <p>395498,48</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8358654,70</p> </td> <td> <p>395491,48</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha </p>  <p>Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: IBICUÍ<br>LOCALIDADE: ROÇA COMUNITÁRIA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8358661,70</td><td>395491,48</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8358661,70</td><td>395498,48</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8358654,70</td><td>395498,48</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8358654,70</td><td>395491,48</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO IV</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p>  <p>MUNICÍPIO: IBICUÍ</p>  <p>LOCALIDADE: ROÇA COMUNITÁRIA</p>  <p>DATUM: WGS-84</p>  <p>MERIDIANO CENTRAL: 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8358701,72</p> </td> <td> <p>409141,42</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8358701,72</p> </td> <td> <p>409148,42</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8358694,72</p> </td> <td> <p>409148,42</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8358694,72</p> </td> <td> <p>409141,42</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha </p>  <p>Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: IBICUÍ<br>LOCALIDADE: ROÇA COMUNITÁRIA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8358701,72</td><td>409141,42</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8358701,72</td><td>409148,42</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8358694,72</td><td>409148,42</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8358694,72</td><td>409141,42</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL:  Rede Coletora de Esgoto<br> 			MUNICÍPIO: Capim Grosso - Bahia<br> 			LOCALIDADE:  Rua Eufrásia Lopes (antiga Rua São Salvador), nas margens da lagoa da antiga Fazenda Capim Grosso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>389.518,29</p> 			</td> 			<td> 			<p>8.742.016,39</p> 			</td> 			<td> 			<p>109[º]50'46"</p> 			</td> 			<td> 			<p>5,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>389.523,00</p> 			</td> 			<td> 			<p>8.742.014,69</p> 			</td> 			<td> 			<p>199[º]46'40"</p> 			</td> 			<td> 			<p>46,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>389.507,11</p> 			</td> 			<td> 			<p>8.741.970,50</p> 			</td> 			<td> 			<p>289[º]44'19"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>389.502,40</p> 			</td> 			<td> 			<p>8.741.972,19</p> 			</td> 			<td> 			<p>19[º]46'25"</p> 			</td> 			<td> 			<p>46,97</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 235,09m²<br> 			Perímetro: 103,94m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Capim Grosso - Bahia<br>LOCALIDADE: Rua Eufrásia Lopes (antiga Rua São Salvador), nas margens da lagoa da antiga Fazenda Capim Grosso</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>389.518,29</td><td>8.742.016,39</td><td>109[º]50'46"</td><td>5,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>389.523,00</td><td>8.742.014,69</td><td>199[º]46'40"</td><td>46,96</td></tr>
+<tr><td>V3</td><td>V4</td><td>389.507,11</td><td>8.741.970,50</td><td>289[º]44'19"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>389.502,40</td><td>8.741.972,19</td><td>19[º]46'25"</td><td>46,97</td></tr>
+<tr><td colspan="6">Área: 235,09m²<br>Perímetro: 103,94m</td></tr>
+</table>

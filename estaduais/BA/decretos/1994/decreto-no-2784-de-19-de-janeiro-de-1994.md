@@ -22,7 +22,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria do Trabalho e Ação Social, na forma abaixo indicada, os custos do seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNID.ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DA ACRÉSC     CR$</p>   </td>   <td>   <p>VALOR DA REDUÇÃO CR$</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>14784702.920</p>   </td>   <td>   <p>3.4.90.93</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p>50.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>31</p>   </td>   <td>   <p></p>   </td>   <td>   <p>50.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>50.000.000,00</p>   </td>   <td>   <p>50.000.000,00</p>   </td>  </tr> </table>
+| UNID.ORÇ. | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR DA ACRÉSC CR$ | VALOR DA REDUÇÃO CR$ |
+| --- | --- | --- | --- | --- | --- |
+| 21.02 | 14784702.920 | 3.4.90.93 | 31 | 50.000.000,00 |  |
+|  |  | 3.4.90.39 | 31 |  | 50.000.000,00 |
+|  |  |  | TOTAL | 50.000.000,00 | 50.000.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

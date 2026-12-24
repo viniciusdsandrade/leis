@@ -33,11 +33,15 @@ UG: 34101 – Secretaria de Estado de Esporte e Lazer - SEL
 
 PROGRAMA DE TRABALHO: 27.126.8206.1471.5890 MODERNIZAÇÃO DE SISTEMA DE INFORMAÇÃO-FUNDO DE APOIO AO ESPORTE- PLANO PILOTO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Natureza da Despesa 			</p></td> 			<td> 			<p>Fonte de Recursos 			</p></td> 			<td> 			<p>Valor 			</p></td> 		</tr> 		<tr> 			<td> 			<p>33.90.39 			</p></td> 			<td> 			<p>125/325 			</p></td> 			<td> 			<p>R$ 300.000,00 			</p></td> 		</tr> 	</tbody> </table>
+| Natureza da Despesa | Fonte de Recursos | Valor |
+| --- | --- | --- |
+| 33.90.39 | 125/325 | R$ 300.000,00 |
 
 04.122.8206.8517.0011 MANUTENÇÃO DE SERVIÇOS ADMINISTRATIVOS GERAIS - DISTRITO FEDERAL
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Natureza da Despesa 			</p></td> 			<td> 			<p>Fonte de Recursos 			</p></td> 			<td> 			<p>Valor 			</p></td> 		</tr> 		<tr> 			<td> 			<p>33.90.39 			</p></td> 			<td> 			<p>125/325 			</p></td> 			<td> 			<p>R$ 268.000,00 			</p></td> 		</tr> 	</tbody> </table>
+| Natureza da Despesa | Fonte de Recursos | Valor |
+| --- | --- | --- |
+| 33.90.39 | 125/325 | R$ 268.000,00 |
 
 Objeto: Descentralização de recursos orçamentários e financeiros no valor total de R$ 568.000 (quinhentos e sessenta e oito mil reais), para aquisição de Licenças perpétua do Microsoft Office Standard 2024 (PT\_BR), destinados a atender as demandas da Secretaria de Esporte e Lazer.
 

@@ -22,7 +22,14 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 2º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td colspan="3">   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 2º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>10.00</p>   </td>   <td>   <p>Agricultura, Irrigação e Reforma Agrária</p>   </td>   <td>   <p>                     5.108.822</p>   </td>   <td>   <p>                         320.401</p>   </td>   <td>   <p>          5.429.223</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>Saúde</p>   </td>   <td>   <p>15.270.243</p>   </td>   <td>   <p>49.051.966</p>   </td>   <td>   <p>64.322.209</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>133.845.717</p>   </td>   <td>   <p>95.951.914</p>   </td>   <td>   <p>229.797.631</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td colspan="3">(R$1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 2º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>10.00</td><td>Agricultura, Irrigação e Reforma Agrária</td><td>5.108.822</td><td>320.401</td><td>5.429.223</td></tr>
+<tr><td>19.00</td><td>Saúde</td><td>15.270.243</td><td>49.051.966</td><td>64.322.209</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>133.845.717</td><td>95.951.914</td><td>229.797.631</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente ou modificados por decretos anteriores.
 

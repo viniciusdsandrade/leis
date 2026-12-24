@@ -49,4 +49,14 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação da Unidade Escolar<br> 			ÁREA: 3.899,73m²<br> 			LOCALIDADE: Rua Sóstenes de Carvalho, s/n, Distrito de Bonfim de Feira<br> 			MUNICÍPIO: Feira de Santana - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8644038,2205</p> 			</td> 			<td> 			<p>478456,4636</p> 			</td> 			<td> 			<p>138°29'23''</p> 			</td> 			<td> 			<p>55,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8643997,0328</p> 			</td> 			<td> 			<p>478492,9164</p> 			</td> 			<td> 			<p>228°01'21''</p> 			</td> 			<td> 			<p>66,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8643952,6360</p> 			</td> 			<td> 			<p>478443,5700</p> 			</td> 			<td> 			<p>226°51'23''</p> 			</td> 			<td> 			<p>4,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8643949,8374</p> 			</td> 			<td> 			<p>478440,5839</p> 			</td> 			<td> 			<p>318°51'15''</p> 			</td> 			<td> 			<p>55,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8643991,9985</p> 			</td> 			<td> 			<p>478403,7451</p> 			</td> 			<td> 			<p>48°08'25''</p> 			</td> 			<td> 			<p>4,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8643995,2750</p> 			</td> 			<td> 			<p>478407,4020</p> 			</td> 			<td> 			<p>48°48'11''</p> 			</td> 			<td> 			<p>65,20</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área total: 3.899,73m²<br> 			Perímetro: 251,57m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação da Unidade Escolar<br>ÁREA: 3.899,73m²<br>LOCALIDADE: Rua Sóstenes de Carvalho, s/n, Distrito de Bonfim de Feira<br>MUNICÍPIO: Feira de Santana - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8644038,2205</td><td>478456,4636</td><td>138°29'23''</td><td>55,00</td></tr>
+<tr><td>P-02</td><td>8643997,0328</td><td>478492,9164</td><td>228°01'21''</td><td>66,38</td></tr>
+<tr><td>P-03</td><td>8643952,6360</td><td>478443,5700</td><td>226°51'23''</td><td>4,09</td></tr>
+<tr><td>P-04</td><td>8643949,8374</td><td>478440,5839</td><td>318°51'15''</td><td>55,99</td></tr>
+<tr><td>P-05</td><td>8643991,9985</td><td>478403,7451</td><td>48°08'25''</td><td>4,91</td></tr>
+<tr><td>P-06</td><td>8643995,2750</td><td>478407,4020</td><td>48°48'11''</td><td>65,20</td></tr>
+<tr><td colspan="5">Área total: 3.899,73m²<br>Perímetro: 251,57m</td></tr>
+</table>

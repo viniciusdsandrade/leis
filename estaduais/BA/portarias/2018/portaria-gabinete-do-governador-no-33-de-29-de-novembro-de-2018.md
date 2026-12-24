@@ -17,7 +17,11 @@ PORTARIA Nº 33 DE 29 DE NOVEMBRO DE 2018
 
 **O CHEFE DE GABINETE DO GOVERNADOR**, no uso de suas atribuições, com base no art.116, da Lei Estadual nº 6.677/94, resolve AVERBAR, nos registros funcionais do servidor do Quadro de Pessoal do Gabinete do Governador abaixo relacionado, o tempo de serviço prestado à Administração Pública Estadual.
 
-<table> <tbody> <tr> <td> <p>    <strong>Processo</strong></p> </td> <td> <p>Matrícula</p> </td> <td> <p>Nome</p> </td> <td> <p>Cargo/Função</p> </td> <td> <p>Órgão</p> </td> <td> <p>Poder/Esfera</p> </td> <td> <p>Data Início</p> </td> <td> <p>Data Fim</p> </td> <td> <p>Finalidade</p> </td> </tr> <tr> <td rowspan="2"> <p>0100180016877</p> </td> <td rowspan="2"> <p>01.620.915-9</p> </td> <td rowspan="2"> <p>AYALA </p>  <p>MARIUSHA GUEDES GUIMARÃESROCHA</p> </td> <td> <p>Assessor Especial DAS-2C</p> </td> <td> <p>SICM</p> </td> <td> <p>Executivo Estadual</p> </td> <td> <p>03/09/2008</p> </td> <td> <p>31/12/2014</p> </td> <td> <p>Grat. Adicional por Tempo de Serviço</p> </td> </tr> <tr> <td> <p>Assessor Especial DAS-2C</p> </td> <td> <p>SDE</p> </td> <td> <p>Executivo estadual</p> </td> <td> <p>01/01/2015</p> </td> <td> <p>16/05/2017</p> </td> <td> <p>Grat. Adicional por Tempo de Serviço</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td><strong>Processo</strong></td><td>Matrícula</td><td>Nome</td><td>Cargo/Função</td><td>Órgão</td><td>Poder/Esfera</td><td>Data Início</td><td>Data Fim</td><td>Finalidade</td></tr>
+<tr><td rowspan="2">0100180016877</td><td rowspan="2">01.620.915-9</td><td rowspan="2">AYALA<br>MARIUSHA GUEDES GUIMARÃESROCHA</td><td>Assessor Especial DAS-2C</td><td>SICM</td><td>Executivo Estadual</td><td>03/09/2008</td><td>31/12/2014</td><td>Grat. Adicional por Tempo de Serviço</td></tr>
+<tr><td>Assessor Especial DAS-2C</td><td>SDE</td><td>Executivo estadual</td><td>01/01/2015</td><td>16/05/2017</td><td>Grat. Adicional por Tempo de Serviço</td></tr>
+</table>
 
 CÍCERO DE CARVALHO MONTEIRO
 

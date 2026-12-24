@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE D8<br> 			MUNICÍPIO: Dias d’Ávila - Bahia<br> 			LOCALIDADE: Avenida Almirante Saldanha, s/n, Bairro Parque Petrópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>576.852,61</p> 			</td> 			<td> 			<p>8.603.813,87</p> 			</td> 			<td> 			<p>258°39'36''</p> 			</td> 			<td> 			<p>41,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>576.812,32</p> 			</td> 			<td> 			<p>8.603.805,79</p> 			</td> 			<td> 			<p>168°24'35''</p> 			</td> 			<td> 			<p>14,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>576.815,30</p> 			</td> 			<td> 			<p>8.603.791,26</p> 			</td> 			<td> 			<p>78°27'43''</p> 			</td> 			<td> 			<p>30,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>576.844,74</p> 			</td> 			<td> 			<p>8.603.797,27</p> 			</td> 			<td> 			<p>61°59'04''</p> 			</td> 			<td> 			<p>13,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>576.856,75</p> 			</td> 			<td> 			<p>8.603.803,66</p> 			</td> 			<td> 			<p>337°55'42''</p> 			</td> 			<td> 			<p>11,02</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 599,99m²<br> 			Perímetro: 110,59m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE D8<br>MUNICÍPIO: Dias d’Ávila - Bahia<br>LOCALIDADE: Avenida Almirante Saldanha, s/n, Bairro Parque Petrópolis</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P1</td><td>P2</td><td>576.852,61</td><td>8.603.813,87</td><td>258°39'36''</td><td>41,09</td></tr>
+<tr><td>P2</td><td>P3</td><td>576.812,32</td><td>8.603.805,79</td><td>168°24'35''</td><td>14,83</td></tr>
+<tr><td>P3</td><td>P4</td><td>576.815,30</td><td>8.603.791,26</td><td>78°27'43''</td><td>30,05</td></tr>
+<tr><td>P4</td><td>P5</td><td>576.844,74</td><td>8.603.797,27</td><td>61°59'04''</td><td>13,60</td></tr>
+<tr><td>P5</td><td>P1</td><td>576.856,75</td><td>8.603.803,66</td><td>337°55'42''</td><td>11,02</td></tr>
+<tr><td colspan="6">Área: 599,99m²<br>Perímetro: 110,59m</td></tr>
+</table>

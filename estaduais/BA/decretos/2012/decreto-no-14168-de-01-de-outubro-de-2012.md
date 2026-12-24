@@ -52,4 +52,124 @@ Secretária de Desenvolvimento Social e Combate à Pobreza em exercício
 
 ANEXO ÚNICO
 
-<table> <tbody> <tr> <td> <p><strong>MUNICÍPIOS</strong></p> </td> </tr> <tr> <td> <p>1.     Abaíra</p> </td> </tr> <tr> <td> <p>2.     Andaraí</p> </td> </tr> <tr> <td> <p>3.     Angical</p> </td> </tr> <tr> <td> <p>4.     Baianópolis</p> </td> </tr> <tr> <td> <p>5.     Barra da Estiva</p> </td> </tr> <tr> <td> <p>6.     Barreiras</p> </td> </tr> <tr> <td> <p>7.     Boninal</p> </td> </tr> <tr> <td> <p>8.     Bonito</p> </td> </tr> <tr> <td> <p>9.     Brejolândia</p> </td> </tr> <tr> <td> <p>10.  Brotas de Macaúbas</p> </td> </tr> <tr> <td> <p>11.  Buritirama</p> </td> </tr> <tr> <td> <p>12.  Canápolis</p> </td> </tr> <tr> <td> <p>13.  Carinhanha</p> </td> </tr> <tr> <td> <p>14.  Catolândia</p> </td> </tr> <tr> <td> <p>15.  Côcos</p> </td> </tr> <tr> <td> <p>16.  Contendas do Sincorá</p> </td> </tr> <tr> <td> <p>17.  Coribe</p> </td> </tr> <tr> <td> <p>18.  Correntina</p> </td> </tr> <tr> <td> <p>19.  Cotegipe</p> </td> </tr> <tr> <td> <p>20.  Cristópolis</p> </td> </tr> <tr> <td> <p>21.  Dom Basílio</p> </td> </tr> <tr> <td> <p>22.  Érico Cardoso</p> </td> </tr> <tr> <td> <p>23.  Feira da Mata</p> </td> </tr> <tr> <td> <p>24.  Formosa do Rio Preto</p> </td> </tr> <tr> <td> <p>25.  Ibicoara</p> </td> </tr> <tr> <td> <p>26.  Iramaia</p> </td> </tr> <tr> <td> <p>27.  Iraquara</p> </td> </tr> <tr> <td> <p>28.  Itaberaba</p> </td> </tr> <tr> <td> <p>29.  Itaetê</p> </td> </tr> <tr> <td> <p>30.  Jaborandi</p> </td> </tr> <tr> <td> <p>31.  Jacobina</p> </td> </tr> <tr> <td> <p>32.  Jussiape</p> </td> </tr> <tr> <td> <p>33.  Lençóis</p> </td> </tr> <tr> <td> <p>34.  Livramento de Nossa Senhora</p> </td> </tr> <tr> <td> <p>35.  Luis Eduardo Magalhães</p> </td> </tr> <tr> <td> <p>36.  Mansidão</p> </td> </tr> <tr> <td> <p>37.  Miguel Calmon</p> </td> </tr> <tr> <td> <p>38.  Morro do Chapéu</p> </td> </tr> <tr> <td> <p>39.  Mucugê</p> </td> </tr> <tr> <td> <p>40.  Mundo Novo</p> </td> </tr> <tr> <td> <p>41.  Palmeiras</p> </td> </tr> <tr> <td> <p>42.  Piatã</p> </td> </tr> <tr> <td> <p>43.  Riachão das Neves</p> </td> </tr> <tr> <td> <p>44.  Rio de Contas</p> </td> </tr> <tr> <td> <p>45.  Rio do Pires</p> </td> </tr> <tr> <td> <p>46.  Rui Barbosa</p> </td> </tr> <tr> <td> <p>47.  Santa Maria da Vitoria</p> </td> </tr> <tr> <td> <p>48.  Santa Rita de Cássia </p> </td> </tr> <tr> <td> <p>49.  Santana</p> </td> </tr> <tr> <td> <p>50.  São Desidério</p> </td> </tr> <tr> <td> <p>51.  São Félix do Coribe </p> </td> </tr> <tr> <td> <p>52.  Seabra</p> </td> </tr> <tr> <td> <p>53.  Serra Dourada</p> </td> </tr> <tr> <td> <p>54.  Souto Soares</p> </td> </tr> <tr> <td> <p>55.  Tabocas do Brejo Velho</p> </td> </tr> <tr> <td> <p>56.  Tapiramutá</p> </td> </tr> <tr> <td> <p>57.  Utinga</p> </td> </tr> <tr> <td> <p>58.  Várzea Nova</p> </td> </tr> <tr> <td> <p>59.  Wagner</p> </td> </tr> <tr> <td> <p>60.  Wanderley</p> </td> </tr> </tbody> </table>
+**MUNICÍPIOS**
+
+1. Abaíra
+
+2. Andaraí
+
+3. Angical
+
+4. Baianópolis
+
+5. Barra da Estiva
+
+6. Barreiras
+
+7. Boninal
+
+8. Bonito
+
+9. Brejolândia
+
+10. Brotas de Macaúbas
+
+11. Buritirama
+
+12. Canápolis
+
+13. Carinhanha
+
+14. Catolândia
+
+15. Côcos
+
+16. Contendas do Sincorá
+
+17. Coribe
+
+18. Correntina
+
+19. Cotegipe
+
+20. Cristópolis
+
+21. Dom Basílio
+
+22. Érico Cardoso
+
+23. Feira da Mata
+
+24. Formosa do Rio Preto
+
+25. Ibicoara
+
+26. Iramaia
+
+27. Iraquara
+
+28. Itaberaba
+
+29. Itaetê
+
+30. Jaborandi
+
+31. Jacobina
+
+32. Jussiape
+
+33. Lençóis
+
+34. Livramento de Nossa Senhora
+
+35. Luis Eduardo Magalhães
+
+36. Mansidão
+
+37. Miguel Calmon
+
+38. Morro do Chapéu
+
+39. Mucugê
+
+40. Mundo Novo
+
+41. Palmeiras
+
+42. Piatã
+
+43. Riachão das Neves
+
+44. Rio de Contas
+
+45. Rio do Pires
+
+46. Rui Barbosa
+
+47. Santa Maria da Vitoria
+
+48. Santa Rita de Cássia
+
+49. Santana
+
+50. São Desidério
+
+51. São Félix do Coribe
+
+52. Seabra
+
+53. Serra Dourada
+
+54. Souto Soares
+
+55. Tabocas do Brejo Velho
+
+56. Tapiramutá
+
+57. Utinga
+
+58. Várzea Nova
+
+59. Wagner
+
+60. Wanderley

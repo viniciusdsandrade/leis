@@ -43,4 +43,13 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE<br> 			MUNICÍPIO: Ribeira do Pombal - Bahia<br> 			LOCALIDADE: Rua Américo Dantas de Santana, s/n, Bairro Vila Operária</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>549.641,00</p> 			</td> 			<td> 			<p>8.804.556,00</p> 			</td> 			<td> 			<p>42,95m</p> 			</td> 			<td> 			<p> 167°54'19'' </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>549.650,00</p> 			</td> 			<td> 			<p>8.804.514,00</p> 			</td> 			<td> 			<p>19,92m</p> 			</td> 			<td> 			<p> 252°28'28'' </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>549.631,00</p> 			</td> 			<td> 			<p>8.804.508,00</p> 			</td> 			<td> 			<p>13,60m</p> 			</td> 			<td> 			<p> 342°53'50'' </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>549.627,00</p> 			</td> 			<td> 			<p>8.804.521,00</p> 			</td> 			<td> 			<p>27,89m</p> 			</td> 			<td> 			<p> 345°27'56'' </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>549.620,00</p> 			</td> 			<td> 			<p>8.804.548,00</p> 			</td> 			<td> 			<p>22,47m</p> 			</td> 			<td> 			<p> 69°08'44'' </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 898,50m²<br> 			Perímetro: 126,83m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Esgoto - EEE<br>MUNICÍPIO: Ribeira do Pombal - Bahia<br>LOCALIDADE: Rua Américo Dantas de Santana, s/n, Bairro Vila Operária</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Dist. (m)</td><td>Azimute</td></tr>
+<tr><td>V1</td><td>V2</td><td>549.641,00</td><td>8.804.556,00</td><td>42,95m</td><td>167°54'19''</td></tr>
+<tr><td>V2</td><td>V3</td><td>549.650,00</td><td>8.804.514,00</td><td>19,92m</td><td>252°28'28''</td></tr>
+<tr><td>V3</td><td>V4</td><td>549.631,00</td><td>8.804.508,00</td><td>13,60m</td><td>342°53'50''</td></tr>
+<tr><td>V4</td><td>V5</td><td>549.627,00</td><td>8.804.521,00</td><td>27,89m</td><td>345°27'56''</td></tr>
+<tr><td>V5</td><td>V1</td><td>549.620,00</td><td>8.804.548,00</td><td>22,47m</td><td>69°08'44''</td></tr>
+<tr><td colspan="6">Área: 898,50m²<br>Perímetro: 126,83m</td></tr>
+</table>

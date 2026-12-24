@@ -68,4 +68,211 @@ GOVERNO DO ESTADO DA BAHIA
 
 ESQUEMA DAS UNIDADES GESTORAS
 
-<table> <tbody> <tr> <td colspan="2"> <p>CÓDIGO</p> </td> <td colspan="5"> <p>DENOMINAÇÃO</p> </td> </tr> <tr> <td colspan="2"> <p>01.00</p> </td> <td colspan="5"> <p>ASSEMBLÉIA LEGISLATIVA</p> </td> </tr> <tr> <td colspan="2"> <p>01.01</p> </td> <td colspan="5"> <p>Secretaria da Assembléia Legislativa</p> </td> </tr> <tr> <td colspan="2"> <p>02.00</p> </td> <td colspan="5"> <p>TRIBUNAL DE CONTAS DO ESTADO</p> </td> </tr> <tr> <td colspan="2"> <p>02.01</p> </td> <td colspan="5"> <p>Diretoria de Administração Geral do TCE</p> </td> </tr> <tr> <td colspan="2"> <p>03.00</p> </td> <td colspan="5"> <p>TRIBUNAL DE JUSTIÇA</p> </td> </tr> <tr> <td colspan="2"> <p>03.01</p> </td> <td colspan="5"> <p>Secretaria do Tribunal de Justiça</p> </td> </tr> <tr> <td colspan="2"> <p>03.02</p> </td> <td colspan="5"> <p>Corregedoria Geral da Justiça</p> </td> </tr> <tr> <td colspan="2"> <p>03.03</p> </td> <td colspan="5"> <p>Juizado de Menores</p> </td> </tr> <tr> <td colspan="2"> <p>04.00</p> </td> <td colspan="5"> <p>CONSELHO DE CONTAS DOS MUNICÍPIOS</p> </td> </tr> <tr> <td colspan="2"> <p>04.01</p> </td> <td colspan="5"> <p>Presidência do Conselho de Contas dos Municípios</p> </td> </tr> <tr> <td colspan="2"> <p>05.00</p> </td> <td colspan="5"> <p>GABINETE DO GOVERNADOR</p> </td> </tr> <tr> <td colspan="2"> <p>05.01</p> </td> <td colspan="5"> <p>Casa Civil</p> </td> </tr> <tr> <td colspan="2"> <p>05.02</p> </td> <td colspan="5"> <p>Casa Militar</p> </td> </tr> <tr> <td colspan="2"> <p>05.80</p> </td> <td colspan="5"> <p>ISF da Casa Civil</p> </td> </tr> <tr> <td colspan="2"> <p>05.81</p> </td> <td colspan="5"> <p>ISF da Casa Militar</p> </td> </tr> <tr> <td colspan="2"> <p>06.00</p> </td> <td colspan="5"> <p>GOVERNADORIA DO ESTADO</p> </td> </tr> <tr> <td colspan="2"> <p>06.01</p> </td> <td colspan="5"> <p>Departamento das Municipalidades</p> </td> </tr> <tr> <td colspan="2"> <p>06.02</p> </td> <td colspan="5"> <p>Departamento de Administração Geral</p> </td> </tr> <tr> <td colspan="2"> <p>06.04</p> </td> <td colspan="5"> <p>Auditoria Geral do Estado</p> </td> </tr> <tr> <td colspan="2"> <p>06.05</p> </td> <td colspan="5"> <p>Procuradoria Geral do Estado</p> </td> </tr> <tr> <td colspan="2"> <p>06.06</p> </td> <td colspan="5"> <p>Gabinete do Vice-Governador</p> </td> </tr> <tr> <td colspan="2"> <p>06.30</p> </td> <td colspan="5"> <p>Estância de Dias D'Ávila</p> </td> </tr> <tr> <td colspan="2"> <p>06.31</p> </td> <td colspan="5"> <p>Estância de Olivença</p> </td> </tr> <tr> <td colspan="2"> <p>06.32</p> </td> <td colspan="5"> <p>Estância de Caldas do Jorro</p> </td> </tr> <tr> <td colspan="2"> <p>06.33</p> </td> <td colspan="5"> <p>Centro de Desenvolvimento de Recursos Humanos</p> </td> </tr> <tr> <td colspan="2"> <p>06.80</p> </td> <td colspan="5"> <p>ISF do Departamento das Municipalidades</p> </td> </tr> <tr> <td colspan="2"> <p>06.81</p> </td> <td colspan="5"> <p>ASPLAN do DAG</p> </td> </tr> <tr> <td colspan="3"> <p>CÓDIGO</p> </td> <td colspan="3"> <p>DENOMINAÇÃO</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>06.82</p> </td> <td colspan="3"> <p>ISF do DAG</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>06.83</p> </td> <td colspan="3"> <p>SAG do DAG</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>06.84</p> </td> <td colspan="3"> <p>Órgão de Coordenação do Sistema de Pessoal</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>06.85</p> </td> <td colspan="3"> <p>Órgão de Coordenação do Sistema de Material</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>06.86</p> </td> <td colspan="3"> <p>Órgão de Coordenação do Sistema de Patrimônio</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>06.87</p> </td> <td colspan="3"> <p>Órgão de Coordenação do Sistema de Encargos Auxiliares</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>06.88</p> </td> <td colspan="3"> <p>Centro de Processamento de Dados</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>06.89</p> </td> <td colspan="3"> <p>ISF da Auditoria Geral do Estado</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>06.90</p> </td> <td colspan="3"> <p>ISF da Procuradoria Geral do Estado</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>06.91</p> </td> <td colspan="3"> <p>ISF do Gabinete do Vice-Governador</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>07.00</p> </td> <td colspan="3"> <p>MINISTÉRIO PÚBLICO</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>07.01</p> </td> <td colspan="3"> <p>Procuradoria Geral da Justiça</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>07.80</p> </td> <td colspan="3"> <p>ISF da Procuradoria Geral da Justiça</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.00</p> </td> <td colspan="3"> <p>SECRETARIA DA AGRICULTURA</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.01</p> </td> <td colspan="3"> <p>Gabinete do Secretario da Agricultura</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.02</p> </td> <td colspan="3"> <p>ASPLAN da Agricultura</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.03</p> </td> <td colspan="3"> <p>ISF da Agricultura</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.04</p> </td> <td colspan="3"> <p>SAG da Agricultura</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.05</p> </td> <td colspan="3"> <p>Serviço de Economia Rural</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.06</p> </td> <td colspan="3"> <p>Serviço de Revenda</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.07</p> </td> <td colspan="3"> <p>Coordenação do Abastecimento</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.08</p> </td> <td colspan="3"> <p>Parque Zoo-Botânico Getúlio Vargas</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>0 8.09</p> </td> <td colspan="3"> <p>Departamento de Promoção Agropecuária</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.10</p> </td> <td colspan="3"> <p>Departamento de Desenvolvimento Agrário</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.11</p> </td> <td colspan="3"> <p>Conselho Regional de Agricultura</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.12</p> </td> <td colspan="3"> <p>Centro de Administração Agrícola da Bahia</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>08.30</p> </td> <td colspan="3"> <p>Instituto Biológico da Bahia</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>09.00</p> </td> <td colspan="3"> <p>SECRETARIA DO SANEAMENTO E RECURSOS HÍDRICOS</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>09.01</p> </td> <td colspan="3"> <p>Gabinete do Secretario do Saneamento</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>09.02</p> </td> <td colspan="3"> <p>ASPLAN do Saneamento</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>09.03</p> </td> <td colspan="3"> <p>ISF do Saneamento</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>09.04</p> </td> <td colspan="3"> <p>SAG do Saneamento</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>09.05</p> </td> <td colspan="3"> <p>Subsecretária de Saneamento Básico</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>10.00</p> </td> <td colspan="3"> <p>SECRETARIA DA EDUCAÇÃO E CULTURA</p> </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>10.01</p> </td> <td colspan="3"> <p>Gabinete do Secretario da Educação</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>CÓDIGO</p> </td> <td> <p>DENOMINAÇÃO</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.02</p> </td> <td> <p>ASPLAN da Educação</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.03</p> </td> <td> <p>ISF da Educação</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.04</p> </td> <td> <p>SAG da Educação</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.05</p> </td> <td> <p>Departamento de Ensino de Primeiro Grau</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.06</p> </td> <td> <p>Departamento dê Ensino de Segundo Grau</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.07</p> </td> <td> <p>Departamento de Ensino Superior e Aperfeiçoamento de Pessoal</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.08</p> </td> <td> <p>Departamento de Educação Física</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.09</p> </td> <td> <p>Conselho Estadual de Educação</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.10</p> </td> <td> <p>Conselho Estadual de Cultura</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.11</p> </td> <td> <p>Conselho Regional de Desportos</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.12</p> </td> <td> <p>Departamento de Ensino Supletivo</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.30</p> </td> <td> <p>Arquivo do Estado da Bahia</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.31</p> </td> <td> <p>Serviço de Construção e Reparos</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.32</p> </td> <td> <p>Instituto de Radiodifusão Educativa da Bahia</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>10.33</p> </td> <td> <p>Centro de Estudos Supletivos de Narandiba</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.00</p> </td> <td> <p>SECRETARIA DA FAZENDA</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.01</p> </td> <td> <p>Gabinete do Secretario da Fazenda</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.02</p> </td> <td> <p>ASPLAN da Fazenda</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.03</p> </td> <td> <p>ISF da Fazenda</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.04</p> </td> <td> <p>SAG da Fazenda</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.05</p> </td> <td> <p>Coordenadoria de Programação Financeira</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.06</p> </td> <td> <p>Departamento de Processamento de Dados</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.07</p> </td> <td> <p>Departamento de Inspeção, Controle e Orientação</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.08</p> </td> <td> <p>Procuradoria Fiscal</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.09</p> </td> <td> <p>Departamento de Administração Tributária</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.10</p> </td> <td> <p>Inspetoria Geral de Finanças</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.11</p> </td> <td> <p>Departamento do Tesouro</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>11.12</p> </td> <td> <p>Conselho da Fazenda Estadual</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>12.00</p> </td> <td> <p>SECRETARIA DA IND0STRIA E COMÉRCIO</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>12.01</p> </td> <td> <p>Gabinete do Secretario da Indústria e Comércio</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>32.02</p> </td> <td> <p>ASPLAN da Indústria</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>12.03</p> </td> <td> <p>ISF da Indústria</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>12.04</p> </td> <td> <p>SAG da Indústria</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>12.05</p> </td> <td> <p>Coordenação de Fomento à Indústria</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>12.06</p> </td> <td> <p>Coordenação da Política Comercial</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>CÓDIGO</p> </td> <td colspan="2"> <p>DENOMINAÇÃO</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>12.07</p> </td> <td colspan="2"> <p>Coordenação de Gerência de Empresa</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>12.08</p> </td> <td colspan="2"> <p>Departamento de Indústria e Comércio</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>12.09</p> </td> <td colspan="2"> <p>Coordenação de Fomento ao Turismo</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>12.10</p> </td> <td colspan="2"> <p>Conselho de Desenvolvimento Industrial</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>   12.30</p> </td> <td colspan="2"> <p>Instituto de Pesos e Medidas da Bahia</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>12.31</p> </td> <td colspan="2"> <p>Consultoria de Empresas</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>12.32</p> </td> <td colspan="2"> <p>Auditoria de Empresas</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>12.80</p> </td> <td colspan="2"> <p>Coordenação da Implantação de Obras do COPEC</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>12.81</p> </td> <td colspan="2"> <p>Grupo Executivo de Agroindústria</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>13.00</p> </td> <td colspan="2"> <p>SECRETARIA DA JUSTIÇA</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>13.01</p> </td> <td colspan="2"> <p>Gabinete do Secretário da Justiça</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>13.02</p> </td> <td colspan="2"> <p>ASPLAN da Justiça</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>13.03</p> </td> <td colspan="2"> <p>ISF da Justiça</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>13.04</p> </td> <td colspan="2"> <p>SAG da Justiça *</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>13.05</p> </td> <td colspan="2"> <p>Serviço de Administração da Justiça</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>13.06</p> </td> <td colspan="2"> <p>Departamento de Assuntos Penais</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>13.07</p> </td> <td colspan="2"> <p>Conselho Penitenciário</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>13.30</p> </td> <td colspan="2"> <p>Penitenciária Lemos Brito</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>14.00</p> </td> <td colspan="2"> <p>SECRETARIA DO TRABALHO E BEM ESTAR SOCIAL</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>14.01</p> </td> <td colspan="2"> <p>Gabinete do Secretário do Trabalho</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>14.02</p> </td> <td colspan="2"> <p>ASPLAN do Trabalho</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>14.03</p> </td> <td colspan="2"> <p>ISF do Trabalho</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>14.04</p> </td> <td colspan="2"> <p>SAG do Trabalho</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>14.05</p> </td> <td colspan="2"> <p>Coordenação de Fomento Artesanato</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>14.06</p> </td> <td colspan="2"> <p>Coordenação de Assistência Social</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>14.07</p> </td> <td colspan="2"> <p>Coordenação de Desenvolvimento Social</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>14.08</p> </td> <td colspan="2"> <p>Coordenação de Assistência Judiciária</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>15.00</p> </td> <td colspan="2"> <p>SECRETARIA DAS MINAS E ENERGIA</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>15.01</p> </td> <td colspan="2"> <p>Gabinete do Secretário das Minas e Energia</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>15.02</p> </td> <td colspan="2"> <p>ASPLAN de Minas e Energia</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>15.03</p> </td> <td colspan="2"> <p>ISF de Minas e Energia</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>15.04</p> </td> <td colspan="2"> <p>SAC de Minas e Energia</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>15.05</p> </td> <td colspan="2"> <p>Coordenação de Produção Mineral</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>15.06</p> </td> <td colspan="2"> <p>Coordenação de Energia</p> </td> <td>  </td> </tr> <tr> <td> <p>CÓDIGO</p> </td> <td colspan="5"> <p>DENOMINAÇÃO</p> </td> <td>  </td> </tr> <tr> <td> <p>16.00</p> </td> <td colspan="5"> <p>SECRETARIA DE SAÚDE</p> </td> <td>  </td> </tr> <tr> <td> <p>16.01</p> </td> <td colspan="5"> <p>Gabinete do Secretário de Saúde</p> </td> <td>  </td> </tr> <tr> <td> <p>16.02</p> </td> <td colspan="5"> <p>ASPLAN da Saúde</p> </td> <td>  </td> </tr> <tr> <td> <p>16.03</p> </td> <td colspan="5"> <p>ISF da Saúde</p> </td> <td>  </td> </tr> <tr> <td> <p>16.04</p> </td> <td colspan="5"> <p>SAG da Saúde</p> </td> <td>  </td> </tr> <tr> <td> <p>16.05</p> </td> <td colspan="5"> <p>Serviço de Fiscalização</p> </td> <td>  </td> </tr> <tr> <td> <p>16.06</p> </td> <td colspan="5"> <p>Centro de Estatística e Processamento de Dados</p> </td> <td>  </td> </tr> <tr> <td> <p>16.07</p> </td> <td colspan="5"> <p>DIRES de Salvador</p> </td> <td>  </td> </tr> <tr> <td> <p>16.08</p> </td> <td colspan="5"> <p>DIRES de Feira de Santana</p> </td> <td>  </td> </tr> <tr> <td> <p>16.09</p> </td> <td colspan="5"> <p>DIRES de Alagoinhas</p> </td> <td>  </td> </tr> <tr> <td> <p>16.10</p> </td> <td colspan="5"> <p>DIRES de Itabuna/Ilhéus</p> </td> <td>  </td> </tr> <tr> <td> <p>16.11</p> </td> <td colspan="5"> <p>DIRES de Caravelas</p> </td> <td>  </td> </tr> <tr> <td> <p>16.12</p> </td> <td colspan="5"> <p>DIRES de Paulo Afonso</p> </td> <td>  </td> </tr> <tr> <td> <p>16.13</p> </td> <td colspan="5"> <p>DIRES de Serrinha</p> </td> <td>  </td> </tr> <tr> <td> <p>16.14</p> </td> <td colspan="5"> <p>DIRES de Jequié</p> </td> <td>  </td> </tr> <tr> <td> <p>16.15</p> </td> <td colspan="5"> <p>DIRES de Itapetinga</p> </td> <td>  </td> </tr> <tr> <td> <p>16.16</p> </td> <td colspan="5"> <p>DIRES de Juazeiro</p> </td> <td>  </td> </tr> <tr> <td> <p>16.17</p> </td> <td colspan="5"> <p>DIRES de Jacobina</p> </td> <td>  </td> </tr> <tr> <td> <p>16.18</p> </td> <td colspan="5"> <p>DIRES de Itaberaba</p> </td> <td>  </td> </tr> <tr> <td> <p>16.19</p> </td> <td colspan="5"> <p>DIRES de Conquista</p> </td> <td>  </td> </tr> <tr> <td> <p>16.20</p> </td> <td colspan="5"> <p>DIRES de Irecê</p> </td> <td>  </td> </tr> <tr> <td> <p>16.21</p> </td> <td colspan="5"> <p>DIRES de Caetité</p> </td> <td>  </td> </tr> <tr> <td> <p>16.22</p> </td> <td colspan="5"> <p>DIRES de Barreiras</p> </td> <td>  </td> </tr> <tr> <td> <p>16.23</p> </td> <td colspan="5"> <p>DIRES de Santa Maria da Vitória</p> </td> <td>  </td> </tr> <tr> <td> <p>17.00</p> </td> <td colspan="5"> <p>SECRETARIA DA SEGURANÇA PÚBLICA</p> </td> <td>  </td> </tr> <tr> <td> <p>17,01</p> </td> <td colspan="5"> <p>Gabinete do Secretário da Segurança</p> </td> <td>  </td> </tr> <tr> <td> <p>17.02</p> </td> <td colspan="5"> <p>ASPLAN da Segurança</p> </td> <td>  </td> </tr> <tr> <td> <p>17.03</p> </td> <td colspan="5"> <p>ISF da Segurança</p> </td> <td>  </td> </tr> <tr> <td> <p>17.04</p> </td> <td colspan="5"> <p>CAD da Segurança</p> </td> <td>  </td> </tr> <tr> <td> <p>17.05</p> </td> <td colspan="5"> <p>Gabinete do Superintendente da Polícia Civil</p> </td> <td>  </td> </tr> <tr> <td> <p>17.06</p> </td> <td colspan="5"> <p>Corregedoria da Polícia Civil</p> </td> <td>  </td> </tr> <tr> <td> <p>17.07</p> </td> <td colspan="5"> <p>Academia de Polícia Civil</p> </td> <td>  </td> </tr> <tr> <td> <p>17.08</p> </td> <td colspan="5"> <p>Serviço Médico da Polícia Civil</p> </td> <td>  </td> </tr> <tr> <td> <p>17.09</p> </td> <td colspan="5"> <p>Centro de Documentação, Estatística e Informática Policial</p> </td> <td>  </td> </tr> <tr> <td> <p>17.10</p> </td> <td colspan="5"> <p>Departamento de Prevenção Criminal</p> </td> <td>  </td> </tr> <tr> <td> <p>17.11</p> </td> <td colspan="5"> <p>Departamento de Polícia Metropolitana</p> </td> <td>  </td> </tr> <tr> <td> <p>17.12</p> </td> <td colspan="5"> <p>Departamento de Polícia do Interior</p> </td> <td>  </td> </tr> <tr> <td> <p>CÓDIGO</p> </td> <td colspan="5"> <p>DENOMINAÇÃO</p> </td> <td>  </td> </tr> <tr> <td> <p>17.13</p> </td> <td colspan="5"> <p>Departamento de Polícia Técnica</p> </td> <td>  </td> </tr> <tr> <td> <p>17.14</p> </td> <td colspan="5"> <p>Conselho Estadual de Trânsito</p> </td> <td>  </td> </tr> <tr> <td> <p>17.15</p> </td> <td colspan="5"> <p>Coordenação Executiva do FUNRESPOL</p> </td> <td>  </td> </tr> <tr> <td> <p>17.30</p> </td> <td colspan="5"> <p>Polícia Militar da Bahia</p> </td> <td>  </td> </tr> <tr> <td> <p>18.00</p> </td> <td colspan="5"> <p>SECRETARIA DOS TRANSPORTES E COMUNICAÇÕES</p> </td> <td>  </td> </tr> <tr> <td> <p>18.01</p> </td> <td colspan="5"> <p>Gabinete do Secretario dos Transportes</p> </td> <td>  </td> </tr> <tr> <td> <p>18.02</p> </td> <td colspan="5"> <p>ASPLAN de Transportes</p> </td> <td>  </td> </tr> <tr> <td> <p>18.03</p> </td> <td colspan="5"> <p>ISF de Transportes</p> </td> <td>  </td> </tr> <tr> <td> <p>18.04</p> </td> <td colspan="5"> <p>SAG de Transportes</p> </td> <td>  </td> </tr> <tr> <td> <p>18.05</p> </td> <td colspan="5"> <p>Coordenação dos Transportes</p> </td> <td>  </td> </tr> <tr> <td> <p>18.06</p> </td> <td colspan="5"> <p>Serviço de Portos e Vias Navegáveis</p> </td> <td>  </td> </tr> <tr> <td> <p>19.00</p> </td> <td colspan="5"> <p>SECRETARIA DO PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</p> </td> <td>  </td> </tr> <tr> <td> <p>19.01</p> </td> <td colspan="5"> <p>Gabinete do Secretário do Planejamento</p> </td> <td>  </td> </tr> <tr> <td> <p>19.02</p> </td> <td colspan="5"> <p>ASPLAN do Planejamento</p> </td> <td>  </td> </tr> <tr> <td> <p>19.03</p> </td> <td colspan="5"> <p>ISF do Planejamento</p> </td> <td>  </td> </tr> <tr> <td> <p>19.04</p> </td> <td colspan="5"> <p>SAG do Planejamento</p> </td> <td>  </td> </tr> <tr> <td> <p>19.05</p> </td> <td colspan="5"> <p>Coordenação de Ação Regional</p> </td> <td>  </td> </tr> <tr> <td> <p>19.06</p> </td> <td colspan="5"> <p>Coordenação de Programação Orçamentária</p> </td> <td>  </td> </tr> <tr> <td> <p>19.07</p> </td> <td colspan="5"> <p>Coordenação de Recursos Ambientais</p> </td> <td>  </td> </tr> <tr> <td> <p>19.08</p> </td> <td colspan="5"> <p>Conselho Estadual de Proteção Ambiental</p> </td> <td>  </td> </tr> <tr> <td> <p>19.30</p> </td> <td colspan="5"> <p>Centro de Desenvolvimento da Administração Publica</p> </td> <td>  </td> </tr> <tr> <td> <p>20.00</p> </td> <td colspan="5"> <p>SECRETARIA DE COMUNICAÇÃO SOCIAL</p> </td> <td>  </td> </tr> <tr> <td> <p>20.01</p> </td> <td colspan="5"> <p>Gabinete do Secretário de Comunicação</p> </td> <td>  </td> </tr> <tr> <td> <p>20.02</p> </td> <td colspan="5"> <p>Assessoria de Jornalismo</p> </td> <td>  </td> </tr> <tr> <td> <p>20.03</p> </td> <td colspan="5"> <p>Assessoria de Divulgação e Relações Públicas</p> </td> <td>  </td> </tr> <tr> <td> <p>20.04</p> </td> <td colspan="5"> <p>ISF de Comunicação</p> </td> <td>  </td> </tr> <tr> <td> <p>21.00</p> </td> <td colspan="5"> <p>ENCARGOS GERAIS DO ESTADO</p> </td> <td>  </td> </tr> <tr> <td> <p>21.01</p> </td> <td colspan="5"> <p>DEPAT - Encargos Gerais</p> </td> <td>  </td> </tr> <tr> <td> <p>30.01</p> </td> <td colspan="5"> <p>Ingressos e Liberações</p> </td> <td>  </td> </tr> <tr> <td> <p>40.01</p> </td> <td colspan="5"> <p>DEPAT - Despesas Gerais Extra-orçamentárias</p> </td> <td>  </td> </tr> <tr> <td> <p>50.01</p> </td> <td colspan="5"> <p>DAG - Patrimônio Geral do Estado</p> </td> <td>  </td> </tr>  <tr>        </tr>  </tbody> </table>
+<table>
+<tr><td colspan="2">CÓDIGO</td><td colspan="5">DENOMINAÇÃO</td></tr>
+<tr><td colspan="2">01.00</td><td colspan="5">ASSEMBLÉIA LEGISLATIVA</td></tr>
+<tr><td colspan="2">01.01</td><td colspan="5">Secretaria da Assembléia Legislativa</td></tr>
+<tr><td colspan="2">02.00</td><td colspan="5">TRIBUNAL DE CONTAS DO ESTADO</td></tr>
+<tr><td colspan="2">02.01</td><td colspan="5">Diretoria de Administração Geral do TCE</td></tr>
+<tr><td colspan="2">03.00</td><td colspan="5">TRIBUNAL DE JUSTIÇA</td></tr>
+<tr><td colspan="2">03.01</td><td colspan="5">Secretaria do Tribunal de Justiça</td></tr>
+<tr><td colspan="2">03.02</td><td colspan="5">Corregedoria Geral da Justiça</td></tr>
+<tr><td colspan="2">03.03</td><td colspan="5">Juizado de Menores</td></tr>
+<tr><td colspan="2">04.00</td><td colspan="5">CONSELHO DE CONTAS DOS MUNICÍPIOS</td></tr>
+<tr><td colspan="2">04.01</td><td colspan="5">Presidência do Conselho de Contas dos Municípios</td></tr>
+<tr><td colspan="2">05.00</td><td colspan="5">GABINETE DO GOVERNADOR</td></tr>
+<tr><td colspan="2">05.01</td><td colspan="5">Casa Civil</td></tr>
+<tr><td colspan="2">05.02</td><td colspan="5">Casa Militar</td></tr>
+<tr><td colspan="2">05.80</td><td colspan="5">ISF da Casa Civil</td></tr>
+<tr><td colspan="2">05.81</td><td colspan="5">ISF da Casa Militar</td></tr>
+<tr><td colspan="2">06.00</td><td colspan="5">GOVERNADORIA DO ESTADO</td></tr>
+<tr><td colspan="2">06.01</td><td colspan="5">Departamento das Municipalidades</td></tr>
+<tr><td colspan="2">06.02</td><td colspan="5">Departamento de Administração Geral</td></tr>
+<tr><td colspan="2">06.04</td><td colspan="5">Auditoria Geral do Estado</td></tr>
+<tr><td colspan="2">06.05</td><td colspan="5">Procuradoria Geral do Estado</td></tr>
+<tr><td colspan="2">06.06</td><td colspan="5">Gabinete do Vice-Governador</td></tr>
+<tr><td colspan="2">06.30</td><td colspan="5">Estância de Dias D'Ávila</td></tr>
+<tr><td colspan="2">06.31</td><td colspan="5">Estância de Olivença</td></tr>
+<tr><td colspan="2">06.32</td><td colspan="5">Estância de Caldas do Jorro</td></tr>
+<tr><td colspan="2">06.33</td><td colspan="5">Centro de Desenvolvimento de Recursos Humanos</td></tr>
+<tr><td colspan="2">06.80</td><td colspan="5">ISF do Departamento das Municipalidades</td></tr>
+<tr><td colspan="2">06.81</td><td colspan="5">ASPLAN do DAG</td></tr>
+<tr><td colspan="3">CÓDIGO</td><td colspan="3">DENOMINAÇÃO</td><td></td></tr>
+<tr><td colspan="3">06.82</td><td colspan="3">ISF do DAG</td><td></td></tr>
+<tr><td colspan="3">06.83</td><td colspan="3">SAG do DAG</td><td></td></tr>
+<tr><td colspan="3">06.84</td><td colspan="3">Órgão de Coordenação do Sistema de Pessoal</td><td></td></tr>
+<tr><td colspan="3">06.85</td><td colspan="3">Órgão de Coordenação do Sistema de Material</td><td></td></tr>
+<tr><td colspan="3">06.86</td><td colspan="3">Órgão de Coordenação do Sistema de Patrimônio</td><td></td></tr>
+<tr><td colspan="3">06.87</td><td colspan="3">Órgão de Coordenação do Sistema de Encargos Auxiliares</td><td></td></tr>
+<tr><td colspan="3">06.88</td><td colspan="3">Centro de Processamento de Dados</td><td></td></tr>
+<tr><td colspan="3">06.89</td><td colspan="3">ISF da Auditoria Geral do Estado</td><td></td></tr>
+<tr><td colspan="3">06.90</td><td colspan="3">ISF da Procuradoria Geral do Estado</td><td></td></tr>
+<tr><td colspan="3">06.91</td><td colspan="3">ISF do Gabinete do Vice-Governador</td><td></td></tr>
+<tr><td colspan="3">07.00</td><td colspan="3">MINISTÉRIO PÚBLICO</td><td></td></tr>
+<tr><td colspan="3">07.01</td><td colspan="3">Procuradoria Geral da Justiça</td><td></td></tr>
+<tr><td colspan="3">07.80</td><td colspan="3">ISF da Procuradoria Geral da Justiça</td><td></td></tr>
+<tr><td colspan="3">08.00</td><td colspan="3">SECRETARIA DA AGRICULTURA</td><td></td></tr>
+<tr><td colspan="3">08.01</td><td colspan="3">Gabinete do Secretario da Agricultura</td><td></td></tr>
+<tr><td colspan="3">08.02</td><td colspan="3">ASPLAN da Agricultura</td><td></td></tr>
+<tr><td colspan="3">08.03</td><td colspan="3">ISF da Agricultura</td><td></td></tr>
+<tr><td colspan="3">08.04</td><td colspan="3">SAG da Agricultura</td><td></td></tr>
+<tr><td colspan="3">08.05</td><td colspan="3">Serviço de Economia Rural</td><td></td></tr>
+<tr><td colspan="3">08.06</td><td colspan="3">Serviço de Revenda</td><td></td></tr>
+<tr><td colspan="3">08.07</td><td colspan="3">Coordenação do Abastecimento</td><td></td></tr>
+<tr><td colspan="3">08.08</td><td colspan="3">Parque Zoo-Botânico Getúlio Vargas</td><td></td></tr>
+<tr><td colspan="3">0 8.09</td><td colspan="3">Departamento de Promoção Agropecuária</td><td></td></tr>
+<tr><td colspan="3">08.10</td><td colspan="3">Departamento de Desenvolvimento Agrário</td><td></td></tr>
+<tr><td colspan="3">08.11</td><td colspan="3">Conselho Regional de Agricultura</td><td></td></tr>
+<tr><td colspan="3">08.12</td><td colspan="3">Centro de Administração Agrícola da Bahia</td><td></td></tr>
+<tr><td colspan="3">08.30</td><td colspan="3">Instituto Biológico da Bahia</td><td></td></tr>
+<tr><td colspan="3">09.00</td><td colspan="3">SECRETARIA DO SANEAMENTO E RECURSOS HÍDRICOS</td><td></td></tr>
+<tr><td colspan="3">09.01</td><td colspan="3">Gabinete do Secretario do Saneamento</td><td></td></tr>
+<tr><td colspan="3">09.02</td><td colspan="3">ASPLAN do Saneamento</td><td></td></tr>
+<tr><td colspan="3">09.03</td><td colspan="3">ISF do Saneamento</td><td></td></tr>
+<tr><td colspan="3">09.04</td><td colspan="3">SAG do Saneamento</td><td></td></tr>
+<tr><td colspan="3">09.05</td><td colspan="3">Subsecretária de Saneamento Básico</td><td></td></tr>
+<tr><td colspan="3">10.00</td><td colspan="3">SECRETARIA DA EDUCAÇÃO E CULTURA</td><td></td></tr>
+<tr><td colspan="3">10.01</td><td colspan="3">Gabinete do Secretario da Educação</td><td></td></tr>
+<tr><td colspan="5">CÓDIGO</td><td>DENOMINAÇÃO</td><td></td></tr>
+<tr><td colspan="5">10.02</td><td>ASPLAN da Educação</td><td></td></tr>
+<tr><td colspan="5">10.03</td><td>ISF da Educação</td><td></td></tr>
+<tr><td colspan="5">10.04</td><td>SAG da Educação</td><td></td></tr>
+<tr><td colspan="5">10.05</td><td>Departamento de Ensino de Primeiro Grau</td><td></td></tr>
+<tr><td colspan="5">10.06</td><td>Departamento dê Ensino de Segundo Grau</td><td></td></tr>
+<tr><td colspan="5">10.07</td><td>Departamento de Ensino Superior e Aperfeiçoamento de Pessoal</td><td></td></tr>
+<tr><td colspan="5">10.08</td><td>Departamento de Educação Física</td><td></td></tr>
+<tr><td colspan="5">10.09</td><td>Conselho Estadual de Educação</td><td></td></tr>
+<tr><td colspan="5">10.10</td><td>Conselho Estadual de Cultura</td><td></td></tr>
+<tr><td colspan="5">10.11</td><td>Conselho Regional de Desportos</td><td></td></tr>
+<tr><td colspan="5">10.12</td><td>Departamento de Ensino Supletivo</td><td></td></tr>
+<tr><td colspan="5">10.30</td><td>Arquivo do Estado da Bahia</td><td></td></tr>
+<tr><td colspan="5">10.31</td><td>Serviço de Construção e Reparos</td><td></td></tr>
+<tr><td colspan="5">10.32</td><td>Instituto de Radiodifusão Educativa da Bahia</td><td></td></tr>
+<tr><td colspan="5">10.33</td><td>Centro de Estudos Supletivos de Narandiba</td><td></td></tr>
+<tr><td colspan="5">11.00</td><td>SECRETARIA DA FAZENDA</td><td></td></tr>
+<tr><td colspan="5">11.01</td><td>Gabinete do Secretario da Fazenda</td><td></td></tr>
+<tr><td colspan="5">11.02</td><td>ASPLAN da Fazenda</td><td></td></tr>
+<tr><td colspan="5">11.03</td><td>ISF da Fazenda</td><td></td></tr>
+<tr><td colspan="5">11.04</td><td>SAG da Fazenda</td><td></td></tr>
+<tr><td colspan="5">11.05</td><td>Coordenadoria de Programação Financeira</td><td></td></tr>
+<tr><td colspan="5">11.06</td><td>Departamento de Processamento de Dados</td><td></td></tr>
+<tr><td colspan="5">11.07</td><td>Departamento de Inspeção, Controle e Orientação</td><td></td></tr>
+<tr><td colspan="5">11.08</td><td>Procuradoria Fiscal</td><td></td></tr>
+<tr><td colspan="5">11.09</td><td>Departamento de Administração Tributária</td><td></td></tr>
+<tr><td colspan="5">11.10</td><td>Inspetoria Geral de Finanças</td><td></td></tr>
+<tr><td colspan="5">11.11</td><td>Departamento do Tesouro</td><td></td></tr>
+<tr><td colspan="5">11.12</td><td>Conselho da Fazenda Estadual</td><td></td></tr>
+<tr><td colspan="5">12.00</td><td>SECRETARIA DA IND0STRIA E COMÉRCIO</td><td></td></tr>
+<tr><td colspan="5">12.01</td><td>Gabinete do Secretario da Indústria e Comércio</td><td></td></tr>
+<tr><td colspan="5">32.02</td><td>ASPLAN da Indústria</td><td></td></tr>
+<tr><td colspan="5">12.03</td><td>ISF da Indústria</td><td></td></tr>
+<tr><td colspan="5">12.04</td><td>SAG da Indústria</td><td></td></tr>
+<tr><td colspan="5">12.05</td><td>Coordenação de Fomento à Indústria</td><td></td></tr>
+<tr><td colspan="5">12.06</td><td>Coordenação da Política Comercial</td><td></td></tr>
+<tr><td colspan="4">CÓDIGO</td><td colspan="2">DENOMINAÇÃO</td><td></td></tr>
+<tr><td colspan="4">12.07</td><td colspan="2">Coordenação de Gerência de Empresa</td><td></td></tr>
+<tr><td colspan="4">12.08</td><td colspan="2">Departamento de Indústria e Comércio</td><td></td></tr>
+<tr><td colspan="4">12.09</td><td colspan="2">Coordenação de Fomento ao Turismo</td><td></td></tr>
+<tr><td colspan="4">12.10</td><td colspan="2">Conselho de Desenvolvimento Industrial</td><td></td></tr>
+<tr><td colspan="4">12.30</td><td colspan="2">Instituto de Pesos e Medidas da Bahia</td><td></td></tr>
+<tr><td colspan="4">12.31</td><td colspan="2">Consultoria de Empresas</td><td></td></tr>
+<tr><td colspan="4">12.32</td><td colspan="2">Auditoria de Empresas</td><td></td></tr>
+<tr><td colspan="4">12.80</td><td colspan="2">Coordenação da Implantação de Obras do COPEC</td><td></td></tr>
+<tr><td colspan="4">12.81</td><td colspan="2">Grupo Executivo de Agroindústria</td><td></td></tr>
+<tr><td colspan="4">13.00</td><td colspan="2">SECRETARIA DA JUSTIÇA</td><td></td></tr>
+<tr><td colspan="4">13.01</td><td colspan="2">Gabinete do Secretário da Justiça</td><td></td></tr>
+<tr><td colspan="4">13.02</td><td colspan="2">ASPLAN da Justiça</td><td></td></tr>
+<tr><td colspan="4">13.03</td><td colspan="2">ISF da Justiça</td><td></td></tr>
+<tr><td colspan="4">13.04</td><td colspan="2">SAG da Justiça *</td><td></td></tr>
+<tr><td colspan="4">13.05</td><td colspan="2">Serviço de Administração da Justiça</td><td></td></tr>
+<tr><td colspan="4">13.06</td><td colspan="2">Departamento de Assuntos Penais</td><td></td></tr>
+<tr><td colspan="4">13.07</td><td colspan="2">Conselho Penitenciário</td><td></td></tr>
+<tr><td colspan="4">13.30</td><td colspan="2">Penitenciária Lemos Brito</td><td></td></tr>
+<tr><td colspan="4">14.00</td><td colspan="2">SECRETARIA DO TRABALHO E BEM ESTAR SOCIAL</td><td></td></tr>
+<tr><td colspan="4">14.01</td><td colspan="2">Gabinete do Secretário do Trabalho</td><td></td></tr>
+<tr><td colspan="4">14.02</td><td colspan="2">ASPLAN do Trabalho</td><td></td></tr>
+<tr><td colspan="4">14.03</td><td colspan="2">ISF do Trabalho</td><td></td></tr>
+<tr><td colspan="4">14.04</td><td colspan="2">SAG do Trabalho</td><td></td></tr>
+<tr><td colspan="4">14.05</td><td colspan="2">Coordenação de Fomento Artesanato</td><td></td></tr>
+<tr><td colspan="4">14.06</td><td colspan="2">Coordenação de Assistência Social</td><td></td></tr>
+<tr><td colspan="4">14.07</td><td colspan="2">Coordenação de Desenvolvimento Social</td><td></td></tr>
+<tr><td colspan="4">14.08</td><td colspan="2">Coordenação de Assistência Judiciária</td><td></td></tr>
+<tr><td colspan="4">15.00</td><td colspan="2">SECRETARIA DAS MINAS E ENERGIA</td><td></td></tr>
+<tr><td colspan="4">15.01</td><td colspan="2">Gabinete do Secretário das Minas e Energia</td><td></td></tr>
+<tr><td colspan="4">15.02</td><td colspan="2">ASPLAN de Minas e Energia</td><td></td></tr>
+<tr><td colspan="4">15.03</td><td colspan="2">ISF de Minas e Energia</td><td></td></tr>
+<tr><td colspan="4">15.04</td><td colspan="2">SAC de Minas e Energia</td><td></td></tr>
+<tr><td colspan="4">15.05</td><td colspan="2">Coordenação de Produção Mineral</td><td></td></tr>
+<tr><td colspan="4">15.06</td><td colspan="2">Coordenação de Energia</td><td></td></tr>
+<tr><td>CÓDIGO</td><td colspan="5">DENOMINAÇÃO</td><td></td></tr>
+<tr><td>16.00</td><td colspan="5">SECRETARIA DE SAÚDE</td><td></td></tr>
+<tr><td>16.01</td><td colspan="5">Gabinete do Secretário de Saúde</td><td></td></tr>
+<tr><td>16.02</td><td colspan="5">ASPLAN da Saúde</td><td></td></tr>
+<tr><td>16.03</td><td colspan="5">ISF da Saúde</td><td></td></tr>
+<tr><td>16.04</td><td colspan="5">SAG da Saúde</td><td></td></tr>
+<tr><td>16.05</td><td colspan="5">Serviço de Fiscalização</td><td></td></tr>
+<tr><td>16.06</td><td colspan="5">Centro de Estatística e Processamento de Dados</td><td></td></tr>
+<tr><td>16.07</td><td colspan="5">DIRES de Salvador</td><td></td></tr>
+<tr><td>16.08</td><td colspan="5">DIRES de Feira de Santana</td><td></td></tr>
+<tr><td>16.09</td><td colspan="5">DIRES de Alagoinhas</td><td></td></tr>
+<tr><td>16.10</td><td colspan="5">DIRES de Itabuna/Ilhéus</td><td></td></tr>
+<tr><td>16.11</td><td colspan="5">DIRES de Caravelas</td><td></td></tr>
+<tr><td>16.12</td><td colspan="5">DIRES de Paulo Afonso</td><td></td></tr>
+<tr><td>16.13</td><td colspan="5">DIRES de Serrinha</td><td></td></tr>
+<tr><td>16.14</td><td colspan="5">DIRES de Jequié</td><td></td></tr>
+<tr><td>16.15</td><td colspan="5">DIRES de Itapetinga</td><td></td></tr>
+<tr><td>16.16</td><td colspan="5">DIRES de Juazeiro</td><td></td></tr>
+<tr><td>16.17</td><td colspan="5">DIRES de Jacobina</td><td></td></tr>
+<tr><td>16.18</td><td colspan="5">DIRES de Itaberaba</td><td></td></tr>
+<tr><td>16.19</td><td colspan="5">DIRES de Conquista</td><td></td></tr>
+<tr><td>16.20</td><td colspan="5">DIRES de Irecê</td><td></td></tr>
+<tr><td>16.21</td><td colspan="5">DIRES de Caetité</td><td></td></tr>
+<tr><td>16.22</td><td colspan="5">DIRES de Barreiras</td><td></td></tr>
+<tr><td>16.23</td><td colspan="5">DIRES de Santa Maria da Vitória</td><td></td></tr>
+<tr><td>17.00</td><td colspan="5">SECRETARIA DA SEGURANÇA PÚBLICA</td><td></td></tr>
+<tr><td>17,01</td><td colspan="5">Gabinete do Secretário da Segurança</td><td></td></tr>
+<tr><td>17.02</td><td colspan="5">ASPLAN da Segurança</td><td></td></tr>
+<tr><td>17.03</td><td colspan="5">ISF da Segurança</td><td></td></tr>
+<tr><td>17.04</td><td colspan="5">CAD da Segurança</td><td></td></tr>
+<tr><td>17.05</td><td colspan="5">Gabinete do Superintendente da Polícia Civil</td><td></td></tr>
+<tr><td>17.06</td><td colspan="5">Corregedoria da Polícia Civil</td><td></td></tr>
+<tr><td>17.07</td><td colspan="5">Academia de Polícia Civil</td><td></td></tr>
+<tr><td>17.08</td><td colspan="5">Serviço Médico da Polícia Civil</td><td></td></tr>
+<tr><td>17.09</td><td colspan="5">Centro de Documentação, Estatística e Informática Policial</td><td></td></tr>
+<tr><td>17.10</td><td colspan="5">Departamento de Prevenção Criminal</td><td></td></tr>
+<tr><td>17.11</td><td colspan="5">Departamento de Polícia Metropolitana</td><td></td></tr>
+<tr><td>17.12</td><td colspan="5">Departamento de Polícia do Interior</td><td></td></tr>
+<tr><td>CÓDIGO</td><td colspan="5">DENOMINAÇÃO</td><td></td></tr>
+<tr><td>17.13</td><td colspan="5">Departamento de Polícia Técnica</td><td></td></tr>
+<tr><td>17.14</td><td colspan="5">Conselho Estadual de Trânsito</td><td></td></tr>
+<tr><td>17.15</td><td colspan="5">Coordenação Executiva do FUNRESPOL</td><td></td></tr>
+<tr><td>17.30</td><td colspan="5">Polícia Militar da Bahia</td><td></td></tr>
+<tr><td>18.00</td><td colspan="5">SECRETARIA DOS TRANSPORTES E COMUNICAÇÕES</td><td></td></tr>
+<tr><td>18.01</td><td colspan="5">Gabinete do Secretario dos Transportes</td><td></td></tr>
+<tr><td>18.02</td><td colspan="5">ASPLAN de Transportes</td><td></td></tr>
+<tr><td>18.03</td><td colspan="5">ISF de Transportes</td><td></td></tr>
+<tr><td>18.04</td><td colspan="5">SAG de Transportes</td><td></td></tr>
+<tr><td>18.05</td><td colspan="5">Coordenação dos Transportes</td><td></td></tr>
+<tr><td>18.06</td><td colspan="5">Serviço de Portos e Vias Navegáveis</td><td></td></tr>
+<tr><td>19.00</td><td colspan="5">SECRETARIA DO PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</td><td></td></tr>
+<tr><td>19.01</td><td colspan="5">Gabinete do Secretário do Planejamento</td><td></td></tr>
+<tr><td>19.02</td><td colspan="5">ASPLAN do Planejamento</td><td></td></tr>
+<tr><td>19.03</td><td colspan="5">ISF do Planejamento</td><td></td></tr>
+<tr><td>19.04</td><td colspan="5">SAG do Planejamento</td><td></td></tr>
+<tr><td>19.05</td><td colspan="5">Coordenação de Ação Regional</td><td></td></tr>
+<tr><td>19.06</td><td colspan="5">Coordenação de Programação Orçamentária</td><td></td></tr>
+<tr><td>19.07</td><td colspan="5">Coordenação de Recursos Ambientais</td><td></td></tr>
+<tr><td>19.08</td><td colspan="5">Conselho Estadual de Proteção Ambiental</td><td></td></tr>
+<tr><td>19.30</td><td colspan="5">Centro de Desenvolvimento da Administração Publica</td><td></td></tr>
+<tr><td>20.00</td><td colspan="5">SECRETARIA DE COMUNICAÇÃO SOCIAL</td><td></td></tr>
+<tr><td>20.01</td><td colspan="5">Gabinete do Secretário de Comunicação</td><td></td></tr>
+<tr><td>20.02</td><td colspan="5">Assessoria de Jornalismo</td><td></td></tr>
+<tr><td>20.03</td><td colspan="5">Assessoria de Divulgação e Relações Públicas</td><td></td></tr>
+<tr><td>20.04</td><td colspan="5">ISF de Comunicação</td><td></td></tr>
+<tr><td>21.00</td><td colspan="5">ENCARGOS GERAIS DO ESTADO</td><td></td></tr>
+<tr><td>21.01</td><td colspan="5">DEPAT - Encargos Gerais</td><td></td></tr>
+<tr><td>30.01</td><td colspan="5">Ingressos e Liberações</td><td></td></tr>
+<tr><td>40.01</td><td colspan="5">DEPAT - Despesas Gerais Extra-orçamentárias</td><td></td></tr>
+<tr><td>50.01</td><td colspan="5">DAG - Patrimônio Geral do Estado</td><td></td></tr>
+<tr></tr>
+</table>

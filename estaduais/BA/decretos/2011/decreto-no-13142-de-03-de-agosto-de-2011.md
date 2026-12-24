@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>618671,5</p>   </td>   <td>   <p>8596397,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>618664,5</p>   </td>   <td>   <p>8596397,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>618664,5</p>   </td>   <td>   <p>8596390,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>618671,5</p>   </td>   <td>   <p>8596390,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 618671,5 | 8596397,5 | 7,00m | 90º |
+| M 02 | 618664,5 | 8596397,5 | 7,00m | 180º |
+| M 03 | 618664,5 | 8596390,5 | 7,00m | 270º |
+| M 04 | 618671,5 | 8596390,5 | 7,00m | 360º |
 
 ## ANEXO II — SERRA DOURADA - ASSENTAMENTO VILA NOVA UNIÃO
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>635326,5</p>   </td>   <td>   <p>8686968,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>635319,5</p>   </td>   <td>   <p>8686968,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>635319,5</p>   </td>   <td>   <p>8686961,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>635326,5</p>   </td>   <td>   <p>8686961,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 635326,5 | 8686968,5 | 7,00m | 90º |
+| M 02 | 635319,5 | 8686968,5 | 7,00m | 180º |
+| M 03 | 635319,5 | 8686961,5 | 7,00m | 270º |
+| M 04 | 635326,5 | 8686961,5 | 7,00m | 360º |
 
 ## ANEXO III — SERRA DOURADA - BARREIRO DO TANQUE
 
@@ -64,7 +74,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>607035,5</p>   </td>   <td>   <p>8586434,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>607028,5</p>   </td>   <td>   <p>8586434,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>607028,5</p>   </td>   <td>   <p>8586427,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>607035,5</p>   </td>   <td>   <p>8586427,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 607035,5 | 8586434,5 | 7,00m | 90º |
+| M 02 | 607028,5 | 8586434,5 | 7,00m | 180º |
+| M 03 | 607028,5 | 8586427,5 | 7,00m | 270º |
+| M 04 | 607035,5 | 8586427,5 | 7,00m | 360º |
 
 ## ANEXO IV — SERRA DOURADA - PORTEIRA DE SANTA CRUZ II
 
@@ -72,7 +87,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>594917,5</p>   </td>   <td>   <p>8582122,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>594910,5</p>   </td>   <td>   <p>8582122,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>594910,5</p>   </td>   <td>   <p>8582115,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>594917,5</p>   </td>   <td>   <p>8582115,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 594917,5 | 8582122,5 | 7,00m | 90º |
+| M 02 | 594910,5 | 8582122,5 | 7,00m | 180º |
+| M 03 | 594910,5 | 8582115,5 | 7,00m | 270º |
+| M 04 | 594917,5 | 8582115,5 | 7,00m | 360º |
 
 ## ANEXO V — SERRA DOURADA - TORRADAS
 
@@ -80,4 +100,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>597015,5</p>   </td>   <td>   <p>8583890,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>597008,5</p>   </td>   <td>   <p>8583890,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>597008,5</p>   </td>   <td>   <p>8583883,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>597015,5</p>   </td>   <td>   <p>8583883,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 597015,5 | 8583890,5 | 7,00m | 90º |
+| M 02 | 597008,5 | 8583890,5 | 7,00m | 180º |
+| M 03 | 597008,5 | 8583883,5 | 7,00m | 270º |
+| M 04 | 597015,5 | 8583883,5 | 7,00m | 360º |

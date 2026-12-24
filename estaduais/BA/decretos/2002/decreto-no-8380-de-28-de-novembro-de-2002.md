@@ -28,7 +28,21 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Baixa Grande</p>   </td>   <td>   <p>205, de 05 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Candeal</p>   </td>   <td>   <p>31, de 11 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Capela do Alto Alegre</p>   </td>   <td>   <p>199, de 07 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Curaçá</p>   </td>   <td>   <p>052, de 10 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Euclides da Cunha</p>   </td>   <td>   <p>420, de 11 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Gavião</p>   </td>   <td>   <p>060, de 05 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Ipecaetá</p>   </td>   <td>   <p>418, de 01 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Itaberaba</p>   </td>   <td>   <p>069, de 11 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Monte Santo</p>   </td>   <td>   <p>36, de 19 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Mundo Novo</p>   </td>   <td>   <p>40, de 29 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Santaluz</p>   </td>   <td>   <p>059, de 25 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>São Domingos</p>   </td>   <td>   <p>024, de 25 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Serra Preta</p>   </td>   <td>   <p>39, de 15 de outubro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Baixa Grande | 205, de 05 de novembro de 2002 |
+| Candeal | 31, de 11 de novembro de 2002 |
+| Capela do Alto Alegre | 199, de 07 de novembro de 2002 |
+| Curaçá | 052, de 10 de outubro de 2002 |
+| Euclides da Cunha | 420, de 11 de novembro de 2002 |
+| Gavião | 060, de 05 de novembro de 2002 |
+| Ipecaetá | 418, de 01 de outubro de 2002 |
+| Itaberaba | 069, de 11 de novembro de 2002 |
+| Monte Santo | 36, de 19 de novembro de 2002 |
+| Mundo Novo | 40, de 29 de outubro de 2002 |
+| Santaluz | 059, de 25 de outubro de 2002 |
+| São Domingos | 024, de 25 de outubro de 2002 |
+| Serra Preta | 39, de 15 de outubro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

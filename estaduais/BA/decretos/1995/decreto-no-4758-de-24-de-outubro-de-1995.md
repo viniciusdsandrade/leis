@@ -22,7 +22,15 @@ D E C R E T A
 
 **Art. 1º** - Fica aprovado, para o 4º trimestre do ano em curso, em conformidade com os quadros anexos que integram o presente decreto, os Planos Trimestrais de Aplicação das seguintes Secretarias e órgão:
 
-<table>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA /ÓRGÃO</p>   </td>   <td>   <p>RECURSOS /     ORDINÁRIOS</p>   </td>   <td>   <p>RECURSOS VINCULADOS</p>   </td>   <td>   <p>TOTAL                    (R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>05.00</p>   </td>   <td>   <p>CASA MILITAR DO GOVERNADOR</p>   </td>   <td>   <p>                 439.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>              439.000</p>   </td>  </tr>  <tr>   <td>   <p>09.00</p>   </td>   <td>   <p>ADMINISTRAÇÃO</p>   </td>   <td>   <p>5.512.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>5.512.000</p>   </td>  </tr>  <tr>   <td>   <p>12.00</p>   </td>   <td>   <p>ENERGIA, TRANSPORTES E COMUNICAÇÕES</p>   </td>   <td>   <p>                2.008.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>             2.008.000</p>   </td>  </tr>  <tr>   <td>   <p>13.00</p>   </td>   <td>   <p>FAZENDA</p>   </td>   <td>   <p>6.955.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>6.955.000</p>   </td>  </tr>  <tr>   <td>   <p>14.00</p>   </td>   <td>   <p>GOVERNO</p>   </td>   <td>   <p>2.800.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.800.000</p>   </td>  </tr>  <tr>   <td>   <p>16.00</p>   </td>   <td>   <p>JUSTIÇA E DIREITOS HUMANOS</p>   </td>   <td>   <p>                2.789.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>              2.789.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>20.503.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>20.503.000</p>   </td>  </tr> </table>
+| CÓDIGO | SECRETARIA /ÓRGÃO | RECURSOS / ORDINÁRIOS | RECURSOS VINCULADOS | TOTAL (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+| 05.00 | CASA MILITAR DO GOVERNADOR | 439.000 |  | 439.000 |
+| 09.00 | ADMINISTRAÇÃO | 5.512.000 |  | 5.512.000 |
+| 12.00 | ENERGIA, TRANSPORTES E COMUNICAÇÕES | 2.008.000 |  | 2.008.000 |
+| 13.00 | FAZENDA | 6.955.000 |  | 6.955.000 |
+| 14.00 | GOVERNO | 2.800.000 |  | 2.800.000 |
+| 16.00 | JUSTIÇA E DIREITOS HUMANOS | 2.789.000 |  | 2.789.000 |
+|  | ACUMULADO DO ESTADO | 20.503.000 |  | 20.503.000 |
 
 **Art. 2º** - A execução da despesa autorizada obedecerá ao disposto nos Decretos nºs 27.178-A/80, 28.626/82, com as modificações introduzidas pelo Decreto nº 07/91, respeitados, para cada projeto e atividade, os limites globais estabelecidos no Plano aprovado por este Decreto.
 

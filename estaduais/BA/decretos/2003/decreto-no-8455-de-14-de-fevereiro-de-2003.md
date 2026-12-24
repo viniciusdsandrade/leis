@@ -22,7 +22,9 @@ D E C R E T A
 
 **Art. 1º** - Fica homologado o Decreto Municipal de Situação de Emergência a seguir indicado:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Seabra</p>   </td>   <td>   <p>184, de 30 de dezembro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Seabra | 184, de 30 de dezembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

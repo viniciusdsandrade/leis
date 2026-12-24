@@ -28,7 +28,29 @@ D E C R E T A
 
 **Art. 1º** - Fica instituído o Programa Básico de OCUPAÇÃO ECONÔMICA DO OESTE compreendendo os seguintes Municípios, segundo as sub-áreas respectivas:
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>I - Sub-área do Planalto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Angical</p> 			</td> 			<td> 			<p>Cristópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Baianópolis</p> 			</td> 			<td> 			<p>Formosa do Rio Preto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Barreiras</p> 			</td> 			<td> 			<p>Riachão das Neves</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canápolis</p> 			</td> 			<td> 			<p>Santa Maria da Vitória</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Catolândia</p> 			</td> 			<td> 			<p>Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cocos</p> 			</td> 			<td> 			<p>Santa Rita de Cássia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coribe</p> 			</td> 			<td> 			<p>São Desidério</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Correntina</p> 			</td> 			<td> 			<p>Serra Dourada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cotejipe</p> 			</td> 			<td> 			<p>Tabocas do Brejo Velho</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>II - Sub-área do Vale</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Barra</p> 			</td> 			<td> 			<p>Morpará</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bom Jesus da Lapa</p> 			</td> 			<td> 			<p>Palmas de Monte Alto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Brejolândia</p> 			</td> 			<td> 			<p>Paratinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Carinhanha</p> 			</td> 			<td> 			<p>Riacho de Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ibotirama</p> 			</td> 			<td> 			<p>Sebastião Laranjeiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Malhada</p> 			</td> 			<td> 			<p>Xique-Xique</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>III - Sub-área do Lago de Sobradinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Campo Alegre de Lourdes</p> 			</td> 			<td> 			<p>Remanso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Casanova</p> 			</td> 			<td> 			<p>Sento Sé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Pilão Arcado</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">I - Sub-área do Planalto</td></tr>
+<tr><td>Angical</td><td>Cristópolis</td></tr>
+<tr><td>Baianópolis</td><td>Formosa do Rio Preto</td></tr>
+<tr><td>Barreiras</td><td>Riachão das Neves</td></tr>
+<tr><td>Canápolis</td><td>Santa Maria da Vitória</td></tr>
+<tr><td>Catolândia</td><td>Santana</td></tr>
+<tr><td>Cocos</td><td>Santa Rita de Cássia</td></tr>
+<tr><td>Coribe</td><td>São Desidério</td></tr>
+<tr><td>Correntina</td><td>Serra Dourada</td></tr>
+<tr><td>Cotejipe</td><td>Tabocas do Brejo Velho</td></tr>
+<tr><td colspan="2">II - Sub-área do Vale</td></tr>
+<tr><td>Barra</td><td>Morpará</td></tr>
+<tr><td>Bom Jesus da Lapa</td><td>Palmas de Monte Alto</td></tr>
+<tr><td>Brejolândia</td><td>Paratinga</td></tr>
+<tr><td>Carinhanha</td><td>Riacho de Santana</td></tr>
+<tr><td>Ibotirama</td><td>Sebastião Laranjeiras</td></tr>
+<tr><td>Malhada</td><td>Xique-Xique</td></tr>
+<tr><td colspan="2">III - Sub-área do Lago de Sobradinho</td></tr>
+<tr><td>Campo Alegre de Lourdes</td><td>Remanso</td></tr>
+<tr><td>Casanova</td><td>Sento Sé</td></tr>
+<tr><td>Pilão Arcado</td><td></td></tr>
+</table>
 
 **Art. 2º** - A OCUPAÇÃO ECONÔMICA DO OESTE tem por objetivo promover:
 
@@ -132,7 +154,15 @@ D E C R E T A
 
 **Art. 3º** - Para fins de organização espacial e distribuição dos equipamentos urbanos, será considerada a seguinte hierarquia:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>a) Centro Regional </p> 			</td> 			<td> 			<p>Barreiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>b) Centro Sub-Regional: </p> 			</td> 			<td> 			<p>Santa Maria da Vitória</p> 			</td> 		</tr> 		<tr> 			<td rowspan="5"> 			<p>c) Centros Locais: </p> 			</td> 			<td> 			<p>Barra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bom Jesus da Lapa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Formosa do Rio Preto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Xique-Xique</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>a) Centro Regional</td><td>Barreiras</td></tr>
+<tr><td>b) Centro Sub-Regional:</td><td>Santa Maria da Vitória</td></tr>
+<tr><td rowspan="5">c) Centros Locais:</td><td>Barra</td></tr>
+<tr><td>Bom Jesus da Lapa</td></tr>
+<tr><td>Formosa do Rio Preto</td></tr>
+<tr><td>Santana</td></tr>
+<tr><td>Xique-Xique</td></tr>
+</table>
 
 **d)** Núcleos Urbanos: As demais sedes municipais da Região e localidades com população superior a 500 habitantes
 

@@ -32,4 +32,30 @@ Fernando Daltro
 
 A N E X O II
 
-<table> <tbody> <tr> <td> <p>Omissis</p> </td> </tr> <tr> <td> <p>7ª Circunscrição Regional de Trânsito - 7º CIRETRAN</p> </td> </tr> <tr> <td> <p>Sede: Jequié</p> </td> </tr> <tr> <td> </td> </tr> <tr> <td> <p>1ª Região de Trânsito - RETRAN 07/01</p> </td> </tr> <tr> <td> <p>Sede: Jequié</p> </td> </tr> <tr> <td> <p>Municípios: Aiquara</p> </td> </tr> <tr> <td> <p>Boa Nova</p> </td> </tr> <tr> <td> <p>Itagi</p> </td> </tr> <tr> <td> <p>Jitauna</p> </td> </tr> <tr> <td> <p>Lafayete Coutinho</p> </td> </tr> <tr> <td> <p>Manoel Vitorino</p> </td> </tr> <tr> <td> <p>Omissis</p> </td> </tr> <tr> <td> <p>4ª Região de Trânsito - RETRAN 07/04</p> </td> </tr> <tr> <td> <p>Sede: Itiruçu</p> </td> </tr> </tbody> </table>
+Omissis
+
+7ª Circunscrição Regional de Trânsito - 7º CIRETRAN
+
+Sede: Jequié
+
+1ª Região de Trânsito - RETRAN 07/01
+
+Sede: Jequié
+
+Municípios: Aiquara
+
+Boa Nova
+
+Itagi
+
+Jitauna
+
+Lafayete Coutinho
+
+Manoel Vitorino
+
+Omissis
+
+4ª Região de Trânsito - RETRAN 07/04
+
+Sede: Itiruçu

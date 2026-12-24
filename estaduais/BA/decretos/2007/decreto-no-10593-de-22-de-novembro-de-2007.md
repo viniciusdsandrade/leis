@@ -50,4 +50,109 @@ ANEXO ÚNICO
 
 QUADRO DE CARGOS EM COMISSÃO DA SECRETARIA DA EDUCAÇÃO
 
-<table> <tbody> <tr> <td colspan="2"> <p>UNIDADE</p> </td> <td colspan="3"> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td colspan="6"> <p>1.  GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td colspan="2"> <p>Chefe de Gabinete</p> </td> <td colspan="3"> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="2"> <p>Assessor Especial</p> </td> <td colspan="3"> <p>DAS-2C</p> </td> <td> <p>04</p> </td> </tr> <tr> <td colspan="2"> <p>Assessor Técnico</p> </td> <td colspan="3"> <p>DAS-3</p> </td> <td> <p>08</p> </td> </tr> <tr> <td colspan="2"> <p>Assessor de Comunicação Social I</p> </td> <td colspan="3"> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="2"> <p>Secretário de Gabinete</p> </td> <td colspan="3"> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="2"> <p>Coordenador III</p> </td> <td colspan="3"> <p>DAI-4</p> </td> <td> <p>05</p> </td> </tr> <tr> <td colspan="2"> <p>Oficial de Gabinete</p> </td> <td colspan="3"> <p>DAI-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td colspan="2"> <p>Secretário Administrativo I</p> </td> <td colspan="3"> <p>DAI-5</p> </td> <td> <p>06</p> </td> </tr> <tr> <td colspan="6"> <p>2.  DIRETORIA GERAL</p> </td> </tr> <tr> <td colspan="2"> <p>Diretor Geral</p> </td> <td colspan="3"> <p>DAS-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="2"> <p>Diretor</p> </td> <td colspan="3"> <p>DAS-2C</p> </td> <td> <p>03</p> </td> </tr> <tr> <td colspan="2"> <p>Coordenador I</p> </td> <td colspan="3"> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="2"> <p>Coordenador II</p> </td> <td colspan="3"> <p>DAS-3</p> </td> <td> <p>17</p> </td> </tr> <tr> <td colspan="2"> <p>Coordenador III</p> </td> <td colspan="3"> <p>DAI-4</p> </td> <td> <p>19</p> </td> </tr> <tr> <td colspan="2"> <p>Assistente Orçamentário</p> </td> <td colspan="3"> <p>DAI-4</p> </td> <td> <p>02</p> </td> </tr> <tr> <td colspan="2"> <p>Coordenador IV</p> </td> <td colspan="3"> <p>DAI-5</p> </td> <td> <p>08</p> </td> </tr> <tr> <td colspan="2"> <p>Secretário Administrativo I</p> </td> <td colspan="3"> <p>DAI-5</p> </td> <td> <p>04</p> </td> </tr> <tr> <td colspan="6"> <p>3.  COORDENAÇÃO DE PROJETOS ESPECIAIS</p> </td> </tr> <tr> <td> <p>Coordenador Executivo</p> </td> <td colspan="4"> <p>DAS-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td colspan="4"> <p>DAS-2C</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td colspan="4"> <p>DAS-2D</p> </td> <td> <p>06</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td colspan="4"> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td colspan="4"> <p>DAI-4</p> </td> <td> <p>08</p> </td> </tr> <tr> <td> <p>Assistente Orçamentário</p> </td> <td colspan="4"> <p>DAI-4</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td colspan="4"> <p>DAI-5</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td colspan="4"> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="6"> <p>4.  COORDENAÇÃO DE DESENVOLVIMENTO DA EDUCAÇÃO SUPERIOR</p> </td> </tr> <tr> <td> <p>Coordenador Executivo</p> </td> <td colspan="4"> <p>DAS-2B</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td colspan="4"> <p>DAS-2C</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td colspan="4"> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td colspan="4"> <p>DAI-4</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td colspan="4"> <p>DAI-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td colspan="4"> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="6"> <p>5.  OUVIDORIA</p> </td> </tr> <tr> <td> <p>     Assessor Especial</p> </td> <td colspan="4"> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>     Coordenador III</p> </td> <td colspan="4"> <p>      DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>     Coordenador IV</p> </td> <td colspan="4"> <p>      DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="6"> <p>6.  SUPERINTENDÊNCIA DE DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA</p> </td> </tr> <tr> <td> <p>Superintendente</p> </td> <td colspan="4"> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td colspan="4"> <p>DAS-2C</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td colspan="4"> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td colspan="4"> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td colspan="4"> <p>DAS-2D</p> </td> <td> <p>05</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td colspan="4"> <p>DAS-3</p> </td> <td> <p>14</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td colspan="4"> <p>DAI-4</p> </td> <td> <p>19</p> </td> </tr> <tr> <td> <p>Assessor Administrativo</p> </td> <td colspan="4"> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td colspan="4"> <p>DAI-5</p> </td> <td> <p>12</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td colspan="4"> <p>DAI-5</p> </td> <td> <p>04</p> </td> </tr> <tr> <td colspan="6"> <p>7.  SUPERINTENDÊNCIA DE ACOMPANHAMENTO E AVALIAÇÃO DO SISTEMA EDUCACIONAL</p> </td> </tr> <tr> <td colspan="3"> <p>Superintendente</p> </td> <td colspan="2"> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador I</p> </td> <td colspan="2"> <p>DAS-2C</p> </td> <td> <p>03</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador Técnico</p> </td> <td colspan="2"> <p>DAS-2D</p> </td> <td> <p>05</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador II</p> </td> <td colspan="2"> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador III</p> </td> <td colspan="2"> <p>DAI-4</p> </td> <td> <p>04</p> </td> </tr> <tr> <td colspan="3"> <p>Assessor Administrativo</p> </td> <td colspan="2"> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador IV</p> </td> <td colspan="2"> <p>DAI-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td colspan="3"> <p>Secretário Administrativo I</p> </td> <td colspan="2"> <p>DAI-5</p> </td> <td> <p>02</p> </td> </tr> <tr> <td colspan="6"> <p>8.  SUPERINTENDÊNCIA DE ORGANIZAÇÃO E ATENDIMENTO DA REDE ESCOLAR</p> </td> </tr> <tr> <td colspan="3"> <p>Superintendente</p> </td> <td colspan="2"> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>Diretor</p> </td> <td colspan="2"> <p>DAS-2C</p> </td> <td> <p>03</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador Técnico</p> </td> <td colspan="2"> <p>DAS-2D</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador II</p> </td> <td colspan="2"> <p>DAS-3</p> </td> <td> <p>08</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador III</p> </td> <td colspan="2"> <p>DAI-4</p> </td> <td> <p>11</p> </td> </tr> <tr> <td colspan="3"> <p>Inspetor de Rede Física</p> </td> <td colspan="2"> <p>DAI-4</p> </td> <td> <p>05</p> </td> </tr> <tr> <td colspan="3"> <p>Assessor Administrativo</p> </td> <td colspan="2"> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador IV</p> </td> <td colspan="2"> <p>DAI-5</p> </td> <td> <p>09</p> </td> </tr> <tr> <td colspan="3"> <p>Secretário Administrativo I</p> </td> <td colspan="2"> <p>DAI-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td colspan="6"> <p>9.  SUPERINTENDÊNCIA DE RECURSOS HUMANOS DA EDUCAÇÃO</p> </td> </tr> <tr> <td colspan="3"> <p>Superintendente</p> </td> <td colspan="2"> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>Diretor</p> </td> <td colspan="2"> <p>DAS-2C</p> </td> <td> <p>02</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador Técnico</p> </td> <td colspan="2"> <p>DAS-2D</p> </td> <td> <p>06</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador II</p> </td> <td colspan="2"> <p>DAS-3</p> </td> <td> <p>10</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador III</p> </td> <td colspan="2"> <p>DAI-4</p> </td> <td> <p>06</p> </td> </tr> <tr> <td colspan="3"> <p>Assessor Administrativo</p> </td> <td colspan="2"> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador IV</p> </td> <td colspan="2"> <p>DAI-5</p> </td> <td> <p>11</p> </td> </tr> <tr> <td colspan="3"> <p>Secretário Administrativo I</p> </td> <td colspan="2"> <p>DAI-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td colspan="6"> <p>10. DIRETORIA REGIONAL DE EDUCAÇÃO</p> </td> </tr> <tr> <td colspan="3"> <p>Diretor</p> </td> <td> <p>DAS-2D</p> </td> <td colspan="2"> <p>33</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td colspan="2"> <p>66</p> </td> </tr> <tr> <td colspan="3"> <p>Inspetor do Sistema Educacional</p> </td> <td> <p>DAI-4</p> </td> <td colspan="2"> <p>80</p> </td> </tr> <tr> <td colspan="3"> <p>Inspetor da Rede Física</p> </td> <td> <p>DAI-4</p> </td> <td colspan="2"> <p>27</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador de Educação Estadual</p> </td> <td> <p>DAI-5</p> </td> <td colspan="2"> <p>384</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td colspan="2"> <p>67</p> </td> </tr> <tr> <td colspan="3"> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td colspan="2"> <p>33</p> </td> </tr> <tr> <td colspan="6"> <p>11. INSTITUTO ANÍSIO TEIXEIRA</p> </td> </tr> <tr> <td colspan="3"> <p>Diretor Geral</p> </td> <td> <p>DAS-2B</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td colspan="2"> <p>03</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td colspan="2"> <p>07</p> </td> </tr> <tr> <td colspan="3"> <p>Assessor Técnico</p> </td> <td> <p>DAS-3</p> </td> <td colspan="2"> <p>02</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td colspan="2"> <p>21</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td colspan="2"> <p>50</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td colspan="2"> <p>10</p> </td> </tr> <tr> <td colspan="3"> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td colspan="2"> <p>22</p> </td> </tr> <tr> <td colspan="6"> <p>12. CONSELHO ESTADUAL DE EDUCAÇÃO</p> </td> </tr> <tr> <td colspan="3"> <p>Diretor Assistente de Conselho</p> </td> <td> <p>DAS-2C</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td colspan="2"> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>Assessor Técnico</p> </td> <td> <p>DAS-3</p> </td> <td colspan="2"> <p>02</p> </td> </tr> <tr> <td colspan="3"> <p>Secretário de Câmara</p> </td> <td> <p>DAI-4</p> </td> <td colspan="2"> <p>03</p> </td> </tr> <tr> <td colspan="3"> <p>Secretário de Comissão</p> </td> <td> <p>DAI-4</p> </td> <td colspan="2"> <p>03</p> </td> </tr> <tr> <td colspan="3"> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td colspan="2"> <p>06</p> </td> </tr> <tr> <td colspan="3"> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td colspan="2"> <p>04</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">UNIDADE</td><td colspan="3">SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td colspan="6">1. GABINETE DO SECRETÁRIO</td></tr>
+<tr><td colspan="2">Chefe de Gabinete</td><td colspan="3">DAS-2A</td><td>01</td></tr>
+<tr><td colspan="2">Assessor Especial</td><td colspan="3">DAS-2C</td><td>04</td></tr>
+<tr><td colspan="2">Assessor Técnico</td><td colspan="3">DAS-3</td><td>08</td></tr>
+<tr><td colspan="2">Assessor de Comunicação Social I</td><td colspan="3">DAS-3</td><td>01</td></tr>
+<tr><td colspan="2">Secretário de Gabinete</td><td colspan="3">DAS-3</td><td>01</td></tr>
+<tr><td colspan="2">Coordenador III</td><td colspan="3">DAI-4</td><td>05</td></tr>
+<tr><td colspan="2">Oficial de Gabinete</td><td colspan="3">DAI-5</td><td>03</td></tr>
+<tr><td colspan="2">Secretário Administrativo I</td><td colspan="3">DAI-5</td><td>06</td></tr>
+<tr><td colspan="6">2. DIRETORIA GERAL</td></tr>
+<tr><td colspan="2">Diretor Geral</td><td colspan="3">DAS-2B</td><td>01</td></tr>
+<tr><td colspan="2">Diretor</td><td colspan="3">DAS-2C</td><td>03</td></tr>
+<tr><td colspan="2">Coordenador I</td><td colspan="3">DAS-2C</td><td>01</td></tr>
+<tr><td colspan="2">Coordenador II</td><td colspan="3">DAS-3</td><td>17</td></tr>
+<tr><td colspan="2">Coordenador III</td><td colspan="3">DAI-4</td><td>19</td></tr>
+<tr><td colspan="2">Assistente Orçamentário</td><td colspan="3">DAI-4</td><td>02</td></tr>
+<tr><td colspan="2">Coordenador IV</td><td colspan="3">DAI-5</td><td>08</td></tr>
+<tr><td colspan="2">Secretário Administrativo I</td><td colspan="3">DAI-5</td><td>04</td></tr>
+<tr><td colspan="6">3. COORDENAÇÃO DE PROJETOS ESPECIAIS</td></tr>
+<tr><td>Coordenador Executivo</td><td colspan="4">DAS-2B</td><td>01</td></tr>
+<tr><td>Coordenador I</td><td colspan="4">DAS-2C</td><td>04</td></tr>
+<tr><td>Coordenador Técnico</td><td colspan="4">DAS-2D</td><td>06</td></tr>
+<tr><td>Coordenador II</td><td colspan="4">DAS-3</td><td>02</td></tr>
+<tr><td>Coordenador III</td><td colspan="4">DAI-4</td><td>08</td></tr>
+<tr><td>Assistente Orçamentário</td><td colspan="4">DAI-4</td><td>02</td></tr>
+<tr><td>Coordenador IV</td><td colspan="4">DAI-5</td><td>04</td></tr>
+<tr><td>Secretário Administrativo I</td><td colspan="4">DAI-5</td><td>01</td></tr>
+<tr><td colspan="6">4. COORDENAÇÃO DE DESENVOLVIMENTO DA EDUCAÇÃO SUPERIOR</td></tr>
+<tr><td>Coordenador Executivo</td><td colspan="4">DAS-2B</td><td>01</td></tr>
+<tr><td>Coordenador I</td><td colspan="4">DAS-2C</td><td>02</td></tr>
+<tr><td>Coordenador II</td><td colspan="4">DAS-3</td><td>02</td></tr>
+<tr><td>Coordenador III</td><td colspan="4">DAI-4</td><td>02</td></tr>
+<tr><td>Coordenador IV</td><td colspan="4">DAI-5</td><td>02</td></tr>
+<tr><td>Secretário Administrativo I</td><td colspan="4">DAI-5</td><td>01</td></tr>
+<tr><td colspan="6">5. OUVIDORIA</td></tr>
+<tr><td>Assessor Especial</td><td colspan="4">DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td colspan="4">DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td colspan="4">DAI-5</td><td>01</td></tr>
+<tr><td colspan="6">6. SUPERINTENDÊNCIA DE DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA</td></tr>
+<tr><td>Superintendente</td><td colspan="4">DAS-2A</td><td>01</td></tr>
+<tr><td>Diretor</td><td colspan="4">DAS-2C</td><td>02</td></tr>
+<tr><td>Coordenador I</td><td colspan="4">DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor</td><td colspan="4">DAS-2D</td><td>01</td></tr>
+<tr><td>Coordenador Técnico</td><td colspan="4">DAS-2D</td><td>05</td></tr>
+<tr><td>Coordenador II</td><td colspan="4">DAS-3</td><td>14</td></tr>
+<tr><td>Coordenador III</td><td colspan="4">DAI-4</td><td>19</td></tr>
+<tr><td>Assessor Administrativo</td><td colspan="4">DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td colspan="4">DAI-5</td><td>12</td></tr>
+<tr><td>Secretário Administrativo I</td><td colspan="4">DAI-5</td><td>04</td></tr>
+<tr><td colspan="6">7. SUPERINTENDÊNCIA DE ACOMPANHAMENTO E AVALIAÇÃO DO SISTEMA EDUCACIONAL</td></tr>
+<tr><td colspan="3">Superintendente</td><td colspan="2">DAS-2A</td><td>01</td></tr>
+<tr><td colspan="3">Coordenador I</td><td colspan="2">DAS-2C</td><td>03</td></tr>
+<tr><td colspan="3">Coordenador Técnico</td><td colspan="2">DAS-2D</td><td>05</td></tr>
+<tr><td colspan="3">Coordenador II</td><td colspan="2">DAS-3</td><td>02</td></tr>
+<tr><td colspan="3">Coordenador III</td><td colspan="2">DAI-4</td><td>04</td></tr>
+<tr><td colspan="3">Assessor Administrativo</td><td colspan="2">DAI-4</td><td>01</td></tr>
+<tr><td colspan="3">Coordenador IV</td><td colspan="2">DAI-5</td><td>03</td></tr>
+<tr><td colspan="3">Secretário Administrativo I</td><td colspan="2">DAI-5</td><td>02</td></tr>
+<tr><td colspan="6">8. SUPERINTENDÊNCIA DE ORGANIZAÇÃO E ATENDIMENTO DA REDE ESCOLAR</td></tr>
+<tr><td colspan="3">Superintendente</td><td colspan="2">DAS-2A</td><td>01</td></tr>
+<tr><td colspan="3">Diretor</td><td colspan="2">DAS-2C</td><td>03</td></tr>
+<tr><td colspan="3">Coordenador Técnico</td><td colspan="2">DAS-2D</td><td>01</td></tr>
+<tr><td colspan="3">Coordenador II</td><td colspan="2">DAS-3</td><td>08</td></tr>
+<tr><td colspan="3">Coordenador III</td><td colspan="2">DAI-4</td><td>11</td></tr>
+<tr><td colspan="3">Inspetor de Rede Física</td><td colspan="2">DAI-4</td><td>05</td></tr>
+<tr><td colspan="3">Assessor Administrativo</td><td colspan="2">DAI-4</td><td>01</td></tr>
+<tr><td colspan="3">Coordenador IV</td><td colspan="2">DAI-5</td><td>09</td></tr>
+<tr><td colspan="3">Secretário Administrativo I</td><td colspan="2">DAI-5</td><td>03</td></tr>
+<tr><td colspan="6">9. SUPERINTENDÊNCIA DE RECURSOS HUMANOS DA EDUCAÇÃO</td></tr>
+<tr><td colspan="3">Superintendente</td><td colspan="2">DAS-2A</td><td>01</td></tr>
+<tr><td colspan="3">Diretor</td><td colspan="2">DAS-2C</td><td>02</td></tr>
+<tr><td colspan="3">Coordenador Técnico</td><td colspan="2">DAS-2D</td><td>06</td></tr>
+<tr><td colspan="3">Coordenador II</td><td colspan="2">DAS-3</td><td>10</td></tr>
+<tr><td colspan="3">Coordenador III</td><td colspan="2">DAI-4</td><td>06</td></tr>
+<tr><td colspan="3">Assessor Administrativo</td><td colspan="2">DAI-4</td><td>01</td></tr>
+<tr><td colspan="3">Coordenador IV</td><td colspan="2">DAI-5</td><td>11</td></tr>
+<tr><td colspan="3">Secretário Administrativo I</td><td colspan="2">DAI-5</td><td>03</td></tr>
+<tr><td colspan="6">10. DIRETORIA REGIONAL DE EDUCAÇÃO</td></tr>
+<tr><td colspan="3">Diretor</td><td>DAS-2D</td><td colspan="2">33</td></tr>
+<tr><td colspan="3">Coordenador II</td><td>DAS-3</td><td colspan="2">66</td></tr>
+<tr><td colspan="3">Inspetor do Sistema Educacional</td><td>DAI-4</td><td colspan="2">80</td></tr>
+<tr><td colspan="3">Inspetor da Rede Física</td><td>DAI-4</td><td colspan="2">27</td></tr>
+<tr><td colspan="3">Coordenador de Educação Estadual</td><td>DAI-5</td><td colspan="2">384</td></tr>
+<tr><td colspan="3">Coordenador IV</td><td>DAI-5</td><td colspan="2">67</td></tr>
+<tr><td colspan="3">Secretário Administrativo II</td><td>DAI-6</td><td colspan="2">33</td></tr>
+<tr><td colspan="6">11. INSTITUTO ANÍSIO TEIXEIRA</td></tr>
+<tr><td colspan="3">Diretor Geral</td><td>DAS-2B</td><td colspan="2">01</td></tr>
+<tr><td colspan="3">Diretor</td><td>DAS-2C</td><td colspan="2">03</td></tr>
+<tr><td colspan="3">Coordenador Técnico</td><td>DAS-2D</td><td colspan="2">07</td></tr>
+<tr><td colspan="3">Assessor Técnico</td><td>DAS-3</td><td colspan="2">02</td></tr>
+<tr><td colspan="3">Coordenador II</td><td>DAS-3</td><td colspan="2">21</td></tr>
+<tr><td colspan="3">Coordenador III</td><td>DAI-4</td><td colspan="2">50</td></tr>
+<tr><td colspan="3">Coordenador IV</td><td>DAI-5</td><td colspan="2">10</td></tr>
+<tr><td colspan="3">Secretário Administrativo II</td><td>DAI-6</td><td colspan="2">22</td></tr>
+<tr><td colspan="6">12. CONSELHO ESTADUAL DE EDUCAÇÃO</td></tr>
+<tr><td colspan="3">Diretor Assistente de Conselho</td><td>DAS-2C</td><td colspan="2">01</td></tr>
+<tr><td colspan="3">Coordenador Técnico</td><td>DAS-2D</td><td colspan="2">01</td></tr>
+<tr><td colspan="3">Assessor Técnico</td><td>DAS-3</td><td colspan="2">02</td></tr>
+<tr><td colspan="3">Secretário de Câmara</td><td>DAI-4</td><td colspan="2">03</td></tr>
+<tr><td colspan="3">Secretário de Comissão</td><td>DAI-4</td><td colspan="2">03</td></tr>
+<tr><td colspan="3">Coordenador IV</td><td>DAI-5</td><td colspan="2">06</td></tr>
+<tr><td colspan="3">Secretário Administrativo I</td><td>DAI-5</td><td colspan="2">04</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

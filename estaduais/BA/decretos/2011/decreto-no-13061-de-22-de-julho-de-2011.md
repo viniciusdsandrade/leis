@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>380548,5</p> </td> <td> <p>8043674,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>380541,5</p> </td> <td> <p>8043674,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>380541,5</p> </td> <td> <p>8043667,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>380548,5</p> </td> <td> <p>8043667,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 380548,5 | 8043674,5 | 7,00m | 90º |
+| M 02 | 380541,5 | 8043674,5 | 7,00m | 180º |
+| M 03 | 380541,5 | 8043667,5 | 7,00m | 270º |
+| M 04 | 380548,5 | 8043667,5 | 7,00m | 360º |
 
 ## ANEXO II — IBIRAPUÃ - VILA CAPIXABA
 
@@ -56,4 +61,9 @@ POÇO
 
 POÇO
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>374317,5</p> </td> <td> <p>8040260,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>374310,5</p> </td> <td> <p>8040260,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>374310,5</p> </td> <td> <p>8040253,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>374317,5</p> </td> <td> <p>8040253,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 374317,5 | 8040260,5 | 7,00m | 90º |
+| M 02 | 374310,5 | 8040260,5 | 7,00m | 180º |
+| M 03 | 374310,5 | 8040253,5 | 7,00m | 270º |
+| M 04 | 374317,5 | 8040253,5 | 7,00m | 360º |

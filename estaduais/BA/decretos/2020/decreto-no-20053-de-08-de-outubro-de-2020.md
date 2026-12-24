@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong></p>  			<p>IMÓVEL: Tanque de Ação Unidirecional 01 - TAU 1</p>  			<p>MUNICÍPIO: Conceição da Feira - Bahia</p>  			<p>LOCALIDADE: Fazenda Tapera, Povoado do Candeal.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.619.146,665</p> 			</td> 			<td> 			<p>497.226,567</p> 			</td> 			<td> 			<p>234°52'09"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.619.135,156</p> 			</td> 			<td> 			<p>497.210,210</p> 			</td> 			<td> 			<p>324°52'14"</p> 			</td> 			<td> 			<p>32,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.619.161,328</p> 			</td> 			<td> 			<p>497.191,796</p> 			</td> 			<td> 			<p>54°52'18"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.619.172,836</p> 			</td> 			<td> 			<p>497.208,153</p> 			</td> 			<td> 			<p>144°52'11"</p> 			</td> 			<td> 			<p>32,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 640,00m² </p>  			<p>Perímetro: 104,00m </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>IMÓVEL: Tanque de Ação Unidirecional 01 - TAU 1<br>MUNICÍPIO: Conceição da Feira - Bahia<br>LOCALIDADE: Fazenda Tapera, Povoado do Candeal.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Norte (m)</td><td>Coor. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.619.146,665</td><td>497.226,567</td><td>234°52'09"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.619.135,156</td><td>497.210,210</td><td>324°52'14"</td><td>32,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.619.161,328</td><td>497.191,796</td><td>54°52'18"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.619.172,836</td><td>497.208,153</td><td>144°52'11"</td><td>32,00</td></tr>
+<tr><td colspan="6">Área: 640,00m²<br>Perímetro: 104,00m</td></tr>
+</table>

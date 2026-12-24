@@ -43,4 +43,17 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Execução de Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			Município: Novo Mundo - Bahia<br> 			Área: 17.318,03m²<br> 			Perímetro: 542,06m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>339.768,45</p> 			</td> 			<td> 			<p>8.689.122,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>339.829,56</p> 			</td> 			<td> 			<p>8.689.128,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>339.836,40</p> 			</td> 			<td> 			<p>8.689.107,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>339.881,10</p> 			</td> 			<td> 			<p>8.689.045,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>339.858,55</p> 			</td> 			<td> 			<p>8.688.972,43</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>339.800,59</p> 			</td> 			<td> 			<p>8.688.925,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>339.753,72</p> 			</td> 			<td> 			<p>8.688.944,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>339.767,99</p> 			</td> 			<td> 			<p>8.688.993,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>339.768,00</p> 			</td> 			<td> 			<p>8.689.058,16</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Execução de Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>Município: Novo Mundo - Bahia<br>Área: 17.318,03m²<br>Perímetro: 542,06m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>339.768,45</td><td>8.689.122,60</td></tr>
+<tr><td>2</td><td>339.829,56</td><td>8.689.128,57</td></tr>
+<tr><td>3</td><td>339.836,40</td><td>8.689.107,67</td></tr>
+<tr><td>4</td><td>339.881,10</td><td>8.689.045,27</td></tr>
+<tr><td>5</td><td>339.858,55</td><td>8.688.972,43</td></tr>
+<tr><td>6</td><td>339.800,59</td><td>8.688.925,21</td></tr>
+<tr><td>7</td><td>339.753,72</td><td>8.688.944,41</td></tr>
+<tr><td>8</td><td>339.767,99</td><td>8.688.993,05</td></tr>
+<tr><td>9</td><td>339.768,00</td><td>8.689.058,16</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

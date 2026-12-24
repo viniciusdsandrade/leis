@@ -44,4 +44,11 @@ Marcus Benício Foltz Cavalcanti
 
 Secretário de Infraestrutura
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p><strong>ANEXO ÚNICO</strong><br> 			COORDENADAS - UTM<br> 			ZONA 23<br> 			Novo Aeroporto Regional de Bom Jesus da Lapa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VÉRTICES</p> 			</td> 			<td> 			<p>DISTÂNCIA (m)</p> 			</td> 			<td> 			<p>E</p> 			</td> 			<td> 			<p>N</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-1</p> 			</td> 			<td> 			<p>4.474,36</p> 			</td> 			<td> 			<p>682.624,165</p> 			</td> 			<td> 			<p>8.534.294.533</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-2</p> 			</td> 			<td> 			<p>1.000,65</p> 			</td> 			<td> 			<p>683.608,828</p> 			</td> 			<td> 			<p>8.529.929,867</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-3</p> 			</td> 			<td> 			<p>4.511,04</p> 			</td> 			<td> 			<p>682,641,440</p> 			</td> 			<td> 			<p>8.529.674,020</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-4</p> 			</td> 			<td> 			<p>1.003,01</p> 			</td> 			<td> 			<p>681.645,743</p> 			</td> 			<td> 			<p>8.534.073,802</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4"><strong>ANEXO ÚNICO</strong><br>COORDENADAS - UTM<br>ZONA 23<br>Novo Aeroporto Regional de Bom Jesus da Lapa</td></tr>
+<tr><td>VÉRTICES</td><td>DISTÂNCIA (m)</td><td>E</td><td>N</td></tr>
+<tr><td>P-1</td><td>4.474,36</td><td>682.624,165</td><td>8.534.294.533</td></tr>
+<tr><td>P-2</td><td>1.000,65</td><td>683.608,828</td><td>8.529.929,867</td></tr>
+<tr><td>P-3</td><td>4.511,04</td><td>682,641,440</td><td>8.529.674,020</td></tr>
+<tr><td>P-4</td><td>1.003,01</td><td>681.645,743</td><td>8.534.073,802</td></tr>
+</table>

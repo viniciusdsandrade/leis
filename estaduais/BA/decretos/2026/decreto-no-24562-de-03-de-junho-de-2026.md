@@ -47,4 +47,12 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 16.742,28m²<br> 			LOCALIDADE: Estrada para o Tombador, s/n, Distrito de Riacho da Guia<br> 			MUNICÍPIO: Alagoinhas - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8678065,22</p> 			</td> 			<td> 			<p>567405,56</p> 			</td> 			<td> 			<p>122°55'57''</p> 			</td> 			<td> 			<p>131,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8677993,84</p> 			</td> 			<td> 			<p>567515,76</p> 			</td> 			<td> 			<p>212°46'24''</p> 			</td> 			<td> 			<p>127,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8677886,99</p> 			</td> 			<td> 			<p>567446,97</p> 			</td> 			<td> 			<p>303°17'28''</p> 			</td> 			<td> 			<p>133,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8677960,03</p> 			</td> 			<td> 			<p>567335,74</p> 			</td> 			<td> 			<p>33°34'27''</p> 			</td> 			<td> 			<p>126,25</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 16.742,28m²<br> 			Perímetro: 517,69m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 16.742,28m²<br>LOCALIDADE: Estrada para o Tombador, s/n, Distrito de Riacho da Guia<br>MUNICÍPIO: Alagoinhas - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8678065,22</td><td>567405,56</td><td>122°55'57''</td><td>131,30</td></tr>
+<tr><td>P-02</td><td>8677993,84</td><td>567515,76</td><td>212°46'24''</td><td>127,08</td></tr>
+<tr><td>P-03</td><td>8677886,99</td><td>567446,97</td><td>303°17'28''</td><td>133,07</td></tr>
+<tr><td>P-04</td><td>8677960,03</td><td>567335,74</td><td>33°34'27''</td><td>126,25</td></tr>
+<tr><td colspan="5">Área Total: 16.742,28m²<br>Perímetro: 517,69m</td></tr>
+</table>

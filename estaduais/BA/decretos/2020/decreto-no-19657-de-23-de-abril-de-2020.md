@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			IMÓVEL: Poço 12<br> 			MUNICÍPIO: Esplanada - Bahia<br> 			LOCALIDADE: Fazenda Dois Irmãos, Nego do Mato.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>615.429,9964</p> 			</td> 			<td> 			<p>8.692.153,8422</p> 			</td> 			<td> 			<p>186°42'55,80"</p> 			</td> 			<td> 			<p>    20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>615.427,6576</p> 			</td> 			<td> 			<p>8.692.133,9794</p> 			</td> 			<td> 			<p>96°42'55,80"</p> 			</td> 			<td> 			<p>    20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>615.447,5204</p> 			</td> 			<td> 			<p>8.692.131,6406</p> 			</td> 			<td> 			<p>6°42'56,16"</p> 			</td> 			<td> 			<p>    20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>615.449,8592</p> 			</td> 			<td> 			<p>8.692.151,5033</p> 			</td> 			<td> 			<p>276°42'56,88"</p> 			</td> 			<td> 			<p>    20,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>IMÓVEL: Poço 12<br>MUNICÍPIO: Esplanada - Bahia<br>LOCALIDADE: Fazenda Dois Irmãos, Nego do Mato.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>615.429,9964</td><td>8.692.153,8422</td><td>186°42'55,80"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>615.427,6576</td><td>8.692.133,9794</td><td>96°42'55,80"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>615.447,5204</td><td>8.692.131,6406</td><td>6°42'56,16"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>615.449,8592</td><td>8.692.151,5033</td><td>276°42'56,88"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

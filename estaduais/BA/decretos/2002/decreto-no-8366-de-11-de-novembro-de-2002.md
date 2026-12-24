@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Bom Jesus da Serra</p>   </td>   <td>   <p>026, de 27 de agosto de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Dom Basílio</p>   </td>   <td>   <p>05, de 29 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Irajuba</p>   </td>   <td>   <p>009, de 30 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Planalto</p>   </td>   <td>   <p>0059, de 18 de outubro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Bom Jesus da Serra | 026, de 27 de agosto de 2002 |
+| Dom Basílio | 05, de 29 de outubro de 2002 |
+| Irajuba | 009, de 30 de outubro de 2002 |
+| Planalto | 0059, de 18 de outubro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

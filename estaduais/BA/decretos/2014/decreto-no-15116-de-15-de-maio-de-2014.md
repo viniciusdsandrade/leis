@@ -42,4 +42,21 @@ Manuel Ribeiro Filho
 
 Secretário de Desenvolvimento Urbano
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO ÚNICO</p> </td> </tr> <tr> <td colspan="3"> <p>Poligonal utilidade Pública ? SAD 6 9</p> </td> </tr> <tr> <td colspan="3"> <p>AVENIDA JEQUITAIA, Nº 281</p> </td> </tr> <tr> <td> <p>Pontos</p> </td> <td> <p>x</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>Ponto 01</p> </td> <td> <p>554150,55</p> </td> <td> <p>8567919,03</p> </td> </tr> <tr> <td> <p>Ponto 02</p> </td> <td> <p>554149,89</p> </td> <td> <p>8567909,65</p> </td> </tr> <tr> <td> <p>Ponto 03</p> </td> <td> <p>554131,68</p> </td> <td> <p>8567909,09</p> </td> </tr> <tr> <td> <p>Ponto 04</p> </td> <td> <p>554125,71</p> </td> <td> <p>8567909,52</p> </td> </tr> <tr> <td> <p>Ponto 05</p> </td> <td> <p>554130,21</p> </td> <td> <p>8567939,96</p> </td> </tr> <tr> <td> <p>Ponto 06</p> </td> <td> <p>554137,46</p> </td> <td> <p>8567963,02</p> </td> </tr> <tr> <td> <p>Ponto 07</p> </td> <td> <p>554141,09</p> </td> <td> <p>8567973,64</p> </td> </tr> <tr> <td> <p>Ponto 08</p> </td> <td> <p>554147,56</p> </td> <td> <p>8567971,88</p> </td> </tr> <tr> <td> <p>Ponto 09</p> </td> <td> <p>554143,16</p> </td> <td> <p>8567948,77</p> </td> </tr> <tr> <td> <p>Ponto 10</p> </td> <td> <p>554149,90</p> </td> <td> <p>8567940,48</p> </td> </tr> <tr> <td> <p>Ponto 11</p> </td> <td> <p>554151,19</p> </td> <td> <p>8567928,31</p> </td> </tr> <tr> <td colspan="2"> <p>Área da Poligonal:</p> </td> <td> <p>1.034,03m²</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td colspan="3">Poligonal utilidade Pública ? SAD 6 9</td></tr>
+<tr><td colspan="3">AVENIDA JEQUITAIA, Nº 281</td></tr>
+<tr><td>Pontos</td><td>x</td><td>Y</td></tr>
+<tr><td>Ponto 01</td><td>554150,55</td><td>8567919,03</td></tr>
+<tr><td>Ponto 02</td><td>554149,89</td><td>8567909,65</td></tr>
+<tr><td>Ponto 03</td><td>554131,68</td><td>8567909,09</td></tr>
+<tr><td>Ponto 04</td><td>554125,71</td><td>8567909,52</td></tr>
+<tr><td>Ponto 05</td><td>554130,21</td><td>8567939,96</td></tr>
+<tr><td>Ponto 06</td><td>554137,46</td><td>8567963,02</td></tr>
+<tr><td>Ponto 07</td><td>554141,09</td><td>8567973,64</td></tr>
+<tr><td>Ponto 08</td><td>554147,56</td><td>8567971,88</td></tr>
+<tr><td>Ponto 09</td><td>554143,16</td><td>8567948,77</td></tr>
+<tr><td>Ponto 10</td><td>554149,90</td><td>8567940,48</td></tr>
+<tr><td>Ponto 11</td><td>554151,19</td><td>8567928,31</td></tr>
+<tr><td colspan="2">Área da Poligonal:</td><td>1.034,03m²</td></tr>
+</table>

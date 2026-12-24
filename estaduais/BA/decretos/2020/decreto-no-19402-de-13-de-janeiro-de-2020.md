@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço 5<br> 			MUNICÍPIO: Encruzilhada - Bahia<br> 			LOCALIDADE: Fazenda Recreio da Mata Verde.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>301.026,3491</p> 			</td> 			<td> 			<p>8.275.589,1017</p> 			</td> 			<td> 			<p>275[º]7'48"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>301.026,8857</p> 			</td> 			<td> 			<p>8.275.595,0777</p> 			</td> 			<td> 			<p>5[º]7'51"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>301.032,8616</p> 			</td> 			<td> 			<p>8.275.594,5411</p> 			</td> 			<td> 			<p>95[º]7'52''</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>301.032,3251</p> 			</td> 			<td> 			<p>8.275.588,5652</p> 			</td> 			<td> 			<p>185[º]7'48''</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 36,00m²<br> 			Perímetro: 24,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço 5<br>MUNICÍPIO: Encruzilhada - Bahia<br>LOCALIDADE: Fazenda Recreio da Mata Verde.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>301.026,3491</td><td>8.275.589,1017</td><td>275[º]7'48"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>301.026,8857</td><td>8.275.595,0777</td><td>5[º]7'51"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>301.032,8616</td><td>8.275.594,5411</td><td>95[º]7'52''</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>301.032,3251</td><td>8.275.588,5652</td><td>185[º]7'48''</td><td>6,00</td></tr>
+<tr><td colspan="6">Área: 36,00m²<br>Perímetro: 24,00m</td></tr>
+</table>

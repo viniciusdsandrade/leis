@@ -43,4 +43,20 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Município: Mutuípe - Bahia<br> 			Poligonal: Rua Aureliano Oliveira<br> 			Área: 14.900,33m²<br> 			Perímetro: 574,22m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>445.635,42</p> 			</td> 			<td> 			<p>8.537.656,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>445.658,57</p> 			</td> 			<td> 			<p>8.537.656,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>445.707,62</p> 			</td> 			<td> 			<p>8.537.665,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>445.761,89</p> 			</td> 			<td> 			<p>8.537.690,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>445.844,21</p> 			</td> 			<td> 			<p>8.537.727,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>445.846,69</p> 			</td> 			<td> 			<p>8.537.721,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>445.819,02</p> 			</td> 			<td> 			<p>8.537.668,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>445.804,29</p> 			</td> 			<td> 			<p>8.537.628,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>445.754,04</p> 			</td> 			<td> 			<p>8.537.599,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>445.729,06</p> 			</td> 			<td> 			<p>8.537.590,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>445.649,46</p> 			</td> 			<td> 			<p>8.537.581,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>445.633,58</p> 			</td> 			<td> 			<p>8.537.651,35</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Município: Mutuípe - Bahia<br>Poligonal: Rua Aureliano Oliveira<br>Área: 14.900,33m²<br>Perímetro: 574,22m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>445.635,42</td><td>8.537.656,57</td></tr>
+<tr><td>2</td><td>445.658,57</td><td>8.537.656,92</td></tr>
+<tr><td>3</td><td>445.707,62</td><td>8.537.665,61</td></tr>
+<tr><td>4</td><td>445.761,89</td><td>8.537.690,86</td></tr>
+<tr><td>5</td><td>445.844,21</td><td>8.537.727,83</td></tr>
+<tr><td>6</td><td>445.846,69</td><td>8.537.721,39</td></tr>
+<tr><td>7</td><td>445.819,02</td><td>8.537.668,29</td></tr>
+<tr><td>8</td><td>445.804,29</td><td>8.537.628,08</td></tr>
+<tr><td>9</td><td>445.754,04</td><td>8.537.599,77</td></tr>
+<tr><td>10</td><td>445.729,06</td><td>8.537.590,83</td></tr>
+<tr><td>11</td><td>445.649,46</td><td>8.537.581,47</td></tr>
+<tr><td>12</td><td>445.633,58</td><td>8.537.651,35</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

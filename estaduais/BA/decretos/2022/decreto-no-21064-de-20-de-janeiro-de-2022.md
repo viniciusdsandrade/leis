@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Itiúba - Bahia<br> 			LOCALIDADE: Avenida José Eduardo Rocha, s/n, Bairro São Vicente</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>406.954,698</p> 			</td> 			<td> 			<p>8.818.423,917</p> 			</td> 			<td> 			<p>163º56'10"</p> 			</td> 			<td> 			<p>9,56 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>406.957,344</p> 			</td> 			<td> 			<p>8.818.414,728</p> 			</td> 			<td> 			<p>255º27'49"</p> 			</td> 			<td> 			<p>3,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>406.954,440</p> 			</td> 			<td> 			<p>8.818.413,975</p> 			</td> 			<td> 			<p>344º10'44"</p> 			</td> 			<td> 			<p>9,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>406.951,986</p> 			</td> 			<td> 			<p>8.818.422,635</p> 			</td> 			<td> 			<p>64º41'57"</p> 			</td> 			<td> 			<p>3,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 27,65m²<br> 			Perímetro: 24,56m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itiúba - Bahia<br>LOCALIDADE: Avenida José Eduardo Rocha, s/n, Bairro São Vicente</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>406.954,698</td><td>8.818.423,917</td><td>163º56'10"</td><td>9,56</td></tr>
+<tr><td>V2</td><td>V3</td><td>406.957,344</td><td>8.818.414,728</td><td>255º27'49"</td><td>3,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>406.954,440</td><td>8.818.413,975</td><td>344º10'44"</td><td>9,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>406.951,986</td><td>8.818.422,635</td><td>64º41'57"</td><td>3,00</td></tr>
+<tr><td colspan="6">Área: 27,65m²<br>Perímetro: 24,56m</td></tr>
+</table>

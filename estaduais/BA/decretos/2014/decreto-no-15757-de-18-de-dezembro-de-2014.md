@@ -44,4 +44,38 @@ Paulo Cézar Lisboa Cerqueira
 
 Secretário de Desenvolvimento Social e Combate à Pobreza
 
-<table> <tbody> <tr> <td> <p>ANEXO ÚNICO<br> <br> MUNICÍPIOS</p> </td> </tr> <tr> <td> <p>Presidente Tancredo Neves</p> </td> </tr> <tr> <td> <p>Laje</p> </td> </tr> <tr> <td> <p>Igrapiúna</p> </td> </tr> <tr> <td> <p>Ituberá</p> </td> </tr> <tr> <td> <p>Ipiaú</p> </td> </tr> <tr> <td> <p>Nilo Peçanha</p> </td> </tr> <tr> <td> <p>Ubatã</p> </td> </tr> <tr> <td> <p>Cairu</p> </td> </tr> <tr> <td> <p>Camamu</p> </td> </tr> <tr> <td> <p>Valença</p> </td> </tr> <tr> <td> <p>Teolândia</p> </td> </tr> <tr> <td> <p>Taperoá</p> </td> </tr> <tr> <td> <p>Aurelino Leal</p> </td> </tr> <tr> <td> <p>Maraú</p> </td> </tr> <tr> <td> <p>Ibirapitanga</p> </td> </tr> <tr> <td> <p>Barra do Rocha</p> </td> </tr> </tbody> </table>
+ANEXO ÚNICO
+
+MUNICÍPIOS
+
+Presidente Tancredo Neves
+
+Laje
+
+Igrapiúna
+
+Ituberá
+
+Ipiaú
+
+Nilo Peçanha
+
+Ubatã
+
+Cairu
+
+Camamu
+
+Valença
+
+Teolândia
+
+Taperoá
+
+Aurelino Leal
+
+Maraú
+
+Ibirapitanga
+
+Barra do Rocha

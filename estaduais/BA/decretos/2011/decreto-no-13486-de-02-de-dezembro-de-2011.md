@@ -46,8 +46,35 @@ Secretário de Desenvolvimento Urbano
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="3">   <p>Poligonal de Intervenção</p>   <p>Área 1 - 12.104,41m²</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>X</p>   </td>   <td>   <p>Y</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>556392,9700</p>   </td>   <td>   <p>8569568,4000</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>556452,2606</p>   </td>   <td>   <p>8569594,2256</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>556482,6900</p>   </td>   <td>   <p>8569607,4800</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>556485,8500</p>   </td>   <td>   <p>8569608,8500</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>556494,6800</p>   </td>   <td>   <p>8569612,7700</p>   </td>  </tr>  <tr>   <td>   <p>6</p>   </td>   <td>   <p>556502,2623</p>   </td>   <td>   <p>8569615,7803</p>   </td>  </tr>  <tr>   <td>   <p>7</p>   </td>   <td>   <p>556514,1500</p>   </td>   <td>   <p>8569620,5000</p>   </td>  </tr>  <tr>   <td>   <p>8</p>   </td>   <td>   <p>556552,9300</p>   </td>   <td>   <p>8569640,4200</p>   </td>  </tr>  <tr>   <td>   <p>9</p>   </td>   <td>   <p>556587,7500</p>   </td>   <td>   <p>8569583,2600</p>   </td>  </tr>  <tr>   <td>   <p>10</p>   </td>   <td>   <p>556574,0600</p>   </td>   <td>   <p>8569573,3300</p>   </td>  </tr>  <tr>   <td>   <p>11</p>   </td>   <td>   <p>556543,3133</p>   </td>   <td>   <p>8569555,9257</p>   </td>  </tr>  <tr>   <td>   <p>12</p>   </td>   <td>   <p>556520,1800</p>   </td>   <td>   <p>8569543,1800</p>   </td>  </tr>  <tr>   <td>   <p>13</p>   </td>   <td>   <p>556495,7100</p>   </td>   <td>   <p>8569538,6200</p>   </td>  </tr>  <tr>   <td>   <p>14</p>   </td>   <td>   <p>556421,2300</p>   </td>   <td>   <p>8569523,6300</p>   </td>  </tr>  <tr>   <td>   <p>15</p>   </td>   <td>   <p>556405,9300</p>   </td>   <td>   <p>8569520,7500</p>   </td>  </tr>  <tr>   <td>   <p>16</p>   </td>   <td>   <p>556401,4976</p>   </td>   <td>   <p>8569519,8743</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="3">Poligonal de Intervenção<br>Área 1 - 12.104,41m²</td></tr>
+<tr><td>PONTOS</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556392,9700</td><td>8569568,4000</td></tr>
+<tr><td>2</td><td>556452,2606</td><td>8569594,2256</td></tr>
+<tr><td>3</td><td>556482,6900</td><td>8569607,4800</td></tr>
+<tr><td>4</td><td>556485,8500</td><td>8569608,8500</td></tr>
+<tr><td>5</td><td>556494,6800</td><td>8569612,7700</td></tr>
+<tr><td>6</td><td>556502,2623</td><td>8569615,7803</td></tr>
+<tr><td>7</td><td>556514,1500</td><td>8569620,5000</td></tr>
+<tr><td>8</td><td>556552,9300</td><td>8569640,4200</td></tr>
+<tr><td>9</td><td>556587,7500</td><td>8569583,2600</td></tr>
+<tr><td>10</td><td>556574,0600</td><td>8569573,3300</td></tr>
+<tr><td>11</td><td>556543,3133</td><td>8569555,9257</td></tr>
+<tr><td>12</td><td>556520,1800</td><td>8569543,1800</td></tr>
+<tr><td>13</td><td>556495,7100</td><td>8569538,6200</td></tr>
+<tr><td>14</td><td>556421,2300</td><td>8569523,6300</td></tr>
+<tr><td>15</td><td>556405,9300</td><td>8569520,7500</td></tr>
+<tr><td>16</td><td>556401,4976</td><td>8569519,8743</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="3">   <p>Poligonal de Intervenção</p>   <p>Área 2 - 461,41m²</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>X</p>   </td>   <td>   <p>Y</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>556572,6158</p>   </td>   <td>   <p>8569608,1042</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>556557,8231</p>   </td>   <td>   <p>8569632,3876</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>556579,2100</p>   </td>   <td>   <p>8569636,7590</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>556583,0525</p>   </td>   <td>   <p>8569625,4532</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>556585,0477</p>   </td>   <td>   <p>8569613,9996</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="3">Poligonal de Intervenção<br>Área 2 - 461,41m²</td></tr>
+<tr><td>PONTOS</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>556572,6158</td><td>8569608,1042</td></tr>
+<tr><td>2</td><td>556557,8231</td><td>8569632,3876</td></tr>
+<tr><td>3</td><td>556579,2100</td><td>8569636,7590</td></tr>
+<tr><td>4</td><td>556583,0525</td><td>8569625,4532</td></tr>
+<tr><td>5</td><td>556585,0477</td><td>8569613,9996</td></tr>
+</table>

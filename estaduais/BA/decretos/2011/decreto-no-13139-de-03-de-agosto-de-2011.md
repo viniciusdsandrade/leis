@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>536468,5</p>   </td>   <td>   <p>8766722,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>536461,5</p>   </td>   <td>   <p>8766722,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>536461,5</p>   </td>   <td>   <p>8766715,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>536468,5</p>   </td>   <td>   <p>8766715,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 536468,5 | 8766722,5 | 7,00m | 90º |
+| M 02 | 536461,5 | 8766722,5 | 7,00m | 180º |
+| M 03 | 536461,5 | 8766715,5 | 7,00m | 270º |
+| M 04 | 536468,5 | 8766715,5 | 7,00m | 360º |
 
 ## ANEXO II — SANTA RITA DE CÁSSIA - CARDÃO
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>593567,5</p>   </td>   <td>   <p>8809305,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>593560,5</p>   </td>   <td>   <p>8809305,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>593560,5</p>   </td>   <td>   <p>8809298,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>593567,5</p>   </td>   <td>   <p>8809298,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 593567,5 | 8809305,5 | 7,00m | 90º |
+| M 02 | 593560,5 | 8809305,5 | 7,00m | 180º |
+| M 03 | 593560,5 | 8809298,5 | 7,00m | 270º |
+| M 04 | 593567,5 | 8809298,5 | 7,00m | 360º |
 
 ## ANEXO III — SANTA RITA DE CÁSSIA - COINFRA
 
@@ -64,4 +74,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>549261,5</p>   </td>   <td>   <p>8754723,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>549254,5</p>   </td>   <td>   <p>8754723,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>549254,5</p>   </td>   <td>   <p>8754716,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>549261,5</p>   </td>   <td>   <p>8754716,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 549261,5 | 8754723,5 | 7,00m | 90º |
+| M 02 | 549254,5 | 8754723,5 | 7,00m | 180º |
+| M 03 | 549254,5 | 8754716,5 | 7,00m | 270º |
+| M 04 | 549261,5 | 8754716,5 | 7,00m | 360º |

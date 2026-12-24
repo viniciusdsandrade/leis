@@ -43,4 +43,23 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br><strong> 			TABELA DE COORDENADAS - ÁREA DESAPROPRIADA</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>PONTO </strong></p> 			</td> 			<td> 			<p><strong>Coord. LESTE </strong></p> 			</td> 			<td> 			<p><strong>Coord. NORTE</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>554.553.119</p> 			</td> 			<td> 			<p>8.569.092.025</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>554.555.395</p> 			</td> 			<td> 			<p>8.569.090.282</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>554.569.380</p> 			</td> 			<td> 			<p>8.569.081.588</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>554.567.743</p> 			</td> 			<td> 			<p>8.569.078.609</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>554.578.498</p> 			</td> 			<td> 			<p>8.569.072.184</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>554.554.600</p> 			</td> 			<td> 			<p>8.569.028.579</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>554.530.530</p> 			</td> 			<td> 			<p>8.569.043.823</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>554.529.902</p> 			</td> 			<td> 			<p>8.569.042.359</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>554.515.532</p> 			</td> 			<td> 			<p>8.569.048.443</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>554.520.555</p> 			</td> 			<td> 			<p>8.569.055.395</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>554.522.123</p> 			</td> 			<td> 			<p>8.569.054.455</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>554.534.709</p> 			</td> 			<td> 			<p>8.569.069.540</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>554.534.189</p> 			</td> 			<td> 			<p>8.569.070.467</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>554.553.119</p> 			</td> 			<td> 			<p>8.569.092.025</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área Total:1.962,98 m²<br> 			SIRGAS2000</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br><strong>TABELA DE COORDENADAS - ÁREA DESAPROPRIADA</strong></td></tr>
+<tr><td><strong>PONTO</strong></td><td><strong>Coord. LESTE</strong></td><td><strong>Coord. NORTE</strong></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>1</td><td>554.553.119</td><td>8.569.092.025</td></tr>
+<tr><td>2</td><td>554.555.395</td><td>8.569.090.282</td></tr>
+<tr><td>3</td><td>554.569.380</td><td>8.569.081.588</td></tr>
+<tr><td>4</td><td>554.567.743</td><td>8.569.078.609</td></tr>
+<tr><td>5</td><td>554.578.498</td><td>8.569.072.184</td></tr>
+<tr><td>6</td><td>554.554.600</td><td>8.569.028.579</td></tr>
+<tr><td>7</td><td>554.530.530</td><td>8.569.043.823</td></tr>
+<tr><td>8</td><td>554.529.902</td><td>8.569.042.359</td></tr>
+<tr><td>9</td><td>554.515.532</td><td>8.569.048.443</td></tr>
+<tr><td>10</td><td>554.520.555</td><td>8.569.055.395</td></tr>
+<tr><td>11</td><td>554.522.123</td><td>8.569.054.455</td></tr>
+<tr><td>12</td><td>554.534.709</td><td>8.569.069.540</td></tr>
+<tr><td>13</td><td>554.534.189</td><td>8.569.070.467</td></tr>
+<tr><td>14</td><td>554.553.119</td><td>8.569.092.025</td></tr>
+<tr><td colspan="3">Área Total:1.962,98 m²<br>SIRGAS2000</td></tr>
+</table>

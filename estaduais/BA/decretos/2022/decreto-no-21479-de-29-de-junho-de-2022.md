@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 15.000,00m²<br> 			LOCALIDADE: Av. Jussara, s/n<br> 			MUNICÍPIO: Barro Preto - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 			<td> 			<p>Coord.Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8.362.766,163</p> 			</td> 			<td> 			<p>448.629,126</p> 			</td> 			<td> 			<p>121º23'5''</p> 			</td> 			<td> 			<p>150,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8.362.688,046</p> 			</td> 			<td> 			<p>448.757,179</p> 			</td> 			<td> 			<p>211º23'5''</p> 			</td> 			<td> 			<p>100,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8.362.602,677</p> 			</td> 			<td> 			<p>448.705,101</p> 			</td> 			<td> 			<p>301º23'5''</p> 			</td> 			<td> 			<p>150,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8.362.680,774</p> 			</td> 			<td> 			<p>448.577,048</p> 			</td> 			<td> 			<p>31º23'5''</p> 			</td> 			<td> 			<p>100,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 500,00m<br> 			Área Total: 15.000,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 15.000,00m²<br>LOCALIDADE: Av. Jussara, s/n<br>MUNICÍPIO: Barro Preto - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte(m)</td><td>Coord.Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8.362.766,163</td><td>448.629,126</td><td>121º23'5''</td><td>150,00</td></tr>
+<tr><td>P-02</td><td>8.362.688,046</td><td>448.757,179</td><td>211º23'5''</td><td>100,00</td></tr>
+<tr><td>P-03</td><td>8.362.602,677</td><td>448.705,101</td><td>301º23'5''</td><td>150,00</td></tr>
+<tr><td>P-04</td><td>8.362.680,774</td><td>448.577,048</td><td>31º23'5''</td><td>100,00</td></tr>
+<tr><td colspan="5">Perímetro: 500,00m<br>Área Total: 15.000,00m²</td></tr>
+</table>

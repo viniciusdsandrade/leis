@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>Cícero Dantas - Campinas de Castro II   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>554676,5</p>   </td>   <td>   <p>8841030,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>554669,5</p>   </td>   <td>   <p>8841030,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>554669,5</p>   </td>   <td>   <p>8841023,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>554676,5</p>   </td>   <td>   <p>8841023,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Cícero Dantas - Campinas de Castro II Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>554676,5</td><td>8841030,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>554669,5</td><td>8841030,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>554669,5</td><td>8841023,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>554676,5</td><td>8841023,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>Cícero Dantas - Campinas de Castro II   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>554497,5</p>   </td>   <td>   <p>8841045,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>554490,5</p>   </td>   <td>   <p>8841045,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>554490,5</p>   </td>   <td>   <p>8841038,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>554497,5</p>   </td>   <td>   <p>8841038,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Cícero Dantas - Campinas de Castro II Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>554497,5</td><td>8841045,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>554490,5</td><td>8841045,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>554490,5</td><td>8841038,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>554497,5</td><td>8841038,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>Cícero Dantas - Rompe Gibão   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>550490,5</p>   </td>   <td>   <p>8839236,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>550483,5</p>   </td>   <td>   <p>8839236,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>550483,5</p>   </td>   <td>   <p>8839229,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>550490,5</p>   </td>   <td>   <p>8839229,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Cícero Dantas - Rompe Gibão Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>550490,5</td><td>8839236,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>550483,5</td><td>8839236,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>550483,5</td><td>8839229,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>550490,5</td><td>8839229,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>Cícero Dantas - Rompe Gibão   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>554484,5</p>   </td>   <td>   <p>8840996,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>554477,5</p>   </td>   <td>   <p>8840996,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>554477,5</p>   </td>   <td>   <p>8840989,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>554484,5</p>   </td>   <td>   <p>8840989,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Cícero Dantas - Rompe Gibão Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>554484,5</td><td>8840996,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>554477,5</td><td>8840996,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>554477,5</td><td>8840989,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>554484,5</td><td>8840989,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

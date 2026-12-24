@@ -96,4 +96,12 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 28 de maio de 1979.
 
 TABELA DE DIÁRIAS
 
-<table> 	<tbody> 		<tr> 			<td rowspan="2"> 			<p>NÍVEIS</p> 			</td> 			<td colspan="2"> 			<p>VALOR DAS DIÁRIAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>NO TERRITÓRIO ESTADUAL</p> 			</td> 			<td> 			<p>FORA DO ESTADO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Governador do Estado e Vice-Governador</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>Ct$2.403,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretários de Estado, Chefe da Casa Civil, Chefe da Casa Militar, Procurador Geral do Estado, Procurador Geral da Justiça, Auditor Geral do Estado, Diretor do Departamento de Administração Geral e Diretor do Departamento das Municipalidades</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>Cr$2.249,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Sub-Chefe da Casa Civil e Sub-Chefe da Casa Militar</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>Cr$1.586,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cargos em Comissão Símbolos 1-C a 6-C</p> 			</td> 			<td> 			<p>Cr$1.183,00</p> 			</td> 			<td> 			<p>Cr$1.586,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cargos em Comissão Símbolos 7-C a 10-C</p>  			<p>Funções Gratificadas Demais funcionários, inclusive contratados</p> 			</td> 			<td> 			<p>Cr$ 975,00</p> 			</td> 			<td> 			<p>Cr$1.326,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td rowspan="2">NÍVEIS</td><td colspan="2">VALOR DAS DIÁRIAS</td></tr>
+<tr><td>NO TERRITÓRIO ESTADUAL</td><td>FORA DO ESTADO</td></tr>
+<tr><td>Governador do Estado e Vice-Governador</td><td>-</td><td>Ct$2.403,00</td></tr>
+<tr><td>Secretários de Estado, Chefe da Casa Civil, Chefe da Casa Militar, Procurador Geral do Estado, Procurador Geral da Justiça, Auditor Geral do Estado, Diretor do Departamento de Administração Geral e Diretor do Departamento das Municipalidades</td><td>-</td><td>Cr$2.249,00</td></tr>
+<tr><td>Sub-Chefe da Casa Civil e Sub-Chefe da Casa Militar</td><td>-</td><td>Cr$1.586,00</td></tr>
+<tr><td>Cargos em Comissão Símbolos 1-C a 6-C</td><td>Cr$1.183,00</td><td>Cr$1.586,00</td></tr>
+<tr><td>Cargos em Comissão Símbolos 7-C a 10-C<br>Funções Gratificadas Demais funcionários, inclusive contratados</td><td>Cr$ 975,00</td><td>Cr$1.326,00</td></tr>
+</table>

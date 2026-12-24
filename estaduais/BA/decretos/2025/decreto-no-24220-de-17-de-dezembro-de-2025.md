@@ -42,4 +42,18 @@ Secretário da Casa Civil
 Jusmari Terezinha de Souza Oliveira  
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			TABELA DE COORDENADAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>PONTOS</strong></p> 			</td> 			<td> 			<p><strong>NORTE (M)</strong></p> 			</td> 			<td> 			<p><strong>ESTE (M)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.563.857,3282</p> 			</td> 			<td> 			<p>551.924,6554</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.563.847,5853</p> 			</td> 			<td> 			<p>551.919,9612</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.563.855,7341</p> 			</td> 			<td> 			<p>551.903,8061</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.563.844,6102</p> 			</td> 			<td> 			<p>551.897,9365</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.563.858,7543</p> 			</td> 			<td> 			<p>551.867,3875</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.563.834,8551</p> 			</td> 			<td> 			<p>551.856,2198</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.563.851,4690</p> 			</td> 			<td> 			<p>551.824,9008</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>8.563.862,8155</p> 			</td> 			<td> 			<p>551.841,2055</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>8.563.877,9266</p> 			</td> 			<td> 			<p>551.856,7860</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>8.563.873,4489</p> 			</td> 			<td> 			<p>551.871,4140</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>8.563.866,8967</p> 			</td> 			<td> 			<p>551.894,9160</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>TABELA DE COORDENADAS</td></tr>
+<tr><td><strong>PONTOS</strong></td><td><strong>NORTE (M)</strong></td><td><strong>ESTE (M)</strong></td></tr>
+<tr><td>1</td><td>8.563.857,3282</td><td>551.924,6554</td></tr>
+<tr><td>2</td><td>8.563.847,5853</td><td>551.919,9612</td></tr>
+<tr><td>3</td><td>8.563.855,7341</td><td>551.903,8061</td></tr>
+<tr><td>4</td><td>8.563.844,6102</td><td>551.897,9365</td></tr>
+<tr><td>5</td><td>8.563.858,7543</td><td>551.867,3875</td></tr>
+<tr><td>6</td><td>8.563.834,8551</td><td>551.856,2198</td></tr>
+<tr><td>7</td><td>8.563.851,4690</td><td>551.824,9008</td></tr>
+<tr><td>8</td><td>8.563.862,8155</td><td>551.841,2055</td></tr>
+<tr><td>9</td><td>8.563.877,9266</td><td>551.856,7860</td></tr>
+<tr><td>10</td><td>8.563.873,4489</td><td>551.871,4140</td></tr>
+<tr><td>11</td><td>8.563.866,8967</td><td>551.894,9160</td></tr>
+</table>

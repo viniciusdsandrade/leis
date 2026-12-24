@@ -52,7 +52,12 @@ MUNICÍPIO: ITABERABA - BAHIA
 
 LOCALIDADE: Fazenda Rancho Iemanjá
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.613.396,8070</p> </td> <td> <p>360.055,8400</p> </td> <td> <p>123[º]58'36''</p> </td> <td> <p>7,02</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.613.392,8820</p> </td> <td> <p>360.061,6640</p> </td> <td> <p>211[º]11'22''</p> </td> <td> <p>10,50</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.613.383,8990</p> </td> <td> <p>360.056,2260</p> </td> <td> <p>295[º]26'55''</p> </td> <td> <p>8,81</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.613.387,6850</p> </td> <td> <p>360.048,2700</p> </td> <td> <p>39[º]41'24''</p> </td> <td> <p>11,85</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.613.396,8070 | 360.055,8400 | 123[º]58'36'' | 7,02 |
+| V2 | V3 | 8.613.392,8820 | 360.061,6640 | 211[º]11'22'' | 10,50 |
+| V3 | V4 | 8.613.383,8990 | 360.056,2260 | 295[º]26'55'' | 8,81 |
+| V4 | V1 | 8.613.387,6850 | 360.048,2700 | 39[º]41'24'' | 11,85 |
 
 Área Total: 87,45m²
 

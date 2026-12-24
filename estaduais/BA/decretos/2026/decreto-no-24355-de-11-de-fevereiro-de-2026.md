@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada<br> 			MUNICÍPIO: Condeúba - Bahia<br> 			LOCALIDADE: Rua Marechal Deodoro, à margem direita da rodovia Condeúba a Vitória da Conquista</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>181.078,21</p> 			</td> 			<td> 			<p>8.351.691,23</p> 			</td> 			<td> 			<p>142°47'11"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>181.085,47</p> 			</td> 			<td> 			<p>8.351.681,67</p> 			</td> 			<td> 			<p>232°50'37"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>181.077,50</p> 			</td> 			<td> 			<p>8.351.675,63</p> 			</td> 			<td> 			<p>322°45'27"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>181.070,24</p> 			</td> 			<td> 			<p>8.351.685,18</p> 			</td> 			<td> 			<p>52°47'53"</p> 			</td> 			<td> 			<p>10,01</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 120,04m²<br> 			Perímetro: 44,01m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada<br>MUNICÍPIO: Condeúba - Bahia<br>LOCALIDADE: Rua Marechal Deodoro, à margem direita da rodovia Condeúba a Vitória da Conquista</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>181.078,21</td><td>8.351.691,23</td><td>142°47'11"</td><td>12,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>181.085,47</td><td>8.351.681,67</td><td>232°50'37"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>181.077,50</td><td>8.351.675,63</td><td>322°45'27"</td><td>12,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>181.070,24</td><td>8.351.685,18</td><td>52°47'53"</td><td>10,01</td></tr>
+<tr><td colspan="6">Área: 120,04m²<br>Perímetro: 44,01m</td></tr>
+</table>

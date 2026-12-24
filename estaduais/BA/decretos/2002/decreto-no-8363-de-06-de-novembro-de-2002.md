@@ -28,7 +28,17 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Caém</p>   </td>   <td>   <p>076, de 17 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Itiúba</p>   </td>   <td>   <p>032, de 24 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Maracás</p>   </td>   <td>   <p>175, de 30 de agosto de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Planaltino</p>   </td>   <td>   <p>173, de 30 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Ponto Novo</p>   </td>   <td>   <p>481, de 22 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Poções</p>   </td>   <td>   <p>836, de 16 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Rio do Pires</p>   </td>   <td>   <p>045, de 01 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Saúde</p>   </td>   <td>   <p>053, de 17 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Xique-Xique</p>   </td>   <td>   <p>110, de 30 de outubro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Caém | 076, de 17 de outubro de 2002 |
+| Itiúba | 032, de 24 de outubro de 2002 |
+| Maracás | 175, de 30 de agosto de 2002 |
+| Planaltino | 173, de 30 de outubro de 2002 |
+| Ponto Novo | 481, de 22 de outubro de 2002 |
+| Poções | 836, de 16 de outubro de 2002 |
+| Rio do Pires | 045, de 01 de novembro de 2002 |
+| Saúde | 053, de 17 de outubro de 2002 |
+| Xique-Xique | 110, de 30 de outubro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

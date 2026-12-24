@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Senhor do Bonfim - BA<br> 			LOCALIDADE: Rodovia Lomanto Júnior, s/n</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>371.145,26</p> 			</td> 			<td> 			<p>8.843.462,15</p> 			</td> 			<td> 			<p>136°27'23"</p> 			</td> 			<td> 			<p>5,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>371.148,71</p> 			</td> 			<td> 			<p>8.843.458,52</p> 			</td> 			<td> 			<p>225°46'40"</p> 			</td> 			<td> 			<p>25,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>371.130,79</p> 			</td> 			<td> 			<p>8.843.441,08</p> 			</td> 			<td> 			<p>317°20'56"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>371.127,40</p> 			</td> 			<td> 			<p>8.843.444,76</p> 			</td> 			<td> 			<p>45°45'50"</p> 			</td> 			<td> 			<p>24,93</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 124,95m²<br> 			Perímetro: 59,95m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Senhor do Bonfim - BA<br>LOCALIDADE: Rodovia Lomanto Júnior, s/n</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>371.145,26</td><td>8.843.462,15</td><td>136°27'23"</td><td>5,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>371.148,71</td><td>8.843.458,52</td><td>225°46'40"</td><td>25,01</td></tr>
+<tr><td>V3</td><td>V4</td><td>371.130,79</td><td>8.843.441,08</td><td>317°20'56"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>371.127,40</td><td>8.843.444,76</td><td>45°45'50"</td><td>24,93</td></tr>
+<tr><td colspan="6">Área: 124,95m²<br>Perímetro: 59,95m</td></tr>
+</table>

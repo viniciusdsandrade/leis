@@ -34,6 +34,12 @@ Secretário da Segurança Publica
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Denominação</p> 			</td> 			<td> 			<p>Nível</p> 			</td> 			<td> 			<p>Quantidade</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Diretor do DETRAN</p> 			</td> 			<td> 			<p>DAS 6</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Diretor de Divisão</p> 			</td> 			<td> 			<p>DAS 4</p> 			</td> 			<td> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenador</p> 			</td> 			<td> 			<p>DAS 4</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Chefe de Gabinete</p> 			</td> 			<td> 			<p>DAS 3</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Diretor de Serviço</p> 			</td> 			<td> 			<p>DAS 3</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 	</tbody> </table>
+| Denominação | Nível | Quantidade |
+| --- | --- | --- |
+| Diretor do DETRAN | DAS 6 | 1 |
+| Diretor de Divisão | DAS 4 | 3 |
+| Coordenador | DAS 4 | 1 |
+| Chefe de Gabinete | DAS 3 | 1 |
+| Diretor de Serviço | DAS 3 | 2 |
 
 PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 03 de dezembro de 1980.

@@ -42,8 +42,38 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO I</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: ÁREA DA ETA</p>   <p>MUNICÍPIO: TAPEROÁ</p>   <p>LOCALIDADE: MIGUEL CHICO</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte</p>   </td>   <td>   <p>Coord. Este</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8492693,954</p>   </td>   <td>   <p>468152,478</p>   </td>   <td>   <p>136º25'42"</p>   </td>   <td>   <p>25,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8492683,615</p>   </td>   <td>   <p>468141,610</p>   </td>   <td>   <p>226º25'41"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8492701,728</p>   </td>   <td>   <p>468124,379</p>   </td>   <td>   <p>316º25'43"</p>   </td>   <td>   <p>25,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8492712,067</p>   </td>   <td>   <p>468135,247</p>   </td>   <td>   <p>46º25'42"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro: 80,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 375,00 m2</p>   </td>   <td colspan="3">   <p>0,037500 Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO I</td></tr>
+<tr><td colspan="6">IMÓVEL: ÁREA DA ETA<br>MUNICÍPIO: TAPEROÁ<br>LOCALIDADE: MIGUEL CHICO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8492693,954</td><td>468152,478</td><td>136º25'42"</td><td>25,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8492683,615</td><td>468141,610</td><td>226º25'41"</td><td>15,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8492701,728</td><td>468124,379</td><td>316º25'43"</td><td>25,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8492712,067</td><td>468135,247</td><td>46º25'42"</td><td>15,00</td></tr>
+<tr><td colspan="6">Perímetro: 80,00</td></tr>
+<tr><td colspan="3">Área Total: 375,00 m2</td><td colspan="3">0,037500 Ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO II</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: ÁREA DO RESERVATÓRIO 10m³</p>   <p>MUNICÍPIO: TAPEROÁ</p>   <p>LOCALIDADE: MIGUEL CHICO</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte</p>   </td>   <td>   <p>Coord. Este</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8493874,706</p>   </td>   <td>   <p>467754,560</p>   </td>   <td>   <p>157º35'2"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8493865,461</p>   </td>   <td>   <p>467758,372</p>   </td>   <td>   <p>247º35'29"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8493861,649</p>   </td>   <td>   <p>467749,128</p>   </td>   <td>   <p>337º35'20"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8493870,894</p>   </td>   <td>   <p>467745,315</p>   </td>   <td>   <p>67º35'29"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro: 40,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 100,00 m2</p>   </td>   <td colspan="3">   <p>0,010000 Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO II</td></tr>
+<tr><td colspan="6">IMÓVEL: ÁREA DO RESERVATÓRIO 10m³<br>MUNICÍPIO: TAPEROÁ<br>LOCALIDADE: MIGUEL CHICO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8493874,706</td><td>467754,560</td><td>157º35'2"</td><td>10,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8493865,461</td><td>467758,372</td><td>247º35'29"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8493861,649</td><td>467749,128</td><td>337º35'20"</td><td>10,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8493870,894</td><td>467745,315</td><td>67º35'29"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro: 40,00</td></tr>
+<tr><td colspan="3">Área Total: 100,00 m2</td><td colspan="3">0,010000 Ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO III</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: ÁREA DO RESERVATÓRIO 20m³</p>   <p>MUNICÍPIO: TAPEROÁ</p>   <p>LOCALIDADE: MIGUEL CHICO</p>   <p>DATUM: SAD-69</p>   <p>MERID. CENTRAL: 39º WGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte</p>   </td>   <td>   <p>Coord. Este</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8491132,774</p>   </td>   <td>   <p>468546,943</p>   </td>   <td>   <p>164º34'05"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8491123,135</p>   </td>   <td>   <p>468549,604</p>   </td>   <td>   <p>254º34'04"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8491120,474</p>   </td>   <td>   <p>468539,965</p>   </td>   <td>   <p>344º34'03"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8491130,113</p>   </td>   <td>   <p>468537,304</p>   </td>   <td>   <p>74º34'04"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro: 40,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 100,00 m2</p>   </td>   <td colspan="3">   <p>0,010000 Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO III</td></tr>
+<tr><td colspan="6">IMÓVEL: ÁREA DO RESERVATÓRIO 20m³<br>MUNICÍPIO: TAPEROÁ<br>LOCALIDADE: MIGUEL CHICO<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º WGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8491132,774</td><td>468546,943</td><td>164º34'05"</td><td>10,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8491123,135</td><td>468549,604</td><td>254º34'04"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8491120,474</td><td>468539,965</td><td>344º34'03"</td><td>10,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8491130,113</td><td>468537,304</td><td>74º34'04"</td><td>10,00</td></tr>
+<tr><td colspan="6">Perímetro: 40,00</td></tr>
+<tr><td colspan="3">Área Total: 100,00 m2</td><td colspan="3">0,010000 Ha</td></tr>
+</table>

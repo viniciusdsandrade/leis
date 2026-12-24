@@ -45,4 +45,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL:  Poço 03<br> 			MUNICÍPIO: Camaçari – Bahia<br> 			LOCALIDADE: Gleba 10C, estrada de acesso à Estação Elevatória, Fazenda Muricy</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Estação</strong></p> 			</td> 			<td> 			<p><strong>Vante</strong></p> 			</td> 			<td> 			<p><strong>Coor. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Coor. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p><strong>Dist. (m)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V0</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>577417,483</p> 			</td> 			<td> 			<p>8600417,698</p> 			</td> 			<td> 			<p>119°29'00"</p> 			</td> 			<td> 			<p>20,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>577434,917</p> 			</td> 			<td> 			<p>8600407,841</p> 			</td> 			<td> 			<p>199°42'37"</p> 			</td> 			<td> 			<p>20,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>577428,079</p> 			</td> 			<td> 			<p>8600388,754</p> 			</td> 			<td> 			<p>300°20'51"</p> 			</td> 			<td> 			<p>19,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V0</p> 			</td> 			<td> 			<p>577410,896</p> 			</td> 			<td> 			<p>8600398,814</p> 			</td> 			<td> 			<p>19°13'46"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 395,46m²<br> 			Perímetro: 80,21m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço 03<br>MUNICÍPIO: Camaçari – Bahia<br>LOCALIDADE: Gleba 10C, estrada de acesso à Estação Elevatória, Fazenda Muricy</td></tr>
+<tr><td><strong>Estação</strong></td><td><strong>Vante</strong></td><td><strong>Coor. Leste (m)</strong></td><td><strong>Coor. Norte (m)</strong></td><td><strong>Azimute</strong></td><td><strong>Dist. (m)</strong></td></tr>
+<tr><td>V0</td><td>V1</td><td>577417,483</td><td>8600417,698</td><td>119°29'00"</td><td>20,03</td></tr>
+<tr><td>V1</td><td>V2</td><td>577434,917</td><td>8600407,841</td><td>199°42'37"</td><td>20,27</td></tr>
+<tr><td>V2</td><td>V3</td><td>577428,079</td><td>8600388,754</td><td>300°20'51"</td><td>19,91</td></tr>
+<tr><td>V3</td><td>V0</td><td>577410,896</td><td>8600398,814</td><td>19°13'46"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 395,46m²<br>Perímetro: 80,21m</td></tr>
+</table>

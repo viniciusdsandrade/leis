@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Itamaraju - Bahia<br> 			LOCALIDADE: Rua Valdemar Fontes Azevedo, nº 650, Bairro de Fátima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>444.276,0311</p> 			</td> 			<td> 			<p>8.116.632,0130</p> 			</td> 			<td> 			<p>164[º]34'47"</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>444.276,5629</p> 			</td> 			<td> 			<p>8.116.630,0850</p> 			</td> 			<td> 			<p>254[º]34'51"</p> 			</td> 			<td> 			<p>21,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>444.255,8889</p> 			</td> 			<td> 			<p>8.116.624,3830</p> 			</td> 			<td> 			<p>344[º]34'47"</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>444.255,3571</p> 			</td> 			<td> 			<p>8.116.626,3110</p> 			</td> 			<td> 			<p>74[º]34'51"</p> 			</td> 			<td> 			<p>21,45</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 42,89m² Perímetro: 46,89m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itamaraju - Bahia<br>LOCALIDADE: Rua Valdemar Fontes Azevedo, nº 650, Bairro de Fátima</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>444.276,0311</td><td>8.116.632,0130</td><td>164[º]34'47"</td><td>2,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>444.276,5629</td><td>8.116.630,0850</td><td>254[º]34'51"</td><td>21,45</td></tr>
+<tr><td>V3</td><td>V4</td><td>444.255,8889</td><td>8.116.624,3830</td><td>344[º]34'47"</td><td>2,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>444.255,3571</td><td>8.116.626,3110</td><td>74[º]34'51"</td><td>21,45</td></tr>
+<tr><td colspan="6">Área: 42,89m² Perímetro: 46,89m</td></tr>
+</table>

@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 3.564,36m²<br> 			LOCALIDADE: Avenida Pau Brasil, nº 72<br> 			MUNICÍPIO: Teodoro Sampaio - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste</strong><br><strong> 			(m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8638603,99</p> 			</td> 			<td> 			<p>537922,37</p> 			</td> 			<td> 			<p>93°08'13"</p> 			</td> 			<td> 			<p>68,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8638600,23</p> 			</td> 			<td> 			<p>537990,98</p> 			</td> 			<td> 			<p>181°57'39"</p> 			</td> 			<td> 			<p>51,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8638548,53</p> 			</td> 			<td> 			<p>537989,21</p> 			</td> 			<td> 			<p>272°30'26"</p> 			</td> 			<td> 			<p>68,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8638551,51</p> 			</td> 			<td> 			<p>537921,15</p> 			</td> 			<td> 			<p>1°19'54"</p> 			</td> 			<td> 			<p>52,49</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 241,06m<br> 			Área Total: 3.564,36m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 3.564,36m²<br>LOCALIDADE: Avenida Pau Brasil, nº 72<br>MUNICÍPIO: Teodoro Sampaio - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste</strong><br><strong>(m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8638603,99</td><td>537922,37</td><td>93°08'13"</td><td>68,71</td></tr>
+<tr><td>P-02</td><td>8638600,23</td><td>537990,98</td><td>181°57'39"</td><td>51,73</td></tr>
+<tr><td>P-03</td><td>8638548,53</td><td>537989,21</td><td>272°30'26"</td><td>68,13</td></tr>
+<tr><td>P-04</td><td>8638551,51</td><td>537921,15</td><td>1°19'54"</td><td>52,49</td></tr>
+<tr><td colspan="5">Perímetro: 241,06m<br>Área Total: 3.564,36m²</td></tr>
+</table>

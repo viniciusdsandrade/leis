@@ -42,6 +42,26 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO I</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p> <p>MUNICÍPIO: BURITIRAMA</p> <p>LOCALIDADE: CIGARRA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td colspan="2"> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td colspan="2"> <p>8808277,75</p> </td> <td> <p>647898,48</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td colspan="2"> <p>8808277,75</p> </td> <td> <p>647905,48</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td colspan="2"> <p>8808270,75</p> </td> <td> <p>647905,48</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td colspan="2"> <p>8808270,75</p> </td> <td> <p>647898,48</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="3"> <p>Perímetro = 28.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49.00m² - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: BURITIRAMA<br>LOCALIDADE: CIGARRA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8808277,75</td><td>647898,48</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8808277,75</td><td>647905,48</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8808270,75</td><td>647905,48</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8808270,75</td><td>647898,48</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="3">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO II</strong></p> <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p> <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO</p> <p>MUNICÍPIO: BURITIRAMA</p> <p>LOCALIDADE: CIGARRA</p> <p>DATUM: WGS-84</p> <p>MERIDIANO CENTRAL: 45º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td colspan="2"> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td colspan="2"> <p>8808407,49</p> </td> <td> <p>647753,46</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td colspan="2"> <p>8808407,49</p> </td> <td> <p>647760,46</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td colspan="2"> <p>8808400,49</p> </td> <td> <p>647760,46</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td colspan="2"> <p>8808400,49</p> </td> <td> <p>647753,46</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7.00m</p> </td> </tr> <tr> <td colspan="3"> <p>Perímetro = 28.00m</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td colspan="4"> <p>Área total = 49.00m² - 0.00490ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO<br>MUNICÍPIO: BURITIRAMA<br>LOCALIDADE: CIGARRA<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 45º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8808407,49</td><td>647753,46</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8808407,49</td><td>647760,46</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8808400,49</td><td>647760,46</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8808400,49</td><td>647753,46</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="3">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>

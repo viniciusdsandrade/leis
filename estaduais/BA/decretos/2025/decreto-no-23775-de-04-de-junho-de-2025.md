@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: São Francisco do Conde – Bahia<br> 			LOCALIDADE: Rua C, lote 40, Quadra 21, s/n, Jabequara da Areia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>548.823,2795</p> 			</td> 			<td> 			<p>8.602.410,0441</p> 			</td> 			<td> 			<p>250°17'46''</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>548.820,4551</p> 			</td> 			<td> 			<p>8.602.409,0326</p> 			</td> 			<td> 			<p>160°17'44"</p> 			</td> 			<td> 			<p>30,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>548.830,8321</p> 			</td> 			<td> 			<p>8.602.380,0579</p> 			</td> 			<td> 			<p>70°17'46"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>548.833,6565</p> 			</td> 			<td> 			<p>8.602.381,0694</p> 			</td> 			<td> 			<p>340°17'44"</p> 			</td> 			<td> 			<p>30,78</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 92,33m²<br> 			Perímetro: 67,55m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: São Francisco do Conde – Bahia<br>LOCALIDADE: Rua C, lote 40, Quadra 21, s/n, Jabequara da Areia</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>548.823,2795</td><td>8.602.410,0441</td><td>250°17'46''</td><td>3,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>548.820,4551</td><td>8.602.409,0326</td><td>160°17'44"</td><td>30,78</td></tr>
+<tr><td>V3</td><td>V4</td><td>548.830,8321</td><td>8.602.380,0579</td><td>70°17'46"</td><td>3,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>548.833,6565</td><td>8.602.381,0694</td><td>340°17'44"</td><td>30,78</td></tr>
+<tr><td colspan="6">Área: 92,33m²<br>Perímetro: 67,55m</td></tr>
+</table>

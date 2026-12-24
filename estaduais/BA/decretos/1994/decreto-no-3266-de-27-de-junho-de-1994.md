@@ -22,7 +22,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, nos Encargos Gerais do Estado/COCEPLAN/ Programas Especiais, na forma abaixo indicada, os custos do seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNID. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. CR$</p>   </td>   <td>   <p>VALOR DA REDUÇÃO CR$</p>   </td>  </tr>  <tr>   <td>   <p>22.01</p>   </td>   <td>   <p>07591831.949</p>   </td>   <td>   <p>4.5.12.41</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>32.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.12.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>32.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>32.000.000,00</p>   </td>   <td>   <p>32.000.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. CR$ | VALOR DA REDUÇÃO CR$ |
+| --- | --- | --- | --- | --- | --- |
+| 22.01 | 07591831.949 | 4.5.12.41 | 01 | 32.000.000,00 |  |
+|  |  | 4.5.12.41 | 00 |  | 32.000.000,00 |
+|  |  |  | TOTAL | 32.000.000,00 | 32.000.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de junho do ano em curso.
 

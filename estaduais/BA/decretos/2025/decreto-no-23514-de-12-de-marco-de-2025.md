@@ -47,4 +47,16 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 223,54m²<br> 			LOCALIDADE: Rua A, s/n, Bairro Valéria<br> 			MUNICÍPIO: Salvador - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8576357,747</p> 			</td> 			<td> 			<p>560732,234</p> 			</td> 			<td> 			<p>198°32'2''</p> 			</td> 			<td> 			<p>3,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8576354,272</p> 			</td> 			<td> 			<p>560731,069</p> 			</td> 			<td> 			<p>159°55'14''</p> 			</td> 			<td> 			<p>12,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8576342,380</p> 			</td> 			<td> 			<p>560735,416</p> 			</td> 			<td> 			<p>199°49'21''</p> 			</td> 			<td> 			<p>12,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8576330,229</p> 			</td> 			<td> 			<p>560731,036</p> 			</td> 			<td> 			<p>201°40'20''</p> 			</td> 			<td> 			<p>1,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8576328,470</p> 			</td> 			<td> 			<p>560730,337</p> 			</td> 			<td> 			<p>285°10'27''</p> 			</td> 			<td> 			<p>3,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8576329,314</p> 			</td> 			<td> 			<p>560727,225</p> 			</td> 			<td> 			<p>348°18'53''</p> 			</td> 			<td> 			<p>16,88</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8576345,845</p> 			</td> 			<td> 			<p>560723,806</p> 			</td> 			<td> 			<p>348°18'38''</p> 			</td> 			<td> 			<p>7,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-08</p> 			</td> 			<td> 			<p>8576353,211</p> 			</td> 			<td> 			<p>560722,282</p> 			</td> 			<td> 			<p>65°29'49''</p> 			</td> 			<td> 			<p>10,94</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 223,54m²<br> 			Perímetro: 69,70m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 223,54m²<br>LOCALIDADE: Rua A, s/n, Bairro Valéria<br>MUNICÍPIO: Salvador - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8576357,747</td><td>560732,234</td><td>198°32'2''</td><td>3,67</td></tr>
+<tr><td>P-02</td><td>8576354,272</td><td>560731,069</td><td>159°55'14''</td><td>12,66</td></tr>
+<tr><td>P-03</td><td>8576342,380</td><td>560735,416</td><td>199°49'21''</td><td>12,92</td></tr>
+<tr><td>P-04</td><td>8576330,229</td><td>560731,036</td><td>201°40'20''</td><td>1,89</td></tr>
+<tr><td>P-05</td><td>8576328,470</td><td>560730,337</td><td>285°10'27''</td><td>3,22</td></tr>
+<tr><td>P-06</td><td>8576329,314</td><td>560727,225</td><td>348°18'53''</td><td>16,88</td></tr>
+<tr><td>P-07</td><td>8576345,845</td><td>560723,806</td><td>348°18'38''</td><td>7,52</td></tr>
+<tr><td>P-08</td><td>8576353,211</td><td>560722,282</td><td>65°29'49''</td><td>10,94</td></tr>
+<tr><td colspan="5">Área Total: 223,54m²<br>Perímetro: 69,70m</td></tr>
+</table>

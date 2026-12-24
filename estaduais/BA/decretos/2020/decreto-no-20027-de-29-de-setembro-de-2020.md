@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			IMÓVEL: Estação Elevatória de Esgoto - AR9 - Área 1<br> 			MUNICÍPIO: Camaçari - Bahia<br> 			LOCALIDADE: Rua Paraty, Arembepe.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>       589.051,9900 </p> 			</td> 			<td> 			<p>8.588.950,6800</p> 			</td> 			<td> 			<p>44°25'08"</p> 			</td> 			<td> 			<p>     25,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>       589.069,4918 </p> 			</td> 			<td> 			<p>8.588.968,5404</p> 			</td> 			<td> 			<p>134°25'08"</p> 			</td> 			<td> 			<p>     41,75 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>       589.099,3111 </p> 			</td> 			<td> 			<p>8.588.939,3194</p> 			</td> 			<td> 			<p>224°25'08"</p> 			</td> 			<td> 			<p>     25,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>       589.081,8100 </p> 			</td> 			<td> 			<p>8.588.921,4600</p> 			</td> 			<td> 			<p>314°25'08"</p> 			</td> 			<td> 			<p>     41,75 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.043,98m²<br> 			Perímetro: 133,50m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>IMÓVEL: Estação Elevatória de Esgoto - AR9 - Área 1<br>MUNICÍPIO: Camaçari - Bahia<br>LOCALIDADE: Rua Paraty, Arembepe.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>589.051,9900</td><td>8.588.950,6800</td><td>44°25'08"</td><td>25,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>589.069,4918</td><td>8.588.968,5404</td><td>134°25'08"</td><td>41,75</td></tr>
+<tr><td>V3</td><td>V4</td><td>589.099,3111</td><td>8.588.939,3194</td><td>224°25'08"</td><td>25,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>589.081,8100</td><td>8.588.921,4600</td><td>314°25'08"</td><td>41,75</td></tr>
+<tr><td colspan="6">Área: 1.043,98m²<br>Perímetro: 133,50m</td></tr>
+</table>

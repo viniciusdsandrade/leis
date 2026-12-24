@@ -43,4 +43,14 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> 			IMÓVEL: Poço 10<br> 			MUNICÍPIO: Tucano - Bahia<br> 			LOCALIDADE: Fazenda Outeiro, Povoado Quererá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>520.171,875</p> 			</td> 			<td> 			<p>8.752.978,180</p> 			</td> 			<td> 			<p>10°00'57"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>520.175,353</p> 			</td> 			<td> 			<p>8.752.997,873</p> 			</td> 			<td> 			<p>280°01'03"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>520.155,658</p> 			</td> 			<td> 			<p>8.753.001,352</p> 			</td> 			<td> 			<p>190°00'60"</p> 			</td> 			<td> 			<p>16,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>520.152,832</p> 			</td> 			<td> 			<p>8.752.985,352</p> 			</td> 			<td> 			<p>100°00'44"</p> 			</td> 			<td> 			<p>3,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>520.156,021</p> 			</td> 			<td> 			<p>8.752.984,789</p> 			</td> 			<td> 			<p>123°32'59"</p> 			</td> 			<td> 			<p>9,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>520.163,849</p> 			</td> 			<td> 			<p>8.752.979,598</p> 			</td> 			<td> 			<p>100°01'10"</p> 			</td> 			<td> 			<p>8,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 371,66m²<br> 			Perímetro: 77,03m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Poço 10<br>MUNICÍPIO: Tucano - Bahia<br>LOCALIDADE: Fazenda Outeiro, Povoado Quererá</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>520.171,875</td><td>8.752.978,180</td><td>10°00'57"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>520.175,353</td><td>8.752.997,873</td><td>280°01'03"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>520.155,658</td><td>8.753.001,352</td><td>190°00'60"</td><td>16,25</td></tr>
+<tr><td>V4</td><td>V5</td><td>520.152,832</td><td>8.752.985,352</td><td>100°00'44"</td><td>3,24</td></tr>
+<tr><td>V5</td><td>V6</td><td>520.156,021</td><td>8.752.984,789</td><td>123°32'59"</td><td>9,39</td></tr>
+<tr><td>V6</td><td>V1</td><td>520.163,849</td><td>8.752.979,598</td><td>100°01'10"</td><td>8,15</td></tr>
+<tr><td colspan="6">Área: 371,66m²<br>Perímetro: 77,03m</td></tr>
+</table>

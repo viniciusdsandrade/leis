@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Área de Reservação de Água<br> MUNICÍPIO: Wenceslau Guimarães - Bahia<br> LOCALIDADE: Fazenda Dois Amigos, Povoado de Cocão</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8. 496.419,1489 </p> </td> <td> <p>433.785,3401</p> </td> <td> <p>301°08'15,1418"</p> </td> <td> <p>28,80</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8. 496.434,0427</p> </td> <td> <p>433.760,6869</p> </td> <td> <p>11°02'59,1778"</p> </td> <td> <p>17,83</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8. 496.451,5415</p> </td> <td> <p>433.764,1041</p> </td> <td> <p>126°55'15,6887"</p> </td> <td> <p>31,51</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8. 496.432,6113</p> </td> <td> <p>433.789,2975</p> </td> <td> <p>196°22'52,3156"</p> </td> <td> <p>14,03</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 448,19m²<br> Perímetro: 92,17m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Área de Reservação de Água<br>MUNICÍPIO: Wenceslau Guimarães - Bahia<br>LOCALIDADE: Fazenda Dois Amigos, Povoado de Cocão</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8. 496.419,1489</td><td>433.785,3401</td><td>301°08'15,1418"</td><td>28,80</td></tr>
+<tr><td>V2</td><td>V3</td><td>8. 496.434,0427</td><td>433.760,6869</td><td>11°02'59,1778"</td><td>17,83</td></tr>
+<tr><td>V3</td><td>V4</td><td>8. 496.451,5415</td><td>433.764,1041</td><td>126°55'15,6887"</td><td>31,51</td></tr>
+<tr><td>V4</td><td>V1</td><td>8. 496.432,6113</td><td>433.789,2975</td><td>196°22'52,3156"</td><td>14,03</td></tr>
+<tr><td colspan="6">Área: 448,19m²<br>Perímetro: 92,17m</td></tr>
+</table>

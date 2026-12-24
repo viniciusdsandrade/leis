@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estrutura de Apoio 01<br> 			MUNICÍPIO: Caetité – Bahia<br> 			LOCALIDADE: Rua 12 de Outubro, Bairro Lamarão (antiga Fazenda Lameirão)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>773.596,9010</p> 			</td> 			<td> 			<p>8.443.150,1759</p> 			</td> 			<td> 			<p>114°46'04"</p> 			</td> 			<td> 			<p>5,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>773.601,5542</p> 			</td> 			<td> 			<p>8.443.148,0290</p> 			</td> 			<td> 			<p>163°54'32"</p> 			</td> 			<td> 			<p>6,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>773.603,4720</p> 			</td> 			<td> 			<p>8.443.141,3807</p> 			</td> 			<td> 			<p>293°20'53"</p> 			</td> 			<td> 			<p>9,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>773.594,4219</p> 			</td> 			<td> 			<p>8.443.145,2873</p> 			</td> 			<td> 			<p> 26°53'25"</p> 			</td> 			<td> 			<p>5,48</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 40,37m²<br> 			Perímetro: 27,38m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estrutura de Apoio 01<br>MUNICÍPIO: Caetité – Bahia<br>LOCALIDADE: Rua 12 de Outubro, Bairro Lamarão (antiga Fazenda Lameirão)</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>773.596,9010</td><td>8.443.150,1759</td><td>114°46'04"</td><td>5,12</td></tr>
+<tr><td>V2</td><td>V3</td><td>773.601,5542</td><td>8.443.148,0290</td><td>163°54'32"</td><td>6,92</td></tr>
+<tr><td>V3</td><td>V4</td><td>773.603,4720</td><td>8.443.141,3807</td><td>293°20'53"</td><td>9,86</td></tr>
+<tr><td>V4</td><td>V1</td><td>773.594,4219</td><td>8.443.145,2873</td><td>26°53'25"</td><td>5,48</td></tr>
+<tr><td colspan="6">Área: 40,37m²<br>Perímetro: 27,38m</td></tr>
+</table>

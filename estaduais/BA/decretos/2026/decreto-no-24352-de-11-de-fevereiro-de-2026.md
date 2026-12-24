@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-03<br> 			MUNICÍPIO: Brumado - Bahia<br> 			LOCALIDADE: Rua Sabino Lourenço de Carvalho, s/n, Malhada Branca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>214.248,6138</p> 			</td> 			<td> 			<p>8.428.795,3531</p> 			</td> 			<td> 			<p>63°38'19''</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>214.257,5739</p> 			</td> 			<td> 			<p>8.428.799,7934</p> 			</td> 			<td> 			<p>172°21'50''</p> 			</td> 			<td> 			<p>45,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>214.263,5541</p> 			</td> 			<td> 			<p>8.428.755,1879</p> 			</td> 			<td> 			<p>243°39'58"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>214.254,5919</p> 			</td> 			<td> 			<p>8.428.750,7519</p> 			</td> 			<td> 			<p>352°21'57"</p> 			</td> 			<td> 			<p>45,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 426,23m²<br> 			Perímetro: 110,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-03<br>MUNICÍPIO: Brumado - Bahia<br>LOCALIDADE: Rua Sabino Lourenço de Carvalho, s/n, Malhada Branca</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>214.248,6138</td><td>8.428.795,3531</td><td>63°38'19''</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>214.257,5739</td><td>8.428.799,7934</td><td>172°21'50''</td><td>45,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>214.263,5541</td><td>8.428.755,1879</td><td>243°39'58"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>214.254,5919</td><td>8.428.750,7519</td><td>352°21'57"</td><td>45,00</td></tr>
+<tr><td colspan="6">Área: 426,23m²<br>Perímetro: 110,00m</td></tr>
+</table>

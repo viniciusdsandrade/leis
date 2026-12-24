@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Mata de São João - Bahia<br> LOCALIDADE: Fazenda Praia do Forte</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1 </p> </td> <td> <p>V2 </p> </td> <td> <p>8.611.230,311</p> </td> <td> <p>606.979,953</p> </td> <td> <p>152°21'47,0"</p> </td> <td> <p>52,16</p> </td> </tr> <tr> <td> <p>V2 </p> </td> <td> <p>V3 </p> </td> <td> <p>8.611.184,101</p> </td> <td> <p>607.004,149</p> </td> <td> <p>242°21'47,1"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V3 </p> </td> <td> <p>V4 </p> </td> <td> <p>8.611.183,637</p> </td> <td> <p>607.003,263</p> </td> <td> <p>332°21'47,0"</p> </td> <td> <p>52,16</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V1 </p> </td> <td> <p>8.611.229,847</p> </td> <td> <p>606.979,067</p> </td> <td> <p>62°21'47,0"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 52,16m²<br> Perímetro: 106,32m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Fazenda Praia do Forte</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.611.230,311</td><td>606.979,953</td><td>152°21'47,0"</td><td>52,16</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.611.184,101</td><td>607.004,149</td><td>242°21'47,1"</td><td>1,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.611.183,637</td><td>607.003,263</td><td>332°21'47,0"</td><td>52,16</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.611.229,847</td><td>606.979,067</td><td>62°21'47,0"</td><td>1,00</td></tr>
+<tr><td colspan="6">Área Total: 52,16m²<br>Perímetro: 106,32m</td></tr>
+</table>

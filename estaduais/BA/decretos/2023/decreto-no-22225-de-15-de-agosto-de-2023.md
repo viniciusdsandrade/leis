@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: 02 (dois) Reservatórios Elevados de Distribuição de 20m³ cada<br> 			MUNICÍPIO: Barreiras - Bahia<br> 			LOCALIDADE: Chácara Carolina </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>492.380,2279</p> 			</td> 			<td> 			<p>8.646.244,8466</p> 			</td> 			<td> 			<p>151°47'52"</p> 			</td> 			<td> 			<p>11,74 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>492.385,7769</p> 			</td> 			<td> 			<p>8.646.234,4987</p> 			</td> 			<td> 			<p>66°53'34"</p> 			</td> 			<td> 			<p>10,74 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>492.395,6572</p> 			</td> 			<td> 			<p>8.646.238,7145</p> 			</td> 			<td> 			<p>335°03'35"</p> 			</td> 			<td> 			<p>11,70 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>492.390,7244</p> 			</td> 			<td> 			<p>8.646.249,3217</p> 			</td> 			<td> 			<p>246°54'34"</p> 			</td> 			<td> 			<p>11,41 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 129,52m²<br> 			Perímetro: 45,59m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: 02 (dois) Reservatórios Elevados de Distribuição de 20m³ cada<br>MUNICÍPIO: Barreiras - Bahia<br>LOCALIDADE: Chácara Carolina</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>492.380,2279</td><td>8.646.244,8466</td><td>151°47'52"</td><td>11,74</td></tr>
+<tr><td>V2</td><td>V3</td><td>492.385,7769</td><td>8.646.234,4987</td><td>66°53'34"</td><td>10,74</td></tr>
+<tr><td>V3</td><td>V4</td><td>492.395,6572</td><td>8.646.238,7145</td><td>335°03'35"</td><td>11,70</td></tr>
+<tr><td>V4</td><td>V1</td><td>492.390,7244</td><td>8.646.249,3217</td><td>246°54'34"</td><td>11,41</td></tr>
+<tr><td colspan="6">Área: 129,52m²<br>Perímetro: 45,59m</td></tr>
+</table>

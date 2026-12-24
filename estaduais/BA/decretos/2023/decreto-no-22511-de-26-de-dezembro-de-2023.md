@@ -43,4 +43,16 @@ Sérgio Luís Lacerda Brito
 
 Secretário de Infraestrutura
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			ZONA 24<br> 			COORDENADAS - UTM</p> 			</td> 			 		</tr> 		<tr> 			<td colspan="6" rowspan="2"> 			<p>TABELA DE COORDENADAS, AZIMUTES E DISTÂNCIAS </p> 			</td> 			 		</tr> 		<tr> 			 		</tr> 		<tr> 			<td colspan="6"> 			<p>ÁREA 01</p> 			</td> 			 		</tr> 		<tr> 			<td colspan="2"> 			<p>LADOS</p> 			</td> 			<td rowspan="2"> 			<p>COORD. NORTE<br> 			 (m)</p> 			</td> 			<td rowspan="2"> 			<p>COORD. ESTE<br> 			(m)</p> 			</td> 			<td rowspan="2"> 			<p>AZIMUTE</p> 			</td> 			<td rowspan="2"> 			<p>DISTÂNCIA<br> 			(m)</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>VÉRTICE</p> 			</td> 			<td> 			<p>VÉRTICE</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.578.792,350</p> 			</td> 			<td> 			<p>516.822,050</p> 			</td> 			<td> 			<p>28°44'56,35''</p> 			</td> 			<td> 			<p>67,010</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.578.851,100</p> 			</td> 			<td> 			<p>516.854,280</p> 			</td> 			<td> 			<p>123°48' 28,26''</p> 			</td> 			<td> 			<p>116,030</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.578.786,540</p> 			</td> 			<td> 			<p>516.950,690</p> 			</td> 			<td> 			<p>208°23' 34,87''</p> 			</td> 			<td> 			<p>69,820</p> 			</td> 			 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.578.725,120</p> 			</td> 			<td> 			<p>516.917,490</p> 			</td> 			<td> 			<p>305°09' 42,10''</p> 			</td> 			<td> 			<p>116,740</p> 			</td> 			 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 369,6002m<br> 			Área Total: 7.919,4086m²</p> 			</td> 			 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>ZONA 24<br>COORDENADAS - UTM</td></tr>
+<tr><td colspan="6" rowspan="2">TABELA DE COORDENADAS, AZIMUTES E DISTÂNCIAS</td></tr>
+<tr></tr>
+<tr><td colspan="6">ÁREA 01</td></tr>
+<tr><td colspan="2">LADOS</td><td rowspan="2">COORD. NORTE<br>(m)</td><td rowspan="2">COORD. ESTE<br>(m)</td><td rowspan="2">AZIMUTE</td><td rowspan="2">DISTÂNCIA<br>(m)</td></tr>
+<tr><td>VÉRTICE</td><td>VÉRTICE</td></tr>
+<tr><td>1</td><td>2</td><td>8.578.792,350</td><td>516.822,050</td><td>28°44'56,35''</td><td>67,010</td></tr>
+<tr><td>2</td><td>3</td><td>8.578.851,100</td><td>516.854,280</td><td>123°48' 28,26''</td><td>116,030</td></tr>
+<tr><td>3</td><td>4</td><td>8.578.786,540</td><td>516.950,690</td><td>208°23' 34,87''</td><td>69,820</td></tr>
+<tr><td>4</td><td>1</td><td>8.578.725,120</td><td>516.917,490</td><td>305°09' 42,10''</td><td>116,740</td></tr>
+<tr><td colspan="6">Perímetro: 369,6002m<br>Área Total: 7.919,4086m²</td></tr>
+</table>

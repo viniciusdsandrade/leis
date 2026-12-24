@@ -17,7 +17,9 @@ PORTARIA Nº 00322548 DE 01 DE SETEMBRO DE 2021
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL,** no uso de suas atribuições e tendo em vista o disposto no(a) art.13 da Lei nº 13.471, de 30 de dezembro de 2015, resolve reconhecer Estabilidade Econômica, calculado sobre o valor do símbolo, ao(s) servidor(es) abaixo relacionado(s) pertencente(s) ao Quadro de Pessoal da(o) CASA CIVIL.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Processo</p> 			</td> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 			<td> 			<p>Data Aquisição Direito</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0100060033590</p> 			</td> 			<td> 			<p>14171693</p> 			</td> 			<td> 			<p><strong> VALTERCIO SOARES DA CRUZ</strong></p> 			</td> 			<td> 			<p>30.12.2015</p> 			</td> 			<td> 			<p> DAS-3</p> 			</td> 			<td> 			<p>30.12.2015</p> 			</td> 		</tr> 	</tbody> </table>
+| Processo | Matrícula | Nome | Data Início | Símbolo | Data Aquisição Direito |
+| --- | --- | --- | --- | --- | --- |
+| 0100060033590 | 14171693 | **VALTERCIO SOARES DA CRUZ** | 30.12.2015 | DAS-3 | 30.12.2015 |
 
 CARLOS MELLO
 

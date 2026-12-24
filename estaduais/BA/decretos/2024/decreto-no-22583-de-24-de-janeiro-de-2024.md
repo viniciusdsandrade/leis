@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 17.736,46m²<br> 			LOCALIDADE: Rua Homero Abade, s/n<br> 			MUNICÍPIO: Caraíbas - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8371552,97</p> 			</td> 			<td> 			<p>256593,85</p> 			</td> 			<td> 			<p>90[º]55'47''</p> 			</td> 			<td> 			<p>130,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8371550,85</p> 			</td> 			<td> 			<p>256724,48</p> 			</td> 			<td> 			<p>183[º]49'23''</p> 			</td> 			<td> 			<p>136,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8371414,97</p> 			</td> 			<td> 			<p>256715,40</p> 			</td> 			<td> 			<p>269[º]03'44''</p> 			</td> 			<td> 			<p>126,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8371412,90</p> 			</td> 			<td> 			<p>256588,93</p> 			</td> 			<td> 			<p>2[º]00'42''</p> 			</td> 			<td> 			<p>140,16</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 533,47m<br> 			Área Total: 17.736,46m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 17.736,46m²<br>LOCALIDADE: Rua Homero Abade, s/n<br>MUNICÍPIO: Caraíbas - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8371552,97</td><td>256593,85</td><td>90[º]55'47''</td><td>130,65</td></tr>
+<tr><td>P-02</td><td>8371550,85</td><td>256724,48</td><td>183[º]49'23''</td><td>136,18</td></tr>
+<tr><td>P-03</td><td>8371414,97</td><td>256715,40</td><td>269[º]03'44''</td><td>126,49</td></tr>
+<tr><td>P-04</td><td>8371412,90</td><td>256588,93</td><td>2[º]00'42''</td><td>140,16</td></tr>
+<tr><td colspan="5">Perímetro: 533,47m<br>Área Total: 17.736,46m²</td></tr>
+</table>

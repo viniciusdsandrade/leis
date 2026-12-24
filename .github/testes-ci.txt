@@ -50,6 +50,7 @@ test_numeracao_word.py
 test_paginas_site.py
 test_palavras_coladas.py
 test_planilha_word.py
+test_tabela_enxuta.py
 test_tabela_trocada.py
 test_uso_privado.py
 test_colunas_pdf.py

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto D - EEE - D<br> 			MUNICÍPIO: Inhambupe - BA<br> 			LOCALIDADE: Sítio Rodrigues</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>570.539,20</p> 			</td> 			<td> 			<p>8.695.387,53</p> 			</td> 			<td> 			<p>38,30</p> 			</td> 			<td> 			<p>94°56'33"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>570.577,36</p> 			</td> 			<td> 			<p>8.695.384,23</p> 			</td> 			<td> 			<p>15,80</p> 			</td> 			<td> 			<p>184°56'18"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>570.576,00</p> 			</td> 			<td> 			<p>8.695.368,49</p> 			</td> 			<td> 			<p>38,30</p> 			</td> 			<td> 			<p>274°55'39"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>570.537,84</p> 			</td> 			<td> 			<p>8.695.371,78</p> 			</td> 			<td> 			<p>15,81</p> 			</td> 			<td> 			<p>04°56'07"</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 605,31m²<br> 			Perímetro: 108,21m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto D - EEE - D<br>MUNICÍPIO: Inhambupe - BA<br>LOCALIDADE: Sítio Rodrigues</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Dist. (m)</td><td>Azimute</td></tr>
+<tr><td>V1</td><td>V2</td><td>570.539,20</td><td>8.695.387,53</td><td>38,30</td><td>94°56'33"</td></tr>
+<tr><td>V2</td><td>V3</td><td>570.577,36</td><td>8.695.384,23</td><td>15,80</td><td>184°56'18"</td></tr>
+<tr><td>V3</td><td>V4</td><td>570.576,00</td><td>8.695.368,49</td><td>38,30</td><td>274°55'39"</td></tr>
+<tr><td>V4</td><td>V1</td><td>570.537,84</td><td>8.695.371,78</td><td>15,81</td><td>04°56'07"</td></tr>
+<tr><td colspan="6">Área: 605,31m²<br>Perímetro: 108,21m</td></tr>
+</table>

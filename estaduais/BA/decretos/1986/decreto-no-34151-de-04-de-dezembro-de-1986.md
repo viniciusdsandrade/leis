@@ -56,4 +56,248 @@ DEPARTAMENTO DO TESOURO
 
 SUBCONTAS DO SISTEMA DE CAIXA ÚNICO DO ESTADO
 
-<table> <tbody> <tr> <td> <p>Nº DE CONTA</p> </td> <td> <p>DENOMINAÇÃO</p> </td> </tr> <tr> <td>  </td> <td> <p>CONTAS ESPECIAIS DO TESOURO</p> </td> </tr> <tr> <td> <p>730.002-2</p> </td> <td> <p>PESSOAL DEVOLUÇÃO</p> </td> </tr> <tr> <td> <p>730.003-0</p> </td> <td> <p>RESTOS A PAGAR</p> </td> </tr> <tr> <td> <p>730.004-9</p> </td> <td> <p>DEPOSITOS DE CAUÇÕES</p> </td> </tr> <tr> <td> <p>730.005-7</p> </td> <td> <p>RESTITUIÇÃO VALORES DE TERCEIROS</p> </td> </tr> <tr> <td> <p>730.006-5</p> </td> <td> <p>RECEITAS DE TERRENOS DO BEIRU</p> </td> </tr> <tr> <td> <p>730.007-3</p> </td> <td> <p>RECEITAS TERRENOS LIBERDADE</p> </td> </tr> <tr> <td> <p>730.010-3</p> </td> <td> <p>RESERVA P/AUMENTO CAPITAL BANEB</p> </td> </tr> <tr> <td>  </td> <td> <p>ENCARGOS GEMUS DO ESTADO</p> </td> </tr> <tr> <td> <p>756.013-0</p> </td> <td> <p>SEPLANTEC - PROGR. ESPECIAIS</p> </td> </tr> <tr> <td> <p>756.014-8</p> </td> <td> <p>DEPAT - TRANSF. MUNICÍPIOS</p> </td> </tr> <tr> <td> <p>756.016-4</p> </td> <td> <p>DEPAT - OUTROS ENCARGOS</p> </td> </tr> <tr> <td> <p>763.999-2</p> </td> <td> <p>ENCARGOS GERAIS ESTADO</p> </td> </tr> <tr> <td> <p>764.001-0</p> </td> <td> <p>RETENÇÃO BANCO DE BOSTON I</p> </td> </tr> <tr> <td> <p>764.003-6</p> </td> <td> <p>PAG.ENCARGOS DIVIDA MOBILIÁRIA</p> </td> </tr> <tr> <td> <p>764.004-4</p> </td> <td> <p>SEPLANTEC - PROG. ESPECIAIS</p> </td> </tr> <tr> <td> <p>764.005-2</p> </td> <td> <p>DEPAT - TRANSF. MUNICÍPIOS</p> </td> </tr> <tr> <td> <p>764.006-0</p> </td> <td> <p>DEPAT - OUTROS ENCARGOS</p> </td> </tr> <tr> <td>  </td> <td> <p>GABINETE DO GOVERNADOR</p> </td> </tr> <tr> <td> <p>760.000-0</p> </td> <td> <p>CASA CIVIL</p> </td> </tr> <tr> <td> <p>772.999-1</p> </td> <td> <p>CASA CIVIL</p> </td> </tr> <tr> <td> <p>773.000-4</p> </td> <td> <p>CASA CIVIL</p> </td> </tr> <tr> <td> <p>760.001-8</p> </td> <td> <p>CASA MILITAR</p> </td> </tr> <tr> <td> <p>773.999-7</p> </td> <td> <p>CASA MILITAR</p> </td> </tr> <tr> <td> <p>774.001-8</p> </td> <td> <p>CASA MILITAR</p> </td> </tr> <tr> <td> <p>750.000-5</p> </td> <td> <p>DEP. DAS MUNICIPALIDADES</p> </td> </tr> <tr> <td> <p>750.006-4</p> </td> <td> <p>ISF - DEP.MUNICIPALIDADES</p> </td> </tr> <tr> <td> <p>768.999-0</p> </td> <td> <p>DEPART. DAS MUNICIPALIDADES</p> </td> </tr> <tr> <td> <p>769.000-9</p> </td> <td> <p>DM - INSP. SETORIAL FINANÇAS</p> </td> </tr> <tr> <td> <p>769.001-7</p> </td> <td> <p>DEPART. DAS MUNICIPALIDADES</p> </td> </tr> <tr> <td>  </td> <td> <p>GOVERNADORIA</p> </td> </tr> <tr> <td> <p>749.999-6</p> </td> <td> <p>GABINETE DO VICE GOVERNADOR</p> </td> </tr> <tr> <td> <p>750.004-8</p> </td> <td> <p>GABINETE DO VICE GOVERNADOR</p> </td> </tr> <tr> <td> <p>772.000-5</p> </td> <td> <p>GABINETE VICE GOVERNADOR</p> </td> </tr> <tr> <td> <p>772.001-7</p> </td> <td> <p>GABINETE VICE GOVERNADOR</p> </td> </tr> <tr> <td> <p>750.003-0</p> </td> <td> <p>PROC. GERAL DO ESTADO</p> </td> </tr> <tr> <td> <p>770.999-0</p> </td> <td> <p>PROCURADORIA GERAL DO ESTADO</p> </td> </tr> <tr> <td> <p>771.000-0</p> </td> <td> <p>PROCURADORIA GERAL DO ESTADO</p> </td> </tr> <tr> <td>  </td> <td> <p>MINISTÉRIO PÚBLICO</p> </td> </tr> <tr> <td> <p>761.999-6</p> </td> <td> <p>PROCURADORIA GERAL DA JUSTIÇA</p> </td> </tr> <tr> <td> <p>762.000-0</p> </td> <td> <p>GAB. PROCURADORIA GERAL DA JUSTIÇA</p> </td> </tr> <tr> <td> <p>762.001-9</p> </td> <td> <p>PROCURADORIA GERAL DA JUSTIÇA</p> </td> </tr> <tr> <td> <p>762.002-7</p> </td> <td> <p>PGJ - CORREGEDORIA GERAL</p> </td> </tr> <tr> <td> <p>762.003-5</p> </td> <td> <p>PGJ - SECRETARIA DO M. PÚBLICO</p> </td> </tr> <tr> <td> <p>762.004-7</p> </td> <td> <p>MP – PGJ - ASPLAN</p> </td> </tr> <tr> <td> <p>774.999-2</p> </td> <td> <p>PROC. GERAL DA JUSTIÇA</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DE ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>767.999-4</p> </td> <td> <p>SECRETARIA DE ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>768.001-1</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>768.002-0</p> </td> <td> <p>INSPETORIA SETORIAL DE FINANCAS</p> </td> </tr> <tr> <td> <p>768.003-8</p> </td> <td> <p>SERVIÇO DE ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>768.004-6</p> </td> <td> <p>DEPARTAMENTO DE PESSOAL</p> </td> </tr> <tr> <td> <p>768.005-4</p> </td> <td> <p>DEPARTAMENTO DE MATERIAL</p> </td> </tr> <tr> <td> <p>768.006-2</p> </td> <td> <p>DEPARTAMENTO DE PATRIMONIO</p> </td> </tr> <tr> <td> <p>768.007-0</p> </td> <td> <p>DEPARTAMENTO ENCARGOS AUXILIARES</p> </td> </tr> <tr> <td> <p>768.008-9</p> </td> <td> <p>CENTRO DE PROCESSAMENTO DE DADOS</p> </td> </tr> <tr> <td> <p>768.009-7</p> </td> <td> <p>CENTRO PREV. PERICIAIS ACOMP. MÉDICOS</p> </td> </tr> <tr> <td> <p>768.010-0</p> </td> <td> <p>GABINETE DO SECRETARIO</p> </td> </tr> <tr> <td> <p>768.011-9</p> </td> <td> <p>COORD. DESENV. ATIVIDADES ESPECIAIS</p> </td> </tr> <tr> <td> <p>768.014-3</p> </td> <td> <p>SAEB/AS - PESSOAL</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DA ACRICULTURA</p> </td> </tr> <tr> <td> <p>747.999-5</p> </td> <td> <p>SECRETARIA DA AGRICULTURA</p> </td> </tr> <tr> <td> <p>748.000-4</p> </td> <td> <p>GABINETE DO SECRETARIO</p> </td> </tr> <tr> <td> <p>748.001-2</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>748.002-0</p> </td> <td> <p>INSPETORIA SETORIAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>748.003-9</p> </td> <td> <p>SERVIÇO DE ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>748.009-8</p> </td> <td> <p>SEAGRI/SA - PESSOAL</p> </td> </tr> <tr> <td> <p>748.207-4</p> </td> <td> <p>SERVIÇOS DE PARQUES E EVENTOS</p> </td> </tr> <tr> <td> <p>748.208-2</p> </td> <td> <p>COORD. PROGR. ESP. DESENVOLVIMENTO</p> </td> </tr> <tr> <td> <p>748.209-0</p> </td> <td> <p>COORD. DESENVOLVIMENTO AGRARIO</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DA COMUNICACAO SOCIAL</p> </td> </tr> <tr> <td> <p>757.999-0</p> </td> <td> <p>SECRETARIA COMUNICAÇÃO SOCIAL</p> </td> </tr> <tr> <td> <p>758.000-9</p> </td> <td> <p>GABINETE DO SECRETARIO</p> </td> </tr> <tr> <td> <p>758.003-3</p> </td> <td> <p>INSPETORIA SETORIAL FINANÇAS</p> </td> </tr> <tr> <td> <p>758.004-1</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>758.005-0</p> </td> <td> <p>SERVIÇO DE ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>758.006-8</p> </td> <td> <p>SECOM/SA - PESSOAL</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DA EDUCACAO E CULTURA</p> </td> </tr> <tr> <td> <p>743.999-3</p> </td> <td> <p>SECRETARIA EDUCACAO E CULTURA</p> </td> </tr> <tr> <td> <p>744.000-2</p> </td> <td> <p>GABINETE DO SECRETARIO</p> </td> </tr> <tr> <td> <p>744.001-0</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>744.002-9</p> </td> <td> <p>INSPETORIA SETORIAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>744.003-7</p> </td> <td> <p>SUPERINTENDENCIA DE ADMINITRAÇÃO</p> </td> </tr> <tr> <td> <p>744.007-0</p> </td> <td> <p>DEP. EDUCAÇAO FÍSICA E RECREAÇÃO</p> </td> </tr> <tr> <td> <p>744.008-8</p> </td> <td> <p>CONSELHO ESTADUAL DE EDUCAÇÃO</p> </td> </tr> <tr> <td> <p>744.010-0</p> </td> <td> <p>CONSELHO ESTADUAL DE CULTURA</p> </td> </tr> <tr> <td> <p>744.013-4</p> </td> <td> <p>DEP. EDUCAÇAO CONTINUADA</p> </td> </tr> <tr> <td> <p>744.020-7</p> </td> <td> <p>DEP. EDUCAÇAO 1 e 2 GRAUS</p> </td> </tr> <tr> <td> <p>744.021-5</p> </td> <td> <p>GAB. SUPERINT. EDUCAÇÃO E CULTURA</p> </td> </tr> <tr> <td> <p>744.022-3</p> </td> <td> <p>SEC/SA - SALARIO EDUCAÇÃO</p> </td> </tr> <tr> <td> <p>744.023-1</p> </td> <td> <p>SEC/DEPSG - SALARIO EDUCAÇÃO</p> </td> </tr> <tr> <td> <p>744.024-0</p> </td> <td> <p>SEC/ASPLAN - SALARIO EDUCAÇÃO</p> </td> </tr> <tr> <td> <p>744.025-8</p> </td> <td> <p>SEC/DEC. SALARIO EDUCAÇÃO</p> </td> </tr> <tr> <td> <p>744.026-5</p> </td> <td> <p>SEC/SUPEC - PTA MEC</p> </td> </tr> <tr> <td> <p>744.027-7</p> </td> <td> <p>SEC/DEC. PTA MEC</p> </td> </tr> <tr> <td> <p>744.028-2</p> </td> <td> <p>SEC/DEPSG - PTA MEC</p> </td> </tr> <tr> <td> <p>744.023-0</p> </td> <td> <p>SEC/ASPLAN - PTA MEC</p> </td> </tr> <tr> <td> <p>744.030-7</p> </td> <td> <p>SEC/DEFRE - PTA MEC</p> </td> </tr> <tr> <td> <p>744.031-2</p> </td> <td> <p>SEC/SUPEC - SALARIO EDUCAÇÃO</p> </td> </tr> <tr> <td> <p>744.032-0</p> </td> <td> <p>SEC/SAE - PROMUNIC. SAL. EDUCACÃO</p> </td> </tr> <tr> <td> <p>744.033-9</p> </td> <td> <p>SEC/ASPLAN – PRODASEC - SAL. EDUCAÇÃO</p> </td> </tr> <tr> <td> <p>744.034-7</p> </td> <td> <p>SEC/ASPLAN – PRODASEC – PTA</p> </td> </tr> <tr> <td> <p>744.035-5</p> </td> <td> <p>SEC/SUPEC – FAES - SURES</p> </td> </tr> <tr> <td> <p>744.036-3</p> </td> <td> <p>SEC/ASPLAN - PAER/SERRA DA PIPOCA</p> </td> </tr> <tr> <td> <p>744.037-1</p> </td> <td> <p>SEC/SUPEC – GTPE - BNH</p> </td> </tr> <tr> <td> <p>744.038-0</p> </td> <td> <p>SEC/SUPEC – GTPE - FAZ</p> </td> </tr> <tr> <td> <p>744.234-0</p> </td> <td> <p>SEC/GASEC/PROGR. EDUCAÇÃO RURAL</p> </td> </tr> <tr> <td> <p>744.235-8</p> </td> <td> <p>SEC/SA - PESSOAL</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DA FAZENDA</p> </td> </tr> <tr> <td> <p>741.999-2</p> </td> <td> <p>SECRETARIA DA FAZENDA</p> </td> </tr> <tr> <td> <p>742.000-1</p> </td> <td> <p>GABINETE DO SECRETARIO</p> </td> </tr> <tr> <td> <p>742.001-0</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>742.002-8</p> </td> <td> <p>INSPETORIA SETORIAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>742.004-4</p> </td> <td> <p>SUPERINTENDÊNCIA DE ADMINISTRACÃO</p> </td> </tr> <tr> <td> <p>742.005-2</p> </td> <td> <p>COORD. PROGRAMAÇÃO FINANCEIRA</p> </td> </tr> <tr> <td> <p>742.006-0</p> </td> <td> <p>DEPARTAMENTO DE INFORMÁTICA</p> </td> </tr> <tr> <td> <p>742.007-9</p> </td> <td> <p>DEP. INSPECAO CONTROLE E ORIENTAÇÃO</p> </td> </tr> <tr> <td> <p>742.008-7</p> </td> <td> <p>PROCURADORIA FISCAL</p> </td> </tr> <tr> <td> <p>742.009-5</p> </td> <td> <p>DEP. ADMINISTRAÇÃO TRIBUTARIA</p> </td> </tr> <tr> <td> <p>742.010-9</p> </td> <td> <p>INSPETORIA GERAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>742.011-7</p> </td> <td> <p>DEPARTAMENTO DO TESOURO</p> </td> </tr> <tr> <td> <p>742.012-5</p> </td> <td> <p>CONSELHO DA FAZENDA ESTADUAL</p> </td> </tr> <tr> <td> <p>742.013-3</p> </td> <td> <p>CISFE</p> </td> </tr> <tr> <td> <p>742.014-1</p> </td> <td> <p>SF/DEREF SALVADOR</p> </td> </tr> <tr> <td> <p>742.015-0</p> </td> <td> <p>SF/DEREF SIMÕES FILHO</p> </td> </tr> <tr> <td> <p>742.016-8</p> </td> <td> <p>SF/DEREF CRUZ DAS ALMAS</p> </td> </tr> <tr> <td> <p>742.018-4</p> </td> <td> <p>SF/DEREF FEIRA DE SANTANA</p> </td> </tr> <tr> <td> <p>742.019-2</p> </td> <td> <p>SF/DEREF ALAGOINHAS</p> </td> </tr> <tr> <td> <p>742.021-4</p> </td> <td> <p>SF/DEREF JEQUIÉ</p> </td> </tr> <tr> <td> <p>742.022-2</p> </td> <td> <p>SF/DEREF ILHÉUS</p> </td> </tr> <tr> <td> <p>742.023-0</p> </td> <td> <p>SF/DEREF JACOBINA</p> </td> </tr> <tr> <td> <p>742.024-9</p> </td> <td> <p>SF/DEREF JUAZEIRO</p> </td> </tr> <tr> <td> <p>742.025-7</p> </td> <td> <p>SF/DEREF VITORIA DA CONQUISTA</p> </td> </tr> <tr> <td> <p>742.026-5</p> </td> <td> <p>SF/DEREF SEABRA</p> </td> </tr> <tr> <td> <p>742.027-3</p> </td> <td> <p>SF/DEREF ITAMARAJU</p> </td> </tr> <tr> <td> <p>742.028-1</p> </td> <td> <p>SF/DEREF GOVERNADOR BALBINO</p> </td> </tr> <tr> <td> <p>742.029-0</p> </td> <td> <p>SF/DELEGACIA ESPECIAL</p> </td> </tr> <tr> <td> <p>742.030-3</p> </td> <td> <p>SF/DEREF GUANAMBI</p> </td> </tr> <tr> <td> <p>742.031-1</p> </td> <td> <p>SF/AUDITORIA GERAL DO ESTADO</p> </td> </tr> <tr> <td> <p>742.032-0</p> </td> <td> <p>SF/AS- PESSOAL</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DA INDÚSTRIA, COMÉRCIO E TURISMO</p> </td> </tr> <tr> <td> <p>739.999-1</p> </td> <td> <p>SECRETARIA IND. COMÉRCIO E TURISMO</p> </td> </tr> <tr> <td> <p>740.000-0</p> </td> <td> <p>GABINETE DO SECRETARIO</p> </td> </tr> <tr> <td> <p>740.001-9</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>740.002-7</p> </td> <td> <p>INSPETORIA SETORIAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>740.003-5</p> </td> <td> <p>SERVIÇO DE ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>740.007-8</p> </td> <td> <p>DEPARTAMENTO IND. E COMÉRCIO</p> </td> </tr> <tr> <td> <p>740.010-8</p> </td> <td> <p>CONSELHO DESENVOLV. INDUSTRIAL</p> </td> </tr> <tr> <td> <p>740.016-7</p> </td> <td> <p>DEP. PROMOÇÃO E INVESTIMENTO</p> </td> </tr> <tr> <td> <p>740.209-7</p> </td> <td> <p>SICT/SA - PESSOAL</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DA JUSTIÇA</p> </td> </tr> <tr> <td> <p>737.999-0</p> </td> <td> <p>SECRETARIA DA JUSTIÇA</p> </td> </tr> <tr> <td> <p>738.000-0</p> </td> <td> <p>GABINETE DO SECRETARIO</p> </td> </tr> <tr> <td> <p>738.001-8</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>738.003-4</p> </td> <td> <p>INSPETORIA SETORÍAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>738.004-2</p> </td> <td> <p>SERVIÇO DE ADMINISTRAÇÃO </p> </td> </tr> <tr> <td> <p>738.005-0</p> </td> <td> <p>SERVIÇO ADMINISTRAÇÃO JUSTIÇA </p> </td> </tr> <tr> <td> <p>738.006-9</p> </td> <td> <p>DEPARTAMENTO DE ASSUNTOS PENAIS</p> </td> </tr> <tr> <td> <p>738.007-7</p> </td> <td> <p>CONSELHO PENITENCIÁRIO</p> </td> </tr> <tr> <td> <p>738.008-5</p> </td> <td> <p>COORDENAÇÃO ASSISTÊNCIA JUDICIARIA </p> </td> </tr> <tr> <td> <p>738.221-5</p> </td> <td> <p>PRESIDIO DE SALVADOR </p> </td> </tr> <tr> <td> <p>738.222-3</p> </td> <td> <p>MANICÔMIO JUDICIÁIO</p> </td> </tr> <tr> <td> <p>738.225-8</p> </td> <td> <p>SJ/SA - PESSOAL</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DAS MINAS E ENERGIA</p> </td> </tr> <tr> <td> <p>733.999-9</p> </td> <td> <p>SECRETARIA DAS MINAS E ENERGIA</p> </td> </tr> <tr> <td> <p>734.000-8</p> </td> <td> <p>GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td> <p>734.002-4</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>734.003-2</p> </td> <td> <p>INSPETORIA SETORIAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>734.004-0</p> </td> <td> <p>SERVIÇO DE ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>734.005-9</p> </td> <td> <p>COORDENAÇÃO PRODUÇÃO MINERAL</p> </td> </tr> <tr> <td> <p>734.006-7</p> </td> <td> <p>COORDENAÇÃO DE ENERGIA</p> </td> </tr> <tr> <td> <p>734.007-5</p> </td> <td> <p>SME/SA-PESSOAL</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DO PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</p> </td> </tr> <tr> <td> <p>755.999-9</p> </td> <td> <p>SECRETARIA PLANEJ. CIÊNCIA E TECNOLOGIA</p> </td> </tr> <tr> <td> <p>756.000-8</p> </td> <td> <p>GABINETE DO SECRETÁIO</p> </td> </tr> <tr> <td> <p>756.002-4</p> </td> <td> <p>ASSESSORIA OE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>756.003-2</p> </td> <td> <p>INSPETORIA SETORIAL DE FINANCAS</p> </td> </tr> <tr> <td> <p>756.004-0</p> </td> <td> <p>SERVIÇO DE ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>756.005-2</p> </td> <td> <p>COORDENACAO AÇÃO REGIONAL</p> </td> </tr> <tr> <td> <p>756.006-7</p> </td> <td> <p>COORDENACAO DE ORÇAMENTO</p> </td> </tr> <tr> <td> <p>756.007-9</p> </td> <td> <p>COORD. CIÊNCIA E TECNOLOGIA</p> </td> </tr> <tr> <td> <p>756.008-3</p> </td> <td> <p>CONSELHO ESTADUAL PROTEÇÃO AMBIENTAL</p> </td> </tr> <tr> <td> <p>756.010-5</p> </td> <td> <p>COORDENAÇÃO DE PROGRAMAÇÃO</p> </td> </tr> <tr> <td> <p>756.011-3</p> </td> <td> <p>COORDENAÇÃO DE ACOMPANHAMENTO</p> </td> </tr> <tr> <td> <p>756.017-2</p> </td> <td> <p>SEPLANTEC/SA - PESSOAL</p> </td> </tr> <tr> <td> <p>756.018-0</p> </td> <td> <p>SEPLANTEC - COMCITEC</p> </td> </tr> <tr> <td> <p>756.315-9</p> </td> <td> <p>SEPLANTEC - ENCARGOS GERAIS</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DO SANEAMENTO E RECURSOS HÍDRICOS</p> </td> </tr> <tr> <td> <p>745.999-4</p> </td> <td> <p>SECRETARIA DO SANEAMENTO E REC.HÍDRICOS</p> </td> </tr> <tr> <td> <p>746.000-3</p> </td> <td> <p>GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td> <p>746.001-1</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>746.002-0</p> </td> <td> <p>INSPETORIA SETORIAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>746.003-8</p> </td> <td> <p>SERVIÇO DE ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>746.006-2</p> </td> <td> <p>SUPERINTENDÊNCIA DE ENGENHARIA</p> </td> </tr> <tr> <td> <p>746.007-0</p> </td> <td> <p>SUPERINTENDÊNCIA DE CONTROLE GERENCIAL</p> </td> </tr> <tr> <td> <p>746.008-9</p> </td> <td> <p>SSRH/SA - PESSOAL</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DA SAÚDE</p> </td> </tr> <tr> <td> <p>731.999-8</p> </td> <td> <p>SECRETARIA DA SAÚDE</p> </td> </tr> <tr> <td> <p>732.001-5</p> </td> <td> <p>GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td> <p>732.002-3</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>732.003-1</p> </td> <td> <p>INSPETORIA SETORIAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>732.004-0</p> </td> <td> <p>SERVIÇO DE ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>732.005-8</p> </td> <td> <p>SERVIÇO DE VIGILANCIA SANITAÁIA</p> </td> </tr> <tr> <td> <p>732.007-4</p> </td> <td> <p>CENTRO DE INFORMAÇAÕ DE SAÚDE</p> </td> </tr> <tr> <td> <p>732.009-0</p> </td> <td> <p>COMISSÃO INTERMINISTERIAL DE SAÚDE</p> </td> </tr> <tr> <td> <p>732.010-4</p> </td> <td> <p>SS/SA - PESSOAL</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DA SEGURANÇA PÚBLICA</p> </td> </tr> <tr> <td> <p>751.999-7</p> </td> <td> <p>SECRETARIA DA SEGURANÇA PÚBLICA</p> </td> </tr> <tr> <td> <p>752.001-4</p> </td> <td> <p>GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td> <p>752.002-2</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>752.003-0</p> </td> <td> <p>INSPETORIA SETORIAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>752.004-9</p> </td> <td> <p>SUPERINTENDÊNCIA ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>752.005-7</p> </td> <td> <p>GAB. SUP. POLÍCIA CIVIL </p> </td> </tr> <tr> <td> <p>752.006-5</p> </td> <td> <p>CORREGEDORIA DA POLÍCIA CIVIL </p> </td> </tr> <tr> <td> <p>752.007-3</p> </td> <td> <p>ACADEMIA DE POLÍCIA CIVIL </p> </td> </tr> <tr> <td> <p>752.008-1</p> </td> <td> <p>SERVIÇO MÉDICO POLICIA CIVIL </p> </td> </tr> <tr> <td> <p>752.009-0</p> </td> <td> <p>CENTRO DOC - EST. INFORMAÇÃO POLICIAL</p> </td> </tr> <tr> <td> <p>752.010-3</p> </td> <td> <p>DEPARTAMENTO PREVENÇÃO CRIMINAL</p> </td> </tr> <tr> <td> <p>752.011-1</p> </td> <td> <p>DEP. DE POLÍCIA METROPOLITANA</p> </td> </tr> <tr> <td> <p>752.012-0</p> </td> <td> <p>DEP. DE POLTOA DO INTERIOR</p> </td> </tr> <tr> <td> <p>752.013-8</p> </td> <td> <p>DEP. DE POLÍCIA TÉCNICA</p> </td> </tr> <tr> <td> <p>752.015-4</p> </td> <td> <p>CONSELHO ESTADUAL DE TRÂNSITO</p> </td> </tr> <tr> <td> <p>752.016-2</p> </td> <td> <p>COORDENACAO EXECUTIVA FUNRESPOL</p> </td> </tr> <tr> <td> <p>752.017-0</p> </td> <td> <p>SSP/SA - PESSOAL</p> </td> </tr> <tr> <td> <p>752.018-9</p> </td> <td> <p>SSP/CENTRO OPER. POLÍCIA </p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DO TRABALHO E BENESTAR SOCIAL</p> </td> </tr> <tr> <td> <p>735.999-0</p> </td> <td> <p>SECRETARIA TRABALHO BEM ESTAR SOCIAL</p> </td> </tr> <tr> <td> <p>736.000-9</p> </td> <td> <p>GABINETE DO SECRETARIO</p> </td> </tr> <tr> <td> <p>736.001-7</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>736.002-5</p> </td> <td> <p>INSPETORIA SETORIAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>736.003-3</p> </td> <td> <p>SERVIÇO DE ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>736.009-2</p> </td> <td> <p>CONSELHO REGIONAL DE DESPORTOS</p> </td> </tr> <tr> <td> <p>736.011-4</p> </td> <td> <p>SETRABES/SA - PESSOAL</p> </td> </tr> <tr> <td> <p>736.211-7</p> </td> <td> <p>COORDENAÇÃO DESENVOLVIMENTO SOCIAL</p> </td> </tr> <tr> <td> <p>736.310-5</p> </td> <td> <p>COORDENAÇÃO DE HABITAÇÃO</p> </td> </tr> <tr> <td>  </td> <td> <p>SECRETARIA DOS TRANSPORTES E CONUNICACÕES</p> </td> </tr> <tr> <td> <p>753.999-8</p> </td> <td> <p>SECRETARIA TRANSPORTES E COMUNICAÇÕES</p> </td> </tr> <tr> <td> <p>754.000-7</p> </td> <td> <p>GABINETE DO SECRETARIO</p> </td> </tr> <tr> <td> <p>754.001-5</p> </td> <td> <p>ASSESSORIA DE PLANEJAMENTO</p> </td> </tr> <tr> <td> <p>754.002-3</p> </td> <td> <p>INSPETORIA SETORIAL DE FINANÇAS</p> </td> </tr> <tr> <td> <p>754.003-1</p> </td> <td> <p>SERVIÇO DE ADMINISTRAÇÃO</p> </td> </tr> <tr> <td> <p>754.007-4</p> </td> <td> <p>COORDENACAO DOS TRANSP. COMUNICAÇÕES</p> </td> </tr> <tr> <td> <p>754.008-2</p> </td> <td> <p>STC/SA - PESSOAL</p> </td> </tr> </tbody> </table>
+| Nº DE CONTA | DENOMINAÇÃO |
+| --- | --- |
+|  | CONTAS ESPECIAIS DO TESOURO |
+| 730.002-2 | PESSOAL DEVOLUÇÃO |
+| 730.003-0 | RESTOS A PAGAR |
+| 730.004-9 | DEPOSITOS DE CAUÇÕES |
+| 730.005-7 | RESTITUIÇÃO VALORES DE TERCEIROS |
+| 730.006-5 | RECEITAS DE TERRENOS DO BEIRU |
+| 730.007-3 | RECEITAS TERRENOS LIBERDADE |
+| 730.010-3 | RESERVA P/AUMENTO CAPITAL BANEB |
+|  | ENCARGOS GEMUS DO ESTADO |
+| 756.013-0 | SEPLANTEC - PROGR. ESPECIAIS |
+| 756.014-8 | DEPAT - TRANSF. MUNICÍPIOS |
+| 756.016-4 | DEPAT - OUTROS ENCARGOS |
+| 763.999-2 | ENCARGOS GERAIS ESTADO |
+| 764.001-0 | RETENÇÃO BANCO DE BOSTON I |
+| 764.003-6 | PAG.ENCARGOS DIVIDA MOBILIÁRIA |
+| 764.004-4 | SEPLANTEC - PROG. ESPECIAIS |
+| 764.005-2 | DEPAT - TRANSF. MUNICÍPIOS |
+| 764.006-0 | DEPAT - OUTROS ENCARGOS |
+|  | GABINETE DO GOVERNADOR |
+| 760.000-0 | CASA CIVIL |
+| 772.999-1 | CASA CIVIL |
+| 773.000-4 | CASA CIVIL |
+| 760.001-8 | CASA MILITAR |
+| 773.999-7 | CASA MILITAR |
+| 774.001-8 | CASA MILITAR |
+| 750.000-5 | DEP. DAS MUNICIPALIDADES |
+| 750.006-4 | ISF - DEP.MUNICIPALIDADES |
+| 768.999-0 | DEPART. DAS MUNICIPALIDADES |
+| 769.000-9 | DM - INSP. SETORIAL FINANÇAS |
+| 769.001-7 | DEPART. DAS MUNICIPALIDADES |
+|  | GOVERNADORIA |
+| 749.999-6 | GABINETE DO VICE GOVERNADOR |
+| 750.004-8 | GABINETE DO VICE GOVERNADOR |
+| 772.000-5 | GABINETE VICE GOVERNADOR |
+| 772.001-7 | GABINETE VICE GOVERNADOR |
+| 750.003-0 | PROC. GERAL DO ESTADO |
+| 770.999-0 | PROCURADORIA GERAL DO ESTADO |
+| 771.000-0 | PROCURADORIA GERAL DO ESTADO |
+|  | MINISTÉRIO PÚBLICO |
+| 761.999-6 | PROCURADORIA GERAL DA JUSTIÇA |
+| 762.000-0 | GAB. PROCURADORIA GERAL DA JUSTIÇA |
+| 762.001-9 | PROCURADORIA GERAL DA JUSTIÇA |
+| 762.002-7 | PGJ - CORREGEDORIA GERAL |
+| 762.003-5 | PGJ - SECRETARIA DO M. PÚBLICO |
+| 762.004-7 | MP – PGJ - ASPLAN |
+| 774.999-2 | PROC. GERAL DA JUSTIÇA |
+|  | SECRETARIA DE ADMINISTRAÇÃO |
+| 767.999-4 | SECRETARIA DE ADMINISTRAÇÃO |
+| 768.001-1 | ASSESSORIA DE PLANEJAMENTO |
+| 768.002-0 | INSPETORIA SETORIAL DE FINANCAS |
+| 768.003-8 | SERVIÇO DE ADMINISTRAÇÃO |
+| 768.004-6 | DEPARTAMENTO DE PESSOAL |
+| 768.005-4 | DEPARTAMENTO DE MATERIAL |
+| 768.006-2 | DEPARTAMENTO DE PATRIMONIO |
+| 768.007-0 | DEPARTAMENTO ENCARGOS AUXILIARES |
+| 768.008-9 | CENTRO DE PROCESSAMENTO DE DADOS |
+| 768.009-7 | CENTRO PREV. PERICIAIS ACOMP. MÉDICOS |
+| 768.010-0 | GABINETE DO SECRETARIO |
+| 768.011-9 | COORD. DESENV. ATIVIDADES ESPECIAIS |
+| 768.014-3 | SAEB/AS - PESSOAL |
+|  | SECRETARIA DA ACRICULTURA |
+| 747.999-5 | SECRETARIA DA AGRICULTURA |
+| 748.000-4 | GABINETE DO SECRETARIO |
+| 748.001-2 | ASSESSORIA DE PLANEJAMENTO |
+| 748.002-0 | INSPETORIA SETORIAL DE FINANÇAS |
+| 748.003-9 | SERVIÇO DE ADMINISTRAÇÃO |
+| 748.009-8 | SEAGRI/SA - PESSOAL |
+| 748.207-4 | SERVIÇOS DE PARQUES E EVENTOS |
+| 748.208-2 | COORD. PROGR. ESP. DESENVOLVIMENTO |
+| 748.209-0 | COORD. DESENVOLVIMENTO AGRARIO |
+|  | SECRETARIA DA COMUNICACAO SOCIAL |
+| 757.999-0 | SECRETARIA COMUNICAÇÃO SOCIAL |
+| 758.000-9 | GABINETE DO SECRETARIO |
+| 758.003-3 | INSPETORIA SETORIAL FINANÇAS |
+| 758.004-1 | ASSESSORIA DE PLANEJAMENTO |
+| 758.005-0 | SERVIÇO DE ADMINISTRAÇÃO |
+| 758.006-8 | SECOM/SA - PESSOAL |
+|  | SECRETARIA DA EDUCACAO E CULTURA |
+| 743.999-3 | SECRETARIA EDUCACAO E CULTURA |
+| 744.000-2 | GABINETE DO SECRETARIO |
+| 744.001-0 | ASSESSORIA DE PLANEJAMENTO |
+| 744.002-9 | INSPETORIA SETORIAL DE FINANÇAS |
+| 744.003-7 | SUPERINTENDENCIA DE ADMINITRAÇÃO |
+| 744.007-0 | DEP. EDUCAÇAO FÍSICA E RECREAÇÃO |
+| 744.008-8 | CONSELHO ESTADUAL DE EDUCAÇÃO |
+| 744.010-0 | CONSELHO ESTADUAL DE CULTURA |
+| 744.013-4 | DEP. EDUCAÇAO CONTINUADA |
+| 744.020-7 | DEP. EDUCAÇAO 1 e 2 GRAUS |
+| 744.021-5 | GAB. SUPERINT. EDUCAÇÃO E CULTURA |
+| 744.022-3 | SEC/SA - SALARIO EDUCAÇÃO |
+| 744.023-1 | SEC/DEPSG - SALARIO EDUCAÇÃO |
+| 744.024-0 | SEC/ASPLAN - SALARIO EDUCAÇÃO |
+| 744.025-8 | SEC/DEC. SALARIO EDUCAÇÃO |
+| 744.026-5 | SEC/SUPEC - PTA MEC |
+| 744.027-7 | SEC/DEC. PTA MEC |
+| 744.028-2 | SEC/DEPSG - PTA MEC |
+| 744.023-0 | SEC/ASPLAN - PTA MEC |
+| 744.030-7 | SEC/DEFRE - PTA MEC |
+| 744.031-2 | SEC/SUPEC - SALARIO EDUCAÇÃO |
+| 744.032-0 | SEC/SAE - PROMUNIC. SAL. EDUCACÃO |
+| 744.033-9 | SEC/ASPLAN – PRODASEC - SAL. EDUCAÇÃO |
+| 744.034-7 | SEC/ASPLAN – PRODASEC – PTA |
+| 744.035-5 | SEC/SUPEC – FAES - SURES |
+| 744.036-3 | SEC/ASPLAN - PAER/SERRA DA PIPOCA |
+| 744.037-1 | SEC/SUPEC – GTPE - BNH |
+| 744.038-0 | SEC/SUPEC – GTPE - FAZ |
+| 744.234-0 | SEC/GASEC/PROGR. EDUCAÇÃO RURAL |
+| 744.235-8 | SEC/SA - PESSOAL |
+|  | SECRETARIA DA FAZENDA |
+| 741.999-2 | SECRETARIA DA FAZENDA |
+| 742.000-1 | GABINETE DO SECRETARIO |
+| 742.001-0 | ASSESSORIA DE PLANEJAMENTO |
+| 742.002-8 | INSPETORIA SETORIAL DE FINANÇAS |
+| 742.004-4 | SUPERINTENDÊNCIA DE ADMINISTRACÃO |
+| 742.005-2 | COORD. PROGRAMAÇÃO FINANCEIRA |
+| 742.006-0 | DEPARTAMENTO DE INFORMÁTICA |
+| 742.007-9 | DEP. INSPECAO CONTROLE E ORIENTAÇÃO |
+| 742.008-7 | PROCURADORIA FISCAL |
+| 742.009-5 | DEP. ADMINISTRAÇÃO TRIBUTARIA |
+| 742.010-9 | INSPETORIA GERAL DE FINANÇAS |
+| 742.011-7 | DEPARTAMENTO DO TESOURO |
+| 742.012-5 | CONSELHO DA FAZENDA ESTADUAL |
+| 742.013-3 | CISFE |
+| 742.014-1 | SF/DEREF SALVADOR |
+| 742.015-0 | SF/DEREF SIMÕES FILHO |
+| 742.016-8 | SF/DEREF CRUZ DAS ALMAS |
+| 742.018-4 | SF/DEREF FEIRA DE SANTANA |
+| 742.019-2 | SF/DEREF ALAGOINHAS |
+| 742.021-4 | SF/DEREF JEQUIÉ |
+| 742.022-2 | SF/DEREF ILHÉUS |
+| 742.023-0 | SF/DEREF JACOBINA |
+| 742.024-9 | SF/DEREF JUAZEIRO |
+| 742.025-7 | SF/DEREF VITORIA DA CONQUISTA |
+| 742.026-5 | SF/DEREF SEABRA |
+| 742.027-3 | SF/DEREF ITAMARAJU |
+| 742.028-1 | SF/DEREF GOVERNADOR BALBINO |
+| 742.029-0 | SF/DELEGACIA ESPECIAL |
+| 742.030-3 | SF/DEREF GUANAMBI |
+| 742.031-1 | SF/AUDITORIA GERAL DO ESTADO |
+| 742.032-0 | SF/AS- PESSOAL |
+|  | SECRETARIA DA INDÚSTRIA, COMÉRCIO E TURISMO |
+| 739.999-1 | SECRETARIA IND. COMÉRCIO E TURISMO |
+| 740.000-0 | GABINETE DO SECRETARIO |
+| 740.001-9 | ASSESSORIA DE PLANEJAMENTO |
+| 740.002-7 | INSPETORIA SETORIAL DE FINANÇAS |
+| 740.003-5 | SERVIÇO DE ADMINISTRAÇÃO |
+| 740.007-8 | DEPARTAMENTO IND. E COMÉRCIO |
+| 740.010-8 | CONSELHO DESENVOLV. INDUSTRIAL |
+| 740.016-7 | DEP. PROMOÇÃO E INVESTIMENTO |
+| 740.209-7 | SICT/SA - PESSOAL |
+|  | SECRETARIA DA JUSTIÇA |
+| 737.999-0 | SECRETARIA DA JUSTIÇA |
+| 738.000-0 | GABINETE DO SECRETARIO |
+| 738.001-8 | ASSESSORIA DE PLANEJAMENTO |
+| 738.003-4 | INSPETORIA SETORÍAL DE FINANÇAS |
+| 738.004-2 | SERVIÇO DE ADMINISTRAÇÃO |
+| 738.005-0 | SERVIÇO ADMINISTRAÇÃO JUSTIÇA |
+| 738.006-9 | DEPARTAMENTO DE ASSUNTOS PENAIS |
+| 738.007-7 | CONSELHO PENITENCIÁRIO |
+| 738.008-5 | COORDENAÇÃO ASSISTÊNCIA JUDICIARIA |
+| 738.221-5 | PRESIDIO DE SALVADOR |
+| 738.222-3 | MANICÔMIO JUDICIÁIO |
+| 738.225-8 | SJ/SA - PESSOAL |
+|  | SECRETARIA DAS MINAS E ENERGIA |
+| 733.999-9 | SECRETARIA DAS MINAS E ENERGIA |
+| 734.000-8 | GABINETE DO SECRETÁRIO |
+| 734.002-4 | ASSESSORIA DE PLANEJAMENTO |
+| 734.003-2 | INSPETORIA SETORIAL DE FINANÇAS |
+| 734.004-0 | SERVIÇO DE ADMINISTRAÇÃO |
+| 734.005-9 | COORDENAÇÃO PRODUÇÃO MINERAL |
+| 734.006-7 | COORDENAÇÃO DE ENERGIA |
+| 734.007-5 | SME/SA-PESSOAL |
+|  | SECRETARIA DO PLANEJAMENTO, CIÊNCIA E TECNOLOGIA |
+| 755.999-9 | SECRETARIA PLANEJ. CIÊNCIA E TECNOLOGIA |
+| 756.000-8 | GABINETE DO SECRETÁIO |
+| 756.002-4 | ASSESSORIA OE PLANEJAMENTO |
+| 756.003-2 | INSPETORIA SETORIAL DE FINANCAS |
+| 756.004-0 | SERVIÇO DE ADMINISTRAÇÃO |
+| 756.005-2 | COORDENACAO AÇÃO REGIONAL |
+| 756.006-7 | COORDENACAO DE ORÇAMENTO |
+| 756.007-9 | COORD. CIÊNCIA E TECNOLOGIA |
+| 756.008-3 | CONSELHO ESTADUAL PROTEÇÃO AMBIENTAL |
+| 756.010-5 | COORDENAÇÃO DE PROGRAMAÇÃO |
+| 756.011-3 | COORDENAÇÃO DE ACOMPANHAMENTO |
+| 756.017-2 | SEPLANTEC/SA - PESSOAL |
+| 756.018-0 | SEPLANTEC - COMCITEC |
+| 756.315-9 | SEPLANTEC - ENCARGOS GERAIS |
+|  | SECRETARIA DO SANEAMENTO E RECURSOS HÍDRICOS |
+| 745.999-4 | SECRETARIA DO SANEAMENTO E REC.HÍDRICOS |
+| 746.000-3 | GABINETE DO SECRETÁRIO |
+| 746.001-1 | ASSESSORIA DE PLANEJAMENTO |
+| 746.002-0 | INSPETORIA SETORIAL DE FINANÇAS |
+| 746.003-8 | SERVIÇO DE ADMINISTRAÇÃO |
+| 746.006-2 | SUPERINTENDÊNCIA DE ENGENHARIA |
+| 746.007-0 | SUPERINTENDÊNCIA DE CONTROLE GERENCIAL |
+| 746.008-9 | SSRH/SA - PESSOAL |
+|  | SECRETARIA DA SAÚDE |
+| 731.999-8 | SECRETARIA DA SAÚDE |
+| 732.001-5 | GABINETE DO SECRETÁRIO |
+| 732.002-3 | ASSESSORIA DE PLANEJAMENTO |
+| 732.003-1 | INSPETORIA SETORIAL DE FINANÇAS |
+| 732.004-0 | SERVIÇO DE ADMINISTRAÇÃO |
+| 732.005-8 | SERVIÇO DE VIGILANCIA SANITAÁIA |
+| 732.007-4 | CENTRO DE INFORMAÇAÕ DE SAÚDE |
+| 732.009-0 | COMISSÃO INTERMINISTERIAL DE SAÚDE |
+| 732.010-4 | SS/SA - PESSOAL |
+|  | SECRETARIA DA SEGURANÇA PÚBLICA |
+| 751.999-7 | SECRETARIA DA SEGURANÇA PÚBLICA |
+| 752.001-4 | GABINETE DO SECRETÁRIO |
+| 752.002-2 | ASSESSORIA DE PLANEJAMENTO |
+| 752.003-0 | INSPETORIA SETORIAL DE FINANÇAS |
+| 752.004-9 | SUPERINTENDÊNCIA ADMINISTRAÇÃO |
+| 752.005-7 | GAB. SUP. POLÍCIA CIVIL |
+| 752.006-5 | CORREGEDORIA DA POLÍCIA CIVIL |
+| 752.007-3 | ACADEMIA DE POLÍCIA CIVIL |
+| 752.008-1 | SERVIÇO MÉDICO POLICIA CIVIL |
+| 752.009-0 | CENTRO DOC - EST. INFORMAÇÃO POLICIAL |
+| 752.010-3 | DEPARTAMENTO PREVENÇÃO CRIMINAL |
+| 752.011-1 | DEP. DE POLÍCIA METROPOLITANA |
+| 752.012-0 | DEP. DE POLTOA DO INTERIOR |
+| 752.013-8 | DEP. DE POLÍCIA TÉCNICA |
+| 752.015-4 | CONSELHO ESTADUAL DE TRÂNSITO |
+| 752.016-2 | COORDENACAO EXECUTIVA FUNRESPOL |
+| 752.017-0 | SSP/SA - PESSOAL |
+| 752.018-9 | SSP/CENTRO OPER. POLÍCIA |
+|  | SECRETARIA DO TRABALHO E BENESTAR SOCIAL |
+| 735.999-0 | SECRETARIA TRABALHO BEM ESTAR SOCIAL |
+| 736.000-9 | GABINETE DO SECRETARIO |
+| 736.001-7 | ASSESSORIA DE PLANEJAMENTO |
+| 736.002-5 | INSPETORIA SETORIAL DE FINANÇAS |
+| 736.003-3 | SERVIÇO DE ADMINISTRAÇÃO |
+| 736.009-2 | CONSELHO REGIONAL DE DESPORTOS |
+| 736.011-4 | SETRABES/SA - PESSOAL |
+| 736.211-7 | COORDENAÇÃO DESENVOLVIMENTO SOCIAL |
+| 736.310-5 | COORDENAÇÃO DE HABITAÇÃO |
+|  | SECRETARIA DOS TRANSPORTES E CONUNICACÕES |
+| 753.999-8 | SECRETARIA TRANSPORTES E COMUNICAÇÕES |
+| 754.000-7 | GABINETE DO SECRETARIO |
+| 754.001-5 | ASSESSORIA DE PLANEJAMENTO |
+| 754.002-3 | INSPETORIA SETORIAL DE FINANÇAS |
+| 754.003-1 | SERVIÇO DE ADMINISTRAÇÃO |
+| 754.007-4 | COORDENACAO DOS TRANSP. COMUNICAÇÕES |
+| 754.008-2 | STC/SA - PESSOAL |

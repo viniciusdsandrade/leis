@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Caixa de Transição 02 - CT-02<br> 			MUNICÍPIO: Barrocas - Bahia<br> 			LOCALIDADE: Fazenda Retirada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>492.556,4191</p> 			</td> 			<td> 			<p>8.724.425,0898</p> 			</td> 			<td> 			<p>98°12'09''</p> 			</td> 			<td> 			<p>11,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>492.556,8014</p> 			</td> 			<td> 			<p>8.724.423,4491</p> 			</td> 			<td> 			<p>207°54'43''</p> 			</td> 			<td> 			<p>12,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>492.556,1154</p> 			</td> 			<td> 			<p>8.724.412,7155</p> 			</td> 			<td> 			<p>278°10'54"</p> 			</td> 			<td> 			<p>11,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>492.556,7372</p> 			</td> 			<td> 			<p>8.724.414,3514</p> 			</td> 			<td> 			<p>27°53'03"</p> 			</td> 			<td> 			<p>12,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 131.49m²<br> 			Perímetro: 47,30m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Caixa de Transição 02 - CT-02<br>MUNICÍPIO: Barrocas - Bahia<br>LOCALIDADE: Fazenda Retirada</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>492.556,4191</td><td>8.724.425,0898</td><td>98°12'09''</td><td>11,50</td></tr>
+<tr><td>V2</td><td>V3</td><td>492.556,8014</td><td>8.724.423,4491</td><td>207°54'43''</td><td>12,15</td></tr>
+<tr><td>V3</td><td>V4</td><td>492.556,1154</td><td>8.724.412,7155</td><td>278°10'54"</td><td>11,50</td></tr>
+<tr><td>V4</td><td>V1</td><td>492.556,7372</td><td>8.724.414,3514</td><td>27°53'03"</td><td>12,15</td></tr>
+<tr><td colspan="6">Área: 131.49m²<br>Perímetro: 47,30m</td></tr>
+</table>

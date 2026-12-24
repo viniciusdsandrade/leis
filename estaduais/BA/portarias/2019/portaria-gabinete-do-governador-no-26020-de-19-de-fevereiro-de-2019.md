@@ -17,7 +17,9 @@ PORTARIA Nº 00026020 DE 19 DE FEVEREIRO DE 2019
 
 O(A) Chefe de Gabinete do Governador do(a) GABINETE DO GOVERNADOR - GAB GOV, no uso de suas atribuições e tendo em vista o disposto no(a) ART. 116 DA LEI Nº 6.677/1994, resolve averbar, nos registros funcionais do(s) servidor(es) do **Quadro de Pessoal do(a) GABINETE DO GOVERNADOR, o tempo de serviço prestado à Administração Pública:**
 
-<table> <tbody> <tr> <td> <p>Matrícula</p> </td> <td> <p>Nome</p> </td> <td> <p>Cargo</p> </td> <td> <p>Órgão</p> </td> <td> <p>Poder/Esfera</p> </td> <td> <p>Data Início</p> </td> <td> <p>Data Fim</p> </td> <td> <p>Finalidade</p> </td> </tr> <tr> <td> <p>01653974</p> </td> <td> <p>FABIO SANTOS DO LAGO</p> </td> <td> <p>DAS3 SECRETARIO DE GABINETE</p> </td> <td> <p>GABINETE DO GOVERNADOR<br> <br> </p> </td> <td> <p>Executivo/Estado</p> </td> <td> <p>01.03.2015</p> </td> <td> <p>25.09.2019</p> </td> <td>  </td> </tr> </tbody> </table>
+| Matrícula | Nome | Cargo | Órgão | Poder/Esfera | Data Início | Data Fim | Finalidade |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01653974 | FABIO SANTOS DO LAGO | DAS3 SECRETARIO DE GABINETE | GABINETE DO GOVERNADOR | Executivo/Estado | 01.03.2015 | 25.09.2019 |  |
 
 CÍCERO DE CARVALHO MONTEIRO
 

@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> 			IMÓVEL: Linha de Recalque EEB-URBIS<br> 			MUNICÍPIO: Ilhéus - Bahia<br> 			LOCALIDADE: Avenida Nossa Senhora Aparecida, s/n - Bairro São Francisco</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.360.426,2900</p> 			</td> 			<td> 			<p>496.779,6820</p> 			</td> 			<td> 			<p>199[º]08'29"</p> 			</td> 			<td> 			<p>6,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.360.420,2570</p> 			</td> 			<td> 			<p>496.777,5880</p> 			</td> 			<td> 			<p>109[º]08'35"</p> 			</td> 			<td> 			<p>18,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.360.414,2570</p> 			</td> 			<td> 			<p>496.794,8730</p> 			</td> 			<td> 			<p>19[º]30'25"</p> 			</td> 			<td> 			<p>6,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.360.420,1680</p> 			</td> 			<td> 			<p>496.796,9670</p> 			</td> 			<td> 			<p>289[º]30'11"</p> 			</td> 			<td> 			<p>18,34</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 115,92m²<br> 			Perímetro: 49,29m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Linha de Recalque EEB-URBIS<br>MUNICÍPIO: Ilhéus - Bahia<br>LOCALIDADE: Avenida Nossa Senhora Aparecida, s/n - Bairro São Francisco</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.360.426,2900</td><td>496.779,6820</td><td>199[º]08'29"</td><td>6,39</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.360.420,2570</td><td>496.777,5880</td><td>109[º]08'35"</td><td>18,30</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.360.414,2570</td><td>496.794,8730</td><td>19[º]30'25"</td><td>6,27</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.360.420,1680</td><td>496.796,9670</td><td>289[º]30'11"</td><td>18,34</td></tr>
+<tr><td colspan="6">Área: 115,92m²<br>Perímetro: 49,29m</td></tr>
+</table>

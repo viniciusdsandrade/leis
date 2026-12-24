@@ -52,6 +52,11 @@ MUNICÍPIO: Mata de São João - Bahia
 
 LOCALIDADE: Açu da Torre
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1 </p> </td> <td> <p>V2 </p> </td> <td> <p>8.612.288,03</p> </td> <td> <p>606.989,057</p> </td> <td> <p>180[º]00'00"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V2 </p> </td> <td> <p>V3 </p> </td> <td> <p>8.612.287,03</p> </td> <td> <p>606.989,057</p> </td> <td> <p>270[º]00'00"</p> </td> <td> <p>105,60</p> </td> </tr> <tr> <td> <p>V3 </p> </td> <td> <p>V4 </p> </td> <td> <p>8.612.287,03</p> </td> <td> <p>606.883,457</p> </td> <td> <p>360[º]00'00"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V1</p> </td> <td> <p>8.612.288,03</p> </td> <td> <p>606.883,457</p> </td> <td> <p>90[º]00'00"</p> </td> <td> <p>105,60</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.612.288,03 | 606.989,057 | 180[º]00'00" | 1,00 |
+| V2 | V3 | 8.612.287,03 | 606.989,057 | 270[º]00'00" | 105,60 |
+| V3 | V4 | 8.612.287,03 | 606.883,457 | 360[º]00'00" | 1,00 |
+| V4 | V1 | 8.612.288,03 | 606.883,457 | 90[º]00'00" | 105,60 |
 
 Área Total: 105,60m² Perímetro: 213,20m

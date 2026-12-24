@@ -44,4 +44,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> 			IMÓVEL: POÇO 21<br> 			MUNICÍPIO: SEABRA<br> 			LOCALIDADE: PROPRIEDADE DENOMINADA LARANJEIRA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>VÉRTICE</p> 			</td> 			<td> 			<p>VÉRTICE</p> 			</td> 			<td> 			<p>E metros</p> 			</td> 			<td> 			<p>N metros</p> 			</td> 			<td> 			<p>AZIMUTE</p> 			</td> 			<td> 			<p>DISTÂNCIA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>191.880,7366</p> 			</td> 			<td> 			<p>8.623.366,8487</p> 			</td> 			<td> 			<p>128°15'24''</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>191.892,5152</p> 			</td> 			<td> 			<p>8.623.357,5609</p> 			</td> 			<td> 			<p>218°15'24''</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>191.880,1315</p> 			</td> 			<td> 			<p>8.623.341,8560</p> 			</td> 			<td> 			<p>308°15'24''</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>191.868,3528</p> 			</td> 			<td> 			<p>8.623.351,1438</p> 			</td> 			<td> 			<p>38°15'24''</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área Total: 300,00m²<br> 			Perímetro: 70,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: POÇO 21<br>MUNICÍPIO: SEABRA<br>LOCALIDADE: PROPRIEDADE DENOMINADA LARANJEIRA</td></tr>
+<tr><td>VÉRTICE</td><td>VÉRTICE</td><td>E metros</td><td>N metros</td><td>AZIMUTE</td><td>DISTÂNCIA</td></tr>
+<tr><td>V1</td><td>V2</td><td>191.880,7366</td><td>8.623.366,8487</td><td>128°15'24''</td><td>15,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>191.892,5152</td><td>8.623.357,5609</td><td>218°15'24''</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>191.880,1315</td><td>8.623.341,8560</td><td>308°15'24''</td><td>15,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>191.868,3528</td><td>8.623.351,1438</td><td>38°15'24''</td><td>20,00</td></tr>
+<tr><td colspan="6">Área Total: 300,00m²<br>Perímetro: 70,00m</td></tr>
+</table>

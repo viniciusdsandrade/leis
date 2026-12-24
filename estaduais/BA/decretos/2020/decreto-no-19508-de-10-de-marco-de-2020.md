@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA 2/POÇO DE SUCÇÃO_50M³<br> 			MUNICÍPIO: PAULO AFONSO<br> 			LOCALIDADE: SALOBRO<br> 			DATUM: Sirgas 2000                   UF: Bahia<br> 			MERIDIANO CENTRAL: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8942913,16</p> 			</td> 			<td> 			<p>603701,43</p> 			</td> 			<td> 			<p>129°59'34"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8942900,30</p> 			</td> 			<td> 			<p>603716,75</p> 			</td> 			<td> 			<p>219°59'34"</p> 			</td> 			<td> 			<p>25,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8942881,15</p> 			</td> 			<td> 			<p>603700,68</p> 			</td> 			<td> 			<p>309°59'34"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8942894,01</p> 			</td> 			<td> 			<p>603685,36</p> 			</td> 			<td> 			<p>39°59'34"</p> 			</td> 			<td> 			<p>25,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 90,00m<br> 			Área Total: 500,00m2 - 0,0500ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA 2/POÇO DE SUCÇÃO_50M³<br>MUNICÍPIO: PAULO AFONSO<br>LOCALIDADE: SALOBRO<br>DATUM: Sirgas 2000 UF: Bahia<br>MERIDIANO CENTRAL: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8942913,16</td><td>603701,43</td><td>129°59'34"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8942900,30</td><td>603716,75</td><td>219°59'34"</td><td>25,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8942881,15</td><td>603700,68</td><td>309°59'34"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8942894,01</td><td>603685,36</td><td>39°59'34"</td><td>25,00</td></tr>
+<tr><td colspan="6">Perímetro: 90,00m<br>Área Total: 500,00m2 - 0,0500ha</td></tr>
+</table>

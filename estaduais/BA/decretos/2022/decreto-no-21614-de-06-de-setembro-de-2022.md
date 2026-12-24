@@ -47,4 +47,17 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>539.097,58</p> 			</td> 			<td> 			<p>8.583.544,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>539.098,52</p> 			</td> 			<td> 			<p>8.583.542,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>539.108,28</p> 			</td> 			<td> 			<p>8.583.544,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>539.112,66</p> 			</td> 			<td> 			<p>8.583.525,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>539.092,22</p> 			</td> 			<td> 			<p>8.583.519,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>539.086,58</p> 			</td> 			<td> 			<p>8.583.543,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Perímetro:</p> 			</td> 			<td> 			<p>89,81m</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Área total:</p> 			</td> 			<td> 			<p>477,65m²</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>SIRGAS 2000</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>Ponto</td><td>Coord. Este</td><td>Coord. Norte</td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td></tr>
+<tr><td>1</td><td>539.097,58</td><td>8.583.544,99</td></tr>
+<tr><td>2</td><td>539.098,52</td><td>8.583.542,76</td></tr>
+<tr><td>3</td><td>539.108,28</td><td>8.583.544,94</td></tr>
+<tr><td>4</td><td>539.112,66</td><td>8.583.525,34</td></tr>
+<tr><td>5</td><td>539.092,22</td><td>8.583.519,06</td></tr>
+<tr><td>6</td><td>539.086,58</td><td>8.583.543,19</td></tr>
+<tr><td>Perímetro:</td><td>89,81m</td><td></td></tr>
+<tr><td>Área total:</td><td>477,65m²</td><td></td></tr>
+<tr><td colspan="3">SIRGAS 2000</td></tr>
+</table>

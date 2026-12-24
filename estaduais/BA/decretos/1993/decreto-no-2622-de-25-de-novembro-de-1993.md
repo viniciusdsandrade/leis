@@ -22,15 +22,90 @@ DECRETA
 
 **Art. 1º** - Fica aberto, no Orçamento Fiscal, nas Secretarias e órgãos do Estado, crédito suplementar no valor de CR$8.354.446.000,00 (oito bilhões, trezentos e cinquenta e quatro milhões, quatrocentos e quarenta e seis mil cruzeiros reais), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE </p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE </p>   <p>DESPESA</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>05.01</p>   </td>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>64.000,00</p>   </td>  </tr>  <tr>   <td>   <p>09.02</p>   </td>   <td>   <p>03070212.004</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>66.400.000,00</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>11.02</p>   </td>   <td>   <p>08070212.004</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>2.598.113.000,00</p>   </td>  </tr>  <tr>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>369.381.000,00</p>   </td>  </tr>  <tr>   <td>   <p>08431882.338</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>2.668.993.000,00</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>4.248.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>20.02</p>   </td>   <td>   <p>06070212.004</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>492.382.000,00</p>   </td>  </tr>  <tr>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>2.149.123.000,00</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>5.742.000,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>TOTAL</p>   </td>   <td>   <p>8.354.446.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNIDADE<br>ORÇAMENTÁRIA</td><td>PROJETO/<br>ATIVIDADE</td><td>GRUPO DE<br>DESPESA</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td>05.01</td><td>15824952.005</td><td>3.1.00.00</td><td>64.000,00</td></tr>
+<tr><td>09.02</td><td>03070212.004</td><td>3.1.00.00</td><td>66.400.000,00</td></tr>
+<tr><td rowspan="3">11.02</td><td>08070212.004</td><td>3.1.00.00</td><td>2.598.113.000,00</td></tr>
+<tr><td>15824952.005</td><td>3.1.00.00</td><td>369.381.000,00</td></tr>
+<tr><td>08431882.338</td><td>3.1.00.00</td><td>2.668.993.000,00</td></tr>
+<tr><td>15.02</td><td>15824952.005</td><td>3.1.00.00</td><td>4.248.000,00</td></tr>
+<tr><td rowspan="2">20.02</td><td>06070212.004</td><td>3.1.00.00</td><td>492.382.000,00</td></tr>
+<tr><td>15824952.005</td><td>3.1.00.00</td><td>2.149.123.000,00</td></tr>
+<tr><td>21.02</td><td>15824952.005</td><td>3.1.00.00</td><td>5.742.000,00</td></tr>
+<tr><td colspan="3">TOTAL</td><td>8.354.446.000,00</td></tr>
+</table>
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td>   <p>05.01</p>   </td>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>64.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>09.02</p>   </td>   <td rowspan="2">   <p>03070212.004</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>42.500.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>23.900.000,00</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>11.02</p>   </td>   <td rowspan="2">   <p>08070212.004</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>113.696.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.484.417.000,00</p>   </td>  </tr>  <tr>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>369.381.000,00</p>   </td>  </tr>  <tr>   <td>   <p>08431882.338</p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.668.993.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>15.02</p>   </td>   <td rowspan="2">   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.545.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>703.000,00</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>20.02</p>   </td>   <td>   <p>06070212.004</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>492.382.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.106.240.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>42.883.000,00</p>   </td>  </tr>  <tr>   <td>   <p>21.02</p>   </td>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.742.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>8.354.446.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNIDADE<br>ORÇAMENTÁRIA</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td>05.01</td><td>15824952.005</td><td>3.1.90.01</td><td>00</td><td>64.000,00</td></tr>
+<tr><td rowspan="2">09.02</td><td rowspan="2">03070212.004</td><td>3.1.90.11</td><td>00</td><td>42.500.000,00</td></tr>
+<tr><td>3.1.90.16</td><td>00</td><td>23.900.000,00</td></tr>
+<tr><td rowspan="4">11.02</td><td rowspan="2">08070212.004</td><td>3.1.90.11</td><td>00</td><td>113.696.000,00</td></tr>
+<tr><td>3.1.90.13</td><td>00</td><td>2.484.417.000,00</td></tr>
+<tr><td>15824952.005</td><td>3.1.90.01</td><td>00</td><td>369.381.000,00</td></tr>
+<tr><td>08431882.338</td><td>3.1.90.16</td><td>00</td><td>2.668.993.000,00</td></tr>
+<tr><td rowspan="2">15.02</td><td rowspan="2">15824952.005</td><td>3.1.90.01</td><td>00</td><td>3.545.000,00</td></tr>
+<tr><td>3.1.90.09</td><td>00</td><td>703.000,00</td></tr>
+<tr><td rowspan="3">20.02</td><td>06070212.004</td><td>3.1.90.11</td><td>00</td><td>492.382.000,00</td></tr>
+<tr><td rowspan="2">15824952.005</td><td>3.1.90.01</td><td>00</td><td>2.106.240.000,00</td></tr>
+<tr><td>3.1.90.09</td><td>00</td><td>42.883.000,00</td></tr>
+<tr><td>21.02</td><td>15824952.005</td><td>3.1.90.01</td><td>00</td><td>5.742.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>8.354.446.000,00</td></tr>
+</table>
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo às atividades a seguir mencionadas :
 
-<table>  <tr>   <td>   <p>UNIDADE</p>   <p>ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/</p>   <p>ATIVIDADE</p>   </td>   <td>   <p>NATUREZA</p>   <p>DA DESPESA</p>   </td>   <td>   <p>FONTE DE</p>   <p>RECURSOS</p>   </td>   <td>   <p>VALOR</p>   <p>(CR$)</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>05.01</p>   </td>   <td rowspan="4">   <p>06070212.004</p>   </td>   <td>   <p>3.1.90.12</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.15</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.17</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>13.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>06.02</p>   </td>   <td>   <p>02070212.004</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>112.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>35.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>09.02</p>   </td>   <td rowspan="2">   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.03</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>10.02</p>   </td>   <td rowspan="3">   <p>04070212.004</p>   </td>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>13.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>60.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08421882.337</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.450.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>12.02</p>   </td>   <td rowspan="3">   <p>16070212.004</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>35.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>20.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>35.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="8">   <p>13.02</p>   </td>   <td rowspan="6">   <p>03070212.004</p>   </td>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>50.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>800.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>100.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>350.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.15</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>150.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>200.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>925.742.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>60.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>14.02</p>   </td>   <td rowspan="3">   <p>03070212.004</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>45.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>15.02</p>   </td>   <td rowspan="3">   <p>11070212.004</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>17.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td rowspan="4">   <p>16.02</p>   </td>   <td rowspan="3">   <p>02070212.004.</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>5.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>15.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>17.02</p>   </td>   <td rowspan="2">   <p>03070212.004</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="2">   <p>18.02</p>   </td>   <td rowspan="2">   <p>13070212.004</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>6.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000.000,00</p>   </td>  </tr>  <tr>   <td rowspan="3">   <p>20.02</p>   </td>   <td rowspan="3">   <p>06300218.316</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.210.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.12</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.453.736.000,00</p>   </td>  </tr>  <tr>   <td>   <p>3.1.90.15</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>102.968.000,00</p>   </td>  </tr>  <tr>   <td colspan="4">   <p>TOTAL</p>   </td>   <td>   <p>8.354.446.000,00</p>   </td>  </tr> </table>
+<table>
+<tr><td>UNIDADE<br>ORÇAMENTÁRIA</td><td>PROJETO/<br>ATIVIDADE</td><td>NATUREZA<br>DA DESPESA</td><td>FONTE DE<br>RECURSOS</td><td>VALOR<br>(CR$)</td></tr>
+<tr><td rowspan="4">05.01</td><td rowspan="4">06070212.004</td><td>3.1.90.12</td><td>00</td><td>1.000.000,00</td></tr>
+<tr><td>3.1.90.14</td><td>00</td><td>3.000.000,00</td></tr>
+<tr><td>3.1.90.15</td><td>00</td><td>4.000.000,00</td></tr>
+<tr><td>3.1.90.17</td><td>00</td><td>13.000.000,00</td></tr>
+<tr><td rowspan="2">06.02</td><td>02070212.004</td><td>3.1.90.11</td><td>00</td><td>112.000.000,00</td></tr>
+<tr><td>15824952.005</td><td>3.1.90.01</td><td>00</td><td>35.000.000,00</td></tr>
+<tr><td rowspan="2">09.02</td><td rowspan="2">15824952.005</td><td>3.1.90.01</td><td>00</td><td>12.000.000,00</td></tr>
+<tr><td>3.1.90.03</td><td>00</td><td>8.000.000,00</td></tr>
+<tr><td rowspan="4">10.02</td><td rowspan="3">04070212.004</td><td>3.1.90.09</td><td>00</td><td>13.000.000,00</td></tr>
+<tr><td>3.1.90.11</td><td>00</td><td>60.000.000,00</td></tr>
+<tr><td>3.1.90.13</td><td>00</td><td>12.000.000,00</td></tr>
+<tr><td>15824952.005</td><td>3.1.90.01</td><td>00</td><td>6.000.000,00</td></tr>
+<tr><td>11.02</td><td>08421882.337</td><td>3.1.90.11</td><td>00</td><td>1.450.000.000,00</td></tr>
+<tr><td rowspan="4">12.02</td><td rowspan="3">16070212.004</td><td>3.1.90.11</td><td>00</td><td>35.000.000,00</td></tr>
+<tr><td>3.1.90.13</td><td>00</td><td>6.000.000,00</td></tr>
+<tr><td>3.1.90.14</td><td>00</td><td>20.000.000,00</td></tr>
+<tr><td>15824952.005</td><td>3.1.90.01</td><td>00</td><td>35.000.000,00</td></tr>
+<tr><td rowspan="8">13.02</td><td rowspan="6">03070212.004</td><td>3.1.90.09</td><td>00</td><td>50.000.000,00</td></tr>
+<tr><td>3.1.90.11</td><td>00</td><td>800.000.000,00</td></tr>
+<tr><td>3.1.90.13</td><td>00</td><td>100.000.000,00</td></tr>
+<tr><td>3.1.90.14</td><td>00</td><td>350.000.000,00</td></tr>
+<tr><td>3.1.90.15</td><td>00</td><td>150.000.000,00</td></tr>
+<tr><td>3.1.90.16</td><td>00</td><td>200.000.000,00</td></tr>
+<tr><td rowspan="2">15824952.005</td><td>3.1.90.01</td><td>00</td><td>925.742.000,00</td></tr>
+<tr><td>3.1.90.09</td><td>00</td><td>60.000.000,00</td></tr>
+<tr><td rowspan="4">14.02</td><td rowspan="3">03070212.004</td><td>3.1.90.11</td><td>00</td><td>45.000.000,00</td></tr>
+<tr><td>3.1.90.13</td><td>00</td><td>3.000.000,00</td></tr>
+<tr><td>3.1.90.14</td><td>00</td><td>5.000.000,00</td></tr>
+<tr><td>15824952.005</td><td>3.1.90.01</td><td>00</td><td>4.000.000,00</td></tr>
+<tr><td rowspan="3">15.02</td><td rowspan="3">11070212.004</td><td>3.1.90.11</td><td>00</td><td>3.000.000,00</td></tr>
+<tr><td>3.1.90.14</td><td>00</td><td>17.000.000,00</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td rowspan="4">16.02</td><td rowspan="3">02070212.004.</td><td>3.1.90.11</td><td>00</td><td>5.000.000,00</td></tr>
+<tr><td>3.1.90.13</td><td>00</td><td>10.000.000,00</td></tr>
+<tr><td>3.1.90.14</td><td>00</td><td>1.000.000,00</td></tr>
+<tr><td>15824952.005</td><td>3.1.90.01</td><td>00</td><td>15.000.000,00</td></tr>
+<tr><td rowspan="3">17.02</td><td rowspan="2">03070212.004</td><td>3.1.90.11</td><td>00</td><td>10.000.000,00</td></tr>
+<tr><td>3.1.90.13</td><td>00</td><td>1.000.000,00</td></tr>
+<tr><td>15824952.005</td><td>3.1.90.01</td><td>00</td><td>1.000.000,00</td></tr>
+<tr><td rowspan="2">18.02</td><td rowspan="2">13070212.004</td><td>3.1.90.11</td><td>00</td><td>6.000.000,00</td></tr>
+<tr><td>3.1.90.14</td><td>00</td><td>1.000.000,00</td></tr>
+<tr><td rowspan="3">20.02</td><td rowspan="3">06300218.316</td><td>3.1.90.01</td><td>00</td><td>1.210.000.000,00</td></tr>
+<tr><td>3.1.90.12</td><td>00</td><td>2.453.736.000,00</td></tr>
+<tr><td>3.1.90.15</td><td>00</td><td>102.968.000,00</td></tr>
+<tr><td colspan="4">TOTAL</td><td>8.354.446.000,00</td></tr>
+</table>
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

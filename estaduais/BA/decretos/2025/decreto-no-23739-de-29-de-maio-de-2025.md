@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Candeias - Bahia<br> 			LOCALIDADE: Rua Calmon, nº 131, Areia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>550.716,7142</p> 			</td> 			<td> 			<p>8.598.090,8883</p> 			</td> 			<td> 			<p>267°00'02''</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>550.710,7212</p> 			</td> 			<td> 			<p>8.598.090,5748</p> 			</td> 			<td> 			<p>355°50'29"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>550.710,5036</p> 			</td> 			<td> 			<p>8.598.093,5675</p> 			</td> 			<td> 			<p>87°00'17"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>550.716,4966</p> 			</td> 			<td> 			<p>8.598.093,8811</p> 			</td> 			<td> 			<p>175°50'29"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 18,00m²<br> 			Perímetro: 18,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Candeias - Bahia<br>LOCALIDADE: Rua Calmon, nº 131, Areia</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>550.716,7142</td><td>8.598.090,8883</td><td>267°00'02''</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>550.710,7212</td><td>8.598.090,5748</td><td>355°50'29"</td><td>3,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>550.710,5036</td><td>8.598.093,5675</td><td>87°00'17"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>550.716,4966</td><td>8.598.093,8811</td><td>175°50'29"</td><td>3,00</td></tr>
+<tr><td colspan="6">Área: 18,00m²<br>Perímetro: 18,00m</td></tr>
+</table>

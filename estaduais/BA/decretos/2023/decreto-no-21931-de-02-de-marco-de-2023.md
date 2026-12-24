@@ -43,4 +43,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Tratada<br> 			MUNICÍPIO: Caraíbas - Bahia<br> 			LOCALIDADE: Fazenda Papagaio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>262.025,0100</p> 			</td> 			<td> 			<p>8.380.849,3000</p> 			</td> 			<td> 			<p>48°20'27"</p> 			</td> 			<td> 			<p>35,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>262.051,3900</p> 			</td> 			<td> 			<p>8.380.872,7700</p> 			</td> 			<td> 			<p>96°01'21"</p> 			</td> 			<td> 			<p>44,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>262.095,9400</p> 			</td> 			<td> 			<p>8.380.868,0700</p> 			</td> 			<td> 			<p>179°53'11"</p> 			</td> 			<td> 			<p>5,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>262.095,9500</p> 			</td> 			<td> 			<p>8.380.863,0300</p> 			</td> 			<td> 			<p>277°14'25"</p> 			</td> 			<td> 			<p>42,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>262.053,7600</p> 			</td> 			<td> 			<p>8.380.868,3900</p> 			</td> 			<td> 			<p>228°03'52"</p> 			</td> 			<td> 			<p>33,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>262.028,5700</p> 			</td> 			<td> 			<p>8.380.845,7600</p> 			</td> 			<td> 			<p>314°50'19"</p> 			</td> 			<td> 			<p>5,02</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 368,74m²<br> 			Perímetro: 166,56m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Tratada<br>MUNICÍPIO: Caraíbas - Bahia<br>LOCALIDADE: Fazenda Papagaio</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>262.025,0100</td><td>8.380.849,3000</td><td>48°20'27"</td><td>35,31</td></tr>
+<tr><td>V2</td><td>V3</td><td>262.051,3900</td><td>8.380.872,7700</td><td>96°01'21"</td><td>44,80</td></tr>
+<tr><td>V3</td><td>V4</td><td>262.095,9400</td><td>8.380.868,0700</td><td>179°53'11"</td><td>5,04</td></tr>
+<tr><td>V4</td><td>V5</td><td>262.095,9500</td><td>8.380.863,0300</td><td>277°14'25"</td><td>42,53</td></tr>
+<tr><td>V5</td><td>V6</td><td>262.053,7600</td><td>8.380.868,3900</td><td>228°03'52"</td><td>33,86</td></tr>
+<tr><td>V6</td><td>V1</td><td>262.028,5700</td><td>8.380.845,7600</td><td>314°50'19"</td><td>5,02</td></tr>
+<tr><td colspan="6">Área: 368,74m²<br>Perímetro: 166,56m</td></tr>
+</table>

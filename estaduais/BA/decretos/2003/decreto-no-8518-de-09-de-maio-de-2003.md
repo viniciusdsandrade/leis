@@ -28,7 +28,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Abaré</p>   </td>   <td>   <p>005, de 25 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Cansanção</p>   </td>   <td>   <p>026, de 28 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Canudos</p>   </td>   <td>   <p>20, de 02 de abril de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Abaré | 005, de 25 de abril de 2003 |
+| Cansanção | 026, de 28 de abril de 2003 |
+| Canudos | 20, de 02 de abril de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

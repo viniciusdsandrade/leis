@@ -46,4 +46,26 @@ Secretário da Administração
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td colspan="3">   <p>COORDENADAS UTM</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>ÁREA DE 12.206,40 m²</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>X</p>   </td>   <td>   <p>Y</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>569595,9038</p>   </td>   <td>   <p>8571440,6829</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>569600,8251</p>   </td>   <td>   <p>8571445,1279</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>569712,2183</p>   </td>   <td>   <p>8571473,3834</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>569716,1975</p>   </td>   <td>   <p>8571455,5043</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>569723,2937</p>   </td>   <td>   <p>8571431,6059</p>   </td>  </tr>  <tr>   <td>   <p>6</p>   </td>   <td>   <p>569725,6744</p>   </td>   <td>   <p>8571421,6712</p>   </td>  </tr>  <tr>   <td>   <p>7</p>   </td>   <td>   <p>569725,6410</p>   </td>   <td>   <p>8571388,3202</p>   </td>  </tr>  <tr>   <td>   <p>8</p>   </td>   <td>   <p>569724,7656</p>   </td>   <td>   <p>8571376,3920</p>   </td>  </tr>  <tr>   <td>   <p>9</p>   </td>   <td>   <p>569693,5447</p>   </td>   <td>   <p>8571351,9445</p>   </td>  </tr>  <tr>   <td>   <p>10</p>   </td>   <td>   <p>569686,2438</p>   </td>   <td>   <p>8571348,7003</p>   </td>  </tr>  <tr>   <td>   <p>11</p>   </td>   <td>   <p>569623,2774</p>   </td>   <td>   <p>8571359,1947</p>   </td>  </tr>  <tr>   <td>   <p>12</p>   </td>   <td>   <p>569619,2648</p>   </td>   <td>   <p>8571359,5034</p>   </td>  </tr>  <tr>   <td>   <p>13</p>   </td>   <td>   <p>569611,0853</p>   </td>   <td>   <p>8571376,3253</p>   </td>  </tr>  <tr>   <td>   <p>14</p>   </td>   <td>   <p>569602,5972</p>   </td>   <td>   <p>8571395,7708</p>   </td>  </tr>  <tr>   <td>   <p>15</p>   </td>   <td>   <p>569600,8701</p>   </td>   <td>   <p>8571423,1412</p>   </td>  </tr>  <tr>   <td>   <p>16</p>   </td>   <td>   <p>569598,9032</p>   </td>   <td>   <p>8571429,9120</p>   </td>  </tr>  <tr>   <td>   <p>17</p>   </td>   <td>   <p>569598,0333</p>   </td>   <td>   <p>8571433,2999</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>REFERENCIADAS AO SAD 69 </p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="3">COORDENADAS UTM</td></tr>
+<tr><td colspan="3">ÁREA DE 12.206,40 m²</td></tr>
+<tr><td>PONTOS</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>569595,9038</td><td>8571440,6829</td></tr>
+<tr><td>2</td><td>569600,8251</td><td>8571445,1279</td></tr>
+<tr><td>3</td><td>569712,2183</td><td>8571473,3834</td></tr>
+<tr><td>4</td><td>569716,1975</td><td>8571455,5043</td></tr>
+<tr><td>5</td><td>569723,2937</td><td>8571431,6059</td></tr>
+<tr><td>6</td><td>569725,6744</td><td>8571421,6712</td></tr>
+<tr><td>7</td><td>569725,6410</td><td>8571388,3202</td></tr>
+<tr><td>8</td><td>569724,7656</td><td>8571376,3920</td></tr>
+<tr><td>9</td><td>569693,5447</td><td>8571351,9445</td></tr>
+<tr><td>10</td><td>569686,2438</td><td>8571348,7003</td></tr>
+<tr><td>11</td><td>569623,2774</td><td>8571359,1947</td></tr>
+<tr><td>12</td><td>569619,2648</td><td>8571359,5034</td></tr>
+<tr><td>13</td><td>569611,0853</td><td>8571376,3253</td></tr>
+<tr><td>14</td><td>569602,5972</td><td>8571395,7708</td></tr>
+<tr><td>15</td><td>569600,8701</td><td>8571423,1412</td></tr>
+<tr><td>16</td><td>569598,9032</td><td>8571429,9120</td></tr>
+<tr><td>17</td><td>569598,0333</td><td>8571433,2999</td></tr>
+<tr><td colspan="3">REFERENCIADAS AO SAD 69</td></tr>
+</table>

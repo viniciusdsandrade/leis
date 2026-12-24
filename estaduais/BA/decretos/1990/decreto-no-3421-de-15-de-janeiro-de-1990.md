@@ -36,8 +36,87 @@ Secretário de Segurança Pública
 
 ## ANEXO I — RELAÇÃO DAS CIRETRAN'S E RESPECTIVAS SEDES
 
-<table> <tbody> <tr> <td> <p>1ª CIRETRAN - SANTO AMARO</p> </td> </tr> <tr> <td> <p>2ª CIRETRAN - ALAGOINHAS</p> </td> </tr> <tr> <td> <p>3ª CIRETRAN - FEIRA DE SANTANA</p> </td> </tr> <tr> <td> <p>4ª CIRETRAN - VITÓRIA DA CONQUISTA</p> </td> </tr> <tr> <td> <p>5ª CIRETRAN - ITABUNA</p> </td> </tr> <tr> <td> <p>6ª CIRETRAN - PAULO AFONSO</p> </td> </tr> <tr> <td> <p>7ª CIRETRAN - JEQUIÉ</p> </td> </tr> <tr> <td> <p>8ª CIRETRAN - JUAZEIRO</p> </td> </tr> <tr> <td> <p>9ª CIRETRAN - ITABERABA</p> </td> </tr> <tr> <td> <p>10ª CIRETRAN - BARREIRAS</p> </td> </tr> <tr> <td> <p>11ª CIRETRAN - SANTO ANTÔNIO DE JESUS</p> </td> </tr> <tr> <td> <p>12ª CIRETRAN - ITAMARAJÚ</p> </td> </tr> <tr> <td> <p>13ª CIRETRAN - ILHÉUS</p> </td> </tr> <tr> <td> <p>14ª CIRETRAN - EUCLIDES DA CUNHA</p> </td> </tr> <tr> <td> <p>15ª CIRETRAN - IRECÊ</p> </td> </tr> <tr> <td> <p>16ª CIRETRAN - GUANAMBI</p> </td> </tr> <tr> <td> <p>17ª CIRETRAN - SANTA MARIA DA VITÓRIA</p> </td> </tr> <tr> <td> <p>18ª CIRETRAN - BRUMADO</p> </td> </tr> <tr> <td> <p>19ª CIRETRAN - ITAPETINGA</p> </td> </tr> <tr> <td> <p>20ª CIRETRAN - JACOBINA</p> </td> </tr> <tr> <td> <p>21ª CIRETRAN - IPIRÁ</p> </td> </tr> <tr> <td> <p>22ª CIRETRAN - EUNÁPOLIS</p> </td> </tr> <tr> <td> <p>23ª CIRETRAN - VALENÇA</p> </td> </tr> <tr> <td> <p>24ª CIRETRAN - SENHOR DO BONFIM</p> </td> </tr> </tbody> </table>
+1ª CIRETRAN - SANTO AMARO
+
+2ª CIRETRAN - ALAGOINHAS
+
+3ª CIRETRAN - FEIRA DE SANTANA
+
+4ª CIRETRAN - VITÓRIA DA CONQUISTA
+
+5ª CIRETRAN - ITABUNA
+
+6ª CIRETRAN - PAULO AFONSO
+
+7ª CIRETRAN - JEQUIÉ
+
+8ª CIRETRAN - JUAZEIRO
+
+9ª CIRETRAN - ITABERABA
+
+10ª CIRETRAN - BARREIRAS
+
+11ª CIRETRAN - SANTO ANTÔNIO DE JESUS
+
+12ª CIRETRAN - ITAMARAJÚ
+
+13ª CIRETRAN - ILHÉUS
+
+14ª CIRETRAN - EUCLIDES DA CUNHA
+
+15ª CIRETRAN - IRECÊ
+
+16ª CIRETRAN - GUANAMBI
+
+17ª CIRETRAN - SANTA MARIA DA VITÓRIA
+
+18ª CIRETRAN - BRUMADO
+
+19ª CIRETRAN - ITAPETINGA
+
+20ª CIRETRAN - JACOBINA
+
+21ª CIRETRAN - IPIRÁ
+
+22ª CIRETRAN - EUNÁPOLIS
+
+23ª CIRETRAN - VALENÇA
+
+24ª CIRETRAN - SENHOR DO BONFIM
 
 ## ANEXO II — Área de atuação das CIRETRAN'S e território integrante das respectivas Regiões de Trânsito ? RETRAN'S
 
-<table> <tbody> <tr> <td colspan="2"> <p>Omissis</p> </td> </tr> <tr> <td colspan="2"> <p>8ª CIRCUNSCRIÇÃO REGIONAL DE TRÂNSITO - 8ª CIRETRAN</p> </td> </tr> <tr> <td colspan="2"> <p>SEDE: Cidade de JUAZEIRO</p> </td> </tr> <tr> <td colspan="2"> <p>1ª REGIÃO DE TRÂNSITO - RETRAN 01/08</p> </td> </tr> <tr> <td colspan="2"> <p>SEDE: Cidade de Juazeiro</p> </td> </tr> <tr> <td colspan="2"> <p>MUNICÍPIOS DE: Casa Nova</p> </td> </tr> <tr> <td colspan="2"> <p>Curaçá</p> </td> </tr> <tr> <td colspan="2"> <p>Juazeiro</p> </td> </tr> <tr> <td colspan="2"> <p>Santo Sé</p> </td> </tr> <tr> <td colspan="2"> <p>2ª REGIÃO DE TRÂNSITO - RETRAN 02/08</p> </td> </tr> <tr> <td colspan="2"> <p>SEDE: Cidade de REMANSO</p> </td> </tr> <tr> <td colspan="2"> <p>MUNICÍPIOS DE: Campo Alegre de Lourdes</p> </td> </tr> <tr> <td colspan="2"> <p>Pilão Arcado</p> </td> </tr> <tr> <td colspan="2"> <p>Remanso</p> </td> </tr> <tr> <td colspan="2"> <p>Omissis</p> </td> </tr> <tr> <td colspan="2"> <p>24ª CIRCUNSCRIÇÃO REGIONAL DE TRÂNSITO - 24ª CIRETRAN</p> </td> </tr> <tr> <td colspan="2"> <p>SEDE: Cidade de SENHOR DO BONFIM</p> </td> </tr> <tr> <td colspan="2"> <p>1ª REGIÃO DE TRÂNSITO - RETRAN 01/24</p> </td> </tr> <tr> <td> <p>SEDE: Cidade de Juazeiro</p> </td> </tr> <tr> <td> <p>MUNICÍPIOS DE: Antônio Gonçalves</p> </td> </tr> <tr> <td> <p>Filadélfia</p> </td> </tr> <tr> <td> <p>Itiúba</p> </td> </tr> <tr> <td> <p>Senhor do Bonfim</p> </td> </tr> <tr> <td> <p>Pindobaçu</p> </td> </tr> <tr> <td> <p>Senhor do Bonfim</p> </td> </tr> <tr> <td> <p>Omissis</p> </td> </tr> <tr> <td> <p>2ª REGIÃO DE TRÂNSITO - RETRAN 02/04</p> </td> </tr> <tr> <td> <p>SEDE: Cidade de CARAÍBAS</p> </td> </tr> <tr> <td> <p>MUNICIPIOS DE : Caraíbas</p> </td> </tr> <tr> <td> <p>Jaguarari</p> </td> </tr> <tr> <td> <p>3ª REGIÃO DE TRÂNSITO - RETRAN 03/24</p> </td> </tr> <tr> <td> <p>SEDE: Cidade de Campo Formoso</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="2">Omissis</td></tr>
+<tr><td colspan="2">8ª CIRCUNSCRIÇÃO REGIONAL DE TRÂNSITO - 8ª CIRETRAN</td></tr>
+<tr><td colspan="2">SEDE: Cidade de JUAZEIRO</td></tr>
+<tr><td colspan="2">1ª REGIÃO DE TRÂNSITO - RETRAN 01/08</td></tr>
+<tr><td colspan="2">SEDE: Cidade de Juazeiro</td></tr>
+<tr><td colspan="2">MUNICÍPIOS DE: Casa Nova</td></tr>
+<tr><td colspan="2">Curaçá</td></tr>
+<tr><td colspan="2">Juazeiro</td></tr>
+<tr><td colspan="2">Santo Sé</td></tr>
+<tr><td colspan="2">2ª REGIÃO DE TRÂNSITO - RETRAN 02/08</td></tr>
+<tr><td colspan="2">SEDE: Cidade de REMANSO</td></tr>
+<tr><td colspan="2">MUNICÍPIOS DE: Campo Alegre de Lourdes</td></tr>
+<tr><td colspan="2">Pilão Arcado</td></tr>
+<tr><td colspan="2">Remanso</td></tr>
+<tr><td colspan="2">Omissis</td></tr>
+<tr><td colspan="2">24ª CIRCUNSCRIÇÃO REGIONAL DE TRÂNSITO - 24ª CIRETRAN</td></tr>
+<tr><td colspan="2">SEDE: Cidade de SENHOR DO BONFIM</td></tr>
+<tr><td colspan="2">1ª REGIÃO DE TRÂNSITO - RETRAN 01/24</td></tr>
+<tr><td>SEDE: Cidade de Juazeiro</td></tr>
+<tr><td>MUNICÍPIOS DE: Antônio Gonçalves</td></tr>
+<tr><td>Filadélfia</td></tr>
+<tr><td>Itiúba</td></tr>
+<tr><td>Senhor do Bonfim</td></tr>
+<tr><td>Pindobaçu</td></tr>
+<tr><td>Senhor do Bonfim</td></tr>
+<tr><td>Omissis</td></tr>
+<tr><td>2ª REGIÃO DE TRÂNSITO - RETRAN 02/04</td></tr>
+<tr><td>SEDE: Cidade de CARAÍBAS</td></tr>
+<tr><td>MUNICIPIOS DE : Caraíbas</td></tr>
+<tr><td>Jaguarari</td></tr>
+<tr><td>3ª REGIÃO DE TRÂNSITO - RETRAN 03/24</td></tr>
+<tr><td>SEDE: Cidade de Campo Formoso</td></tr>
+</table>

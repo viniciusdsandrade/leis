@@ -22,11 +22,25 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, no Centro de Estatística e Informações - CEI, o crédito suplementar no valor de CR$88.633.000,00 (oitenta e oito milhões, seiscentos e trinta e três mil cruzeiros reais), a ser consignado ao seguinte projeto e atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR                    (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.60</p>   </td>   <td>   <p>03090214.001</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>10.920.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03090214.010</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>23.518.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03090443.632</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>54.195.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>88.633.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (CR$) |
+| --- | --- | --- | --- |
+| 17.60 | 03090214.001 | 3.1.00.00 | 10.920.000,00 |
+|  | 03090214.010 | 4.5.00.00 | 23.518.000,00 |
+|  | 03090443.632 | 3.4.00.00 | 54.195.000,00 |
+|  |  | TOTAL | 88.633.000,00 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA  DA   DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR               (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>17.60</p>   </td>   <td>   <p>03090214.001</p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>10.920.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03090214.010</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>23.518.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03090443.632</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>1.560.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>8.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>11.200.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>6.275.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>61</p>   </td>   <td>   <p>27.160.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>88.633.000,00</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (CR$) |
+| --- | --- | --- | --- | --- |
+| 17.60 | 03090214.001 | 3.1.90.14 | 61 | 10.920.000,00 |
+|  | 03090214.010 | 4.5.90.52 | 61 | 23.518.000,00 |
+|  | 03090443.632 | 3.4.90.30 | 61 | 1.560.000,00 |
+|  |  | 3.4.90.33 | 61 | 8.000.000,00 |
+|  |  | 3.4.90.35 | 61 | 11.200.000,00 |
+|  |  | 3.4.90.36 | 61 | 6.275.000,00 |
+|  |  | 3.4.90.39 | 61 | 27.160.000,00 |
+|  |  |  | TOTAL | 88.633.000,00 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício conforme consta do processo nº 2.780/94 SEPLANTEC.
 

@@ -98,7 +98,8 @@ XIV - o § 1º do art. 422, produzindo efeitos a partir de 01/04/2012:
 
 XV - o item 16.5 do Anexo I:
 
-<table> <tbody> <tr> <td> <p>16.5</p> </td> <td> <p>Gás liquefeito derivado de gás natural - 2711.1</p> </td> <td> <p>Conv. ICMS 110/07 Todos</p> </td> <td> <p>Produtor nacional:</p> <p>109,60% (Alíq. 7%)</p> <p>98,32% (Alíq. 12%)</p> <p>Importador:</p> <p>132,91% (Alíq. 7%)</p> <p>120,39% (Alíq. 12%)</p> </td> <td> <p>_____</p> </td> <td> <p>Produtor nacional:</p> <p>98,32%</p> <p> </p> <p>Importador:</p> <p>120,39% </p> </td> </tr> </tbody> </table>
+| 16.5 | Gás liquefeito derivado de gás natural - 2711.1 | Conv. ICMS 110/07 Todos | Produtor nacional:<br>109,60% (Alíq. 7%)<br>98,32% (Alíq. 12%)<br>Importador:<br>132,91% (Alíq. 7%)<br>120,39% (Alíq. 12%) | \_\_\_\_\_ | Produtor nacional:<br>98,32%<br>Importador:<br>120,39% |
+| --- | --- | --- | --- | --- | --- |
 
 XVI - a coluna "MVA nas aquisições de UF signatária de acordo interestadual (conforme a Alíq. interestadual aplicada no estado de origem)" dos itens 16.6 e 16.10:
 

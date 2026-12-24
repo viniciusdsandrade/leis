@@ -44,12 +44,27 @@ Secretário do Meio Ambiente
 
 ## ANEXO I — ITAMARAJU - ASSENTAMENTO HORTIFRUTIGRANJEIROS ÁREA 49,00m² POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>660661,5</p>   </td>   <td>   <p>8127369,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>660654,5</p>   </td>   <td>   <p>8127369,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>660654,5</p>   </td>   <td>   <p>8127362,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>660661,5</p>   </td>   <td>   <p>8127362,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 660661,5 | 8127369,5 | 7,00m | 90º |
+| M 02 | 660654,5 | 8127369,5 | 7,00m | 180º |
+| M 03 | 660654,5 | 8127362,5 | 7,00m | 270º |
+| M 04 | 660661,5 | 8127362,5 | 7,00m | 360º |
 
 ## ANEXO II — ITAMARAJU - PAU D'ALHO ÁREA 49,00m² POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>419765,5</p>   </td>   <td>   <p>8130561,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>419758,5</p>   </td>   <td>   <p>8130561,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>419758,5</p>   </td>   <td>   <p>8130554,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>419765,5</p>   </td>   <td>   <p>8130554,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 419765,5 | 8130561,5 | 7,00m | 90º |
+| M 02 | 419758,5 | 8130561,5 | 7,00m | 180º |
+| M 03 | 419758,5 | 8130554,5 | 7,00m | 270º |
+| M 04 | 419765,5 | 8130554,5 | 7,00m | 360º |
 
 ## ANEXO III — ITAMARAJU - VILA UNIÃO ÁREA 49,00m² POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>418778,5</p>   </td>   <td>   <p>8148138,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>418771,5</p>   </td>   <td>   <p>8148138,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>418771,5</p>   </td>   <td>   <p>8148131,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>418778,5</p>   </td>   <td>   <p>8148131,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 418778,5 | 8148138,5 | 7,00m | 90º |
+| M 02 | 418771,5 | 8148138,5 | 7,00m | 180º |
+| M 03 | 418771,5 | 8148131,5 | 7,00m | 270º |
+| M 04 | 418778,5 | 8148131,5 | 7,00m | 360º |

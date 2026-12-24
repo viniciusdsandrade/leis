@@ -154,7 +154,13 @@ ANEXO ÚNICO
 
 TERMO DE CIÊNCIA
 
-<table> <tbody> <tr> <td> <p>Nome do servidor</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p> </p> </td> </tr> <tr> <td> <p>CPF</p> <p> </p> </td> <td> <p>Identidade</p> </td> <td colspan="2"> <p>Órgão expedidor      </p> </td> <td> <p>Data da expedição</p> </td> </tr> <tr> <td> <p>E-mail</p> <p> </p> </td> <td> <p> </p> </td> <td colspan="2"> <p>Telefone fixo</p> </td> <td> <p>Telefone celular</p> </td> </tr> <tr> <td> <p>Cargo efetivo</p> <p> </p> </td> <td> <p>Data da posse</p> </td> <td colspan="3"> <p>Órgão/Entidade</p> </td> </tr> <tr> <td> </td> <td> </td> <td> </td> <td> </td> <td> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Nome do servidor</td><td></td><td></td><td colspan="2"></td></tr>
+<tr><td>CPF</td><td>Identidade</td><td colspan="2">Órgão expedidor</td><td>Data da expedição</td></tr>
+<tr><td>E-mail</td><td></td><td colspan="2">Telefone fixo</td><td>Telefone celular</td></tr>
+<tr><td>Cargo efetivo</td><td>Data da posse</td><td colspan="3">Órgão/Entidade</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Informar a situação até a data da atual posse no cargo efetivo
 
@@ -174,7 +180,7 @@ Caso tenha marcado a "Opção 1", informar o enquadramento, marcando todas as op
 
 ( ) O servidor não se enquadra em nenhuma das opções anteriores.
 
-<table> <tbody> <tr> <td> <p>Em cumprimento ao art. 16 da Lei Complementar nº 109, de 29 de maio de 2001, e ao Decreto nº 17.273, de 06 de dezembro de 2016, o presente instrumento visa a dar ciência, ao servidor empossado, do Plano de Benefícios PREVBAHIA PB CIVIL, CNPB nº 2016.0008-56, administrado pela Fundação de Previdência Complementar dos Servidores Públicos do Estado da Bahia - PREVBAHIA.</p> </td> </tr> </tbody> </table>
+Em cumprimento ao art. 16 da Lei Complementar nº 109, de 29 de maio de 2001, e ao Decreto nº 17.273, de 06 de dezembro de 2016, o presente instrumento visa a dar ciência, ao servidor empossado, do Plano de Benefícios PREVBAHIA PB CIVIL, CNPB nº 2016.0008-56, administrado pela Fundação de Previdência Complementar dos Servidores Públicos do Estado da Bahia - PREVBAHIA.
 
 Declaro ter ciência
 
@@ -184,7 +190,8 @@ Declaro ter ciência
 
 3 - Que, às aposentadorias e pensões concedidas pelo Regime Próprio de Previdência Social dos Servidores Públicos do Estado da Bahia aos servidores públicos civis indicados no § 2º do art. 1º da Lei nº 13.222, de 12 de janeiro de 2015, com vínculo com o Estado da Bahia iniciado a partir de 29.07.2016 e que estejam enquadrados na previsão do art. 2º da referida Lei, será aplicado o limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social, independentemente de adesão ao Plano de Benefícios PREVBAHIA PB CIVIL.
 
-<table> <tbody> <tr> <td> <p>Local e data</p> </td> <td> <p>Assinatura do servidor</p> <p> </p> </td> </tr> </tbody> </table>
+| Local e data | Assinatura do servidor |
+| --- | --- |
 
 Fundação de Previdência Complementar dos Servidores Públicos do Estado da Bahia - PREVBAHIA
 

@@ -21,7 +21,9 @@ R E S O L V E
 
 conceder Licença para Tratamento de Saúde ao(s) servidor(es) abaixo relacionado(s):
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Matrícula</strong></p> 			</td> 			<td> 			<p><strong>Nome</strong></p> 			</td> 			<td> 			<p><strong>Cargo</strong></p> 			</td> 			<td> 			<p><strong>Data Início</strong></p> 			</td> 			<td> 			<p><strong>Data Fim</strong></p> 			</td> 			<td> 			<p><strong>Total de Dias</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14172099</p> 			</td> 			<td> 			<p>MARIA LUCIA NOBRE VIANA</p> 			</td> 			<td> 			<p>Técnico administrativo</p> 			</td> 			<td> 			<p>10.04.2025</p> 			</td> 			<td> 			<p>08.06.2025</p> 			</td> 			<td> 			<p>60</p> 			</td> 		</tr> 	</tbody> </table>
+| **Matrícula** | **Nome** | **Cargo** | **Data Início** | **Data Fim** | **Total de Dias** |
+| --- | --- | --- | --- | --- | --- |
+| 14172099 | MARIA LUCIA NOBRE VIANA | Técnico administrativo | 10.04.2025 | 08.06.2025 | 60 |
 
 AFONSO BANDEIRA FLORENCE
 

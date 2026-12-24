@@ -230,7 +230,9 @@ b) número, série e data da nota fiscal emitida e dos dados identificadores do 
 
 XIII - o seguinte código ao Anexo 93 (Conv. ICMS 36/06):
 
-<table>  <tr>   <td>   <p>ITENS</p>   </td>   <td>   <p>NBM/SH</p>   </td>   <td>   <p>EQUIPAMENTOS E INSUMOS</p>   </td>  </tr>  <tr>   <td>   <p>192</p>   </td>   <td>   <p>8479.89.99</p>   </td>   <td>   <p>Reprocessador de filtros utilizados em hemodiálise.</p>   </td>  </tr> </table>
+| ITENS | NBM/SH | EQUIPAMENTOS E INSUMOS |
+| --- | --- | --- |
+| 192 | 8479.89.99 | Reprocessador de filtros utilizados em hemodiálise. |
 
 **Art. 3º** - Os contribuintes distribuidores, atacadistas ou revendedores, inclusive varejistas, dos produtos de que cuidam os itens 20.10, 20.11 e 20.12 do inciso II do caput do art. 353 do Regulamento do ICMS, deverão, a fim de ajustar seus estoques às regras de substituição ou antecipação tributária, adotar as seguintes providências (Prot. ICMS 12/06):
 

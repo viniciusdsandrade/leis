@@ -43,4 +43,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Execução de Contenção de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			LOCALIDADE: Rua do Pau D’Arco, Bairro Boca da Mata<br> 			MUNICÍPIO: Salvador - Bahia<br> 			ÁREA: 2.168,70m²<br> 			PERÍMETRO: 208,59m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>566.511,80</p> 			</td> 			<td> 			<p>8.573.932,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>566.545,35</p> 			</td> 			<td> 			<p>8.573.894,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>566.510,65</p> 			</td> 			<td> 			<p>8.573.858,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>566.482,96</p> 			</td> 			<td> 			<p>8.573.885,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>566.510,07</p> 			</td> 			<td> 			<p>8.573.911,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>566.499,30</p> 			</td> 			<td> 			<p>8.573.921,95</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Execução de Contenção de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>LOCALIDADE: Rua do Pau D’Arco, Bairro Boca da Mata<br>MUNICÍPIO: Salvador - Bahia<br>ÁREA: 2.168,70m²<br>PERÍMETRO: 208,59m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>566.511,80</td><td>8.573.932,78</td></tr>
+<tr><td>2</td><td>566.545,35</td><td>8.573.894,82</td></tr>
+<tr><td>3</td><td>566.510,65</td><td>8.573.858,56</td></tr>
+<tr><td>4</td><td>566.482,96</td><td>8.573.885,36</td></tr>
+<tr><td>5</td><td>566.510,07</td><td>8.573.911,62</td></tr>
+<tr><td>6</td><td>566.499,30</td><td>8.573.921,95</td></tr>
+</table>

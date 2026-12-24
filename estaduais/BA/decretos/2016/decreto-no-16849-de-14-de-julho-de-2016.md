@@ -118,11 +118,13 @@ VI - o inciso II do § 1º do art. 298, com efeitos a partir de 01/08/2016:
 
 VII - o item 8.62 do Anexo I, com efeitos a partir de 01/08/2016:
 
-<table> <tbody> <tr> <td> <p>"8.62</p> </td> <td> <p>10.062.00</p> </td> <td> <p>7326</p> </td> <td> <p>Abraçadeiras</p> </td> <td> <p>Prot. ICMS 104/09 ? BA e SP</p> <p>Prot. ICMS 26/10 ? AP, BA, ES, MG e RJ</p> </td> <td> <p>116,59% (Aliq. 4%)</p> <p>109,82% (Alíq. 7%)</p> <p>98,54% (Alíq. 12%)</p> </td> <td> <p>116,59% (Aliq. 4%)</p> <p>109,82% (Alíq. 7%)</p> <p>98,54% (Alíq. 12%)</p> </td> <td> <p>85%"</p> </td> </tr> </tbody> </table>
+| "8.62 | 10.062.00 | 7326 | Abraçadeiras | Prot. ICMS 104/09 ? BA e SP<br>Prot. ICMS 26/10 ? AP, BA, ES, MG e RJ | 116,59% (Aliq. 4%)<br>109,82% (Alíq. 7%)<br>98,54% (Alíq. 12%) | 116,59% (Aliq. 4%)<br>109,82% (Alíq. 7%)<br>98,54% (Alíq. 12%) | 85%" |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 VIII -o item 11.25-A, com efeitos a partir de 01/08/2016:
 
-<table> <tbody> <tr> <td> <p>"11.25-A</p> </td> <td> <p>17.060.00</p> </td> <td> <p>1905.90.1</p> </td> <td> <p>Outros pães de forma</p> </td> <td> <p>Prot. ICMS 50/05- AL, BA, CE, PB, PE, PI, RN e SE</p> </td> <td> <p>20%</p> </td> <td> <p>40,49% (Aliq. 4%)</p> <p>36,10% (Alíq. 7%)</p> <p>28,78% (Alíq. 12%)</p> </td> <td> <p>20%"</p> </td> </tr> </tbody> </table>
+| "11.25-A | 17.060.00 | 1905.90.1 | Outros pães de forma | Prot. ICMS 50/05- AL, BA, CE, PB, PE, PI, RN e SE | 20% | 40,49% (Aliq. 4%)<br>36,10% (Alíq. 7%)<br>28,78% (Alíq. 12%) | 20%" |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 **Art. 3º** - Os dispositivos do Decreto nº 6.734, de 09 de setembro de 1997, a seguir indicados, passam a vigorar com as seguintes redações:
 
@@ -166,7 +168,9 @@ II - o § 1º ao art. 3º-K, sendo renumerado seu parágrafo único para § 2º:
 
 III - o item 14-F ao Anexo Único:
 
-<table> <tbody> <tr> <td> <p>"ITEM</p> </td> <td> <p>CÓDIGO</p> </td> <td> <p>ATIVIDADE ECONÔMICA</p> </td> </tr> <tr> <td> <p>"14-F</p> </td> <td> <p>4679-6/04</p> </td> <td> <p>Comércio atacadista especializado de materiais de construção não especificados anteriormente"</p> </td> </tr> </tbody> </table>
+| "ITEM | CÓDIGO | ATIVIDADE ECONÔMICA |
+| --- | --- | --- |
+| "14-F | 4679-6/04 | Comércio atacadista especializado de materiais de construção não especificados anteriormente" |
 
 **Art. 6º** - Ficam acrescentados os §§ 11 e 12 ao art. 3º do Regulamento do DESENVOLVE, aprovado pelo Decreto nº 8.205, de 03 de abril de 2002, com as seguintes redações:
 
@@ -176,11 +180,17 @@ III - o item 14-F ao Anexo Único:
 
 **Art. 7º** - Fica acrescentado o item 6 ao Anexo Único do Decreto nº 14.213, de 22 de novembro de 2012, com a seguinte redação:
 
-<table> <tbody> <tr> <td colspan="4"> <p>6. MATO GROSSO</p> </td> </tr> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>BENEFÍCIO</p> </td> <td> <p>CRÉDITO ADMITIDO</p> </td> </tr> <tr> <td> <p>6.1</p> </td> <td> <p>Algodão em caroço, algodão em pluma e fibrilha de algodão remetidos de estabelecimento atacadista.</p> </td> <td> <p>Crédito outorgado de 75% sobre o valor da operação -  Art. 3º do Decreto nº 1.589/97.</p> </td> <td> <p>3% sobre a base de cálculo</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">6. MATO GROSSO</td></tr>
+<tr><td>ITEM</td><td>MERCADORIA</td><td>BENEFÍCIO</td><td>CRÉDITO ADMITIDO</td></tr>
+<tr><td>6.1</td><td>Algodão em caroço, algodão em pluma e fibrilha de algodão remetidos de estabelecimento atacadista.</td><td>Crédito outorgado de 75% sobre o valor da operação - Art. 3º do Decreto nº 1.589/97.</td><td>3% sobre a base de cálculo</td></tr>
+</table>
 
 **Art. 8º** - O item 4.2 do item 4 do anexo único do Decreto nº 14.213, de 22 de novembro de 2012, passa a vigorar com a seguinte redação:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>BENEFÍCIO</p> </td> <td> <p>CRÉDITO ADMITIDO</p> </td> </tr> <tr> <td> <p>4.2</p> </td> <td> <p>Mercadorias remetidas de estabelecimento atacadista</p> </td> <td> <p>Carga tributária de 1,1% - Art. 530-L-R-K do RICMS/ES</p> </td> <td> <p>1,1% sobre a base de cálculo.</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | BENEFÍCIO | CRÉDITO ADMITIDO |
+| --- | --- | --- | --- |
+| 4.2 | Mercadorias remetidas de estabelecimento atacadista | Carga tributária de 1,1% - Art. 530-L-R-K do RICMS/ES | 1,1% sobre a base de cálculo. |
 
 **Art. 9º** - Fica prorrogado, para 31 de dezembro de 2017, o prazo de vigência dos incentivos vinculados ao Programa de Incentivo à Cultura de Algodão - PROALBA, instituído pela Lei nº 7.932, de 19 de setembro de 2001, regulamentado pelo Decreto nº 8.064, de 21 de novembro de 2001.
 

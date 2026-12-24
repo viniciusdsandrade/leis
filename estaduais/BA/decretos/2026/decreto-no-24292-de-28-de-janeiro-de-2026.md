@@ -43,4 +43,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br> 			MUNICÍPIO: Salvador - Bahia<br> 			LOCALIDADE: Bairro Pau da Lima<br> 			ÁREA: 3.127,57m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>560.354,58 </p> 			</td> 			<td> 			<p>8.571.241,77 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>560.305,78 </p> 			</td> 			<td> 			<p>8.571.215,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>560.283,49</p> 			</td> 			<td> 			<p>8.571.265,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>560.324,54</p> 			</td> 			<td> 			<p>8.571.297,43</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br>MUNICÍPIO: Salvador - Bahia<br>LOCALIDADE: Bairro Pau da Lima<br>ÁREA: 3.127,57m²</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>560.354,58</td><td>8.571.241,77</td></tr>
+<tr><td>2</td><td>560.305,78</td><td>8.571.215,61</td></tr>
+<tr><td>3</td><td>560.283,49</td><td>8.571.265,17</td></tr>
+<tr><td>4</td><td>560.324,54</td><td>8.571.297,43</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

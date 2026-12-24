@@ -38,4 +38,10 @@ Raimundo Mendes de Brito
 
 Secretário de Energia, Transportes e Comunicações
 
-<table>  <tr>   <td>   <p>RODOVIA</p>   </td>   <td>   <p>TRECHO</p>   </td>   <td>   <p>EXT. (km)</p>   </td>   <td>   <p>MUNICÍPIOS</p>   </td>  </tr>  <tr>   <td>   <p>BR-349</p>   </td>   <td>   <p>Santa Maria da Vitória - Correntina Entroncamento   BR-020</p>   </td>   <td>   <p>232,60</p>   </td>   <td>   <p>Stª Maria Vitória, Correntina</p>   </td>  </tr>  <tr>   <td>   <p>BA-172</p>   </td>   <td>   <p>Entroncamento BR-242 - Stª Maria da Vitória - Coribe</p>   </td>   <td>   <p>234,40</p>   </td>   <td>   <p>Brejolândia, Tabocas do Brejo Velho, Serra Dourada,   Santana, Stª Mª Vitória, Wanderley, São Félix do Coribe</p>   </td>  </tr>  <tr>   <td>   <p>BA S/C</p>   </td>   <td>   <p>São Desidério - Roda Velha</p>   </td>   <td>   <p>124,60</p>   </td>   <td>   <p>São Desidério</p>   </td>  </tr>  <tr>   <td>   <p>BR-330</p>   </td>   <td>   <p>Irecê, Canarana, Souto Soares</p>   </td>   <td>   <p>94,80</p>   </td>   <td>   <p>Irecê, Lapão, Canarana, Barro Alto, Souto Soares</p>   </td>  </tr>  <tr>   <td>   <p>BR-135</p>   </td>   <td>   <p>Coribe, Cocos</p>   </td>   <td>   <p>42,00</p>   </td>   <td>   <p>Coribe, Cocos</p>   </td>  </tr> </table>
+| RODOVIA | TRECHO | EXT. (km) | MUNICÍPIOS |
+| --- | --- | --- | --- |
+| BR-349 | Santa Maria da Vitória - Correntina Entroncamento BR-020 | 232,60 | Stª Maria Vitória, Correntina |
+| BA-172 | Entroncamento BR-242 - Stª Maria da Vitória - Coribe | 234,40 | Brejolândia, Tabocas do Brejo Velho, Serra Dourada, Santana, Stª Mª Vitória, Wanderley, São Félix do Coribe |
+| BA S/C | São Desidério - Roda Velha | 124,60 | São Desidério |
+| BR-330 | Irecê, Canarana, Souto Soares | 94,80 | Irecê, Lapão, Canarana, Barro Alto, Souto Soares |
+| BR-135 | Coribe, Cocos | 42,00 | Coribe, Cocos |

@@ -42,4 +42,13 @@ Otto Alencar
 
 Secretário de Infra-Estrutura
 
-<table>  <tr>   <td colspan="3">   <p>ANEXO ÚNICO</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Coordenadas do Eixo da Rodovia</p>   </td>  </tr>  <tr>   <td>   <p>Vértices</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>E</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>8362390.6777</p>   </td>   <td>   <p>287525.6296</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>8362374.0432</p>   </td>   <td>   <p>286573.5918</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>8362636.8429</p>   </td>   <td>   <p>285904.8844</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>8362159.7639</p>   </td>   <td>   <p>285054.2469</p>   </td>  </tr>  <tr>   <td>   <p>5</p>   </td>   <td>   <p>8361278.6848</p>   </td>   <td>   <p>284760.8080</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td colspan="3">Coordenadas do Eixo da Rodovia</td></tr>
+<tr><td>Vértices</td><td>N</td><td>E</td></tr>
+<tr><td>1</td><td>8362390.6777</td><td>287525.6296</td></tr>
+<tr><td>2</td><td>8362374.0432</td><td>286573.5918</td></tr>
+<tr><td>3</td><td>8362636.8429</td><td>285904.8844</td></tr>
+<tr><td>4</td><td>8362159.7639</td><td>285054.2469</td></tr>
+<tr><td>5</td><td>8361278.6848</td><td>284760.8080</td></tr>
+</table>

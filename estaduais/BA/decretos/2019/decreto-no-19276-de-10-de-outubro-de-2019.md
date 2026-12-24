@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Chorrochó - Bahia<br> 			LOCALIDADE: Rua Aureliano Costa Andrade, Bairro Centro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>9.007.653,2900</p> 			</td> 			<td> 			<p>488.947,3300</p> 			</td> 			<td> 			<p>2°28'55"</p> 			</td> 			<td> 			<p>6,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>9.007.659,7500</p> 			</td> 			<td> 			<p>488.947,6100</p> 			</td> 			<td> 			<p>94°06'57"</p> 			</td> 			<td> 			<p>32,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>9.007.657,4300</p> 			</td> 			<td> 			<p>488.979,8500</p> 			</td> 			<td> 			<p>180°57'33"</p> 			</td> 			<td> 			<p>6,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>9.007.650,8600</p> 			</td> 			<td> 			<p>488.979,7400</p> 			</td> 			<td> 			<p>274°17'16"</p> 			</td> 			<td> 			<p>32,50</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 211,06m²<br> 			Perímetro: 77,86m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Chorrochó - Bahia<br>LOCALIDADE: Rua Aureliano Costa Andrade, Bairro Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>9.007.653,2900</td><td>488.947,3300</td><td>2°28'55"</td><td>6,47</td></tr>
+<tr><td>V2</td><td>V3</td><td>9.007.659,7500</td><td>488.947,6100</td><td>94°06'57"</td><td>32,32</td></tr>
+<tr><td>V3</td><td>V4</td><td>9.007.657,4300</td><td>488.979,8500</td><td>180°57'33"</td><td>6,57</td></tr>
+<tr><td>V4</td><td>V1</td><td>9.007.650,8600</td><td>488.979,7400</td><td>274°17'16"</td><td>32,50</td></tr>
+<tr><td colspan="6">Área: 211,06m²<br>Perímetro: 77,86m</td></tr>
+</table>

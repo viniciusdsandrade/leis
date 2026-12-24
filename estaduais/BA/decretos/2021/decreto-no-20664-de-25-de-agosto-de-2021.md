@@ -43,4 +43,14 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Salvador - Bahia<br> 			?LOCALIDADE: Rua Professor Plínio Garcez de Sena, nº 4, Mussurunga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>569.032,571</p> 			</td> 			<td> 			<p>8.571.899,572</p> 			</td> 			<td> 			<p>155º11'05"</p> 			</td> 			<td> 			<p>22,63 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>569.042,068</p> 			</td> 			<td> 			<p>8.571.879,033</p> 			</td> 			<td> 			<p>247º04'19"</p> 			</td> 			<td> 			<p>0,50 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>569.041,607</p> 			</td> 			<td> 			<p>8.571.878,838</p> 			</td> 			<td> 			<p>335º11'04"</p> 			</td> 			<td> 			<p>22,13 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>569.032,318</p> 			</td> 			<td> 			<p>8.571.898,927</p> 			</td> 			<td> 			<p>247º35'30"</p> 			</td> 			<td> 			<p>9,52 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>569.023,517</p> 			</td> 			<td> 			<p>8.571.895,298</p> 			</td> 			<td> 			<p>337º34'57"</p> 			</td> 			<td> 			<p>0,50 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>569.023,326</p> 			</td> 			<td> 			<p>8.571.895,761</p> 			</td> 			<td> 			<p>67º35'51"</p> 			</td> 			<td> 			<p>10,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 16,07m²<br> 			Perímetro: 65,28m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Salvador - Bahia<br>?LOCALIDADE: Rua Professor Plínio Garcez de Sena, nº 4, Mussurunga</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>569.032,571</td><td>8.571.899,572</td><td>155º11'05"</td><td>22,63</td></tr>
+<tr><td>V2</td><td>V3</td><td>569.042,068</td><td>8.571.879,033</td><td>247º04'19"</td><td>0,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>569.041,607</td><td>8.571.878,838</td><td>335º11'04"</td><td>22,13</td></tr>
+<tr><td>V4</td><td>V5</td><td>569.032,318</td><td>8.571.898,927</td><td>247º35'30"</td><td>9,52</td></tr>
+<tr><td>V5</td><td>V6</td><td>569.023,517</td><td>8.571.895,298</td><td>337º34'57"</td><td>0,50</td></tr>
+<tr><td>V6</td><td>V1</td><td>569.023,326</td><td>8.571.895,761</td><td>67º35'51"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área: 16,07m²<br>Perímetro: 65,28m</td></tr>
+</table>

@@ -47,4 +47,15 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 7.013,14m²<br> 			LOCALIDADE: BA-120, s/n, Distrito de Poço de Fora<br> 			MUNICÍPIO: Curaçá - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8937516,26</p> 			</td> 			<td> 			<p>413129,14</p> 			</td> 			<td> 			<p>99°43'33''</p> 			</td> 			<td> 			<p>40,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8937509,50</p> 			</td> 			<td> 			<p>413168,58</p> 			</td> 			<td> 			<p>97°57'16''</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8937507,84</p> 			</td> 			<td> 			<p>413180,46</p> 			</td> 			<td> 			<p>99°44'21''</p> 			</td> 			<td> 			<p>18,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8937504,79</p> 			</td> 			<td> 			<p>413198,23</p> 			</td> 			<td> 			<p>187°36'2''</p> 			</td> 			<td> 			<p>100,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8937404,97</p> 			</td> 			<td> 			<p>413184,91</p> 			</td> 			<td> 			<p>280°09'47''</p> 			</td> 			<td> 			<p>34,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8937410,97</p> 			</td> 			<td> 			<p>413151,44</p> 			</td> 			<td> 			<p>279°44'25''</p> 			</td> 			<td> 			<p>35,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-07</p> 			</td> 			<td> 			<p>8937417,05</p> 			</td> 			<td> 			<p>413116,02</p> 			</td> 			<td> 			<p>7°32'0''</p> 			</td> 			<td> 			<p>100,07</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área: 7.013,14m²<br> 			Perímetro: 340,77m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 7.013,14m²<br>LOCALIDADE: BA-120, s/n, Distrito de Poço de Fora<br>MUNICÍPIO: Curaçá - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8937516,26</td><td>413129,14</td><td>99°43'33''</td><td>40,02</td></tr>
+<tr><td>P-02</td><td>8937509,50</td><td>413168,58</td><td>97°57'16''</td><td>12,00</td></tr>
+<tr><td>P-03</td><td>8937507,84</td><td>413180,46</td><td>99°44'21''</td><td>18,03</td></tr>
+<tr><td>P-04</td><td>8937504,79</td><td>413198,23</td><td>187°36'2''</td><td>100,70</td></tr>
+<tr><td>P-05</td><td>8937404,97</td><td>413184,91</td><td>280°09'47''</td><td>34,00</td></tr>
+<tr><td>P-06</td><td>8937410,97</td><td>413151,44</td><td>279°44'25''</td><td>35,94</td></tr>
+<tr><td>P-07</td><td>8937417,05</td><td>413116,02</td><td>7°32'0''</td><td>100,07</td></tr>
+<tr><td colspan="5">Área: 7.013,14m²<br>Perímetro: 340,77m</td></tr>
+</table>

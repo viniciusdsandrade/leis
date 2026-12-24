@@ -22,7 +22,17 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro em anexo que integra o presente Decreto, o 2º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>      <td colspan="5">   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 2º PTA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>11.00</p>   </td>   <td>   <p>EDUCAÇÃO</p>   </td>   <td>   <p>19.022.462</p>   </td>   <td>   <p>27.840.401</p>   </td>   <td>   <p>46.862.863</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>15.00</p>   </td>   <td>   <p>INDÚSTRIA, COMÉRCIO E MINERAÇÃO</p>   </td>   <td>   <p>                2.166.070</p>   </td>   <td>   <p>                    2.484.500</p>   </td>   <td>   <p>                4.650.570</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>18.00</p>   </td>   <td>   <p>RECURSOS HÍDRICOS, SANEAMENTO E HABITAÇÃO</p>   </td>   <td>   <p>                  16.428.000</p>   </td>   <td>   <p>                     3.000.000</p>   </td>   <td>   <p>                19.428.000</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>21.00</p>   </td>   <td>   <p>TRABALHO E AÇÃO SOCIAL</p>   </td>   <td>   <p>4.646.000</p>   </td>   <td>   <p>50.000</p>   </td>   <td>   <p>4.696.000</p>   </td>  </tr>  <tr>   <td colspan="2">   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>97.720.840</p>   </td>   <td>   <p>84.345.901</p>   </td>   <td>   <p>182.066.741</p>   </td>  </tr>   <tr>             </tr>  </table>
+<table>
+<tr><td colspan="5">(R$1,00)</td></tr>
+<tr><td colspan="2">CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 2º PTA</td></tr>
+<tr><td colspan="2"></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td colspan="2">11.00</td><td>EDUCAÇÃO</td><td>19.022.462</td><td>27.840.401</td><td>46.862.863</td></tr>
+<tr><td colspan="2">15.00</td><td>INDÚSTRIA, COMÉRCIO E MINERAÇÃO</td><td>2.166.070</td><td>2.484.500</td><td>4.650.570</td></tr>
+<tr><td colspan="2">18.00</td><td>RECURSOS HÍDRICOS, SANEAMENTO E HABITAÇÃO</td><td>16.428.000</td><td>3.000.000</td><td>19.428.000</td></tr>
+<tr><td colspan="2">21.00</td><td>TRABALHO E AÇÃO SOCIAL</td><td>4.646.000</td><td>50.000</td><td>4.696.000</td></tr>
+<tr><td colspan="2"></td><td>ACUMULADO DO ESTADO</td><td>97.720.840</td><td>84.345.901</td><td>182.066.741</td></tr>
+<tr></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades, constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

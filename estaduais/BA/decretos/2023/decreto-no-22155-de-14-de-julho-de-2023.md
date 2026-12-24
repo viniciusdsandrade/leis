@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA <br> 			Imóvel: POÇO (RESERVATÓRIO)<br> 			Município: MUQUÉM DO SÃO FRANCISCO<br> 			Localidade: ASSENTAMENTO MANOEL DIAS       UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 45[º] WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8653837,48</p> 			</td> 			<td> 			<p>666551,91</p> 			</td> 			<td> 			<p>140[º]46'40"</p> 			</td> 			<td> 			<p>7,00   </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8653832,06</p> 			</td> 			<td> 			<p>666556,33</p> 			</td> 			<td> 			<p>230[º]46'40"</p> 			</td> 			<td> 			<p>14,00   </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8653823,21</p> 			</td> 			<td> 			<p>666545,49</p> 			</td> 			<td> 			<p>320[º]46'40"</p> 			</td> 			<td> 			<p>7,00   </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8653828,63</p> 			</td> 			<td> 			<p>666541,06</p> 			</td> 			<td> 			<p>50[º]46'40"</p> 			</td> 			<td> 			<p>14,00   </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro:  42,00m<br> 			Área Total: 98,00m² - 0,0098ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (RESERVATÓRIO)<br>Município: MUQUÉM DO SÃO FRANCISCO<br>Localidade: ASSENTAMENTO MANOEL DIAS UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 45[º] WGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8653837,48</td><td>666551,91</td><td>140[º]46'40"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8653832,06</td><td>666556,33</td><td>230[º]46'40"</td><td>14,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8653823,21</td><td>666545,49</td><td>320[º]46'40"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8653828,63</td><td>666541,06</td><td>50[º]46'40"</td><td>14,00</td></tr>
+<tr><td colspan="6">Perímetro: 42,00m<br>Área Total: 98,00m² - 0,0098ha</td></tr>
+</table>

@@ -42,4 +42,14 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Estação Elevatória de Esgoto - EEE-IG2<br> MUNICÍPIO: Lauro de Freitas - Bahia<br> LOCALIDADE: Rua Dr. Gerino Souza Filho, s/</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>571.389,2815</p> </td> <td> <p>8.573.552,8317</p> </td> <td> <p>146°1'22,0639"</p> </td> <td> <p>12,03</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>571.396,0117</p> </td> <td> <p>8.573.542,8452</p> </td> <td> <p>56°37'1,2512"</p> </td> <td> <p>44,74</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>571.433,3760</p> </td> <td> <p>8.573.567,4665</p> </td> <td> <p>341°34'23,7083"</p> </td> <td> <p>3,97</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>571.432,1190</p> </td> <td> <p>8.573.571,2393</p> </td> <td> <p>236°37'1,5790"</p> </td> <td> <p>18,10</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>571.416,9954</p> </td> <td> <p>8.573.561,2736</p> </td> <td> <p>326°1'22,5823"</p> </td> <td> <p>8,19</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V1</p> </td> <td> <p>571.412,4125</p> </td> <td> <p>8.573.568,0739</p> </td> <td> <p>236°37'1,4437"</p> </td> <td> <p>         27,69</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 401,12m²<br> Perímetro: 114,72m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-IG2<br>MUNICÍPIO: Lauro de Freitas - Bahia<br>LOCALIDADE: Rua Dr. Gerino Souza Filho, s/</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>571.389,2815</td><td>8.573.552,8317</td><td>146°1'22,0639"</td><td>12,03</td></tr>
+<tr><td>V2</td><td>V3</td><td>571.396,0117</td><td>8.573.542,8452</td><td>56°37'1,2512"</td><td>44,74</td></tr>
+<tr><td>V3</td><td>V4</td><td>571.433,3760</td><td>8.573.567,4665</td><td>341°34'23,7083"</td><td>3,97</td></tr>
+<tr><td>V4</td><td>V5</td><td>571.432,1190</td><td>8.573.571,2393</td><td>236°37'1,5790"</td><td>18,10</td></tr>
+<tr><td>V5</td><td>V6</td><td>571.416,9954</td><td>8.573.561,2736</td><td>326°1'22,5823"</td><td>8,19</td></tr>
+<tr><td>V6</td><td>V1</td><td>571.412,4125</td><td>8.573.568,0739</td><td>236°37'1,4437"</td><td>27,69</td></tr>
+<tr><td colspan="6">Área: 401,12m²<br>Perímetro: 114,72m</td></tr>
+</table>

@@ -45,8 +45,26 @@ Secretária de Infraestrutura Hídrica e Saneamento
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: SOUTO SOARES<br> 			Localidade: CISTERNA            UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8679108,07</p> 			</td> 			<td> 			<p>189950,68</p> 			</td> 			<td> 			<p>122°52'22"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8679104,27</p> 			</td> 			<td> 			<p>189956,56</p> 			</td> 			<td> 			<p>212°56'30"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8679098,39</p> 			</td> 			<td> 			<p>189952,75</p> 			</td> 			<td> 			<p>302°55'03"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8679102,19</p> 			</td> 			<td> 			<p>189946,88</p> 			</td> 			<td> 			<p>32°52'22"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8679108,07</p> 			</td> 			<td> 			<p>189950,68</p> 			</td> 			<td> 			<p>122°52'22"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m2 - 0,0049ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: SOUTO SOARES<br>Localidade: CISTERNA UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8679108,07</td><td>189950,68</td><td>122°52'22"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8679104,27</td><td>189956,56</td><td>212°56'30"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8679098,39</td><td>189952,75</td><td>302°55'03"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8679102,19</td><td>189946,88</td><td>32°52'22"</td><td>7,00</td></tr>
+<tr><td>V1</td><td>V2</td><td>8679108,07</td><td>189950,68</td><td>122°52'22"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m2 - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: FAIXA DE ACESSO AO POÇO<br> 			Município: SOUTO SOARES<br> 			Localidade: CISTERNA           UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8679102,19</p> 			</td> 			<td> 			<p>189946,88</p> 			</td> 			<td> 			<p>122°53'38"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8679099,48</p> 			</td> 			<td> 			<p>189951,07</p> 			</td> 			<td> 			<p>212°54'54"</p> 			</td> 			<td> 			<p>82,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8679030,64</p> 			</td> 			<td> 			<p>189906,51</p> 			</td> 			<td> 			<p>324°44'48"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8679035,04</p> 			</td> 			<td> 			<p>189903,40</p> 			</td> 			<td> 			<p>32°55'24"</p> 			</td> 			<td> 			<p>80,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8679102,19</p> 			</td> 			<td> 			<p>189946,88</p> 			</td> 			<td> 			<p>122°53'38"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 172,00m</p>  			<p>Área Total: 405,00m2 - 0,0405ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: FAIXA DE ACESSO AO POÇO<br>Município: SOUTO SOARES<br>Localidade: CISTERNA UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8679102,19</td><td>189946,88</td><td>122°53'38"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8679099,48</td><td>189951,07</td><td>212°54'54"</td><td>82,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8679030,64</td><td>189906,51</td><td>324°44'48"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8679035,04</td><td>189903,40</td><td>32°55'24"</td><td>80,00</td></tr>
+<tr><td>V1</td><td>V2</td><td>8679102,19</td><td>189946,88</td><td>122°53'38"</td><td>5,00</td></tr>
+<tr><td colspan="6">Perímetro: 172,00m<br>Área Total: 405,00m2 - 0,0405ha</td></tr>
+</table>

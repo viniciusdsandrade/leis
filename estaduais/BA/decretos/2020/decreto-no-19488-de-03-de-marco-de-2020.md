@@ -42,6 +42,22 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO I</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: POÇO 13<br> 			MUNICÍPIO: MORTUGABA - BAHIA<br> 			LOCALIDADE: FAZENDA CASA NOVA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute </p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>8.336.766,330</p> 			</td> 			<td> 			<p>780.850,424</p> 			</td> 			<td> 			<p>89°55'52,5021"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>8.336.766,336</p> 			</td> 			<td> 			<p>780.855,424</p> 			</td> 			<td> 			<p>179°59'51,7527"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>8.336.761,334</p> 			</td> 			<td> 			<p>780.855,425</p> 			</td> 			<td> 			<p>270°02'45,0184"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>8.336.761,338</p> 			</td> 			<td> 			<p>780.850,425</p> 			</td> 			<td> 			<p>359°59'26,9447"</p> 			</td> 			<td> 			<p>4,99</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área Total: 24,99m²<br> 			Perímetro: 19,99m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: POÇO 13<br>MUNICÍPIO: MORTUGABA - BAHIA<br>LOCALIDADE: FAZENDA CASA NOVA</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.336.766,330</td><td>780.850,424</td><td>89°55'52,5021"</td><td>5,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.336.766,336</td><td>780.855,424</td><td>179°59'51,7527"</td><td>5,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.336.761,334</td><td>780.855,425</td><td>270°02'45,0184"</td><td>5,00</td></tr>
+<tr><td>C4</td><td>C1</td><td>8.336.761,338</td><td>780.850,425</td><td>359°59'26,9447"</td><td>4,99</td></tr>
+<tr><td colspan="6">Área Total: 24,99m²<br>Perímetro: 19,99m</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO II</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: POÇO 16<br> 			MUNICÍPIO: MORTUGABA - BAHIA<br> 			LOCALIDADE: FAZENDA CASA NOVA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute </p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>8.336.889,511</p> 			</td> 			<td> 			<p>780.888,637</p> 			</td> 			<td> 			<p>89°59'47,6251"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>8.336.889,511</p> 			</td> 			<td> 			<p>780.893,638</p> 			</td> 			<td> 			<p>179°59'47,6236"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>8.336.884,512</p> 			</td> 			<td> 			<p>780.893,638</p> 			</td> 			<td> 			<p>270°00'12,3762"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>8.336.884,512</p> 			</td> 			<td> 			<p>780.888,638</p> 			</td> 			<td> 			<p>359°59'26,9924"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área Total: 25,00m²<br> 			Perímetro: 20,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: POÇO 16<br>MUNICÍPIO: MORTUGABA - BAHIA<br>LOCALIDADE: FAZENDA CASA NOVA</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.336.889,511</td><td>780.888,637</td><td>89°59'47,6251"</td><td>5,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.336.889,511</td><td>780.893,638</td><td>179°59'47,6236"</td><td>5,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.336.884,512</td><td>780.893,638</td><td>270°00'12,3762"</td><td>5,00</td></tr>
+<tr><td>C4</td><td>C1</td><td>8.336.884,512</td><td>780.888,638</td><td>359°59'26,9924"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área Total: 25,00m²<br>Perímetro: 20,00m</td></tr>
+</table>

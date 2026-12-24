@@ -42,4 +42,35 @@ Marcos Benício Foltz Cavalcanti
 
 Secretário de Infra-Estrutura
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO ÚNICO</strong><br><strong> PLANILHA DE COORDENADAS</strong><br> RODOVIA: BA-375<br> TRECHO: CALDEIRÃO GRANDE - ENTR. BR-407 (BARRACAS)</p> </td> </tr> <tr> <td colspan="3"> <p>COORDENADAS</p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>NORTE</p> </td> <td> <p>ESTE</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>8781851</p> </td> <td> <p>0358507</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>8781893</p> </td> <td> <p>0358797</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>8781942</p> </td> <td> <p>0360799</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>8781741</p> </td> <td> <p>0361744</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>8781410</p> </td> <td> <p>0362657</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>8781114</p> </td> <td> <p>0363604</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>8780866</p> </td> <td> <p>0364586</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>8780602</p> </td> <td> <p>0365455</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>8780268</p> </td> <td> <p>0366540</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>8779990</p> </td> <td> <p>0367462</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>8779699</p> </td> <td> <p>0368416</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>8779422</p> </td> <td> <p>0369346</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>8779143</p> </td> <td> <p>0370289</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>8778867</p> </td> <td> <p>0371239</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>8778593</p> </td> <td> <p>0372183</p> </td> </tr> <tr> <td> <p>16</p> </td> <td> <p>8778313</p> </td> <td> <p>0373149</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>8778023</p> </td> <td> <p>0374072</p> </td> </tr> <tr> <td> <p>18</p> </td> <td> <p>8777641</p> </td> <td> <p>0374955</p> </td> </tr> <tr> <td> <p>19</p> </td> <td> <p>8777194</p> </td> <td> <p>0375829</p> </td> </tr> <tr> <td> <p>20</p> </td> <td> <p>8776653</p> </td> <td> <p>0376652</p> </td> </tr> <tr> <td> <p>21</p> </td> <td> <p>8776097</p> </td> <td> <p>0377507</p> </td> </tr> <tr> <td> <p>22</p> </td> <td> <p>8775624</p> </td> <td> <p>0378334</p> </td> </tr> <tr> <td> <p>23</p> </td> <td> <p>8775240</p> </td> <td> <p>0379223</p> </td> </tr> <tr> <td> <p>24</p> </td> <td> <p>8775078</p> </td> <td> <p>0380178</p> </td> </tr> <tr> <td> <p>25</p> </td> <td> <p>8774988</p> </td> <td> <p>0381206</p> </td> </tr> <tr> <td> <p>26</p> </td> <td> <p>8775080</p> </td> <td> <p>0381954</p> </td> </tr> <tr> <td> <p>27</p> </td> <td> <p>8775094</p> </td> <td> <p>0382024</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br><strong>PLANILHA DE COORDENADAS</strong><br>RODOVIA: BA-375<br>TRECHO: CALDEIRÃO GRANDE - ENTR. BR-407 (BARRACAS)</td></tr>
+<tr><td colspan="3">COORDENADAS</td></tr>
+<tr><td>PONTO</td><td>NORTE</td><td>ESTE</td></tr>
+<tr><td>1</td><td>8781851</td><td>0358507</td></tr>
+<tr><td>2</td><td>8781893</td><td>0358797</td></tr>
+<tr><td>3</td><td>8781942</td><td>0360799</td></tr>
+<tr><td>4</td><td>8781741</td><td>0361744</td></tr>
+<tr><td>5</td><td>8781410</td><td>0362657</td></tr>
+<tr><td>6</td><td>8781114</td><td>0363604</td></tr>
+<tr><td>7</td><td>8780866</td><td>0364586</td></tr>
+<tr><td>8</td><td>8780602</td><td>0365455</td></tr>
+<tr><td>9</td><td>8780268</td><td>0366540</td></tr>
+<tr><td>10</td><td>8779990</td><td>0367462</td></tr>
+<tr><td>11</td><td>8779699</td><td>0368416</td></tr>
+<tr><td>12</td><td>8779422</td><td>0369346</td></tr>
+<tr><td>13</td><td>8779143</td><td>0370289</td></tr>
+<tr><td>14</td><td>8778867</td><td>0371239</td></tr>
+<tr><td>15</td><td>8778593</td><td>0372183</td></tr>
+<tr><td>16</td><td>8778313</td><td>0373149</td></tr>
+<tr><td>17</td><td>8778023</td><td>0374072</td></tr>
+<tr><td>18</td><td>8777641</td><td>0374955</td></tr>
+<tr><td>19</td><td>8777194</td><td>0375829</td></tr>
+<tr><td>20</td><td>8776653</td><td>0376652</td></tr>
+<tr><td>21</td><td>8776097</td><td>0377507</td></tr>
+<tr><td>22</td><td>8775624</td><td>0378334</td></tr>
+<tr><td>23</td><td>8775240</td><td>0379223</td></tr>
+<tr><td>24</td><td>8775078</td><td>0380178</td></tr>
+<tr><td>25</td><td>8774988</td><td>0381206</td></tr>
+<tr><td>26</td><td>8775080</td><td>0381954</td></tr>
+<tr><td>27</td><td>8775094</td><td>0382024</td></tr>
+</table>

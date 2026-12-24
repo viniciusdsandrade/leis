@@ -42,4 +42,12 @@ Wilson Alves de Brito Filho
 
 Secretário de Infraestrutura Hídrica e Saneamento em exercício
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong></p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA</p>  <p>MUNICÍPIO: TAPIRAMUTÁ</p>  <p>LOCALIDADE: FAZENDA SANTA MÔNICA, ASSOCIAÇÃO COMUNITÁRIA NOVA ESPERANÇA</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Ângulos Internos</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.694.397,5133</p> </td> <td> <p>301.175,3013</p> </td> <td> <p>90°</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.694.405,9233</p> </td> <td> <p>301.180,6565</p> </td> <td> <p>90°</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.694.411,3241</p> </td> <td> <p>301.172,2802</p> </td> <td> <p>90°</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.694.402,8996</p> </td> <td> <p>301.166,8960</p> </td> <td> <p>90°</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total = 100,00m²                  </p>  <p>Perímetro = 40,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA BRUTA<br>MUNICÍPIO: TAPIRAMUTÁ<br>LOCALIDADE: FAZENDA SANTA MÔNICA, ASSOCIAÇÃO COMUNITÁRIA NOVA ESPERANÇA</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Ângulos Internos</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.694.397,5133</td><td>301.175,3013</td><td>90°</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.694.405,9233</td><td>301.180,6565</td><td>90°</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.694.411,3241</td><td>301.172,2802</td><td>90°</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.694.402,8996</td><td>301.166,8960</td><td>90°</td><td>10,00</td></tr>
+<tr><td colspan="6">Área Total = 100,00m²<br>Perímetro = 40,00m</td></tr>
+</table>

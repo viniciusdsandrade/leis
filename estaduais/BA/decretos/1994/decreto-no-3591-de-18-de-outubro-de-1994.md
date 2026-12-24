@@ -22,7 +22,16 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria da Agricultura, Irrigação e Reforma Agrária, na forma abaixo indicada, os custos das seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNI. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$</p>   </td>   <td>   <p>VALOR DA    REDUÇÃO  R$</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04091122.282</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>12..800</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>12.800</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04481062.293</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04070212.011</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>16.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>12.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>38.800</p>   </td>   <td>   <p>38.800</p>   </td>  </tr> </table>
+| UNI. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$ | VALOR DA REDUÇÃO R$ |
+| --- | --- | --- | --- | --- | --- |
+| 10.02 | 04091122.282 | 3.4.90.39 | 00 | 12..800 |  |
+|  |  |  | 01 |  | 12.800 |
+|  | 04481062.293 | 3.4.90.30 | 00 | 10.000 |  |
+|  |  | 3.4.90.39 | 00 |  | 10.000 |
+|  | 04070212.011 | 3.4.90.39 | 00 | 16.000 |  |
+|  |  | 3.4.90.35 | 00 |  | 12.000 |
+|  |  | 3.4.90.30 | 00 |  | 4.000 |
+|  |  |  | TOTAL | 38.800 | 38.800 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de outubro do corrente ano.
 

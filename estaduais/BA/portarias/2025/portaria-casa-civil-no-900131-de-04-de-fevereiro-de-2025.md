@@ -17,7 +17,9 @@ PORTARIA Nº 00900131 DE 04 DE FEVEREIRO DE 2025
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL**, no uso de suas atribuições legais e tendo em vista o disposto no(a) Art 6º do Decreto n° 19.862 de 24 de julho de 2020, **resolve** retornar à(ao) SAEB - SECRETARIA DA ADMINISTRAÇÃO EST DA BAHIA o(s) servidor(es) abaixo relacionado(s), colocado(s) à disposição do(a) CASA CIVIL, a partir de 31 de Janeiro de 2025.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 09381749</p> 			</td> 			<td> 			<p>ERICA ROBERTA PEREIRA BARBOSA NORONHA</p> 			</td> 			<td> 			<p>Esp política públic gestão governamental</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Cargo |
+| --- | --- | --- |
+| 09381749 | ERICA ROBERTA PEREIRA BARBOSA NORONHA | Esp política públic gestão governamental |
 
 AFONSO BANDEIRA FLORENCE
 

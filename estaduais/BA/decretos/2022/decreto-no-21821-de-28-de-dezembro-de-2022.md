@@ -43,4 +43,13 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Ampliação da Estação de Tratamento de Água<br> 			MUNICÍPIO: Itarantim - Bahia<br> 			LOCALIDADE: Avenida 2, s/n, Q5, Lote 16, Loteamento Sol Nascente</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>385.616,22</p> 			</td> 			<td> 			<p>8.268.812,81</p> 			</td> 			<td> 			<p>152°55'20"</p> 			</td> 			<td> 			<p>10,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>385.620,77</p> 			</td> 			<td> 			<p>8.268.803,91</p> 			</td> 			<td> 			<p>242°19'43"</p> 			</td> 			<td> 			<p>53,04 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>385.573,80</p> 			</td> 			<td> 			<p>8.268.779,28</p> 			</td> 			<td> 			<p>221°34'11"</p> 			</td> 			<td> 			<p>36,52 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>385.549,57</p> 			</td> 			<td> 			<p>8.268.751,96</p> 			</td> 			<td> 			<p>335°22'40"</p> 			</td> 			<td> 			<p>31,13 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>385.536,60</p> 			</td> 			<td> 			<p>8.268.780,26</p> 			</td> 			<td> 			<p>67°45'52"</p> 			</td> 			<td> 			<p>86,02 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.429,52m²<br> 			Perímetro: 216,70m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Ampliação da Estação de Tratamento de Água<br>MUNICÍPIO: Itarantim - Bahia<br>LOCALIDADE: Avenida 2, s/n, Q5, Lote 16, Loteamento Sol Nascente</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>385.616,22</td><td>8.268.812,81</td><td>152°55'20"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>385.620,77</td><td>8.268.803,91</td><td>242°19'43"</td><td>53,04</td></tr>
+<tr><td>V3</td><td>V4</td><td>385.573,80</td><td>8.268.779,28</td><td>221°34'11"</td><td>36,52</td></tr>
+<tr><td>V4</td><td>V5</td><td>385.549,57</td><td>8.268.751,96</td><td>335°22'40"</td><td>31,13</td></tr>
+<tr><td>V5</td><td>V1</td><td>385.536,60</td><td>8.268.780,26</td><td>67°45'52"</td><td>86,02</td></tr>
+<tr><td colspan="6">Área: 1.429,52m²<br>Perímetro: 216,70m</td></tr>
+</table>

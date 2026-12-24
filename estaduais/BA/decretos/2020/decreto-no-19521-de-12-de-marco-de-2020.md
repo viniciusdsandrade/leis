@@ -42,4 +42,12 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 5.260,00m²<br> 			LOCALIDADE: Avenida Lomanto Junior<br> 			MUNICÍPIO: Juazeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 			<td> 			<p>Coord.Este(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.956.463,47</p> 			</td> 			<td> 			<p>335.584,17</p> 			</td> 			<td> 			<p>314°30'29"</p> 			</td> 			<td> 			<p>99,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.956.426,09</p> 			</td> 			<td> 			<p>335.545,38</p> 			</td> 			<td> 			<p>46°3'36"</p> 			</td> 			<td> 			<p>53,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.956.496,38</p> 			</td> 			<td> 			<p>335.476,33</p> 			</td> 			<td> 			<p>135°30'41"</p> 			</td> 			<td> 			<p>98,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.956.533,54</p> 			</td> 			<td> 			<p>335.512,89</p> 			</td> 			<td> 			<p>224°31'37"</p> 			</td> 			<td> 			<p>52,13</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 305,00m<br> 			Área total: 5.260,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 5.260,00m²<br>LOCALIDADE: Avenida Lomanto Junior<br>MUNICÍPIO: Juazeiro</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte(m)</td><td>Coord.Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>1</td><td>8.956.463,47</td><td>335.584,17</td><td>314°30'29"</td><td>99,96</td></tr>
+<tr><td>2</td><td>8.956.426,09</td><td>335.545,38</td><td>46°3'36"</td><td>53,87</td></tr>
+<tr><td>3</td><td>8.956.496,38</td><td>335.476,33</td><td>135°30'41"</td><td>98,53</td></tr>
+<tr><td>4</td><td>8.956.533,54</td><td>335.512,89</td><td>224°31'37"</td><td>52,13</td></tr>
+<tr><td colspan="5">Perímetro: 305,00m<br>Área total: 5.260,00m²</td></tr>
+</table>

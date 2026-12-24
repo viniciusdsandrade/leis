@@ -44,56 +44,154 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes - Alto Alegre   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>678786,5</p>   </td>   <td>   <p>8935008,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>678779,5</p>   </td>   <td>   <p>8935008,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>678779,5</p>   </td>   <td>   <p>8935001,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>678786,5</p>   </td>   <td>   <p>8935001,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes - Alto Alegre Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>678786,5</td><td>8935008,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>678779,5</td><td>8935008,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>678779,5</td><td>8935001,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>678786,5</td><td>8935001,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes - Alto Alegre   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>679015,5</p>   </td>   <td>   <p>8935090,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>679008,5</p>   </td>   <td>   <p>8935090,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>679008,5</p>   </td>   <td>   <p>8935083,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>679015,5</p>   </td>   <td>   <p>8935083,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes - Alto Alegre Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>679015,5</td><td>8935090,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>679008,5</td><td>8935090,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>679008,5</td><td>8935083,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>679015,5</td><td>8935083,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes - Alto do Juazeiro   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>717118,5</p>   </td>   <td>   <p>8947187,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>717111,5</p>   </td>   <td>   <p>8947187,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>717111,5</p>   </td>   <td>   <p>8947180,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>717118,5</p>   </td>   <td>   <p>8947180,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes - Alto do Juazeiro Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>717118,5</td><td>8947187,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>717111,5</td><td>8947187,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>717111,5</td><td>8947180,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>717118,5</td><td>8947180,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>Alegre de Lourdes - Alto do Juazeiro   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>718902,5</p>   </td>   <td>   <p>8947097,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>718895,5</p>   </td>   <td>   <p>8947097,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>718895,5</p>   </td>   <td>   <p>8947090,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>718902,5</p>   </td>   <td>   <p>8947090,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Alegre de Lourdes - Alto do Juazeiro Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>718902,5</td><td>8947097,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>718895,5</td><td>8947097,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>718895,5</td><td>8947090,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>718902,5</td><td>8947090,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes - Lagoa de Dentro dos Alexandre   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>716608,5</p>   </td>   <td>   <p>8950398,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>716601,5</p>   </td>   <td>   <p>8950398,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>716601,5</p>   </td>   <td>   <p>8950391,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>716608,5</p>   </td>   <td>   <p>8950391,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes - Lagoa de Dentro dos Alexandre Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>716608,5</td><td>8950398,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>716601,5</td><td>8950398,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>716601,5</td><td>8950391,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>716608,5</td><td>8950391,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes - Lagoa de Dentro dos Alexandre   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>701342,5</p>   </td>   <td>   <p>8947225,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>701335,5</p>   </td>   <td>   <p>8947225,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>701335,5</p>   </td>   <td>   <p>8947218,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>701342,5</p>   </td>   <td>   <p>8947218,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes - Lagoa de Dentro dos Alexandre Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>701342,5</td><td>8947225,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>701335,5</td><td>8947225,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>701335,5</td><td>8947218,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>701342,5</td><td>8947218,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes - Lagoa do Meio   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>691640,5</p>   </td>   <td>   <p>8943373,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>691633,5</p>   </td>   <td>   <p>8943373,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>691633,5</p>   </td>   <td>   <p>8943366,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>691640,5</p>   </td>   <td>   <p>8943366,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes - Lagoa do Meio Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>691640,5</td><td>8943373,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>691633,5</td><td>8943373,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>691633,5</td><td>8943366,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>691640,5</td><td>8943366,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes - Lagoa do Meio   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>471949,5</p>   </td>   <td>   <p>8943660,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>471942,5</p>   </td>   <td>   <p>8943660,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>471942,5</p>   </td>   <td>   <p>8943653,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>471949,5</p>   </td>   <td>   <p>8943653,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes - Lagoa do Meio Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>471949,5</td><td>8943660,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>471942,5</td><td>8943660,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>471942,5</td><td>8943653,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>471949,5</td><td>8943653,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IX
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes - Manoel Duarte   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>684569,5</p>   </td>   <td>   <p>8934114,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>684562,5</p>   </td>   <td>   <p>8934114,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>684562,5</p>   </td>   <td>   <p>8934107,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>684569,5</p>   </td>   <td>   <p>8934107,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes - Manoel Duarte Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>684569,5</td><td>8934114,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>684562,5</td><td>8934114,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>684562,5</td><td>8934107,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>684569,5</td><td>8934107,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO X
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes - Manoel Duarte   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>682858,5</p>   </td>   <td>   <p>8934162,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>682851,5</p>   </td>   <td>   <p>8934162,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>682851,5</p>   </td>   <td>   <p>8934155,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>682858,5</p>   </td>   <td>   <p>8934155,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes - Manoel Duarte Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>682858,5</td><td>8934162,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>682851,5</td><td>8934162,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>682851,5</td><td>8934155,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>682858,5</td><td>8934155,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO XI
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes - Sítio Pedrão   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>707312,5</p>   </td>   <td>   <p>8950702,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>707305,5</p>   </td>   <td>   <p>8950702,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>707305,5</p>   </td>   <td>   <p>8950695,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>707312,5</p>   </td>   <td>   <p>8950695,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes - Sítio Pedrão Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>707312,5</td><td>8950702,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>707305,5</td><td>8950702,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>707305,5</td><td>8950695,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>707312,5</td><td>8950695,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO XII
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes - Sítio Pedrão   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>707433,5</p>   </td>   <td>   <p>8950625,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>707426,5</p>   </td>   <td>   <p>8950625,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>707426,5</p>   </td>   <td>   <p>8950618,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>707433,5</p>   </td>   <td>   <p>8950618,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes - Sítio Pedrão Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>707433,5</td><td>8950625,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>707426,5</td><td>8950625,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>707426,5</td><td>8950618,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>707433,5</td><td>8950618,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO XIII
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes -Velame   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>680990,5</p>   </td>   <td>   <p>8942574,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>680983,5</p>   </td>   <td>   <p>8942574,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>680983,5</p>   </td>   <td>   <p>8942567,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>680990,5</p>   </td>   <td>   <p>8942567,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes -Velame Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>680990,5</td><td>8942574,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>680983,5</td><td>8942574,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>680983,5</td><td>8942567,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>680990,5</td><td>8942567,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO XIV
 
-<table>  <tr>   <td colspan="5">   <p>Campo Alegre de Lourdes -Velame   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>681878,5</p>   </td>   <td>   <p>8943387,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>681871,5</p>   </td>   <td>   <p>8943387,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>681871,5</p>   </td>   <td>   <p>8943380,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>681878,5</p>   </td>   <td>   <p>8943380,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Alegre de Lourdes -Velame Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>681878,5</td><td>8943387,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>681871,5</td><td>8943387,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>681871,5</td><td>8943380,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>681878,5</td><td>8943380,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Poço<br> MUNICÍPIO: Seabra - Bahia<br> LOCALIDADE: Povoado Campestre</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>198.623,4601</p> </td> <td> <p>8.628.516,8159</p> </td> <td> <p>273°07'05"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>198.603,4897</p> </td> <td> <p>8.628.517,9038</p> </td> <td> <p>03°07'05"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>198.604,5775</p> </td> <td> <p>8.628.537,8742</p> </td> <td> <p>93°07'05"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V1</p> </td> <td> <p>198.624,5479</p> </td> <td> <p>8.628.536,7863</p> </td> <td> <p>183°07'05"</p> </td> <td> <p>20,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 400,00m²<br> Perímetro: 80,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço<br>MUNICÍPIO: Seabra - Bahia<br>LOCALIDADE: Povoado Campestre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>198.623,4601</td><td>8.628.516,8159</td><td>273°07'05"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>198.603,4897</td><td>8.628.517,9038</td><td>03°07'05"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>198.604,5775</td><td>8.628.537,8742</td><td>93°07'05"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>198.624,5479</td><td>8.628.536,7863</td><td>183°07'05"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área Total: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

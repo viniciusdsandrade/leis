@@ -50,4 +50,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 1.002,67m²<br> 			LOCALIDADE:  Rua Antônio Teófilo de Souza, s/n<br> 			MUNICÍPIO: Novo Horizonte - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8582530,02</p> 			</td> 			<td> 			<p>807113,26</p> 			</td> 			<td> 			<p>131º55'16''</p> 			</td> 			<td> 			<p>39,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8582503,72</p> 			</td> 			<td> 			<p>807142,55</p> 			</td> 			<td> 			<p>225º22'1''</p> 			</td> 			<td> 			<p>26,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8582485,10</p> 			</td> 			<td> 			<p>807123,69</p> 			</td> 			<td> 			<p>314º32'35''</p> 			</td> 			<td> 			<p>39,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8582512,46</p> 			</td> 			<td> 			<p>807095,89</p> 			</td> 			<td> 			<p>44º41'18''</p> 			</td> 			<td> 			<p>24,70</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 129,59m<br> 			Área Total: 1.002,67m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 1.002,67m²<br>LOCALIDADE: Rua Antônio Teófilo de Souza, s/n<br>MUNICÍPIO: Novo Horizonte - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8582530,02</td><td>807113,26</td><td>131º55'16''</td><td>39,36</td></tr>
+<tr><td>P-02</td><td>8582503,72</td><td>807142,55</td><td>225º22'1''</td><td>26,50</td></tr>
+<tr><td>P-03</td><td>8582485,10</td><td>807123,69</td><td>314º32'35''</td><td>39,01</td></tr>
+<tr><td>P-04</td><td>8582512,46</td><td>807095,89</td><td>44º41'18''</td><td>24,70</td></tr>
+<tr><td colspan="5">Perímetro: 129,59m<br>Área Total: 1.002,67m²</td></tr>
+</table>

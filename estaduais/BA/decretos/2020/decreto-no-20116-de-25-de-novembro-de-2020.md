@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço Nova Dias D’Ávila<br> 			MUNICÍPIO: Dias d’Ávila - Bahia<br> 			LOCALIDADE: Nova Dias D’Ávila, Estrada que dá acesso à represa Santa Helena</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>579.034,5100</p> 			</td> 			<td> 			<p>8.604.351,9000</p> 			</td> 			<td> 			<p>42°01'36"</p> 			</td> 			<td> 			<p>36,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>579.058,9700</p> 			</td> 			<td> 			<p>8.604.379,0400</p> 			</td> 			<td> 			<p>132°01'07"</p> 			</td> 			<td> 			<p>20,26 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>579.074,0200</p> 			</td> 			<td> 			<p>8.604.365,4800</p> 			</td> 			<td> 			<p>222°00'59"</p> 			</td> 			<td> 			<p>36,54 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>579.049,5600</p> 			</td> 			<td> 			<p>8.604.338,3300</p> 			</td> 			<td> 			<p>312°02'23"</p> 			</td> 			<td> 			<p>20,26 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 740,33m²<br> 			Perímetro: 113,60m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço Nova Dias D’Ávila<br>MUNICÍPIO: Dias d’Ávila - Bahia<br>LOCALIDADE: Nova Dias D’Ávila, Estrada que dá acesso à represa Santa Helena</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P1</td><td>P2</td><td>579.034,5100</td><td>8.604.351,9000</td><td>42°01'36"</td><td>36,54</td></tr>
+<tr><td>P2</td><td>P3</td><td>579.058,9700</td><td>8.604.379,0400</td><td>132°01'07"</td><td>20,26</td></tr>
+<tr><td>P3</td><td>P4</td><td>579.074,0200</td><td>8.604.365,4800</td><td>222°00'59"</td><td>36,54</td></tr>
+<tr><td>P4</td><td>P1</td><td>579.049,5600</td><td>8.604.338,3300</td><td>312°02'23"</td><td>20,26</td></tr>
+<tr><td colspan="6">Área: 740,33m²<br>Perímetro: 113,60m</td></tr>
+</table>

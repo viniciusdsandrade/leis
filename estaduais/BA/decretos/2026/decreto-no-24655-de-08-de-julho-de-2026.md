@@ -43,4 +43,20 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			Objeto: Obras de Contenção e Estabilização de Encostas em áreas de alto risco geológico<br> 			Localidade: BA-093, na Avenida Ayrton Senna<br> 			Município: Araçás - Bahia<br> 			Área: 22.860,38m²<br> 			Perímetro: 1.080,78m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.649.496,87</p> 			</td> 			<td> 			<p>586.352,04</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.649.515,81</p> 			</td> 			<td> 			<p>586.326,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.649.716,88</p> 			</td> 			<td> 			<p>586.456,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.649.729,23</p> 			</td> 			<td> 			<p>586.491,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.649.917,45</p> 			</td> 			<td> 			<p>586.609,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.649.901,21</p> 			</td> 			<td> 			<p>586.643,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.649.871,24</p> 			</td> 			<td> 			<p>586.625,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>8.649.763,43</p> 			</td> 			<td> 			<p>586.563,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>8.649.656,63</p> 			</td> 			<td> 			<p>586.486,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>8.649.601,26</p> 			</td> 			<td> 			<p>586.439,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>8.649.553,40</p> 			</td> 			<td> 			<p>586.408,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>8.649.489,69</p> 			</td> 			<td> 			<p>586.366,12</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>Objeto: Obras de Contenção e Estabilização de Encostas em áreas de alto risco geológico<br>Localidade: BA-093, na Avenida Ayrton Senna<br>Município: Araçás - Bahia<br>Área: 22.860,38m²<br>Perímetro: 1.080,78m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>8.649.496,87</td><td>586.352,04</td></tr>
+<tr><td>2</td><td>8.649.515,81</td><td>586.326,35</td></tr>
+<tr><td>3</td><td>8.649.716,88</td><td>586.456,52</td></tr>
+<tr><td>4</td><td>8.649.729,23</td><td>586.491,09</td></tr>
+<tr><td>5</td><td>8.649.917,45</td><td>586.609,33</td></tr>
+<tr><td>6</td><td>8.649.901,21</td><td>586.643,13</td></tr>
+<tr><td>7</td><td>8.649.871,24</td><td>586.625,97</td></tr>
+<tr><td>8</td><td>8.649.763,43</td><td>586.563,34</td></tr>
+<tr><td>9</td><td>8.649.656,63</td><td>586.486,84</td></tr>
+<tr><td>10</td><td>8.649.601,26</td><td>586.439,00</td></tr>
+<tr><td>11</td><td>8.649.553,40</td><td>586.408,79</td></tr>
+<tr><td>12</td><td>8.649.489,69</td><td>586.366,12</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

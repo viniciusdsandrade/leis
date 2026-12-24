@@ -42,4 +42,19 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Adutora<br> MUNICÍPIO: Ibicuí - Bahia<br> LOCALIDADE: Rua do Reservatório, Bairro Bom Jardim </p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>P1</p> </td> <td> <p>P2</p> </td> <td> <p>393.518,2735</p> </td> <td> <p>8.358.449,8105</p> </td> <td> <p>150°32'14''</p> </td> <td> <p>4,68</p> </td> </tr> <tr> <td> <p>P2</p> </td> <td> <p>P3</p> </td> <td> <p>393.510,1133</p> </td> <td> <p>8.358.438,9644</p> </td> <td> <p>216°57'23''</p> </td> <td> <p>13,57</p> </td> </tr> <tr> <td> <p>P3</p> </td> <td> <p>P4</p> </td> <td> <p>393.513,2495</p> </td> <td> <p>8.358.435,8492</p> </td> <td> <p>134°48'29''</p> </td> <td> <p>4,42</p> </td> </tr> <tr> <td> <p>P4</p> </td> <td> <p>P5</p> </td> <td> <p>393.511,7110</p> </td> <td> <p>8.358.432,9825</p> </td> <td> <p>208°13'13''</p> </td> <td> <p>3,25</p> </td> </tr> <tr> <td> <p>P5</p> </td> <td> <p>P6</p> </td> <td> <p>393.515,9163</p> </td> <td> <p>8.358.429,9378</p> </td> <td> <p>125°54'18''</p> </td> <td> <p>5,19</p> </td> </tr> <tr> <td> <p>P6</p> </td> <td> <p>P7</p> </td> <td> <p>393.512,4116</p> </td> <td> <p>8.358.428,0099</p> </td> <td> <p>241°11'06''</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td> <p>P7</p> </td> <td> <p>P8</p> </td> <td> <p>393.515,9163</p> </td> <td> <p>8.358.429,9378</p> </td> <td> <p>61°11'06''</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td> <p>P8</p> </td> <td> <p>P9</p> </td> <td> <p>393.512,4116</p> </td> <td> <p>8.358.428,0099</p> </td> <td> <p>241°11'06''</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td> <p>P9</p> </td> <td> <p>P10</p> </td> <td> <p>393.510,1939</p> </td> <td> <p>8.358.426,7903</p> </td> <td> <p>241°11'29''</p> </td> <td> <p>2,53</p> </td> </tr> <tr> <td> <p>P10</p> </td> <td> <p>P11</p> </td> <td> <p>393.502,2095</p> </td> <td> <p>8.358.443,2998</p> </td> <td> <p>334°11'25''</p> </td> <td> <p>18,34</p> </td> </tr> <tr> <td> <p>P11</p> </td> <td> <p>P1</p> </td> <td> <p>393.515,9707</p> </td> <td> <p>8.358.453,8869</p> </td> <td> <p>52°25'39''</p> </td> <td> <p>17,36</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 180,43m²<br> Perímetro: 81,35m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora<br>MUNICÍPIO: Ibicuí - Bahia<br>LOCALIDADE: Rua do Reservatório, Bairro Bom Jardim</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Este (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P1</td><td>P2</td><td>393.518,2735</td><td>8.358.449,8105</td><td>150°32'14''</td><td>4,68</td></tr>
+<tr><td>P2</td><td>P3</td><td>393.510,1133</td><td>8.358.438,9644</td><td>216°57'23''</td><td>13,57</td></tr>
+<tr><td>P3</td><td>P4</td><td>393.513,2495</td><td>8.358.435,8492</td><td>134°48'29''</td><td>4,42</td></tr>
+<tr><td>P4</td><td>P5</td><td>393.511,7110</td><td>8.358.432,9825</td><td>208°13'13''</td><td>3,25</td></tr>
+<tr><td>P5</td><td>P6</td><td>393.515,9163</td><td>8.358.429,9378</td><td>125°54'18''</td><td>5,19</td></tr>
+<tr><td>P6</td><td>P7</td><td>393.512,4116</td><td>8.358.428,0099</td><td>241°11'06''</td><td>4,00</td></tr>
+<tr><td>P7</td><td>P8</td><td>393.515,9163</td><td>8.358.429,9378</td><td>61°11'06''</td><td>4,00</td></tr>
+<tr><td>P8</td><td>P9</td><td>393.512,4116</td><td>8.358.428,0099</td><td>241°11'06''</td><td>4,00</td></tr>
+<tr><td>P9</td><td>P10</td><td>393.510,1939</td><td>8.358.426,7903</td><td>241°11'29''</td><td>2,53</td></tr>
+<tr><td>P10</td><td>P11</td><td>393.502,2095</td><td>8.358.443,2998</td><td>334°11'25''</td><td>18,34</td></tr>
+<tr><td>P11</td><td>P1</td><td>393.515,9707</td><td>8.358.453,8869</td><td>52°25'39''</td><td>17,36</td></tr>
+<tr><td colspan="6">Área Total: 180,43m²<br>Perímetro: 81,35m</td></tr>
+</table>

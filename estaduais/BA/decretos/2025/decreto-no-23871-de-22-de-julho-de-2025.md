@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Tanque Unidirecional Simplificado - TUS-01 EMR3<br> 			MUNICÍPIO: Cícero Dantas - Bahia<br> 			LOCALIDADE: Bairro Baixa do Juá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>568.553,16</p> 			</td> 			<td> 			<p>8.828.948,95</p> 			</td> 			<td> 			<p>149°49'21''</p> 			</td> 			<td> 			<p>14,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>568.560,26</p> 			</td> 			<td> 			<p>8.828.936,74</p> 			</td> 			<td> 			<p>173°01'25''</p> 			</td> 			<td> 			<p>7,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>568.561,19</p> 			</td> 			<td> 			<p>8.828.929,14</p> 			</td> 			<td> 			<p>285°15'08"</p> 			</td> 			<td> 			<p>17,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>568.544,21</p> 			</td> 			<td> 			<p>8.828.933,77</p> 			</td> 			<td> 			<p>30°31'24"</p> 			</td> 			<td> 			<p>17,62</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 170,90m²<br> 			Perímetro: 57,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Tanque Unidirecional Simplificado - TUS-01 EMR3<br>MUNICÍPIO: Cícero Dantas - Bahia<br>LOCALIDADE: Bairro Baixa do Juá</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>568.553,16</td><td>8.828.948,95</td><td>149°49'21''</td><td>14,12</td></tr>
+<tr><td>V2</td><td>V3</td><td>568.560,26</td><td>8.828.936,74</td><td>173°01'25''</td><td>7,66</td></tr>
+<tr><td>V3</td><td>V4</td><td>568.561,19</td><td>8.828.929,14</td><td>285°15'08"</td><td>17,60</td></tr>
+<tr><td>V4</td><td>V1</td><td>568.544,21</td><td>8.828.933,77</td><td>30°31'24"</td><td>17,62</td></tr>
+<tr><td colspan="6">Área: 170,90m²<br>Perímetro: 57,00m</td></tr>
+</table>

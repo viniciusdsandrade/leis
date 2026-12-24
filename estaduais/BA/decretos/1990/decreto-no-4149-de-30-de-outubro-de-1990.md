@@ -26,7 +26,12 @@ I -Dá nova redação ao Art. 17:
 
 "Art. 17 ? Ao ocupante de cargo de provimento temporário da Secretaria da Fazenda, quando integrante do Grupo Ocupacional. Fisco, serão atribuídos mensalmente Pontos de Direção, calculados sobre a média ponderada da totalidade dos pontos declarados para percepção ou provisão de pontos, excluídos os pontos utilizados da conta Provisão de Pontos, com base nos dados constantes dos relatórios de atividade, apresentados pelos Auditores Fiscais em atividades externas de fiscalização de tributos, sobre cuja média aplicar-se-ão os seguintes fatores:
 
-<table> <tbody> <tr> <td> <p>SUBSECRETÁRIO DA FAZENDA</p> </td> <td> <p>1,50</p> </td> </tr> <tr> <td> <p>CHEFE DE GABINETE, INSPETOR GERAL DE FINANÇAS, DIRETOR, COORDENADOR, AUDITOR GERAL, INSPETOR SETORIAL DE FINANÇAS, PRESIDENTE DO CONSELHO DA FAZENDA ESTADUAL, ASSESSOR CHEFE E ASSESSOR ESPECIAL</p> </td> <td> <p>1,35</p> </td> </tr> <tr> <td> <p>GERENTE, ASSESSOR-TÉCNICO, DIRETOR ASSISTENTE DO CONSELHO DA FAZENDA ESTADUAL, DELEGADO E ASSESSOR DE COMUNICAÇÃO SOCIAL</p> </td> <td> <p>1,25</p> </td> </tr> <tr> <td> <p>SUBGERENTE, CHEFE DE SETOR I DAS SUPERVISÕES FAZENDÁRIAS DA DFMT, CHEFE DE SEÇÃO DE UNIDADES DA ADMINISTRAÇÃO CENTRAL E ASSESSOR ADMINISTRATIVO</p> </td> <td> <p>1,20</p> </td> </tr> <tr> <td> <p>CHEFE DE SEÇÃO DAS DELEGACIAS, CHEFE DE SETOR I E SECRETÁRIO ADMINISTRATIVO II</p> </td> <td> <p>0,90</p> </td> </tr> </tbody> </table>
+| SUBSECRETÁRIO DA FAZENDA | 1,50 |
+| --- | --- |
+| CHEFE DE GABINETE, INSPETOR GERAL DE FINANÇAS, DIRETOR, COORDENADOR, AUDITOR GERAL, INSPETOR SETORIAL DE FINANÇAS, PRESIDENTE DO CONSELHO DA FAZENDA ESTADUAL, ASSESSOR CHEFE E ASSESSOR ESPECIAL | 1,35 |
+| GERENTE, ASSESSOR-TÉCNICO, DIRETOR ASSISTENTE DO CONSELHO DA FAZENDA ESTADUAL, DELEGADO E ASSESSOR DE COMUNICAÇÃO SOCIAL | 1,25 |
+| SUBGERENTE, CHEFE DE SETOR I DAS SUPERVISÕES FAZENDÁRIAS DA DFMT, CHEFE DE SEÇÃO DE UNIDADES DA ADMINISTRAÇÃO CENTRAL E ASSESSOR ADMINISTRATIVO | 1,20 |
+| CHEFE DE SEÇÃO DAS DELEGACIAS, CHEFE DE SETOR I E SECRETÁRIO ADMINISTRATIVO II | 0,90 |
 
 "
 
@@ -68,7 +73,9 @@ IV - para funcionário em Cargo Temporário, quando a parte excedente não seja 
 
 **Art. 2º** - A alínea "b" do § 1º do Art. 3º de Decreto nº 2.338, de 12 de abril de 1989 passa a vigorar com a seguinte redação:
 
-<table> <tbody> <tr> <td> <p>QUANT.</p> </td> <td> <p>%</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>a)       GRUPO II</p> </td> <td> <p>20</p> </td> <td> <p>60'</p> </td> </tr> </tbody> </table>
+| QUANT. | % |  |
+| --- | --- | --- |
+| a) GRUPO II | 20 | 60' |
 
 **Art. 3º** - Este Decreto entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário.
 

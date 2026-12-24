@@ -24,11 +24,52 @@ D E C R E T A
 
 "Artigo 1º - Fica aberto, na Secretaria do Planejamento, Ciência e Tecnologia, o crédito suplementar no valor de Cr$ 460.749.793,00 (quatrocentos e sessenta milhões, setecentos e quarenta e nove mil, e setecentos e noventa e três cruzeiros), que será consignado aos seguintes projetos e atividades:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>UNIDADE</p> 			</td> 			<td> 			<p>PROJETO/</p> 			</td> 			<td> 			<p>NATUREZA</p> 			</td> 			<td> 			<p>FONTE DE</p> 			</td> 			<td> 			<p>VALOR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ORÇAMENTÁRIA</p> 			</td> 			<td> 			<p>ATIVIDADE</p> 			</td> 			<td> 			<p>DA DESPESA</p> 			</td> 			<td> 			<p>RECURSOS</p> 			</td> 			<td> 			<p>(CR$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19.01</p> 			</td> 			<td> 			<p>10583232.457</p> 			</td> 			<td> 			<p>3211.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>55.182.793</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3211.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>32.300.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>03090452.456</p> 			</td> 			<td> 			<p>3211.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>23.360.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3211.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>12.555.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>4311.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>595.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>4311.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>263.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>10583231.424</p> 			</td> 			<td> 			<p>3211.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>1.400.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3211.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>8.600.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>4311.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>40.000.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>03090451.505</p> 			</td> 			<td> 			<p>3211.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>207.978.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3211.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>72.946.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3213.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>5.570.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>TOTAL</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>460.749.793"</p> 			</td> 		</tr> 	</tbody> </table>
+| UNIDADE | PROJETO/ | NATUREZA | FONTE DE | VALOR |
+| --- | --- | --- | --- | --- |
+| ORÇAMENTÁRIA | ATIVIDADE | DA DESPESA | RECURSOS | (CR$) |
+| 19.01 | 10583232.457 | 3211.01 | 00 | 55.182.793 |
+|  |  | 3211.03 | 00 | 32.300.000 |
+|  | 03090452.456 | 3211.01 | 00 | 23.360.000 |
+|  |  | 3211.03 | 00 | 12.555.000 |
+|  |  | 4311.01 | 00 | 595.000 |
+|  |  | 4311.03 | 00 | 263.000 |
+|  | 10583231.424 | 3211.01 | 00 | 1.400.000 |
+|  |  | 3211.03 | 00 | 8.600.000 |
+|  |  | 4311.01 | 00 | 40.000.000 |
+|  | 03090451.505 | 3211.01 | 00 | 207.978.000 |
+|  |  | 3211.03 | 00 | 72.946.000 |
+|  |  | 3213.01 | 00 | 5.570.000 |
+|  |  | TOTAL |  | 460.749.793" |
 
 "Artigo 2º - As despesas decorrentes da abertura do presente credito suplementar correrão por conta das anulações parciais, das dotações consignadas, no Orçamento Analítico vigente do Poder Executivo, aos projetos e atividades a seguir mencionados:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>UNIDADE ORÇAMENTÁRIA</p> 			</td> 			<td> 			<p>PROJETO/ ATIVIDADE</p> 			</td> 			<td> 			<p>NATUREZA DA DESPESA</p> 			</td> 			<td> 			<p>FONTE DE RECURSOS</p> 			</td> 			<td> 			<p>VALOR</p>  			<p>(CR$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19.01</p> 			</td> 			<td> 			<p>10583232.457</p> 			</td> 			<td> 			<p>3212.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>55.182.793</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3212.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>32.300.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>10583231.424</p> 			</td> 			<td> 			<p>3212.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>1.400.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3212.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>8.600.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>4311.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>40.000.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>03090231.446</p> 			</td> 			<td> 			<p>3211.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>487.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3213.01</p> 			</td> 			<td> 			<p>09</p> 			</td> 			<td> 			<p>3.050.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>03090451.445</p> 			</td> 			<td> 			<p>3213.01</p> 			</td> 			<td> 			<p>09</p> 			</td> 			<td> 			<p>2.520.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>03092171.444</p> 			</td> 			<td> 			<p>3211.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>9.400.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3211.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>4.131.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>03090421.437</p> 			</td> 			<td> 			<p>3211.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>15.252.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3211.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>5.248.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>03090441.434</p> 			</td> 			<td> 			<p>3211.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>38.688.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3211.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>13.312.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>03090441.435</p> 			</td> 			<td> 			<p>3211.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>62.054.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3211.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>21.352.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>03090451.438</p> 			</td> 			<td> 			<p>3211.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>40.920.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3211.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>14.080.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>03093231.436</p> 			</td> 			<td> 			<p>3211.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>41.664.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3211.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>14.336.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>03090402.455</p> 			</td> 			<td> 			<p>3211.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>23.360.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>3211.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>12.555.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>4311.01</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>595.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>4311.03</p> 			</td> 			<td> 			<p>00</p> 			</td> 			<td> 			<p>263.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>TOTAL</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>460.749.793"</p> 			</td> 		</tr> 	</tbody> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR<br>(CR$) |
+| --- | --- | --- | --- | --- |
+| 19.01 | 10583232.457 | 3212.01 | 00 | 55.182.793 |
+|  |  | 3212.03 | 00 | 32.300.000 |
+|  | 10583231.424 | 3212.01 | 00 | 1.400.000 |
+|  |  | 3212.03 | 00 | 8.600.000 |
+|  |  | 4311.01 | 00 | 40.000.000 |
+|  | 03090231.446 | 3211.03 | 00 | 487.000 |
+|  |  | 3213.01 | 09 | 3.050.000 |
+|  | 03090451.445 | 3213.01 | 09 | 2.520.000 |
+|  | 03092171.444 | 3211.01 | 00 | 9.400.000 |
+|  |  | 3211.03 | 00 | 4.131.000 |
+|  | 03090421.437 | 3211.01 | 00 | 15.252.000 |
+|  |  | 3211.03 | 00 | 5.248.000 |
+|  | 03090441.434 | 3211.01 | 00 | 38.688.000 |
+|  |  | 3211.03 | 00 | 13.312.000 |
+|  | 03090441.435 | 3211.01 | 00 | 62.054.000 |
+|  |  | 3211.03 | 00 | 21.352.000 |
+|  | 03090451.438 | 3211.01 | 00 | 40.920.000 |
+|  |  | 3211.03 | 00 | 14.080.000 |
+|  | 03093231.436 | 3211.01 | 00 | 41.664.000 |
+|  |  | 3211.03 | 00 | 14.336.000 |
+|  | 03090402.455 | 3211.01 | 00 | 23.360.000 |
+|  |  | 3211.03 | 00 | 12.555.000 |
+|  |  | 4311.01 | 00 | 595.000 |
+|  |  | 4311.03 | 00 | 263.000 |
+|  |  | TOTAL |  | 460.749.793" |
 
 **Art. 2º** - A Unidade Orçamentária atingida por este de ereto, a Coordenação de Programação e Orçamento - CPO e a Inspetoria Geral de Finanças - IGF deverão fazer a anotação das modificações resultantes do presente ato.
 

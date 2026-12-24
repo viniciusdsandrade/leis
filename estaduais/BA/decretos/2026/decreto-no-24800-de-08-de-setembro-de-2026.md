@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT Santa Rita<br> 			MUNICÍPIO: Ipiaú - Bahia<br> 			LOCALIDADE: Loteamento Popular do Bairro Novo, Quadra G, Lote 120</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>419.882,3080</p> 			</td> 			<td> 			<p>8.438.394,1620</p> 			</td> 			<td> 			<p>144°15'24"</p> 			</td> 			<td> 			<p>8,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>419.886,9840</p> 			</td> 			<td> 			<p>8.438.387,6650</p> 			</td> 			<td> 			<p>241°33'02"</p> 			</td> 			<td> 			<p>17,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>419.872,0360</p> 			</td> 			<td> 			<p>8.438.379,5660</p> 			</td> 			<td> 			<p>322°52'11"</p> 			</td> 			<td> 			<p>5,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>419.868,7160</p> 			</td> 			<td> 			<p>8.438.383,9510</p> 			</td> 			<td> 			<p>53°05'03"</p> 			</td> 			<td> 			<p>17,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 114,24m²<br> 			Perímetro: 47,50m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT Santa Rita<br>MUNICÍPIO: Ipiaú - Bahia<br>LOCALIDADE: Loteamento Popular do Bairro Novo, Quadra G, Lote 120</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>419.882,3080</td><td>8.438.394,1620</td><td>144°15'24"</td><td>8,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>419.886,9840</td><td>8.438.387,6650</td><td>241°33'02"</td><td>17,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>419.872,0360</td><td>8.438.379,5660</td><td>322°52'11"</td><td>5,50</td></tr>
+<tr><td>V4</td><td>V1</td><td>419.868,7160</td><td>8.438.383,9510</td><td>53°05'03"</td><td>17,00</td></tr>
+<tr><td colspan="6">Área: 114,24m²<br>Perímetro: 47,50m</td></tr>
+</table>

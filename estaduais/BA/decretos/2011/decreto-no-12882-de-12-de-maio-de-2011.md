@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>Jaguarari  ?  Boca da Mata   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>373610,5</p>   </td>   <td>   <p>8864845,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>373603,5</p>   </td>   <td>   <p>8864845,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>373603,5</p>   </td>   <td>   <p>8864838,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>373610,5</p>   </td>   <td>   <p>8864838,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Jaguarari ? Boca da Mata Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>373610,5</td><td>8864845,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>373603,5</td><td>8864845,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>373603,5</td><td>8864838,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>373610,5</td><td>8864838,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>Jaguarari  ?  Boca da Mata   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>379678,5</p>   </td>   <td>   <p>8864587,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>379671,5</p>   </td>   <td>   <p>8864587,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>379671,5</p>   </td>   <td>   <p>8864580,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>379678,5</p>   </td>   <td>   <p>8864580,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Jaguarari ? Boca da Mata Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>379678,5</td><td>8864587,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>379671,5</td><td>8864587,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>379671,5</td><td>8864580,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>379678,5</td><td>8864580,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>Jaguarari  ?  Lagoa do Mateus   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>378832,5</p>   </td>   <td>   <p>8861933,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>378825,5</p>   </td>   <td>   <p>8861933,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>378825,5</p>   </td>   <td>   <p>8861926,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>378832,5</p>   </td>   <td>   <p>8861926,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Jaguarari ? Lagoa do Mateus Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>378832,5</td><td>8861933,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>378825,5</td><td>8861933,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>378825,5</td><td>8861926,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>378832,5</td><td>8861926,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>Jaguarari  ?  Saco   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>378699,5</p>   </td>   <td>   <p>8864497,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>378692,5</p>   </td>   <td>   <p>8864497,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>378692,5</p>   </td>   <td>   <p>8864490,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>378699,5</p>   </td>   <td>   <p>8864490,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Jaguarari ? Saco Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>378699,5</td><td>8864497,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>378692,5</td><td>8864497,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>378692,5</td><td>8864490,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>378699,5</td><td>8864490,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

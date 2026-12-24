@@ -34,4 +34,11 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 07 de março de 1983.
 
 RELAÇÃO DE EMPREGADOE DAS EXTINTAS ENTIDADES ENQUADRADOS SOB O REGIME ESTATUTÁRIO
 
-<table> <tbody> <tr> <td colspan="6"> <p>SECRETARIA: SETRABES</p> </td> <td colspan="7"> <p>ORGÃO: SUDESCO</p> </td> </tr> <tr> <td> <p>NOME DO EMPREGADO</p> </td> <td colspan="2"> <p>EMPREGO ANTERIOR</p> </td> <td> <p>SUMÁRIO DE ATRIBUIÇÕES DO EMPREGO</p> </td> <td> <p>SALÁRIO BÁSICO ANTERIOR A</p> </td> <td colspan="2"> <p>CARGO ESTATUTÁRIO PROPOSTO</p> </td> <td colspan="2"> <p>NÍVEL</p> </td> <td> <p>CLASSE</p> </td> <td> <p>GROPO OCUPACIONAL</p> </td> <td> <p>VENCIMENTO DO CARGO PROPOSTO - B</p> </td> <td> <p>VANTAGEM PESSOAL</p> </td> </tr> <tr> <td> <p>ANGELLO BRANCALIONI</p> </td> <td colspan="2"> <p>COORD. CAMPO</p> </td> <td> <p>TRAB. SOCIAL</p> </td> <td> <p>45.567,00</p> </td> <td colspan="2"> <p>TEC. DES. SOC.</p> </td> <td colspan="2"> <p>2</p> </td> <td> <p>0</p> </td> <td> <p>ATIV. NU</p> </td> <td> <p>30.000,00</p> </td> <td> <p>15.567,0</p> </td> </tr> <tr> <td colspan="2"> <p>OBSERVAÇÕES</p> </td> <td colspan="6">  </td> <td colspan="5">  </td> </tr> <tr> <td colspan="2"> <p>EM:</p> </td> <td colspan="6"> <p>ASS. DO SECRETÁRIO</p> </td> <td colspan="5"> <p>ASS. DO DIRIGENTE DO ÓRGÃO</p> </td> </tr> <tr>              </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">SECRETARIA: SETRABES</td><td colspan="7">ORGÃO: SUDESCO</td></tr>
+<tr><td>NOME DO EMPREGADO</td><td colspan="2">EMPREGO ANTERIOR</td><td>SUMÁRIO DE ATRIBUIÇÕES DO EMPREGO</td><td>SALÁRIO BÁSICO ANTERIOR A</td><td colspan="2">CARGO ESTATUTÁRIO PROPOSTO</td><td colspan="2">NÍVEL</td><td>CLASSE</td><td>GROPO OCUPACIONAL</td><td>VENCIMENTO DO CARGO PROPOSTO - B</td><td>VANTAGEM PESSOAL</td></tr>
+<tr><td>ANGELLO BRANCALIONI</td><td colspan="2">COORD. CAMPO</td><td>TRAB. SOCIAL</td><td>45.567,00</td><td colspan="2">TEC. DES. SOC.</td><td colspan="2">2</td><td>0</td><td>ATIV. NU</td><td>30.000,00</td><td>15.567,0</td></tr>
+<tr><td colspan="2">OBSERVAÇÕES</td><td colspan="6"></td><td colspan="5"></td></tr>
+<tr><td colspan="2">EM:</td><td colspan="6">ASS. DO SECRETÁRIO</td><td colspan="5">ASS. DO DIRIGENTE DO ÓRGÃO</td></tr>
+<tr></tr>
+</table>

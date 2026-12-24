@@ -47,4 +47,12 @@ Ananda Teixeira Costa Lage
 
 Secretária de Desenvolvimento Urbano em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 20.527,00m²<br> 			LOCALIDADE: Estrada da Amizade Km 01, Centro<br> 			MUNICÍPIO: Itapitanga - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord.Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord.Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E1</p> 			</td> 			<td> 			<p>8.406.228,891</p> 			</td> 			<td> 			<p>438.934,547</p> 			</td> 			<td> 			<p>20°37'29''</p> 			</td> 			<td> 			<p>175,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E2</p> 			</td> 			<td> 			<p>8.406.393,062</p> 			</td> 			<td> 			<p>438.995,874</p> 			</td> 			<td> 			<p>110°19'20''</p> 			</td> 			<td> 			<p>124,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E3</p> 			</td> 			<td> 			<p>8.406.350,233</p> 			</td> 			<td> 			<p>439.112,427</p> 			</td> 			<td> 			<p>194°00'12''</p> 			</td> 			<td> 			<p>134,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E4</p> 			</td> 			<td> 			<p>8.406.219,807</p> 			</td> 			<td> 			<p>439.112,427</p> 			</td> 			<td> 			<p>273°42'31''</p> 			</td> 			<td> 			<p>146,03</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 579,95m<br> 			Área Total: 20.527,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 20.527,00m²<br>LOCALIDADE: Estrada da Amizade Km 01, Centro<br>MUNICÍPIO: Itapitanga - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord.Norte (m)</strong></td><td><strong>Coord.Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>E1</td><td>8.406.228,891</td><td>438.934,547</td><td>20°37'29''</td><td>175,31</td></tr>
+<tr><td>E2</td><td>8.406.393,062</td><td>438.995,874</td><td>110°19'20''</td><td>124,22</td></tr>
+<tr><td>E3</td><td>8.406.350,233</td><td>439.112,427</td><td>194°00'12''</td><td>134,39</td></tr>
+<tr><td>E4</td><td>8.406.219,807</td><td>439.112,427</td><td>273°42'31''</td><td>146,03</td></tr>
+<tr><td colspan="5">Perímetro: 579,95m<br>Área Total: 20.527,00m²</td></tr>
+</table>

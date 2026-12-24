@@ -22,7 +22,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria da Educação e Cultura, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID. ORÇ.</p>   </td>   <td>   <p>PROJETO ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC.           CR$</p>   </td>   <td>   <p>VALOR DA REDUÇÃO CR$</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>03090402.002</p>   </td>   <td>   <p>3.4.90.38</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p>1.500.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.35</p>   </td>   <td>   <p>08</p>   </td>   <td>   <p></p>   </td>   <td>   <p>1.500.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>1.500.000,00</p>   </td>   <td>   <p>1.500.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. CR$ | VALOR DA REDUÇÃO CR$ |
+| --- | --- | --- | --- | --- | --- |
+| 11.02 | 03090402.002 | 3.4.90.38 | 08 | 1.500.000,00 |  |
+|  |  | 3.4.90.35 | 08 |  | 1.500.000,00 |
+|  |  |  | TOTAL | 1.500.000,00 | 1.500.000,00 |
 
 **Art. 2º** - Este Dcreto entra em vigor na data da sua publicação.
 

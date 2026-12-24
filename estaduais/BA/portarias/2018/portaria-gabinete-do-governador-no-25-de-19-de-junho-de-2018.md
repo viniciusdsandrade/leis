@@ -17,7 +17,9 @@ PORTARIA Nº 025 DE 19 DE JUNHO DE 2018
 
 O CHEFE DE GABINETE DO GOVERNADOR, no uso de suas atribuições e tendo em vista os elementos constantes do Processo Administrativo abaixo relacionado, resolve conceder à servidora nominada a seguir, a Gratificação Adicional por Tempo de Serviço, com base nos arts. 84 e 85, da Lei nº 6.677/94:
 
-<table> <tbody> <tr> <td> <p>     Processo</p> </td> <td> <p>Matrícula</p> </td> <td> <p>Nome</p> </td> <td> <p>Anuênio</p> </td> <td> <p>Total Grat.Adicional</p> </td> <td> <p>Vigência</p> </td> </tr> <tr> <td> <p>0100180010950</p> </td> <td> <p>01.645.127-7</p> </td> <td> <p>MARIA CLARA MIRANDA DE MIRANDA</p> </td> <td> <p>24%</p> </td> <td> <p>24%</p> </td> <td> <p>08/06/2018</p> </td> </tr> </tbody> </table>
+| Processo | Matrícula | Nome | Anuênio | Total Grat.Adicional | Vigência |
+| --- | --- | --- | --- | --- | --- |
+| 0100180010950 | 01.645.127-7 | MARIA CLARA MIRANDA DE MIRANDA | 24% | 24% | 08/06/2018 |
 
 CÍCERO DE CARVALHO MONTEIRO
 

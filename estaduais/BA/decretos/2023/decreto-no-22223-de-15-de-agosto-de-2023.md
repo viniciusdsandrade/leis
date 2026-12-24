@@ -45,4 +45,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT 01<br> 			MUNICÍPIO: Maracás - Bahia<br> 			LOCALIDADE: Fazenda Canabrava </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>343.420,2012</p> 			</td> 			<td> 			<p>8.526.659,2469</p> 			</td> 			<td> 			<p>216°54'05"</p> 			</td> 			<td> 			<p>    62,52 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>343.382,6634</p> 			</td> 			<td> 			<p>8.526.609,2539</p> 			</td> 			<td> 			<p>127°06'37"</p> 			</td> 			<td> 			<p>    33,07 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>343.409,0379</p> 			</td> 			<td> 			<p>8.526.589,2995</p> 			</td> 			<td> 			<p>36°45'51"</p> 			</td> 			<td> 			<p>    37,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>343.431,1830</p> 			</td> 			<td> 			<p>8.526.618,9400</p> 			</td> 			<td> 			<p>344°45'34"</p> 			</td> 			<td> 			<p>    41,78 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.642,85m²<br> 			Perímetro: 174,37m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT 01<br>MUNICÍPIO: Maracás - Bahia<br>LOCALIDADE: Fazenda Canabrava</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>343.420,2012</td><td>8.526.659,2469</td><td>216°54'05"</td><td>62,52</td></tr>
+<tr><td>V2</td><td>V3</td><td>343.382,6634</td><td>8.526.609,2539</td><td>127°06'37"</td><td>33,07</td></tr>
+<tr><td>V3</td><td>V4</td><td>343.409,0379</td><td>8.526.589,2995</td><td>36°45'51"</td><td>37,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>343.431,1830</td><td>8.526.618,9400</td><td>344°45'34"</td><td>41,78</td></tr>
+<tr><td colspan="6">Área: 1.642,85m²<br>Perímetro: 174,37m</td></tr>
+</table>

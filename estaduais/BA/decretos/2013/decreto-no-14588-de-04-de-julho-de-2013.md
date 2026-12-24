@@ -42,10 +42,70 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO I</p>   <p>Cálculo Analítico de   Área. Azimute. Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL :LOCAÇÃO DA   ELEVATÓRIA</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MUNICÍPIO : RIACHÃO DO   JACUÍPE</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>LOCALIDADE : LIMEIRA</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>DATUM : WGS-84</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MERIDIANO CENTRAL :   39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td colspan="2">   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td colspan="2">   <p>8675629,66</p>   </td>   <td>   <p>452248,76</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td colspan="2">   <p>8675629,66</p>   </td>   <td>   <p>452255,76</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td colspan="2">   <p>8675622,66</p>   </td>   <td>   <p>452255,76</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td colspan="2">   <p>8675622,66</p>   </td>   <td>   <p>452248,76</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Perímetro = 28.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 49.00m²      - 0.00490ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL :LOCAÇÃO DA ELEVATÓRIA</td></tr>
+<tr><td colspan="7">MUNICÍPIO : RIACHÃO DO JACUÍPE</td></tr>
+<tr><td colspan="7">LOCALIDADE : LIMEIRA</td></tr>
+<tr><td colspan="7">DATUM : WGS-84</td></tr>
+<tr><td colspan="7">MERIDIANO CENTRAL : 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8675629,66</td><td>452248,76</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8675629,66</td><td>452255,76</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8675622,66</td><td>452255,76</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8675622,66</td><td>452248,76</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="3">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+<tr></tr>
+</table>
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO II</p>   <p>Cálculo Analítico de   Área. Azimute. Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL :LOCAÇÃO DOS   RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÃO</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MUNICÍPIO : RIACHÃO DO   JACUÍPE</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>LOCALIDADE : LIMEIRA</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>DATUM : WGS-84</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MERIDIANO CENTRAL :   39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td colspan="2">   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td colspan="2">   <p>8675786,25</p>   </td>   <td>   <p>452235,87</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>14.00m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td colspan="2">   <p>8675786,25</p>   </td>   <td>   <p>452249,87</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td colspan="2">   <p>8675779,25</p>   </td>   <td>   <p>452249,87</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>14.00m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td colspan="2">   <p>8675779,25</p>   </td>   <td>   <p>452235,87</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Perímetro = 42.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 98.00m²      - 0.00980ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL :LOCAÇÃO DOS RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÃO</td></tr>
+<tr><td colspan="7">MUNICÍPIO : RIACHÃO DO JACUÍPE</td></tr>
+<tr><td colspan="7">LOCALIDADE : LIMEIRA</td></tr>
+<tr><td colspan="7">DATUM : WGS-84</td></tr>
+<tr><td colspan="7">MERIDIANO CENTRAL : 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8675786,25</td><td>452235,87</td><td>90º00'00"</td><td>14.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8675786,25</td><td>452249,87</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8675779,25</td><td>452249,87</td><td>270º00'00"</td><td>14.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8675779,25</td><td>452235,87</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="3">Perímetro = 42.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 98.00m² - 0.00980ha</td><td></td><td></td><td></td></tr>
+<tr></tr>
+</table>
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO III</p>   <p>Cálculo Analítico de   Área. Azimute. Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL :LOCAÇÃO DA   ELEVATÓRIA</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MUNICÍPIO : RIACHÃO DO   JACUÍPE</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>LOCALIDADE : SÃO   FRANCISCO</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>DATUM : WGS-84</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MERIDIANO CENTRAL :   39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td colspan="2">   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td colspan="2">   <p>8676350,72</p>   </td>   <td>   <p>465094,53</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td colspan="2">   <p>8676350,72</p>   </td>   <td>   <p>465101,53</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td colspan="2">   <p>8676343,72</p>   </td>   <td>   <p>465101,53</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td colspan="2">   <p>8676343,72</p>   </td>   <td>   <p>465094,53</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Perímetro = 28.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 49.00m²      - 0.00490ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL :LOCAÇÃO DA ELEVATÓRIA</td></tr>
+<tr><td colspan="7">MUNICÍPIO : RIACHÃO DO JACUÍPE</td></tr>
+<tr><td colspan="7">LOCALIDADE : SÃO FRANCISCO</td></tr>
+<tr><td colspan="7">DATUM : WGS-84</td></tr>
+<tr><td colspan="7">MERIDIANO CENTRAL : 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8676350,72</td><td>465094,53</td><td>90º00'00"</td><td>7.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8676350,72</td><td>465101,53</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8676343,72</td><td>465101,53</td><td>270º00'00"</td><td>7.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8676343,72</td><td>465094,53</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="3">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+<tr></tr>
+</table>
 
-<table>  <tr>   <td colspan="7">   <p>ANEXO IV</p>   <p>Cálculo Analítico de   Área. Azimute. Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>IMÓVEL :LOCAÇÃO DOS   RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÃO</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MUNICÍPIO : RIACHÃO DO   JACUÍPE</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>LOCALIDADE : SÃO   FRANCISCO</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>DATUM : WGS-84</p>   </td>  </tr>  <tr>   <td colspan="7">   <p>MERIDIANO CENTRAL :   39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td colspan="2">   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td colspan="2">   <p>8676992,66</p>   </td>   <td>   <p>465108,56</p>   </td>   <td>   <p>90º00'00"</p>   </td>   <td>   <p>14.00m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td colspan="2">   <p>8676992,66</p>   </td>   <td>   <p>465122,56</p>   </td>   <td>   <p>180º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td colspan="2">   <p>8676985,66</p>   </td>   <td>   <p>465122,56</p>   </td>   <td>   <p>270º00'00"</p>   </td>   <td>   <p>14.00m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td colspan="2">   <p>8676985,66</p>   </td>   <td>   <p>465108,56</p>   </td>   <td>   <p>360º00'00"</p>   </td>   <td>   <p>7.00m</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Perímetro = 42.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 98.00m²      - 0.00980ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td colspan="7">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="7">IMÓVEL :LOCAÇÃO DOS RESERVATÓRIOS E UNIDADE DE DESSALINIZAÇÃO</td></tr>
+<tr><td colspan="7">MUNICÍPIO : RIACHÃO DO JACUÍPE</td></tr>
+<tr><td colspan="7">LOCALIDADE : SÃO FRANCISCO</td></tr>
+<tr><td colspan="7">DATUM : WGS-84</td></tr>
+<tr><td colspan="7">MERIDIANO CENTRAL : 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td colspan="2">8676992,66</td><td>465108,56</td><td>90º00'00"</td><td>14.00m</td></tr>
+<tr><td>M02</td><td>M03</td><td colspan="2">8676992,66</td><td>465122,56</td><td>180º00'00"</td><td>7.00m</td></tr>
+<tr><td>M03</td><td>M04</td><td colspan="2">8676985,66</td><td>465122,56</td><td>270º00'00"</td><td>14.00m</td></tr>
+<tr><td>M04</td><td>M01</td><td colspan="2">8676985,66</td><td>465108,56</td><td>360º00'00"</td><td>7.00m</td></tr>
+<tr><td colspan="3">Perímetro = 42.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 98.00m² - 0.00980ha</td><td></td><td></td><td></td></tr>
+<tr></tr>
+</table>

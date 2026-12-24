@@ -47,4 +47,15 @@ Nelson Vicente Portela Pellegrino
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Construção de Complexo Esportivo<br> 			LOCALIDADE: Rua da Acri, s/n, Bairro São Francisco<br> 			MUNICÍPIO: Ibotirama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte  (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.652.900,67</p> 			</td> 			<td> 			<p>694.588,40</p> 			</td> 			<td> 			<p>90°26'21"</p> 			</td> 			<td> 			<p>158,669</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.652.899,45</p> 			</td> 			<td> 			<p>694.747,06</p> 			</td> 			<td> 			<p>176°13'01"</p> 			</td> 			<td> 			<p>111,810</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.652.787,88</p> 			</td> 			<td> 			<p>694.754,44</p> 			</td> 			<td> 			<p>245°00'32"</p> 			</td> 			<td> 			<p>102,137</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.652.744,73</p> 			</td> 			<td> 			<p>694.661,86</p> 			</td> 			<td> 			<p>252°44'59"</p> 			</td> 			<td> 			<p>56,257</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.652.728,05</p> 			</td> 			<td> 			<p>694.608,14</p> 			</td> 			<td> 			<p>251°50'59"</p> 			</td> 			<td> 			<p>17,574</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.652.722,58</p> 			</td> 			<td> 			<p>694.591,44</p> 			</td> 			<td> 			<p>295°05'29"</p> 			</td> 			<td> 			<p>6,483</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.652.725,32</p> 			</td> 			<td> 			<p>694.585,57</p> 			</td> 			<td> 			<p>  0°55'28"</p> 			</td> 			<td> 			<p>175,364</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 628,294m<br> 			Área total: 24.464,610m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Construção de Complexo Esportivo<br>LOCALIDADE: Rua da Acri, s/n, Bairro São Francisco<br>MUNICÍPIO: Ibotirama</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>1</td><td>8.652.900,67</td><td>694.588,40</td><td>90°26'21"</td><td>158,669</td></tr>
+<tr><td>2</td><td>8.652.899,45</td><td>694.747,06</td><td>176°13'01"</td><td>111,810</td></tr>
+<tr><td>3</td><td>8.652.787,88</td><td>694.754,44</td><td>245°00'32"</td><td>102,137</td></tr>
+<tr><td>4</td><td>8.652.744,73</td><td>694.661,86</td><td>252°44'59"</td><td>56,257</td></tr>
+<tr><td>5</td><td>8.652.728,05</td><td>694.608,14</td><td>251°50'59"</td><td>17,574</td></tr>
+<tr><td>6</td><td>8.652.722,58</td><td>694.591,44</td><td>295°05'29"</td><td>6,483</td></tr>
+<tr><td>7</td><td>8.652.725,32</td><td>694.585,57</td><td>0°55'28"</td><td>175,364</td></tr>
+<tr><td colspan="5">Perímetro: 628,294m<br>Área total: 24.464,610m²</td></tr>
+</table>

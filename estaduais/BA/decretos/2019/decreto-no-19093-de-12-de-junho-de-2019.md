@@ -44,4 +44,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação de Tratamento de Esgoto<br> 			MUNICÍPIO: Jeremoabo - Bahia<br> 			LOCALIDADE: Fazenda Jacinto - Comunidade de Baixa da Pedra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.883.068,3729</p> 			</td> 			<td> 			<p>575.167,7959</p> 			</td> 			<td> 			<p>96°46'36"</p> 			</td> 			<td> 			<p>148,751</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.883.050,8225</p> 			</td> 			<td> 			<p>575.315,4865</p> 			</td> 			<td> 			<p>111°50'45"</p> 			</td> 			<td> 			<p>247,651</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.882.958,6617</p> 			</td> 			<td> 			<p>575.545,3722</p> 			</td> 			<td> 			<p>171°00'34"</p> 			</td> 			<td> 			<p>303,677</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>8.882.658,7157</p> 			</td> 			<td> 			<p>575.592,8289</p> 			</td> 			<td> 			<p>294°05'38"</p> 			</td> 			<td> 			<p>566,255</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.882.889,8787</p> 			</td> 			<td> 			<p>575.075,9069</p> 			</td> 			<td> 			<p>27°14'22"</p> 			</td> 			<td> 			<p>200,748</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 115.565,79m²<br> 			Perímetro: 1.467,09m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação de Tratamento de Esgoto<br>MUNICÍPIO: Jeremoabo - Bahia<br>LOCALIDADE: Fazenda Jacinto - Comunidade de Baixa da Pedra</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.883.068,3729</td><td>575.167,7959</td><td>96°46'36"</td><td>148,751</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.883.050,8225</td><td>575.315,4865</td><td>111°50'45"</td><td>247,651</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.882.958,6617</td><td>575.545,3722</td><td>171°00'34"</td><td>303,677</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.882.658,7157</td><td>575.592,8289</td><td>294°05'38"</td><td>566,255</td></tr>
+<tr><td>V5</td><td>V1</td><td>8.882.889,8787</td><td>575.075,9069</td><td>27°14'22"</td><td>200,748</td></tr>
+<tr><td colspan="6">Área: 115.565,79m²<br>Perímetro: 1.467,09m</td></tr>
+</table>

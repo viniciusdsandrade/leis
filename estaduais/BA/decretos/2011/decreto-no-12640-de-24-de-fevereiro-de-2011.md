@@ -44,24 +44,66 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="6">   <p>Miguel Calmon - Pau de Espinho</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>309546,5</p>   </td>   <td>   <p>8754336,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>309539,5</p>   </td>   <td>   <p>8754336,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>309539,5</p>   </td>   <td>   <p>8754329,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>309546,5</p>   </td>   <td>   <p>8754329,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Miguel Calmon - Pau de Espinho<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>309546,5</td><td>8754336,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>309539,5</td><td>8754336,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>309539,5</td><td>8754329,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>309546,5</td><td>8754329,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="6">   <p>Miguel Calmon - Pau de Espinho</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>309795,5</p>   </td>   <td>   <p>8753292,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>309788,5</p>   </td>   <td>   <p>8753292,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>309788,5</p>   </td>   <td>   <p>8753285,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>309795,5</p>   </td>   <td>   <p>8753285,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Miguel Calmon - Pau de Espinho<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>309795,5</td><td>8753292,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>309788,5</td><td>8753292,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>309788,5</td><td>8753285,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>309795,5</td><td>8753285,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="6">   <p>Miguel Calmon - Urubu</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>322669,5</p>   </td>   <td>   <p>8744876,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>322662,5</p>   </td>   <td>   <p>8744876,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>322662,5</p>   </td>   <td>   <p>8744869,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>322669,5</p>   </td>   <td>   <p>8744869,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Miguel Calmon - Urubu<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>322669,5</td><td>8744876,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>322662,5</td><td>8744876,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>322662,5</td><td>8744869,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>322669,5</td><td>8744869,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="6">   <p>Miguel Calmon - Urubu</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>322542,5</p>   </td>   <td>   <p>8744750,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>322535,5</p>   </td>   <td>   <p>8744750,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>322535,5</p>   </td>   <td>   <p>8744743,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>322542,5</p>   </td>   <td>   <p>8744743,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Miguel Calmon - Urubu<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>322542,5</td><td>8744750,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>322535,5</td><td>8744750,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>322535,5</td><td>8744743,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>322542,5</td><td>8744743,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="6">   <p>Miguel Calmon - Moreira/Alto Cajueiro</p>   <p>Área - 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>340690,5</p>   </td>   <td>   <p>8741930,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>340683,5</p>   </td>   <td>   <p>8741930,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>340683,5</p>   </td>   <td>   <p>8741923,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>340690,5</p>   </td>   <td>   <p>8741923,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Miguel Calmon - Moreira/Alto Cajueiro<br>Área - 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>340690,5</td><td>8741930,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>340683,5</td><td>8741930,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>340683,5</td><td>8741923,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>340690,5</td><td>8741923,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="6">   <p>Miguel Calmon - Moreira/Alto Cajueiro</p>   <p>Área - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>344121,5</p>   </td>   <td>   <p>8744546,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td>   <p>344114,5</p>   </td>   <td>   <p>8744546,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td>   <p>344114,5</p>   </td>   <td>   <p>8744539,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td>   <p>344121,5</p>   </td>   <td>   <p>8744539,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="6">Miguel Calmon - Moreira/Alto Cajueiro<br>Área - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>344121,5</td><td>8744546,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>344114,5</td><td>8744546,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>344114,5</td><td>8744539,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>344121,5</td><td>8744539,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

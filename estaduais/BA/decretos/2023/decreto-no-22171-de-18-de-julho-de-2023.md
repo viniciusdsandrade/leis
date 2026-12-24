@@ -43,4 +43,36 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Ponto</strong></p> 			</td> 			<td> 			<p><strong>Coord.Este</strong></p> 			</td> 			<td> 			<p><strong>Coord.Norte</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>561.899,52 </p> 			</td> 			<td> 			<p>8.571.777,95 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>561.937,97 </p> 			</td> 			<td> 			<p>8.571.766,76 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>561.967,51 </p> 			</td> 			<td> 			<p>8.571.745,30 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>561.996,53 </p> 			</td> 			<td> 			<p>8.571.706,33 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>562.020,55 </p> 			</td> 			<td> 			<p>8.571.638,27 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>562.010,10 </p> 			</td> 			<td> 			<p>8.571.468,90 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>562.029,79 </p> 			</td> 			<td> 			<p>8.571.461,46 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>562.070,17 </p> 			</td> 			<td> 			<p>8.571.354,40 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>562.136,38 </p> 			</td> 			<td> 			<p>8.571.308,36 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>562.219,44 </p> 			</td> 			<td> 			<p>8.571.298,11 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>562.395,09 </p> 			</td> 			<td> 			<p>8.571.311,84 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>562.439,04 </p> 			</td> 			<td> 			<p>8.571.328,05 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>562.445,49 </p> 			</td> 			<td> 			<p>8.571.316,68 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>562.414,76 </p> 			</td> 			<td> 			<p>8.571.300,86 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>562.186,49 </p> 			</td> 			<td> 			<p>8.571.281,43 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>562.125,06 </p> 			</td> 			<td> 			<p>8.571.296,15 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>562.073,88 </p> 			</td> 			<td> 			<p>8.571.328,63 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>562.041,36 </p> 			</td> 			<td> 			<p>8.571.365,14 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>562.030,28 </p> 			</td> 			<td> 			<p>8.571.393,28 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>561.990,78 </p> 			</td> 			<td> 			<p>8.571.408,77 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>561.982,93 </p> 			</td> 			<td> 			<p>8.571.441,51 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>561.988,62 </p> 			</td> 			<td> 			<p>8.571.639,43 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>561.947,00 </p> 			</td> 			<td> 			<p>8.571.727,55 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>561.905,03 </p> 			</td> 			<td> 			<p>8.571.749,24 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>561.809,60 </p> 			</td> 			<td> 			<p>8.571.744,61 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>561.806,79 </p> 			</td> 			<td> 			<p>8.571.769,45 </p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Perímetro:2.001,96m<br> 			Área total:23.566,31m²</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>SIRGAS 2000</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td><strong>Ponto</strong></td><td><strong>Coord.Este</strong></td><td><strong>Coord.Norte</strong></td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td></tr>
+<tr><td>1</td><td>561.899,52</td><td>8.571.777,95</td></tr>
+<tr><td>2</td><td>561.937,97</td><td>8.571.766,76</td></tr>
+<tr><td>3</td><td>561.967,51</td><td>8.571.745,30</td></tr>
+<tr><td>4</td><td>561.996,53</td><td>8.571.706,33</td></tr>
+<tr><td>5</td><td>562.020,55</td><td>8.571.638,27</td></tr>
+<tr><td>6</td><td>562.010,10</td><td>8.571.468,90</td></tr>
+<tr><td>7</td><td>562.029,79</td><td>8.571.461,46</td></tr>
+<tr><td>8</td><td>562.070,17</td><td>8.571.354,40</td></tr>
+<tr><td>9</td><td>562.136,38</td><td>8.571.308,36</td></tr>
+<tr><td>10</td><td>562.219,44</td><td>8.571.298,11</td></tr>
+<tr><td>11</td><td>562.395,09</td><td>8.571.311,84</td></tr>
+<tr><td>12</td><td>562.439,04</td><td>8.571.328,05</td></tr>
+<tr><td>13</td><td>562.445,49</td><td>8.571.316,68</td></tr>
+<tr><td>14</td><td>562.414,76</td><td>8.571.300,86</td></tr>
+<tr><td>15</td><td>562.186,49</td><td>8.571.281,43</td></tr>
+<tr><td>16</td><td>562.125,06</td><td>8.571.296,15</td></tr>
+<tr><td>17</td><td>562.073,88</td><td>8.571.328,63</td></tr>
+<tr><td>18</td><td>562.041,36</td><td>8.571.365,14</td></tr>
+<tr><td>19</td><td>562.030,28</td><td>8.571.393,28</td></tr>
+<tr><td>20</td><td>561.990,78</td><td>8.571.408,77</td></tr>
+<tr><td>21</td><td>561.982,93</td><td>8.571.441,51</td></tr>
+<tr><td>22</td><td>561.988,62</td><td>8.571.639,43</td></tr>
+<tr><td>23</td><td>561.947,00</td><td>8.571.727,55</td></tr>
+<tr><td>24</td><td>561.905,03</td><td>8.571.749,24</td></tr>
+<tr><td>25</td><td>561.809,60</td><td>8.571.744,61</td></tr>
+<tr><td>26</td><td>561.806,79</td><td>8.571.769,45</td></tr>
+<tr><td colspan="3">Perímetro:2.001,96m<br>Área total:23.566,31m²</td></tr>
+<tr><td colspan="3">SIRGAS 2000</td></tr>
+</table>

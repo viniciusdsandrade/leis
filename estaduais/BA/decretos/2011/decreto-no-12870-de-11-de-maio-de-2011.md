@@ -44,24 +44,66 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>Campo Formoso - Baixio   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>291143,5</p>   </td>   <td>   <p>8883093,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>291136,5</p>   </td>   <td>   <p>8883093,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>291136,5</p>   </td>   <td>   <p>8883086,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>291143,5</p>   </td>   <td>   <p>8883086,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Formoso - Baixio Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>291143,5</td><td>8883093,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>291136,5</td><td>8883093,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>291136,5</td><td>8883086,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>291143,5</td><td>8883086,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>Campo Formoso - Baixio   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>345819,5</p>   </td>   <td>   <p>8883281,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>345812,5</p>   </td>   <td>   <p>8883281,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>345812,5</p>   </td>   <td>   <p>8883274,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>345819,5</p>   </td>   <td>   <p>8883274,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Formoso - Baixio Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>345819,5</td><td>8883281,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>345812,5</td><td>8883281,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>345812,5</td><td>8883274,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>345819,5</td><td>8883274,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>Campo Formoso - Trinta Ocos   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>293784,5</p>   </td>   <td>   <p>8873416,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>293777,5</p>   </td>   <td>   <p>8873416,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>293777,5</p>   </td>   <td>   <p>8873409,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>293784,5</p>   </td>   <td>   <p>8873409,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Formoso - Trinta Ocos Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>293784,5</td><td>8873416,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>293777,5</td><td>8873416,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>293777,5</td><td>8873409,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>293784,5</td><td>8873409,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>Campo Formoso - Trinta Ocos   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>293790,5</p>   </td>   <td>   <p>8873564,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>293783,5</p>   </td>   <td>   <p>8873564,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>293783,5</p>   </td>   <td>   <p>8873557,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>293790,5</p>   </td>   <td>   <p>8873557,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Formoso - Trinta Ocos Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>293790,5</td><td>8873564,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>293783,5</td><td>8873564,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>293783,5</td><td>8873557,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>293790,5</td><td>8873557,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table>  <tr>   <td colspan="5">   <p>Campo Formoso - Bicas   Área 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>292059,5</p>   </td>   <td>   <p>8889078,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>292052,5</p>   </td>   <td>   <p>8889078,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>292052,5</p>   </td>   <td>   <p>8889071,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>292059,5</p>   </td>   <td>   <p>8889071,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Formoso - Bicas Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>292059,5</td><td>8889078,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>292052,5</td><td>8889078,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>292052,5</td><td>8889071,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>292059,5</td><td>8889071,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table>  <tr>   <td colspan="5">   <p>Campo Formoso - Bicas   Área 49,00m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>291990,5</p>   </td>   <td>   <p>8891413,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>291983,5</p>   </td>   <td>   <p>8891413,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>291983,5</p>   </td>   <td>   <p>8891406,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>291990,5</p>   </td>   <td>   <p>8891406,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Campo Formoso - Bicas Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>291990,5</td><td>8891413,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>291983,5</td><td>8891413,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>291983,5</td><td>8891406,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>291990,5</td><td>8891406,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

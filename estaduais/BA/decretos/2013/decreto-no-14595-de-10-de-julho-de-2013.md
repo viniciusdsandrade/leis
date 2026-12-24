@@ -42,6 +42,34 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p><strong>ANEXO I </strong><br>   Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: ELEVATÓRIA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: BONITO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: ASS. GUARANI DOIS</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM : WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL : 39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8680120,5</p>   </td>   <td>   <p>252548,5</p>   </td>   <td>   <p>90º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8680120,5</p>   </td>   <td>   <p>252555,5</p>   </td>   <td>   <p>180º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8680113,5</p>   </td>   <td>   <p>252555,5</p>   </td>   <td>   <p>270º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8680113,5</p>   </td>   <td>   <p>252548,5</p>   </td>   <td>   <p>360º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro = 28.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área total = 49.00m² - 0.00490ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: ELEVATÓRIA</td></tr>
+<tr><td colspan="6">MUNICÍPIO: BONITO</td></tr>
+<tr><td colspan="6">LOCALIDADE: ASS. GUARANI DOIS</td></tr>
+<tr><td colspan="6">DATUM : WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL : 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8680120,5</td><td>252548,5</td><td>90º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8680120,5</td><td>252555,5</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8680113,5</td><td>252555,5</td><td>270º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8680113,5</td><td>252548,5</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m</td></tr>
+<tr><td colspan="6">Área total = 49.00m² - 0.00490ha</td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p><strong>ANEXO II </strong><br>   Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: BONITO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: ASS. GUARANI DOIS</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 39º00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8680430,5</p>   </td>   <td>   <p>252876,5</p>   </td>   <td>   <p>90º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8680430,5</p>   </td>   <td>   <p>252883,5</p>   </td>   <td>   <p>180º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8680423,5</p>   </td>   <td>   <p>252883,5</p>   </td>   <td>   <p>270º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8680423,5</p>   </td>   <td>   <p>252876,5</p>   </td>   <td>   <p>360º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro = 28.00m</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Área total = 49.00m² - 0.00490ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: BONITO</td></tr>
+<tr><td colspan="6">LOCALIDADE: ASS. GUARANI DOIS</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8680430,5</td><td>252876,5</td><td>90º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8680430,5</td><td>252883,5</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8680423,5</td><td>252883,5</td><td>270º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8680423,5</td><td>252876,5</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td colspan="6">Perímetro = 28.00m</td></tr>
+<tr><td colspan="6">Área total = 49.00m² - 0.00490ha</td></tr>
+</table>

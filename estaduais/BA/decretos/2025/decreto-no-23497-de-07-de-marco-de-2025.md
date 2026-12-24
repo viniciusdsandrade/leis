@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT<br> 			MUNICÍPIO: Jitaúna - Bahia<br> 			LOCALIDADE: Fazenda Entre Vilas, Zona da Barra Avenida</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>402.691,6060</p> 			</td> 			<td> 			<p>8.449.340,5127</p> 			</td> 			<td> 			<p>337°48'30"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>402.684,0519</p> 			</td> 			<td> 			<p>8.449.359,0312</p> 			</td> 			<td> 			<p>67°48'31"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>402.702,5705</p> 			</td> 			<td> 			<p>8.449.366,5853</p> 			</td> 			<td> 			<p>157°48'31"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>402.710,1245</p> 			</td> 			<td> 			<p>8.449.348,0668</p> 			</td> 			<td> 			<p>247°48'30"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT<br>MUNICÍPIO: Jitaúna - Bahia<br>LOCALIDADE: Fazenda Entre Vilas, Zona da Barra Avenida</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>402.691,6060</td><td>8.449.340,5127</td><td>337°48'30"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>402.684,0519</td><td>8.449.359,0312</td><td>67°48'31"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>402.702,5705</td><td>8.449.366,5853</td><td>157°48'31"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>402.710,1245</td><td>8.449.348,0668</td><td>247°48'30"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

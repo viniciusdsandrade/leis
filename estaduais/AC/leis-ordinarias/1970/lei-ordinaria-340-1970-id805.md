@@ -135,8 +135,16 @@ baixado_em: 2026-10-13
 
 ## ANEXO I
 
-<table>   <tbody>     <tr>       <td>         <p>C-1</p>       </td>       <td>         <p>1.716,00</p>       </td>     </tr>     <tr>       <td>         <p>C-2</p>       </td>       <td>         <p>1.311,00</p>       </td>     </tr>     <tr>       <td>         <p>C-3</p>       </td>       <td>         <p>	874,00</p>       </td>     </tr>   </tbody> </table>
+| C-1 | 1.716,00 |
+| --- | --- |
+| C-2 | 1.311,00 |
+| C-3 | 874,00 |
 
 ## ANEXO II
 
-<table>   <tbody>     <tr>       <td>         <p>F-1</p>       </td>       <td>         <p>	262,00</p>       </td>     </tr>     <tr>       <td>         <p>F-2</p>       </td>       <td>         <p>	175,00</p>       </td>     </tr>     <tr>       <td>         <p>F-3</p>       </td>       <td>         <p>131,00</p>       </td>     </tr>     <tr>       <td>         <p>F-4</p>       </td>       <td>         <p>	88,00</p>       </td>     </tr>     <tr>       <td>         <p>F-5</p>       </td>       <td>         <p>44,00</p>       </td>     </tr>   </tbody> </table>
+| F-1 | 262,00 |
+| --- | --- |
+| F-2 | 175,00 |
+| F-3 | 131,00 |
+| F-4 | 88,00 |
+| F-5 | 44,00 |

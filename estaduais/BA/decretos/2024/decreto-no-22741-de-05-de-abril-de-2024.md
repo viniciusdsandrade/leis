@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 3.505,56m²<br> 			LOCALIDADE:  Rua Osvaldo José de Brito, s/n<br> 			MUNICÍPIO: Guajeru - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p>  			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8390329,94</p> 			</td> 			<td> 			<p>183575,65</p> 			</td> 			<td> 			<p>151º39'1''</p> 			</td> 			<td> 			<p>38,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8390296,45</p> 			</td> 			<td> 			<p>183593,72</p> 			</td> 			<td> 			<p>242º07'19''</p> 			</td> 			<td> 			<p>91,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8390253,47</p> 			</td> 			<td> 			<p>183512,47</p> 			</td> 			<td> 			<p>331º01'1''</p> 			</td> 			<td> 			<p>38,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8390286,76</p> 			</td> 			<td> 			<p>183494,03</p> 			</td> 			<td> 			<p>  62º07'10''</p> 			</td> 			<td> 			<p>92,34</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 3.505,56m²<br> 			Perímetro: 260,37m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 3.505,56m²<br>LOCALIDADE: Rua Osvaldo José de Brito, s/n<br>MUNICÍPIO: Guajeru - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8390329,94</td><td>183575,65</td><td>151º39'1''</td><td>38,05</td></tr>
+<tr><td>P-02</td><td>8390296,45</td><td>183593,72</td><td>242º07'19''</td><td>91,92</td></tr>
+<tr><td>P-03</td><td>8390253,47</td><td>183512,47</td><td>331º01'1''</td><td>38,06</td></tr>
+<tr><td>P-04</td><td>8390286,76</td><td>183494,03</td><td>62º07'10''</td><td>92,34</td></tr>
+<tr><td colspan="5">Área Total: 3.505,56m²<br>Perímetro: 260,37m</td></tr>
+</table>

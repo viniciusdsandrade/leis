@@ -1084,4 +1084,16 @@ SANTO AMARO
 
 VITÓRIA DA CONQUISTA
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>A N E X O IV</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>RELAÇÃO DAS FUNÇÕES GRATIFICADAS CRIADAS CONFORME ARTIGOS 4º, 12 e 20,</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Chefe de CIRETRAN</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Chefe de Setor Técnico</p> 			</td> 			<td> 			<p>4 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Chefe de Setor de Cadastro</p> 			</td> 			<td> 			<p>4 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Chefe de Habilitação</p> 			</td> 			<td> 			<p>4 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Chefe de Setor de Policiamento</p> 			</td> 			<td> 			<p>4 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Presidente de Banca Examinadora</p> 			</td> 			<td> 			<p>4 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>62</p> 			</td> 			<td> 			<p>Chefe de Região de Trânsito</p> 			</td> 			<td> 			<p>4 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>Membro de Banca Examinadora</p> 			</td> 			<td> 			<p>2 F</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Secretário-Assistente</p> 			</td> 			<td> 			<p>2 F</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">A N E X O IV</td></tr>
+<tr><td colspan="3">RELAÇÃO DAS FUNÇÕES GRATIFICADAS CRIADAS CONFORME ARTIGOS 4º, 12 e 20,</td></tr>
+<tr><td>12</td><td>Chefe de CIRETRAN</td><td></td></tr>
+<tr><td>12</td><td>Chefe de Setor Técnico</td><td>4 F</td></tr>
+<tr><td>12</td><td>Chefe de Setor de Cadastro</td><td>4 F</td></tr>
+<tr><td>12</td><td>Chefe de Habilitação</td><td>4 F</td></tr>
+<tr><td>12</td><td>Chefe de Setor de Policiamento</td><td>4 F</td></tr>
+<tr><td>12</td><td>Presidente de Banca Examinadora</td><td>4 F</td></tr>
+<tr><td>62</td><td>Chefe de Região de Trânsito</td><td>4 F</td></tr>
+<tr><td>24</td><td>Membro de Banca Examinadora</td><td>2 F</td></tr>
+<tr><td>12</td><td>Secretário-Assistente</td><td>2 F</td></tr>
+</table>

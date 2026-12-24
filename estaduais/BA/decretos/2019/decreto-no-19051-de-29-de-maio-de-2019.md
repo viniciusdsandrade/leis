@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Mata de São João - Bahia<br> LOCALIDADE: Vargem, Distrito Açu da Torre</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1 </p> </td> <td> <p>V2 </p> </td> <td> <p>8.611.915,3855</p> </td> <td> <p>607.202,6158</p> </td> <td> <p>112°28'30,35"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V2 </p> </td> <td> <p>V3 </p> </td> <td> <p>8.611.898,1828</p> </td> <td> <p>607.244,1979</p> </td> <td> <p>202°28'29,53"</p> </td> <td> <p>45,00</p> </td> </tr> <tr> <td> <p>V3 </p> </td> <td> <p>V4 </p> </td> <td> <p>8.611.897,2587</p> </td> <td> <p>607.243,8156</p> </td> <td> <p>292°28'30,95"</p> </td> <td> <p>1,00</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V1 </p> </td> <td> <p>8.611.914,4615</p> </td> <td> <p>607.202,2336</p> </td> <td> <p>22°28'18,36"</p> </td> <td> <p>45,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 45,00m²<br> Perímetro: 92,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Mata de São João - Bahia<br>LOCALIDADE: Vargem, Distrito Açu da Torre</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.611.915,3855</td><td>607.202,6158</td><td>112°28'30,35"</td><td>1,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.611.898,1828</td><td>607.244,1979</td><td>202°28'29,53"</td><td>45,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.611.897,2587</td><td>607.243,8156</td><td>292°28'30,95"</td><td>1,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.611.914,4615</td><td>607.202,2336</td><td>22°28'18,36"</td><td>45,00</td></tr>
+<tr><td colspan="6">Área Total: 45,00m²<br>Perímetro: 92,00m</td></tr>
+</table>

@@ -40,15 +40,45 @@ TABELA SALARIAL – CONTRATADOS
 
 A. PROFESSORES
 
-<table> <tbody> <tr> <td> <p>CATEGORIA</p> </td> <td> <p>VALOR HORA/AULA</p> </td> </tr> <tr> <td> <p>1. Regente Auxiliar (normalista)</p> </td> <td> <p>11,848</p> </td> </tr> <tr> <td> <p>2. Professor do 1º grau (nivel 1)</p> </td> <td> <p>13,853</p> </td> </tr> <tr> <td> <p>3. Professor não licenciado do 1º grau</p> </td> <td> <p>15,656</p> </td> </tr> <tr> <td> <p>4. Professor de licenciatura curta</p> </td> <td> <p>17,745</p> </td> </tr> <tr> <td> <p>5. Professor não licenciado do 2º grau</p> </td> <td> <p>20,478</p> </td> </tr> <tr> <td> <p>6. Professor licenciatura plena</p> </td> <td> <p>25,773</p> </td> </tr> </tbody> </table>
+| CATEGORIA | VALOR HORA/AULA |
+| --- | --- |
+| 1. Regente Auxiliar (normalista) | 11,848 |
+| 2. Professor do 1º grau (nivel 1) | 13,853 |
+| 3. Professor não licenciado do 1º grau | 15,656 |
+| 4. Professor de licenciatura curta | 17,745 |
+| 5. Professor não licenciado do 2º grau | 20,478 |
+| 6. Professor licenciatura plena | 25,773 |
 
 B. ESPECIALISTAS
 
-<table> <tbody> <tr> <td> <p>CATEGORIA</p> </td> <td> <p>SALÁRIO</p> </td> </tr> <tr> <td> <p>1. Supervisor e Orientador Educacional com Licenciatura curta</p> </td> <td>  </td> </tr> <tr> <td> <p>a) regime de 40 horas semanais</p> </td> <td> <p>3.194,14</p> </td> </tr> <tr> <td> <p>b) regime de 20 horas semanais</p> </td> <td> <p>1.597,07</p> </td> </tr> <tr> <td> <p>2. Supervisor e Orientador Educacional com Licenciatura plena</p> </td> <td>  </td> </tr> <tr> <td> <p>a) regime de 40 horas semanais</p> </td> <td> <p>4.639,16</p> </td> </tr> <tr> <td> <p>b) regime de 20 horas semanais</p> </td> <td> <p>22.319,58</p> </td> </tr> </tbody> </table>
+| CATEGORIA | SALÁRIO |
+| --- | --- |
+| 1. Supervisor e Orientador Educacional com Licenciatura curta |  |
+| a) regime de 40 horas semanais | 3.194,14 |
+| b) regime de 20 horas semanais | 1.597,07 |
+| 2. Supervisor e Orientador Educacional com Licenciatura plena |  |
+| a) regime de 40 horas semanais | 4.639,16 |
+| b) regime de 20 horas semanais | 22.319,58 |
 
 TABELA DE HORA-AULA EXTRAORDINÁRIA/SUPLEMENTAR
 
-<table> <tbody> <tr> <td> <p>EFETIVOS (Professores e Especialistas)</p> </td> <td colspan="2"> <p>VALOR HORA/AULA</p> </td> <td>  </td> </tr> <tr> <td> <p>E - 1</p> </td> <td colspan="2"> <p>13,853</p> </td> <td>  </td> </tr> <tr> <td> <p>E - 2</p> </td> <td colspan="2"> <p>15,696</p> </td> <td>  </td> </tr> <tr> <td> <p>E - 3</p> </td> <td colspan="2"> <p>17,745</p> </td> <td>  </td> </tr> <tr> <td> <p>E - 4</p> </td> <td colspan="2"> <p>20,478</p> </td> <td>  </td> </tr> <tr> <td> <p>E - 5</p> </td> <td colspan="2"> <p>25,773</p> </td> <td>  </td> </tr> <tr> <td> <p>E - 6</p> </td> <td colspan="2"> <p>27,193</p> </td> <td>  </td> </tr> <tr> <td colspan="2"> <p>CONTRATADOS</p> </td> <td colspan="2"> <p>VALOR HORA/AULA</p> </td> </tr> <tr> <td colspan="2"> <p>1. Professor não licenciado de 1º grau</p> </td> <td colspan="2"> <p>15,696</p> </td> </tr> <tr> <td colspan="2"> <p>2. Professor de licenciatura curta</p> </td> <td colspan="2"> <p>17,745</p> </td> </tr> <tr> <td colspan="2"> <p>3. Professor não licenciado de 2º grau</p> </td> <td colspan="2"> <p>20,478</p> </td> </tr> <tr> <td colspan="2"> <p>4. Professor licenciatura plena</p> </td> <td colspan="2"> <p>25,773</p> </td> </tr> <tr> <td colspan="2"> <p>5. Supervisor e Orientador Educacional com licenciatura curta</p> </td> <td colspan="2"> <p>17,745</p> </td> </tr> <tr> <td colspan="2"> <p>6. Supervisor e Orientador Educacional com licenciatura plena</p> </td> <td colspan="2"> <p>25,773</p> </td> </tr>  <tr>     </tr>  </tbody> </table>
+<table>
+<tr><td>EFETIVOS (Professores e Especialistas)</td><td colspan="2">VALOR HORA/AULA</td><td></td></tr>
+<tr><td>E - 1</td><td colspan="2">13,853</td><td></td></tr>
+<tr><td>E - 2</td><td colspan="2">15,696</td><td></td></tr>
+<tr><td>E - 3</td><td colspan="2">17,745</td><td></td></tr>
+<tr><td>E - 4</td><td colspan="2">20,478</td><td></td></tr>
+<tr><td>E - 5</td><td colspan="2">25,773</td><td></td></tr>
+<tr><td>E - 6</td><td colspan="2">27,193</td><td></td></tr>
+<tr><td colspan="2">CONTRATADOS</td><td colspan="2">VALOR HORA/AULA</td></tr>
+<tr><td colspan="2">1. Professor não licenciado de 1º grau</td><td colspan="2">15,696</td></tr>
+<tr><td colspan="2">2. Professor de licenciatura curta</td><td colspan="2">17,745</td></tr>
+<tr><td colspan="2">3. Professor não licenciado de 2º grau</td><td colspan="2">20,478</td></tr>
+<tr><td colspan="2">4. Professor licenciatura plena</td><td colspan="2">25,773</td></tr>
+<tr><td colspan="2">5. Supervisor e Orientador Educacional com licenciatura curta</td><td colspan="2">17,745</td></tr>
+<tr><td colspan="2">6. Supervisor e Orientador Educacional com licenciatura plena</td><td colspan="2">25,773</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO I
 
@@ -58,10 +88,24 @@ TABELA SALARIAL – CONTRATADOS
 
 A. PROFESSORES
 
-<table> <tbody> <tr> <td> <p>CATEGORIA</p> </td> <td> <p>VALOR HORA/AULA</p> </td> </tr> <tr> <td> <p>1. Regente Auxiliar (normalista)</p> </td> <td> <p>11,848</p> </td> </tr> <tr> <td> <p>2. Professor do 1º grau (nível 1)</p> </td> <td> <p>13,853</p> </td> </tr> <tr> <td> <p>3. Professor não licenciado do 1º grau</p> </td> <td> <p>15,696</p> </td> </tr> <tr> <td> <p>4. Professor de licenciatura curta</p> </td> <td> <p>17,745</p> </td> </tr> <tr> <td> <p>5. Professor não licenciado do 2º grau</p> </td> <td> <p>20,478</p> </td> </tr> <tr> <td> <p>6. Professor licenciatura plena</p> </td> <td> <p>25,773</p> </td> </tr> </tbody> </table>
+| CATEGORIA | VALOR HORA/AULA |
+| --- | --- |
+| 1. Regente Auxiliar (normalista) | 11,848 |
+| 2. Professor do 1º grau (nível 1) | 13,853 |
+| 3. Professor não licenciado do 1º grau | 15,696 |
+| 4. Professor de licenciatura curta | 17,745 |
+| 5. Professor não licenciado do 2º grau | 20,478 |
+| 6. Professor licenciatura plena | 25,773 |
 
 B. ESPECIALISTAS
 
-<table> <tbody> <tr> <td> <p>CATEGORIA</p> </td> <td> <p>SALÁRIO</p> </td> </tr> <tr> <td> <p>1. Supervisor e Orientador Educacional com Licenciatura curta</p> </td> <td>  </td> </tr> <tr> <td> <p>a) regime de 40 horas semanais</p> </td> <td> <p>3.194,14</p> </td> </tr> <tr> <td> <p>b) regime de 20 horas semanais</p> </td> <td> <p>1.597,07</p> </td> </tr> <tr> <td> <p>2. Supervisor e Orientador Educacional com Licenciatura plena</p> </td> <td>  </td> </tr> <tr> <td> <p>a) regime de 40 horas semanais</p> </td> <td> <p>4.639,16</p> </td> </tr> <tr> <td> <p>b) regime de 20 horas semanais</p> </td> <td> <p>2.319,58</p> </td> </tr> </tbody> </table>
+| CATEGORIA | SALÁRIO |
+| --- | --- |
+| 1. Supervisor e Orientador Educacional com Licenciatura curta |  |
+| a) regime de 40 horas semanais | 3.194,14 |
+| b) regime de 20 horas semanais | 1.597,07 |
+| 2. Supervisor e Orientador Educacional com Licenciatura plena |  |
+| a) regime de 40 horas semanais | 4.639,16 |
+| b) regime de 20 horas semanais | 2.319,58 |
 
 REPUBLICADO POR TER SAÍDO COM INCORREÇÃO.

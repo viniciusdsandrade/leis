@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Teixeira de Freitas - Bahia<br> 			LOCALIDADE: Lote 15, Quadra T, Loteamento Arco Verde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>420.218,4440</p> 			</td> 			<td> 			<p>8.059.324,7850</p> 			</td> 			<td> 			<p>23º55'00"</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>420.219,2551</p> 			</td> 			<td> 			<p>8.059.326,6139</p> 			</td> 			<td> 			<p>113º52'58"</p> 			</td> 			<td> 			<p>49,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>420.264,5167</p> 			</td> 			<td> 			<p>8.059.306,5731</p> 			</td> 			<td> 			<p>203º52'57"</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>420.263,7070</p> 			</td> 			<td> 			<p>8.059.304,7444</p> 			</td> 			<td> 			<p>293º52'54"</p> 			</td> 			<td> 			<p>49,50</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 99,02m²<br> 			Perímetro: 103,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Teixeira de Freitas - Bahia<br>LOCALIDADE: Lote 15, Quadra T, Loteamento Arco Verde</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>420.218,4440</td><td>8.059.324,7850</td><td>23º55'00"</td><td>2,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>420.219,2551</td><td>8.059.326,6139</td><td>113º52'58"</td><td>49,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>420.264,5167</td><td>8.059.306,5731</td><td>203º52'57"</td><td>2,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>420.263,7070</td><td>8.059.304,7444</td><td>293º52'54"</td><td>49,50</td></tr>
+<tr><td colspan="6">Área: 99,02m²<br>Perímetro: 103,00m</td></tr>
+</table>

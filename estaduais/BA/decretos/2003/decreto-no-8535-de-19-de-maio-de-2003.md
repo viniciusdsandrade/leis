@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Campo Formoso</p>   </td>   <td>   <p>29, de 28 de abril de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Ibitiara</p>   </td>   <td>   <p>04, de 08 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Macaúbas</p>   </td>   <td>   <p>A08, de 08 de maio de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Santa Inês</p>   </td>   <td>   <p>014, de 07 de maio de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Campo Formoso | 29, de 28 de abril de 2003 |
+| Ibitiara | 04, de 08 de maio de 2003 |
+| Macaúbas | A08, de 08 de maio de 2003 |
+| Santa Inês | 014, de 07 de maio de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

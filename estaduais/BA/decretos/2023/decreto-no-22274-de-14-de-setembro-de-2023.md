@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			MÓVEL: Poço 02 <br> 			MUNICÍPIO: Jandaíra - BA<br> 			LOCALIDADE: Localidade do Japão, Distrito de Abadia (Entroncamento BA 099 / BA 396 - km 94,75)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>661.582,141</p> 			</td> 			<td> 			<p>8.721.347,397</p> 			</td> 			<td> 			<p>64º34'17"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>661.600,204</p> 			</td> 			<td> 			<p>8.721.355,985</p> 			</td> 			<td> 			<p>154º34'04"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>661.608,791</p> 			</td> 			<td> 			<p>8.721.337,927</p> 			</td> 			<td> 			<p>244º34'13"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>661.590,729</p> 			</td> 			<td> 			<p>8.721.329,339</p> 			</td> 			<td> 			<p>344º33'55"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>MÓVEL: Poço 02<br>MUNICÍPIO: Jandaíra - BA<br>LOCALIDADE: Localidade do Japão, Distrito de Abadia (Entroncamento BA 099 / BA 396 - km 94,75)</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>661.582,141</td><td>8.721.347,397</td><td>64º34'17"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>661.600,204</td><td>8.721.355,985</td><td>154º34'04"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>661.608,791</td><td>8.721.337,927</td><td>244º34'13"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>661.590,729</td><td>8.721.329,339</td><td>344º33'55"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

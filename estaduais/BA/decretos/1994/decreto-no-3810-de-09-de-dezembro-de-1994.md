@@ -22,15 +22,43 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Universidade Estadual de Feira de Santana - UEFS, o crédito suplementar no valor de R$176.200,00 (cento e setenta e seis mil e duzentos reais), a ser consignado às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR              (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.63</p>   </td>   <td>   <p>08440214.001</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>87.700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08440214.010</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>18.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08440214.012</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.331</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>57.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.327</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>176.200</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 11.63 | 08440214.001 | 3.1.00.00 | 87.700 |
+|  | 08440214.010 | 4.5.00.00 | 18.000 |
+|  | 08440214.012 | 3.4.00.00 | 3.000 |
+|  | 08442054.331 | 3.4.00.00 | 57.500 |
+|  | 08442054.327 | 3.4.00.00 | 10.000 |
+|  |  | TOTAL | 176.200 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.63</p>   </td>   <td>   <p>08440214.001</p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>87.700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08440214.010</p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>18.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08440214.012</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.331</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>40.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>17.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.327</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>10.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>176.200</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.63 | 08440214.001 | 3.1.90.11 | 00 | 87.700 |
+|  | 08440214.010 | 4.5.90.52 | 00 | 18.000 |
+|  | 08440214.012 | 3.4.90.30 | 00 | 3.000 |
+|  | 08442054.331 | 3.4.90.30 | 00 | 40.000 |
+|  |  | 3.4.90.36 | 00 | 17.500 |
+|  | 08442054.327 | 3.4.90.30 | 00 | 10.000 |
+|  |  |  | TOTAL | 176.200 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente da Entidade, às seguintes atividades:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.63</p>   </td>   <td>   <p>15824954.004</p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>80.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>7.200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08440214.005</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>18.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.328</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>13.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442054.344</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>13.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>14.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>16.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>176.200</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.63 | 15824954.004 | 3.1.90.01 | 00 | 80.500 |
+|  |  | 3.1.90.16 | 00 | 7.200 |
+|  | 08440214.005 | 3.4.90.92 | 00 | 3.000 |
+|  |  | 4.5.90.92 | 00 | 18.000 |
+|  | 08442054.328 | 3.4.90.30 | 00 | 1.000 |
+|  |  | 3.4.90.33 | 00 | 8.000 |
+|  |  | 3.4.90.36 | 00 | 2.500 |
+|  |  | 3.4.90.39 | 00 | 13.000 |
+|  | 08442054.344 | 3.4.90.30 | 00 | 13.000 |
+|  |  | 3.4.90.36 | 00 | 14.000 |
+|  |  | 3.4.90.39 | 00 | 16.000 |
+|  |  |  | TOTAL | 176.200 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação.
 

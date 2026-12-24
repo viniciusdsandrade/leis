@@ -40,4 +40,12 @@ PALÁCIO DO GOVERNO DO ESTADO, em 10 de julho de 1981.
 
 ## ANEXO I — Categoria acrescida aos Grupos Ocupacionais reestruturados pela Lei nº 3.601, de 16.06.80
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>GRUPO OCUPACIONAL</p> 			</td> 			<td> 			<p>CATEGORIA FUNCIONAL</p> 			</td> 			<td> 			<p>NÍVEL</p> 			</td> 			<td> 			<p>CLASSE</p> 			</td> 			<td> 			<p>V A L O R</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Outras Atividades de Nível Superior</p> 			</td> 			<td> 			<p>Consultor Técnico</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>15.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>16.000.00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>21.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>A</p> 			</td> 			<td> 			<p>24.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>B</p> 			</td> 			<td> 			<p>27.000.00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>C</p> 			</td> 			<td> 			<p>30.000.00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td>GRUPO OCUPACIONAL</td><td>CATEGORIA FUNCIONAL</td><td>NÍVEL</td><td>CLASSE</td><td>V A L O R</td></tr>
+<tr><td rowspan="2">Outras Atividades de Nível Superior</td><td>Consultor Técnico</td><td>1</td><td>A</td><td>15.000,00</td></tr>
+<tr><td></td><td></td><td>B</td><td>16.000.00</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td>21.000,00</td></tr>
+<tr><td></td><td></td><td>2</td><td>A</td><td>24.000,00</td></tr>
+<tr><td></td><td></td><td></td><td>B</td><td>27.000.00</td></tr>
+<tr><td></td><td></td><td></td><td>C</td><td>30.000.00</td></tr>
+</table>

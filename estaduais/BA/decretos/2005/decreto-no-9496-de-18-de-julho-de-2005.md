@@ -52,10 +52,45 @@ Secretário da Administração
 
 CRUZ DAS ALMAS
 
-<table>  <tr>   <td colspan="2">   <p>33ª CIRETRAN  CRUZ DAS ALMAS</p>   </td>  </tr>  <tr>   <td>   <p>1ª RETRAN:</p>   </td>   <td>   <p>CRUZ DAS ALMAS</p>   </td>  </tr>  <tr>   <td>   <p>Municípios</p>   </td>   <td>   <p>Cruz das Almas</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Sapeaçu</p>   </td>  </tr>  <tr>   <td>   <p>2ª RETRAN:</p>   </td>   <td>   <p>CONCEIÇÃO DE ALMEIDA</p>   </td>  </tr>  <tr>   <td>   <p>Municípios</p>   </td>   <td>   <p>Conceição de Almeida</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>São Felipe</p>   </td>  </tr>  <tr>   <td>   <p>3ª RETRAN:</p>   </td>   <td>   <p>CASTRO ALVES</p>   </td>  </tr>  <tr>   <td>   <p>Municípios</p>   </td>   <td>   <p>Castro Alves</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Santa Terezinha</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Itatim</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="2">33ª CIRETRAN CRUZ DAS ALMAS</td></tr>
+<tr><td>1ª RETRAN:</td><td>CRUZ DAS ALMAS</td></tr>
+<tr><td>Municípios</td><td>Cruz das Almas</td></tr>
+<tr><td></td><td>Sapeaçu</td></tr>
+<tr><td>2ª RETRAN:</td><td>CONCEIÇÃO DE ALMEIDA</td></tr>
+<tr><td>Municípios</td><td>Conceição de Almeida</td></tr>
+<tr><td></td><td>São Felipe</td></tr>
+<tr><td>3ª RETRAN:</td><td>CASTRO ALVES</td></tr>
+<tr><td>Municípios</td><td>Castro Alves</td></tr>
+<tr><td></td><td>Santa Terezinha</td></tr>
+<tr><td></td><td>Itatim</td></tr>
+</table>
 
 ## ANEXO II — COMPOSIÇÃO DA 11ª CIRETRAN
 
 SANTO ANTÔNIO DE JESUS
 
-<table>  <tr>   <td colspan="2">   <p>11ª CIRETRAN  SANTO ANTÔNIO DE JESUS</p>   </td>  </tr>  <tr>   <td>   <p>1ª RETRAN:</p>   </td>   <td>   <p>SANTO ANTÔNIO DE JESUS</p>   </td>  </tr>  <tr>   <td>   <p>Municípios</p>   </td>   <td>   <p>Santo Antônio de Jesus</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Dom Macedo Costa</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Varzêdo</p>   </td>  </tr>  <tr>   <td>   <p>2ª RETRAN:</p>   </td>   <td>   <p>ITAPARICA</p>   </td>  </tr>  <tr>   <td>   <p>Municípios</p>   </td>   <td>   <p>Itaparica</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Vera Cruz</p>   </td>  </tr>  <tr>   <td>   <p>3ª RETRAN:</p>   </td>   <td>   <p>NAZARÉ</p>   </td>  </tr>  <tr>   <td>   <p>Municípios</p>   </td>   <td>   <p>Nazaré</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Aratuípe</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Jaguaripe</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Muniz Ferreira</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Salinas das Margaridas</p>   </td>  </tr>  <tr>   <td>   <p>4ª RETRAN:</p>   </td>   <td>   <p>UBAÍRA</p>   </td>  </tr>  <tr>   <td>   <p>Municípios</p>   </td>   <td>   <p>Ubaíra</p>   </td>  </tr>  <tr>   <td>   <p>5ª RETRAN:</p>   </td>   <td>   <p>MUTUÍPE</p>   </td>  </tr>  <tr>   <td>   <p>Municípios</p>   </td>   <td>   <p>Mutuípe</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Jequiriçá</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Laje</p>   </td>  </tr>  <tr>   <td>   <p>6ª RETRAN:</p>   </td>   <td>   <p>RAFAEL JAMBEIRO</p>   </td>  </tr>  <tr>   <td>   <p>Municípios</p>   </td>   <td>   <p>Rafael Jambeiro</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="2">11ª CIRETRAN SANTO ANTÔNIO DE JESUS</td></tr>
+<tr><td>1ª RETRAN:</td><td>SANTO ANTÔNIO DE JESUS</td></tr>
+<tr><td>Municípios</td><td>Santo Antônio de Jesus</td></tr>
+<tr><td></td><td>Dom Macedo Costa</td></tr>
+<tr><td></td><td>Varzêdo</td></tr>
+<tr><td>2ª RETRAN:</td><td>ITAPARICA</td></tr>
+<tr><td>Municípios</td><td>Itaparica</td></tr>
+<tr><td></td><td>Vera Cruz</td></tr>
+<tr><td>3ª RETRAN:</td><td>NAZARÉ</td></tr>
+<tr><td>Municípios</td><td>Nazaré</td></tr>
+<tr><td></td><td>Aratuípe</td></tr>
+<tr><td></td><td>Jaguaripe</td></tr>
+<tr><td></td><td>Muniz Ferreira</td></tr>
+<tr><td></td><td>Salinas das Margaridas</td></tr>
+<tr><td>4ª RETRAN:</td><td>UBAÍRA</td></tr>
+<tr><td>Municípios</td><td>Ubaíra</td></tr>
+<tr><td>5ª RETRAN:</td><td>MUTUÍPE</td></tr>
+<tr><td>Municípios</td><td>Mutuípe</td></tr>
+<tr><td></td><td>Jequiriçá</td></tr>
+<tr><td></td><td>Laje</td></tr>
+<tr><td>6ª RETRAN:</td><td>RAFAEL JAMBEIRO</td></tr>
+<tr><td>Municípios</td><td>Rafael Jambeiro</td></tr>
+</table>

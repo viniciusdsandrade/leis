@@ -24,7 +24,16 @@ D E C R E T A
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente ao Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>13.02</p>   </td>   <td>   <p>03072172.010</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>80.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03070212.007</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>399.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03080302.416</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.575.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03090402.002</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>55.500</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03070212.003</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.415.172</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03070212.014</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.308.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>03080212.011</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>1.447.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>6.280.172</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 13.02 | 03072172.010 | 3.4.00.00 | 80.000 |
+|  | 03070212.007 | 4.5.00.00 | 399.500 |
+|  | 03080302.416 | 3.4.00.00 | 1.575.000 |
+|  | 03090402.002 | 3.4.00.00 | 55.500 |
+|  | 03070212.003 | 3.4.00.00 | 1.415.172 |
+|  | 03070212.014 | 3.4.00.00 | 1.308.000 |
+|  | 03080212.011 | 3.4.00.00 | 1.447.000 |
+|  |  | TOTAL | 6.280.172 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta de recursos oriundos do excesso de arrecadação do Estado, no corrente exercício, conforme demonstrado no Processo nº 28.515/95 - SEPLANTEC.
 

@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Caixa de Passagem<br> 			MUNICÍPIO: Capim Grosso - Bahia<br> 			LOCALIDADE: Quadra 17, Loteamento Tuiuiu, km 02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>388.644,927</p> 			</td> 			<td> 			<p>8.744.939,213</p> 			</td> 			<td> 			<p>115°28'39"</p> 			</td> 			<td> 			<p>13,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>388.657,114</p> 			</td> 			<td> 			<p>8.744.933,406</p> 			</td> 			<td> 			<p>205°52'05"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>388.652,751</p> 			</td> 			<td> 			<p>8.744.924,408</p> 			</td> 			<td> 			<p>295°28'39"</p> 			</td> 			<td> 			<p>13,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>388.640,564</p> 			</td> 			<td> 			<p>8.744.930,215</p> 			</td> 			<td> 			<p>25°52'05"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 134,99m²<br> 			Perímetro 47,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Caixa de Passagem<br>MUNICÍPIO: Capim Grosso - Bahia<br>LOCALIDADE: Quadra 17, Loteamento Tuiuiu, km 02</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>388.644,927</td><td>8.744.939,213</td><td>115°28'39"</td><td>13,50</td></tr>
+<tr><td>V2</td><td>V3</td><td>388.657,114</td><td>8.744.933,406</td><td>205°52'05"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>388.652,751</td><td>8.744.924,408</td><td>295°28'39"</td><td>13,50</td></tr>
+<tr><td>V4</td><td>V1</td><td>388.640,564</td><td>8.744.930,215</td><td>25°52'05"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área: 134,99m²<br>Perímetro 47,00m</td></tr>
+</table>

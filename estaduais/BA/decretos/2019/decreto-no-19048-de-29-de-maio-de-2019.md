@@ -44,4 +44,22 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação
 
-<table> <tbody> <tr> <td colspan="5"> <p>ANEXO ÚNICO<br> OBJETO: UNIDADE ESCOLAR BAIRRO DE VILA CANÁRIA<br> ÁREA: 10.695,23m²<br> LOCALIDADE: RUA DIREITA DO YPIRANGA, S/N, VILA CANÁRIA<br> MUNICÍPIO: SALVADOR</p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord.Norte</p> </td> <td> <p>Coord.Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância  </p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>(m)</p> </td> <td> <p>(m)</p> </td> <td> <p></p> </td> <td> <p>(m)</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>8.572.461,430</p> </td> <td> <p>560.345,080</p> </td> <td> <p>0°47'28,78"</p> </td> <td> <p>3,62</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>8.572.465,050</p> </td> <td> <p>560.345,130</p> </td> <td> <p>45°09'14,26"</p> </td> <td> <p>135,94</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>8.572.560,916</p> </td> <td> <p>560.441,513</p> </td> <td> <p>133°56'10,08"</p> </td> <td> <p>40,22</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>8.572.533,006</p> </td> <td> <p>560.470,479</p> </td> <td> <p>191°01'46,00"</p> </td> <td> <p>25,45</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>8.572.508,029</p> </td> <td> <p>560.465,611</p> </td> <td> <p>148°30'45,18"</p> </td> <td> <p>19,86</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>8.572.491,096</p> </td> <td> <p>560.475,982</p> </td> <td> <p>191°25'37,83"</p> </td> <td> <p>20,30</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>8.572.471,199</p> </td> <td> <p>560.471,961</p> </td> <td> <p>199°02'17,08"</p> </td> <td> <p>31,80</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>8.572.441,142</p> </td> <td> <p>560.461,589</p> </td> <td> <p>175°00'22,55"</p> </td> <td> <p>21,88</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>8.572.419,341</p> </td> <td> <p>560.463,494</p> </td> <td> <p>289°49'01,73"</p> </td> <td> <p>24,97</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>8.572.427,807</p> </td> <td> <p>560.439,999</p> </td> <td> <p>236°39'32,46"</p> </td> <td> <p>19,26</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>8.572.417,224</p> </td> <td> <p>560.423,912</p> </td> <td> <p>279°30'38,47"</p> </td> <td> <p>22,90</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>8.572.421,009</p> </td> <td> <p>560.401,323</p> </td> <td> <p>350°31'14,89"</p> </td> <td> <p>15,69</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>8.572.436,480</p> </td> <td> <p>560.398,740</p> </td> <td> <p>294°56'12,33"</p> </td> <td> <p>59,18</p> </td> </tr> <tr> <td colspan="5"> <p>Área: 10.695,23m²<br> Perímetro: 441,07m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>OBJETO: UNIDADE ESCOLAR BAIRRO DE VILA CANÁRIA<br>ÁREA: 10.695,23m²<br>LOCALIDADE: RUA DIREITA DO YPIRANGA, S/N, VILA CANÁRIA<br>MUNICÍPIO: SALVADOR</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte</td><td>Coord.Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td><td></td><td>(m)</td></tr>
+<tr><td>1</td><td>8.572.461,430</td><td>560.345,080</td><td>0°47'28,78"</td><td>3,62</td></tr>
+<tr><td>2</td><td>8.572.465,050</td><td>560.345,130</td><td>45°09'14,26"</td><td>135,94</td></tr>
+<tr><td>3</td><td>8.572.560,916</td><td>560.441,513</td><td>133°56'10,08"</td><td>40,22</td></tr>
+<tr><td>4</td><td>8.572.533,006</td><td>560.470,479</td><td>191°01'46,00"</td><td>25,45</td></tr>
+<tr><td>5</td><td>8.572.508,029</td><td>560.465,611</td><td>148°30'45,18"</td><td>19,86</td></tr>
+<tr><td>6</td><td>8.572.491,096</td><td>560.475,982</td><td>191°25'37,83"</td><td>20,30</td></tr>
+<tr><td>7</td><td>8.572.471,199</td><td>560.471,961</td><td>199°02'17,08"</td><td>31,80</td></tr>
+<tr><td>8</td><td>8.572.441,142</td><td>560.461,589</td><td>175°00'22,55"</td><td>21,88</td></tr>
+<tr><td>9</td><td>8.572.419,341</td><td>560.463,494</td><td>289°49'01,73"</td><td>24,97</td></tr>
+<tr><td>10</td><td>8.572.427,807</td><td>560.439,999</td><td>236°39'32,46"</td><td>19,26</td></tr>
+<tr><td>11</td><td>8.572.417,224</td><td>560.423,912</td><td>279°30'38,47"</td><td>22,90</td></tr>
+<tr><td>12</td><td>8.572.421,009</td><td>560.401,323</td><td>350°31'14,89"</td><td>15,69</td></tr>
+<tr><td>13</td><td>8.572.436,480</td><td>560.398,740</td><td>294°56'12,33"</td><td>59,18</td></tr>
+<tr><td colspan="5">Área: 10.695,23m²<br>Perímetro: 441,07m</td></tr>
+</table>

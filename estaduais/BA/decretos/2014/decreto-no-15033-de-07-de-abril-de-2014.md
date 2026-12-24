@@ -46,12 +46,46 @@ ANEXO ÚNICO
 
 PARTE 01
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td colspan="2"> <p>COORDENADAS</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>LATITUDE</p> </td> <td> <p>LONGITUDE</p> </td> </tr> <tr> <td> <p>B01</p> </td> <td> <p>8.428.095,00m S</p> </td> <td> <p>742.789,00m E</p> </td> </tr> <tr> <td> <p>B02</p> </td> <td> <p>8.428.181,00m S</p> </td> <td> <p>742.633,00m E</p> </td> </tr> <tr> <td> <p>B03</p> </td> <td> <p>8.428.119,00m S</p> </td> <td> <p>742.615,00m E</p> </td> </tr> <tr> <td> <p>B04</p> </td> <td> <p>8.428.069,00m S</p> </td> <td> <p>742.711,00m E</p> </td> </tr> <tr> <td> <p>B05</p> </td> <td> <p>8.428.003,00m S</p> </td> <td> <p>742.756,00m E</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>PONTOS</td><td colspan="2">COORDENADAS</td></tr>
+<tr><td></td><td>LATITUDE</td><td>LONGITUDE</td></tr>
+<tr><td>B01</td><td>8.428.095,00m S</td><td>742.789,00m E</td></tr>
+<tr><td>B02</td><td>8.428.181,00m S</td><td>742.633,00m E</td></tr>
+<tr><td>B03</td><td>8.428.119,00m S</td><td>742.615,00m E</td></tr>
+<tr><td>B04</td><td>8.428.069,00m S</td><td>742.711,00m E</td></tr>
+<tr><td>B05</td><td>8.428.003,00m S</td><td>742.756,00m E</td></tr>
+</table>
 
 PARTE 02
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td colspan="2"> <p>COORDENADAS</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>LATITUDE</p> </td> <td> <p>LONGITUDE</p> </td> </tr> <tr> <td> <p>C01</p> </td> <td> <p>8.427.921,00m S</p> </td> <td> <p>742.714,00m E</p> </td> </tr> <tr> <td> <p>C02</p> </td> <td> <p>8.427.671,00m S</p> </td> <td> <p>743.204,00m E</p> </td> </tr> <tr> <td> <p>C03</p> </td> <td> <p>8.427.785,00m S</p> </td> <td> <p>743.325,00m E</p> </td> </tr> <tr> <td> <p>C04</p> </td> <td> <p>8.427.874,00m S</p> </td> <td> <p>743.382,00m E</p> </td> </tr> <tr> <td> <p>C05</p> </td> <td> <p>8.428.044,00m S</p> </td> <td> <p>743.025,00m E</p> </td> </tr> <tr> <td> <p>C06</p> </td> <td> <p>8.427.984,00m S</p> </td> <td> <p>742.995,00m E</p> </td> </tr> <tr> <td> <p>C07</p> </td> <td> <p>8.427.998,00m S</p> </td> <td> <p>742.968,00m E</p> </td> </tr> <tr> <td> <p>C08</p> </td> <td> <p>8.427.923,00m S</p> </td> <td> <p>742.932,00m E</p> </td> </tr> <tr> <td> <p>C09</p> </td> <td> <p>8.428.003,00m S</p> </td> <td> <p>742.756,00m E</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>PONTOS</td><td colspan="2">COORDENADAS</td></tr>
+<tr><td></td><td>LATITUDE</td><td>LONGITUDE</td></tr>
+<tr><td>C01</td><td>8.427.921,00m S</td><td>742.714,00m E</td></tr>
+<tr><td>C02</td><td>8.427.671,00m S</td><td>743.204,00m E</td></tr>
+<tr><td>C03</td><td>8.427.785,00m S</td><td>743.325,00m E</td></tr>
+<tr><td>C04</td><td>8.427.874,00m S</td><td>743.382,00m E</td></tr>
+<tr><td>C05</td><td>8.428.044,00m S</td><td>743.025,00m E</td></tr>
+<tr><td>C06</td><td>8.427.984,00m S</td><td>742.995,00m E</td></tr>
+<tr><td>C07</td><td>8.427.998,00m S</td><td>742.968,00m E</td></tr>
+<tr><td>C08</td><td>8.427.923,00m S</td><td>742.932,00m E</td></tr>
+<tr><td>C09</td><td>8.428.003,00m S</td><td>742.756,00m E</td></tr>
+</table>
 
 PARTE 03
 
-<table> <tbody> <tr> <td> <p>PONTOS</p> </td> <td colspan="2"> <p>COORDENADAS</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p>LATITUDE</p> </td> <td> <p>LONGITUDE</p> </td> </tr> <tr> <td> <p>D01</p> </td> <td> <p>8.427.536,00m S</p> </td> <td> <p>744.105,00m E</p> </td> </tr> <tr> <td> <p>D02</p> </td> <td> <p>8.427.041,00m S</p> </td> <td> <p>745.157,00m E</p> </td> </tr> <tr> <td> <p>D03</p> </td> <td> <p>8.427.557,00m S</p> </td> <td> <p>745.255,00m E</p> </td> </tr> <tr> <td> <p>D04</p> </td> <td> <p>8.428.692,00m S</p> </td> <td> <p>742.828,00m E</p> </td> </tr> <tr> <td> <p>D05</p> </td> <td> <p>8.428.705,00m S</p> </td> <td> <p>742.648,00m E</p> </td> </tr> <tr> <td> <p>D06</p> </td> <td> <p>8.428.796,00m S</p> </td> <td> <p>742.438,00m E</p> </td> </tr> <tr> <td> <p>D07</p> </td> <td> <p>8.428.906,00m S</p> </td> <td> <p>742.276,00m E</p> </td> </tr> <tr> <td> <p>D08</p> </td> <td> <p>8.428.827,00m S</p> </td> <td> <p>742.181,00m E</p> </td> </tr> <tr> <td> <p>D09</p> </td> <td> <p>8.428.804,00m S</p> </td> <td> <p>742.179,00m E</p> </td> </tr> <tr> <td> <p>D10</p> </td> <td> <p>8.428.728,00m S</p> </td> <td> <p>742.092,00m E</p> </td> </tr> <tr> <td> <p>D11</p> </td> <td> <p>8.427.729,00m S</p> </td> <td> <p>744.201,00m E</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>PONTOS</td><td colspan="2">COORDENADAS</td></tr>
+<tr><td></td><td>LATITUDE</td><td>LONGITUDE</td></tr>
+<tr><td>D01</td><td>8.427.536,00m S</td><td>744.105,00m E</td></tr>
+<tr><td>D02</td><td>8.427.041,00m S</td><td>745.157,00m E</td></tr>
+<tr><td>D03</td><td>8.427.557,00m S</td><td>745.255,00m E</td></tr>
+<tr><td>D04</td><td>8.428.692,00m S</td><td>742.828,00m E</td></tr>
+<tr><td>D05</td><td>8.428.705,00m S</td><td>742.648,00m E</td></tr>
+<tr><td>D06</td><td>8.428.796,00m S</td><td>742.438,00m E</td></tr>
+<tr><td>D07</td><td>8.428.906,00m S</td><td>742.276,00m E</td></tr>
+<tr><td>D08</td><td>8.428.827,00m S</td><td>742.181,00m E</td></tr>
+<tr><td>D09</td><td>8.428.804,00m S</td><td>742.179,00m E</td></tr>
+<tr><td>D10</td><td>8.428.728,00m S</td><td>742.092,00m E</td></tr>
+<tr><td>D11</td><td>8.427.729,00m S</td><td>744.201,00m E</td></tr>
+</table>

@@ -410,32 +410,56 @@ Nível 2 ...............................................1,50.
 
 **PROFESSOR 25 HORAS**
 
-<table> <tbody> <tr> <td>   <p><br></p> </td> <td>   <p><strong>A</strong></p> </td> <td>   <p><strong>B</strong></p> </td> <td>   <p><strong>C</strong></p> </td> <td>   <p><strong>D</strong></p> </td> <td>   <p><strong>E</strong></p> </td> <td>   <p><strong>F</strong></p> </td> </tr> <tr> <td>   <p><strong>P1</strong></p> </td> <td>   <p>450,00</p> </td> <td>   <p>495,00</p> </td> <td>   <p>540,00</p> </td> <td>   <p>585,00</p> </td> <td>   <p>630,00</p> </td> <td>   <p>675,00</p> </td> </tr> <tr> <td>   <p><strong>P2</strong></p> </td> <td>   <p>675,00</p> </td> <td>   <p>742,00</p> </td> <td>   <p>810,00</p> </td> <td>   <p>877,50</p> </td> <td>   <p>945,00</p> </td> <td>   <p>1.012,50</p> </td> </tr> <tr> <td>   <p><strong>P3</strong></p> </td> <td>   <p>742,50</p> </td> <td>   <p>816,75</p> </td> <td>   <p>891,00</p> </td> <td>   <p>965,25</p> </td> <td>   <p>1.039,05</p> </td> <td>   <p>1.113,75</p> </td> </tr> </tbody> </table>
+|  | **A** | **B** | **C** | **D** | **E** | **F** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **P1** | 450,00 | 495,00 | 540,00 | 585,00 | 630,00 | 675,00 |
+| **P2** | 675,00 | 742,00 | 810,00 | 877,50 | 945,00 | 1.012,50 |
+| **P3** | 742,50 | 816,75 | 891,00 | 965,25 | 1.039,05 | 1.113,75 |
 
 **PROFESSOR 40 HORAS**
 
-<table> <tbody> <tr> <td>   <p><br></p> </td> <td>   <p><strong>A</strong></p> </td> <td>   <p><strong>B</strong></p> </td> <td>   <p><strong>C</strong></p> </td> <td>   <p><strong>D</strong></p> </td> <td>   <p><strong>E</strong></p> </td> <td>   <p><strong>F</strong></p> </td> </tr> <tr> <td>   <p><strong>P1</strong></p> </td> <td>   <p>720,00</p> </td> <td>   <p>792,00</p> </td> <td>   <p>864,00</p> </td> <td>   <p>936,00</p> </td> <td>   <p>1.008,00</p> </td> <td>   <p>1.080,00</p> </td> </tr> <tr> <td>   <p><strong>P2</strong></p> </td> <td>   <p>1.080,00</p> </td> <td>   <p>1.188,00</p> </td> <td>   <p>1.296,00</p> </td> <td>   <p>1.404,00</p> </td> <td>   <p>1.512,00</p> </td> <td>   <p>1.620,00</p> </td> </tr> <tr> <td>   <p><strong>P3</strong></p> </td> <td>   <p>1.188,00</p> </td> <td>   <p>1.306,00</p> </td> <td>   <p>1.425,60</p> </td> <td>   <p>1.544,40</p> </td> <td>   <p>1.663,20</p> </td> <td>   <p>1.782,00</p> </td> </tr> </tbody> </table>
+|  | **A** | **B** | **C** | **D** | **E** | **F** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **P1** | 720,00 | 792,00 | 864,00 | 936,00 | 1.008,00 | 1.080,00 |
+| **P2** | 1.080,00 | 1.188,00 | 1.296,00 | 1.404,00 | 1.512,00 | 1.620,00 |
+| **P3** | 1.188,00 | 1.306,00 | 1.425,60 | 1.544,40 | 1.663,20 | 1.782,00 |
 
 **QUADRO EM EXTINÇÃO - PROFESSOR LICENCIATURA CURTA - 25 HORAS**
 
-<table> <tbody> <tr> <td>   <p><br></p> </td> <td>   <p><strong>A</strong></p> </td> <td>   <p><strong>B</strong></p> </td> <td>   <p><strong>C</strong></p> </td> <td>   <p><strong>D</strong></p> </td> <td>   <p><strong>E</strong></p> </td> <td>   <p><strong>F</strong></p> </td> </tr> <tr> <td>   <p><strong>PE3</strong></p> </td> <td>   <p>495,00</p> </td> <td>   <p>544,50</p> </td> <td>   <p>594,00</p> </td> <td>   <p>643,50</p> </td> <td>   <p>693,00</p> </td> <td>   <p>742,00</p> </td> </tr> </tbody> </table>
+|  | **A** | **B** | **C** | **D** | **E** | **F** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **PE3** | 495,00 | 544,50 | 594,00 | 643,50 | 693,00 | 742,00 |
 
 **A N E X O II**
 
 **TABELA SALARIAL DOS PROFISSIONAIS DE APOIO ADMINISTRATIVO EDUCACIONAL - 25 HORAS**
 
-<table> <tbody> <tr> <td>   <p><strong>25 HORAS</strong></p> </td> <td>   <p><strong>A</strong></p> </td> <td>   <p><strong>B</strong></p> </td> <td>   <p><strong>C</strong></p> </td> <td>   <p><strong>D</strong></p> </td> <td>   <p><strong>E</strong></p> </td> <td>   <p><strong>F</strong></p> </td> </tr> <tr> <td>   <p><strong>N-I</strong></p> </td> <td>   <p>250,00</p> </td> <td>   <p>275,00</p> </td> <td>   <p>300,00</p> </td> <td>   <p>325,00</p> </td> <td>   <p>350,00</p> </td> <td>   <p>375,00</p> </td> </tr> <tr> <td>   <p><strong>N-II</strong></p> </td> <td>   <p>275,00</p> </td> <td>   <p>302,50</p> </td> <td>   <p>330,00</p> </td> <td>   <p>357,50</p> </td> <td>   <p>385,00</p> </td> <td>   <p>412,50</p> </td> </tr> <tr> <td>   <p><strong>N-III</strong></p> </td> <td>   <p>300,00</p> </td> <td>   <p>330,00</p> </td> <td>   <p>360,00</p> </td> <td>   <p>390,00</p> </td> <td>   <p>420,00</p> </td> <td>   <p>450,00</p> </td> </tr> </tbody> </table>
+| **25 HORAS** | **A** | **B** | **C** | **D** | **E** | **F** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **N-I** | 250,00 | 275,00 | 300,00 | 325,00 | 350,00 | 375,00 |
+| **N-II** | 275,00 | 302,50 | 330,00 | 357,50 | 385,00 | 412,50 |
+| **N-III** | 300,00 | 330,00 | 360,00 | 390,00 | 420,00 | 450,00 |
 
 **TABELA SALARIAL DOS PROFISSIONAIS DE APOIO**
 
 **ADMINISTRATIVO EDUCACIONAL** - **40 HORAS**
 
-<table> <tbody> <tr> <td>   <p><strong>40 HORAS</strong></p> </td> <td>   <p><strong>A</strong></p> </td> <td>   <p><strong>B</strong></p> </td> <td>   <p><strong>C</strong></p> </td> <td>   <p><strong>D</strong></p> </td> <td>   <p><strong>E</strong></p> </td> <td>   <p><strong>F</strong></p> </td> </tr> <tr> <td>   <p><strong>N-I</strong></p> </td> <td>   <p>400,00</p> </td> <td>   <p>440,00</p> </td> <td>   <p>480,00</p> </td> <td>   <p>520,00</p> </td> <td>   <p>560,00</p> </td> <td>   <p>600,00</p> </td> </tr> <tr> <td>   <p><strong>N-II</strong></p> </td> <td>   <p>440,00</p> </td> <td>   <p>484,00</p> </td> <td>   <p>528,00</p> </td> <td>   <p>572,00</p> </td> <td>   <p>616,00</p> </td> <td>   <p>660,00</p> </td> </tr> <tr> <td>   <p><strong>N-III</strong></p> </td> <td>   <p>480,00</p> </td> <td>   <p>528,00</p> </td> <td>   <p>576,00</p> </td> <td>   <p>624,00</p> </td> <td>   <p>672,00</p> </td> <td>   <p>720,00</p> </td> </tr> </tbody> </table>
+| **40 HORAS** | **A** | **B** | **C** | **D** | **E** | **F** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **N-I** | 400,00 | 440,00 | 480,00 | 520,00 | 560,00 | 600,00 |
+| **N-II** | 440,00 | 484,00 | 528,00 | 572,00 | 616,00 | 660,00 |
+| **N-III** | 480,00 | 528,00 | 576,00 | 624,00 | 672,00 | 720,00 |
 
 **TABELA SALARIAL DO TÉCNICO-ADMINISTRATIVO EDUCACIONAL** - **25 HORAS**
 
-<table> <tbody> <tr> <td>   <p><strong>25 HORAS</strong></p> </td> <td>   <p><strong>A</strong></p> </td> <td>   <p><strong>B</strong></p> </td> <td>   <p><strong>C</strong></p> </td> <td>   <p><strong>D</strong></p> </td> <td>   <p><strong>E</strong></p> </td> <td>   <p><strong>F</strong></p> </td> </tr> <tr> <td>   <p><strong>N-I</strong></p> </td> <td>   <p>350,00</p> </td> <td>   <p>385,00</p> </td> <td>   <p>420,00</p> </td> <td>   <p>455,00</p> </td> <td>   <p>490,00</p> </td> <td>   <p>525,00</p> </td> </tr> <tr> <td>   <p><strong>N-II</strong></p> </td> <td>   <p>525,00</p> </td> <td>   <p>577,50</p> </td> <td>   <p>630,00</p> </td> <td>   <p>682,00</p> </td> <td>   <p>735,00</p> </td> <td>   <p>787,50</p> </td> </tr> </tbody> </table>
+| **25 HORAS** | **A** | **B** | **C** | **D** | **E** | **F** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **N-I** | 350,00 | 385,00 | 420,00 | 455,00 | 490,00 | 525,00 |
+| **N-II** | 525,00 | 577,50 | 630,00 | 682,00 | 735,00 | 787,50 |
 
 **TABELA SALARIAL DO TÉCNICO-ADMINISTRATIVO EDUCACIONAL**- **40 HORAS**
 
-<table> <tbody> <tr> <td>   <p><strong>40 HORAS</strong></p> </td> <td>   <p><strong>A</strong></p> </td> <td>   <p><strong>B</strong></p> </td> <td>   <p><strong>C</strong></p> </td> <td>   <p><strong>D</strong></p> </td> <td>   <p><strong>E</strong></p> </td> <td>   <p><strong>F</strong></p> </td> </tr> <tr> <td>   <p><strong>N-I</strong></p> </td> <td>   <p>560,00</p> </td> <td>   <p>616,00</p> </td> <td>   <p>672,00</p> </td> <td>   <p>728,00</p> </td> <td>   <p>784,00</p> </td> <td>   <p>840,00</p> </td> </tr> <tr> <td>   <p><strong>N-II</strong></p> </td> <td>   <p>840,00</p> </td> <td>   <p>985,60</p> </td> <td>   <p>1.003,20</p> </td> <td>   <p>1.164,80</p> </td> <td>   <p>1.254,40</p> </td> <td>   <p>1.344,00</p> </td> </tr> </tbody> </table>
+| **40 HORAS** | **A** | **B** | **C** | **D** | **E** | **F** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **N-I** | 560,00 | 616,00 | 672,00 | 728,00 | 784,00 | 840,00 |
+| **N-II** | 840,00 | 985,60 | 1.003,20 | 1.164,80 | 1.254,40 | 1.344,00 |

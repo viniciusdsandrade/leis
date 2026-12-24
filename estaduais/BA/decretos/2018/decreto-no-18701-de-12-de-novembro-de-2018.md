@@ -42,4 +42,14 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO ÚNICO<br> Cálculo Analítico de Área. Azimute. Coordenadas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Itaberaba - Bahia<br> LOCAL: Travessa Rua B, Nº 41, Conjunto RM</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.613.088,017</p> </td> <td> <p>358.449,587</p> </td> <td> <p>119°09'37"</p> </td> <td> <p>51,385</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.613.049,142</p> </td> <td> <p>358.483,190</p> </td> <td> <p>116°17'54"</p> </td> <td> <p>81,678</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.613.012,955</p> </td> <td> <p>358.556,414</p> </td> <td> <p>26°17'47"</p> </td> <td> <p>5,000</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V5</p> </td> <td> <p>8.613.017,437</p> </td> <td> <p>358.558,629</p> </td> <td> <p>296°17'58"</p> </td> <td> <p>80,667</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.613.053,177</p> </td> <td> <p>358.486,312</p> </td> <td> <p>319°09'34"</p> </td> <td> <p>50,374</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V1</p> </td> <td> <p>8.613.091,287</p> </td> <td> <p>358.453,369</p> </td> <td> <p>229°09'52"</p> </td> <td> <p>5,000</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 660,26m²<br> Perímetro: 274,10m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itaberaba - Bahia<br>LOCAL: Travessa Rua B, Nº 41, Conjunto RM</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.613.088,017</td><td>358.449,587</td><td>119°09'37"</td><td>51,385</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.613.049,142</td><td>358.483,190</td><td>116°17'54"</td><td>81,678</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.613.012,955</td><td>358.556,414</td><td>26°17'47"</td><td>5,000</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.613.017,437</td><td>358.558,629</td><td>296°17'58"</td><td>80,667</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.613.053,177</td><td>358.486,312</td><td>319°09'34"</td><td>50,374</td></tr>
+<tr><td>V6</td><td>V1</td><td>8.613.091,287</td><td>358.453,369</td><td>229°09'52"</td><td>5,000</td></tr>
+<tr><td colspan="6">Área Total: 660,26m²<br>Perímetro: 274,10m</td></tr>
+</table>

@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - RED-50m³<br> 			Programa: SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA <br> 			Município: TUCANO    <br> 			Localidade: ALTO                                 UF: Bahia<br> 			Datum: Sirgas 2000                     <br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8777439.52</p> 			</td> 			<td> 			<p>509140.54</p> 			</td> 			<td> 			<p>90°50'14"</p> 			</td> 			<td> 			<p>13,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8777439.33</p> 			</td> 			<td> 			<p>509153.54</p> 			</td> 			<td> 			<p>180°50'25"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8777424.33</p> 			</td> 			<td> 			<p>509153.32</p> 			</td> 			<td> 			<p>270°50'17"</p> 			</td> 			<td> 			<p>13,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8777424.52</p> 			</td> 			<td> 			<p>509140.33</p> 			</td> 			<td> 			<p>0°48'08"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 56,00m<br> 			Área Total: 195,00m² - 0,0195ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO - RED-50m³<br>Programa: SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br>Município: TUCANO<br>Localidade: ALTO UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8777439.52</td><td>509140.54</td><td>90°50'14"</td><td>13,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8777439.33</td><td>509153.54</td><td>180°50'25"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8777424.33</td><td>509153.32</td><td>270°50'17"</td><td>13,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8777424.52</td><td>509140.33</td><td>0°48'08"</td><td>15,00</td></tr>
+<tr><td colspan="6">Perímetro: 56,00m<br>Área Total: 195,00m² - 0,0195ha</td></tr>
+</table>

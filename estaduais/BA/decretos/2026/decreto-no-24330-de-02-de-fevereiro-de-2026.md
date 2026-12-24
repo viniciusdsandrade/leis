@@ -45,4 +45,24 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>446.636,62</p> 			</td> 			<td> 			<p>8.479.854,94</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>446.666,58</p> 			</td> 			<td> 			<p>8.479.860,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>446.718,88</p> 			</td> 			<td> 			<p>8.479.861,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>446.718,38</p> 			</td> 			<td> 			<p>8.479.876,77</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>446.730,56</p> 			</td> 			<td> 			<p>8.479.878,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>446.727,52</p> 			</td> 			<td> 			<p>8.479.899,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>446.827,04</p> 			</td> 			<td> 			<p>8.479.912,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>446.836,69</p> 			</td> 			<td> 			<p>8.479.878,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>446.797,97</p> 			</td> 			<td> 			<p>8.479.774,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>446.832,27</p> 			</td> 			<td> 			<p>8.479.764,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>446.782,91</p> 			</td> 			<td> 			<p>8.479.593,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>446.709,78</p> 			</td> 			<td> 			<p>8.479.603,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>446.731,75</p> 			</td> 			<td> 			<p>8.479.749,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>446.731,58</p> 			</td> 			<td> 			<p>8.479.790,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>446.729,55</p> 			</td> 			<td> 			<p>8.479.830,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>446.648,30</p> 			</td> 			<td> 			<p>8.479.820,92</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>446.636,62</td><td>8.479.854,94</td></tr>
+<tr><td>2</td><td>446.666,58</td><td>8.479.860,52</td></tr>
+<tr><td>3</td><td>446.718,88</td><td>8.479.861,03</td></tr>
+<tr><td>4</td><td>446.718,38</td><td>8.479.876,77</td></tr>
+<tr><td>5</td><td>446.730,56</td><td>8.479.878,80</td></tr>
+<tr><td>6</td><td>446.727,52</td><td>8.479.899,12</td></tr>
+<tr><td>7</td><td>446.827,04</td><td>8.479.912,83</td></tr>
+<tr><td>8</td><td>446.836,69</td><td>8.479.878,30</td></tr>
+<tr><td>9</td><td>446.797,97</td><td>8.479.774,78</td></tr>
+<tr><td>10</td><td>446.832,27</td><td>8.479.764,95</td></tr>
+<tr><td>11</td><td>446.782,91</td><td>8.479.593,17</td></tr>
+<tr><td>12</td><td>446.709,78</td><td>8.479.603,46</td></tr>
+<tr><td>13</td><td>446.731,75</td><td>8.479.749,64</td></tr>
+<tr><td>14</td><td>446.731,58</td><td>8.479.790,96</td></tr>
+<tr><td>15</td><td>446.729,55</td><td>8.479.830,56</td></tr>
+<tr><td>16</td><td>446.648,30</td><td>8.479.820,92</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

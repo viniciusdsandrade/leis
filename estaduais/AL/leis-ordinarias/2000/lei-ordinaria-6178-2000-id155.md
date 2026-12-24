@@ -207,7 +207,17 @@ Governador
 
 **Auditoria Geral do Estado – Quadro de Cargos e Funções de Confiança**
 
-<table>   <tbody>     <tr>       <td>         <p><strong>CARGO / FUNÇÃO</strong></p>       </td>       <td>         <p><strong>NÍVEL</strong></p>       </td>       <td>         <p><strong>QUANTITATIVO</strong></p>       </td>       <td>         <p><strong>VALOR UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>AUDITOR-GERAL DO ESTADO</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>6.000,00</p>       </td>     </tr>     <tr>       <td>         <p>CHEFE DE GABINETE</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>DIRETOR TÉCNICO</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>DIRETOR DE ADMINISTRAÇÃO E FINANÇAS</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>COORDENADOR TÉCNICO</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>ASSESSOR TÉCNICO</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>SECRETÁRIA DE GABINETE</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>ASSESSOR</p>       </td>       <td>         <p>AI-1</p>       </td>       <td>         <p>06</p>       </td>       <td>         <p>   350,00</p>       </td>     </tr>     <tr>       <td>         <p>CHEFE DE SEÇÃO</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>05</p>       </td>       <td>         <p>   271,00</p>       </td>     </tr>   </tbody> </table>
+| **CARGO / FUNÇÃO** | **NÍVEL** | **QUANTITATIVO** | **VALOR UNITÁRIO** |
+| --- | --- | --- | --- |
+| AUDITOR-GERAL DO ESTADO | SE-1 | 01 | 6.000,00 |
+| CHEFE DE GABINETE | DS-2 | 01 | 1.517,00 |
+| DIRETOR TÉCNICO | DS-2 | 01 | 1.517,00 |
+| DIRETOR DE ADMINISTRAÇÃO E FINANÇAS | DS-2 | 01 | 1.517,00 |
+| COORDENADOR TÉCNICO | DS-3 | 02 | 1.008,00 |
+| ASSESSOR TÉCNICO | AS-2 | 01 | 1.008,00 |
+| SECRETÁRIA DE GABINETE | AS-2 | 01 | 1.008,00 |
+| ASSESSOR | AI-1 | 06 | 350,00 |
+| CHEFE DE SEÇÃO | FG-1 | 05 | 271,00 |
 
 **Observação:** 1) Na reprodução do texto da Lei n.º 6.178, não foi publicado este anexo, em virtude do veto ao art. 14 do Projeto de Lei n.º 145/00, “verbis”: *“Ficam criados os cargos de provimento em comissão e as funções de confiança relacionados no Anexo Único a esta lei”.*
 

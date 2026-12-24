@@ -43,4 +43,16 @@ Nelson Vicente Portela Pellegrino
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte<br> 			(m)</p> 			</td> 			<td> 			<p>Coord.Este<br> 			(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.570.194,96</p> 			</td> 			<td> 			<p>553.072,79</p> 			</td> 			<td> 			<p>128°50'41"</p> 			</td> 			<td> 			<p>106,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.570.127,91</p> 			</td> 			<td> 			<p>553.156,05</p> 			</td> 			<td> 			<p>128°31'00"</p> 			</td> 			<td> 			<p>131,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.570.045,74</p> 			</td> 			<td> 			<p>553.259,29</p> 			</td> 			<td> 			<p>216°46'23"</p> 			</td> 			<td> 			<p>91,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.569.972,67</p> 			</td> 			<td> 			<p>553.204,68</p> 			</td> 			<td> 			<p>311°58'29"</p> 			</td> 			<td> 			<p>75,57</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.570.023,21</p> 			</td> 			<td> 			<p>553.148,50</p> 			</td> 			<td> 			<p>312°47'13"</p> 			</td> 			<td> 			<p>31,31</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.570.044,48</p> 			</td> 			<td> 			<p>553.125,52</p> 			</td> 			<td> 			<p>311°02'31"</p> 			</td> 			<td> 			<p>11,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.570.052,35</p> 			</td> 			<td> 			<p>553.116,48</p> 			</td> 			<td> 			<p>311°45'03"</p> 			</td> 			<td> 			<p>123,38</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>8.570.134,51</p> 			</td> 			<td> 			<p>553.024,43</p> 			</td> 			<td> 			<p>38°39'35"</p> 			</td> 			<td> 			<p>77,41</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 649,74m<br> 			Área total: 20.169,14m² </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>Ponto</td><td>Coord.Norte<br>(m)</td><td>Coord.Este<br>(m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>1</td><td>8.570.194,96</td><td>553.072,79</td><td>128°50'41"</td><td>106,90</td></tr>
+<tr><td>2</td><td>8.570.127,91</td><td>553.156,05</td><td>128°31'00"</td><td>131,95</td></tr>
+<tr><td>3</td><td>8.570.045,74</td><td>553.259,29</td><td>216°46'23"</td><td>91,22</td></tr>
+<tr><td>4</td><td>8.569.972,67</td><td>553.204,68</td><td>311°58'29"</td><td>75,57</td></tr>
+<tr><td>5</td><td>8.570.023,21</td><td>553.148,50</td><td>312°47'13"</td><td>31,31</td></tr>
+<tr><td>6</td><td>8.570.044,48</td><td>553.125,52</td><td>311°02'31"</td><td>11,99</td></tr>
+<tr><td>7</td><td>8.570.052,35</td><td>553.116,48</td><td>311°45'03"</td><td>123,38</td></tr>
+<tr><td>8</td><td>8.570.134,51</td><td>553.024,43</td><td>38°39'35"</td><td>77,41</td></tr>
+<tr><td colspan="5">Perímetro: 649,74m<br>Área total: 20.169,14m²</td></tr>
+</table>

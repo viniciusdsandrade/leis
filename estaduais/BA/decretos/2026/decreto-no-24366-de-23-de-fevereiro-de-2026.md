@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto EEE 04 - Área 02<br> 			MUNICÍPIO: Nazaré - Bahia<br> 			LOCALIDADE: Fazenda Remédios, Loteamento Beira Rio, Santa Rita</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>497.031,2400</p> 			</td> 			<td> 			<p>8.558.609,8690</p> 			</td> 			<td> 			<p>95°43'25"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>497.046,1660</p> 			</td> 			<td> 			<p>8.558.608,3730</p> 			</td> 			<td> 			<p>185°44'21"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>497.045,5660</p> 			</td> 			<td> 			<p>8.558.602,4030</p> 			</td> 			<td> 			<p>275°43'26"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>497.030,6410</p> 			</td> 			<td> 			<p>8.558.603,8990</p> 			</td> 			<td> 			<p>05°43'47"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 90,00m²<br> 			Perímetro: 42,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto EEE 04 - Área 02<br>MUNICÍPIO: Nazaré - Bahia<br>LOCALIDADE: Fazenda Remédios, Loteamento Beira Rio, Santa Rita</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>497.031,2400</td><td>8.558.609,8690</td><td>95°43'25"</td><td>15,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>497.046,1660</td><td>8.558.608,3730</td><td>185°44'21"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>497.045,5660</td><td>8.558.602,4030</td><td>275°43'26"</td><td>15,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>497.030,6410</td><td>8.558.603,8990</td><td>05°43'47"</td><td>6,00</td></tr>
+<tr><td colspan="6">Área: 90,00m²<br>Perímetro: 42,00m</td></tr>
+</table>

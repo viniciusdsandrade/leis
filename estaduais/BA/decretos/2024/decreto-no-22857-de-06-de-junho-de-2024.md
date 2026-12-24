@@ -45,4 +45,13 @@ Secretária de Infraestrutura Hídrica e Saneamento
 
 **ANEXO ÚNICO**
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Ipiaú – Bahia<br> 			LOCALIDADE: Rua Alfredo Neto, nº 39A, Pau D'Arco<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>419.280,0726</p> 			</td> 			<td> 			<p>8.438.732,7502</p> 			</td> 			<td> 			<p>307°28'05''</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>419.276,8978</p> 			</td> 			<td> 			<p>8.438.735,1835</p> 			</td> 			<td> 			<p>37°28'04''</p> 			</td> 			<td> 			<p>46,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>419.304,8803</p> 			</td> 			<td> 			<p>8.438.771,6935</p> 			</td> 			<td> 			<p>127°28'05''</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>419.308,0551</p> 			</td> 			<td> 			<p>8.438.769,2602</p> 			</td> 			<td> 			<p>217°28'04''</p> 			</td> 			<td> 			<p>46,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>419.280,0726</p> 			</td> 			<td> 			<p>8.438.732,7502</p> 			</td> 			<td> 			<p>307°28'05''</p> 			</td> 			<td> 			<p>4,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 184,00m²<br> 			Perímetro: 100,00m<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Ipiaú – Bahia<br>LOCALIDADE: Rua Alfredo Neto, nº 39A, Pau D'Arco</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>419.280,0726</td><td>8.438.732,7502</td><td>307°28'05''</td><td>4,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>419.276,8978</td><td>8.438.735,1835</td><td>37°28'04''</td><td>46,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>419.304,8803</td><td>8.438.771,6935</td><td>127°28'05''</td><td>4,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>419.308,0551</td><td>8.438.769,2602</td><td>217°28'04''</td><td>46,00</td></tr>
+<tr><td>V1</td><td>V2</td><td>419.280,0726</td><td>8.438.732,7502</td><td>307°28'05''</td><td>4,00</td></tr>
+<tr><td colspan="6">Área: 184,00m²<br>Perímetro: 100,00m</td></tr>
+</table>

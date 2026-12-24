@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Brejolândia</p>   </td>   <td>   <p>00012, de 03 de dezembro de2002</p>   </td>  </tr>  <tr>   <td>   <p>Mirangaba</p>   </td>   <td>   <p>137, de 26 de novembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Presidente Dutra</p>   </td>   <td>   <p>027, de 02 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Ribeira do Pombal</p>   </td>   <td>   <p>s/n, de 18 de novembro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Brejolândia | 00012, de 03 de dezembro de2002 |
+| Mirangaba | 137, de 26 de novembro de 2002 |
+| Presidente Dutra | 027, de 02 de dezembro de 2002 |
+| Ribeira do Pombal | s/n, de 18 de novembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

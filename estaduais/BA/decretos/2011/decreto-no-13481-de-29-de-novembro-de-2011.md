@@ -44,4 +44,12 @@ Secretário do Meio Ambiente
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td><p> </p></td>   <td colspan="6">   <p>TATU/MIRANTE<br>   ÁREA 54,61m²<br>   RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 25m³</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p>M 01</p>   </td>   <td>   <p>8421160,39</p>   </td>   <td>   <p>328813,60</p>   </td>   <td>   <p>6,00m</p>   </td>   <td>   <p>128º25'22"</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p>M 02</p>   </td>   <td>   <p>8421156,66</p>   </td>   <td>   <p>328818,30</p>   </td>   <td>   <p>9,10m</p>   </td>   <td>   <p>218º25'22"</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p>M 03</p>   </td>   <td>   <p>8421149,53</p>   </td>   <td>   <p>328812,65</p>   </td>   <td>   <p>6,00m</p>   </td>   <td>   <p>308º25'22"</p>   </td>   <td><p> </p></td>  </tr>  <tr>   <td colspan="2">   <p>M 04</p>   </td>   <td>   <p>8421153,26</p>   </td>   <td>   <p>328807,94</p>   </td>   <td>   <p>9,10m</p>   </td>   <td>   <p>38º25'22"</p>   </td>   <td><p> </p></td>  </tr>  <tr>                       </tr>   </table>
+<table>
+<tr><td></td><td colspan="6">TATU/MIRANTE<br>ÁREA 54,61m²<br>RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO 25m³</td></tr>
+<tr><td colspan="2">PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td><td></td></tr>
+<tr><td colspan="2">M 01</td><td>8421160,39</td><td>328813,60</td><td>6,00m</td><td>128º25'22"</td><td></td></tr>
+<tr><td colspan="2">M 02</td><td>8421156,66</td><td>328818,30</td><td>9,10m</td><td>218º25'22"</td><td></td></tr>
+<tr><td colspan="2">M 03</td><td>8421149,53</td><td>328812,65</td><td>6,00m</td><td>308º25'22"</td><td></td></tr>
+<tr><td colspan="2">M 04</td><td>8421153,26</td><td>328807,94</td><td>9,10m</td><td>38º25'22"</td><td></td></tr>
+<tr></tr>
+</table>

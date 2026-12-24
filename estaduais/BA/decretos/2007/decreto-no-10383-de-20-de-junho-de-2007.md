@@ -70,7 +70,11 @@ II - emissão de cupom fiscal.;"
 
 V - o item 8 do Anexo 88 (Prots. ICMS 08/07 e 09/07):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA (%)</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>Sorvetes, picolés, preparados para fabricação de sorvete em máquina, gomas de mascar, bombons, balas, confeitos, caramelos, pastilhas, dropes, pirulitos, ovos-de-páscoa e chocolates, desde que industrializados</p> </td> <td colspan="2"> <p>Preparados para fabricação de sorvete em máquina: 328% Demais mercadorias: 70%</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>8</td><td>Sorvetes, picolés, preparados para fabricação de sorvete em máquina, gomas de mascar, bombons, balas, confeitos, caramelos, pastilhas, dropes, pirulitos, ovos-de-páscoa e chocolates, desde que industrializados</td><td colspan="2">Preparados para fabricação de sorvete em máquina: 328% Demais mercadorias: 70%</td></tr>
+</table>
 
 Retificado pelo art. 6 º do Decreto nº 10.396, de 06 de julho de 2007.
 

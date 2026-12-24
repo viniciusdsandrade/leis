@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-A<br> 			MUNICÍPIO: Capim Grosso - Bahia<br> 			LOCALIDADE: Avenida Ayrton Senna, Bairro Vicente Ferreira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>389.652,443</p> 			</td> 			<td> 			<p>8.742.561,172</p> 			</td> 			<td> 			<p>124º24'05"</p> 			</td> 			<td> 			<p>       57,46 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>389.699,850</p> 			</td> 			<td> 			<p>8.742.528,710</p> 			</td> 			<td> 			<p>219º59'22"</p> 			</td> 			<td> 			<p>       61,04 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>389.660,620</p> 			</td> 			<td> 			<p>8.742.481,940</p> 			</td> 			<td> 			<p>304º23'50"</p> 			</td> 			<td> 			<p>       58,24 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>389.612,560</p> 			</td> 			<td> 			<p>8.742.514,844</p> 			</td> 			<td> 			<p>40º43'29"</p> 			</td> 			<td> 			<p>       61,13 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 3.514,77m²<br> 			Perímetro: 237,87m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-A<br>MUNICÍPIO: Capim Grosso - Bahia<br>LOCALIDADE: Avenida Ayrton Senna, Bairro Vicente Ferreira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>389.652,443</td><td>8.742.561,172</td><td>124º24'05"</td><td>57,46</td></tr>
+<tr><td>V2</td><td>V3</td><td>389.699,850</td><td>8.742.528,710</td><td>219º59'22"</td><td>61,04</td></tr>
+<tr><td>V3</td><td>V4</td><td>389.660,620</td><td>8.742.481,940</td><td>304º23'50"</td><td>58,24</td></tr>
+<tr><td>V4</td><td>V1</td><td>389.612,560</td><td>8.742.514,844</td><td>40º43'29"</td><td>61,13</td></tr>
+<tr><td colspan="6">Área: 3.514,77m²<br>Perímetro: 237,87m</td></tr>
+</table>

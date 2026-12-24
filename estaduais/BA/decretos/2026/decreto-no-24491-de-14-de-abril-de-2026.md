@@ -43,4 +43,17 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Execução de Obras de Contenção de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			LOCALIDADE: Rua Dr. Antônio Oliveira, Bairro Sete de Abril<br> 			MUNICÍPIO: Salvador - Bahia<br> 			ÁREA: 5.403,42m²<br> 			PERÍMETRO: 329,36m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>561.290,01</p> 			</td> 			<td> 			<p>8.572.685,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>561.329,92</p> 			</td> 			<td> 			<p>8.572.689,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>561.365,90</p> 			</td> 			<td> 			<p>8.572.656,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>561.399,22</p> 			</td> 			<td> 			<p>8.572.646,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>561.387,90</p> 			</td> 			<td> 			<p>8.572.605,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>561.316,01</p> 			</td> 			<td> 			<p>8.572.609,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>561.314,93</p> 			</td> 			<td> 			<p>8.572.642,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>561.319,00</p> 			</td> 			<td> 			<p>8.572.649,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>561.292,03</p> 			</td> 			<td> 			<p>8.572.667,19</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Execução de Obras de Contenção de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>LOCALIDADE: Rua Dr. Antônio Oliveira, Bairro Sete de Abril<br>MUNICÍPIO: Salvador - Bahia<br>ÁREA: 5.403,42m²<br>PERÍMETRO: 329,36m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>561.290,01</td><td>8.572.685,39</td></tr>
+<tr><td>2</td><td>561.329,92</td><td>8.572.689,27</td></tr>
+<tr><td>3</td><td>561.365,90</td><td>8.572.656,35</td></tr>
+<tr><td>4</td><td>561.399,22</td><td>8.572.646,10</td></tr>
+<tr><td>5</td><td>561.387,90</td><td>8.572.605,87</td></tr>
+<tr><td>6</td><td>561.316,01</td><td>8.572.609,33</td></tr>
+<tr><td>7</td><td>561.314,93</td><td>8.572.642,59</td></tr>
+<tr><td>8</td><td>561.319,00</td><td>8.572.649,51</td></tr>
+<tr><td>9</td><td>561.292,03</td><td>8.572.667,19</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

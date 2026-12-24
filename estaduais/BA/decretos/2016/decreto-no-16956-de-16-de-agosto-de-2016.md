@@ -176,4 +176,52 @@ ANEXO ÚNICO
 
 QUADRO DE CARGOS EM COMISSÃO DA CASA MILITAR DO GOVERNADOR
 
-<table> <tbody> <tr> <td> <p>UNIDADE</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td colspan="3"> <p>1. GABINETE DO CHEFE DA CASA MILITAR DO GOVERNADOR</p> </td> </tr> <tr> <td> <p>Chefe de Gabinete</p> </td> <td> <p>DAS-2A</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Ajudante de Ordens do Governador</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Ajudante de Ordens do Chefe da Casa Militar do Governador</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>2. ASSESSORIA DE PLANEJAMENTO E GESTÃO</p> </td> </tr> <tr> <td> <p>Assessor de Planejamento e Gestão I</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador Técnico</p> </td> <td> <p>DAS-2D</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Assessor Técnico</p> </td> <td> <p>DAS-3</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Assistente Orçamentário</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo II</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>3. DIRETORIA DE ADMINISTRAÇÃO E FINANÇAS</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador II</p> </td> <td> <p>DAS-3</p> </td> <td> <p>04</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Assistente Orçamentário</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário Administrativo I</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td colspan="3"> <p>4. DIRETORIA DE LIGAÇÃO E REPRESENTAÇÃO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>01</p> </td> </tr> <tr> <td>  </td> <td>  </td> <td>  </td> </tr> <tr> <td colspan="3"> <p>5. DIRETORIA DE SEGURANÇA</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>02</p> </td> </tr> <tr> <td colspan="3"> <p>6. DIRETORIA DE TRANSPORTES</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>03</p> </td> </tr> <tr> <td colspan="3"> <p>7. DIRETORIA DE COMUNICAÇÃO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Diretor Adjunto</p> </td> <td> <p>DAS-3</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador III</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador IV</p> </td> <td> <p>DAI-5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador V</p> </td> <td> <p>DAI-6</p> </td> <td> <p>04</p> </td> </tr> <tr> <td colspan="3"> <p>8. DIRETORIA DE AVIAÇÃO</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Comandante de Aeronaves</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>10</p> </td> </tr> <tr> <td> <p>Coordenador de Operações Aéreas</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenador de Manutenção</p> </td> <td> <p>DAS-2C</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Segurança de Voo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Mecânico de Voo</p> </td> <td> <p>DAI-4</p> </td> <td> <p>03</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>UNIDADE</td><td>SÍMBOLO</td><td>QUANTIDADE</td></tr>
+<tr><td colspan="3">1. GABINETE DO CHEFE DA CASA MILITAR DO GOVERNADOR</td></tr>
+<tr><td>Chefe de Gabinete</td><td>DAS-2A</td><td>01</td></tr>
+<tr><td>Coordenador I</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Ajudante de Ordens do Governador</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Ajudante de Ordens do Chefe da Casa Militar do Governador</td><td>DAI-4</td><td>01</td></tr>
+<tr><td colspan="3">2. ASSESSORIA DE PLANEJAMENTO E GESTÃO</td></tr>
+<tr><td>Assessor de Planejamento e Gestão I</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador Técnico</td><td>DAS-2D</td><td>02</td></tr>
+<tr><td>Assessor Técnico</td><td>DAS-3</td><td>03</td></tr>
+<tr><td>Assistente Orçamentário</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Secretário Administrativo II</td><td>DAI-6</td><td>01</td></tr>
+<tr><td colspan="3">3. DIRETORIA DE ADMINISTRAÇÃO E FINANÇAS</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador II</td><td>DAS-3</td><td>04</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>03</td></tr>
+<tr><td>Assistente Orçamentário</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Secretário Administrativo I</td><td>DAI-5</td><td>01</td></tr>
+<tr><td colspan="3">4. DIRETORIA DE LIGAÇÃO E REPRESENTAÇÃO</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>01</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">5. DIRETORIA DE SEGURANÇA</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>03</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>02</td></tr>
+<tr><td colspan="3">6. DIRETORIA DE TRANSPORTES</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>02</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>03</td></tr>
+<tr><td colspan="3">7. DIRETORIA DE COMUNICAÇÃO</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Diretor Adjunto</td><td>DAS-3</td><td>01</td></tr>
+<tr><td>Coordenador III</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Coordenador IV</td><td>DAI-5</td><td>01</td></tr>
+<tr><td>Coordenador V</td><td>DAI-6</td><td>04</td></tr>
+<tr><td colspan="3">8. DIRETORIA DE AVIAÇÃO</td></tr>
+<tr><td>Diretor</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Comandante de Aeronaves</td><td>DAS-2C</td><td>10</td></tr>
+<tr><td>Coordenador de Operações Aéreas</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Coordenador de Manutenção</td><td>DAS-2C</td><td>01</td></tr>
+<tr><td>Segurança de Voo</td><td>DAI-4</td><td>01</td></tr>
+<tr><td>Mecânico de Voo</td><td>DAI-4</td><td>03</td></tr>
+</table>

@@ -60,7 +60,9 @@ IX - o § 2º do art. 332, mantida a redação dos seus incisos, produzindo efei
 
 X - a coluna "Mercadoria - NCM" do item 42.1 do Anexo 1:
 
-<table> <tbody> <tr> <td> <p>"ITEM</p> </td> <td> <p>Mercadoria ? NCM</p> </td> </tr> <tr> <td> <p>42.1</p> </td> <td> <p>Veículos automotores novos (automóveis de passageiros, jipes, ambulâncias, camionetas, furgões, "pick-ups" e outros veículos): 8702.1; 8702.90.9; 8703.21; 8703.22.1; 8703.22.9; 8703.23.1; 8703.23.9; 8703.24.1; 8703.24.9; 8703.32.1; 8703.32.9; 8703.33.1; 8703.33.9; 8704.21.1; 8704.21.2; 8704.21.3; 8704.21.9; 8704.31.1; 8704.31.2; 8704.31.3; 8704.31.9, em conformidade com a descrição prevista no Anexo II do Conv. ICMS 132/92".</p> </td> </tr> </tbody> </table>
+| "ITEM | Mercadoria ? NCM |
+| --- | --- |
+| 42.1 | Veículos automotores novos (automóveis de passageiros, jipes, ambulâncias, camionetas, furgões, "pick-ups" e outros veículos): 8702.1; 8702.90.9; 8703.21; 8703.22.1; 8703.22.9; 8703.23.1; 8703.23.9; 8703.24.1; 8703.24.9; 8703.32.1; 8703.32.9; 8703.33.1; 8703.33.9; 8704.21.1; 8704.21.2; 8704.21.3; 8704.21.9; 8704.31.1; 8704.31.2; 8704.31.3; 8704.31.9, em conformidade com a descrição prevista no Anexo II do Conv. ICMS 132/92". |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 13.780, de 16 de março de 2012, os seguintes dispositivos:
 

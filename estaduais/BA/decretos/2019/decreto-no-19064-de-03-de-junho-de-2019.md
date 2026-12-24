@@ -42,4 +42,15 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Itaberaba - Bahia<br> LOCALIDADE: Fazenda Águas de Lindoi, Zona Rural</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V1</p> </td> <td> <p>8.612.907,8541 </p> </td> <td> <p>362.797,5638 </p> </td> <td> <p>239°41'08''</p> </td> <td> <p>35,91</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V2</p> </td> <td> <p>8.612.889,7303 </p> </td> <td> <p>362.766,5665 </p> </td> <td> <p>271°48'21''</p> </td> <td> <p>292,73</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V3</p> </td> <td> <p>8.612.898,9546 </p> </td> <td> <p>362.473,9852 </p> </td> <td> <p>349°19'04''</p> </td> <td> <p>0,67</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V4</p> </td> <td> <p>8.612.899,6141 </p> </td> <td> <p>362.473,8608 </p> </td> <td> <p>88°32'03''</p> </td> <td> <p>76,31</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V5</p> </td> <td> <p>8.612.901,5560 </p> </td> <td> <p>362.550,1448 </p> </td> <td> <p>91°48'21''</p> </td> <td> <p>215,25</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V6</p> </td> <td> <p>8.612.894,7731 </p> </td> <td> <p>362.765,2853 </p> </td> <td> <p>59°41'08''</p> </td> <td> <p>25,39</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V1</p> </td> <td> <p>8.612.907,5905 </p> </td> <td> <p>362.787,2069 </p> </td> <td> <p>88°32'31''</p> </td> <td> <p>10,36</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 1.448,46m²<br> Perímetro: 656,61m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itaberaba - Bahia<br>LOCALIDADE: Fazenda Águas de Lindoi, Zona Rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V1</td><td>8.612.907,8541</td><td>362.797,5638</td><td>239°41'08''</td><td>35,91</td></tr>
+<tr><td>V2</td><td>V2</td><td>8.612.889,7303</td><td>362.766,5665</td><td>271°48'21''</td><td>292,73</td></tr>
+<tr><td>V3</td><td>V3</td><td>8.612.898,9546</td><td>362.473,9852</td><td>349°19'04''</td><td>0,67</td></tr>
+<tr><td>V4</td><td>V4</td><td>8.612.899,6141</td><td>362.473,8608</td><td>88°32'03''</td><td>76,31</td></tr>
+<tr><td>V5</td><td>V5</td><td>8.612.901,5560</td><td>362.550,1448</td><td>91°48'21''</td><td>215,25</td></tr>
+<tr><td>V6</td><td>V6</td><td>8.612.894,7731</td><td>362.765,2853</td><td>59°41'08''</td><td>25,39</td></tr>
+<tr><td>V7</td><td>V1</td><td>8.612.907,5905</td><td>362.787,2069</td><td>88°32'31''</td><td>10,36</td></tr>
+<tr><td colspan="6">Área: 1.448,46m²<br>Perímetro: 656,61m</td></tr>
+</table>

@@ -42,6 +42,24 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I<br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Poço 7<br> MUNICÍPIO: Macaúbas - Bahia<br> LOCALIDADE: Sítio Bela Vista, Povoado de Açude</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.559.740,868</p> </td> <td> <p>767.879,231</p> </td> <td> <p>93°09'02,0122"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.559.740,319</p> </td> <td> <p>767.889,216</p> </td> <td> <p>03°09'02,0122"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.559.750,304</p> </td> <td> <p>767.889,765</p> </td> <td> <p>273°09'02,0122"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C5</p> </td> <td> <p>8.559.750,853</p> </td> <td> <p>767.879,780</p> </td> <td> <p>183°08'59,3909"</p> </td> <td> <p>6,00</p> </td> </tr> <tr> <td> <p>C5</p> </td> <td> <p>C1</p> </td> <td> <p>8.559.744,877</p> </td> <td> <p>767.879,451</p> </td> <td> <p>183°09'05,921"</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 100,00m²<br> Perímetro: 40,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço 7<br>MUNICÍPIO: Macaúbas - Bahia<br>LOCALIDADE: Sítio Bela Vista, Povoado de Açude</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.559.740,868</td><td>767.879,231</td><td>93°09'02,0122"</td><td>10,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.559.740,319</td><td>767.889,216</td><td>03°09'02,0122"</td><td>10,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.559.750,304</td><td>767.889,765</td><td>273°09'02,0122"</td><td>10,00</td></tr>
+<tr><td>C4</td><td>C5</td><td>8.559.750,853</td><td>767.879,780</td><td>183°08'59,3909"</td><td>6,00</td></tr>
+<tr><td>C5</td><td>C1</td><td>8.559.744,877</td><td>767.879,451</td><td>183°09'05,921"</td><td>4,00</td></tr>
+<tr><td colspan="6">Área Total: 100,00m²<br>Perímetro: 40,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II<br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Poço 8<br> MUNICÍPIO: Macaúbas - Bahia<br> LOCALIDADE: Sítio Bela Vista, Povoado de Açude</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>C1</p> </td> <td> <p>C2</p> </td> <td> <p>8.559.759,209</p> </td> <td> <p>767.602,135</p> </td> <td> <p>183°47'09,5493"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C2</p> </td> <td> <p>C3</p> </td> <td> <p>8.559.749,231</p> </td> <td> <p>767.601,475</p> </td> <td> <p>93°47'09,5493"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C3</p> </td> <td> <p>C4</p> </td> <td> <p>8.559.748,571</p> </td> <td> <p>767.611,453</p> </td> <td> <p>03°47'07,4912"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>C4</p> </td> <td> <p>C5</p> </td> <td> <p>8.559.758,549</p> </td> <td> <p>767.612,113</p> </td> <td> <p>273°47'10,2808"</p> </td> <td> <p>6,00</p> </td> </tr> <tr> <td> <p>C5</p> </td> <td> <p>C1</p> </td> <td> <p>8.559.758,945</p> </td> <td> <p>767.606,126</p> </td> <td> <p>273°47'08,7926"</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 100,00m²<br> Perímetro: 40,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço 8<br>MUNICÍPIO: Macaúbas - Bahia<br>LOCALIDADE: Sítio Bela Vista, Povoado de Açude</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>8.559.759,209</td><td>767.602,135</td><td>183°47'09,5493"</td><td>10,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>8.559.749,231</td><td>767.601,475</td><td>93°47'09,5493"</td><td>10,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>8.559.748,571</td><td>767.611,453</td><td>03°47'07,4912"</td><td>10,00</td></tr>
+<tr><td>C4</td><td>C5</td><td>8.559.758,549</td><td>767.612,113</td><td>273°47'10,2808"</td><td>6,00</td></tr>
+<tr><td>C5</td><td>C1</td><td>8.559.758,945</td><td>767.606,126</td><td>273°47'08,7926"</td><td>4,00</td></tr>
+<tr><td colspan="6">Área Total: 100,00m²<br>Perímetro: 40,00m</td></tr>
+</table>

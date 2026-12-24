@@ -42,4 +42,17 @@ Secretário da Casa Civil em exercício
 Jusmari Terezinha de Souza Oliveira  
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			MUNICÍPIO: Ibicaraí – Bahia<br> 			ÁREA: 12.330,74 m²<br> 			PERÍMETRO: 648,33m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>437.236,13</p> 			</td> 			<td> 			<p>8.356.174,11</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>437.259,54</p> 			</td> 			<td> 			<p>8.356.220,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>437.360,50</p> 			</td> 			<td> 			<p>8.356.094,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>437.221,96</p> 			</td> 			<td> 			<p>8.355.995,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>437.198,44</p> 			</td> 			<td> 			<p>8.356.028,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>437.220,58</p> 			</td> 			<td> 			<p>8.356.048,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>437.287,27</p> 			</td> 			<td> 			<p>8.356.093,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>437.266,20</p> 			</td> 			<td> 			<p>8.356.113,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>437.281,32</p> 			</td> 			<td> 			<p>8.356.129,11</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>MUNICÍPIO: Ibicaraí – Bahia<br>ÁREA: 12.330,74 m²<br>PERÍMETRO: 648,33m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>437.236,13</td><td>8.356.174,11</td></tr>
+<tr><td>2</td><td>437.259,54</td><td>8.356.220,26</td></tr>
+<tr><td>3</td><td>437.360,50</td><td>8.356.094,95</td></tr>
+<tr><td>4</td><td>437.221,96</td><td>8.355.995,66</td></tr>
+<tr><td>5</td><td>437.198,44</td><td>8.356.028,49</td></tr>
+<tr><td>6</td><td>437.220,58</td><td>8.356.048,08</td></tr>
+<tr><td>7</td><td>437.287,27</td><td>8.356.093,25</td></tr>
+<tr><td>8</td><td>437.266,20</td><td>8.356.113,81</td></tr>
+<tr><td>9</td><td>437.281,32</td><td>8.356.129,11</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

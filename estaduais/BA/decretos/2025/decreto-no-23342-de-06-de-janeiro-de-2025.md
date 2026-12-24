@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Booster<br> 			MUNICÍPIO: Brumado - Bahia<br> 			LOCALIDADE: Fazenda Pompéia, Distrito de Várzea da Pedra Lagedinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>217.218,801</p> 			</td> 			<td> 			<p>8.424.246,073</p> 			</td> 			<td> 			<p>133°01'40"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>217.220,994</p> 			</td> 			<td> 			<p>8.424.244,026</p> 			</td> 			<td> 			<p>223°01'40"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>217.218,947</p> 			</td> 			<td> 			<p>8.424.241,833</p> 			</td> 			<td> 			<p>313°01'40"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>217.216,754</p> 			</td> 			<td> 			<p>8.424.243,880</p> 			</td> 			<td> 			<p>43°01'40"</p> 			</td> 			<td> 			<p>3,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 9,00m²<br> 			Perímetro: 12,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Booster<br>MUNICÍPIO: Brumado - Bahia<br>LOCALIDADE: Fazenda Pompéia, Distrito de Várzea da Pedra Lagedinho</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>217.218,801</td><td>8.424.246,073</td><td>133°01'40"</td><td>3,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>217.220,994</td><td>8.424.244,026</td><td>223°01'40"</td><td>3,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>217.218,947</td><td>8.424.241,833</td><td>313°01'40"</td><td>3,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>217.216,754</td><td>8.424.243,880</td><td>43°01'40"</td><td>3,00</td></tr>
+<tr><td colspan="6">Área: 9,00m²<br>Perímetro: 12,00m</td></tr>
+</table>

@@ -22,7 +22,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, na conformidade dos quadros anexos , que integram o presente decreto, os Planos Especiais de Aplicação dos órgãos em Regime Especial de Administração Direta abaixo indicados:
 
-<table>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>DENOMINAÇÃO</p>   </td>   <td>   <p>TOTAL                    (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.50</p>   </td>   <td>   <p>Serviço de Assistência ao Educando - SAE</p>   </td>   <td>   <p>34.327.441</p>   </td>  </tr>  <tr>   <td>   <p>11.52</p>   </td>   <td>   <p>Instituto Anísio Teixeira - IAT</p>   </td>   <td>   <p>13.189.356</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>TOTAL ACUMULADO DO ESTADO</p>   </td>   <td>   <p>147.719.839</p>   </td>  </tr> </table>
+| CÓDIGO | DENOMINAÇÃO | TOTAL (R$1,00) |
+| --- | --- | --- |
+| 11.50 | Serviço de Assistência ao Educando - SAE | 34.327.441 |
+| 11.52 | Instituto Anísio Teixeira - IAT | 13.189.356 |
+|  | TOTAL ACUMULADO DO ESTADO | 147.719.839 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 04 de outubro do ano em curso.
 

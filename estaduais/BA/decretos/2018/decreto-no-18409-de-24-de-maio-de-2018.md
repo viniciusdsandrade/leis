@@ -42,4 +42,14 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Adutora de Água Bruta.<br> MUNICÍPIO: Dias D’Ávila - Bahia.<br> LOCALIDADE: Rua 2ª Travessa Boa, s/n, Parque Petrópolis.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.604.295,612</p> </td> <td> <p>576.351,524</p> </td> <td> <p>88°15'20"</p> </td> <td> <p>6,01</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.604.289,999</p> </td> <td> <p>576.349,388</p> </td> <td> <p>91°44'40"</p> </td> <td> <p>22,07</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.604.297,216</p> </td> <td> <p>576.328,531</p> </td> <td> <p>216º02'10"</p> </td> <td> <p>22,45</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.604.290,709</p> </td> <td> <p>576.307,180</p> </td> <td> <p>147°39'38"</p> </td> <td> <p>6,00</p> </td> </tr> <tr> <td> <p>V5 </p> </td> <td> <p>V6 </p> </td> <td> <p>8.604.293,685</p> </td> <td> <p>576.296,366</p> </td> <td> <p>32°20'22"</p> </td> <td> <p>33,75</p> </td> </tr> <tr> <td> <p>V6 </p> </td> <td> <p>V1 </p> </td> <td> <p>8.604.303,524</p> </td> <td> <p>576.328,648</p> </td> <td> <p>143°57'50"</p> </td> <td> <p>24,20</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 307,062m²<br> Perímetro: 114,48m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Bruta.<br>MUNICÍPIO: Dias D’Ávila - Bahia.<br>LOCALIDADE: Rua 2ª Travessa Boa, s/n, Parque Petrópolis.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.604.295,612</td><td>576.351,524</td><td>88°15'20"</td><td>6,01</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.604.289,999</td><td>576.349,388</td><td>91°44'40"</td><td>22,07</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.604.297,216</td><td>576.328,531</td><td>216º02'10"</td><td>22,45</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.604.290,709</td><td>576.307,180</td><td>147°39'38"</td><td>6,00</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.604.293,685</td><td>576.296,366</td><td>32°20'22"</td><td>33,75</td></tr>
+<tr><td>V6</td><td>V1</td><td>8.604.303,524</td><td>576.328,648</td><td>143°57'50"</td><td>24,20</td></tr>
+<tr><td colspan="6">Área Total: 307,062m²<br>Perímetro: 114,48m</td></tr>
+</table>

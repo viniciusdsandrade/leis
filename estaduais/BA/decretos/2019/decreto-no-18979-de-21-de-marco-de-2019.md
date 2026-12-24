@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Estação Elevatória de Agua Tratada- Intermediária<br> MUNICÍPIO: Campo Formoso - Bahia<br> LOCALIDADE: Fazenda Urucum, Povoado de Tombão.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.838.374,7271</p> </td> <td> <p>350058,5475</p> </td> <td> <p>26°03'49"</p> </td> <td> <p>17,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.838.389,9991</p> </td> <td> <p>350066,0171</p> </td> <td> <p>116°03'47"</p> </td> <td> <p>22,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.838.380,3352</p> </td> <td> <p>350085,7759</p> </td> <td> <p>206°03'46"</p> </td> <td> <p>17,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.838.365,0640</p> </td> <td> <p>350078,3069</p> </td> <td> <p>296°03'37"</p> </td> <td> <p>22,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 374,00m²<br> Perímetro: 78,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Estação Elevatória de Agua Tratada- Intermediária<br>MUNICÍPIO: Campo Formoso - Bahia<br>LOCALIDADE: Fazenda Urucum, Povoado de Tombão.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.838.374,7271</td><td>350058,5475</td><td>26°03'49"</td><td>17,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.838.389,9991</td><td>350066,0171</td><td>116°03'47"</td><td>22,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.838.380,3352</td><td>350085,7759</td><td>206°03'46"</td><td>17,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.838.365,0640</td><td>350078,3069</td><td>296°03'37"</td><td>22,00</td></tr>
+<tr><td colspan="6">Área Total: 374,00m²<br>Perímetro: 78,00m</td></tr>
+</table>

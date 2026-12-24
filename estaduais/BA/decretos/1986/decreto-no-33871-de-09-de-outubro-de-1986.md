@@ -96,4 +96,16 @@ ANEXO ÚNICO
 
 QUADRO DE FUNÇÕES GRATIFICADAS
 
-<table> <tbody> <tr> <td> <p>Nº ÓRGÃO</p> </td> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>09 DEPTº DE ADM. TRIBUTÁRIA</p> </td> <td> <p>Secretário Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>22</p> </td> </tr> <tr> <td>  </td> <td> <p>Chefe de Serviço</p> </td> <td> <p>2-F</p> </td> <td> <p>64</p> </td> </tr> <tr> <td>  </td> <td> <p>Chefe de Seção</p> </td> <td> <p>2-F</p> </td> <td> <p>11</p> </td> </tr> <tr> <td>  </td> <td> <p>Chefe de Seção</p> </td> <td> <p>1-F</p> </td> <td> <p>16</p> </td> </tr> <tr> <td>  </td> <td> <p>Chefe de Setor</p> </td> <td> <p>1-F</p> </td> <td> <p>80</p> </td> </tr> <tr> <td>  </td> <td> <p>Delegado</p> </td> <td> <p>3-F</p> </td> <td> <p>15</p> </td> </tr> <tr> <td>  </td> <td> <p>Inspetor Fazendário</p> </td> <td> <p>2-F</p> </td> <td> <p>37</p> </td> </tr> <tr> <td>  </td> <td> <p>Supervisor Geral</p> </td> <td> <p>2-F</p> </td> <td> <p>03</p> </td> </tr> <tr> <td>  </td> <td> <p>Supervisor Fazendário</p> </td> <td> <p>1-F</p> </td> <td> <p>10</p> </td> </tr> <tr> <td>  </td> <td> <p>Assistente Técnico</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td>  </td> <td> <p>Chefe de Ag. Fazendária</p> </td> <td> <p>1-F</p> </td> <td> <p>60</p> </td> </tr> </tbody> </table>
+| Nº ÓRGÃO | DENOMINAÇÃO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- | --- |
+| 09 DEPTº DE ADM. TRIBUTÁRIA | Secretário Assistente | 1-F | 22 |
+|  | Chefe de Serviço | 2-F | 64 |
+|  | Chefe de Seção | 2-F | 11 |
+|  | Chefe de Seção | 1-F | 16 |
+|  | Chefe de Setor | 1-F | 80 |
+|  | Delegado | 3-F | 15 |
+|  | Inspetor Fazendário | 2-F | 37 |
+|  | Supervisor Geral | 2-F | 03 |
+|  | Supervisor Fazendário | 1-F | 10 |
+|  | Assistente Técnico | 2-F | 01 |
+|  | Chefe de Ag. Fazendária | 1-F | 60 |

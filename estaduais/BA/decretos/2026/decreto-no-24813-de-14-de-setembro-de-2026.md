@@ -43,4 +43,23 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			<strong>Objeto:</strong> Obras de Macrodenagem ao fundo de vale formado pelo rio Mangabeira, delimitado pela Rua da Capela, Rua da Adutora, Rua Masaharu Taniguchi e pela Avenida Paralela, no sentido Lauro de Freitas, nas proximidades da divisa entre os bairros de Mussurunga e São Cristóvão<br> 			<strong>Município:</strong> Salvador - Bahia<br> 			<strong>Área:</strong> 28.899,25m²<br> 			<strong>Perímetro:</strong> 1.065,46m</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>DUP Mussurunga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértices</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.571.979,16</p> 			</td> 			<td> 			<p>569.771,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.571.955,84</p> 			</td> 			<td> 			<p>569.802,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.571.924,34</p> 			</td> 			<td> 			<p>569.802,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.571.577,99</p> 			</td> 			<td> 			<p>569.700,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.571.528,63</p> 			</td> 			<td> 			<p>569.698,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.571.517,20</p> 			</td> 			<td> 			<p>569.646,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.571.540,53</p> 			</td> 			<td> 			<p>569.636,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>8.571.617,88</p> 			</td> 			<td> 			<p>569.603,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>8.571.622,22</p> 			</td> 			<td> 			<p>569.627,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>8.571.720,26</p> 			</td> 			<td> 			<p>569.673,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>8.571.720,30</p> 			</td> 			<td> 			<p>569.677,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>8.571.759,22</p> 			</td> 			<td> 			<p>569.692,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>8.571.914,87</p> 			</td> 			<td> 			<p>569.754,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>8.571.967,78</p> 			</td> 			<td> 			<p>569.750,57</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS 2000, fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br><strong>Objeto:</strong> Obras de Macrodenagem ao fundo de vale formado pelo rio Mangabeira, delimitado pela Rua da Capela, Rua da Adutora, Rua Masaharu Taniguchi e pela Avenida Paralela, no sentido Lauro de Freitas, nas proximidades da divisa entre os bairros de Mussurunga e São Cristóvão<br><strong>Município:</strong> Salvador - Bahia<br><strong>Área:</strong> 28.899,25m²<br><strong>Perímetro:</strong> 1.065,46m</td></tr>
+<tr><td colspan="3">DUP Mussurunga</td></tr>
+<tr><td>Vértices</td><td>N (m)</td><td>E (m)</td></tr>
+<tr><td>1</td><td>8.571.979,16</td><td>569.771,75</td></tr>
+<tr><td>2</td><td>8.571.955,84</td><td>569.802,53</td></tr>
+<tr><td>3</td><td>8.571.924,34</td><td>569.802,34</td></tr>
+<tr><td>4</td><td>8.571.577,99</td><td>569.700,00</td></tr>
+<tr><td>5</td><td>8.571.528,63</td><td>569.698,47</td></tr>
+<tr><td>6</td><td>8.571.517,20</td><td>569.646,49</td></tr>
+<tr><td>7</td><td>8.571.540,53</td><td>569.636,54</td></tr>
+<tr><td>8</td><td>8.571.617,88</td><td>569.603,56</td></tr>
+<tr><td>9</td><td>8.571.622,22</td><td>569.627,01</td></tr>
+<tr><td>10</td><td>8.571.720,26</td><td>569.673,80</td></tr>
+<tr><td>11</td><td>8.571.720,30</td><td>569.677,08</td></tr>
+<tr><td>12</td><td>8.571.759,22</td><td>569.692,50</td></tr>
+<tr><td>13</td><td>8.571.914,87</td><td>569.754,19</td></tr>
+<tr><td>14</td><td>8.571.967,78</td><td>569.750,57</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS 2000, fuso 24</td></tr>
+</table>

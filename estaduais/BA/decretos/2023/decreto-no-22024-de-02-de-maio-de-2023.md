@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado de Distribuição - RED 50m³<br> 			MUNICÍPIO: Ibicuí - Bahia<br> 			LOCALIDADE: Fazenda Boa Esperança, Zona do Rio Novo, Distrito de Ibitupã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>406.961,5119</p> 			</td> 			<td> 			<p>8.394.991,9396</p> 			</td> 			<td> 			<p>2º24'01"</p> 			</td> 			<td> 			<p>11,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>406.962,0103</p> 			</td> 			<td> 			<p>8.395.003,8291</p> 			</td> 			<td> 			<p>272º59'24"</p> 			</td> 			<td> 			<p>70,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>406.891,1343</p> 			</td> 			<td> 			<p>8.395.007,5313</p> 			</td> 			<td> 			<p>182º59'28"</p> 			</td> 			<td> 			<p>11,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>406.890,5134</p> 			</td> 			<td> 			<p>8.394.995,6482</p> 			</td> 			<td> 			<p>92º59'24"</p> 			</td> 			<td> 			<p>71,10</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 845,26m²<br> 			Perímetro: 165,87m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de Distribuição - RED 50m³<br>MUNICÍPIO: Ibicuí - Bahia<br>LOCALIDADE: Fazenda Boa Esperança, Zona do Rio Novo, Distrito de Ibitupã</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>406.961,5119</td><td>8.394.991,9396</td><td>2º24'01"</td><td>11,90</td></tr>
+<tr><td>V2</td><td>V3</td><td>406.962,0103</td><td>8.395.003,8291</td><td>272º59'24"</td><td>70,97</td></tr>
+<tr><td>V3</td><td>V4</td><td>406.891,1343</td><td>8.395.007,5313</td><td>182º59'28"</td><td>11,90</td></tr>
+<tr><td>V4</td><td>V1</td><td>406.890,5134</td><td>8.394.995,6482</td><td>92º59'24"</td><td>71,10</td></tr>
+<tr><td colspan="6">Área: 845,26m²<br>Perímetro: 165,87m</td></tr>
+</table>

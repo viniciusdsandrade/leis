@@ -22,7 +22,19 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados no Fundo Estadual de Saúde - FESBA, na forma abaixo indicada, os custos dos seguintes projetos e atividade:
 
-<table>  <tr>   <td>   <p>UNI. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$1,00</p>   </td>   <td>   <p>VALOR DA    REDUÇÃO  R$1,00</p>   </td>  </tr>  <tr>   <td>   <p>19.40</p>   </td>   <td>   <p>13070214.008</p>   </td>   <td>   <p>3.4.90.92</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.349.100</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.349.100</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13754283.016</p>   </td>   <td>   <p>3.1.90.92</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>200.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p></p>   </td>   <td>   <p>200.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.40.42</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>209.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p></p>   </td>   <td>   <p>209.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13754283.017</p>   </td>   <td>   <p>3.1.90.92</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>320</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p></p>   </td>   <td>   <p>320</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.92</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p>280</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>35</p>   </td>   <td>   <p></p>   </td>   <td>   <p>280</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.758.700</p>   </td>   <td>   <p>2.758.700</p>   </td>  </tr> </table>
+| UNI. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$1,00 | VALOR DA REDUÇÃO R$1,00 |
+| --- | --- | --- | --- | --- | --- |
+| 19.40 | 13070214.008 | 3.4.90.92 | 00 | 2.349.100 |  |
+|  |  | 3.4.90.39 | 00 |  | 2.349.100 |
+|  | 13754283.016 | 3.1.90.92 | 35 | 200.000 |  |
+|  |  | 3.1.90.14 | 35 |  | 200.000 |
+|  |  | 4.5.40.42 | 35 | 209.000 |  |
+|  |  | 4.5.90.52 | 35 |  | 209.000 |
+|  | 13754283.017 | 3.1.90.92 | 01 | 320 |  |
+|  |  | 3.1.90.14 | 01 |  | 320 |
+|  |  | 3.1.90.92 | 35 | 280 |  |
+|  |  | 3.1.90.14 | 35 |  | 280 |
+|  |  | TOTAL |  | 2.758.700 | 2.758.700 |
 
 **Art. 2º** - Este decreto entra em vigor na data da sua publicação.
 

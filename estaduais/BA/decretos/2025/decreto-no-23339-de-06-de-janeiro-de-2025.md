@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado de Distribuição 50m³<br> 			MUNICÍPIO: Ubaitaba - Bahia<br> 			LOCALIDADE: Fazenda Pirangi, Pirauna</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>455.200,8758</p> 			</td> 			<td> 			<p>8.419.994,4697</p> 			</td> 			<td> 			<p>295°02'49''</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>455.191,8162</p> 			</td> 			<td> 			<p>8.419.998,7033</p> 			</td> 			<td> 			<p>25°02'48''</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>455.196,0498</p> 			</td> 			<td> 			<p>8.420.007,7630</p> 			</td> 			<td> 			<p>115°02'49''</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>455.205,1094</p> 			</td> 			<td> 			<p>8.420.003,5294</p> 			</td> 			<td> 			<p>205°02'48''</p> 			</td> 			<td> 			<p>6,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>455.202,1481</p> 			</td> 			<td> 			<p>8.419.997,1924</p> 			</td> 			<td> 			<p>205°02'47''</p> 			</td> 			<td> 			<p>3,01</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 100,00m²<br> 			Perímetro: 40,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de Distribuição 50m³<br>MUNICÍPIO: Ubaitaba - Bahia<br>LOCALIDADE: Fazenda Pirangi, Pirauna</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>455.200,8758</td><td>8.419.994,4697</td><td>295°02'49''</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>455.191,8162</td><td>8.419.998,7033</td><td>25°02'48''</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>455.196,0498</td><td>8.420.007,7630</td><td>115°02'49''</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V5</td><td>455.205,1094</td><td>8.420.003,5294</td><td>205°02'48''</td><td>6,99</td></tr>
+<tr><td>V5</td><td>V1</td><td>455.202,1481</td><td>8.419.997,1924</td><td>205°02'47''</td><td>3,01</td></tr>
+<tr><td colspan="6">Área: 100,00m²<br>Perímetro: 40,00m</td></tr>
+</table>

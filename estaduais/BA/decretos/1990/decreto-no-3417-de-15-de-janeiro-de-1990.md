@@ -36,4 +36,16 @@ Fernando Daltro
 
 A N E X O II
 
-<table> <tbody> <tr> <td> <p>1ª Circunscrição Regional de Trânsito - 1º CIRETRAN</p> </td> </tr> <tr> <td> <p>Sede: Santo Amaro</p> </td> </tr> <tr> <td> <p>Omissis</p> </td> </tr> <tr> <td> <p>5ª Região de Trânsito - RETRAN 01/05</p> </td> </tr> <tr> <td> <p>Sede: Muritiba</p> </td> </tr> <tr> <td> <p>Omissis</p> </td> </tr> <tr> <td> <p>8ª Região de Trânsito - RETRAN 01/08</p> </td> </tr> </tbody> </table>
+1ª Circunscrição Regional de Trânsito - 1º CIRETRAN
+
+Sede: Santo Amaro
+
+Omissis
+
+5ª Região de Trânsito - RETRAN 01/05
+
+Sede: Muritiba
+
+Omissis
+
+8ª Região de Trânsito - RETRAN 01/08

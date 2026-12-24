@@ -47,4 +47,14 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 13.900,88m²<br> 			LOCALIDADE: Avenida Coca Cola, s/n<br> 			MUNICÍPIO: Mucuri - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8002111,09</p> 			</td> 			<td> 			<p>441236,41</p> 			</td> 			<td> 			<p>116°35'44,78''</p> 			</td> 			<td> 			<p>100,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8002066,28</p> 			</td> 			<td> 			<p>441325,91</p> 			</td> 			<td> 			<p>204°20'57,85''</p> 			</td> 			<td> 			<p>161,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8001919,16</p> 			</td> 			<td> 			<p>441259,33</p> 			</td> 			<td> 			<p>313°03'19,99''</p> 			</td> 			<td> 			<p>74,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8001969,81</p> 			</td> 			<td> 			<p>441205,12</p> 			</td> 			<td> 			<p>348°58'29,91''</p> 			</td> 			<td> 			<p>23,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8001992,65</p> 			</td> 			<td> 			<p>441200,67</p> 			</td> 			<td> 			<p>359°19'15,71''</p> 			</td> 			<td> 			<p>28,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-06</p> 			</td> 			<td> 			<p>8002021,34</p> 			</td> 			<td> 			<p>441200,33</p> 			</td> 			<td> 			<p>21°54'1,45''</p> 			</td> 			<td> 			<p>96,73</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 484,44m<br> 			Área Total: 13.900,88m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 13.900,88m²<br>LOCALIDADE: Avenida Coca Cola, s/n<br>MUNICÍPIO: Mucuri - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8002111,09</td><td>441236,41</td><td>116°35'44,78''</td><td>100,09</td></tr>
+<tr><td>P-02</td><td>8002066,28</td><td>441325,91</td><td>204°20'57,85''</td><td>161,48</td></tr>
+<tr><td>P-03</td><td>8001919,16</td><td>441259,33</td><td>313°03'19,99''</td><td>74,19</td></tr>
+<tr><td>P-04</td><td>8001969,81</td><td>441205,12</td><td>348°58'29,91''</td><td>23,27</td></tr>
+<tr><td>P-05</td><td>8001992,65</td><td>441200,67</td><td>359°19'15,71''</td><td>28,69</td></tr>
+<tr><td>P-06</td><td>8002021,34</td><td>441200,33</td><td>21°54'1,45''</td><td>96,73</td></tr>
+<tr><td colspan="5">Perímetro: 484,44m<br>Área Total: 13.900,88m²</td></tr>
+</table>

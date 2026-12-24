@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Rede Coletora de Esgoto<br> 			MUNICÍPIO: Candeias - Bahia<br> 			LOCALIDADE: Rua Gregório, s/n, Urbis II </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>551.295,5301</p> 			</td> 			<td> 			<p>8.598.335,9245</p> 			</td> 			<td> 			<p>155°40'15''</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>551.296,3551</p> 			</td> 			<td> 			<p>8.598.334,0998</p> 			</td> 			<td> 			<p>69°19'02"</p> 			</td> 			<td> 			<p>35,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>551.329,4934</p> 			</td> 			<td> 			<p>8.598.346,6070</p> 			</td> 			<td> 			<p>335°49'39"</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>551.328,6744</p> 			</td> 			<td> 			<p>8.598.348,4317</p> 			</td> 			<td> 			<p>249°19'33"</p> 			</td> 			<td> 			<p>35,43</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 70,75m²<br> 			Perímetro: 74,85m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Candeias - Bahia<br>LOCALIDADE: Rua Gregório, s/n, Urbis II</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>551.295,5301</td><td>8.598.335,9245</td><td>155°40'15''</td><td>2,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>551.296,3551</td><td>8.598.334,0998</td><td>69°19'02"</td><td>35,42</td></tr>
+<tr><td>V3</td><td>V4</td><td>551.329,4934</td><td>8.598.346,6070</td><td>335°49'39"</td><td>2,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>551.328,6744</td><td>8.598.348,4317</td><td>249°19'33"</td><td>35,43</td></tr>
+<tr><td colspan="6">Área: 70,75m²<br>Perímetro: 74,85m</td></tr>
+</table>

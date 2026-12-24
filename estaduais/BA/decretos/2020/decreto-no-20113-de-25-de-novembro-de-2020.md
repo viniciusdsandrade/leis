@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço 03<br> 			MUNICÍPIO: Camaçari - Bahia<br> 			LOCALIDADE: Lote nº 1327, Quadra "CN", Loteamento Parque Real Serra Verde, BA-522, Estrada da Cascalheira.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.590.411,3515</p> 			</td> 			<td> 			<p>577.397,3693</p> 			</td> 			<td> 			<p>328°48'32''</p> 			</td> 			<td> 			<p>18,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.590.426,7495</p> 			</td> 			<td> 			<p>577.388,0472</p> 			</td> 			<td> 			<p>48°56'36''</p> 			</td> 			<td> 			<p>24,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.590.442,6952</p> 			</td> 			<td> 			<p>577.406,3541</p> 			</td> 			<td> 			<p>147°33'16''</p> 			</td> 			<td> 			<p>19,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.590.426,0281</p> 			</td> 			<td> 			<p>577.416,9500</p> 			</td> 			<td> 			<p>233°8'49''</p> 			</td> 			<td> 			<p>24,47</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 456,20m²<br> 			Perímetro: 86,49m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço 03<br>MUNICÍPIO: Camaçari - Bahia<br>LOCALIDADE: Lote nº 1327, Quadra "CN", Loteamento Parque Real Serra Verde, BA-522, Estrada da Cascalheira.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.590.411,3515</td><td>577.397,3693</td><td>328°48'32''</td><td>18,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.590.426,7495</td><td>577.388,0472</td><td>48°56'36''</td><td>24,28</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.590.442,6952</td><td>577.406,3541</td><td>147°33'16''</td><td>19,75</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.590.426,0281</td><td>577.416,9500</td><td>233°8'49''</td><td>24,47</td></tr>
+<tr><td colspan="6">Área: 456,20m²<br>Perímetro: 86,49m</td></tr>
+</table>

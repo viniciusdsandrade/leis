@@ -17,7 +17,9 @@ PORTARIA Nº 00172257 DE 06 DE MARÇO DE 2020
 
 O(A) Secretário de Estado do(a) CASA CIVIL - CASA CIVIL, no uso de suas atribuições e tendo em vista o disposto no(a) art. 119, §1º, da Lei nº 6.677, de 26 de setembro de 1994, c/c Emenda Constitucional nº 20, de 15 de dezembro de 1998, e/ou Emenda Constitucional nº 41, de 19 de dezembro de 2003, resolve conceder o direito à Licença-Prêmio ao(s) servidor(es) integrante(s) do Quadro de Pessoal deste órgão, abaixo relacionado(s):
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Quinquênio</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> 14121761</p> 			</td> 			<td> 			<p> TEREZA LEONIZIA COUTO</p> 			</td> 			<td> 			<p> 05.11.2004/04.11.2009</p> 			</td> 			<td> 			<p> 19.03.2020</p> 			</td> 			<td> 			<p> 17.04.2020</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Quinquênio | Data Início | Data Fim |
+| --- | --- | --- | --- | --- |
+| 14121761 | TEREZA LEONIZIA COUTO | 05.11.2004/04.11.2009 | 19.03.2020 | 17.04.2020 |
 
 BRUNO DAUSTER MAGALHAES E SILVA
 

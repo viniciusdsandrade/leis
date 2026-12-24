@@ -22,7 +22,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam aprovados, para o 4º trimestre do ano em curso, em conformidade com os quadros anexos , que integram o presente decreto, os Planos Trimestrais de Aplicação das seguintes Secretarias e órgão:
 
-<table>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>RECURSOS    ORDINÁRIOS</p>   </td>   <td>   <p>RECURSOS    VINCULADOS</p>   </td>   <td>   <p>TOTAL                  (R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>17.00</p>   </td>   <td>   <p>PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</p>   </td>   <td>   <p>                 1.965.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>             1.965.000</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>8.160.003</p>   </td>   <td>   <p>3.015.000</p>   </td>   <td>   <p>11.175.003</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>48.951.003</p>   </td>   <td>   <p>7.255.482</p>   </td>   <td>   <p>56.206.485</p>   </td>  </tr> </table>
+| CÓDIGO | SECRETARIA/ÓRGÃO | RECURSOS ORDINÁRIOS | RECURSOS VINCULADOS | TOTAL (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+| 17.00 | PLANEJAMENTO, CIÊNCIA E TECNOLOGIA | 1.965.000 |  | 1.965.000 |
+| 19.00 | SAÚDE | 8.160.003 | 3.015.000 | 11.175.003 |
+|  | ACUMULADO DO ESTADO | 48.951.003 | 7.255.482 | 56.206.485 |
 
 **Art. 2º** - A execução da despesa autorizada obedecerá ao disposto nos Decretos nos 27.178-A/80, 28.626/82, com as modificações introduzidas pelo Decreto nº 07/91 , respeitados, para cada projeto e atividade, os limites globais estabelecidos no Plano aprovado por este Decreto.
 

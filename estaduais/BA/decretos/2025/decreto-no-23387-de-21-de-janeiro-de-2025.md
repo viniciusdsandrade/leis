@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Elevado de Distribuição - RED 30m³<br> 			MUNICÍPIO: Camaçari - Bahia<br> 			LOCALIDADE: Fazenda Emboacica, Distrito de Monte Gordo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>593.467,171</p> 			</td> 			<td> 			<p>8.606.849,226</p> 			</td> 			<td> 			<p>90°24'48"</p> 			</td> 			<td> 			<p>17,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>593.484,218</p> 			</td> 			<td> 			<p>8.606.849,103</p> 			</td> 			<td> 			<p>178°15'22"</p> 			</td> 			<td> 			<p>21,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>593.484,885</p> 			</td> 			<td> 			<p>8.606.827,194</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>10,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>593.474,587</p> 			</td> 			<td> 			<p>8.606.827,194</p> 			</td> 			<td> 			<p>254°19'58"</p> 			</td> 			<td> 			<p>6,62</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>593.468,212</p> 			</td> 			<td> 			<p>8.606.825,406</p> 			</td> 			<td> 			<p>357°29'51"</p> 			</td> 			<td> 			<p>23,84</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 377,00m²<br> 			Perímetro: 79,73m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Elevado de Distribuição - RED 30m³<br>MUNICÍPIO: Camaçari - Bahia<br>LOCALIDADE: Fazenda Emboacica, Distrito de Monte Gordo</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>593.467,171</td><td>8.606.849,226</td><td>90°24'48"</td><td>17,05</td></tr>
+<tr><td>V2</td><td>V3</td><td>593.484,218</td><td>8.606.849,103</td><td>178°15'22"</td><td>21,92</td></tr>
+<tr><td>V3</td><td>V4</td><td>593.484,885</td><td>8.606.827,194</td><td>270°00'00"</td><td>10,30</td></tr>
+<tr><td>V4</td><td>V5</td><td>593.474,587</td><td>8.606.827,194</td><td>254°19'58"</td><td>6,62</td></tr>
+<tr><td>V5</td><td>V1</td><td>593.468,212</td><td>8.606.825,406</td><td>357°29'51"</td><td>23,84</td></tr>
+<tr><td colspan="6">Área: 377,00m²<br>Perímetro: 79,73m</td></tr>
+</table>

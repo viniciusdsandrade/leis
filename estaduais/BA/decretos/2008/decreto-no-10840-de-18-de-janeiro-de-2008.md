@@ -400,11 +400,16 @@ XXXVII - o caput do art. 918-A:
 
 XXXVIII - o item 03 do Anexo 86, com efeitos retroativos a 27/12/07 (Prot. ICMS 75/07):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/indústria)</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>ÁGUAS MINERAIS E GELO Ver Nota 4 (Água Mineral)</p> </td> <td> <p>Protocolo ICMS 11/91</p> </td> <td> <p>AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC (exceto água mineral), SE, SP e TO</p> </td> <td> <p>Ver Nota 1</p> </td> <td> <p>Ver Nota 8</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/indústria) |
+| --- | --- | --- | --- | --- | --- |
+| 03 | ÁGUAS MINERAIS E GELO Ver Nota 4 (Água Mineral) | Protocolo ICMS 11/91 | AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC (exceto água mineral), SE, SP e TO | Ver Nota 1 | Ver Nota 8 |
 
 XXXIX - o item 05 do Anexo 86, com efeitos retroativos a 01/01/08 (Despacho do Secretário Executivo do CONFAZ nº 99/07):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/indústria)</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>FARINHA DE TRIGO</p> </td> <td> <p>Protocolo ICM 22/85</p> </td> <td> <p>BA, RJ</p> </td> <td> <p>Ver Notas 1 e 3</p> </td> <td> <p>Ver inciso II do § 2º do art. 506-A do RICMS/BA</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>Protocolo ICMS 13/97</p> </td> <td> <p>BA, AC, GO, MG Ver Nota 12</p> </td> <td> <p>Ver Notas 1 e 3</p> </td> <td> <p>120%</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/indústria) |
+| --- | --- | --- | --- | --- | --- |
+| 05 | FARINHA DE TRIGO | Protocolo ICM 22/85 | BA, RJ | Ver Notas 1 e 3 | Ver inciso II do § 2º do art. 506-A do RICMS/BA |
+|  |  | Protocolo ICMS 13/97 | BA, AC, GO, MG Ver Nota 12 | Ver Notas 1 e 3 | 120% |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284 , de 14 de março de 1997, os seguintes dispositivos:
 

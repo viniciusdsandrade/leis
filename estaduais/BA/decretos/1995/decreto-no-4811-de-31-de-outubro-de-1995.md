@@ -22,11 +22,26 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Universidade Estadual de Feira de Santana - UEFS, o crédito suplementar no valor de R$ 54.056,00 (cinqüenta e quatro mil e cinqüenta e seis reais), a ser consignado ao seguinte projeto e atividade:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.63</p>   </td>   <td>   <p>08440214.001</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>11.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442053.080</p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>27.029</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>16.027</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>54.056</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 11.63 | 08440214.001 | 3.1.00.00 | 11.000 |
+|  | 08442053.080 | 3.4.00.00 | 27.029 |
+|  |  | 4.5.00.00 | 16.027 |
+|  |  | TOTAL | 54.056 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR        (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>11.63</p>   </td>   <td>   <p>08440214.001</p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>62</p>   </td>   <td>   <p>5.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.14</p>   </td>   <td>   <p>71</p>   </td>   <td>   <p>1.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>08442053.080</p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>71</p>   </td>   <td>   <p>1.883</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.33</p>   </td>   <td>   <p>71</p>   </td>   <td>   <p>2.803</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.36</p>   </td>   <td>   <p>71</p>   </td>   <td>   <p>2.517</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>71</p>   </td>   <td>   <p>19.826</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.52</p>   </td>   <td>   <p>71</p>   </td>   <td>   <p>16.027</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>54.056</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 11.63 | 08440214.001 | 3.1.90.14 | 62 | 5.000 |
+|  |  | 3.1.90.16 | 62 | 5.000 |
+|  |  | 3.1.90.14 | 71 | 1.000 |
+|  | 08442053.080 | 3.4.90.30 | 71 | 1.883 |
+|  |  | 3.4.90.33 | 71 | 2.803 |
+|  |  | 3.4.90.36 | 71 | 2.517 |
+|  |  | 3.4.90.39 | 71 | 19.826 |
+|  |  | 4.5.90.52 | 71 | 16.027 |
+|  |  |  | TOTAL | 54.056 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício conforme consta do processo nº 27.977/95 - SEPLANTEC.
 

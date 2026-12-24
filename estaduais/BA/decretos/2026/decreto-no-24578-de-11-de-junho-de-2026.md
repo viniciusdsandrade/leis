@@ -43,4 +43,13 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			COORDENADAS DA POLIGONAL DE DESAPROPRIAÇÃO<br> 			Localidade: Rua da Estação, Paripe<br> 			Município: Salvador<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>PONTOS DE COORDENADAS<br> 			ÁREA 10 - 2.446,23m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTOS</p> 			</td> 			<td> 			<p>NORTE (M)</p> 			</td> 			<td> 			<p>ESTE (M)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>84</p> 			</td> 			<td> 			<p>8580297,709</p> 			</td> 			<td> 			<p>557579,626</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>85</p> 			</td> 			<td> 			<p>8580279,071</p> 			</td> 			<td> 			<p>557609,224</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>86</p> 			</td> 			<td> 			<p>8580320,192</p> 			</td> 			<td> 			<p>557651,845</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>87</p> 			</td> 			<td> 			<p>8580346,816</p> 			</td> 			<td> 			<p>557609,224</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área total: 2.446,23m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>COORDENADAS DA POLIGONAL DE DESAPROPRIAÇÃO<br>Localidade: Rua da Estação, Paripe<br>Município: Salvador</td></tr>
+<tr><td colspan="3">PONTOS DE COORDENADAS<br>ÁREA 10 - 2.446,23m²</td></tr>
+<tr><td>PONTOS</td><td>NORTE (M)</td><td>ESTE (M)</td></tr>
+<tr><td>84</td><td>8580297,709</td><td>557579,626</td></tr>
+<tr><td>85</td><td>8580279,071</td><td>557609,224</td></tr>
+<tr><td>86</td><td>8580320,192</td><td>557651,845</td></tr>
+<tr><td>87</td><td>8580346,816</td><td>557609,224</td></tr>
+<tr><td colspan="3">Área total: 2.446,23m²</td></tr>
+</table>

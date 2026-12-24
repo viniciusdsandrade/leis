@@ -47,4 +47,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar;<br> 			ÁREA: 7.345,82m²;<br> 			LOCALIDADE: Rua da Quadra, s/n, Nossa Senhora Aparecida;<br> 			MUNICÍPIO: Wenceslau Guimarães - Bahia.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8496672,15</p> 			</td> 			<td> 			<p>434132,69</p> 			</td> 			<td> 			<p>162°57'58''</p> 			</td> 			<td> 			<p>47,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8496627,14</p> 			</td> 			<td> 			<p>434146,48</p> 			</td> 			<td> 			<p>250°46'56''</p> 			</td> 			<td> 			<p>25,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8496618,76</p> 			</td> 			<td> 			<p>434122,44</p> 			</td> 			<td> 			<p>240°12'3''</p> 			</td> 			<td> 			<p>106,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8496565,97</p> 			</td> 			<td> 			<p>434030,26</p> 			</td> 			<td> 			<p>337°49'54''</p> 			</td> 			<td> 			<p>67,55m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8496628,53</p> 			</td> 			<td> 			<p>434004,77</p> 			</td> 			<td> 			<p>71°10'15''</p> 			</td> 			<td> 			<p>135,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 7.345,82m²<br> 			Perímetro: 381,45m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar;<br>ÁREA: 7.345,82m²;<br>LOCALIDADE: Rua da Quadra, s/n, Nossa Senhora Aparecida;<br>MUNICÍPIO: Wenceslau Guimarães - Bahia.</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>8496672,15</td><td>434132,69</td><td>162°57'58''</td><td>47,08</td></tr>
+<tr><td>P-02</td><td>8496627,14</td><td>434146,48</td><td>250°46'56''</td><td>25,46</td></tr>
+<tr><td>P-03</td><td>8496618,76</td><td>434122,44</td><td>240°12'3''</td><td>106,23</td></tr>
+<tr><td>P-04</td><td>8496565,97</td><td>434030,26</td><td>337°49'54''</td><td>67,55m</td></tr>
+<tr><td>P-05</td><td>8496628,53</td><td>434004,77</td><td>71°10'15''</td><td>135,15</td></tr>
+<tr><td colspan="5">Área Total: 7.345,82m²<br>Perímetro: 381,45m</td></tr>
+</table>

@@ -22,7 +22,13 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA /ÓRGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 4º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>11.00</p>   </td>   <td>   <p>EDUCAÇÃO</p>   </td>   <td>   <p>17.269.455</p>   </td>   <td>   <p>7.350.726</p>   </td>   <td>   <p>24.620.181</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>13.785.054</p>   </td>   <td>   <p>8.548.300</p>   </td>   <td>   <p>22.333.354</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>129.724.024</p>   </td>   <td>   <p>39.019.395</p>   </td>   <td>   <p>168.743.419</p>   </td>  </tr> </table>
+|  |  |  |  | (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA /ÓRGÃO | RECURSOS | ACUMULADOS | DO 4º PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 11.00 | EDUCAÇÃO | 17.269.455 | 7.350.726 | 24.620.181 |
+| 19.00 | SAÚDE | 13.785.054 | 8.548.300 | 22.333.354 |
+|  | ACUMULADO DO ESTADO | 129.724.024 | 39.019.395 | 168.743.419 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

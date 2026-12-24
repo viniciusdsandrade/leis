@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> 			IMÓVEL: Caixa de Quebra Pressão<br> 			MUNICÍPIO: Itaparica - Bahia<br> 			LOCALIDADE: Fazenda Inveja, Amoreiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação </p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>536.818,0711</p> 			</td> 			<td> 			<p>8.572.575,9109</p> 			</td> 			<td> 			<p>71°52'23"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>536.822,8229</p> 			</td> 			<td> 			<p>8.572.577,4665</p> 			</td> 			<td> 			<p>341°52'23"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>536.821,2673</p> 			</td> 			<td> 			<p>8.572.582,2183</p> 			</td> 			<td> 			<p>251°52'26"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>536.816,5153</p> 			</td> 			<td> 			<p>8.572.580,6627</p> 			</td> 			<td> 			<p>161°52'15"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 25,00m²<br> 			Perímetro: 20,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Caixa de Quebra Pressão<br>MUNICÍPIO: Itaparica - Bahia<br>LOCALIDADE: Fazenda Inveja, Amoreiras</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>536.818,0711</td><td>8.572.575,9109</td><td>71°52'23"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>536.822,8229</td><td>8.572.577,4665</td><td>341°52'23"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>536.821,2673</td><td>8.572.582,2183</td><td>251°52'26"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>536.816,5153</td><td>8.572.580,6627</td><td>161°52'15"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 25,00m²<br>Perímetro: 20,00m</td></tr>
+</table>

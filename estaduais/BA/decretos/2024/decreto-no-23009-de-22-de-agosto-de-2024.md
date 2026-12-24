@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br> 			IMÓVEL: Estação de Tratamento de Água - ETA<br> 			MUNICÍPIO: Itagimirim - Bahia<br> 			LOCALIDADE: Rua São Domingos, nº 501, Bairro Centro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>434.559,3044</p> 			</td> 			<td> 			<p>8.221.664,7030</p> 			</td> 			<td> 			<p>71°54'42"</p> 			</td> 			<td> 			<p>5,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>434.564,4375</p> 			</td> 			<td> 			<p>8.221.666,3796</p> 			</td> 			<td> 			<p>341°54'42"</p> 			</td> 			<td> 			<p>19,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>434.558,5383</p> 			</td> 			<td> 			<p>8.221.684,4406</p> 			</td> 			<td> 			<p>251°49'44"</p> 			</td> 			<td> 			<p>5,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>434.552,8626</p> 			</td> 			<td> 			<p>8.221.682,5777</p> 			</td> 			<td> 			<p>160°10'53"</p> 			</td> 			<td> 			<p>19,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 108,03m²<br> 			Perímetro: 49,37m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas SIRGAS<br>IMÓVEL: Estação de Tratamento de Água - ETA<br>MUNICÍPIO: Itagimirim - Bahia<br>LOCALIDADE: Rua São Domingos, nº 501, Bairro Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>434.559,3044</td><td>8.221.664,7030</td><td>71°54'42"</td><td>5,40</td></tr>
+<tr><td>V2</td><td>V3</td><td>434.564,4375</td><td>8.221.666,3796</td><td>341°54'42"</td><td>19,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>434.558,5383</td><td>8.221.684,4406</td><td>251°49'44"</td><td>5,97</td></tr>
+<tr><td>V4</td><td>V1</td><td>434.552,8626</td><td>8.221.682,5777</td><td>160°10'53"</td><td>19,00</td></tr>
+<tr><td colspan="6">Área: 108,03m²<br>Perímetro: 49,37m</td></tr>
+</table>

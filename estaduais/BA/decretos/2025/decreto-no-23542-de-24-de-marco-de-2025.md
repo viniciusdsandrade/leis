@@ -45,4 +45,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de 100m³<br> 			MUNICÍPIO: Planalto - Bahia<br> 			LOCALIDADE: Fazenda Rancharia, Região de Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>332.791,48</p> 			</td> 			<td> 			<p>8.379.464,60</p> 			</td> 			<td> 			<p>107°34'54"</p> 			</td> 			<td> 			<p>17,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>332.808,08</p> 			</td> 			<td> 			<p>8.379.459,34</p> 			</td> 			<td> 			<p>216°19'55"</p> 			</td> 			<td> 			<p>10,65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>332.801,77</p> 			</td> 			<td> 			<p>8.379.450,76</p> 			</td> 			<td> 			<p>307°54'41"</p> 			</td> 			<td> 			<p>16,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>332.788,75</p> 			</td> 			<td> 			<p>8.379.460,90</p> 			</td> 			<td> 			<p>36°25'17"</p> 			</td> 			<td> 			<p>4,60</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 125,74m²<br> 			Perímetro: 49,16m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de 100m³<br>MUNICÍPIO: Planalto - Bahia<br>LOCALIDADE: Fazenda Rancharia, Região de Santana</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>332.791,48</td><td>8.379.464,60</td><td>107°34'54"</td><td>17,41</td></tr>
+<tr><td>V2</td><td>V3</td><td>332.808,08</td><td>8.379.459,34</td><td>216°19'55"</td><td>10,65</td></tr>
+<tr><td>V3</td><td>V4</td><td>332.801,77</td><td>8.379.450,76</td><td>307°54'41"</td><td>16,50</td></tr>
+<tr><td>V4</td><td>V1</td><td>332.788,75</td><td>8.379.460,90</td><td>36°25'17"</td><td>4,60</td></tr>
+<tr><td colspan="6">Área: 125,74m²<br>Perímetro: 49,16m</td></tr>
+</table>

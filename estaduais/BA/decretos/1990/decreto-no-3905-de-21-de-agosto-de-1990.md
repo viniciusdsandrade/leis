@@ -22,7 +22,26 @@ D E C R E T A
 
 **Art. 1º** - Fica considerada de utilidade pública par efeito de desapropriação a área delimitada pela poligonal a seguir indicada, a qual totaliza 236.055,75 m², para a construção do Sistema Viário do Iguatemi, iniciando-se no ponto 01 de coordenadas N = 8.565.300,00 e E = 558.300,00, daí sucessivamente dos pontos 02 até 15, fechando a poligonal no ponto 01:
 
-<table> <tbody> <tr> <td colspan="4"> <p>C O O R D E N A D A S</p> </td> </tr> <tr> <td> <p>PONTO</p> </td> <td> <p>- N -</p> </td> <td> <p>- E -</p> </td> <td> <p>DISTÃNCIAS</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>8.565.300,00</p> </td> <td> <p>558.300,00</p> </td> <td> <p>206,16</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>8.565.500,00</p> </td> <td> <p>558.350,00</p> </td> <td> <p>180,28</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>8.565.600,00</p> </td> <td> <p>558.500,00</p> </td> <td> <p>353,55</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>8.565.550,00</p> </td> <td> <p>558.850,00</p> </td> <td> <p>450,00</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>8.565.550,00</p> </td> <td> <p>559.300,00</p> </td> <td> <p>70,71</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>8.565.600,00</p> </td> <td> <p>559.350,00</p> </td> <td> <p>100,00</p> </td> </tr> <tr> <td> <p>07</p> </td> <td> <p>8.565.500,00</p> </td> <td> <p>559.350,00</p> </td> <td> <p>70,71</p> </td> </tr> <tr> <td> <p>08</p> </td> <td> <p>8.565.450,00</p> </td> <td> <p>559.300,00</p> </td> <td> <p>150,00</p> </td> </tr> <tr> <td> <p>09</p> </td> <td> <p>8.565.300,00</p> </td> <td> <p>559.300,00</p> </td> <td> <p>70,71</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>8.565.250,00</p> </td> <td> <p>559.250,00</p> </td> <td> <p>360,56</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>8.565.450,00</p> </td> <td> <p>558.950,00</p> </td> <td> <p>300,00</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>8.565.450,00</p> </td> <td> <p>558.650,00</p> </td> <td> <p>55,90</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>8.565.425,00</p> </td> <td> <p>558.600,00</p> </td> <td> <p>225,00</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>8.565.200,00</p> </td> <td> <p>558.600,00</p> </td> <td> <p>300,00</p> </td> </tr> <tr> <td> <p>15</p> </td> <td> <p>8.565.200,00</p> </td> <td> <p>558.300,00</p> </td> <td> <p>100,00</p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>8.565.300,00</p> </td> <td> <p>558.300,00</p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="4">C O O R D E N A D A S</td></tr>
+<tr><td>PONTO</td><td>- N -</td><td>- E -</td><td>DISTÃNCIAS</td></tr>
+<tr><td>01</td><td>8.565.300,00</td><td>558.300,00</td><td>206,16</td></tr>
+<tr><td>02</td><td>8.565.500,00</td><td>558.350,00</td><td>180,28</td></tr>
+<tr><td>03</td><td>8.565.600,00</td><td>558.500,00</td><td>353,55</td></tr>
+<tr><td>04</td><td>8.565.550,00</td><td>558.850,00</td><td>450,00</td></tr>
+<tr><td>05</td><td>8.565.550,00</td><td>559.300,00</td><td>70,71</td></tr>
+<tr><td>06</td><td>8.565.600,00</td><td>559.350,00</td><td>100,00</td></tr>
+<tr><td>07</td><td>8.565.500,00</td><td>559.350,00</td><td>70,71</td></tr>
+<tr><td>08</td><td>8.565.450,00</td><td>559.300,00</td><td>150,00</td></tr>
+<tr><td>09</td><td>8.565.300,00</td><td>559.300,00</td><td>70,71</td></tr>
+<tr><td>10</td><td>8.565.250,00</td><td>559.250,00</td><td>360,56</td></tr>
+<tr><td>11</td><td>8.565.450,00</td><td>558.950,00</td><td>300,00</td></tr>
+<tr><td>12</td><td>8.565.450,00</td><td>558.650,00</td><td>55,90</td></tr>
+<tr><td>13</td><td>8.565.425,00</td><td>558.600,00</td><td>225,00</td></tr>
+<tr><td>14</td><td>8.565.200,00</td><td>558.600,00</td><td>300,00</td></tr>
+<tr><td>15</td><td>8.565.200,00</td><td>558.300,00</td><td>100,00</td></tr>
+<tr><td>01</td><td>8.565.300,00</td><td>558.300,00</td><td></td></tr>
+</table>
 
 **Art. 2º** - Fica a Companhia de Desenvolvimento da Região Metropolitana da Salvador - CONDER autorizada a efetivar a expropriação por via amigável ou judicial.
 

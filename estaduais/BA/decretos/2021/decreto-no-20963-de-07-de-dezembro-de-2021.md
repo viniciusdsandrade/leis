@@ -47,4 +47,13 @@ Eures Ribeiro Pereira
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 12.668,93m²<br> 			LOCALIDADE: Rua da Saudade s/n, Bairro São Jorge<br> 			MUNICÍPIO: Bom Jesus da Serra - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>8.410.188,407</p> 			</td> 			<td> 			<p>337.166,336</p> 			</td> 			<td> 			<p>185º6'14''</p> 			</td> 			<td> 			<p>85,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>8.410.103,723</p> 			</td> 			<td> 			<p>337.158,781</p> 			</td> 			<td> 			<p>276º3'53,9''</p> 			</td> 			<td> 			<p>65,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>8.410.116,304</p> 			</td> 			<td> 			<p>337.094,260</p> 			</td> 			<td> 			<p>204º34'28,3''</p> 			</td> 			<td> 			<p>99,51</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>8.410.093,006</p> 			</td> 			<td> 			<p>336.997,516</p> 			</td> 			<td> 			<p>285º15'30,9''</p> 			</td> 			<td> 			<p>87,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P15</p> 			</td> 			<td> 			<p>8.410.180,229</p> 			</td> 			<td> 			<p>336.999,904</p> 			</td> 			<td> 			<p>178º58'16,2''</p> 			</td> 			<td> 			<p>166,48</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro:  504,12m</p>  			<p>Área Total: 12.668,93m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 12.668,93m²<br>LOCALIDADE: Rua da Saudade s/n, Bairro São Jorge<br>MUNICÍPIO: Bom Jesus da Serra - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P1</td><td>8.410.188,407</td><td>337.166,336</td><td>185º6'14''</td><td>85,17</td></tr>
+<tr><td>P2</td><td>8.410.103,723</td><td>337.158,781</td><td>276º3'53,9''</td><td>65,75</td></tr>
+<tr><td>P3</td><td>8.410.116,304</td><td>337.094,260</td><td>204º34'28,3''</td><td>99,51</td></tr>
+<tr><td>P4</td><td>8.410.093,006</td><td>336.997,516</td><td>285º15'30,9''</td><td>87,20</td></tr>
+<tr><td>P15</td><td>8.410.180,229</td><td>336.999,904</td><td>178º58'16,2''</td><td>166,48</td></tr>
+<tr><td colspan="5">Perímetro: 504,12m<br>Área Total: 12.668,93m²</td></tr>
+</table>

@@ -43,4 +43,16 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br> 			Localidade: Rua União, Bairro Castelo Branco - PDE 371<br> 			Município: Salvador - Bahia<br> 			Área: 5.718,36m²<br> 			Perímetro: 314,87m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.573.307,93</p> 			</td> 			<td> 			<p>562.049,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.573.295,43</p> 			</td> 			<td> 			<p>562.103,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.573.187,89</p> 			</td> 			<td> 			<p>562.055,79</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.573.190,24</p> 			</td> 			<td> 			<p>562.048,29</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.573.201,11</p> 			</td> 			<td> 			<p>562.036,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.573.214,75</p> 			</td> 			<td> 			<p>562.025,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.573.238,40</p> 			</td> 			<td> 			<p>562.024,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>8.573.269,42</p> 			</td> 			<td> 			<p>562.025,79</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Obras de Contenção e Estabilização de Encostas do Programa de Aceleração do Crescimento - Novo PAC<br>Localidade: Rua União, Bairro Castelo Branco - PDE 371<br>Município: Salvador - Bahia<br>Área: 5.718,36m²<br>Perímetro: 314,87m</td></tr>
+<tr><td>Vértice</td><td>N(m)</td><td>E(m)</td></tr>
+<tr><td>1</td><td>8.573.307,93</td><td>562.049,12</td></tr>
+<tr><td>2</td><td>8.573.295,43</td><td>562.103,59</td></tr>
+<tr><td>3</td><td>8.573.187,89</td><td>562.055,79</td></tr>
+<tr><td>4</td><td>8.573.190,24</td><td>562.048,29</td></tr>
+<tr><td>5</td><td>8.573.201,11</td><td>562.036,08</td></tr>
+<tr><td>6</td><td>8.573.214,75</td><td>562.025,39</td></tr>
+<tr><td>7</td><td>8.573.238,40</td><td>562.024,25</td></tr>
+<tr><td>8</td><td>8.573.269,42</td><td>562.025,79</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

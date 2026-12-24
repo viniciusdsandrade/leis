@@ -45,36 +45,108 @@ Secretária de Infraestrutura Hídrica e Saneamento
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: VITÓRIA DA CONQUISTA<br> 			Localidade: OLHO D’ÁGUA DOS MONTEIROS          UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8344759,77</p> 			</td> 			<td> 			<p>276155,88</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8344759,77</p> 			</td> 			<td> 			<p>276162,88</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8344752,77</p> 			</td> 			<td> 			<p>276162,88</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8344752,77</p> 			</td> 			<td> 			<p>276155,88</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: VITÓRIA DA CONQUISTA<br>Localidade: OLHO D’ÁGUA DOS MONTEIROS UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8344759,77</td><td>276155,88</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8344759,77</td><td>276162,88</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8344752,77</td><td>276162,88</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8344752,77</td><td>276155,88</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: VITÓRIA DA CONQUISTA<br> 			Localidade: OLHO D’ÁGUA DOS MONTEIROS          UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8345195,50</p> 			</td> 			<td> 			<p>276214,10</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8345195,50</p> 			</td> 			<td> 			<p>276221,10</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8345181,50</p> 			</td> 			<td> 			<p>276221,10</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8345181,50</p> 			</td> 			<td> 			<p>276214,10</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 42,00m<br> 			Área Total: 98,00m² - 0,0098ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: VITÓRIA DA CONQUISTA<br>Localidade: OLHO D’ÁGUA DOS MONTEIROS UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8345195,50</td><td>276214,10</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8345195,50</td><td>276221,10</td><td>180°00'00"</td><td>14,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8345181,50</td><td>276221,10</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8345181,50</td><td>276214,10</td><td>360°00'00"</td><td>14,00</td></tr>
+<tr><td colspan="6">Perímetro: 42,00m<br>Área Total: 98,00m² - 0,0098ha</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: BEBEDOURO<br> 			Município: VITÓRIA DA CONQUISTA<br> 			Localidade: OLHO D’ÁGUA DOS MONTEIROS          UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8345149,08</p> 			</td> 			<td> 			<p>276469,59</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8345149,08</p> 			</td> 			<td> 			<p>276475,59</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8345144,08</p> 			</td> 			<td> 			<p>276475,59</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8345144,08</p> 			</td> 			<td> 			<p>276469,59</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 22,00m<br> 			Área Total: 30,00m² - 0,0030ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: BEBEDOURO<br>Município: VITÓRIA DA CONQUISTA<br>Localidade: OLHO D’ÁGUA DOS MONTEIROS UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8345149,08</td><td>276469,59</td><td>90°00'00"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8345149,08</td><td>276475,59</td><td>180°00'00"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8345144,08</td><td>276475,59</td><td>270°00'00"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8345144,08</td><td>276469,59</td><td>360°00'00"</td><td>5,00</td></tr>
+<tr><td colspan="6">Perímetro: 22,00m<br>Área Total: 30,00m² - 0,0030ha</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: TANQUE DO CONCENTRADO<br> 			Município: VITÓRIA DA CONQUISTA<br> 			Localidade: OLHO D’ÁGUA DOS MONTEIROS          UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8345203,61</p> 			</td> 			<td> 			<p>276538,66</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>40,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8345203,61</p> 			</td> 			<td> 			<p>276578,86</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>20,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8345183,41</p> 			</td> 			<td> 			<p>276578,86</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>40,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8345183,41</p> 			</td> 			<td> 			<p>276538,66</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>20,20</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 120,80m<br> 			Área Total: 812,04m² - 0,0812ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: TANQUE DO CONCENTRADO<br>Município: VITÓRIA DA CONQUISTA<br>Localidade: OLHO D’ÁGUA DOS MONTEIROS UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8345203,61</td><td>276538,66</td><td>90°00'00"</td><td>40,20</td></tr>
+<tr><td>V2</td><td>V3</td><td>8345203,61</td><td>276578,86</td><td>180°00'00"</td><td>20,20</td></tr>
+<tr><td>V3</td><td>V4</td><td>8345183,41</td><td>276578,86</td><td>270°00'00"</td><td>40,20</td></tr>
+<tr><td>V4</td><td>V1</td><td>8345183,41</td><td>276538,66</td><td>360°00'00"</td><td>20,20</td></tr>
+<tr><td colspan="6">Perímetro: 120,80m<br>Área Total: 812,04m² - 0,0812ha</td></tr>
+</table>
 
 ## ANEXO V
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: VITÓRIA DA CONQUISTA<br> 			Localidade: SÃO DOMINGOS                                      UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8357468,64</p> 			</td> 			<td> 			<p>323460,88</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8357468,64</p> 			</td> 			<td> 			<p>323474,88</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8357461,64</p> 			</td> 			<td> 			<p>323474,88</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8357461,64</p> 			</td> 			<td> 			<p>323460,88</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 42,00m<br> 			Área Total: 98,00m² - 0,0098ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: VITÓRIA DA CONQUISTA<br>Localidade: SÃO DOMINGOS UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8357468,64</td><td>323460,88</td><td>90°00'00"</td><td>14,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8357468,64</td><td>323474,88</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8357461,64</td><td>323474,88</td><td>270°00'00"</td><td>14,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8357461,64</td><td>323460,88</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 42,00m<br>Área Total: 98,00m² - 0,0098ha</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: VITÓRIA DA CONQUISTA<br> 			Localidade: SÃO DOMINGOS                                      UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8357056,95</p> 			</td> 			<td> 			<p>315183,18</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8357056,95</p> 			</td> 			<td> 			<p>315190,18</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8357049,95</p> 			</td> 			<td> 			<p>315190,18</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8357049,95</p> 			</td> 			<td> 			<p>315183,18</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: VITÓRIA DA CONQUISTA<br>Localidade: SÃO DOMINGOS UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8357056,95</td><td>315183,18</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8357056,95</td><td>315190,18</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8357049,95</td><td>315190,18</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8357049,95</td><td>315183,18</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO<br> 			Município: VITÓRIA DA CONQUISTA<br> 			Localidade: CAPINAL                                                 UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8339168,65</p> 			</td> 			<td> 			<p>306650,10</p> 			</td> 			<td> 			<p>116°41'27"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8339165,51</p> 			</td> 			<td> 			<p>306656,36</p> 			</td> 			<td> 			<p>206°41'27"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8339153,00</p> 			</td> 			<td> 			<p>306650,07</p> 			</td> 			<td> 			<p>296°41'27"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8339156,14</p> 			</td> 			<td> 			<p>306643,82</p> 			</td> 			<td> 			<p>26°41'27"</p> 			</td> 			<td> 			<p>14,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 42,00<br> 			Área Total: 98,00m² - 0,0098ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO<br>Município: VITÓRIA DA CONQUISTA<br>Localidade: CAPINAL UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8339168,65</td><td>306650,10</td><td>116°41'27"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8339165,51</td><td>306656,36</td><td>206°41'27"</td><td>14,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8339153,00</td><td>306650,07</td><td>296°41'27"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8339156,14</td><td>306643,82</td><td>26°41'27"</td><td>14,00</td></tr>
+<tr><td colspan="6">Perímetro: 42,00<br>Área Total: 98,00m² - 0,0098ha</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: POÇO (CAPTAÇÃO)<br> 			Município: VITÓRIA DA CONQUISTA<br> 			Localidade: CAPINAL                                                 UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8339481,19</p> 			</td> 			<td> 			<p>305043,64</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8339481,19</p> 			</td> 			<td> 			<p>305050,64</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8339474,19</p> 			</td> 			<td> 			<p>305050,64</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8339474,19</p> 			</td> 			<td> 			<p>305043,64</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: POÇO (CAPTAÇÃO)<br>Município: VITÓRIA DA CONQUISTA<br>Localidade: CAPINAL UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8339481,19</td><td>305043,64</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8339481,19</td><td>305050,64</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8339474,19</td><td>305050,64</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8339474,19</td><td>305043,64</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>
 
 ## ANEXO IX
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: CAIXA DE QUEBRA PRESSÃO<br> 			Município: VITÓRIA DA CONQUISTA<br> 			Localidade: SÃO JOAQUIM II                                        UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 39ºWGr<br> 			 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte</p> 			</td> 			<td> 			<p>Coord. Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8338211,26</p> 			</td> 			<td> 			<p>305467,52</p> 			</td> 			<td> 			<p>134°34'27"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8338206,35</p> 			</td> 			<td> 			<p>305472,51</p> 			</td> 			<td> 			<p>224°34'27"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8338201,36</p> 			</td> 			<td> 			<p>305467,59</p> 			</td> 			<td> 			<p>314°34'27"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8338206,27</p> 			</td> 			<td> 			<p>305462,61</p> 			</td> 			<td> 			<p>44°34'27"</p> 			</td> 			<td> 			<p>7,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 28,00m<br> 			Área Total: 49,00m² - 0,0049ha<br> 			 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: CAIXA DE QUEBRA PRESSÃO<br>Município: VITÓRIA DA CONQUISTA<br>Localidade: SÃO JOAQUIM II UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte</td><td>Coord. Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>V1</td><td>V2</td><td>8338211,26</td><td>305467,52</td><td>134°34'27"</td><td>7,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8338206,35</td><td>305472,51</td><td>224°34'27"</td><td>7,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8338201,36</td><td>305467,59</td><td>314°34'27"</td><td>7,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8338206,27</td><td>305462,61</td><td>44°34'27"</td><td>7,00</td></tr>
+<tr><td colspan="6">Perímetro: 28,00m<br>Área Total: 49,00m² - 0,0049ha</td></tr>
+</table>

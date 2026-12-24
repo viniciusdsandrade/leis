@@ -168,4 +168,27 @@ A N E X O II
 
 Quadro de funções gratificadas do Serviço de Construções Escolares - CONESC
 
-<table> <tbody> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Gabinete do Diretor</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário Administrativo</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Coordenação de Planei amento - COPLAN</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Gerencia Financeira – GEFIN</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Execução Orçamentária</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Contabilidade</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Auditoria</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Secretário Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Gerência de Estudos e Projetos - GEPRO</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Gerência de Construções - GECON</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Serviço Administrativo - SERAD</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Comunicação e Informação</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Material e Patrimônio</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Encargos Auxiliares</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Pessoal</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Secretário Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Serviço de Manutenção e Reparos - SEREP</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário Assistente</p> </td> <td> <p>1-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>SUPERVISOR DE GRUPO DE TRABALHO</p> </td> <td> <p>3-F</p> </td> <td> <p>10</p> </td> </tr> </tbody> </table>
+| DENOMINAÇÃO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| Gabinete do Diretor |  |  |
+| - Secretário Administrativo | 2-F | 01 |
+| Coordenação de Planei amento - COPLAN |  |  |
+| - Secretário Assistente | 1-F | 01 |
+| Gerencia Financeira – GEFIN |  |  |
+| - Chefe da Seção de Execução Orçamentária | 2-F | 01 |
+| - Chefe da Seção de Contabilidade | 2-F | 01 |
+| - Chefe da Seção de Auditoria | 2-F | 01 |
+| - Secretário Assistente | 1-F | 01 |
+| Gerência de Estudos e Projetos - GEPRO |  |  |
+| - Secretário Assistente | 1-F | 01 |
+| Gerência de Construções - GECON |  |  |
+| - Secretário Assistente | 1-F | 01 |
+| Serviço Administrativo - SERAD |  |  |
+| - Chefe da Seção de Comunicação e Informação | 2-F | 01 |
+| - Chefe da Seção de Material e Patrimônio | 2-F | 01 |
+| - Chefe da Seção de Encargos Auxiliares | 2-F | 01 |
+| - Chefe da Seção de Pessoal | 2-F | 01 |
+| - Secretário Assistente | 1-F | 01 |
+| Serviço de Manutenção e Reparos - SEREP |  |  |
+| - Secretário Assistente | 1-F | 01 |
+| SUPERVISOR DE GRUPO DE TRABALHO | 3-F | 10 |

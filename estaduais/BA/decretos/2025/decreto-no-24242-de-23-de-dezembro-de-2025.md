@@ -43,4 +43,23 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			OBJETO: Obras de Urbanização<br> 			LOCALIDADE: Estrada Velha de Jaíba, s/n<br> 			MUNICÍPIO: Feira de Santana - Bahia<br> 			ÁREA: 1.493.182,00m²</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Este(m)</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>513.729,71</p> 			</td> 			<td> 			<p>8.645.638,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>513.777,53</p> 			</td> 			<td> 			<p>8.645.341,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>512.889,58</p> 			</td> 			<td> 			<p>8.644.527,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>512.783,67</p> 			</td> 			<td> 			<p>8.644.468,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>512.473,40</p> 			</td> 			<td> 			<p>8.644.406,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>512.202,32</p> 			</td> 			<td> 			<p>8.644.346,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>512.024,11</p> 			</td> 			<td> 			<p>8.644.381,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>511.875,36</p> 			</td> 			<td> 			<p>8.644.378,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>511.699,00</p> 			</td> 			<td> 			<p>8.644.453,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>511.990,42</p> 			</td> 			<td> 			<p>8.644.821,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>512.123,31</p> 			</td> 			<td> 			<p>8.644.975,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>512.230,15</p> 			</td> 			<td> 			<p>8.645.176,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>512.236,16</p> 			</td> 			<td> 			<p>8.645.189,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>512.340,50</p> 			</td> 			<td> 			<p>8.645.486,48</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>SIRGAS 2000</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Perímetro: 5.369,08m<br> 			Área total: 1.493,182,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>OBJETO: Obras de Urbanização<br>LOCALIDADE: Estrada Velha de Jaíba, s/n<br>MUNICÍPIO: Feira de Santana - Bahia<br>ÁREA: 1.493.182,00m²</td></tr>
+<tr><td>Ponto</td><td>Coord.Este(m)</td><td>Coord.Norte(m)</td></tr>
+<tr><td>1</td><td>513.729,71</td><td>8.645.638,39</td></tr>
+<tr><td>2</td><td>513.777,53</td><td>8.645.341,71</td></tr>
+<tr><td>3</td><td>512.889,58</td><td>8.644.527,76</td></tr>
+<tr><td>4</td><td>512.783,67</td><td>8.644.468,60</td></tr>
+<tr><td>5</td><td>512.473,40</td><td>8.644.406,41</td></tr>
+<tr><td>6</td><td>512.202,32</td><td>8.644.346,98</td></tr>
+<tr><td>7</td><td>512.024,11</td><td>8.644.381,01</td></tr>
+<tr><td>8</td><td>511.875,36</td><td>8.644.378,78</td></tr>
+<tr><td>9</td><td>511.699,00</td><td>8.644.453,58</td></tr>
+<tr><td>10</td><td>511.990,42</td><td>8.644.821,00</td></tr>
+<tr><td>11</td><td>512.123,31</td><td>8.644.975,39</td></tr>
+<tr><td>12</td><td>512.230,15</td><td>8.645.176,98</td></tr>
+<tr><td>13</td><td>512.236,16</td><td>8.645.189,45</td></tr>
+<tr><td>14</td><td>512.340,50</td><td>8.645.486,48</td></tr>
+<tr><td colspan="3">SIRGAS 2000</td></tr>
+<tr><td colspan="3">Perímetro: 5.369,08m<br>Área total: 1.493,182,00m²</td></tr>
+</table>

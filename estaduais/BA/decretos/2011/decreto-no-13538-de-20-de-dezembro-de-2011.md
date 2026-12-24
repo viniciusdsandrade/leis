@@ -42,6 +42,26 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: CAPTAÇÃO</p> <p>MUNICÍPIO:CAMAMU</p> <p>LOCALIDADE:BARCELOS DO SUL</p> <p>DATUM: SAD-69</p> <p>MERID CENTRAL: 39º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord Norte</p> </td> <td> <p>Coord Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância <br> (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8446388,54</p> </td> <td> <p>499656,21</p> </td> <td> <p>116º47'58"</p> </td> <td> <p>8,37</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8446369,60</p> </td> <td> <p>499648,41</p> </td> <td> <p>202º22'12"</p> </td> <td> <p>20,49</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8446373,94</p> </td> <td> <p>499640,12</p> </td> <td> <p>297º40'16"</p> </td> <td> <p>9,36</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8446392,31</p> </td> <td> <p>499648,74</p> </td> <td> <p>25º07'52"</p> </td> <td> <p>20,29</p> </td> </tr> <tr> <td> <p>Perímetro:</p> </td> <td> <p>58,51</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Área Total:</p> </td> <td> <p>180,34m²</p> </td> <td> <p>0,018034ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I</td></tr>
+<tr><td colspan="6">IMÓVEL: CAPTAÇÃO<br>MUNICÍPIO:CAMAMU<br>LOCALIDADE:BARCELOS DO SUL<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord Norte</td><td>Coord Este</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8446388,54</td><td>499656,21</td><td>116º47'58"</td><td>8,37</td></tr>
+<tr><td>M02</td><td>M03</td><td>8446369,60</td><td>499648,41</td><td>202º22'12"</td><td>20,49</td></tr>
+<tr><td>M03</td><td>M04</td><td>8446373,94</td><td>499640,12</td><td>297º40'16"</td><td>9,36</td></tr>
+<tr><td>M04</td><td>M01</td><td>8446392,31</td><td>499648,74</td><td>25º07'52"</td><td>20,29</td></tr>
+<tr><td>Perímetro:</td><td>58,51</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>180,34m²</td><td>0,018034ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL: ESTAÇÃO DE TRATAMENTO DE ÁGUA</p> <p>MUNICÍPIO:CAMAMU</p> <p>LOCALIDADE: BARCELOS DO SUL</p> <p>DATUM:             SAD-69</p> <p>MERID CENTRAL: 39º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord Norte</p> </td> <td> <p>Coord Este</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância <br> (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8447030,63</p> </td> <td> <p>498955,72</p> </td> <td> <p>181º49'22"</p> </td> <td> <p>20,41</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8447029,17</p> </td> <td> <p>498935,36</p> </td> <td> <p>265º53'34"</p> </td> <td> <p>20,41</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8447049,57</p> </td> <td> <p>498936,01</p> </td> <td> <p>1º49'22"</p> </td> <td> <p>20,41</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8447051,03</p> </td> <td> <p>498956,37</p> </td> <td> <p>85º53'34"</p> </td> <td> <p>20,41</p> </td> </tr> <tr> <td> <p>Perímetro:</p> </td> <td> <p>81,64</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Área Total:</p> </td> <td> <p>414,31 m²</p> </td> <td> <p>0,041431ha</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II</td></tr>
+<tr><td colspan="6">IMÓVEL: ESTAÇÃO DE TRATAMENTO DE ÁGUA<br>MUNICÍPIO:CAMAMU<br>LOCALIDADE: BARCELOS DO SUL<br>DATUM: SAD-69<br>MERID CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord Norte</td><td>Coord Este</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8447030,63</td><td>498955,72</td><td>181º49'22"</td><td>20,41</td></tr>
+<tr><td>M02</td><td>M03</td><td>8447029,17</td><td>498935,36</td><td>265º53'34"</td><td>20,41</td></tr>
+<tr><td>M03</td><td>M04</td><td>8447049,57</td><td>498936,01</td><td>1º49'22"</td><td>20,41</td></tr>
+<tr><td>M04</td><td>M01</td><td>8447051,03</td><td>498956,37</td><td>85º53'34"</td><td>20,41</td></tr>
+<tr><td>Perímetro:</td><td>81,64</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Área Total:</td><td>414,31 m²</td><td>0,041431ha</td><td></td><td></td><td></td></tr>
+</table>

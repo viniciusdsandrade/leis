@@ -128,4 +128,38 @@ Municípios de:
 
 ?Mucugê
 
-<table>  <tr>      <td colspan="3">   <p>/#DEC_2_932_ANEXO_II#/ANEXO II</p>   </td>  </tr>  <tr>      <td colspan="3">   <p>RELAÇÃO DAS CIRETRAN'S E RESPECTIVAS SEDES</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>1ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>SANTO AMARO</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>2ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>ALAGOINHAS</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>3ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>FEIRA DE SANTANA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>4ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>VITÓRIA DA CONQUISTA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>5ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>ITABUNA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>6ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>PAULO AFONSO</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>7ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>JEQUIÉ</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>8ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>JUAZEIRO</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>9ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>ITABERABA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>10ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>BARREIRAS</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>11ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>SANTO ANTONIO DE JESUS</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>12ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>ITAMARAJU</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>13ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>ILHÉUS</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>14ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>EUCLIDES DA CUNHA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>15ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>IRACÊ</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>16ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>GUANANBI</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>17ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>SANTA MARIA DA VITÓRIA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>18ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>BRUMADO</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>19ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>ITAPETINGA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>20ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>JACOBINA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>21ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>IPIRÁ</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>22ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>EUNÁPOLIS</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>23ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>VALENÇA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>24ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>TEIXEIRA DE FREITAS</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>25ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>SIMÕES FILHO</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>26ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>CONCEIÇÃO DO COITÉ</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>27ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>SENHOR DO BONFIM</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>28ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>CAMAÇARI</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>29ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>SERRINHA</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>30ª</p>   </td>   <td>   <p>CIRETRAN</p>   </td>   <td>   <p>SEABRA</p>   </td>  </tr>   <tr>         </tr>  </table>
+<table>
+<tr><td colspan="3">/#DEC_2_932_ANEXO_II#/ANEXO II</td></tr>
+<tr><td colspan="3">RELAÇÃO DAS CIRETRAN'S E RESPECTIVAS SEDES</td></tr>
+<tr><td colspan="2">1ª</td><td>CIRETRAN</td><td>SANTO AMARO</td></tr>
+<tr><td colspan="2">2ª</td><td>CIRETRAN</td><td>ALAGOINHAS</td></tr>
+<tr><td colspan="2">3ª</td><td>CIRETRAN</td><td>FEIRA DE SANTANA</td></tr>
+<tr><td colspan="2">4ª</td><td>CIRETRAN</td><td>VITÓRIA DA CONQUISTA</td></tr>
+<tr><td colspan="2">5ª</td><td>CIRETRAN</td><td>ITABUNA</td></tr>
+<tr><td colspan="2">6ª</td><td>CIRETRAN</td><td>PAULO AFONSO</td></tr>
+<tr><td colspan="2">7ª</td><td>CIRETRAN</td><td>JEQUIÉ</td></tr>
+<tr><td colspan="2">8ª</td><td>CIRETRAN</td><td>JUAZEIRO</td></tr>
+<tr><td colspan="2">9ª</td><td>CIRETRAN</td><td>ITABERABA</td></tr>
+<tr><td colspan="2">10ª</td><td>CIRETRAN</td><td>BARREIRAS</td></tr>
+<tr><td colspan="2">11ª</td><td>CIRETRAN</td><td>SANTO ANTONIO DE JESUS</td></tr>
+<tr><td colspan="2">12ª</td><td>CIRETRAN</td><td>ITAMARAJU</td></tr>
+<tr><td colspan="2">13ª</td><td>CIRETRAN</td><td>ILHÉUS</td></tr>
+<tr><td colspan="2">14ª</td><td>CIRETRAN</td><td>EUCLIDES DA CUNHA</td></tr>
+<tr><td colspan="2">15ª</td><td>CIRETRAN</td><td>IRACÊ</td></tr>
+<tr><td colspan="2">16ª</td><td>CIRETRAN</td><td>GUANANBI</td></tr>
+<tr><td colspan="2">17ª</td><td>CIRETRAN</td><td>SANTA MARIA DA VITÓRIA</td></tr>
+<tr><td colspan="2">18ª</td><td>CIRETRAN</td><td>BRUMADO</td></tr>
+<tr><td colspan="2">19ª</td><td>CIRETRAN</td><td>ITAPETINGA</td></tr>
+<tr><td colspan="2">20ª</td><td>CIRETRAN</td><td>JACOBINA</td></tr>
+<tr><td colspan="2">21ª</td><td>CIRETRAN</td><td>IPIRÁ</td></tr>
+<tr><td colspan="2">22ª</td><td>CIRETRAN</td><td>EUNÁPOLIS</td></tr>
+<tr><td colspan="2">23ª</td><td>CIRETRAN</td><td>VALENÇA</td></tr>
+<tr><td colspan="2">24ª</td><td>CIRETRAN</td><td>TEIXEIRA DE FREITAS</td></tr>
+<tr><td colspan="2">25ª</td><td>CIRETRAN</td><td>SIMÕES FILHO</td></tr>
+<tr><td colspan="2">26ª</td><td>CIRETRAN</td><td>CONCEIÇÃO DO COITÉ</td></tr>
+<tr><td colspan="2">27ª</td><td>CIRETRAN</td><td>SENHOR DO BONFIM</td></tr>
+<tr><td colspan="2">28ª</td><td>CIRETRAN</td><td>CAMAÇARI</td></tr>
+<tr><td colspan="2">29ª</td><td>CIRETRAN</td><td>SERRINHA</td></tr>
+<tr><td colspan="2">30ª</td><td>CIRETRAN</td><td>SEABRA</td></tr>
+<tr></tr>
+</table>

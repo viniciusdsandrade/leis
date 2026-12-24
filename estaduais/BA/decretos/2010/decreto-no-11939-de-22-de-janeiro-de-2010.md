@@ -44,8 +44,34 @@ Secretário da Fazenda
 
 ## Anexo I — RELAÇÃO ENTRE PERCENTUAIS DE REALIZAÇÃO DE META E PAGAMENTO
 
-<table> <tbody> <tr> <td> <p>Meta</p> </td> <td colspan="4"> <p>Percentual de Realização da Meta Mínima</p> </td> <td> <p>Percentual de Pagamento</p> </td> </tr> <tr> <td> <p>Regional</p> </td> <td colspan="3"> <p>Abaixo de</p> </td> <td> <p>100,00%</p> </td> <td> <p>0%</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>De</p> </td> <td> <p>100,00%</p> </td> <td> <p>a</p> </td> <td> <p>102,79%</p> </td> <td> <p>85%</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>De</p> </td> <td> <p>102,80%</p> </td> <td> <p>a</p> </td> <td> <p>104,19%</p> </td> <td> <p>90%</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>De</p> </td> <td> <p>104,20%</p> </td> <td> <p>a</p> </td> <td> <p>105,59%</p> </td> <td> <p>95%</p> </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p>A partir de</p> </td> <td> <p>105,60%</p> </td> <td> <p>100%</p> </td> </tr> <tr> <td colspan="6"> <p></p> </td> </tr> <tr> <td> <p>Geral</p> </td> <td colspan="3"> <p>Abaixo de</p> </td> <td> <p>100,00%</p> </td> <td> <p>0%</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>De</p> </td> <td> <p>100,00%</p> </td> <td> <p>a</p> </td> <td> <p>102,79%</p> </td> <td> <p>85%</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>De</p> </td> <td> <p>102,80%</p> </td> <td> <p>a</p> </td> <td> <p>104,19%</p> </td> <td> <p>90%</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>De</p> </td> <td> <p>104,20%</p> </td> <td> <p>a</p> </td> <td> <p>105,59%</p> </td> <td> <p>95%</p> </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p>A partir de</p> </td> <td> <p>105,60%</p> </td> <td> <p>100%</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Meta</td><td colspan="4">Percentual de Realização da Meta Mínima</td><td>Percentual de Pagamento</td></tr>
+<tr><td>Regional</td><td colspan="3">Abaixo de</td><td>100,00%</td><td>0%</td></tr>
+<tr><td></td><td>De</td><td>100,00%</td><td>a</td><td>102,79%</td><td>85%</td></tr>
+<tr><td></td><td>De</td><td>102,80%</td><td>a</td><td>104,19%</td><td>90%</td></tr>
+<tr><td></td><td>De</td><td>104,20%</td><td>a</td><td>105,59%</td><td>95%</td></tr>
+<tr><td></td><td colspan="3">A partir de</td><td>105,60%</td><td>100%</td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td>Geral</td><td colspan="3">Abaixo de</td><td>100,00%</td><td>0%</td></tr>
+<tr><td></td><td>De</td><td>100,00%</td><td>a</td><td>102,79%</td><td>85%</td></tr>
+<tr><td></td><td>De</td><td>102,80%</td><td>a</td><td>104,19%</td><td>90%</td></tr>
+<tr><td></td><td>De</td><td>104,20%</td><td>a</td><td>105,59%</td><td>95%</td></tr>
+<tr><td></td><td colspan="3">A partir de</td><td>105,60%</td><td>100%</td></tr>
+</table>
 
 ## Anexo II — RELAÇÃO ENTRE PERCENTUAIS DE REALIZAÇÃO DE META E PAGAMENTO
 
-<table> <tbody> <tr> <td> <p>Meta</p> </td> <td colspan="4"> <p>Percentual de Realização da Meta Mínima</p> </td> <td> <p>Percentual de Pagamento</p> </td> </tr> <tr> <td> <p>Regional</p> </td> <td colspan="3"> <p>Abaixo de</p> </td> <td> <p>100,00%</p> </td> <td> <p>0%</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>De</p> </td> <td> <p>100,00%</p> </td> <td> <p>a</p> </td> <td> <p>103,99%</p> </td> <td> <p>85%</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>De</p> </td> <td> <p>104,00%</p> </td> <td> <p>a</p> </td> <td> <p>105,99%</p> </td> <td> <p>90%</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>De</p> </td> <td> <p>106,00%</p> </td> <td> <p>a</p> </td> <td> <p>107,99%</p> </td> <td> <p>95%</p> </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p>A partir de</p> </td> <td> <p>108,00%</p> </td> <td> <p>100%</p> </td> </tr> <tr> <td colspan="6"> <p></p> </td> </tr> <tr> <td> <p>Geral</p> </td> <td colspan="3"> <p>Abaixo de</p> </td> <td> <p>100,00%</p> </td> <td> <p>0%</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>De</p> </td> <td> <p>100,00%</p> </td> <td> <p>a</p> </td> <td> <p>103,99%</p> </td> <td> <p>85%</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>De</p> </td> <td> <p>104,00%</p> </td> <td> <p>a</p> </td> <td> <p>105,99%</p> </td> <td> <p>90%</p> </td> </tr> <tr> <td> <p></p> </td> <td> <p>De</p> </td> <td> <p>106,00%</p> </td> <td> <p>a</p> </td> <td> <p>107,99%</p> </td> <td> <p>95%</p> </td> </tr> <tr> <td> <p></p> </td> <td colspan="3"> <p>A partir de</p> </td> <td> <p>108,00%</p> </td> <td> <p>100%</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Meta</td><td colspan="4">Percentual de Realização da Meta Mínima</td><td>Percentual de Pagamento</td></tr>
+<tr><td>Regional</td><td colspan="3">Abaixo de</td><td>100,00%</td><td>0%</td></tr>
+<tr><td></td><td>De</td><td>100,00%</td><td>a</td><td>103,99%</td><td>85%</td></tr>
+<tr><td></td><td>De</td><td>104,00%</td><td>a</td><td>105,99%</td><td>90%</td></tr>
+<tr><td></td><td>De</td><td>106,00%</td><td>a</td><td>107,99%</td><td>95%</td></tr>
+<tr><td></td><td colspan="3">A partir de</td><td>108,00%</td><td>100%</td></tr>
+<tr><td colspan="6"></td></tr>
+<tr><td>Geral</td><td colspan="3">Abaixo de</td><td>100,00%</td><td>0%</td></tr>
+<tr><td></td><td>De</td><td>100,00%</td><td>a</td><td>103,99%</td><td>85%</td></tr>
+<tr><td></td><td>De</td><td>104,00%</td><td>a</td><td>105,99%</td><td>90%</td></tr>
+<tr><td></td><td>De</td><td>106,00%</td><td>a</td><td>107,99%</td><td>95%</td></tr>
+<tr><td></td><td colspan="3">A partir de</td><td>108,00%</td><td>100%</td></tr>
+</table>

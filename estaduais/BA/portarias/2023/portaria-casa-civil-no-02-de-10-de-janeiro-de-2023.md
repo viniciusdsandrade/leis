@@ -21,7 +21,12 @@ R E S O L V E
 
 publicizar a relação nominal dos servidores ocupantes de cargos em comissão que foram extintos a partir de 01.01.2023, conforme descrito abaixo:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>CARGO</p> 			</td> 			<td> 			<p>SÍMBOLO</p> 			</td> 			<td> 			<p>SERVIDOR</p> 			</td> 			<td> 			<p>MATRÍCULA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Assessor Chefe</p> 			</td> 			<td> 			<p>DAS-2A</p> 			</td> 			<td> 			<p>Sérgio de Oliveira Silva</p> 			</td> 			<td> 			<p>92038857</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Assessor Especial</p> 			</td> 			<td> 			<p>DAS-2B</p> 			</td> 			<td> 			<p>Ronald de Arantes Lobato</p> 			</td> 			<td> 			<p>14579874</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenador Executivo</p> 			</td> 			<td> 			<p>DAS-2B</p> 			</td> 			<td> 			<p>Helga Miranda Sales Cerejo</p> 			</td> 			<td> 			<p>14545205</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Assistente II</p> 			</td> 			<td> 			<p>DAS-3</p> 			</td> 			<td> 			<p>Jerusa de Carvalho Araújo</p> 			</td> 			<td> 			<p>92037271</p> 			</td> 		</tr> 	</tbody> </table>
+| CARGO | SÍMBOLO | SERVIDOR | MATRÍCULA |
+| --- | --- | --- | --- |
+| Assessor Chefe | DAS-2A | Sérgio de Oliveira Silva | 92038857 |
+| Assessor Especial | DAS-2B | Ronald de Arantes Lobato | 14579874 |
+| Coordenador Executivo | DAS-2B | Helga Miranda Sales Cerejo | 14545205 |
+| Assistente II | DAS-3 | Jerusa de Carvalho Araújo | 92037271 |
 
 GABINETE DO SECRETÁRIO, em 10 de janeiro de 2023.
 

@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Coletor Tronco<br> 			MUNICÍPIO: Irecê - Bahia<br> 			LOCALIDADE: Fazenda Bonito</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>185.957,888</p> 			</td> 			<td> 			<p>8.748.285,059</p> 			</td> 			<td> 			<p>128°05'55''</p> 			</td> 			<td> 			<p>235,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>186.142,989</p> 			</td> 			<td> 			<p>8.748.139,928</p> 			</td> 			<td> 			<p>227°26'22''</p> 			</td> 			<td> 			<p>5,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>186.139,257</p> 			</td> 			<td> 			<p>8.748.136,501</p> 			</td> 			<td> 			<p>308°05'54"</p> 			</td> 			<td> 			<p>235,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>185.953,822</p> 			</td> 			<td> 			<p>8.748.281,892</p> 			</td> 			<td> 			<p>52°05'06"</p> 			</td> 			<td> 			<p>5,15</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.177,20m²<br> 			Perímetro: 481,07m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Coletor Tronco<br>MUNICÍPIO: Irecê - Bahia<br>LOCALIDADE: Fazenda Bonito</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>185.957,888</td><td>8.748.285,059</td><td>128°05'55''</td><td>235,21</td></tr>
+<tr><td>V2</td><td>V3</td><td>186.142,989</td><td>8.748.139,928</td><td>227°26'22''</td><td>5,07</td></tr>
+<tr><td>V3</td><td>V4</td><td>186.139,257</td><td>8.748.136,501</td><td>308°05'54"</td><td>235,64</td></tr>
+<tr><td>V4</td><td>V1</td><td>185.953,822</td><td>8.748.281,892</td><td>52°05'06"</td><td>5,15</td></tr>
+<tr><td colspan="6">Área: 1.177,20m²<br>Perímetro: 481,07m</td></tr>
+</table>

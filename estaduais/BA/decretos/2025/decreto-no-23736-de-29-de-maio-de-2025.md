@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço<br> 			MUNICÍPIO: Euclides da Cunha - Bahia<br> 			LOCALIDADE: Fazenda Lagoa do Cruz </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>523.074,0902</p> 			</td> 			<td> 			<p>8.827.180,9878</p> 			</td> 			<td> 			<p>88°36'37"</p> 			</td> 			<td> 			<p>23,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>523.097,1142</p> 			</td> 			<td> 			<p>8.827.181,5463</p> 			</td> 			<td> 			<p>11°41'43"</p> 			</td> 			<td> 			<p>22,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>523.101,6440</p> 			</td> 			<td> 			<p>8.827.203,4287</p> 			</td> 			<td> 			<p>285°17'29"</p> 			</td> 			<td> 			<p>24,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>523.078,0497</p> 			</td> 			<td> 			<p>8.827.209,8796</p> 			</td> 			<td> 			<p>187°48'13"</p> 			</td> 			<td> 			<p>29,16</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 604,26m²<br> 			Perímetro: 99,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço<br>MUNICÍPIO: Euclides da Cunha - Bahia<br>LOCALIDADE: Fazenda Lagoa do Cruz</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>523.074,0902</td><td>8.827.180,9878</td><td>88°36'37"</td><td>23,03</td></tr>
+<tr><td>V2</td><td>V3</td><td>523.097,1142</td><td>8.827.181,5463</td><td>11°41'43"</td><td>22,35</td></tr>
+<tr><td>V3</td><td>V4</td><td>523.101,6440</td><td>8.827.203,4287</td><td>285°17'29"</td><td>24,46</td></tr>
+<tr><td>V4</td><td>V1</td><td>523.078,0497</td><td>8.827.209,8796</td><td>187°48'13"</td><td>29,16</td></tr>
+<tr><td colspan="6">Área: 604,26m²<br>Perímetro: 99,00m</td></tr>
+</table>

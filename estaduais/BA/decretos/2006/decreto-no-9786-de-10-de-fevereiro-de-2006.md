@@ -54,7 +54,11 @@ II - o item 35 ao inciso II do caput do art. 353, produzindo efeitos a partir de
 
 III - o item 38 ao Anexo 88, produzindo efeitos a partir de 1º de março de 2006:
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA</p>   </td>   <td colspan="2">   <p>MVA (%)</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>AQUISIÇÕES NA INDÚSTRIA</p>   </td>   <td>   <p>AQUISIÇÕES NO ATACADO</p>   </td>  </tr>  <tr>   <td>   <p>38</p>   </td>   <td>   <p>Aparelhos de telefonia celular especificados no item 35   do inciso II do art. 353</p>   </td>   <td colspan="2">   <p>Ver art. 61, inciso XIII.</p>   </td>  </tr> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>38</td><td>Aparelhos de telefonia celular especificados no item 35 do inciso II do art. 353</td><td colspan="2">Ver art. 61, inciso XIII.</td></tr>
+</table>
 
 **Art. 3º** - Os contribuintes distribuidores, atacadistas ou revendedores, inclusive varejistas, de aparelhos de telefonia celular de que cuida o item 35 do inciso II do art. 353 do Regulamento do ICMS, deverão, a fim de ajustar seus estoques às regras de substituição ou antecipação tributária, adotar as seguintes providências:
 

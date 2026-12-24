@@ -68,4 +68,9 @@ Recursos Próprios do Tesouro Estadual
 
 Valor em R$ 1,00
 
-<table> <tbody> <tr> <td> <p>SECRETARIAS E ÓRGÃOS</p> </td> <td> <p>Limites da Despesa de Custeio Administrativo</p> </td> </tr> <tr> <td> <p>Secretaria de Desenvolvimento Urbano</p> </td> <td> <p>17.886.000,00</p> </td> </tr> <tr> <td> <p>Secretaria da Fazenda</p> </td> <td> <p>43.082.600,00</p> </td> </tr> <tr> <td> <p>Secretaria da Justiça e Direitos Humanos</p> </td> <td> <p>29.612.000,00</p> </td> </tr> <tr> <td> <p>Casa Militar do Governador</p> </td> <td> <p>17.788.000,00</p> </td> </tr> </tbody> </table>
+| SECRETARIAS E ÓRGÃOS | Limites da Despesa de Custeio Administrativo |
+| --- | --- |
+| Secretaria de Desenvolvimento Urbano | 17.886.000,00 |
+| Secretaria da Fazenda | 43.082.600,00 |
+| Secretaria da Justiça e Direitos Humanos | 29.612.000,00 |
+| Casa Militar do Governador | 17.788.000,00 |

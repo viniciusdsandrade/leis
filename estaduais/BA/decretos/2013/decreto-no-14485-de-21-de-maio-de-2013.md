@@ -98,10 +98,50 @@ Secretário da Administração
 
 QUADRO DE CARGOS EM COMISSÃO DA SECRETARIA DE INFRA-ESTRUTURA - SEINFRA
 
-<table> <tbody> <tr><th> CARGO</th><th> SÍMBOLO</th><th> QUANTIDADE</th></tr> <tr> <td> Chefe de Gabinete</td> <td> DAS-2A</td> <td> 01</td> </tr> <tr> <td> Superintendente</td> <td> DAS-2A</td> <td> 02</td> </tr> <tr> <td> Diretor</td> <td> DAS-2B</td> <td> 04</td> </tr> <tr> <td> Diretor Geral</td> <td> DAS-2B</td> <td> 01</td> </tr> <tr> <td> Assessor Especial</td> <td> DAS-2C</td> <td> 03</td> </tr> <tr> <td> Coordenador I</td> <td> DAS-2C</td> <td> 09</td> </tr> <tr> <td> Diretor</td> <td> DAS-2C</td> <td> 03</td> </tr> <tr> <td> Coordenador Técnico</td> <td> DAS-2D</td> <td> 09</td> </tr> <tr> <td> Assessor de Comunicação Social I</td> <td> DAS-3</td> <td> 01</td> </tr> <tr> <td> Assessor Técnico</td> <td> DAS-3</td> <td> 08</td> </tr> <tr> <td> Coordenador II</td> <td> DAS-3</td> <td> 11</td> </tr> <tr> <td> Secretário de Gabinete</td> <td> DAS-3</td> <td> 01</td> </tr> <tr> <td> Assessor Administrativo</td> <td> DAI-4</td> <td> 01</td> </tr> <tr> <td> Assistente Orçamentário</td> <td> DAI-4</td> <td> 02</td> </tr> <tr> <td> Coordenador III</td> <td> DAI-4</td> <td> 15</td> </tr> <tr> <td> Coordenador IV</td> <td> DAI-5</td> <td> 16</td> </tr> <tr> <td> Oficial de Gabinete</td> <td> DAI-5</td> <td> 02</td> </tr> <tr> <td> Secretário Administrativo I</td> <td> DAI-5</td> <td> 08</td> </tr> <tr> <td> Secretário Administrativo II</td> <td> DAI-6</td> <td> 04</td> </tr> </tbody> </table>
+| CARGO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| Chefe de Gabinete | DAS-2A | 01 |
+| Superintendente | DAS-2A | 02 |
+| Diretor | DAS-2B | 04 |
+| Diretor Geral | DAS-2B | 01 |
+| Assessor Especial | DAS-2C | 03 |
+| Coordenador I | DAS-2C | 09 |
+| Diretor | DAS-2C | 03 |
+| Coordenador Técnico | DAS-2D | 09 |
+| Assessor de Comunicação Social I | DAS-3 | 01 |
+| Assessor Técnico | DAS-3 | 08 |
+| Coordenador II | DAS-3 | 11 |
+| Secretário de Gabinete | DAS-3 | 01 |
+| Assessor Administrativo | DAI-4 | 01 |
+| Assistente Orçamentário | DAI-4 | 02 |
+| Coordenador III | DAI-4 | 15 |
+| Coordenador IV | DAI-5 | 16 |
+| Oficial de Gabinete | DAI-5 | 02 |
+| Secretário Administrativo I | DAI-5 | 08 |
+| Secretário Administrativo II | DAI-6 | 04 |
 
 ## ANEXO II — ANEXO ÚNICO
 
 QUADRO DE CARGOS EM COMISSÃO DO INSTITUTO DE RADIODIFUSÃO EDUCATIVA DA BAHIA - IRDEB
 
-<table> <tbody> <tr><th> CARGO</th><th> SÍMBOLO</th><th> QUANTIDADE</th></tr> <tr> <td> Diretor Geral</td> <td> DAS-2A</td> <td> 01</td> </tr> <tr> <td> Diretor</td> <td> DAS-2B</td> <td> 03</td> </tr> <tr> <td> Assessor Especial</td> <td> DAS-2C</td> <td> 01</td> </tr> <tr> <td> Chefe de Gabinete</td> <td> DAS-2C</td> <td> 01</td> </tr> <tr> <td> Coordenador I</td> <td> DAS-2C</td> <td> 10</td> </tr> <tr> <td> Procurador Chefe</td> <td> DAS-2C</td> <td> 01</td> </tr> <tr> <td> Coordenador Técnico</td> <td> DAS-2D</td> <td> 01</td> </tr> <tr> <td> Assessor de Comunicação Social I</td> <td> DAS-3</td> <td> 01</td> </tr> <tr> <td> Assessor Técnico</td> <td> DAS-3</td> <td> 05</td> </tr> <tr> <td> Coordenador II</td> <td> DAS-3</td> <td> 05</td> </tr> <tr> <td> Gerente</td> <td> DAS-3</td> <td> 14</td> </tr> <tr> <td> Assessor Administrativo</td> <td> DAI-4</td> <td> 05</td> </tr> <tr> <td> Assistente III</td> <td> DAI-4</td> <td> 03</td> </tr> <tr> <td> Coordenador III</td> <td> DAI-4</td> <td> 24</td> </tr> <tr> <td> Coordenador IV</td> <td> DAI-5</td> <td> 03</td> </tr> <tr> <td> Secretário Administrativo II</td> <td> DAI-6</td> <td> 09</td> </tr> <tr> <td> Assistente RA e TV I</td> <td> FC-3</td> <td> 10</td> </tr> <tr> <td> Assistente RA e TV II</td> <td> FC-2</td> <td> 10</td> </tr> <tr> <td> Assistente RA e TV III</td> <td> FC-1</td> <td> 10</td> </tr> </tbody> </table>
+| CARGO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| Diretor Geral | DAS-2A | 01 |
+| Diretor | DAS-2B | 03 |
+| Assessor Especial | DAS-2C | 01 |
+| Chefe de Gabinete | DAS-2C | 01 |
+| Coordenador I | DAS-2C | 10 |
+| Procurador Chefe | DAS-2C | 01 |
+| Coordenador Técnico | DAS-2D | 01 |
+| Assessor de Comunicação Social I | DAS-3 | 01 |
+| Assessor Técnico | DAS-3 | 05 |
+| Coordenador II | DAS-3 | 05 |
+| Gerente | DAS-3 | 14 |
+| Assessor Administrativo | DAI-4 | 05 |
+| Assistente III | DAI-4 | 03 |
+| Coordenador III | DAI-4 | 24 |
+| Coordenador IV | DAI-5 | 03 |
+| Secretário Administrativo II | DAI-6 | 09 |
+| Assistente RA e TV I | FC-3 | 10 |
+| Assistente RA e TV II | FC-2 | 10 |
+| Assistente RA e TV III | FC-1 | 10 |

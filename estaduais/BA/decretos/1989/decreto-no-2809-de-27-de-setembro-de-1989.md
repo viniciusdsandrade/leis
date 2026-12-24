@@ -36,4 +36,16 @@ JOIR BRASILEIRO
 
 ANTÔNIO CARLOS DA SILVA BARRETO
 
-<table> <tbody> <tr> <td> <p>Nº de Ordem</p> </td> <td> <p>ESPECIFICAÇÃO</p> </td> <td> <p>QUALIFICAÇÃO</p> </td> <td colspan="2"> <p>CONDIÇÃO</p> </td> <td> <p>OBSERVAÇÕES</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>EXTERNO</p> </td> <td> <p>INTERNO</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>Conferencista Consultor, Coordenador de Conteúdo e Instrutor</p> </td> <td> <p>Doutorado</p> </td> <td> <p>65,00</p> </td> <td> <p>32,50</p> </td> <td> <p>1. As horas de planejamento do curso/evento serão remuneradas no mesmo valor da hora/aula, do limite máximo de 30% da carga horária.</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Mestrado</p> </td> <td> <p>65,00</p> </td> <td> <p>32,50</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Especialização</p> </td> <td> <p>50,00</p> </td> <td> <p>25,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Graduação</p> </td> <td> <p>40,00</p> </td> <td> <p>20,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Nível Médio</p> </td> <td> <p>20,00</p> </td> <td> <p>10,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>Coordenador de Execução</p> </td> <td> <p>Especialização</p> </td> <td> <p>20,00</p> </td> <td> <p>10,00</p> </td> <td> <p>2. No caso do servidor do Estado ou colocado à disposição dele, receberá pela hora/aula 50% dos valores descritos.</p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Graduação</p> </td> <td> <p>16,00</p> </td> <td> <p>8,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Nível Médio</p> </td> <td> <p>7,00</p> </td> <td> <p>3,50</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>Pessoal de Apoio</p> </td> <td colspan="4"> <p>30% do salário mínimo vigente (em eventos de no mínimo 40 horas)</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>Nº de Ordem</td><td>ESPECIFICAÇÃO</td><td>QUALIFICAÇÃO</td><td colspan="2">CONDIÇÃO</td><td>OBSERVAÇÕES</td></tr>
+<tr><td></td><td></td><td></td><td>EXTERNO</td><td>INTERNO</td><td></td></tr>
+<tr><td>01</td><td>Conferencista Consultor, Coordenador de Conteúdo e Instrutor</td><td>Doutorado</td><td>65,00</td><td>32,50</td><td>1. As horas de planejamento do curso/evento serão remuneradas no mesmo valor da hora/aula, do limite máximo de 30% da carga horária.</td></tr>
+<tr><td></td><td></td><td>Mestrado</td><td>65,00</td><td>32,50</td><td></td></tr>
+<tr><td></td><td></td><td>Especialização</td><td>50,00</td><td>25,00</td><td></td></tr>
+<tr><td></td><td></td><td>Graduação</td><td>40,00</td><td>20,00</td><td></td></tr>
+<tr><td></td><td></td><td>Nível Médio</td><td>20,00</td><td>10,00</td><td></td></tr>
+<tr><td>02</td><td>Coordenador de Execução</td><td>Especialização</td><td>20,00</td><td>10,00</td><td>2. No caso do servidor do Estado ou colocado à disposição dele, receberá pela hora/aula 50% dos valores descritos.</td></tr>
+<tr><td></td><td></td><td>Graduação</td><td>16,00</td><td>8,00</td><td></td></tr>
+<tr><td></td><td></td><td>Nível Médio</td><td>7,00</td><td>3,50</td><td></td></tr>
+<tr><td>03</td><td>Pessoal de Apoio</td><td colspan="4">30% do salário mínimo vigente (em eventos de no mínimo 40 horas)</td></tr>
+</table>

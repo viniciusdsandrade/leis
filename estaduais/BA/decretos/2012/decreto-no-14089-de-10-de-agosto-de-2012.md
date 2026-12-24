@@ -44,32 +44,112 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL:                TRAVESSIA DE CURSO D'ÁGUA/RIACHO 1 ? ÁREA 1</p> <p>MUNICÍPIO:          NOVA REDENÇÃO</p> <p>LOCALIDADE:      PERUCAS-SETOR 10</p> <p>DATUM:                  SAD-69</p> <p>MERID. CENTRAL:          45º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8591480,47</p> </td> <td> <p>266723,85</p> </td> <td> <p>91º30'20"</p> </td> <td> <p>1,57</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8591474,47</p> </td> <td> <p>266724,56</p> </td> <td> <p>173º15'21"</p> </td> <td> <p>6,04</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8591476,60</p> </td> <td> <p>266721,82</p> </td> <td> <p>307º55'31"</p> </td> <td> <p>3,47</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8591480,51</p> </td> <td> <p>266722,27</p> </td> <td> <p>6º39'44"</p> </td> <td> <p>3,93</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro:         15,01m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:        10,53m²</p> </td> <td colspan="3"> <p>0,001053Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: TRAVESSIA DE CURSO D'ÁGUA/RIACHO 1 ? ÁREA 1<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: PERUCAS-SETOR 10<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8591480,47</td><td>266723,85</td><td>91º30'20"</td><td>1,57</td></tr>
+<tr><td>M02</td><td>M03</td><td>8591474,47</td><td>266724,56</td><td>173º15'21"</td><td>6,04</td></tr>
+<tr><td>M03</td><td>M04</td><td>8591476,60</td><td>266721,82</td><td>307º55'31"</td><td>3,47</td></tr>
+<tr><td>M04</td><td>M01</td><td>8591480,51</td><td>266722,27</td><td>6º39'44"</td><td>3,93</td></tr>
+<tr><td colspan="6">Perímetro: 15,01m</td></tr>
+<tr><td colspan="3">Área Total: 10,53m²</td><td colspan="3">0,001053Ha</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL:                TRAVESSIA DE CURSO D'ÁGUA/RIACHO 1 - AREA 2</p> <p>MUNICÍPIO:          NOVA REDENÇÃO</p> <p>LOCALIDADE:      PERUCAS-SETOR 10</p> <p>DATUM:                  SAD-69</p> <p>MERID. CENTRAL:          45º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8591474,13</p> </td> <td> <p>266724,54</p> </td> <td> <p>127º51'18"</p> </td> <td> <p>3,54</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8591469,90</p> </td> <td> <p>266723,76</p> </td> <td> <p>190º25'19"</p> </td> <td> <p>4,30</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8591469,95</p> </td> <td> <p>266722,32</p> </td> <td> <p>272º10'50"</p> </td> <td> <p>1,45</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8591476,30</p> </td> <td> <p>266721,74</p> </td> <td> <p>354º51'35"</p> </td> <td> <p>6,37</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro:         15,66m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:        11,34m²</p> </td> <td colspan="3"> <p>0,001134Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: TRAVESSIA DE CURSO D'ÁGUA/RIACHO 1 - AREA 2<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: PERUCAS-SETOR 10<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8591474,13</td><td>266724,54</td><td>127º51'18"</td><td>3,54</td></tr>
+<tr><td>M02</td><td>M03</td><td>8591469,90</td><td>266723,76</td><td>190º25'19"</td><td>4,30</td></tr>
+<tr><td>M03</td><td>M04</td><td>8591469,95</td><td>266722,32</td><td>272º10'50"</td><td>1,45</td></tr>
+<tr><td>M04</td><td>M01</td><td>8591476,30</td><td>266721,74</td><td>354º51'35"</td><td>6,37</td></tr>
+<tr><td colspan="6">Perímetro: 15,66m</td></tr>
+<tr><td colspan="3">Área Total: 11,34m²</td><td colspan="3">0,001134Ha</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL:                TRAVESSIA DE CURSO D'ÁGUA/RIACHO 2 - ÁREA 1</p> <p>MUNICÍPIO:          NOVA REDENÇÃO</p> <p>LOCALIDADE:      ESPÍRITO SANTO</p> <p>DATUM:                  SAD-69</p> <p>MERID. CENTRAL:          45º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8585543,58</p> </td> <td> <p>274421,64</p> </td> <td> <p>172º54'15"</p> </td> <td> <p>3,29</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8585544,88</p> </td> <td> <p>274417,02</p> </td> <td> <p>285º42'01"</p> </td> <td> <p>4,80</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8585546,35</p> </td> <td> <p>274417,27</p> </td> <td> <p>9º26'46"</p> </td> <td> <p>1,49</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8585546,84</p> </td> <td> <p>274421,23</p> </td> <td> <p>82º54'15"</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro:         13,58m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:        10,13m²</p> </td> <td colspan="3"> <p>0,001013Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: TRAVESSIA DE CURSO D'ÁGUA/RIACHO 2 - ÁREA 1<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: ESPÍRITO SANTO<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8585543,58</td><td>274421,64</td><td>172º54'15"</td><td>3,29</td></tr>
+<tr><td>M02</td><td>M03</td><td>8585544,88</td><td>274417,02</td><td>285º42'01"</td><td>4,80</td></tr>
+<tr><td>M03</td><td>M04</td><td>8585546,35</td><td>274417,27</td><td>9º26'46"</td><td>1,49</td></tr>
+<tr><td>M04</td><td>M01</td><td>8585546,84</td><td>274421,23</td><td>82º54'15"</td><td>4,00</td></tr>
+<tr><td colspan="6">Perímetro: 13,58m</td></tr>
+<tr><td colspan="3">Área Total: 10,13m²</td><td colspan="3">0,001013Ha</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL:                TRAVESSIA DE CURSO D'ÁGUA/RIACHO 2 - ÁREA 2</p> <p>MUNICÍPIO:          NOVA REDENÇÃO</p> <p>LOCALIDADE:      ESPÍRITO SANTO</p> <p>DATUM:                  SAD-69</p> <p>MERID. CENTRAL:          45º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8585545,31</p> </td> <td> <p>274426,02</p> </td> <td> <p>109º10'46"</p> </td> <td> <p>4,77</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8585543,99</p> </td> <td> <p>274425,91</p> </td> <td> <p>184º32'43"</p> </td> <td> <p>1,32</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8585543,56</p> </td> <td> <p>274421,93</p> </td> <td> <p>263º51'43"</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8585546,88</p> </td> <td> <p>274421,51</p> </td> <td> <p>352º44'24"</p> </td> <td> <p>3,34</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro:         13,44m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:        9,75m²</p> </td> <td colspan="3"> <p>0,000975Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: TRAVESSIA DE CURSO D'ÁGUA/RIACHO 2 - ÁREA 2<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: ESPÍRITO SANTO<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8585545,31</td><td>274426,02</td><td>109º10'46"</td><td>4,77</td></tr>
+<tr><td>M02</td><td>M03</td><td>8585543,99</td><td>274425,91</td><td>184º32'43"</td><td>1,32</td></tr>
+<tr><td>M03</td><td>M04</td><td>8585543,56</td><td>274421,93</td><td>263º51'43"</td><td>4,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8585546,88</td><td>274421,51</td><td>352º44'24"</td><td>3,34</td></tr>
+<tr><td colspan="6">Perímetro: 13,44m</td></tr>
+<tr><td colspan="3">Área Total: 9,75m²</td><td colspan="3">0,000975Ha</td></tr>
+</table>
 
 ## ANEXO V
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL:                TRAVESSIA DE CURSO D'ÁGUA/RIACHO 3 - ÁREA 1</p> <p>MUNICÍPIO:          NOVA REDENÇÃO</p> <p>LOCALIDADE:      CAMPO FORMOSO</p> <p>DATUM:                  SAD-69</p> <p>MERID. CENTRAL:          45º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8583680,37</p> </td> <td> <p>278247,85</p> </td> <td> <p>118º15'37"</p> </td> <td> <p>4,44</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8583678,26</p> </td> <td> <p>278245,33</p> </td> <td> <p>230º00'39"</p> </td> <td> <p>3,29</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8583681,06</p> </td> <td> <p>278242,67</p> </td> <td> <p>316º32'21"</p> </td> <td> <p>3,86</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8583682,47</p> </td> <td> <p>278243,94</p> </td> <td> <p>41º55'49"</p> </td> <td> <p>1,90</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro:         13,49m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:        10,43m²</p> </td> <td colspan="3"> <p>0,001043Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: TRAVESSIA DE CURSO D'ÁGUA/RIACHO 3 - ÁREA 1<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: CAMPO FORMOSO<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8583680,37</td><td>278247,85</td><td>118º15'37"</td><td>4,44</td></tr>
+<tr><td>M02</td><td>M03</td><td>8583678,26</td><td>278245,33</td><td>230º00'39"</td><td>3,29</td></tr>
+<tr><td>M03</td><td>M04</td><td>8583681,06</td><td>278242,67</td><td>316º32'21"</td><td>3,86</td></tr>
+<tr><td>M04</td><td>M01</td><td>8583682,47</td><td>278243,94</td><td>41º55'49"</td><td>1,90</td></tr>
+<tr><td colspan="6">Perímetro: 13,49m</td></tr>
+<tr><td colspan="3">Área Total: 10,43m²</td><td colspan="3">0,001043Ha</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL:                TRAVESSIA DE CURSO D'ÁGUA/RIACHO 3 - ÁREA 2</p> <p>MUNICÍPIO:          NOVA REDENÇÃO</p> <p>LOCALIDADE:      CAMPO FORMOSO</p> <p>DATUM:                  SAD-69</p> <p>MERID. CENTRAL:          45º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8583677,24</p> </td> <td> <p>278251,03</p> </td> <td> <p>134º17'27"</p> </td> <td> <p>4,17</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8583675,99</p> </td> <td> <p>278249,81</p> </td> <td> <p>224º16'28"</p> </td> <td> <p>1,75</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8583677,99</p> </td> <td> <p>278245,49</p> </td> <td> <p>294º54'48"</p> </td> <td> <p>4,76</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8583680,15</p> </td> <td> <p>278248,04</p> </td> <td> <p>49º50'48"</p> </td> <td> <p>3,34</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro:         14,02m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:        10,86m²</p> </td> <td colspan="3"> <p>0,001086Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: TRAVESSIA DE CURSO D'ÁGUA/RIACHO 3 - ÁREA 2<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: CAMPO FORMOSO<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8583677,24</td><td>278251,03</td><td>134º17'27"</td><td>4,17</td></tr>
+<tr><td>M02</td><td>M03</td><td>8583675,99</td><td>278249,81</td><td>224º16'28"</td><td>1,75</td></tr>
+<tr><td>M03</td><td>M04</td><td>8583677,99</td><td>278245,49</td><td>294º54'48"</td><td>4,76</td></tr>
+<tr><td>M04</td><td>M01</td><td>8583680,15</td><td>278248,04</td><td>49º50'48"</td><td>3,34</td></tr>
+<tr><td colspan="6">Perímetro: 14,02m</td></tr>
+<tr><td colspan="3">Área Total: 10,86m²</td><td colspan="3">0,001086Ha</td></tr>
+</table>
 
 ## ANEXO VII
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL:             TRAVESSIA DE CURSO D'ÁGUA/RIACHO 4 - ÁREA 1</p> <p>MUNICÍPIO:         NOVA REDENÇÃO</p> <p>LOCALIDADE:     CAMPO FORMOSO</p> <p>DATUM:                  SAD-69</p> <p>MERID. CENTRAL:          45º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8583934,33</p> </td> <td> <p>278518,98</p> </td> <td> <p>144º34'58"</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8583932,42</p> </td> <td> <p>278516,30</p> </td> <td> <p>234º34'58"</p> </td> <td> <p>3,29</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8583936,43</p> </td> <td> <p>278515,04</p> </td> <td> <p>342º26'15"</p> </td> <td> <p>4,20</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8583937,59</p> </td> <td> <p>278516,67</p> </td> <td> <p>54º34'58"</p> </td> <td> <p>2,00</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro:         13,49m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:        10,58m²</p> </td> <td colspan="3"> <p>0,001058Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: TRAVESSIA DE CURSO D'ÁGUA/RIACHO 4 - ÁREA 1<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: CAMPO FORMOSO<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8583934,33</td><td>278518,98</td><td>144º34'58"</td><td>4,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8583932,42</td><td>278516,30</td><td>234º34'58"</td><td>3,29</td></tr>
+<tr><td>M03</td><td>M04</td><td>8583936,43</td><td>278515,04</td><td>342º26'15"</td><td>4,20</td></tr>
+<tr><td>M04</td><td>M01</td><td>8583937,59</td><td>278516,67</td><td>54º34'58"</td><td>2,00</td></tr>
+<tr><td colspan="6">Perímetro: 13,49m</td></tr>
+<tr><td colspan="3">Área Total: 10,58m²</td><td colspan="3">0,001058Ha</td></tr>
+</table>
 
 ## ANEXO VIII
 
-<table> <tbody> <tr> <td colspan="6"> <p>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</p> </td> </tr> <tr> <td colspan="6"> <p>IMÓVEL:                TRAVESSIA DE CURSO D'ÁGUA RIACHO 4 - ÁREA 2</p> <p>MUNICÍPIO:          NOVA REDENÇÃO</p> <p>LOCALIDADE:      CAMPO FORMOSO</p> <p>DATUM:               SAD-69</p> <p>MERID. CENTRAL:          45º EGr</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância(m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8583930,02</p> </td> <td> <p>278520,32</p> </td> <td> <p>163º55'48"</p> </td> <td> <p>4,25</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8583928,86</p> </td> <td> <p>278518,69</p> </td> <td> <p>234º34'58"</p> </td> <td> <p>2,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8583932,16</p> </td> <td> <p>278516,43</p> </td> <td> <p>325º32'26"</p> </td> <td> <p>4,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8583934,11</p> </td> <td> <p>278519,14</p> </td> <td> <p>54º25'06"</p> </td> <td> <p>3,34</p> </td> </tr> <tr> <td colspan="6"> <p>Perímetro:         13,60m</p> </td> </tr> <tr> <td colspan="3"> <p>Área Total:        10,70m²</p> </td> <td colspan="3"> <p>0,001070Ha</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: TRAVESSIA DE CURSO D'ÁGUA RIACHO 4 - ÁREA 2<br>MUNICÍPIO: NOVA REDENÇÃO<br>LOCALIDADE: CAMPO FORMOSO<br>DATUM: SAD-69<br>MERID. CENTRAL: 45º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8583930,02</td><td>278520,32</td><td>163º55'48"</td><td>4,25</td></tr>
+<tr><td>M02</td><td>M03</td><td>8583928,86</td><td>278518,69</td><td>234º34'58"</td><td>2,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8583932,16</td><td>278516,43</td><td>325º32'26"</td><td>4,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8583934,11</td><td>278519,14</td><td>54º25'06"</td><td>3,34</td></tr>
+<tr><td colspan="6">Perímetro: 13,60m</td></tr>
+<tr><td colspan="3">Área Total: 10,70m²</td><td colspan="3">0,001070Ha</td></tr>
+</table>

@@ -52,7 +52,12 @@ MUNICÍPIO: CACHOEIRA - BAHIA
 
 LOCALIDADE: COMUNIDADE QUEBRA BUNDA
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.606.123,6200</p> </td> <td> <p>505.533,0300</p> </td> <td> <p>90º00'00''</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.606.123,6200</p> </td> <td> <p>505.536,0300</p> </td> <td> <p>180º00'00''</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.606.120,6200</p> </td> <td> <p>505.536,0300</p> </td> <td> <p>270º00'00''</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.606.120,6200</p> </td> <td> <p>505.533,0300</p> </td> <td> <p>360º00'00''</p> </td> <td> <p>3,00</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.606.123,6200 | 505.533,0300 | 90º00'00'' | 3,00 |
+| V2 | V3 | 8.606.123,6200 | 505.536,0300 | 180º00'00'' | 3,00 |
+| V3 | V4 | 8.606.120,6200 | 505.536,0300 | 270º00'00'' | 3,00 |
+| V4 | V1 | 8.606.120,6200 | 505.533,0300 | 360º00'00'' | 3,00 |
 
 Área Total: 9,00m²
 

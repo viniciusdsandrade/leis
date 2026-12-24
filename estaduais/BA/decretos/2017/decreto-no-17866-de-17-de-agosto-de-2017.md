@@ -49,4 +49,13 @@ Fábio Vilas-Boas Pinto
 
 Secretário da Saúde
 
-<table> <tbody> <tr> <td colspan="3"> <p><strong>ANEXO ÚNICO (</strong>De acordo com o Decreto nº 19.268 de 27 de setembro de 2019.</p> </td> </tr> <tr> <td> <p>Vértices</p> </td> <td> <p><strong>Point X </strong></p> </td> <td> <p><strong>Point Y</strong></p> </td> </tr> <tr> <td> <p>01</p> </td> <td> <p>188401,83</p> </td> <td> <p>8748658,81</p> </td> </tr> <tr> <td> <p>02</p> </td> <td> <p>188367,66</p> </td> <td> <p>8748633,54</p> </td> </tr> <tr> <td> <p>03</p> </td> <td> <p>188375,42</p> </td> <td> <p>8748622,96</p> </td> </tr> <tr> <td> <p>04</p> </td> <td> <p>188339,54</p> </td> <td> <p>8748597,75</p> </td> </tr> <tr> <td> <p>05</p> </td> <td> <p>188300,86</p> </td> <td> <p>8748653,68</p> </td> </tr> <tr> <td> <p>06</p> </td> <td> <p>188371,23</p> </td> <td> <p>8748703,12</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO (</strong>De acordo com o Decreto nº 19.268 de 27 de setembro de 2019.</td></tr>
+<tr><td>Vértices</td><td><strong>Point X</strong></td><td><strong>Point Y</strong></td></tr>
+<tr><td>01</td><td>188401,83</td><td>8748658,81</td></tr>
+<tr><td>02</td><td>188367,66</td><td>8748633,54</td></tr>
+<tr><td>03</td><td>188375,42</td><td>8748622,96</td></tr>
+<tr><td>04</td><td>188339,54</td><td>8748597,75</td></tr>
+<tr><td>05</td><td>188300,86</td><td>8748653,68</td></tr>
+<tr><td>06</td><td>188371,23</td><td>8748703,12</td></tr>
+</table>

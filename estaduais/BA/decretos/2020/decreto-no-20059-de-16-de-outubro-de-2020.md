@@ -45,4 +45,16 @@ Fábio Vilas-Boas Pinto
 
 Secretário da Saúde
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Referenciadas ao SIRGAS 2000<br> 			MUNICÍPIO: SALVADOR<br> 			LOCALIDADE: RUA EDÍSTIO PONDÉ, Nº 143, BAIRRO STIEP</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>X</p> 			</td> 			<td> 			<p>Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>559.766,40</p> 			</td> 			<td> 			<p>8.564.848,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>559.837,44</p> 			</td> 			<td> 			<p>8.564.729,52</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>559.800,76</p> 			</td> 			<td> 			<p>8.564.669,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>559.681,40</p> 			</td> 			<td> 			<p>8.564.662,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>559.645,68</p> 			</td> 			<td> 			<p>8.564.730,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P6</p> 			</td> 			<td> 			<p>559.657,64</p> 			</td> 			<td> 			<p>8.564.771,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P7</p> 			</td> 			<td> 			<p>559.717,40</p> 			</td> 			<td> 			<p>8.564.777,16</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P8</p> 			</td> 			<td> 			<p>559.713,16</p> 			</td> 			<td> 			<p>8.564.841,64</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área:22.617,95m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Referenciadas ao SIRGAS 2000<br>MUNICÍPIO: SALVADOR<br>LOCALIDADE: RUA EDÍSTIO PONDÉ, Nº 143, BAIRRO STIEP</td></tr>
+<tr><td>Ponto</td><td>X</td><td>Y</td></tr>
+<tr><td>P1</td><td>559.766,40</td><td>8.564.848,32</td></tr>
+<tr><td>P2</td><td>559.837,44</td><td>8.564.729,52</td></tr>
+<tr><td>P3</td><td>559.800,76</td><td>8.564.669,92</td></tr>
+<tr><td>P4</td><td>559.681,40</td><td>8.564.662,72</td></tr>
+<tr><td>P5</td><td>559.645,68</td><td>8.564.730,80</td></tr>
+<tr><td>P6</td><td>559.657,64</td><td>8.564.771,40</td></tr>
+<tr><td>P7</td><td>559.717,40</td><td>8.564.777,16</td></tr>
+<tr><td>P8</td><td>559.713,16</td><td>8.564.841,64</td></tr>
+<tr><td colspan="3">Área:22.617,95m²</td></tr>
+</table>

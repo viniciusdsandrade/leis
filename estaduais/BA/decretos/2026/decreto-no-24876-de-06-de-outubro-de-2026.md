@@ -43,4 +43,14 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE - 03<br> 			MUNICÍPIO: Lençóis - Bahia<br> 			LOCALIDADE: Rua Nilson Pereira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>240.548,5002</p> 			</td> 			<td> 			<p>8.609.014,3898</p> 			</td> 			<td> 			<p>100°28'19''</p> 			</td> 			<td> 			<p>  9,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>240.557,3703</p> 			</td> 			<td> 			<p>8.609.012,7503</p> 			</td> 			<td> 			<p>183°09'50''</p> 			</td> 			<td> 			<p>  2,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>240.557,2500</p> 			</td> 			<td> 			<p>8.609.010,5740</p> 			</td> 			<td> 			<p>133°04'00''</p> 			</td> 			<td> 			<p>  9,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>240.564,0750</p> 			</td> 			<td> 			<p>8.609.004,1947</p> 			</td> 			<td> 			<p>189°48'05''</p> 			</td> 			<td> 			<p>19,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>240.560,8404</p> 			</td> 			<td> 			<p>8.608.985,4711</p> 			</td> 			<td> 			<p>282°15'27''</p> 			</td> 			<td> 			<p>18,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>240.543,2507</p> 			</td> 			<td> 			<p>8.608.989,2926</p> 			</td> 			<td> 			<p>  11°48'51''</p> 			</td> 			<td> 			<p>25,64</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 417,69m²<br> 			Perímetro: 83,18m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Esgoto - EEE - 03<br>MUNICÍPIO: Lençóis - Bahia<br>LOCALIDADE: Rua Nilson Pereira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>240.548,5002</td><td>8.609.014,3898</td><td>100°28'19''</td><td>9,02</td></tr>
+<tr><td>V2</td><td>V3</td><td>240.557,3703</td><td>8.609.012,7503</td><td>183°09'50''</td><td>2,18</td></tr>
+<tr><td>V3</td><td>V4</td><td>240.557,2500</td><td>8.609.010,5740</td><td>133°04'00''</td><td>9,34</td></tr>
+<tr><td>V4</td><td>V5</td><td>240.564,0750</td><td>8.609.004,1947</td><td>189°48'05''</td><td>19,00</td></tr>
+<tr><td>V5</td><td>V6</td><td>240.560,8404</td><td>8.608.985,4711</td><td>282°15'27''</td><td>18,00</td></tr>
+<tr><td>V6</td><td>V1</td><td>240.543,2507</td><td>8.608.989,2926</td><td>11°48'51''</td><td>25,64</td></tr>
+<tr><td colspan="6">Área: 417,69m²<br>Perímetro: 83,18m</td></tr>
+</table>

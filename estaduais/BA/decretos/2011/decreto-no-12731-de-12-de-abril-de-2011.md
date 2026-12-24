@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="6"> <p>AIQUARA - RAMAL DOS FERNANDES POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> </td> <td> <p>401481,5</p> </td> <td> <p>8436599,5</p> </td> <td> <p>7,00</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> </td> <td> <p>401474,5</p> </td> <td> <p>8436599,5</p> </td> <td> <p>7,00</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> </td> <td> <p>401474,5</p> </td> <td> <p>8436592,5</p> </td> <td> <p>7,00</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> </td> <td> <p>401481,5</p> </td> <td> <p>8436592,5</p> </td> <td> <p>7,00</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">AIQUARA - RAMAL DOS FERNANDES POÇO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>401481,5</td><td>8436599,5</td><td>7,00</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>401474,5</td><td>8436599,5</td><td>7,00</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>401474,5</td><td>8436592,5</td><td>7,00</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>401481,5</td><td>8436592,5</td><td>7,00</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="6"> <p>AIQUARA - RAMAL DOS FERNANDES RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> </td> <td> <p>401276,5</p> </td> <td> <p>8436835,5</p> </td> <td> <p>7,00</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> </td> <td> <p>401269,5</p> </td> <td> <p>8436835,5</p> </td> <td> <p>7,00</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> </td> <td> <p>401269,5</p> </td> <td> <p>8436828,5</p> </td> <td> <p>7,00</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> </td> <td> <p>401276,5</p> </td> <td> <p>8436828,5</p> </td> <td> <p>7,00</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">AIQUARA - RAMAL DOS FERNANDES RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td>401276,5</td><td>8436835,5</td><td>7,00</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td>401269,5</td><td>8436835,5</td><td>7,00</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td>401269,5</td><td>8436828,5</td><td>7,00</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td>401276,5</td><td>8436828,5</td><td>7,00</td><td>360º</td></tr>
+</table>

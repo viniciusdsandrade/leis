@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			IMÓVEL:  IMPLANTAÇÃO DA OBRA DA BARRAGEM DE BARAÚNAS <br> 			MUNICÍPIO: SEABRA<br> 			LOCALIDADE: FAZENDA SERRA DA BIQUINHA                UF: BAHIA<br> 			DATUM: Sirgas 2000<br> 			MERIDIANO CENTRAL: 39[º]WGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8603895,75</p> 			</td> 			<td> 			<p>190385,05</p> 			</td> 			<td> 			<p>163º46'24"</p> 			</td> 			<td> 			<p>608,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8603311,40</p> 			</td> 			<td> 			<p>190555,11</p> 			</td> 			<td> 			<p>262º30'27"</p> 			</td> 			<td> 			<p>375,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8603262,45</p> 			</td> 			<td> 			<p>190182,91</p> 			</td> 			<td> 			<p>349º09'16"</p> 			</td> 			<td> 			<p>617,81</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8603869,23</p> 			</td> 			<td> 			<p>190066,66</p> 			</td> 			<td> 			<p>85º14'13"</p> 			</td> 			<td> 			<p>319,49</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 1.921,30m</p>  			<p>Área Total: 211.047,34m² - 21,1047ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: IMPLANTAÇÃO DA OBRA DA BARRAGEM DE BARAÚNAS<br>MUNICÍPIO: SEABRA<br>LOCALIDADE: FAZENDA SERRA DA BIQUINHA UF: BAHIA<br>DATUM: Sirgas 2000<br>MERIDIANO CENTRAL: 39[º]WGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8603895,75</td><td>190385,05</td><td>163º46'24"</td><td>608,60</td></tr>
+<tr><td>V2</td><td>V3</td><td>8603311,40</td><td>190555,11</td><td>262º30'27"</td><td>375,41</td></tr>
+<tr><td>V3</td><td>V4</td><td>8603262,45</td><td>190182,91</td><td>349º09'16"</td><td>617,81</td></tr>
+<tr><td>V4</td><td>V1</td><td>8603869,23</td><td>190066,66</td><td>85º14'13"</td><td>319,49</td></tr>
+<tr><td colspan="6">Perímetro: 1.921,30m<br>Área Total: 211.047,34m² - 21,1047ha</td></tr>
+</table>

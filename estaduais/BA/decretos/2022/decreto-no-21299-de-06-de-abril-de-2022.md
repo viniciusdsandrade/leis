@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço Artesiano<br> 			MUNICÍPIO: Itarantim - Bahia<br> 			LOCALIDADE: Fazenda Nova Aliança, Região do Palmeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>377.912,70</p> 			</td> 			<td> 			<p>8.264.218,00</p> 			</td> 			<td> 			<p>119°04'37"</p> 			</td> 			<td> 			<p>10,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>377.921,44</p> 			</td> 			<td> 			<p>8.264.213,14</p> 			</td> 			<td> 			<p>209°04'37"</p> 			</td> 			<td> 			<p>10,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>377.916,58</p> 			</td> 			<td> 			<p>8.264.204,40</p> 			</td> 			<td> 			<p>299°01'36"</p> 			</td> 			<td> 			<p>10,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>377.907,84</p> 			</td> 			<td> 			<p>8.264.209,25</p> 			</td> 			<td> 			<p>29°02'57"</p> 			</td> 			<td> 			<p>10,01 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 100,03m²<br> 			Perímetro: 40,01m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço Artesiano<br>MUNICÍPIO: Itarantim - Bahia<br>LOCALIDADE: Fazenda Nova Aliança, Região do Palmeira</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>377.912,70</td><td>8.264.218,00</td><td>119°04'37"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>377.921,44</td><td>8.264.213,14</td><td>209°04'37"</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>377.916,58</td><td>8.264.204,40</td><td>299°01'36"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>377.907,84</td><td>8.264.209,25</td><td>29°02'57"</td><td>10,01</td></tr>
+<tr><td colspan="6">Área: 100,03m²<br>Perímetro: 40,01m</td></tr>
+</table>

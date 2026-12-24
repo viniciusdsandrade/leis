@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			Imóvel: BARRAGEM RIO DA CAIXA <br> 			Município: RIO DO PIRES<br> 			Localidade: VARZINHA        UF: Bahia<br> 			Datum: SIRGAS 2000<br> 			Meridiano Central: 45ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute(m)</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8547529,27</p> 			</td> 			<td> 			<p>809619,59</p> 			</td> 			<td> 			<p>140°01'46"</p> 			</td> 			<td> 			<p>66,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8547478,08</p> 			</td> 			<td> 			<p>809662,50</p> 			</td> 			<td> 			<p>222°14'26"</p> 			</td> 			<td> 			<p>122,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8547387,66</p> 			</td> 			<td> 			<p>809580,41</p> 			</td> 			<td> 			<p>314°54'03"</p> 			</td> 			<td> 			<p>72,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8547438,61</p> 			</td> 			<td> 			<p>809529,29</p> 			</td> 			<td> 			<p>44°53'17"</p> 			</td> 			<td> 			<p>127,96</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 389,06m<br> 			Área Total: 8.659,02m2 - 0,8659ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>Imóvel: BARRAGEM RIO DA CAIXA<br>Município: RIO DO PIRES<br>Localidade: VARZINHA UF: Bahia<br>Datum: SIRGAS 2000<br>Meridiano Central: 45ºWGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute(m)</td><td>Distância(m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8547529,27</td><td>809619,59</td><td>140°01'46"</td><td>66,80</td></tr>
+<tr><td>V2</td><td>V3</td><td>8547478,08</td><td>809662,50</td><td>222°14'26"</td><td>122,12</td></tr>
+<tr><td>V3</td><td>V4</td><td>8547387,66</td><td>809580,41</td><td>314°54'03"</td><td>72,17</td></tr>
+<tr><td>V4</td><td>V1</td><td>8547438,61</td><td>809529,29</td><td>44°53'17"</td><td>127,96</td></tr>
+<tr><td colspan="6">Perímetro: 389,06m<br>Área Total: 8.659,02m2 - 0,8659ha</td></tr>
+</table>

@@ -42,4 +42,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Captação e Rede Adutora de Água Bruta<br> MUNICÍPIO: Santa Luzia - Bahia<br> LOCALIDADE: Povoado de Betânia</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V1</p> </td> <td> <p>8.287.570,5791</p> </td> <td> <p>476.246,0172</p> </td> <td> <p>145°25'59"</p> </td> <td> <p>7,38</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.287.549,1320</p> </td> <td> <p>476.211,9943</p> </td> <td> <p>237°46'26"</p> </td> <td> <p>40,22</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.287.541,6494</p> </td> <td> <p>476.173,9678</p> </td> <td> <p>258°52'05"</p> </td> <td> <p>38,76</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.287.544,3013</p> </td> <td> <p>476.172,4018</p> </td> <td> <p>329°26'12"</p> </td> <td> <p>3,08</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.287.576,6524</p> </td> <td> <p>476.241,8327</p> </td> <td> <p>65°01'01"</p> </td> <td> <p>76,60</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 677,20m²<br> Perímetro: 166,03m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Captação e Rede Adutora de Água Bruta<br>MUNICÍPIO: Santa Luzia - Bahia<br>LOCALIDADE: Povoado de Betânia</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V5</td><td>V1</td><td>8.287.570,5791</td><td>476.246,0172</td><td>145°25'59"</td><td>7,38</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.287.549,1320</td><td>476.211,9943</td><td>237°46'26"</td><td>40,22</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.287.541,6494</td><td>476.173,9678</td><td>258°52'05"</td><td>38,76</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.287.544,3013</td><td>476.172,4018</td><td>329°26'12"</td><td>3,08</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.287.576,6524</td><td>476.241,8327</td><td>65°01'01"</td><td>76,60</td></tr>
+<tr><td colspan="6">Área: 677,20m²<br>Perímetro: 166,03m</td></tr>
+</table>

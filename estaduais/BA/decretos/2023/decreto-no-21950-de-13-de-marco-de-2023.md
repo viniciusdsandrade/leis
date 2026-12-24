@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Implantação de Unidade Escolar<br> 			ÁREA: 5.076,34m²<br> 			LOCALIDADE: Av. São Cristóvão, s/n<br> 			MUNICÍPIO: Salvador - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8571955,8306</p> 			</td> 			<td> 			<p>570092,5190</p> 			</td> 			<td> 			<p>96°42'18,88''</p> 			</td> 			<td> 			<p>73,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8571947,2931</p> 			</td> 			<td> 			<p>570165,1379</p> 			</td> 			<td> 			<p>186°03'52,05''</p> 			</td> 			<td> 			<p>68,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8571879,4940</p> 			</td> 			<td> 			<p>570157,9348</p> 			</td> 			<td> 			<p>276°43'6,98''</p> 			</td> 			<td> 			<p>75,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8571888,3642</p> 			</td> 			<td> 			<p>570082,6374</p> 			</td> 			<td> 			<p>8°19'57,69''</p> 			</td> 			<td> 			<p>68,19</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 285,30m<br> 			Área Total: 5.076,34m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Implantação de Unidade Escolar<br>ÁREA: 5.076,34m²<br>LOCALIDADE: Av. São Cristóvão, s/n<br>MUNICÍPIO: Salvador - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8571955,8306</td><td>570092,5190</td><td>96°42'18,88''</td><td>73,12</td></tr>
+<tr><td>P-02</td><td>8571947,2931</td><td>570165,1379</td><td>186°03'52,05''</td><td>68,18</td></tr>
+<tr><td>P-03</td><td>8571879,4940</td><td>570157,9348</td><td>276°43'6,98''</td><td>75,82</td></tr>
+<tr><td>P-04</td><td>8571888,3642</td><td>570082,6374</td><td>8°19'57,69''</td><td>68,19</td></tr>
+<tr><td colspan="5">Perímetro: 285,30m<br>Área Total: 5.076,34m²</td></tr>
+</table>

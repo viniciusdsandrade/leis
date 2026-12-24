@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="5"> <p>IBICOARA - ENCANTADA</p> <p>ÁREA 49,00m²</p> <p>POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>245604,5</p> </td> <td> <p>8527727,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>245597,5</p> </td> <td> <p>8527727,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>245597,5</p> </td> <td> <p>8527720,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>245604,5</p> </td> <td> <p>8527720,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">IBICOARA - ENCANTADA<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>245604,5</td><td>8527727,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>245597,5</td><td>8527727,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>245597,5</td><td>8527720,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>245604,5</td><td>8527720,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="5"> <p>IBICOARA - ENCANTADA</p> <p>ÁREA 49,00m²</p> <p>RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>261288,5</p> </td> <td> <p>8527667,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>261281,5</p> </td> <td> <p>8527667,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>261281,5</p> </td> <td> <p>8527660,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>261288,5</p> </td> <td> <p>8527660,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">IBICOARA - ENCANTADA<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>261288,5</td><td>8527667,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>261281,5</td><td>8527667,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>261281,5</td><td>8527660,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>261288,5</td><td>8527660,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="5"> <p>IBICOARA - PARAGUAÇU</p> <p>ÁREA 49,00m²</p> <p>POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>245059,5</p> </td> <td> <p>8524183,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>245052,5</p> </td> <td> <p>8524183,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>245052,5</p> </td> <td> <p>8524176,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>245059,5</p> </td> <td> <p>8524176,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">IBICOARA - PARAGUAÇU<br>ÁREA 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>245059,5</td><td>8524183,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>245052,5</td><td>8524183,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>245052,5</td><td>8524176,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>245059,5</td><td>8524176,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> <tbody> <tr> <td colspan="5"> <p>IBICOARA - PARAGUAÇU</p> <p>ÁREA 49,00m²</p> <p>RESERVATÓRIO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>245659,5</p> </td> <td> <p>8523866,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>245652,5</p> </td> <td> <p>8523866,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>245652,5</p> </td> <td> <p>8523859,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>245659,5</p> </td> <td> <p>8523859,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">IBICOARA - PARAGUAÇU<br>ÁREA 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>245659,5</td><td>8523866,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>245652,5</td><td>8523866,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>245652,5</td><td>8523859,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>245659,5</td><td>8523859,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

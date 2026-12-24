@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-E1<br> 			MUNICÍPIO: Serrinha - Bahia<br> 			LOCALIDADE: Rua Vietnã, s/n, Povoado da Barragem do Açude do Gravatá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>497.532,5677</p> 			</td> 			<td> 			<p>8.709.149,4544</p> 			</td> 			<td> 			<p>340°27'59"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>497.525,8805</p> 			</td> 			<td> 			<p>8.709.168,3033</p> 			</td> 			<td> 			<p>70°27'59"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>497.544,7294</p> 			</td> 			<td> 			<p>8.709.174,9905</p> 			</td> 			<td> 			<p>160°27'59"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>497.551,4166</p> 			</td> 			<td> 			<p>8.709.156,1416</p> 			</td> 			<td> 			<p>250°27'59"</p> 			</td> 			<td> 			<p>20,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>IMÓVEL: Estação Elevatória de Esgoto - EEE-E1<br>MUNICÍPIO: Serrinha - Bahia<br>LOCALIDADE: Rua Vietnã, s/n, Povoado da Barragem do Açude do Gravatá</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>497.532,5677</td><td>8.709.149,4544</td><td>340°27'59"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>497.525,8805</td><td>8.709.168,3033</td><td>70°27'59"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>497.544,7294</td><td>8.709.174,9905</td><td>160°27'59"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>497.551,4166</td><td>8.709.156,1416</td><td>250°27'59"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

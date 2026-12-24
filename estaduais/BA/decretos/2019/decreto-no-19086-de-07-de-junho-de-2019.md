@@ -42,4 +42,13 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Emissário<br> 			MUNICÍPIO: Jeremoabo - Bahia<br> 			LOCALIDADE: Fazenda Jacinto, Comunidade de Baixa da Pedra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.883.209,1231</p> 			</td> 			<td> 			<p>575.505,7217</p> 			</td> 			<td> 			<p>171°00'33''</p> 			</td> 			<td> 			<p>8,185</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.883.201,0387</p> 			</td> 			<td> 			<p>575.507,0008</p> 			</td> 			<td> 			<p>171°00'15''</p> 			</td> 			<td> 			<p>245,396</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.882.958,6613</p> 			</td> 			<td> 			<p>575.545,3718</p> 			</td> 			<td> 			<p>259°02'38''</p> 			</td> 			<td> 			<p>5,025</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>8.882.957,7062</p> 			</td> 			<td> 			<p>575.540,4380</p> 			</td> 			<td> 			<p>351°00'34''</p> 			</td> 			<td> 			<p>245,550</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.883.200,2397</p> 			</td> 			<td> 			<p>575.502,0650</p> 			</td> 			<td> 			<p>22°22'25''</p> 			</td> 			<td> 			<p>9,607</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.250,59m²<br> 			 Perímetro: 513,76m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Emissário<br>MUNICÍPIO: Jeremoabo - Bahia<br>LOCALIDADE: Fazenda Jacinto, Comunidade de Baixa da Pedra</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.883.209,1231</td><td>575.505,7217</td><td>171°00'33''</td><td>8,185</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.883.201,0387</td><td>575.507,0008</td><td>171°00'15''</td><td>245,396</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.882.958,6613</td><td>575.545,3718</td><td>259°02'38''</td><td>5,025</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.882.957,7062</td><td>575.540,4380</td><td>351°00'34''</td><td>245,550</td></tr>
+<tr><td>V5</td><td>V1</td><td>8.883.200,2397</td><td>575.502,0650</td><td>22°22'25''</td><td>9,607</td></tr>
+<tr><td colspan="6">Área: 1.250,59m²<br>Perímetro: 513,76m</td></tr>
+</table>

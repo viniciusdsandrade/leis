@@ -130,8 +130,211 @@ NELSOM C.A BARROS
 
 DO DECRETO nº 30.069, de 18 de novembro de 1983.
 
-<table> <tbody> <tr> <td> <p>Nº DA CONTA</p> </td> <td colspan="6"> <p>DENOMINAÇÃO</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="6"> <p>CONTAS ESPECIAIS DO TESOURO</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>730.002-6</p> </td> <td colspan="6"> <p>BA-PESSOAL DEVOLUÇÃO</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>730.003-4</p> </td> <td colspan="6"> <p>BA-RESTOS A PAGAR</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>730.004-2</p> </td> <td colspan="6"> <p>BA-DEPOSITOS DE CAUC0ES</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>730.005-0</p> </td> <td colspan="6"> <p>BA-REST.VAL.DE TERCEIROS</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>730.006-9</p> </td> <td colspan="6"> <p>BA-RECEITA TERRENOS BEIRU</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>730.007-7</p> </td> <td colspan="6"> <p>BA-REC. TERRENOS LIBERDADE</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="6"> <p>GABINETE DO GOVERNADOR</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>772.999-5</p> </td> <td colspan="6"> <p>BA-CASA CIVIL</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>760.000-3</p> </td> <td colspan="6"> <p>BA-CASA CIVIL</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>768.999-3</p> </td> <td colspan="6"> <p>BA-DEPT9 MUN1C1PAL1DADE S</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>750.000-9</p> </td> <td colspan="6"> <p>BA-DBPT9 MUNICIPALIDADES</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>750.006-8</p> </td> <td colspan="6"> <p>BA-ISF-DEPT9 MUNICIPALIDADES</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>773.999-0</p> </td> <td colspan="6"> <p>BA-CASA MILITAR</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>760.001-1</p> </td> <td colspan="6"> <p>BA-CASA MILITAR</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="6"> <p>GOVERNADORIA DO ESTADO</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>770.999-4</p> </td> <td colspan="6"> <p>BA-PGE</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>750.003-3</p> </td> <td colspan="6"> <p>BA-PROC. GERAL DO ESTADO</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>771.000-3</p> </td> <td colspan="6"> <p>BA-ISF</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>772.000-9</p> </td> <td colspan="6"> <p>BA-GABINETE DO VICE GOVERNADOR</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>750.004-1</p> </td> <td colspan="6"> <p>BA-GAB.VICE GOVERNADOR</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p></p> </td> <td colspan="6"> <p>MINISTÉRIO PÚBLICO</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>774.999-6</p> </td> <td colspan="6"> <p>MP-PROC. GERAL DA JUSTIÇA</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>762.000-4</p> </td> <td colspan="6"> <p>BA-PROC.GERAL DA JUSTIÇA</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>762.001-2</p> </td> <td colspan="6"> <p>BA-ISF</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>74-7.999-9</p> </td> <td colspan="6"> <p>SECRETARIA DA AGRICULTURA</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>748.000-8</p> </td> <td colspan="6"> <p>BA-GABINETE DO SECRETÁRIO</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>748.001-A</p> </td> <td colspan="6"> <p>BA-ASPLAN</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>748.002-4</p> </td> <td colspan="6"> <p>BA-ISF</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>748.003-2</p> </td> <td colspan="6"> <p>BA-SAG</p> </td> <td colspan="3">  </td> </tr> <tr> <td> <p>748.004-0</p> </td> <td colspan="6"> <p>BA-SERV.DE ECONOMIA RURAL</p> </td> <td colspan="3">  </td> </tr> <tr> <td colspan="5"> <p>748.005-9</p> </td> <td colspan="4"> <p>BA-COORD. DE ABASTECIMENTO</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>748.006-7</p> </td> <td colspan="4"> <p>BA-PARQUE ZOOB. G. VARGAS</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>748.007-5</p> </td> <td colspan="4"> <p>BA-DBP.PROD.AGROPECUÁRIA</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>748.008-3</p> </td> <td colspan="4"> <p>BA-DEP.DESENV.AGRÁRIO</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>745.999-8</p> </td> <td colspan="4"> <p>SECRETARIA DO SANEAMENTO E RECURSOS</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p></p> </td> <td colspan="4"> <p>HÍDRICOS</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>746.000-7</p> </td> <td colspan="4"> <p>BA-GABINETE DO SECRETÁRIO</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>746.001-S</p> </td> <td colspan="4"> <p>BA-ASPLAN</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>746.002-3</p> </td> <td colspan="4"> <p>BA-ISF</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>746.003-1</p> </td> <td colspan="4"> <p>BA-SAG</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>746.005-8</p> </td> <td colspan="4"> <p>BA-SUBSEC.SANEAM.BÁSICO</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>746.006-6</p> </td> <td colspan="4"> <p>BA-SUPERINT.DE ENGENHARIA</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>746.007-4</p> </td> <td colspan="4"> <p>BA-SUPER.CONTROLE GERENCIAL</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>743.999-7</p> </td> <td colspan="4"> <p>SECRETARIA DA EDUCACÃO E CULTURA</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>744.000-6</p> </td> <td colspan="4"> <p>BA-GABINETE DO SECRETÁRIO</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>744.001-4</p> </td> <td colspan="4"> <p>BA-ASPLAN</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>744.002-2</p> </td> <td colspan="4"> <p>BA-ISF</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>744.003-0</p> </td> <td colspan="4"> <p>BA-SAG</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>744.006-5</p> </td> <td colspan="4"> <p>BA-DBSAP</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>744.007-3</p> </td> <td colspan="4"> <p>BA-DEPTº EDUC.FÍSICA</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>744.008-1</p> </td> <td colspan="4"> <p>BA-CONS.ESTADUAL EDUCACÃO</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>744.010-3</p> </td> <td colspan="4"> <p>BA-CONS.ESTADUAL CULTURA</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>744.013-8</p> </td> <td colspan="4"> <p>BA-DEPTº ENSINO SUPLETIVO</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>744.020-0</p> </td> <td colspan="4"> <p>BA-SHC-DEP.BDUC.lºe2ºGRAUS</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>744.021-9</p> </td> <td colspan="4"> <p>BA-SEC-SUPER. EDUC .CULTURA</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>741.999-6</p> </td> <td colspan="4"> <p>SECRETARIA DA FAZENDA</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>742.000-5</p> </td> <td colspan="4"> <p>BA-GABINETE DO SECRETÁRIO</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>742.001-3</p> </td> <td colspan="4"> <p>BA-ASPLAN</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>742.002-1</p> </td> <td colspan="4"> <p>BA-ISF</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>742.004-8</p> </td> <td colspan="4"> <p>BA-SAG</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>742.005-6</p> </td> <td colspan="4"> <p>BA-PROFINAN</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>742.006-4</p> </td> <td colspan="4"> <p>BA-DEPROD</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>742.007-2</p> </td> <td colspan="4"> <p>BA-DICO</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>742.008-0</p> </td> <td colspan="4"> <p>BA-PROFI</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>742.009-9</p> </td> <td colspan="4"> <p>BA-DAT</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>742.010-2</p> </td> <td colspan="4"> <p>BA-IGF</p> </td> <td>  </td> </tr> <tr> <td colspan="5"> <p>742.011-0</p> </td> <td colspan="4"> <p>BA-DEPAT</p> </td> <td>  </td> </tr> <tr> <td colspan="4"> <p>742.012-9</p> </td> <td colspan="4"> <p>BA-CONSEF</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>742.013-7</p> </td> <td colspan="4"> <p>BA-CISFE</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>742.008-5</p> </td> <td colspan="4"> <p>BA-AUD.GERAL DO ESTADO</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>739.999-5</p> </td> <td colspan="4"> <p>SECRETARIA DA INDÚSTRIA. COMÉRCIO E TURISMO</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>740.000-4</p> </td> <td colspan="4"> <p>BA-GABINETE DO SECRETARIO</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>740.001-2</p> </td> <td colspan="4"> <p>BA-ASPLAN</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>740.002-0</p> </td> <td colspan="4"> <p>BA-ISF</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>740.003-9</p> </td> <td colspan="4"> <p>BA-SAG</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>740.007-1</p> </td> <td colspan="4"> <p>BA-DEPTº IND. e COMÉRCIO</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>740.009-8</p> </td> <td colspan="4"> <p>BA-COORD.FOMENTO TURISMO</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>740.010-1</p> </td> <td colspan="4"> <p>BA-CONS.DESENV.INDUSTRIAL</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>740.016-0</p> </td> <td colspan="4"> <p>BA-SIGT-DEP.PROM.INVEST. DPI</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>737.999-4</p> </td> <td colspan="4"> <p>SECRETARIA DA JUSTIÇA</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>738.000-3</p> </td> <td colspan="4"> <p>BA-GABINETE DO SECRETÁRIO</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>738.001-1</p> </td> <td colspan="4"> <p>BA-ASPLAN</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>738.003-8</p> </td> <td colspan="4"> <p>BA-ISF</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>738.004-6</p> </td> <td colspan="4"> <p>BA-SAG</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>738.00S-4</p> </td> <td colspan="4"> <p>BA-SERV.ADMINISTRAÇÃO DA JUSTIÇA</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>738.006-2</p> </td> <td colspan="4"> <p>BA-DEPTº ASSUNTOS PENAIS</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>738.007-0</p> </td> <td colspan="4"> <p>BA-CONS.PENITENCIÁRIO</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>738.008-9</p> </td> <td colspan="4"> <p>BA-COND.ASSIST.JUDICIÁRIA</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>738.221-9</p> </td> <td colspan="4"> <p>BA-SJ-PRESÍDIO DE SALVADOR</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>738.222-7</p> </td> <td colspan="4"> <p>BA-SJ-MANICÕMIO JUDICIÁRIO</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>735.999-3</p> </td> <td colspan="4"> <p>SECRETARIA DO TRABALHO E BEM ESTAR SOCIAL</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>736.000-2</p> </td> <td colspan="4"> <p>BA-GABINETE DO SECRETÁRIO</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>736.001-0</p> </td> <td colspan="4"> <p>BA-ASPLAN</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>736.002-9</p> </td> <td colspan="4"> <p>BA-ISF</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>736.003-7</p> </td> <td colspan="4"> <p>BA-SAG</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>736.004-5</p> </td> <td colspan="4"> <p>BA-COORD.FOM.ARTESANATO</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>736.211-0</p> </td> <td colspan="4"> <p>BA-CODESO</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>736.212-9</p> </td> <td colspan="4"> <p>BA-TAXA DE ADMINISTRAÇÃO</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>736.309-5</p> </td> <td colspan="4"> <p>BA-COORD.DEFESA CIVIL-CORDEC</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>736.310-9</p> </td> <td colspan="4"> <p>BA-COORD.DE HABITACÁO-COHAB</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="4"> <p>736.009-6</p> </td> <td colspan="4"> <p>BA-CONS.REG.DESPORTOS-CRD</p> </td> <td colspan="2">  </td> </tr> <tr> <td colspan="2"> <p>733.999-2</p> </td> <td colspan="4"> <p>SECRETARIA DAS MINAS E ENERGIA</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>734.000-1</p> </td> <td colspan="4"> <p>BA-GABINBTE DO SECRETÁRIO</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>734.002-8</p> </td> <td colspan="4"> <p>BA-ASPLAN</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>734.003-6</p> </td> <td colspan="4"> <p>BA-ISF</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>734.004-4</p> </td> <td colspan="4"> <p>BA-SAG</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>734.005-2</p> </td> <td colspan="4"> <p>BA-COORD.PRODUÇÃO MINERAL</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>734.006-0</p> </td> <td colspan="4"> <p>BA-COORD.DE ENERGIA</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>731.999-1</p> </td> <td colspan="4"> <p>SECRETARIA DA SAÚDE</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.001-9</p> </td> <td colspan="4"> <p>BA-GABINETB DO SECRETÁRIO</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>732.002-7</p> </td> <td colspan="4"> <p>BA-ASPLAN</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>732.003-5</p> </td> <td colspan="4"> <p>BA-ISF</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>732.004-3</p> </td> <td colspan="4"> <p>BA-SAG</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>732.005-1</p> </td> <td colspan="4"> <p>BA-SERVICO FISCALIZAÇÃO</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>732.007-8</p> </td> <td colspan="4"> <p>BA-CEPROD</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>732.008-6</p> </td> <td colspan="4"> <p>BA-PRIM.DIRET.REG.SAÚDE</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>751.999-0</p> </td> <td colspan="4"> <p>SECRETARIA DA SEGURANÇA PÚBLICA</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.001-8</p> </td> <td colspan="4"> <p>BA-GABINETE DO SECRETÁRIO</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.002-6</p> </td> <td colspan="4"> <p>BA-ASPLAN</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.003-4</p> </td> <td colspan="4"> <p>BA-ISF</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.004-2</p> </td> <td colspan="4"> <p>BA-COORD.AP.ADMINISTRATIVO</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.005-0</p> </td> <td colspan="4"> <p>BA-GAB.SUP.POLÍCIA CIVIL</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.006-9</p> </td> <td colspan="4"> <p>BA-CORREG.DA POL. CIVIL</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.007-7</p> </td> <td colspan="4"> <p>BA-ACAD.DE POLÍCIA CIVIL</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.008-5</p> </td> <td colspan="4"> <p>BA-SERV.MED.POLÍCIA CIVIL</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.009-9</p> </td> <td colspan="4"> <p>BA-C.DOC.EST.INF.POLICIAL</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.010-7</p> </td> <td colspan="4"> <p>BA-DEPTº PREV.CRIMINAL</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.011-5</p> </td> <td colspan="4"> <p>BA-DEPTº POL.METROPOLITANA</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>7S2.012-3</p> </td> <td colspan="4"> <p>BA-DEPTº POL.INTERIOR</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.013-1</p> </td> <td colspan="4"> <p>BA-DEPT" POLÍCIA TÉCNICA</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.015-8</p> </td> <td colspan="4"> <p>BA-CONS.ESTADUAL TRÂNSITO</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>752.016-6</p> </td> <td colspan="4"> <p>BA-COORD.EXEC.FUNRESPOL</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>753.999-1</p> </td> <td colspan="4"> <p>SECRETARIA DOS TRANSPORTES E COMUNICACÕES</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>754.000-0</p> </td> <td colspan="4"> <p>BA-GABINETE DO SECRETÁRIO</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>754.001-9</p> </td> <td colspan="4"> <p>BA-ASPLAN</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>754.002-7</p> </td> <td colspan="4"> <p>BA-ISF</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="2"> <p>754.003-5</p> </td> <td colspan="4"> <p>BA-SAG</p> </td> <td colspan="4">  </td> </tr> <tr> <td colspan="3"> <p>754.007-8</p> </td> <td colspan="7"> <p>BA-COORD.TEC.TRANSP. COMUN.</p> </td> </tr> <tr> <td colspan="3"> <p>755.999-2</p> </td> <td colspan="7"> <p>SECRETARIA DO PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</p> </td> </tr> <tr> <td colspan="3"> <p>756.000-1</p> </td> <td colspan="7"> <p>BA-GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td colspan="3"> <p>756.002-8</p> </td> <td colspan="7"> <p>BA-ASPLAN</p> </td> </tr> <tr> <td colspan="3"> <p>756.003-6</p> </td> <td colspan="7"> <p>BA-ISF</p> </td> </tr> <tr> <td colspan="3"> <p>756.004-4</p> </td> <td colspan="7"> <p>BA-SAG</p> </td> </tr> <tr> <td colspan="3"> <p>756.005-2</p> </td> <td colspan="7"> <p>BA-COORD.ACÁO REGIONAL</p> </td> </tr> <tr> <td colspan="3"> <p>756.006-0</p> </td> <td colspan="7"> <p>BA-COORD.PROG.ORÇAMENTÁRIO</p> </td> </tr> <tr> <td colspan="3"> <p>756.007-9</p> </td> <td colspan="7"> <p>BA-COORD.REC.AMBIENTAIS</p> </td> </tr> <tr> <td colspan="3"> <p>756.008-7</p> </td> <td colspan="7"> <p>BA-CEPRAN</p> </td> </tr> <tr> <td colspan="3"> <p>756.315-9</p> </td> <td colspan="7"> <p>BA-SBPLANTEC-ENCARGOS GERAIS</p> </td> </tr> <tr> <td colspan="3"> <p>756.010-9</p> </td> <td colspan="7"> <p>BA-COORD.DE PROGRAMACÁO</p> </td> </tr> <tr> <td colspan="3"> <p>756.011-7</p> </td> <td colspan="7"> <p>BA-COORD.DE ACOMPANHAMENTO</p> </td> </tr> <tr> <td colspan="3"> <p>757.999-3</p> </td> <td colspan="7"> <p>SECRETARIA DE COMUNICACÁO SOCIAL</p> </td> </tr> <tr> <td colspan="3"> <p>758.000-2</p> </td> <td colspan="7"> <p>BA-GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td colspan="3"> <p>758.003-7</p> </td> <td colspan="7"> <p>BA-SEC.EXT.ASS.COM.SOCIAL</p> </td> </tr> <tr> <td colspan="3"> <p>767.999-8</p> </td> <td colspan="7"> <p>SECRETARIA DA ADMINISTRAÇÃO DO ESTADO</p> </td> </tr> <tr> <td colspan="3"> <p>768.001-5</p> </td> <td colspan="7"> <p>BA-ASPLAN</p> </td> </tr> <tr> <td colspan="3"> <p>768.002-3</p> </td> <td colspan="7"> <p>BA-ISF</p> </td> </tr> <tr> <td colspan="3"> <p>768.003-1</p> </td> <td colspan="7"> <p>BA-SAG</p> </td> </tr> <tr> <td colspan="3"> <p>768.004-0</p> </td> <td colspan="7"> <p>BA-DEPTº DE PESSOAL</p> </td> </tr> <tr> <td colspan="3"> <p>768.005-8</p> </td> <td colspan="7"> <p>BA-DEPTº DE MATERIAL</p> </td> </tr> <tr> <td colspan="3"> <p>768.006-6</p> </td> <td colspan="7"> <p>BA-DEPTº DE PATRIMÔNIO</p> </td> </tr> <tr> <td colspan="3"> <p>768.007-4</p> </td> <td colspan="7"> <p>BA-DEPTº ENC. AUXILIARES</p> </td> </tr> <tr> <td colspan="3"> <p>768.008-2</p> </td> <td colspan="7"> <p>BA-CENTRO PROCES.DADOS</p> </td> </tr> <tr> <td colspan="3"> <p>768.009-0</p> </td> <td colspan="7"> <p>BA-CBNTRO PERÍCIAS MEDICAS</p> </td> </tr> <tr> <td colspan="3"> <p>768.010-4</p> </td> <td colspan="7"> <p>BA-GABINETE DO SECRETÁRIO</p> </td> </tr> <tr> <td colspan="3"> <p>768.011-2</p> </td> <td colspan="7"> <p>BA-COORD.DE ATIV.ESPECIAIS</p> </td> </tr> <tr> <td colspan="3"> <p>763.999-6</p> </td> <td colspan="7"> <p>ENCARGOS GERAIS DO ESTADO</p> </td> </tr> <tr> <td colspan="3"> <p>764.001-3</p> </td> <td colspan="7"> <p>BA-CONTA RETENÇÃO BBI</p> </td> </tr> <tr> <td colspan="3"> <p>764.003-X</p> </td> <td colspan="7"> <p>BA-PGTº ENC.DIV. MOBILIÁRIA</p> </td> </tr>  <tr>           </tr>  </tbody> </table>
+<table>
+<tr><td>Nº DA CONTA</td><td colspan="6">DENOMINAÇÃO</td><td colspan="3"></td></tr>
+<tr><td></td><td colspan="6">CONTAS ESPECIAIS DO TESOURO</td><td colspan="3"></td></tr>
+<tr><td>730.002-6</td><td colspan="6">BA-PESSOAL DEVOLUÇÃO</td><td colspan="3"></td></tr>
+<tr><td>730.003-4</td><td colspan="6">BA-RESTOS A PAGAR</td><td colspan="3"></td></tr>
+<tr><td>730.004-2</td><td colspan="6">BA-DEPOSITOS DE CAUC0ES</td><td colspan="3"></td></tr>
+<tr><td>730.005-0</td><td colspan="6">BA-REST.VAL.DE TERCEIROS</td><td colspan="3"></td></tr>
+<tr><td>730.006-9</td><td colspan="6">BA-RECEITA TERRENOS BEIRU</td><td colspan="3"></td></tr>
+<tr><td>730.007-7</td><td colspan="6">BA-REC. TERRENOS LIBERDADE</td><td colspan="3"></td></tr>
+<tr><td></td><td colspan="6">GABINETE DO GOVERNADOR</td><td colspan="3"></td></tr>
+<tr><td>772.999-5</td><td colspan="6">BA-CASA CIVIL</td><td colspan="3"></td></tr>
+<tr><td>760.000-3</td><td colspan="6">BA-CASA CIVIL</td><td colspan="3"></td></tr>
+<tr><td>768.999-3</td><td colspan="6">BA-DEPT9 MUN1C1PAL1DADE S</td><td colspan="3"></td></tr>
+<tr><td>750.000-9</td><td colspan="6">BA-DBPT9 MUNICIPALIDADES</td><td colspan="3"></td></tr>
+<tr><td>750.006-8</td><td colspan="6">BA-ISF-DEPT9 MUNICIPALIDADES</td><td colspan="3"></td></tr>
+<tr><td>773.999-0</td><td colspan="6">BA-CASA MILITAR</td><td colspan="3"></td></tr>
+<tr><td>760.001-1</td><td colspan="6">BA-CASA MILITAR</td><td colspan="3"></td></tr>
+<tr><td></td><td colspan="6">GOVERNADORIA DO ESTADO</td><td colspan="3"></td></tr>
+<tr><td>770.999-4</td><td colspan="6">BA-PGE</td><td colspan="3"></td></tr>
+<tr><td>750.003-3</td><td colspan="6">BA-PROC. GERAL DO ESTADO</td><td colspan="3"></td></tr>
+<tr><td>771.000-3</td><td colspan="6">BA-ISF</td><td colspan="3"></td></tr>
+<tr><td>772.000-9</td><td colspan="6">BA-GABINETE DO VICE GOVERNADOR</td><td colspan="3"></td></tr>
+<tr><td>750.004-1</td><td colspan="6">BA-GAB.VICE GOVERNADOR</td><td colspan="3"></td></tr>
+<tr><td></td><td colspan="6">MINISTÉRIO PÚBLICO</td><td colspan="3"></td></tr>
+<tr><td>774.999-6</td><td colspan="6">MP-PROC. GERAL DA JUSTIÇA</td><td colspan="3"></td></tr>
+<tr><td>762.000-4</td><td colspan="6">BA-PROC.GERAL DA JUSTIÇA</td><td colspan="3"></td></tr>
+<tr><td>762.001-2</td><td colspan="6">BA-ISF</td><td colspan="3"></td></tr>
+<tr><td>74-7.999-9</td><td colspan="6">SECRETARIA DA AGRICULTURA</td><td colspan="3"></td></tr>
+<tr><td>748.000-8</td><td colspan="6">BA-GABINETE DO SECRETÁRIO</td><td colspan="3"></td></tr>
+<tr><td>748.001-A</td><td colspan="6">BA-ASPLAN</td><td colspan="3"></td></tr>
+<tr><td>748.002-4</td><td colspan="6">BA-ISF</td><td colspan="3"></td></tr>
+<tr><td>748.003-2</td><td colspan="6">BA-SAG</td><td colspan="3"></td></tr>
+<tr><td>748.004-0</td><td colspan="6">BA-SERV.DE ECONOMIA RURAL</td><td colspan="3"></td></tr>
+<tr><td colspan="5">748.005-9</td><td colspan="4">BA-COORD. DE ABASTECIMENTO</td><td></td></tr>
+<tr><td colspan="5">748.006-7</td><td colspan="4">BA-PARQUE ZOOB. G. VARGAS</td><td></td></tr>
+<tr><td colspan="5">748.007-5</td><td colspan="4">BA-DBP.PROD.AGROPECUÁRIA</td><td></td></tr>
+<tr><td colspan="5">748.008-3</td><td colspan="4">BA-DEP.DESENV.AGRÁRIO</td><td></td></tr>
+<tr><td colspan="5">745.999-8</td><td colspan="4">SECRETARIA DO SANEAMENTO E RECURSOS</td><td></td></tr>
+<tr><td colspan="5"></td><td colspan="4">HÍDRICOS</td><td></td></tr>
+<tr><td colspan="5">746.000-7</td><td colspan="4">BA-GABINETE DO SECRETÁRIO</td><td></td></tr>
+<tr><td colspan="5">746.001-S</td><td colspan="4">BA-ASPLAN</td><td></td></tr>
+<tr><td colspan="5">746.002-3</td><td colspan="4">BA-ISF</td><td></td></tr>
+<tr><td colspan="5">746.003-1</td><td colspan="4">BA-SAG</td><td></td></tr>
+<tr><td colspan="5">746.005-8</td><td colspan="4">BA-SUBSEC.SANEAM.BÁSICO</td><td></td></tr>
+<tr><td colspan="5">746.006-6</td><td colspan="4">BA-SUPERINT.DE ENGENHARIA</td><td></td></tr>
+<tr><td colspan="5">746.007-4</td><td colspan="4">BA-SUPER.CONTROLE GERENCIAL</td><td></td></tr>
+<tr><td colspan="5">743.999-7</td><td colspan="4">SECRETARIA DA EDUCACÃO E CULTURA</td><td></td></tr>
+<tr><td colspan="5">744.000-6</td><td colspan="4">BA-GABINETE DO SECRETÁRIO</td><td></td></tr>
+<tr><td colspan="5">744.001-4</td><td colspan="4">BA-ASPLAN</td><td></td></tr>
+<tr><td colspan="5">744.002-2</td><td colspan="4">BA-ISF</td><td></td></tr>
+<tr><td colspan="5">744.003-0</td><td colspan="4">BA-SAG</td><td></td></tr>
+<tr><td colspan="5">744.006-5</td><td colspan="4">BA-DBSAP</td><td></td></tr>
+<tr><td colspan="5">744.007-3</td><td colspan="4">BA-DEPTº EDUC.FÍSICA</td><td></td></tr>
+<tr><td colspan="5">744.008-1</td><td colspan="4">BA-CONS.ESTADUAL EDUCACÃO</td><td></td></tr>
+<tr><td colspan="5">744.010-3</td><td colspan="4">BA-CONS.ESTADUAL CULTURA</td><td></td></tr>
+<tr><td colspan="5">744.013-8</td><td colspan="4">BA-DEPTº ENSINO SUPLETIVO</td><td></td></tr>
+<tr><td colspan="5">744.020-0</td><td colspan="4">BA-SHC-DEP.BDUC.lºe2ºGRAUS</td><td></td></tr>
+<tr><td colspan="5">744.021-9</td><td colspan="4">BA-SEC-SUPER. EDUC .CULTURA</td><td></td></tr>
+<tr><td colspan="5">741.999-6</td><td colspan="4">SECRETARIA DA FAZENDA</td><td></td></tr>
+<tr><td colspan="5">742.000-5</td><td colspan="4">BA-GABINETE DO SECRETÁRIO</td><td></td></tr>
+<tr><td colspan="5">742.001-3</td><td colspan="4">BA-ASPLAN</td><td></td></tr>
+<tr><td colspan="5">742.002-1</td><td colspan="4">BA-ISF</td><td></td></tr>
+<tr><td colspan="5">742.004-8</td><td colspan="4">BA-SAG</td><td></td></tr>
+<tr><td colspan="5">742.005-6</td><td colspan="4">BA-PROFINAN</td><td></td></tr>
+<tr><td colspan="5">742.006-4</td><td colspan="4">BA-DEPROD</td><td></td></tr>
+<tr><td colspan="5">742.007-2</td><td colspan="4">BA-DICO</td><td></td></tr>
+<tr><td colspan="5">742.008-0</td><td colspan="4">BA-PROFI</td><td></td></tr>
+<tr><td colspan="5">742.009-9</td><td colspan="4">BA-DAT</td><td></td></tr>
+<tr><td colspan="5">742.010-2</td><td colspan="4">BA-IGF</td><td></td></tr>
+<tr><td colspan="5">742.011-0</td><td colspan="4">BA-DEPAT</td><td></td></tr>
+<tr><td colspan="4">742.012-9</td><td colspan="4">BA-CONSEF</td><td colspan="2"></td></tr>
+<tr><td colspan="4">742.013-7</td><td colspan="4">BA-CISFE</td><td colspan="2"></td></tr>
+<tr><td colspan="4">742.008-5</td><td colspan="4">BA-AUD.GERAL DO ESTADO</td><td colspan="2"></td></tr>
+<tr><td colspan="4">739.999-5</td><td colspan="4">SECRETARIA DA INDÚSTRIA. COMÉRCIO E TURISMO</td><td colspan="2"></td></tr>
+<tr><td colspan="4">740.000-4</td><td colspan="4">BA-GABINETE DO SECRETARIO</td><td colspan="2"></td></tr>
+<tr><td colspan="4">740.001-2</td><td colspan="4">BA-ASPLAN</td><td colspan="2"></td></tr>
+<tr><td colspan="4">740.002-0</td><td colspan="4">BA-ISF</td><td colspan="2"></td></tr>
+<tr><td colspan="4">740.003-9</td><td colspan="4">BA-SAG</td><td colspan="2"></td></tr>
+<tr><td colspan="4">740.007-1</td><td colspan="4">BA-DEPTº IND. e COMÉRCIO</td><td colspan="2"></td></tr>
+<tr><td colspan="4">740.009-8</td><td colspan="4">BA-COORD.FOMENTO TURISMO</td><td colspan="2"></td></tr>
+<tr><td colspan="4">740.010-1</td><td colspan="4">BA-CONS.DESENV.INDUSTRIAL</td><td colspan="2"></td></tr>
+<tr><td colspan="4">740.016-0</td><td colspan="4">BA-SIGT-DEP.PROM.INVEST. DPI</td><td colspan="2"></td></tr>
+<tr><td colspan="4">737.999-4</td><td colspan="4">SECRETARIA DA JUSTIÇA</td><td colspan="2"></td></tr>
+<tr><td colspan="4">738.000-3</td><td colspan="4">BA-GABINETE DO SECRETÁRIO</td><td colspan="2"></td></tr>
+<tr><td colspan="4">738.001-1</td><td colspan="4">BA-ASPLAN</td><td colspan="2"></td></tr>
+<tr><td colspan="4">738.003-8</td><td colspan="4">BA-ISF</td><td colspan="2"></td></tr>
+<tr><td colspan="4">738.004-6</td><td colspan="4">BA-SAG</td><td colspan="2"></td></tr>
+<tr><td colspan="4">738.00S-4</td><td colspan="4">BA-SERV.ADMINISTRAÇÃO DA JUSTIÇA</td><td colspan="2"></td></tr>
+<tr><td colspan="4">738.006-2</td><td colspan="4">BA-DEPTº ASSUNTOS PENAIS</td><td colspan="2"></td></tr>
+<tr><td colspan="4">738.007-0</td><td colspan="4">BA-CONS.PENITENCIÁRIO</td><td colspan="2"></td></tr>
+<tr><td colspan="4">738.008-9</td><td colspan="4">BA-COND.ASSIST.JUDICIÁRIA</td><td colspan="2"></td></tr>
+<tr><td colspan="4">738.221-9</td><td colspan="4">BA-SJ-PRESÍDIO DE SALVADOR</td><td colspan="2"></td></tr>
+<tr><td colspan="4">738.222-7</td><td colspan="4">BA-SJ-MANICÕMIO JUDICIÁRIO</td><td colspan="2"></td></tr>
+<tr><td colspan="4">735.999-3</td><td colspan="4">SECRETARIA DO TRABALHO E BEM ESTAR SOCIAL</td><td colspan="2"></td></tr>
+<tr><td colspan="4">736.000-2</td><td colspan="4">BA-GABINETE DO SECRETÁRIO</td><td colspan="2"></td></tr>
+<tr><td colspan="4">736.001-0</td><td colspan="4">BA-ASPLAN</td><td colspan="2"></td></tr>
+<tr><td colspan="4">736.002-9</td><td colspan="4">BA-ISF</td><td colspan="2"></td></tr>
+<tr><td colspan="4">736.003-7</td><td colspan="4">BA-SAG</td><td colspan="2"></td></tr>
+<tr><td colspan="4">736.004-5</td><td colspan="4">BA-COORD.FOM.ARTESANATO</td><td colspan="2"></td></tr>
+<tr><td colspan="4">736.211-0</td><td colspan="4">BA-CODESO</td><td colspan="2"></td></tr>
+<tr><td colspan="4">736.212-9</td><td colspan="4">BA-TAXA DE ADMINISTRAÇÃO</td><td colspan="2"></td></tr>
+<tr><td colspan="4">736.309-5</td><td colspan="4">BA-COORD.DEFESA CIVIL-CORDEC</td><td colspan="2"></td></tr>
+<tr><td colspan="4">736.310-9</td><td colspan="4">BA-COORD.DE HABITACÁO-COHAB</td><td colspan="2"></td></tr>
+<tr><td colspan="4">736.009-6</td><td colspan="4">BA-CONS.REG.DESPORTOS-CRD</td><td colspan="2"></td></tr>
+<tr><td colspan="2">733.999-2</td><td colspan="4">SECRETARIA DAS MINAS E ENERGIA</td><td colspan="4"></td></tr>
+<tr><td colspan="2">734.000-1</td><td colspan="4">BA-GABINBTE DO SECRETÁRIO</td><td colspan="4"></td></tr>
+<tr><td colspan="2">734.002-8</td><td colspan="4">BA-ASPLAN</td><td colspan="4"></td></tr>
+<tr><td colspan="2">734.003-6</td><td colspan="4">BA-ISF</td><td colspan="4"></td></tr>
+<tr><td colspan="2">734.004-4</td><td colspan="4">BA-SAG</td><td colspan="4"></td></tr>
+<tr><td colspan="2">734.005-2</td><td colspan="4">BA-COORD.PRODUÇÃO MINERAL</td><td colspan="4"></td></tr>
+<tr><td colspan="2">734.006-0</td><td colspan="4">BA-COORD.DE ENERGIA</td><td colspan="4"></td></tr>
+<tr><td colspan="2">731.999-1</td><td colspan="4">SECRETARIA DA SAÚDE</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.001-9</td><td colspan="4">BA-GABINETB DO SECRETÁRIO</td><td colspan="4"></td></tr>
+<tr><td colspan="2">732.002-7</td><td colspan="4">BA-ASPLAN</td><td colspan="4"></td></tr>
+<tr><td colspan="2">732.003-5</td><td colspan="4">BA-ISF</td><td colspan="4"></td></tr>
+<tr><td colspan="2">732.004-3</td><td colspan="4">BA-SAG</td><td colspan="4"></td></tr>
+<tr><td colspan="2">732.005-1</td><td colspan="4">BA-SERVICO FISCALIZAÇÃO</td><td colspan="4"></td></tr>
+<tr><td colspan="2">732.007-8</td><td colspan="4">BA-CEPROD</td><td colspan="4"></td></tr>
+<tr><td colspan="2">732.008-6</td><td colspan="4">BA-PRIM.DIRET.REG.SAÚDE</td><td colspan="4"></td></tr>
+<tr><td colspan="2">751.999-0</td><td colspan="4">SECRETARIA DA SEGURANÇA PÚBLICA</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.001-8</td><td colspan="4">BA-GABINETE DO SECRETÁRIO</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.002-6</td><td colspan="4">BA-ASPLAN</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.003-4</td><td colspan="4">BA-ISF</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.004-2</td><td colspan="4">BA-COORD.AP.ADMINISTRATIVO</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.005-0</td><td colspan="4">BA-GAB.SUP.POLÍCIA CIVIL</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.006-9</td><td colspan="4">BA-CORREG.DA POL. CIVIL</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.007-7</td><td colspan="4">BA-ACAD.DE POLÍCIA CIVIL</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.008-5</td><td colspan="4">BA-SERV.MED.POLÍCIA CIVIL</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.009-9</td><td colspan="4">BA-C.DOC.EST.INF.POLICIAL</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.010-7</td><td colspan="4">BA-DEPTº PREV.CRIMINAL</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.011-5</td><td colspan="4">BA-DEPTº POL.METROPOLITANA</td><td colspan="4"></td></tr>
+<tr><td colspan="2">7S2.012-3</td><td colspan="4">BA-DEPTº POL.INTERIOR</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.013-1</td><td colspan="4">BA-DEPT" POLÍCIA TÉCNICA</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.015-8</td><td colspan="4">BA-CONS.ESTADUAL TRÂNSITO</td><td colspan="4"></td></tr>
+<tr><td colspan="2">752.016-6</td><td colspan="4">BA-COORD.EXEC.FUNRESPOL</td><td colspan="4"></td></tr>
+<tr><td colspan="2">753.999-1</td><td colspan="4">SECRETARIA DOS TRANSPORTES E COMUNICACÕES</td><td colspan="4"></td></tr>
+<tr><td colspan="2">754.000-0</td><td colspan="4">BA-GABINETE DO SECRETÁRIO</td><td colspan="4"></td></tr>
+<tr><td colspan="2">754.001-9</td><td colspan="4">BA-ASPLAN</td><td colspan="4"></td></tr>
+<tr><td colspan="2">754.002-7</td><td colspan="4">BA-ISF</td><td colspan="4"></td></tr>
+<tr><td colspan="2">754.003-5</td><td colspan="4">BA-SAG</td><td colspan="4"></td></tr>
+<tr><td colspan="3">754.007-8</td><td colspan="7">BA-COORD.TEC.TRANSP. COMUN.</td></tr>
+<tr><td colspan="3">755.999-2</td><td colspan="7">SECRETARIA DO PLANEJAMENTO, CIÊNCIA E TECNOLOGIA</td></tr>
+<tr><td colspan="3">756.000-1</td><td colspan="7">BA-GABINETE DO SECRETÁRIO</td></tr>
+<tr><td colspan="3">756.002-8</td><td colspan="7">BA-ASPLAN</td></tr>
+<tr><td colspan="3">756.003-6</td><td colspan="7">BA-ISF</td></tr>
+<tr><td colspan="3">756.004-4</td><td colspan="7">BA-SAG</td></tr>
+<tr><td colspan="3">756.005-2</td><td colspan="7">BA-COORD.ACÁO REGIONAL</td></tr>
+<tr><td colspan="3">756.006-0</td><td colspan="7">BA-COORD.PROG.ORÇAMENTÁRIO</td></tr>
+<tr><td colspan="3">756.007-9</td><td colspan="7">BA-COORD.REC.AMBIENTAIS</td></tr>
+<tr><td colspan="3">756.008-7</td><td colspan="7">BA-CEPRAN</td></tr>
+<tr><td colspan="3">756.315-9</td><td colspan="7">BA-SBPLANTEC-ENCARGOS GERAIS</td></tr>
+<tr><td colspan="3">756.010-9</td><td colspan="7">BA-COORD.DE PROGRAMACÁO</td></tr>
+<tr><td colspan="3">756.011-7</td><td colspan="7">BA-COORD.DE ACOMPANHAMENTO</td></tr>
+<tr><td colspan="3">757.999-3</td><td colspan="7">SECRETARIA DE COMUNICACÁO SOCIAL</td></tr>
+<tr><td colspan="3">758.000-2</td><td colspan="7">BA-GABINETE DO SECRETÁRIO</td></tr>
+<tr><td colspan="3">758.003-7</td><td colspan="7">BA-SEC.EXT.ASS.COM.SOCIAL</td></tr>
+<tr><td colspan="3">767.999-8</td><td colspan="7">SECRETARIA DA ADMINISTRAÇÃO DO ESTADO</td></tr>
+<tr><td colspan="3">768.001-5</td><td colspan="7">BA-ASPLAN</td></tr>
+<tr><td colspan="3">768.002-3</td><td colspan="7">BA-ISF</td></tr>
+<tr><td colspan="3">768.003-1</td><td colspan="7">BA-SAG</td></tr>
+<tr><td colspan="3">768.004-0</td><td colspan="7">BA-DEPTº DE PESSOAL</td></tr>
+<tr><td colspan="3">768.005-8</td><td colspan="7">BA-DEPTº DE MATERIAL</td></tr>
+<tr><td colspan="3">768.006-6</td><td colspan="7">BA-DEPTº DE PATRIMÔNIO</td></tr>
+<tr><td colspan="3">768.007-4</td><td colspan="7">BA-DEPTº ENC. AUXILIARES</td></tr>
+<tr><td colspan="3">768.008-2</td><td colspan="7">BA-CENTRO PROCES.DADOS</td></tr>
+<tr><td colspan="3">768.009-0</td><td colspan="7">BA-CBNTRO PERÍCIAS MEDICAS</td></tr>
+<tr><td colspan="3">768.010-4</td><td colspan="7">BA-GABINETE DO SECRETÁRIO</td></tr>
+<tr><td colspan="3">768.011-2</td><td colspan="7">BA-COORD.DE ATIV.ESPECIAIS</td></tr>
+<tr><td colspan="3">763.999-6</td><td colspan="7">ENCARGOS GERAIS DO ESTADO</td></tr>
+<tr><td colspan="3">764.001-3</td><td colspan="7">BA-CONTA RETENÇÃO BBI</td></tr>
+<tr><td colspan="3">764.003-X</td><td colspan="7">BA-PGTº ENC.DIV. MOBILIÁRIA</td></tr>
+<tr></tr>
+</table>
 
 ÓRGÃOS EM REGIME ESPECIAL DB ADMINISTRAÇÃO CENTRALIZADA
 
-<table> <tbody> <tr> <td> <p>744.200-9</p> </td> <td> <p>BA-ARQUIVO PÚBLICO</p> </td> </tr> <tr> <td> <p>744.201-7</p> </td> <td> <p>BA-SCBRPB</p> </td> </tr> <tr> <td> <p>744.302-1</p> </td> <td> <p>BA-SCERPB/CAUÇÕES</p> </td> </tr> <tr> <td> <p>738.200-6</p> </td> <td> <p>BA-PENIT.LBMOS DB BRITO</p> </td> </tr> <tr> <td> <p>748.200-0</p> </td> <td> <p>BA-IBB</p> </td> </tr> <tr> <td> <p>752.200-2</p> </td> <td> <p>BA-POLÍCIA MILITAR</p> </td> </tr> <tr> <td> <p>752.201-0</p> </td> <td> <p>BA-PM-TESOURARIA GERAL</p> </td> </tr> <tr> <td> <p>752.202-9</p> </td> <td> <p>BA-PM- 5º BATALHÃO</p> </td> </tr> <tr> <td> <p>752.203-7</p> </td> <td> <p>BA-PA- 6º BATALHÃO</p> </td> </tr> <tr> <td> <p>752.204-5</p> </td> <td> <p>BA-PM- 7º BATALHÃO</p> </td> </tr> <tr> <td> <p>752.205-3</p> </td> <td> <p>BA-PM- 8º BATALHÃO</p> </td> </tr> <tr> <td> <p>752.206-1</p> </td> <td> <p>BA-PM-CIA DB CHOQUE</p> </td> </tr> <tr> <td> <p>752.208-8</p> </td> <td> <p>BA-PM-CIA RODOVIÁRIA</p> </td> </tr> <tr> <td> <p>752.209-6</p> </td> <td> <p>BA-PM-CIA FLORESTAL</p> </td> </tr> <tr> <td> <p>752.211-8</p> </td> <td> <p>BA-PM-AJUDANCIA GERAL</p> </td> </tr> <tr> <td> <p>752.212-6</p> </td> <td> <p>BA-PM-DIRBTORIA DE ENSINO</p> </td> </tr> <tr> <td> <p>752.213-4</p> </td> <td> <p>BA-PM-ACADEMIA POL.MILITAR</p> </td> </tr> <tr> <td> <p>752.214-2</p> </td> <td> <p>BA-PM-COLEGIO POL.MILITAR</p> </td> </tr> <tr> <td> <p>752.215-0</p> </td> <td> <p>BA-PM-C.FORM. APERF.PRAÇAS</p> </td> </tr> <tr> <td> <p>752.216-9</p> </td> <td> <p>BA-PM-DIRETORIA/SAÚDE</p> </td> </tr> <tr> <td> <p>752.217-7</p> </td> <td> <p>BA-PM-HOSPITAL GERAL</p> </td> </tr> <tr> <td> <p>752.218-5</p> </td> <td> <p>BA-PM-DIR.APOIO LOGÍSTICO</p> </td> </tr> <tr> <td> <p>752.219-3</p> </td> <td> <p>BA-PM-CENTRO ASS.SOCIAL</p> </td> </tr> <tr> <td> <p>752.220-7</p> </td> <td> <p>BA-PM-SEGUNDA SEC.EST.MAIOR</p> </td> </tr> <tr> <td> <p>752.221-5</p> </td> <td> <p>BA-PM-PAGADORIA D.FINANÇAS</p> </td> </tr> <tr> <td> <p>752.222-3</p> </td> <td> <p>BA-PM-BATALHÃO DE GUARDAS</p> </td> </tr> <tr> <td> <p>744.206-8</p> </td> <td> <p>BA-IRDEB</p> </td> </tr> <tr> <td> <p>756.012-5</p> </td> <td> <p>BA-SEPLANTBC-CEMPES</p> </td> </tr> <tr> <td> <p>744.019-7</p> </td> <td> <p>BA-CENT.E. S. NARANDIBA - CESUN</p> </td> </tr> <tr> <td> <p>748.203-5</p> </td> <td> <p>BA-CENT.ADM.AGR1C.BAH1A</p> </td> </tr> <tr> <td> <p>756.009-5</p> </td> <td> <p>BA-C. DES. ADM. PÓBLICA - CBDAP</p> </td> </tr> </tbody> </table>
+| 744.200-9 | BA-ARQUIVO PÚBLICO |
+| --- | --- |
+| 744.201-7 | BA-SCBRPB |
+| 744.302-1 | BA-SCERPB/CAUÇÕES |
+| 738.200-6 | BA-PENIT.LBMOS DB BRITO |
+| 748.200-0 | BA-IBB |
+| 752.200-2 | BA-POLÍCIA MILITAR |
+| 752.201-0 | BA-PM-TESOURARIA GERAL |
+| 752.202-9 | BA-PM- 5º BATALHÃO |
+| 752.203-7 | BA-PA- 6º BATALHÃO |
+| 752.204-5 | BA-PM- 7º BATALHÃO |
+| 752.205-3 | BA-PM- 8º BATALHÃO |
+| 752.206-1 | BA-PM-CIA DB CHOQUE |
+| 752.208-8 | BA-PM-CIA RODOVIÁRIA |
+| 752.209-6 | BA-PM-CIA FLORESTAL |
+| 752.211-8 | BA-PM-AJUDANCIA GERAL |
+| 752.212-6 | BA-PM-DIRBTORIA DE ENSINO |
+| 752.213-4 | BA-PM-ACADEMIA POL.MILITAR |
+| 752.214-2 | BA-PM-COLEGIO POL.MILITAR |
+| 752.215-0 | BA-PM-C.FORM. APERF.PRAÇAS |
+| 752.216-9 | BA-PM-DIRETORIA/SAÚDE |
+| 752.217-7 | BA-PM-HOSPITAL GERAL |
+| 752.218-5 | BA-PM-DIR.APOIO LOGÍSTICO |
+| 752.219-3 | BA-PM-CENTRO ASS.SOCIAL |
+| 752.220-7 | BA-PM-SEGUNDA SEC.EST.MAIOR |
+| 752.221-5 | BA-PM-PAGADORIA D.FINANÇAS |
+| 752.222-3 | BA-PM-BATALHÃO DE GUARDAS |
+| 744.206-8 | BA-IRDEB |
+| 756.012-5 | BA-SEPLANTBC-CEMPES |
+| 744.019-7 | BA-CENT.E. S. NARANDIBA - CESUN |
+| 748.203-5 | BA-CENT.ADM.AGR1C.BAH1A |
+| 756.009-5 | BA-C. DES. ADM. PÓBLICA - CBDAP |

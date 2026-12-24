@@ -43,7 +43,15 @@ Fica **RETIFICADO** o Edital nº 01, de 17 de outubro de 2024, publicado no Diá
 
 "Art. 7º - ................................................................................................
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>ETAPA</p> 			</td> 			<td> 			<p>DATA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Abertura das inscrições</p> 			</td> 			<td> 			<p>18/10/2024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Encerramento das inscrições</p> 			</td> 			<td> 			<p>01/11/2024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Publicação do resultado da etapa de habilitação</p> 			</td> 			<td> 			<p>06/11/2024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Prazo para interposição de recurso sobre o resultado da habilitação</p> 			</td> 			<td> 			<p>08/11/2024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado dos recursos da etapa de habilitação</p> 			</td> 			<td> 			<p>13/11/2024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Assembleia de eleição das organizações habilitadas - Plenária Eleitoral</p> 			</td> 			<td> 			<p>27/11/2024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Publicação do resultado final da relação de entidades e redes que comporão o CEAPO </p> 			</td> 			<td> 			<p>29/11/2024</p> 			</td> 		</tr> 	</tbody> </table>
+| ETAPA | DATA |
+| --- | --- |
+| Abertura das inscrições | 18/10/2024 |
+| Encerramento das inscrições | 01/11/2024 |
+| Publicação do resultado da etapa de habilitação | 06/11/2024 |
+| Prazo para interposição de recurso sobre o resultado da habilitação | 08/11/2024 |
+| Resultado dos recursos da etapa de habilitação | 13/11/2024 |
+| Assembleia de eleição das organizações habilitadas - Plenária Eleitoral | 27/11/2024 |
+| Publicação do resultado final da relação de entidades e redes que comporão o CEAPO | 29/11/2024 |
 
 ......................................................................................................” (NR)
 

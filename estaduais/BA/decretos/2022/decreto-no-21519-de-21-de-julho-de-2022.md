@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 16.874,51m²<br> 			LOCALIDADE: Rodovia 210, Rua Ibó, s/n<br> 			MUNICÍPIO: Abaré - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>9035291,6791</p> 			</td> 			<td> 			<p>486734,6054</p> 			</td> 			<td> 			<p>103°41'55,78''</p> 			</td> 			<td> 			<p>123,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>9035262,5509</p> 			</td> 			<td> 			<p>486854,1047</p> 			</td> 			<td> 			<p>188°24'16,38''</p> 			</td> 			<td> 			<p>141,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>9035122,2941</p> 			</td> 			<td> 			<p>486833,3820</p> 			</td> 			<td> 			<p>289°28'47,37''</p> 			</td> 			<td> 			<p>129,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>9035165,4021</p> 			</td> 			<td> 			<p>486711,5124</p> 			</td> 			<td> 			<p>10°21'48,56''</p> 			</td> 			<td> 			<p>128,37</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 522,42m<br> 			Área Total: 16.874,51m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 16.874,51m²<br>LOCALIDADE: Rodovia 210, Rua Ibó, s/n<br>MUNICÍPIO: Abaré - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>P-01</td><td>9035291,6791</td><td>486734,6054</td><td>103°41'55,78''</td><td>123,00</td></tr>
+<tr><td>P-02</td><td>9035262,5509</td><td>486854,1047</td><td>188°24'16,38''</td><td>141,78</td></tr>
+<tr><td>P-03</td><td>9035122,2941</td><td>486833,3820</td><td>289°28'47,37''</td><td>129,27</td></tr>
+<tr><td>P-04</td><td>9035165,4021</td><td>486711,5124</td><td>10°21'48,56''</td><td>128,37</td></tr>
+<tr><td colspan="5">Perímetro: 522,42m<br>Área Total: 16.874,51m²</td></tr>
+</table>

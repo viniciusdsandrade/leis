@@ -46,4 +46,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>PONTO X</p> 			</td> 			<td> 			<p>PONTO Y</p> 			</td> 			<td> 			<p>AZIMUTES</p> 			</td> 			<td> 			<p>DISTÂNCIA (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>426.358,212341</p> 			</td> 			<td> 			<p>8.061.978,46857</p> 			</td> 			<td> 			<p>102º42'45,76''</p> 			</td> 			<td> 			<p>305,28</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>426.656,006775</p> 			</td> 			<td> 			<p>8.061.911,28827</p> 			</td> 			<td> 			<p>191º53'26,73''</p> 			</td> 			<td> 			<p>368,01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>426.580,180298</p> 			</td> 			<td> 			<p>8.061.551,17798</p> 			</td> 			<td> 			<p>279º47'22,21''</p> 			</td> 			<td> 			<p>316,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>426.268,650818</p> 			</td> 			<td> 			<p>8.061.604,92969</p> 			</td> 			<td> 			<p>13º28'58,79''</p> 			</td> 			<td> 			<p>384,13</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área: 116.757,67m² ou 11,6758ha<br> 			Perímetro: 1.373,54m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO</td></tr>
+<tr><td></td><td>PONTO X</td><td>PONTO Y</td><td>AZIMUTES</td><td>DISTÂNCIA (m)</td></tr>
+<tr><td>1</td><td>426.358,212341</td><td>8.061.978,46857</td><td>102º42'45,76''</td><td>305,28</td></tr>
+<tr><td>2</td><td>426.656,006775</td><td>8.061.911,28827</td><td>191º53'26,73''</td><td>368,01</td></tr>
+<tr><td>3</td><td>426.580,180298</td><td>8.061.551,17798</td><td>279º47'22,21''</td><td>316,13</td></tr>
+<tr><td>4</td><td>426.268,650818</td><td>8.061.604,92969</td><td>13º28'58,79''</td><td>384,13</td></tr>
+<tr><td colspan="5">Área: 116.757,67m² ou 11,6758ha<br>Perímetro: 1.373,54m</td></tr>
+</table>

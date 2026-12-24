@@ -44,8 +44,32 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>  <th> IMÓVEL: LOCAÇÃO DA ELEVATÓRIA </th>   </tr>  <tr>  <td> MUNICÍPIO: BARRA DA ESTIVA </td>   </tr>  <tr>  <td> LOCALIDADE:BREJAO </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8496803,5 </td>   <td> 242819,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8496803,5 </td>   <td> 242826,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8496796,5 </td>   <td> 242826,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8496796,5 </td>   <td> 242819,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00m </td>   </tr>  <tr>  <td> Área total= 49.00m²    - 0.00490 há </td>   </tr>  </table>
+| IMÓVEL: LOCAÇÃO DA ELEVATÓRIA |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: BARRA DA ESTIVA |  |  |  |  |  |
+| LOCALIDADE:BREJAO |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8496803,5 | 242819,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8496803,5 | 242826,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8496796,5 | 242826,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8496796,5 | 242819,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00m |  |  |  |  |  |
+| Área total= 49.00m² - 0.00490 há |  |  |  |  |  |
 
 ## ANEXO II
 
-<table>  <tr>  <th> IMÓVEL: LOCAÇÃO DO RESERVATÓRIO </th>   </tr>  <tr>  <td> MUNICÍPIO: BARRA DA ESTIVA </td>   </tr>  <tr>  <td> LOCALIDADE:BREJAO </td>   </tr>  <tr>  <td> DATUM: WGS-84 </td>   </tr>  <tr>  <td> MERIDIANO CENTRAL: 39º00" </td>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8496812,5 </td>   <td> 242846,5 </td>   <td> 90º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8496812,5 </td>   <td> 242853,5 </td>   <td> 180º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8496805,5 </td>   <td> 242853,5 </td>   <td> 270º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8496805,5 </td>   <td> 242846,5 </td>   <td> 360º 00' 00'' </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro =28.00m </td>   </tr>  <tr>  <td> Área total= 49.00m²    - 0.00490 ha </td>   </tr>  </table>
+| IMÓVEL: LOCAÇÃO DO RESERVATÓRIO |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| MUNICÍPIO: BARRA DA ESTIVA |  |  |  |  |  |
+| LOCALIDADE:BREJAO |  |  |  |  |  |
+| DATUM: WGS-84 |  |  |  |  |  |
+| MERIDIANO CENTRAL: 39º00" |  |  |  |  |  |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8496812,5 | 242846,5 | 90º 00' 00'' | 7.00 m |
+| M02 | M03 | 8496812,5 | 242853,5 | 180º 00' 00'' | 7.00 m |
+| M03 | M04 | 8496805,5 | 242853,5 | 270º 00' 00'' | 7.00 m |
+| M04 | M01 | 8496805,5 | 242846,5 | 360º 00' 00'' | 7.00 m |
+| Perímetro =28.00m |  |  |  |  |  |
+| Área total= 49.00m² - 0.00490 ha |  |  |  |  |  |

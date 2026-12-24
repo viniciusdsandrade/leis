@@ -44,8 +44,24 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="7">   <p>Castro Alves - Graviel</p>   <p>Área - 49 m²</p>   <p>Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td colspan="2">   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>453102,5</p>   </td>   <td>   <p>8580394,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>453095,5</p>   </td>   <td>   <p>8580394,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>453095,5</p>   </td>   <td>   <p>8580387,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>453102,5</p>   </td>   <td>   <p>8580387,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr>   <tr>               </tr>  </table>
+<table>
+<tr><td colspan="7">Castro Alves - Graviel<br>Área - 49 m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td colspan="2"></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td colspan="2">453102,5</td><td>8580394,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td colspan="2">453095,5</td><td>8580394,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td colspan="2">453095,5</td><td>8580387,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td colspan="2">453102,5</td><td>8580387,5</td><td>7,00m</td><td>360º</td></tr>
+<tr></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="7">   <p>Castro Alves - Graviel</p>   <p>Área - 49 m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td colspan="2">   <p></p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>578022,5</p>   </td>   <td>   <p>8584072,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>578015,5</p>   </td>   <td>   <p>8584072,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>578015,5</p>   </td>   <td>   <p>8584065,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p></p>   </td>   <td colspan="2">   <p>578022,5</p>   </td>   <td>   <p>8584065,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr>   <tr>               </tr>  </table>
+<table>
+<tr><td colspan="7">Castro Alves - Graviel<br>Área - 49 m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td colspan="2"></td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td></td><td colspan="2">578022,5</td><td>8584072,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td></td><td colspan="2">578015,5</td><td>8584072,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td></td><td colspan="2">578015,5</td><td>8584065,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td></td><td colspan="2">578022,5</td><td>8584065,5</td><td>7,00m</td><td>360º</td></tr>
+<tr></tr>
+</table>

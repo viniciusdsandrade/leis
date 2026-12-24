@@ -22,7 +22,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam aprovados, para o 4º trimestre do ano em curso, em conformidade com os quadros anexos que integram o presente decreto, os Planos Trimestrais de Aplicação das seguintes Secretarias e órgão:
 
-<table>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td>   <p>RECURSOS ORDINÁRIOS</p>   </td>   <td>   <p>RECURSOS VINCULADOS</p>   </td>   <td>   <p>TOTAL                 (R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>06.00</p>   </td>   <td>   <p>PROCURADORIA GERAL DO ESTADO</p>   </td>   <td>   <p>                   105.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                105.000</p>   </td>  </tr>  <tr>   <td>   <p>10.00</p>   </td>   <td>   <p>AGRICULTURA, IRRIGAÇÃO E REFORMA AGRÁRIA</p>   </td>   <td>   <p>                1.823.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>               1.823.000</p>   </td>  </tr>  <tr>   <td>   <p>11.00</p>   </td>   <td>   <p>EDUCAÇÃO</p>   </td>   <td>   <p>3.889.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.889.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>38.826.000</p>   </td>   <td>   <p>4.018.965</p>   </td>   <td>   <p>42.844.965</p>   </td>  </tr> </table>
+| CÓDIGO | SECRETARIA/ÓRGÃO | RECURSOS ORDINÁRIOS | RECURSOS VINCULADOS | TOTAL (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+| 06.00 | PROCURADORIA GERAL DO ESTADO | 105.000 |  | 105.000 |
+| 10.00 | AGRICULTURA, IRRIGAÇÃO E REFORMA AGRÁRIA | 1.823.000 |  | 1.823.000 |
+| 11.00 | EDUCAÇÃO | 3.889.000 |  | 3.889.000 |
+|  | ACUMULADO DO ESTADO | 38.826.000 | 4.018.965 | 42.844.965 |
 
 **Art. 2º** - A execução da despesa autorizada obedecerá ao disposto nos Decretos nºs 27.178-A/80, 28.626/82, com as modificações introduzidas pelo Decreto nº 07/91, respeitados, para cada projeto e atividade, os limites globais estabelecidos no Plano aprovado por este Decreto.
 

@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAD 300m³<br> 			MUNICÍPIO: Adustina - Bahia<br> 			LOCALIDADE: Fazenda Lagoa de Dentro, Comunidade Rio Velho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>595.340,00</p> 			</td> 			<td> 			<p>8.833.424,00</p> 			</td> 			<td> 			<p>28º04'21"</p> 			</td> 			<td> 			<p>    17,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>595.348,00</p> 			</td> 			<td> 			<p>8.833.439,00</p> 			</td> 			<td> 			<p>118º04'21"</p> 			</td> 			<td> 			<p>    17,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>595.363,00</p> 			</td> 			<td> 			<p>8.833.431,00</p> 			</td> 			<td> 			<p>207º01'57"</p> 			</td> 			<td> 			<p>    18,09 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>595.354,78</p> 			</td> 			<td> 			<p>8.833.414,89</p> 			</td> 			<td> 			<p>301º38'55"</p> 			</td> 			<td> 			<p>    17,36 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 300,99m²<br> 			Perímetro: 69,45m </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD 300m³<br>MUNICÍPIO: Adustina - Bahia<br>LOCALIDADE: Fazenda Lagoa de Dentro, Comunidade Rio Velho</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>595.340,00</td><td>8.833.424,00</td><td>28º04'21"</td><td>17,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>595.348,00</td><td>8.833.439,00</td><td>118º04'21"</td><td>17,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>595.363,00</td><td>8.833.431,00</td><td>207º01'57"</td><td>18,09</td></tr>
+<tr><td>V4</td><td>V1</td><td>595.354,78</td><td>8.833.414,89</td><td>301º38'55"</td><td>17,36</td></tr>
+<tr><td colspan="6">Área: 300,99m²<br>Perímetro: 69,45m</td></tr>
+</table>

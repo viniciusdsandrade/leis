@@ -44,8 +44,24 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DA ELEVATÓRIA MUNICÍPIO : TABOCAS DO BREJO VELHO LOCALIDADE : DESTERRO/CARRAPATO DATUM : WGS-84 MERIDIANO CENTRAL : 45º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8594622,5 </td>   <td> 599147,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8594622,5 </td>   <td> 599154,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8594615,5 </td>   <td> 599154,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8594615,5 </td>   <td> 599147,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DA ELEVATÓRIA MUNICÍPIO : TABOCAS DO BREJO VELHO LOCALIDADE : DESTERRO/CARRAPATO DATUM : WGS-84 MERIDIANO CENTRAL : 45º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8594622,5 | 599147,5 | 90º 00' 00" | 7.00m |
+| M02 | M03 | 8594622,5 | 599154,5 | 180º 00' 00" | 7.00m |
+| M03 | M04 | 8594615,5 | 599154,5 | 270º 00' 00" | 7.00m |
+| M04 | M01 | 8594615,5 | 599147,5 | 360º 00' 00" | 7.00m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |
 
 ## ANEXO II
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : TABOCAS DO BREJO VELHO LOCALIDADE : DESTERRO/CARRAPATO DATUM : WGS-84 MERIDIANO CENTRAL : 45º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8594587,5 </td>   <td> 598432,5 </td>   <td> 90 00' 00 </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8594587,5 </td>   <td> 598439,5 </td>   <td> 180 00' 00 </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8594580,5 </td>   <td> 598439,5 </td>   <td> 270 00' 00 </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8594580,5 </td>   <td> 598432,5 </td>   <td> 360 00' 00 </td>   <td> 7.00 m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : TABOCAS DO BREJO VELHO LOCALIDADE : DESTERRO/CARRAPATO DATUM : WGS-84 MERIDIANO CENTRAL : 45º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8594587,5 | 598432,5 | 90 00' 00 | 7.00 m |
+| M02 | M03 | 8594587,5 | 598439,5 | 180 00' 00 | 7.00 m |
+| M03 | M04 | 8594580,5 | 598439,5 | 270 00' 00 | 7.00 m |
+| M04 | M01 | 8594580,5 | 598432,5 | 360 00' 00 | 7.00 m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |

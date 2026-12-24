@@ -28,7 +28,9 @@ I - O subitem 11.4.1 do inciso II do caput do art. 353:
 
 II - o item 5-B do Anexo 86:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> </td> </tr> <tr> <td> <p>5-B</p> </td> <td> <p>Massas alimentícias não cozidas, nem recheadas, biscoitos, bolachas, bolos, wafers, pães, panetones e outros produtos similares, classificados nas posições 1902.1 e 1905, e macarrão instantâneo classificado na posição 1902.30.00.</p> </td> <td> <p>Protocolo ICMS 50/05</p> </td> <td> <p>AL, BA, CE, PB, PE, PI, RN e SE (Ver nota 17)</p> </td> <td> <p>a) nas operações com massas alimentícias não cozidas nem recheadas e pães: 20% (vinte por cento);</p> <p>b) nas operações com demais produtos: 30% (trinta por cento).</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS |  |
+| --- | --- | --- | --- | --- |
+| 5-B | Massas alimentícias não cozidas, nem recheadas, biscoitos, bolachas, bolos, wafers, pães, panetones e outros produtos similares, classificados nas posições 1902.1 e 1905, e macarrão instantâneo classificado na posição 1902.30.00. | Protocolo ICMS 50/05 | AL, BA, CE, PB, PE, PI, RN e SE (Ver nota 17) | a) nas operações com massas alimentícias não cozidas nem recheadas e pães: 20% (vinte por cento);<br>b) nas operações com demais produtos: 30% (trinta por cento). |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, os seguintes dispositivos:
 

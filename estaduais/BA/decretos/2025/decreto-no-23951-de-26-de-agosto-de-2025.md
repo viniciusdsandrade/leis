@@ -43,6 +43,32 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO I<br> 			OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br> 			LOCALIDADE: Rua do Gengibirra<br> 			MUNICÍPIO: Salvador - Bahia</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>ÁREA 1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>555.075,99</p> 			</td> 			<td> 			<p>8.569.147,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>555.174,15</p> 			</td> 			<td> 			<p>8.569.289,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>555.226,94</p> 			</td> 			<td> 			<p>8.569.268,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>555.214,47</p> 			</td> 			<td> 			<p>8.569.218,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>555.205,71</p> 			</td> 			<td> 			<p>8.569.202,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>555.192,57</p> 			</td> 			<td> 			<p>8.569.188,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>555.163,84</p> 			</td> 			<td> 			<p>8.569.160,24</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>555.143,55</p> 			</td> 			<td> 			<p>8.569.144,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>555.110,40</p> 			</td> 			<td> 			<p>8.569.107,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>555.095,75</p> 			</td> 			<td> 			<p>8.569.122,29</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br>LOCALIDADE: Rua do Gengibirra<br>MUNICÍPIO: Salvador - Bahia</td></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>555.075,99</td><td>8.569.147,86</td></tr>
+<tr><td>2</td><td>555.174,15</td><td>8.569.289,87</td></tr>
+<tr><td>3</td><td>555.226,94</td><td>8.569.268,48</td></tr>
+<tr><td>4</td><td>555.214,47</td><td>8.569.218,40</td></tr>
+<tr><td>5</td><td>555.205,71</td><td>8.569.202,54</td></tr>
+<tr><td>6</td><td>555.192,57</td><td>8.569.188,75</td></tr>
+<tr><td>7</td><td>555.163,84</td><td>8.569.160,24</td></tr>
+<tr><td>8</td><td>555.143,55</td><td>8.569.144,22</td></tr>
+<tr><td>9</td><td>555.110,40</td><td>8.569.107,60</td></tr>
+<tr><td>10</td><td>555.095,75</td><td>8.569.122,29</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO II</strong><br> 			OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br> 			LOCALIDADE: Rua do Gengibirra<br> 			MUNICÍPIO: Salvador - Bahia</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>ÁREA 2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>555.206,78</p> 			</td> 			<td> 			<p>8.569.188,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>555.244,00</p> 			</td> 			<td> 			<p>8.569.169,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>555.239,84</p> 			</td> 			<td> 			<p>8.569.132,66</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>555.228,86</p> 			</td> 			<td> 			<p>8.569.098,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>555.189,58</p> 			</td> 			<td> 			<p>8.569.117,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>555.167,85</p> 			</td> 			<td> 			<p>8.569.148,72</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO II</strong><br>OBJETO: Execução de Obras de Contenção e Estabilização de Encostas<br>LOCALIDADE: Rua do Gengibirra<br>MUNICÍPIO: Salvador - Bahia</td></tr>
+<tr><td colspan="3">ÁREA 2</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>12</td><td>555.206,78</td><td>8.569.188,82</td></tr>
+<tr><td>13</td><td>555.244,00</td><td>8.569.169,18</td></tr>
+<tr><td>14</td><td>555.239,84</td><td>8.569.132,66</td></tr>
+<tr><td>15</td><td>555.228,86</td><td>8.569.098,83</td></tr>
+<tr><td>16</td><td>555.189,58</td><td>8.569.117,67</td></tr>
+<tr><td>17</td><td>555.167,85</td><td>8.569.148,72</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

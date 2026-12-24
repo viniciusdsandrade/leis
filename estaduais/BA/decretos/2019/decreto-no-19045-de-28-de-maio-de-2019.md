@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO </strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: Área de Produção 3-B<br> MUNICÍPIO: Luís Eduardo Magalhães - Bahia<br> LOCALIDADE: Avenida JK, Quadra 70, Lote 21, Loteamento Jardim das Acácias, 1ª Etapa.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V01</p> </td> <td> <p>V02</p> </td> <td> <p>8.664.505,5522</p> </td> <td> <p>415.909,1628</p> </td> <td> <p>262°02'43"</p> </td> <td> <p>13,00</p> </td> </tr> <tr> <td> <p>V02</p> </td> <td> <p>V03</p> </td> <td> <p>8.664.503,7531</p> </td> <td> <p>415.896,2879</p> </td> <td> <p>352°02'43"</p> </td> <td> <p>38,75</p> </td> </tr> <tr> <td> <p>V03</p> </td> <td> <p>V04</p> </td> <td> <p>8.664.542,1302</p> </td> <td> <p>415.890,9252</p> </td> <td> <p>82°02'41"</p> </td> <td> <p>13,00</p> </td> </tr> <tr> <td> <p>V04</p> </td> <td> <p>V05</p> </td> <td> <p>8.664.543,9294</p> </td> <td> <p>415.903,8001</p> </td> <td> <p>172°02'43"</p> </td> <td> <p>38,75</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 503,75m²<br> Perímetro: 103,50m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Área de Produção 3-B<br>MUNICÍPIO: Luís Eduardo Magalhães - Bahia<br>LOCALIDADE: Avenida JK, Quadra 70, Lote 21, Loteamento Jardim das Acácias, 1ª Etapa.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V01</td><td>V02</td><td>8.664.505,5522</td><td>415.909,1628</td><td>262°02'43"</td><td>13,00</td></tr>
+<tr><td>V02</td><td>V03</td><td>8.664.503,7531</td><td>415.896,2879</td><td>352°02'43"</td><td>38,75</td></tr>
+<tr><td>V03</td><td>V04</td><td>8.664.542,1302</td><td>415.890,9252</td><td>82°02'41"</td><td>13,00</td></tr>
+<tr><td>V04</td><td>V05</td><td>8.664.543,9294</td><td>415.903,8001</td><td>172°02'43"</td><td>38,75</td></tr>
+<tr><td colspan="6">Área: 503,75m²<br>Perímetro: 103,50m</td></tr>
+</table>

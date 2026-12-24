@@ -62,7 +62,12 @@ c) quatro auxiliares administrativos e quatro zeladores.
 
 Em US$ milhões americanos
 
-<table> <tbody> <tr> <td> <p>Componentes</p> </td> <td> <p>GEF</p> </td> <td> <p>BA</p> </td> <td> <p>CE</p> </td> <td> <p>Comunidade</p> </td> <td> <p>TOTAL</p> </td> </tr> <tr> <td> <p>1.        Gestão Integrada do Ecossistema</p> </td> <td> <p>3,20</p> </td> <td> <p>1,75</p> </td> <td> <p>1.75</p> </td> <td> </td> <td> <p>6,70</p> </td> </tr> <tr> <td> <p>2.        Práticas Integradas de Gestão do Ecossistema</p> </td> <td> <p>5,10</p> </td> <td> <p>3,05</p> </td> <td> <p>3,05</p> </td> <td> <p>0,86</p> </td> <td> <p>12,00</p> </td> </tr> <tr> <td> <p>3.        Monitoramento, Avaliação, Disseminação de Informações e Gestão do Projeto</p> </td> <td> <p>1,70</p> </td> <td> <p>1,30</p> </td> <td> <p>1,30</p> </td> <td> </td> <td> <p>4,36</p> </td> </tr> <tr> <td> <p>T O T A L</p> </td> <td> <p>10,00</p> </td> <td> <p>6,10</p> </td> <td> <p>6,10</p> </td> <td> <p>0,86</p> </td> <td> <p>23,06</p> </td> </tr> </tbody> </table>
+| Componentes | GEF | BA | CE | Comunidade | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+| 1. Gestão Integrada do Ecossistema | 3,20 | 1,75 | 1.75 |  | 6,70 |
+| 2. Práticas Integradas de Gestão do Ecossistema | 5,10 | 3,05 | 3,05 | 0,86 | 12,00 |
+| 3. Monitoramento, Avaliação, Disseminação de Informações e Gestão do Projeto | 1,70 | 1,30 | 1,30 |  | 4,36 |
+| T O T A L | 10,00 | 6,10 | 6,10 | 0,86 | 23,06 |
 
 I - são considerados recursos de contrapartida orçamentária em favor do Estado da Bahia as despesas não financeiras correspondentes aos recursos humanos e materiais colocados à disposição do Projeto, independentemente de virem a ser efetivamente utilizados ou não, bem como investimentos e custeios realizados por outros Projetos municipais, estaduais ou federais em áreas de atuação do Projeto Mata Branca. Os recursos das comunidades serão contabilizados em horas de participação em reuniões e outros eventos promovidos pelo Projeto. O valor da hora será acordado com cada uma delas.
 

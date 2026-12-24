@@ -73,4 +73,28 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Andorinha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>Antônio Gonçalves</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>Campo Alegre de Lourdes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>04</p> 			</td> 			<td> 			<p>Campo Formoso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>05</p> 			</td> 			<td> 			<p>Cansanção</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>06</p> 			</td> 			<td> 			<p>Canudos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>07</p> 			</td> 			<td> 			<p>Casa Nova</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>08</p> 			</td> 			<td> 			<p>Curaçá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>09</p> 			</td> 			<td> 			<p>Filadélfia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Itiúba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Jaguarari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Juazeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Nordestina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Pilão Arcado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Pindobaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Ponto Novo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Queimadas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Remanso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Senhor do Bonfim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Sento Sé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Sobradinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>Uauá</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td></tr>
+<tr><td>01</td><td>Andorinha</td></tr>
+<tr><td>02</td><td>Antônio Gonçalves</td></tr>
+<tr><td>03</td><td>Campo Alegre de Lourdes</td></tr>
+<tr><td>04</td><td>Campo Formoso</td></tr>
+<tr><td>05</td><td>Cansanção</td></tr>
+<tr><td>06</td><td>Canudos</td></tr>
+<tr><td>07</td><td>Casa Nova</td></tr>
+<tr><td>08</td><td>Curaçá</td></tr>
+<tr><td>09</td><td>Filadélfia</td></tr>
+<tr><td>10</td><td>Itiúba</td></tr>
+<tr><td>11</td><td>Jaguarari</td></tr>
+<tr><td>12</td><td>Juazeiro</td></tr>
+<tr><td>13</td><td>Nordestina</td></tr>
+<tr><td>14</td><td>Pilão Arcado</td></tr>
+<tr><td>15</td><td>Pindobaçu</td></tr>
+<tr><td>16</td><td>Ponto Novo</td></tr>
+<tr><td>17</td><td>Queimadas</td></tr>
+<tr><td>18</td><td>Remanso</td></tr>
+<tr><td>19</td><td>Senhor do Bonfim</td></tr>
+<tr><td>20</td><td>Sento Sé</td></tr>
+<tr><td>21</td><td>Sobradinho</td></tr>
+<tr><td>22</td><td>Uauá</td></tr>
+</table>

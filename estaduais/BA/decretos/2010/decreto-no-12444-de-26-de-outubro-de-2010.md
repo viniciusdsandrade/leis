@@ -132,7 +132,16 @@ XVIII - a coluna "Estados Signatários" do item 19 do Anexo 86 (Prot. ICMS 74/10
 
 XIX - o item 42 do Anexo 88 (Prot. ICMS 159/10), produzindo efeitos a partir de 1º de novembro de 2010:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td colspan="2"> <p>MVA (%)</p> </td> </tr> <tr> <td> </td> <td> </td> <td> <p>AQUISIÇÕES NA INDÚSTRIA</p> </td> <td> <p>AQUISIÇÕES NO ATACADO</p> </td> </tr> <tr> <td> <p>42</p> </td> <td colspan="3"> <p>Os seguintes ciclos e componentes:</p> </td> </tr> <tr> <td> <p>42.1</p> </td> <td> <p>Bicicletas e outros ciclos (incluídos os triciclos) sem motor ? NCM 8712.00</p> </td> <td colspan="2"> <p>Interna : 47%</p> <p>Alíq. origem 7%: 64,71%</p> <p>Alíq. origem 12%: 55,86%</p> </td> </tr> <tr> <td> <p>42.2</p> </td> <td> <p>Partes e acessórios dos tipos utilizados em bicicleta ? NCM 8714.9</p> </td> <td colspan="2"> <p>Interna : 64,67%</p> <p>Alíq. origem 7%: 84,51%</p> <p>Alíq. origem 12%: 74,59%</p> </td> </tr> <tr> <td> <p>42.3</p> </td> <td> <p>Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas ? 8512.10.00</p> </td> <td colspan="2"> <p>Interna : 64,67%</p> <p>Alíq. origem 7%: 84,51%</p> <p>Alíq. origem 12%: 74,59%</p> </td> </tr> <tr> <td> <p>42.4</p> </td> <td> <p>Pneus novos de borracha dos tipos utilizados em bicicletas ? NCM 4011.50.00</p> </td> <td colspan="2"> <p>Interna : 64,67%</p> <p>Alíq. origem 7%: 84,51%</p> <p>Alíq. origem 12%: 74,59%</p> </td> </tr> <tr> <td> <p>42.5</p> </td> <td> <p>Câmaras-de-ar, de borracha, novas, dos tipos utilizados em bicicletas ? NCM 4013.20.00</p> </td> <td colspan="2"> <p>Interna : 64,67%</p> <p>Alíq. origem 7%: 84,51%</p> <p>Alíq. origem 12%: 74,59%;</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>42</td><td colspan="3">Os seguintes ciclos e componentes:</td></tr>
+<tr><td>42.1</td><td>Bicicletas e outros ciclos (incluídos os triciclos) sem motor ? NCM 8712.00</td><td colspan="2">Interna : 47%<br>Alíq. origem 7%: 64,71%<br>Alíq. origem 12%: 55,86%</td></tr>
+<tr><td>42.2</td><td>Partes e acessórios dos tipos utilizados em bicicleta ? NCM 8714.9</td><td colspan="2">Interna : 64,67%<br>Alíq. origem 7%: 84,51%<br>Alíq. origem 12%: 74,59%</td></tr>
+<tr><td>42.3</td><td>Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas ? 8512.10.00</td><td colspan="2">Interna : 64,67%<br>Alíq. origem 7%: 84,51%<br>Alíq. origem 12%: 74,59%</td></tr>
+<tr><td>42.4</td><td>Pneus novos de borracha dos tipos utilizados em bicicletas ? NCM 4011.50.00</td><td colspan="2">Interna : 64,67%<br>Alíq. origem 7%: 84,51%<br>Alíq. origem 12%: 74,59%</td></tr>
+<tr><td>42.5</td><td>Câmaras-de-ar, de borracha, novas, dos tipos utilizados em bicicletas ? NCM 4013.20.00</td><td colspan="2">Interna : 64,67%<br>Alíq. origem 7%: 84,51%<br>Alíq. origem 12%: 74,59%;</td></tr>
+</table>
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, os seguintes dispositivos:
 

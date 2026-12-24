@@ -44,4 +44,14 @@ Secretário do Meio Ambiente
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td colspan="6">   <p>Cálculo Analítico de Área,   Azimute, Lados, Coordenadas Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL:                FAIXA   DE ADUTORA</p>   <p>MUNICÍPIO:          MUTUÍPE</p>   <p>LOCALIDADE:      CAPELINHA   DE SÃO JOSÉ</p>   <p>DATUM:                  SAD-69</p>   <p>MERID. CENTRAL:          39º   EGr</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8533774,97</p>   </td>   <td>   <p>455080,06</p>   </td>   <td>   <p>135º33'00"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8533569,09</p>   </td>   <td>   <p>454870,18</p>   </td>   <td>   <p>225º33'00"</p>   </td>   <td>   <p>294,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8533576,23</p>   </td>   <td>   <p>454863,18</p>   </td>   <td>   <p>315º33'00"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8533782,11</p>   </td>   <td>   <p>455073,05</p>   </td>   <td>   <p>45º33'00"</p>   </td>   <td>   <p>294,00</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>Perímetro: 608,00</p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área Total: 2.940,00m²</p>   </td>   <td colspan="3">   <p>0,294000Ha</p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: FAIXA DE ADUTORA<br>MUNICÍPIO: MUTUÍPE<br>LOCALIDADE: CAPELINHA DE SÃO JOSÉ<br>DATUM: SAD-69<br>MERID. CENTRAL: 39º EGr</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8533774,97</td><td>455080,06</td><td>135º33'00"</td><td>10,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8533569,09</td><td>454870,18</td><td>225º33'00"</td><td>294,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8533576,23</td><td>454863,18</td><td>315º33'00"</td><td>10,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8533782,11</td><td>455073,05</td><td>45º33'00"</td><td>294,00</td></tr>
+<tr><td colspan="6">Perímetro: 608,00</td></tr>
+<tr><td colspan="3">Área Total: 2.940,00m²</td><td colspan="3">0,294000Ha</td></tr>
+</table>

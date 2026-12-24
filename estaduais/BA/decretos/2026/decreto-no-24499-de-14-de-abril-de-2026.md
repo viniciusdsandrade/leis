@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Caixa Quebra Pressão 1<br> 			MUNICÍPIO: Nordestina - Bahia<br> 			LOCALIDADE: Sítio Verde, Povoado Picada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>454.865,80</p> 			</td> 			<td> 			<p>8.807.454,72</p> 			</td> 			<td> 			<p>171°48'34"</p> 			</td> 			<td> 			<p>16,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>454.868,09</p> 			</td> 			<td> 			<p>8.807.438,81</p> 			</td> 			<td> 			<p>258°59'45"</p> 			</td> 			<td> 			<p>22,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>454.846,08</p> 			</td> 			<td> 			<p>8.807.434,53</p> 			</td> 			<td> 			<p>349°56'25"</p> 			</td> 			<td> 			<p>17,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>454.843,05</p> 			</td> 			<td> 			<p>8.807.451,61</p> 			</td> 			<td> 			<p>82°12'57"</p> 			</td> 			<td> 			<p>22,96</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 378,99m²<br> 			Perímetro: 78,80m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Caixa Quebra Pressão 1<br>MUNICÍPIO: Nordestina - Bahia<br>LOCALIDADE: Sítio Verde, Povoado Picada</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>454.865,80</td><td>8.807.454,72</td><td>171°48'34"</td><td>16,07</td></tr>
+<tr><td>V2</td><td>V3</td><td>454.868,09</td><td>8.807.438,81</td><td>258°59'45"</td><td>22,42</td></tr>
+<tr><td>V3</td><td>V4</td><td>454.846,08</td><td>8.807.434,53</td><td>349°56'25"</td><td>17,35</td></tr>
+<tr><td>V4</td><td>V1</td><td>454.843,05</td><td>8.807.451,61</td><td>82°12'57"</td><td>22,96</td></tr>
+<tr><td colspan="6">Área: 378,99m²<br>Perímetro: 78,80m²</td></tr>
+</table>

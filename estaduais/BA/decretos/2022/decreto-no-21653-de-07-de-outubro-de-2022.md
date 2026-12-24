@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço 6<br> 			MUNICÍPIO: Aramari - Bahia<br> 			LOCALIDADE: Fazenda Quinze </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>554.641,912</p> 			</td> 			<td> 			<p>8.664.723,720</p> 			</td> 			<td> 			<p>96°46'02"</p> 			</td> 			<td> 			<p>    23,10 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>554.664,851</p> 			</td> 			<td> 			<p>8.664.720,998</p> 			</td> 			<td> 			<p>344°02'48"</p> 			</td> 			<td> 			<p>    24,34 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>554.658,161</p> 			</td> 			<td> 			<p>8.664.744,401</p> 			</td> 			<td> 			<p>246°19'20"</p> 			</td> 			<td> 			<p>    17,39 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>554.642,232</p> 			</td> 			<td> 			<p>8.664.737,416</p> 			</td> 			<td> 			<p>181°20'18"</p> 			</td> 			<td> 			<p>    13,70 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 367,28m²<br> 			Perímetro: 78,53m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço 6<br>MUNICÍPIO: Aramari - Bahia<br>LOCALIDADE: Fazenda Quinze</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>554.641,912</td><td>8.664.723,720</td><td>96°46'02"</td><td>23,10</td></tr>
+<tr><td>V2</td><td>V3</td><td>554.664,851</td><td>8.664.720,998</td><td>344°02'48"</td><td>24,34</td></tr>
+<tr><td>V3</td><td>V4</td><td>554.658,161</td><td>8.664.744,401</td><td>246°19'20"</td><td>17,39</td></tr>
+<tr><td>V4</td><td>V1</td><td>554.642,232</td><td>8.664.737,416</td><td>181°20'18"</td><td>13,70</td></tr>
+<tr><td colspan="6">Área: 367,28m²<br>Perímetro: 78,53m</td></tr>
+</table>

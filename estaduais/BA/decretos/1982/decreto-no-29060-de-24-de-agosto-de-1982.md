@@ -164,22 +164,92 @@ BANDA DE MÚSICA DA POLÍCIA MILITAR DA BAHIA
 
 Classificação dos Instrumentos Musicais por Família ou Grupo
 
-<table> <tbody> <tr> <td> <p>EMBOCADURA</p>  <p>LIVRE</p> </td> <td> <p>Flauta em Dó;</p>  <p>Flautim.</p> </td> </tr> <tr> <td> <p>PALHETA</p>  <p>DUPLA</p> </td> <td> <p>Oboé; Cor inglês;</p>  <p>Fagote e Contra-Fagote.</p> </td> </tr> <tr> <td> <p>PALHETA</p>  <p>SIMPLES</p>  <p>(Clarinetas)</p> </td> <td> <p>Requinta; Clarineta Soprano em Sib; Clarineta Alto em Mib; Clarineta Baixo em Sib; Clarineta Contra-Baixo em Mib.</p> </td> </tr> <tr> <td> <p>PALHETA</p>  <p>SIMPLES</p>  <p>(Saxofones)</p> </td> <td> <p>Saxofone Soprano em Sib; Saxofone Alto em Mib; Saxofone Tenor em Sib; Saxofone Barítono em Mib; Saxofone Baixo em Sib.</p> </td> </tr> <tr> <td> <p>BOCA DE METAL</p>  <p>(Saxhornes)</p> </td> <td> <p>Trompete em Mib (agudo); Trompete em Sib; Bugie em Sib French Horn (Trompa) em Fa-Sib; Trombone(Vara); Trombone Baixo; Barítono em Sib; Bombardino em Sib; Contra-Baixo em Mib; Contra-Baixo em Sib.</p> </td> </tr> <tr> <td> <p>CORDA</p>  <p>FRICCIONADA</p> </td> <td> <p>Violoncelo;</p>  <p>Contra-Baixo de Cordas.</p> </td> </tr> <tr> <td> <p>PERCUSSÃO</p> </td> <td> <p>Lira; Bombo; Tímpano;</p>  <p>Prato; Caixa Clara e Surdo.</p> </td> </tr> </tbody> </table>
+| EMBOCADURA<br>LIVRE | Flauta em Dó;<br>Flautim. |
+| --- | --- |
+| PALHETA<br>DUPLA | Oboé; Cor inglês;<br>Fagote e Contra-Fagote. |
+| PALHETA<br>SIMPLES<br>(Clarinetas) | Requinta; Clarineta Soprano em Sib; Clarineta Alto em Mib; Clarineta Baixo em Sib; Clarineta Contra-Baixo em Mib. |
+| PALHETA<br>SIMPLES<br>(Saxofones) | Saxofone Soprano em Sib; Saxofone Alto em Mib; Saxofone Tenor em Sib; Saxofone Barítono em Mib; Saxofone Baixo em Sib. |
+| BOCA DE METAL<br>(Saxhornes) | Trompete em Mib (agudo); Trompete em Sib; Bugie em Sib French Horn (Trompa) em Fa-Sib; Trombone(Vara); Trombone Baixo; Barítono em Sib; Bombardino em Sib; Contra-Baixo em Mib; Contra-Baixo em Sib. |
+| CORDA<br>FRICCIONADA | Violoncelo;<br>Contra-Baixo de Cordas. |
+| PERCUSSÃO | Lira; Bombo; Tímpano;<br>Prato; Caixa Clara e Surdo. |
 
 Decreto nº de de de 198\_ Anexo II
 
 Classificação das Bandas de Musica da Polícia Militar da Bahia.
 
-<table> <tbody> <tr> <td rowspan="2"> <p>INSTRUMENTO OU FUNÇÃO</p> </td> <td colspan="3"> <p>CATEGORIA</p> </td> </tr> <tr> <td> <p>A</p> </td> <td> <p>B</p> </td> <td> <p>C</p> </td> </tr> <tr> <td> <p>REGENTE</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>MESTRE</p> </td> <td> <p>2</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>FLAUTA OU FLAUTIM EM DÓ</p> </td> <td> <p>3</p> </td> <td> <p>2</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>OBOÉ</p> </td> <td> <p>2</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>CORNINGLÊS</p> </td> <td> <p>1</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>FAGOTE</p> </td> <td> <p>4</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>OONTRA-FAGOTE OU SARRUSOFONE CONTRABAIXO EM MIB</p> </td> <td> <p>1</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>REQUINTA</p> </td> <td> <p>2</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>CLARINETA SOPRANO EM SIB</p> </td> <td> <p>17</p> </td> <td> <p>7</p> </td> <td> <p>6</p> </td> </tr> <tr> <td> <p>CLARINETA BAIXO EM SIB</p> </td> <td> <p>2</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>CLARINETA CONTRABAIXO EM MIB</p> </td> <td> <p>1</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>SAXOFONE SOPRANO EM SIB</p> </td> <td> <p>1</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>SAXOFONE ALTO EM MIB</p> </td> <td> <p>3</p> </td> <td> <p>2</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>SAXOFONE TENOR EM SIB</p> </td> <td> <p>2</p> </td> <td> <p>2</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>SAXOFONE BARÍTONO EM MIB</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>TROMPA EM MIB</p> </td> <td> <p>3</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>TROMBONE EM SIB</p> </td> <td> <p>8</p> </td> <td> <p>4</p> </td> <td> <p>3</p> </td> </tr> <tr> <td> <p>BUGLE EM SIB</p> </td> <td> <p>2</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>TROMPETE EM SIB</p> </td> <td> <p>5</p> </td> <td> <p>3</p> </td> <td> <p>3</p> </td> </tr> <tr> <td> <p>TROMBONE TENOR (VARA)</p> </td> <td> <p>5</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>TROMBONE EM DÓ</p> </td> <td> <p></p> </td> <td> <p>3</p> </td> <td> <p>3</p> </td> </tr> <tr> <td> <p>TROMBONE BAIXO</p> </td> <td> <p>2</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>BARÍTONO EM SIB</p> </td> <td> <p>2</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>BOMBARDINO EMSIB</p> </td> <td> <p>3</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>CONTRABAIXO EM MIB</p> </td> <td> <p>3</p> </td> <td> <p>2</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>CONTRABAIXO EM SIB</p> </td> <td> <p>3</p> </td> <td> <p>2</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>VIOLONCELO</p> </td> <td> <p>3</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>CONTRABAIXO DE CORDAS</p> </td> <td> <p>2</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>LIRA</p> </td> <td> <p>1</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>BOMBO</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>TÍMPANO</p> </td> <td> <p>1</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>PRATO</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>CAIXA CLARA</p> </td> <td> <p>2</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>SURDO</p> </td> <td> <p>1</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>SOMA</p> </td> <td> <p>91</p> </td> <td> <p>36</p> </td> <td> <p>32</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td rowspan="2">INSTRUMENTO OU FUNÇÃO</td><td colspan="3">CATEGORIA</td></tr>
+<tr><td>A</td><td>B</td><td>C</td></tr>
+<tr><td>REGENTE</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>MESTRE</td><td>2</td><td>1</td><td>1</td></tr>
+<tr><td>FLAUTA OU FLAUTIM EM DÓ</td><td>3</td><td>2</td><td>2</td></tr>
+<tr><td>OBOÉ</td><td>2</td><td></td><td></td></tr>
+<tr><td>CORNINGLÊS</td><td>1</td><td></td><td></td></tr>
+<tr><td>FAGOTE</td><td>4</td><td></td><td></td></tr>
+<tr><td>OONTRA-FAGOTE OU SARRUSOFONE CONTRABAIXO EM MIB</td><td>1</td><td></td><td></td></tr>
+<tr><td>REQUINTA</td><td>2</td><td>1</td><td>1</td></tr>
+<tr><td>CLARINETA SOPRANO EM SIB</td><td>17</td><td>7</td><td>6</td></tr>
+<tr><td>CLARINETA BAIXO EM SIB</td><td>2</td><td></td><td></td></tr>
+<tr><td>CLARINETA CONTRABAIXO EM MIB</td><td>1</td><td></td><td></td></tr>
+<tr><td>SAXOFONE SOPRANO EM SIB</td><td>1</td><td></td><td></td></tr>
+<tr><td>SAXOFONE ALTO EM MIB</td><td>3</td><td>2</td><td>2</td></tr>
+<tr><td>SAXOFONE TENOR EM SIB</td><td>2</td><td>2</td><td>2</td></tr>
+<tr><td>SAXOFONE BARÍTONO EM MIB</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>TROMPA EM MIB</td><td>3</td><td></td><td></td></tr>
+<tr><td>TROMBONE EM SIB</td><td>8</td><td>4</td><td>3</td></tr>
+<tr><td>BUGLE EM SIB</td><td>2</td><td></td><td></td></tr>
+<tr><td>TROMPETE EM SIB</td><td>5</td><td>3</td><td>3</td></tr>
+<tr><td>TROMBONE TENOR (VARA)</td><td>5</td><td></td><td></td></tr>
+<tr><td>TROMBONE EM DÓ</td><td></td><td>3</td><td>3</td></tr>
+<tr><td>TROMBONE BAIXO</td><td>2</td><td></td><td></td></tr>
+<tr><td>BARÍTONO EM SIB</td><td>2</td><td>1</td><td>1</td></tr>
+<tr><td>BOMBARDINO EMSIB</td><td>3</td><td>1</td><td>1</td></tr>
+<tr><td>CONTRABAIXO EM MIB</td><td>3</td><td>2</td><td>1</td></tr>
+<tr><td>CONTRABAIXO EM SIB</td><td>3</td><td>2</td><td>2</td></tr>
+<tr><td>VIOLONCELO</td><td>3</td><td></td><td></td></tr>
+<tr><td>CONTRABAIXO DE CORDAS</td><td>2</td><td></td><td></td></tr>
+<tr><td>LIRA</td><td>1</td><td></td><td></td></tr>
+<tr><td>BOMBO</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>TÍMPANO</td><td>1</td><td></td><td></td></tr>
+<tr><td>PRATO</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>CAIXA CLARA</td><td>2</td><td>1</td><td>1</td></tr>
+<tr><td>SURDO</td><td>1</td><td></td><td></td></tr>
+<tr><td>SOMA</td><td>91</td><td>36</td><td>32</td></tr>
+</table>
 
 Decreto nº de de de 198 . Anexo III
 
 Classificação das Fanfarras da Polícia Militar da Bahia
 
-<table> <tbody> <tr> <td rowspan="2"> <p>INSTRUMENTO</p> </td> <td colspan="2"> <p>CATEGORIA</p> </td> </tr> <tr> <td> <p>A</p> </td> <td> <p>B</p> </td> </tr> <tr> <td> <p>TROMPETE EM MIB</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>TROMPA BM MIB OU FÁ</p> </td> <td> <p>2</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>TROMBONE</p> </td> <td> <p>4</p> </td> <td> <p>3</p> </td> </tr> <tr> <td> <p>CORNETA EM SIB</p> </td> <td> <p>4</p> </td> <td> <p>4</p> </td> </tr> <tr> <td> <p>BUGLE EM MIB</p> </td> <td> <p>1</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>BUGLE EM SIB</p> </td> <td> <p>4</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>SAXOFONE ALTO EM MIB</p> </td> <td> <p>3</p> </td> <td> <p>3</p> </td> </tr> <tr> <td> <p>BARÍTONO EM SIB</p> </td> <td> <p>2</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>BOMBRRDKNO</p> </td> <td> <p>3</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>CONTRABAIXO EM MIB</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>CONTRABAIXO EM SIB</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> </tr> <tr> <td> <p>CAIXA DE RUFO</p> </td> <td> <p>1</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>CAIXA SURDA</p> </td> <td> <p>1</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>BOMBO</p> </td> <td> <p>1</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>PRATO</p> </td> <td> <p>1</p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>SOMA</p> </td> <td> <p>30</p> </td> <td> <p>18</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td rowspan="2">INSTRUMENTO</td><td colspan="2">CATEGORIA</td></tr>
+<tr><td>A</td><td>B</td></tr>
+<tr><td>TROMPETE EM MIB</td><td>1</td><td>1</td></tr>
+<tr><td>TROMPA BM MIB OU FÁ</td><td>2</td><td></td></tr>
+<tr><td>TROMBONE</td><td>4</td><td>3</td></tr>
+<tr><td>CORNETA EM SIB</td><td>4</td><td>4</td></tr>
+<tr><td>BUGLE EM MIB</td><td>1</td><td></td></tr>
+<tr><td>BUGLE EM SIB</td><td>4</td><td>2</td></tr>
+<tr><td>SAXOFONE ALTO EM MIB</td><td>3</td><td>3</td></tr>
+<tr><td>BARÍTONO EM SIB</td><td>2</td><td>1</td></tr>
+<tr><td>BOMBRRDKNO</td><td>3</td><td>2</td></tr>
+<tr><td>CONTRABAIXO EM MIB</td><td>1</td><td>1</td></tr>
+<tr><td>CONTRABAIXO EM SIB</td><td>1</td><td>1</td></tr>
+<tr><td>CAIXA DE RUFO</td><td>1</td><td></td></tr>
+<tr><td>CAIXA SURDA</td><td>1</td><td></td></tr>
+<tr><td>BOMBO</td><td>1</td><td></td></tr>
+<tr><td>PRATO</td><td>1</td><td></td></tr>
+<tr><td>SOMA</td><td>30</td><td>18</td></tr>
+</table>
 
 Decreto nº de de de 198 . Anexo IV
 
 Classificação da Banda de Corneteiros da Polícia Militar da Bahia
 
-<table> <tbody> <tr> <td> <p>INSTRUMENTO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>CORNETA EM SIB</p> </td> <td> <p>8</p> </td> </tr> <tr> <td> <p>CAIXA</p> </td> <td> <p>4</p> </td> </tr> <tr> <td> <p>SURDO</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>BOMBO</p> </td> <td> <p>2</p> </td> </tr> <tr> <td> <p>SOMA</p> </td> <td> <p>16</p> </td> </tr> </tbody> </table>
+| INSTRUMENTO | QUANTIDADE |
+| --- | --- |
+| CORNETA EM SIB | 8 |
+| CAIXA | 4 |
+| SURDO | 2 |
+| BOMBO | 2 |
+| SOMA | 16 |

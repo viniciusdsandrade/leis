@@ -42,4 +42,20 @@ ANEXO ÚNICO
 
 QUADRO DE LOTAÇÃO DE PROCURADORES NAS REPRESENTAÇÕES REGIONAIS DA PROCURADORIA DA FAZENDA ESTADUAL
 
-<table> <tbody> <tr> <td> <p>SEDE DA REPRESENTAÇÃO</p> </td> <td> <p>LOTAÇÃO DE PROCURADOR</p> </td> </tr> <tr> <td> <p>DEREF Alagoinhas</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>DEREF Barreiras</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>DEREF Cruz das Almas</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>DEREF Feira de Santana</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>DEREF Guanambi</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>DEREF Ilhéus</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>INFAZ Itabuna</p> </td> <td> <p>02</p> </td> </tr> <tr> <td> <p>INFAZ Itaberaba</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>DEREF Jacobina</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>DEREF Jequié</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>DEREF Juazeiro</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>INFAZ Paulo Afonso</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>INFAZ Santo Antonio de Jesus </p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>DEREF Seabra</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>DEREF Vitória da Conquista</p> </td> <td> <p>02</p> </td> </tr> </tbody> </table>
+| SEDE DA REPRESENTAÇÃO | LOTAÇÃO DE PROCURADOR |
+| --- | --- |
+| DEREF Alagoinhas | 01 |
+| DEREF Barreiras | 01 |
+| DEREF Cruz das Almas | 01 |
+| DEREF Feira de Santana | 02 |
+| DEREF Guanambi | 01 |
+| DEREF Ilhéus | 01 |
+| INFAZ Itabuna | 02 |
+| INFAZ Itaberaba | 01 |
+| DEREF Jacobina | 01 |
+| DEREF Jequié | 01 |
+| DEREF Juazeiro | 01 |
+| INFAZ Paulo Afonso | 01 |
+| INFAZ Santo Antonio de Jesus | 01 |
+| DEREF Seabra | 01 |
+| DEREF Vitória da Conquista | 02 |

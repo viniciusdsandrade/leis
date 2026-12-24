@@ -380,10 +380,31 @@ A N E X O I
 
 Quadro de cargos em comissão do Instituto de Estudos e Pesquisas em Ciência, Educação e Cultura Anísio Teixeira - IAT
 
-<table> <tbody> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SIMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Diretor</p> </td> <td> <p>DAS - 5</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Gerente</p> </td> <td> <p>DAS - 4</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Chefe de Serviço</p> </td> <td> <p>DAS - 3</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+| DENOMINAÇÃO | SIMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| Diretor | DAS - 5 | 01 |
+| Gerente | DAS - 4 | 03 |
+| Chefe de Serviço | DAS - 3 | 01 |
 
 A N E X O II
 
 Quadro de Funções Gratificadas do Instituto de Estudos e Pesquisas em Ciência, Educação e Cultura Anísio Teixeira - IAT
 
-<table> <tbody> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SIMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>GABINETE DO DIRETOR</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário Administrativo</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>COORDENAÇÃO DE PLANEJAMENTO - COPLAN</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>GERÊNCIA ADMINISTRATIVA E FINANCEIRA</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Comunicação e Informação</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Material e Patrimônio</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Encargos Auxiliares</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Execução Orçamentária</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Chefe da Seção de Contabilidade</p> </td> <td> <p>2 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>GERÊNCIA DE ESTUDOS E PESQUISAS - GEREP</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>GERÊNCIA DE DOCUMENTAÇÃO E INFORMAÇÕES BIBLIOGRÁFICAS - GEDIB</p> </td> <td> <p></p> </td> <td> <p></p> </td> </tr> <tr> <td> <p>- Secretário-Assistente</p> </td> <td> <p>1 - F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>- SUPERVISOR DE GRUPO DE TRABALHO</p> </td> <td> <p>3 - F</p> </td> <td> <p>08</p> </td> </tr> </tbody> </table>
+| DENOMINAÇÃO | SIMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| GABINETE DO DIRETOR |  |  |
+| - Secretário Administrativo | 2 - F | 01 |
+| COORDENAÇÃO DE PLANEJAMENTO - COPLAN |  |  |
+| - Secretário-Assistente | 1 - F | 01 |
+| GERÊNCIA ADMINISTRATIVA E FINANCEIRA |  |  |
+| - Chefe da Seção de Comunicação e Informação | 2 - F | 01 |
+| - Chefe da Seção de Material e Patrimônio | 2 - F | 01 |
+| - Chefe da Seção de Encargos Auxiliares | 2 - F | 01 |
+| - Chefe da Seção de Execução Orçamentária | 2 - F | 01 |
+| - Chefe da Seção de Contabilidade | 2 - F | 01 |
+| - Secretário-Assistente | 1 - F | 01 |
+| GERÊNCIA DE ESTUDOS E PESQUISAS - GEREP |  |  |
+| - Secretário-Assistente | 1 - F | 01 |
+| GERÊNCIA DE DOCUMENTAÇÃO E INFORMAÇÕES BIBLIOGRÁFICAS - GEDIB |  |  |
+| - Secretário-Assistente | 1 - F | 01 |
+| - SUPERVISOR DE GRUPO DE TRABALHO | 3 - F | 08 |

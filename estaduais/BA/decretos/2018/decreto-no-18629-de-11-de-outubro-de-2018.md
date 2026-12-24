@@ -42,6 +42,22 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA MUNICÍPIO: GUARATINGA LOCALIDADE: CAJUITA DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8151356,62</p> </td> <td> <p>408906,25</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8151356,62</p> </td> <td> <p>408913,25</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8151349,62</p> </td> <td> <p>408913,25</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8151349,62</p> </td> <td> <p>408906,25</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA MUNICÍPIO: GUARATINGA LOCALIDADE: CAJUITA DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8151356,62</td><td>408906,25</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8151356,62</td><td>408913,25</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8151349,62</td><td>408913,25</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8151349,62</td><td>408906,25</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E FUSTE TRIPLO MUNICÍPIO: GUARATINGA LOCALIDADE: CAJUITA DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8151245,23</p> </td> <td> <p>409451,04</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>14,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8151245,23</p> </td> <td> <p>409465,04</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8151238,23</p> </td> <td> <p>409465,04</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>14,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8151238,23</p> </td> <td> <p>409451,04</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 98,00m² - 0,00980ha Perímetro = 42,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E FUSTE TRIPLO MUNICÍPIO: GUARATINGA LOCALIDADE: CAJUITA DATUM: WGS-84 MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8151245,23</td><td>409451,04</td><td>90°00'00"</td><td>14,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8151245,23</td><td>409465,04</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8151238,23</td><td>409465,04</td><td>270°00'00"</td><td>14,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8151238,23</td><td>409451,04</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 98,00m² - 0,00980ha Perímetro = 42,00m</td></tr>
+</table>

@@ -45,4 +45,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Poço<br> 			MUNICÍPIO: Eunápolis – Bahia<br> 			LOCALIDADE: Bairro Novo, Distrito Mundo Novo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>437.880,9470</p> 			</td> 			<td> 			<p>8.201.803,9550</p> 			</td> 			<td> 			<p>353°45'43"</p> 			</td> 			<td> 			<p>6,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>437.880,2407</p> 			</td> 			<td> 			<p>8.201.810,4166</p> 			</td> 			<td> 			<p>83°45'44"</p> 			</td> 			<td> 			<p>19,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>437.899,1282</p> 			</td> 			<td> 			<p>8.201.812,4810</p> 			</td> 			<td> 			<p>173°45'42"</p> 			</td> 			<td> 			<p>6,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>437.899,8345</p> 			</td> 			<td> 			<p>8.201.806,0195</p> 			</td> 			<td> 			<p>263°45'43"</p> 			</td> 			<td> 			<p>19,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 123,50m²<br> 			Perímetro: 51,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Poço<br>MUNICÍPIO: Eunápolis – Bahia<br>LOCALIDADE: Bairro Novo, Distrito Mundo Novo</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>437.880,9470</td><td>8.201.803,9550</td><td>353°45'43"</td><td>6,50</td></tr>
+<tr><td>V2</td><td>V3</td><td>437.880,2407</td><td>8.201.810,4166</td><td>83°45'44"</td><td>19,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>437.899,1282</td><td>8.201.812,4810</td><td>173°45'42"</td><td>6,50</td></tr>
+<tr><td>V4</td><td>V1</td><td>437.899,8345</td><td>8.201.806,0195</td><td>263°45'43"</td><td>19,00</td></tr>
+<tr><td colspan="6">Área: 123,50m²<br>Perímetro: 51,00m</td></tr>
+</table>

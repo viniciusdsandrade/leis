@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: ESTAÇÃO DE BOMBEAMENTO DE ÁGUA TRATADA - EBAT 2<br> 			Município: CATURAMA<br> 			Localidade: SEDE MUNICIPAL                                                    UF: Bahia<br> 			Datum: Sirgas 2000<br> 			Meridiano Central: 45ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte  (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.523.730,92</p> 			</td> 			<td> 			<p>793.956,87</p> 			</td> 			<td> 			<p>147º30'47"</p> 			</td> 			<td> 			<p>50,33</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.523.688,47</p> 			</td> 			<td> 			<p>793.983,90</p> 			</td> 			<td> 			<p>228º44'15"</p> 			</td> 			<td> 			<p>112,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.523.614,21</p> 			</td> 			<td> 			<p>793.899,26</p> 			</td> 			<td> 			<p>324º43'15"</p> 			</td> 			<td> 			<p>50,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.523.655,03</p> 			</td> 			<td> 			<p>793.870,38</p> 			</td> 			<td> 			<p>48º44'06"</p> 			</td> 			<td> 			<p>115,06</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 327,99m<br> 			Área Total: 5.661,22 m² - 0,5661ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA DE ABASTECIMENTO DE ÁGUA<br>Imóvel: ESTAÇÃO DE BOMBEAMENTO DE ÁGUA TRATADA - EBAT 2<br>Município: CATURAMA<br>Localidade: SEDE MUNICIPAL UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 45ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.523.730,92</td><td>793.956,87</td><td>147º30'47"</td><td>50,33</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.523.688,47</td><td>793.983,90</td><td>228º44'15"</td><td>112,60</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.523.614,21</td><td>793.899,26</td><td>324º43'15"</td><td>50,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.523.655,03</td><td>793.870,38</td><td>48º44'06"</td><td>115,06</td></tr>
+<tr><td colspan="6">Perímetro: 327,99m<br>Área Total: 5.661,22 m² - 0,5661ha</td></tr>
+</table>

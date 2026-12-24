@@ -46,4 +46,13 @@ ANEXO ÚNICO
 
 VALORES DE HONORÁRIOS DE REMUNERAÇÃO DE SERVIÇOS PRESTADOS POR PROFESSORES, INSTRUTORES E MONITORES DA PMBA/CBMBA
 
-<table> <tbody> <tr> <td> <p>CURSO/ESTÁGIO</p> </td> <td> <p>PROFESSOR/INSTRUTOR</p> </td> <td> <p>MONITOR</p> </td> </tr> <tr> <td> <p>Capacitação Gerencial Avançada</p> </td> <td> <p>33,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Superior de Polícia e para Oficiais Superiores</p> </td> <td> <p>30,00</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>Aperfeiçoamento e outros para Oficiais</p> </td> <td> <p>20,00</p> </td> <td> <p>14,00</p> </td> </tr> <tr> <td> <p>Formação e Habilitação de Oficiais</p> </td> <td> <p>18,00</p> </td> <td> <p>13,00</p> </td> </tr> <tr> <td> <p>Aperfeiçoamento e outros para Sargentos</p> </td> <td> <p>16,00</p> </td> <td> <p>12,00</p> </td> </tr> <tr> <td> <p>Formação de Sargentos</p> </td> <td> <p>15,00</p> </td> <td> <p>11,00</p> </td> </tr> <tr> <td> <p>Formação de Cabos e Soldados</p> </td> <td> <p>14,00</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>Instrução Pré-Militar</p> </td> <td> <p>15,00</p> </td> <td> <p>11,00</p> </td> </tr> </tbody> </table>
+| CURSO/ESTÁGIO | PROFESSOR/INSTRUTOR | MONITOR |
+| --- | --- | --- |
+| Capacitação Gerencial Avançada | 33,00 |  |
+| Superior de Polícia e para Oficiais Superiores | 30,00 |  |
+| Aperfeiçoamento e outros para Oficiais | 20,00 | 14,00 |
+| Formação e Habilitação de Oficiais | 18,00 | 13,00 |
+| Aperfeiçoamento e outros para Sargentos | 16,00 | 12,00 |
+| Formação de Sargentos | 15,00 | 11,00 |
+| Formação de Cabos e Soldados | 14,00 | 10,00 |
+| Instrução Pré-Militar | 15,00 | 11,00 |

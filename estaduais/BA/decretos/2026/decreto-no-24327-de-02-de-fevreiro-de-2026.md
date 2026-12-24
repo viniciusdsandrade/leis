@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição de Traíras<br> 			MUNICÍPIO: Mutuípe - Bahia<br> 			LOCALIDADE: Sítio Traíras, Comunidade Traíras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>443.236,3813</p> 			</td> 			<td> 			<p>8.538.297,7117</p> 			</td> 			<td> 			<p>276°27'51''</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>443.216,5085</p> 			</td> 			<td> 			<p>8.538.299,9633</p> 			</td> 			<td> 			<p>06°27'50''</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>443.218,7601</p> 			</td> 			<td> 			<p>8.538.319,8362</p> 			</td> 			<td> 			<p>96°27'51"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>443.238,6330</p> 			</td> 			<td> 			<p>8.538.317,5845</p> 			</td> 			<td> 			<p>186°27'52"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição de Traíras<br>MUNICÍPIO: Mutuípe - Bahia<br>LOCALIDADE: Sítio Traíras, Comunidade Traíras</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>443.236,3813</td><td>8.538.297,7117</td><td>276°27'51''</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>443.216,5085</td><td>8.538.299,9633</td><td>06°27'50''</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>443.218,7601</td><td>8.538.319,8362</td><td>96°27'51"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>443.238,6330</td><td>8.538.317,5845</td><td>186°27'52"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

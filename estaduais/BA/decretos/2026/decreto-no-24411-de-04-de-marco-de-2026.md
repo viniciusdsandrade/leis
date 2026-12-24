@@ -43,4 +43,16 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			COORDENADAS DA POLIGONAL DE DESAPROPRIAÇÃO<br> 			<strong>Localidade: </strong>Rua Lino Coutinho no Trecho 1, próximo ao Pátio de Manutenção da Calçada.<br> 			<strong>Município: </strong>Salvador<br> 			TABELA DE COORDENADAS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PONTOS</p> 			</td> 			<td> 			<p>NORTE</p> 			</td> 			<td> 			<p>ESTE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.568.835,11</p> 			</td> 			<td> 			<p>554.305,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.568.825,55</p> 			</td> 			<td> 			<p>554.312,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.568.829,02</p> 			</td> 			<td> 			<p>554.337,17</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.568.836,16</p> 			</td> 			<td> 			<p>554.348,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.568.848,74</p> 			</td> 			<td> 			<p>554.366,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.568.909,85</p> 			</td> 			<td> 			<p>554.402,61</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>8.568.922,41</p> 			</td> 			<td> 			<p>554.387,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>8.568.895,40</p> 			</td> 			<td> 			<p>554.361,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>8.568.855,11</p> 			</td> 			<td> 			<p>554.319,21</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>COORDENADAS DA POLIGONAL DE DESAPROPRIAÇÃO<br><strong>Localidade:</strong> Rua Lino Coutinho no Trecho 1, próximo ao Pátio de Manutenção da Calçada.<br><strong>Município:</strong> Salvador<br>TABELA DE COORDENADAS</td></tr>
+<tr><td>PONTOS</td><td>NORTE</td><td>ESTE</td></tr>
+<tr><td>1</td><td>8.568.835,11</td><td>554.305,48</td></tr>
+<tr><td>2</td><td>8.568.825,55</td><td>554.312,47</td></tr>
+<tr><td>3</td><td>8.568.829,02</td><td>554.337,17</td></tr>
+<tr><td>4</td><td>8.568.836,16</td><td>554.348,97</td></tr>
+<tr><td>5</td><td>8.568.848,74</td><td>554.366,32</td></tr>
+<tr><td>6</td><td>8.568.909,85</td><td>554.402,61</td></tr>
+<tr><td>7</td><td>8.568.922,41</td><td>554.387,09</td></tr>
+<tr><td>8</td><td>8.568.895,40</td><td>554.361,48</td></tr>
+<tr><td>9</td><td>8.568.855,11</td><td>554.319,21</td></tr>
+</table>

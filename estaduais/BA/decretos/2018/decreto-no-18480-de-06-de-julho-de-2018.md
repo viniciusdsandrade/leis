@@ -52,7 +52,12 @@ MUNICÍPIO: Cândido Sales - Bahia
 
 LOCALIDADE: Fazenda Lagoa do Timóteo, Estrada Quaraçu - Lagoa do Timóteo
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Ângulos Internos</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.318.332,9800</p> </td> <td> <p>256.133,6200</p> </td> <td> <p>  90°00'00"  </p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.318.327,8700</p> </td> <td> <p>256.142,2200</p> </td> <td> <p>  90°00'00"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.318.319,2700</p> </td> <td> <p>256.137,1100</p> </td> <td> <p>  90°00'00"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.318.324,3800</p> </td> <td> <p>256.128,5100</p> </td> <td> <p>  90°00'00"  </p> </td> <td> <p>10,00</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Leste (m) | Ângulos Internos | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.318.332,9800 | 256.133,6200 | 90°00'00" | 10,00 |
+| V2 | V3 | 8.318.327,8700 | 256.142,2200 | 90°00'00" | 10,00 |
+| V3 | V4 | 8.318.319,2700 | 256.137,1100 | 90°00'00" | 10,00 |
+| V4 | V1 | 8.318.324,3800 | 256.128,5100 | 90°00'00" | 10,00 |
 
 Área Total: 100,00m²
 

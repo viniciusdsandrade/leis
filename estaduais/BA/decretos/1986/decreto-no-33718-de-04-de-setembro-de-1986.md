@@ -400,4 +400,8 @@ ANEXO ÚNICO
 
 QUADRO DE FUNÇÕES GRATIFICADAS, VINCULADAS AO FUNDO ESPECIAL DE REEQUIPAMENTO POLICIAL - FUNRESPOL.
 
-<table> <tbody> <tr> <td> <p>DENOMINAÇÃO</p> </td> <td> <p>SÍMBOLO</p> </td> <td> <p>QUANTIDADE</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td> <p>3-F</p> </td> <td> <p>03</p> </td> </tr> <tr> <td> <p>Chefe de Seção</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> <tr> <td> <p>Secretário-Assistente</p> </td> <td> <p>2-F</p> </td> <td> <p>01</p> </td> </tr> </tbody> </table>
+| DENOMINAÇÃO | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| Chefe de Seção | 3-F | 03 |
+| Chefe de Seção | 2-F | 01 |
+| Secretário-Assistente | 2-F | 01 |

@@ -43,24 +43,66 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table> <tbody> <tr> <td colspan="5"> <p>CARINHANHA - ASSENTAMENTO BRASILÂNDIA ÁREA 49,00m² POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>605923,5</p> </td> <td> <p>8451315,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>605916,5</p> </td> <td> <p>8451315,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>605916,5</p> </td> <td> <p>8451308,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>605923,5</p> </td> <td> <p>8451308,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">CARINHANHA - ASSENTAMENTO BRASILÂNDIA ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>605923,5</td><td>8451315,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>605916,5</td><td>8451315,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>605916,5</td><td>8451308,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>605923,5</td><td>8451308,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table> <tbody> <tr> <td colspan="5"> <p>CARINHANHA - CARA SUJA ÁREA 49,00m² POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>637281,5</p> </td> <td> <p>8452837,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>637274,5</p> </td> <td> <p>8452837,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>637274,5</p> </td> <td> <p>8452830,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>637281,5</p> </td> <td> <p>8452830,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">CARINHANHA - CARA SUJA ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>637281,5</td><td>8452837,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>637274,5</td><td>8452837,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>637274,5</td><td>8452830,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>637281,5</td><td>8452830,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table> <tbody> <tr> <td colspan="5"> <p>CARINHANHA - LAGOA DE CIMA ÁREA 49,00m² POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p> </p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>616344,5</p> </td> <td> <p>8440564,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>616337,5</p> </td> <td> <p>8440564,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>616337,5</p> </td> <td> <p>8440557,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>616344,5</p> </td> <td> <p>8440557,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">CARINHANHA - LAGOA DE CIMA ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td></td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>616344,5</td><td>8440564,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>616337,5</td><td>8440564,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>616337,5</td><td>8440557,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>616344,5</td><td>8440557,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table> <tbody> <tr> <td colspan="5"> <p>CARINHANHA - POÇO DOS PORCOS ÁREA 49,00m² POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p> </p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>625852,5</p> </td> <td> <p>8463315,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>625845,5</p> </td> <td> <p>8463315,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>625845,5</p> </td> <td> <p>8463308,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>625852,5</p> </td> <td> <p>8463308,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">CARINHANHA - POÇO DOS PORCOS ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td></td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>625852,5</td><td>8463315,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>625845,5</td><td>8463315,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>625845,5</td><td>8463308,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>625852,5</td><td>8463308,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO V
 
-<table> <tbody> <tr> <td colspan="5"> <p>CARINHANHA - TERRA NOVA ÁREA 49,00m² POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>641588,5</p> </td> <td> <p>8465007,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>641581,5</p> </td> <td> <p>8465007,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>641581,5</p> </td> <td> <p>8465000,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>641588,5</p> </td> <td> <p>8465000,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">CARINHANHA - TERRA NOVA ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>641588,5</td><td>8465007,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>641581,5</td><td>8465007,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>641581,5</td><td>8465000,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>641588,5</td><td>8465000,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO VI
 
-<table> <tbody> <tr> <td colspan="5"> <p>CARINHANHA - VARGINHA ÁREA 49,00m² POÇO</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>634237,5</p> </td> <td> <p>8432803,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>634230,5</p> </td> <td> <p>8432803,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>634230,5</p> </td> <td> <p>8432796,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>634237,5</p> </td> <td> <p>8432796,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">CARINHANHA - VARGINHA ÁREA 49,00m² POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>634237,5</td><td>8432803,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>634230,5</td><td>8432803,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>634230,5</td><td>8432796,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>634237,5</td><td>8432796,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

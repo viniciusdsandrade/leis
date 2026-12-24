@@ -30,7 +30,17 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos que prorrogaram os prazos de "Situação de Emergência" nos municípios respectivamente indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Adustina</p>   </td>   <td>   <p>012, de 26 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>América Dourada</p>   </td>   <td>   <p>032, de 07 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Anagé</p>   </td>   <td>   <p>08, de 10 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Bom Jesus da Serra</p>   </td>   <td>   <p>035, de 28 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Cordeiros</p>   </td>   <td>   <p>048, de 13 de janeiro de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Irecê</p>   </td>   <td>   <p>026, de 10 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>João Dourado</p>   </td>   <td>   <p>614, de 06 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Jussara</p>   </td>   <td>   <p>172, de 07 de março de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Pintadas</p>   </td>   <td>   <p>011, de 24 de março de 2003</p>   </td>  </tr>   </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Adustina | 012, de 26 de março de 2003 |
+| América Dourada | 032, de 07 de março de 2003 |
+| Anagé | 08, de 10 de dezembro de 2002 |
+| Bom Jesus da Serra | 035, de 28 de dezembro de 2002 |
+| Cordeiros | 048, de 13 de janeiro de 2003 |
+| Irecê | 026, de 10 de março de 2003 |
+| João Dourado | 614, de 06 de março de 2003 |
+| Jussara | 172, de 07 de março de 2003 |
+| Pintadas | 011, de 24 de março de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

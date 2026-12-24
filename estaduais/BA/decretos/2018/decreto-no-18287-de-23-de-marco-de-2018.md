@@ -44,7 +44,12 @@ MUNICÍPIO: FEIRA DE SANTANA
 
 LOCALIDADE: RUA RIO VERMELHO, BAIRRO SANTA MÔNICA II
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V-1</p> </td> <td> <p>V-2</p> </td> <td> <p>8.648.814,9900</p> </td> <td> <p>504.271,9600</p> </td> <td> <p>89°00'00"</p> </td> <td> <p>8,90</p> </td> </tr> <tr> <td> <p>V-2</p> </td> <td> <p>V-3</p> </td> <td> <p>8.648.806,9300</p> </td> <td> <p>504.275,7600</p> </td> <td> <p>91°00'00"</p> </td> <td> <p>7,20</p> </td> </tr> <tr> <td> <p>V-3</p> </td> <td> <p>V-4</p> </td> <td> <p>8.648.803,9900</p> </td> <td> <p>504.269,1800</p> </td> <td> <p>89°00'00"</p> </td> <td> <p>8,90</p> </td> </tr> <tr> <td> <p>V-4</p> </td> <td> <p>V-1</p> </td> <td> <p>8.648.812,0500</p> </td> <td> <p>504.265,3900</p> </td> <td> <p>91°00'00"</p> </td> <td> <p>7,20</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V-1 | V-2 | 8.648.814,9900 | 504.271,9600 | 89°00'00" | 8,90 |
+| V-2 | V-3 | 8.648.806,9300 | 504.275,7600 | 91°00'00" | 7,20 |
+| V-3 | V-4 | 8.648.803,9900 | 504.269,1800 | 89°00'00" | 8,90 |
+| V-4 | V-1 | 8.648.812,0500 | 504.265,3900 | 91°00'00" | 7,20 |
 
 Área Total = 64,08m²
 

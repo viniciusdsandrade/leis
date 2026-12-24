@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço 19<br> 			MUNICÍPIO: São Sebastião do Passé - Bahia<br> 			LOCALIDADE: Rua Presidente Dutra, Fazenda Sinunga, s/n</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.618.272,8529</p> 			</td> 			<td> 			<p>555.680,4457</p> 			</td> 			<td> 			<p>137[º]56'47"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.618.258,0025</p> 			</td> 			<td> 			<p>555.693,8422</p> 			</td> 			<td> 			<p>227[º]56'47"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.618.244,6060</p> 			</td> 			<td> 			<p>555.678,9918</p> 			</td> 			<td> 			<p>317[º]56'47"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.618.259,4564</p> 			</td> 			<td> 			<p>555.665,5953</p> 			</td> 			<td> 			<p>47º56'47"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 400,00m²<br> 			Perímetro: 80,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço 19<br>MUNICÍPIO: São Sebastião do Passé - Bahia<br>LOCALIDADE: Rua Presidente Dutra, Fazenda Sinunga, s/n</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.618.272,8529</td><td>555.680,4457</td><td>137[º]56'47"</td><td>20,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.618.258,0025</td><td>555.693,8422</td><td>227[º]56'47"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.618.244,6060</td><td>555.678,9918</td><td>317[º]56'47"</td><td>20,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.618.259,4564</td><td>555.665,5953</td><td>47º56'47"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 400,00m²<br>Perímetro: 80,00m</td></tr>
+</table>

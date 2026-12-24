@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de 150m³<br> 			MUNICÍPIO: Belo Campo – Bahia<br> 			LOCALIDADE: Fazenda Alto da Boa Vista - Zona Rural - Povoado de Deus Dará</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.331.430,38</p> 			</td> 			<td> 			<p>264.342,96</p> 			</td> 			<td> 			<p>180°06'27"</p> 			</td> 			<td> 			<p>16,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.331.414,38</p> 			</td> 			<td> 			<p>264.342,93</p> 			</td> 			<td> 			<p>256°42'32"</p> 			</td> 			<td> 			<p>11,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.331.411,85</p> 			</td> 			<td> 			<p>264.332,22</p> 			</td> 			<td> 			<p>0°08'36"</p> 			</td> 			<td> 			<p>16,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.331.427,85</p> 			</td> 			<td> 			<p>264.332,26</p> 			</td> 			<td> 			<p>76°41'49"</p> 			</td> 			<td> 			<p>11,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 171,19m²<br> 			Perímetro: 54,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de 150m³<br>MUNICÍPIO: Belo Campo – Bahia<br>LOCALIDADE: Fazenda Alto da Boa Vista - Zona Rural - Povoado de Deus Dará</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.331.430,38</td><td>264.342,96</td><td>180°06'27"</td><td>16,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.331.414,38</td><td>264.342,93</td><td>256°42'32"</td><td>11,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.331.411,85</td><td>264.332,22</td><td>0°08'36"</td><td>16,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.331.427,85</td><td>264.332,26</td><td>76°41'49"</td><td>11,00</td></tr>
+<tr><td colspan="6">Área: 171,19m²<br>Perímetro: 54,00m</td></tr>
+</table>

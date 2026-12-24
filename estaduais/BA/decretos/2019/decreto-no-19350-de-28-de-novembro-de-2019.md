@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição - RAD 2.000m³ - Setor Ilha<br> 			MUNICÍPIO: Paulo Afonso - Bahia<br> 			LOCALIDADE: Avenida da Amizade, Rua da Liberdade, Bairro Sol Torrado.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>585.094,4006</p> 			</td> 			<td> 			<p>8.962.832,7772</p> 			</td> 			<td> 			<p>57°38'54"</p> 			</td> 			<td> 			<p>49,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>585.135,9462</p> 			</td> 			<td> 			<p>8.962.859,0938</p> 			</td> 			<td> 			<p>148°40'56"</p> 			</td> 			<td> 			<p>44,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>585.159,2643</p> 			</td> 			<td> 			<p>8.962.820,7691</p> 			</td> 			<td> 			<p>240°31'45"</p> 			</td> 			<td> 			<p>49,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>585.116,3452</p> 			</td> 			<td> 			<p>8.962.796,5155</p> 			</td> 			<td> 			<p>328°49'8"</p> 			</td> 			<td> 			<p>42,38</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 2.147,22m²<br> 			Perímetro: 185,72m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição - RAD 2.000m³ - Setor Ilha<br>MUNICÍPIO: Paulo Afonso - Bahia<br>LOCALIDADE: Avenida da Amizade, Rua da Liberdade, Bairro Sol Torrado.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>585.094,4006</td><td>8.962.832,7772</td><td>57°38'54"</td><td>49,18</td></tr>
+<tr><td>V2</td><td>V3</td><td>585.135,9462</td><td>8.962.859,0938</td><td>148°40'56"</td><td>44,86</td></tr>
+<tr><td>V3</td><td>V4</td><td>585.159,2643</td><td>8.962.820,7691</td><td>240°31'45"</td><td>49,30</td></tr>
+<tr><td>V4</td><td>V1</td><td>585.116,3452</td><td>8.962.796,5155</td><td>328°49'8"</td><td>42,38</td></tr>
+<tr><td colspan="6">Área: 2.147,22m²<br>Perímetro: 185,72m</td></tr>
+</table>

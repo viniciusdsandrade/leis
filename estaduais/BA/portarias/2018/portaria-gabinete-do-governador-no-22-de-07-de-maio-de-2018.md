@@ -17,7 +17,9 @@ PORTARIA Nº 022 DE 07 DE MAIO DE 2018
 
 O CHEFE DE GABINETE DO GOVERNADOR, no uso de suas atribuições e tendo em vista os elementos constantes do Processo Administrativo abaixo relacionado, resolve conceder ao servidor nominado a seguir, a Gratificação Adicional por Tempo de Serviço, com base nos arts. 84 e 85, da Lei nº 6.677/94:
 
-<table> <tbody> <tr> <td> <p>     Processo</p> </td> <td> <p>Matrícula</p> </td> <td> <p>Nome</p> </td> <td> <p>Anuênio</p> </td> <td> <p>Total Grat.Adicional</p> </td> <td> <p>Vigência</p> </td> </tr> <tr> <td> <p>0100180008726</p> </td> <td> <p>01.640.680-8</p> </td> <td> <p>FERNANDO OLIVEIRA CERQUEIRA</p> </td> <td> <p>13%</p> </td> <td> <p>13%</p> </td> <td> <p>25/04/2018</p> </td> </tr> </tbody> </table>
+| Processo | Matrícula | Nome | Anuênio | Total Grat.Adicional | Vigência |
+| --- | --- | --- | --- | --- | --- |
+| 0100180008726 | 01.640.680-8 | FERNANDO OLIVEIRA CERQUEIRA | 13% | 13% | 25/04/2018 |
 
 CÍCERO DE CARVALHO MONTEIRO
 

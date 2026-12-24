@@ -47,4 +47,14 @@ Secretária da Saúde
 
 **MEMORIAL DESCRITIVO POLIGONAL DO DECRETO DA ÁREA A SER CONSIDERADA DE UTILIDADE PÚBLICA**
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>Imóvel: CONSTRUÇÃO DA MATERNIDADE REGIONAL DE VALENÇA</strong><br><strong> 			Área Total: 50.258,98m²</strong><br><strong> 			Município: VALENÇA    UF: BAHIA</strong><br><strong> 			Endereço: RODOVIA BA-001 (RUA DA AGUAZINHA), ZONA SEDE, KM 106 – JAQUEIRA</strong><br> 			 </p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p><strong>LIMITES E CONFRONTAÇÕES</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto de Coordenada</p> 			</td> 			<td> 			<p>Latitude</p> 			</td> 			<td> 			<p>Longitude</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto de Referência 1</p> 			</td> 			<td> 			<p>-13.38401</p> 			</td> 			<td> 			<p>-39.07592</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto de Referência 2</p> 			</td> 			<td> 			<p>-13.38250</p> 			</td> 			<td> 			<p>-39.07538</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto de Referência 3</p> 			</td> 			<td> 			<p>-13.38240</p> 			</td> 			<td> 			<p>-39.07511</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto de Referência 4</p> 			</td> 			<td> 			<p>-13.38262</p> 			</td> 			<td> 			<p>-39.07333</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto de Referência 5</p> 			</td> 			<td> 			<p>-13.38458</p> 			</td> 			<td> 			<p>-39.07358</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto de Referência 6</p> 			</td> 			<td> 			<p>-13.38412</p> 			</td> 			<td> 			<p>-39.07588</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>Imóvel: CONSTRUÇÃO DA MATERNIDADE REGIONAL DE VALENÇA</strong><br><strong>Área Total: 50.258,98m²</strong><br><strong>Município: VALENÇA UF: BAHIA</strong><br><strong>Endereço: RODOVIA BA-001 (RUA DA AGUAZINHA), ZONA SEDE, KM 106 – JAQUEIRA</strong></td></tr>
+<tr><td colspan="3"><strong>LIMITES E CONFRONTAÇÕES</strong></td></tr>
+<tr><td>Ponto de Coordenada</td><td>Latitude</td><td>Longitude</td></tr>
+<tr><td>Ponto de Referência 1</td><td>-13.38401</td><td>-39.07592</td></tr>
+<tr><td>Ponto de Referência 2</td><td>-13.38250</td><td>-39.07538</td></tr>
+<tr><td>Ponto de Referência 3</td><td>-13.38240</td><td>-39.07511</td></tr>
+<tr><td>Ponto de Referência 4</td><td>-13.38262</td><td>-39.07333</td></tr>
+<tr><td>Ponto de Referência 5</td><td>-13.38458</td><td>-39.07358</td></tr>
+<tr><td>Ponto de Referência 6</td><td>-13.38412</td><td>-39.07588</td></tr>
+</table>

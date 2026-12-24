@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Reservatório Apoiado de Distribuição<br> 			MUNICÍPIO: Tanque Novo - Bahia<br> 			LOCALIDADE: Fazenda Rapadura</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>773.626,872</p> 			</td> 			<td> 			<p>8.492.157,500</p> 			</td> 			<td> 			<p>49[º]28'58"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C2</p> 			</td> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>773.635,995</p> 			</td> 			<td> 			<p>8.492.165,296</p> 			</td> 			<td> 			<p>139[º]28'59"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C3</p> 			</td> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>773.643,791</p> 			</td> 			<td> 			<p>8.492.156,174</p> 			</td> 			<td> 			<p>229[º]28'59"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C4</p> 			</td> 			<td> 			<p>C1</p> 			</td> 			<td> 			<p>773.634,668</p> 			</td> 			<td> 			<p>8.492.148,378</p> 			</td> 			<td> 			<p>319[º]28'58"</p> 			</td> 			<td> 			<p>12,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 144,00m²<br> 			Perímetro: 48,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição<br>MUNICÍPIO: Tanque Novo - Bahia<br>LOCALIDADE: Fazenda Rapadura</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>C1</td><td>C2</td><td>773.626,872</td><td>8.492.157,500</td><td>49[º]28'58"</td><td>12,00</td></tr>
+<tr><td>C2</td><td>C3</td><td>773.635,995</td><td>8.492.165,296</td><td>139[º]28'59"</td><td>12,00</td></tr>
+<tr><td>C3</td><td>C4</td><td>773.643,791</td><td>8.492.156,174</td><td>229[º]28'59"</td><td>12,00</td></tr>
+<tr><td>C4</td><td>C1</td><td>773.634,668</td><td>8.492.148,378</td><td>319[º]28'58"</td><td>12,00</td></tr>
+<tr><td colspan="6">Área: 144,00m²<br>Perímetro: 48,00m</td></tr>
+</table>

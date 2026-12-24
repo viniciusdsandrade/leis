@@ -47,4 +47,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 12.649,96m²<br> 			LOCALIDADE: Rua São Roque, s/n<br> 			MUNICÍPIO: São Miguel das Matas - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8556622,64</p> 			</td> 			<td> 			<p>450543,25</p> 			</td> 			<td> 			<p>165º50'36,12''</p> 			</td> 			<td> 			<p>75,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8556549,89</p> 			</td> 			<td> 			<p>450561,60</p> 			</td> 			<td> 			<p>251º31'49,42''</p> 			</td> 			<td> 			<p>109,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8556515,11</p> 			</td> 			<td> 			<p>450457,47</p> 			</td> 			<td> 			<p>324º21'16,10''</p> 			</td> 			<td> 			<p>129,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8556620,00</p> 			</td> 			<td> 			<p>450382,25</p> 			</td> 			<td> 			<p>89º03'38,07''</p> 			</td> 			<td> 			<p>161,02</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Área Total: 12.649,96m²<br> 			Perímetro: 474,91m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 12.649,96m²<br>LOCALIDADE: Rua São Roque, s/n<br>MUNICÍPIO: São Miguel das Matas - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte (m)</td><td>Coord.Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8556622,64</td><td>450543,25</td><td>165º50'36,12''</td><td>75,03</td></tr>
+<tr><td>P-02</td><td>8556549,89</td><td>450561,60</td><td>251º31'49,42''</td><td>109,78</td></tr>
+<tr><td>P-03</td><td>8556515,11</td><td>450457,47</td><td>324º21'16,10''</td><td>129,07</td></tr>
+<tr><td>P-04</td><td>8556620,00</td><td>450382,25</td><td>89º03'38,07''</td><td>161,02</td></tr>
+<tr><td colspan="5">Área Total: 12.649,96m²<br>Perímetro: 474,91m</td></tr>
+</table>

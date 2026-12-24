@@ -22,7 +22,11 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade do quadro anexo , que integra o presente decreto, o Plano Especial de Aplicação do órgão em Regime Especial de Administração Direta abaixo indicado:
 
-<table>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>DENOMINAÇÃO</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>16.50</p>   </td>   <td>   <p>DEPARTAMENTO DE ASSUNTOS PENAIS - DAP</p>   </td>   <td>   <p>10.858.488</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>TOTAL ACUMULADO DO ESTADO</p>   </td>   <td>   <p>218.441.026</p>   </td>  </tr> </table>
+| CÓDIGO | DENOMINAÇÃO | TOTAL |
+| --- | --- | --- |
+|  |  | (R$1,00) |
+| 16.50 | DEPARTAMENTO DE ASSUNTOS PENAIS - DAP | 10.858.488 |
+|  | TOTAL ACUMULADO DO ESTADO | 218.441.026 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 01 de dezembro do ano em curso.
 

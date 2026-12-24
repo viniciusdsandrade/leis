@@ -43,4 +43,14 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Interceptor MA - RCE 09 - Área 04<br> 			MUNICÍPIO: Mata de São João – Bahia<br> 			LOCALIDADE: Malhadas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>606.970,347</p> 			</td> 			<td> 			<p>8.615.761,285</p> 			</td> 			<td> 			<p>173°44'23''</p> 			</td> 			<td> 			<p>5,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>606.970,986</p> 			</td> 			<td> 			<p>8.615.755,460</p> 			</td> 			<td> 			<p>216°47'19''</p> 			</td> 			<td> 			<p>31,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>606.951,943</p> 			</td> 			<td> 			<p>8.615.729,994</p> 			</td> 			<td> 			<p>229°37'12"</p> 			</td> 			<td> 			<p>0,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>606.951,622</p> 			</td> 			<td> 			<p>8.615.729,721</p> 			</td> 			<td> 			<p>302°45'30"</p> 			</td> 			<td> 			<p>4,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>606.948,108</p> 			</td> 			<td> 			<p>8.615.731,982</p> 			</td> 			<td> 			<p>49°35'35"</p> 			</td> 			<td> 			<p>1,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V6</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>606.949,009</p> 			</td> 			<td> 			<p>8.615.732,749</p> 			</td> 			<td> 			<p>36°47'15"</p> 			</td> 			<td> 			<p>35,63</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 138,06m²<br> 			Perímetro: 79,07m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Interceptor MA - RCE 09 - Área 04<br>MUNICÍPIO: Mata de São João – Bahia<br>LOCALIDADE: Malhadas</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>606.970,347</td><td>8.615.761,285</td><td>173°44'23''</td><td>5,86</td></tr>
+<tr><td>V2</td><td>V3</td><td>606.970,986</td><td>8.615.755,460</td><td>216°47'19''</td><td>31,80</td></tr>
+<tr><td>V3</td><td>V4</td><td>606.951,943</td><td>8.615.729,994</td><td>229°37'12"</td><td>0,42</td></tr>
+<tr><td>V4</td><td>V5</td><td>606.951,622</td><td>8.615.729,721</td><td>302°45'30"</td><td>4,18</td></tr>
+<tr><td>V5</td><td>V6</td><td>606.948,108</td><td>8.615.731,982</td><td>49°35'35"</td><td>1,18</td></tr>
+<tr><td>V6</td><td>V1</td><td>606.949,009</td><td>8.615.732,749</td><td>36°47'15"</td><td>35,63</td></tr>
+<tr><td colspan="6">Área: 138,06m²<br>Perímetro: 79,07m</td></tr>
+</table>

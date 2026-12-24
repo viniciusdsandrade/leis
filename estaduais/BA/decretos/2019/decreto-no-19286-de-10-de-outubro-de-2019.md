@@ -44,4 +44,11 @@ Fábio Vilas-Boas Pinto
 
 Secretário da Saúde
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértices</p> 			</td> 			<td> 			<p>POINT X</p> 			</td> 			<td> 			<p>POINT Y</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>500.168,0315</p> 			</td> 			<td> 			<p>8.710.874,9121 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>500.268,2765</p> 			</td> 			<td> 			<p>8.710.831,4108</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>500.218,0800</p> 			</td> 			<td> 			<p>8.710.728,0669</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>04</p> 			</td> 			<td> 			<p>500.103,0542</p> 			</td> 			<td> 			<p>8.710.774,8834 </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>Vértices</td><td>POINT X</td><td>POINT Y</td></tr>
+<tr><td>01</td><td>500.168,0315</td><td>8.710.874,9121</td></tr>
+<tr><td>02</td><td>500.268,2765</td><td>8.710.831,4108</td></tr>
+<tr><td>03</td><td>500.218,0800</td><td>8.710.728,0669</td></tr>
+<tr><td>04</td><td>500.103,0542</td><td>8.710.774,8834</td></tr>
+</table>

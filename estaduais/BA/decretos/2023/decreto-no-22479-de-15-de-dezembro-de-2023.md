@@ -43,4 +43,31 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Município: Teolândia - Bahia<br> 			Poligonal: Rua das Flores<br> 			Área: 38.994,40m²<br> 			Perímetro: 1.087,86m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>446.830,70</p> 			</td> 			<td> 			<p>8.496.907,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>446.851,02</p> 			</td> 			<td> 			<p>8.496.893,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>446.866,44</p> 			</td> 			<td> 			<p>8.496.858,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>446.884,37</p> 			</td> 			<td> 			<p>8.496.807,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>446.902,82</p> 			</td> 			<td> 			<p>8.496.738,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>446.918,77</p> 			</td> 			<td> 			<p>8.496.686,48</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>446.932,72</p> 			</td> 			<td> 			<p>8.496.643,21</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>446.953,67</p> 			</td> 			<td> 			<p>8.496.567,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>446.966,94</p> 			</td> 			<td> 			<p>8.496.533,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>446.922,67</p> 			</td> 			<td> 			<p>8.496.470,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>446.885,35</p> 			</td> 			<td> 			<p>8.496.419,99</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>446.873,91</p> 			</td> 			<td> 			<p>8.496.427,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>446.875,11</p> 			</td> 			<td> 			<p>8.496.462,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>446.876,30</p> 			</td> 			<td> 			<p>8.496.502,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>446.872,42</p> 			</td> 			<td> 			<p>8.496.541,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>446.859,64</p> 			</td> 			<td> 			<p>8.496.586,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>446.834,71</p> 			</td> 			<td> 			<p>8.496.685,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>446.796,50</p> 			</td> 			<td> 			<p>8.496.762,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>446.775,51</p> 			</td> 			<td> 			<p>8.496.789,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>446.765,99</p> 			</td> 			<td> 			<p>8.496.794,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>446.779,06</p> 			</td> 			<td> 			<p>8.496.851,23</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>446.792,90</p> 			</td> 			<td> 			<p>8.496.876,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>446.818,12</p> 			</td> 			<td> 			<p>8.496.902,79</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Município: Teolândia - Bahia<br>Poligonal: Rua das Flores<br>Área: 38.994,40m²<br>Perímetro: 1.087,86m</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>446.830,70</td><td>8.496.907,19</td></tr>
+<tr><td>2</td><td>446.851,02</td><td>8.496.893,95</td></tr>
+<tr><td>3</td><td>446.866,44</td><td>8.496.858,56</td></tr>
+<tr><td>4</td><td>446.884,37</td><td>8.496.807,92</td></tr>
+<tr><td>5</td><td>446.902,82</td><td>8.496.738,59</td></tr>
+<tr><td>6</td><td>446.918,77</td><td>8.496.686,48</td></tr>
+<tr><td>7</td><td>446.932,72</td><td>8.496.643,21</td></tr>
+<tr><td>8</td><td>446.953,67</td><td>8.496.567,00</td></tr>
+<tr><td>9</td><td>446.966,94</td><td>8.496.533,60</td></tr>
+<tr><td>10</td><td>446.922,67</td><td>8.496.470,49</td></tr>
+<tr><td>11</td><td>446.885,35</td><td>8.496.419,99</td></tr>
+<tr><td>12</td><td>446.873,91</td><td>8.496.427,53</td></tr>
+<tr><td>13</td><td>446.875,11</td><td>8.496.462,20</td></tr>
+<tr><td>14</td><td>446.876,30</td><td>8.496.502,54</td></tr>
+<tr><td>15</td><td>446.872,42</td><td>8.496.541,60</td></tr>
+<tr><td>16</td><td>446.859,64</td><td>8.496.586,95</td></tr>
+<tr><td>17</td><td>446.834,71</td><td>8.496.685,22</td></tr>
+<tr><td>18</td><td>446.796,50</td><td>8.496.762,67</td></tr>
+<tr><td>19</td><td>446.775,51</td><td>8.496.789,72</td></tr>
+<tr><td>20</td><td>446.765,99</td><td>8.496.794,12</td></tr>
+<tr><td>21</td><td>446.779,06</td><td>8.496.851,23</td></tr>
+<tr><td>22</td><td>446.792,90</td><td>8.496.876,37</td></tr>
+<tr><td>23</td><td>446.818,12</td><td>8.496.902,79</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

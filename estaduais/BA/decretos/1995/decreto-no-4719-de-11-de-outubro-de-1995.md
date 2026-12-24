@@ -28,7 +28,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos a seguir enumerados, dos Prefeitos Municipais, que declararam a Situação de Emergência nos respectivos municípios:
 
-<table>  <tr>   <td>   <p>Capim Grosso</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>105/95</p>   </td>   <td>   <p>Retirolândia</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>049/95</p>   </td>  </tr>  <tr>   <td>   <p>Mairi</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>113/95</p>   </td>   <td>   <p>Riacho de Santana</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>216/95</p>   </td>  </tr>  <tr>   <td>   <p>Olindina</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>105/95</p>   </td>   <td>   <p>Santa Rita de Cassía</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>69/95</p>   </td>  </tr>  <tr>   <td>   <p>Pé de Serra</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>17/95</p>   </td>   <td>   <p>Santana</p>   </td>   <td>   <p>Dec. nº</p>   </td>   <td>   <p>18/95</p>   </td>  </tr> </table>
+| Capim Grosso | Dec. nº | 105/95 | Retirolândia | Dec. nº | 049/95 |
+| --- | --- | --- | --- | --- | --- |
+| Mairi | Dec. nº | 113/95 | Riacho de Santana | Dec. nº | 216/95 |
+| Olindina | Dec. nº | 105/95 | Santa Rita de Cassía | Dec. nº | 69/95 |
+| Pé de Serra | Dec. nº | 17/95 | Santana | Dec. nº | 18/95 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 

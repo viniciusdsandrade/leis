@@ -49,4 +49,12 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			IMÓVEL: Ampliação de Unidade Escolar<br> 			MUNICÍPIO: Santa Terezinha - Bahia<br> 			LOCALIDADE: BA-120, Km 573, s/n</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>Coord.Norte (m)</p> 			</td> 			<td> 			<p>Coord.Leste(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8588642,72</p> 			</td> 			<td> 			<p>443803,67</p> 			</td> 			<td> 			<p>146°02'32''</p> 			</td> 			<td> 			<p>129,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8588535,42</p> 			</td> 			<td> 			<p>443875,93</p> 			</td> 			<td> 			<p>238°29'7''</p> 			</td> 			<td> 			<p>76,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8588495,62</p> 			</td> 			<td> 			<p>443811,02</p> 			</td> 			<td> 			<p>331°08'12''</p> 			</td> 			<td> 			<p>107,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8588589,38</p> 			</td> 			<td> 			<p>443759,34</p> 			</td> 			<td> 			<p>39°43'46''</p> 			</td> 			<td> 			<p>69,36</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 381,92m<br> 			Área Total: 8.376,77m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>IMÓVEL: Ampliação de Unidade Escolar<br>MUNICÍPIO: Santa Terezinha - Bahia<br>LOCALIDADE: BA-120, Km 573, s/n</td></tr>
+<tr><td>Vértice</td><td>Coord.Norte (m)</td><td>Coord.Leste(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>P-01</td><td>8588642,72</td><td>443803,67</td><td>146°02'32''</td><td>129,36</td></tr>
+<tr><td>P-02</td><td>8588535,42</td><td>443875,93</td><td>238°29'7''</td><td>76,14</td></tr>
+<tr><td>P-03</td><td>8588495,62</td><td>443811,02</td><td>331°08'12''</td><td>107,06</td></tr>
+<tr><td>P-04</td><td>8588589,38</td><td>443759,34</td><td>39°43'46''</td><td>69,36</td></tr>
+<tr><td colspan="5">Perímetro: 381,92m<br>Área Total: 8.376,77m²</td></tr>
+</table>

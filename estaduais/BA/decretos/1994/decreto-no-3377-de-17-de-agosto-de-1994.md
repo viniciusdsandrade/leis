@@ -118,11 +118,25 @@ r) veículos automotores novos compreendidos nas seguintes posições da NBM/SH,
 
 1 - a partir de 01/7/94:
 
-<table>  <tr>   <td>   <p>8702.90.0000,</p>   </td>   <td>   <p>8703.21.9900,</p>   </td>   <td>   <p>8703.22.0101,</p>   </td>  </tr>  <tr>   <td>   <p>8703.22.0199,</p>   </td>   <td>   <p>8703.22.0201,</p>   </td>   <td>   <p>8703.22.0299,</p>   </td>  </tr>  <tr>   <td>   <p>8703.22.0400,</p>   </td>   <td>   <p>8703.22.9900,</p>   </td>   <td>   <p>8703.23.0101,</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0199,</p>   </td>   <td>   <p>8703.23.0201,</p>   </td>   <td>   <p>8703.23.0299</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0301,</p>   </td>   <td>   <p>8703.23.0399,</p>   </td>   <td>   <p>8703.23.0401,</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0499,</p>   </td>   <td>   <p>8703.23.0700,</p>   </td>   <td>   <p>8703.23.9900,</p>   </td>  </tr>  <tr>   <td>   <p>8703.24.0101,</p>   </td>   <td>   <p>8703.24.0199,</p>   </td>   <td>   <p>8703.24.0201,</p>   </td>  </tr>  <tr>   <td>   <p>8703.24.0299,</p>   </td>   <td>   <p>8703.24.0300,</p>   </td>   <td>   <p>8703.24.0500,</p>   </td>  </tr>  <tr>   <td>   <p>8703.24.9900,</p>   </td>   <td>   <p>8703.32.0400,</p>   </td>   <td>   <p>8703.33.0400,</p>   </td>  </tr>  <tr>   <td>   <p>8703.33.9900,</p>   </td>   <td>   <p>8704.21.0200,     e     </p>   </td>   <td>   <p>8704.31.0200.</p>   </td>  </tr> </table>
+| 8702.90.0000, | 8703.21.9900, | 8703.22.0101, |
+| --- | --- | --- |
+| 8703.22.0199, | 8703.22.0201, | 8703.22.0299, |
+| 8703.22.0400, | 8703.22.9900, | 8703.23.0101, |
+| 8703.23.0199, | 8703.23.0201, | 8703.23.0299 |
+| 8703.23.0301, | 8703.23.0399, | 8703.23.0401, |
+| 8703.23.0499, | 8703.23.0700, | 8703.23.9900, |
+| 8703.24.0101, | 8703.24.0199, | 8703.24.0201, |
+| 8703.24.0299, | 8703.24.0300, | 8703.24.0500, |
+| 8703.24.9900, | 8703.32.0400, | 8703.33.0400, |
+| 8703.33.9900, | 8704.21.0200, e | 8704.31.0200. |
 
 2 - a partir de 26/7/94 (Conv. ICMS 52/94):
 
-<table>  <tr>   <td>   <p>8703.22.0501,</p>   </td>   <td>   <p>8703.22.0599,</p>   </td>   <td>   <p>8703.23.0500,</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.1001,</p>   </td>   <td>   <p>8703.23.1002,</p>   </td>   <td>   <p>8703.23.1099,</p>   </td>  </tr>  <tr>   <td>   <p>8703.24.0801,</p>   </td>   <td>   <p>8703.24.0899,</p>   </td>   <td>   <p>8703.33.0200 e</p>   </td>  </tr>  <tr>   <td>   <p>8703.33.0600.</p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr> </table>
+| 8703.22.0501, | 8703.22.0599, | 8703.23.0500, |
+| --- | --- | --- |
+| 8703.23.1001, | 8703.23.1002, | 8703.23.1099, |
+| 8703.24.0801, | 8703.24.0899, | 8703.33.0200 e |
+| 8703.33.0600. |  |  |
 
 XI - o caputdo § 2º do art. 21:
 
@@ -538,15 +552,27 @@ XLIII - Art. 388:
 
 LXIV - a posição 1702 do Anexo 7, surtindo efeitos a partir de 26/7/94 (Convs. ICMS 78/94 e 79/94):
 
-<table>  <tr>   <td>   <p>1702</p>   </td>   <td colspan="2">   <p>OUTROS AÇÚCARES, INCLUÍDAS A LAC-TOSE, MALTOSE, GLICOSE   E FRUTOSE, (LEVULOSE), QUIMICAMENTE PURAS, NO ESTADO SÓLIDO, XAROPES DE   AÇÚCARES, SEM ADIÇÃO DE AROMATIZANTES OU DE CORANTES, SUCEDÂNEOS  DO MEL, MES-MO MISTURADOS COM MEL NATURAL,   AÇÚCARES E MELAÇOS CARAMELIZADOS.</p>   </td>  </tr>  <tr>      <td>   <p>Nota 1:</p>   </td>   <td>   <p>Exclui-se o xarope de glucose de milho, classificado no   código 1702.30.9900 da NBM/SH.</p>   </td>  </tr>  <tr>      <td>   <p>Nota 2:</p>   </td>   <td>   <p>Exclui-se a malta dextrina, classificada no código   1702.90.9900 da NBM/SH.</p>   </td>  </tr> </table>
+<table>
+<tr><td>1702</td><td colspan="2">OUTROS AÇÚCARES, INCLUÍDAS A LAC-TOSE, MALTOSE, GLICOSE E FRUTOSE, (LEVULOSE), QUIMICAMENTE PURAS, NO ESTADO SÓLIDO, XAROPES DE AÇÚCARES, SEM ADIÇÃO DE AROMATIZANTES OU DE CORANTES, SUCEDÂNEOS DO MEL, MES-MO MISTURADOS COM MEL NATURAL, AÇÚCARES E MELAÇOS CARAMELIZADOS.</td></tr>
+<tr><td>Nota 1:</td><td>Exclui-se o xarope de glucose de milho, classificado no código 1702.30.9900 da NBM/SH.</td></tr>
+<tr><td>Nota 2:</td><td>Exclui-se a malta dextrina, classificada no código 1702.90.9900 da NBM/SH.</td></tr>
+</table>
 
 LXV - a posição 3806 do Anexo 7, surtindo efeitos a partir de 26/7/94 (Conv. ICMS 77/94):
 
-<table>  <tr>   <td>   <p>3806</p>   </td>   <td colspan="2">   <p>COLOFÔNIAS E ÁCIDOS RESÍNICOS, E SEUS DERIVADOS,   ESSÊNCIA DE COLOFÔNIA E ÓLEOS DE COLOFÔNIA,    GOMAS   FUNDIDAS </p>   </td>  </tr>  <tr>      <td>   <p></p>   </td>   <td>   <p>35</p>   </td>  </tr>  <tr>      <td>   <p>Nota : </p>   </td>   <td>   <p>Excluem-se as resinas maleicas, as resinas fumáricas e   os ésteres de colofônia, todos comercializados com o nome de Eucadhere,   classificados no código 3806.90.0299 da NBM/SH.</p>   </td>  </tr> </table>
+<table>
+<tr><td>3806</td><td colspan="2">COLOFÔNIAS E ÁCIDOS RESÍNICOS, E SEUS DERIVADOS, ESSÊNCIA DE COLOFÔNIA E ÓLEOS DE COLOFÔNIA, GOMAS FUNDIDAS</td></tr>
+<tr><td></td><td>35</td></tr>
+<tr><td>Nota :</td><td>Excluem-se as resinas maleicas, as resinas fumáricas e os ésteres de colofônia, todos comercializados com o nome de Eucadhere, classificados no código 3806.90.0299 da NBM/SH.</td></tr>
+</table>
 
 LXVI - a posição 4002 do Anexo 7, surtindo efeitos a partir de 26/7/94 (Conv. ICMS 80/94):
 
-<table>  <tr>   <td>   <p>4002</p>   </td>   <td colspan="2">   <p>BORRACHA SINTÉTICA E BORRACHA ARTI-FICIAL DERIVADA DOS   ÓLEOS, EM FORMAS PRIMÁRIAS OU EM CHAPAS, FOLHAS OU TIRAS, MISTURAS DOS   PRODUTOS DA POSI-ÇÃO 4001 COM PRODUTOS DA PRESENTE POSIÇÃO, EM FORMAS   PRIMÁRIAS OU EM CHAPAS, FOLHAS OU TIRAS                         70</p>   </td>  </tr>  <tr>   <td>   <p> </p>   </td>   <td>   <p>Nota 1:</p>   </td>   <td>   <p> Exclui-se o   produto denominado  Látex 120 B,   código 4002.11.0100).</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>Nota 2: </p>   </td>   <td>   <p>Exclui-se a borracha nitrílica, classificada no código   4002.5 da NBM/SH.</p>   </td>  </tr> </table>
+<table>
+<tr><td>4002</td><td colspan="2">BORRACHA SINTÉTICA E BORRACHA ARTI-FICIAL DERIVADA DOS ÓLEOS, EM FORMAS PRIMÁRIAS OU EM CHAPAS, FOLHAS OU TIRAS, MISTURAS DOS PRODUTOS DA POSI-ÇÃO 4001 COM PRODUTOS DA PRESENTE POSIÇÃO, EM FORMAS PRIMÁRIAS OU EM CHAPAS, FOLHAS OU TIRAS 70</td></tr>
+<tr><td></td><td>Nota 1:</td><td>Exclui-se o produto denominado Látex 120 B, código 4002.11.0100).</td></tr>
+<tr><td></td><td>Nota 2:</td><td>Exclui-se a borracha nitrílica, classificada no código 4002.5 da NBM/SH.</td></tr>
+</table>
 
 LXVII - o cabeçalho do Anexo 69 e sua ementa:
 
@@ -566,7 +592,8 @@ Conforme previsto no art. 19, I, combinado com o art. 70, XIX e XXV, e com o art
 
 LXIX - o ítem 16 do Anexo 69, surtindo efeitos a partir de 01/10/94:
 
-<table>  <tr>   <td>   <p>16</p>   </td>   <td>   <p>Vacinas, soros e medicamentos de uso não veterinário,   inclusive derivados de plantas medicinais, absorventes higiênicos, fraldas,   mamadeiras, bicos, gaze, algodão, atadura, esparadrapo, preservativos,   seringas, escovas, pastas dentifrícias, provitaminas, vitaminas,   contraceptivos, agulhas para seringas e demais produtos especificados na   alínea pdo inciso II do art. 19</p>   </td>   <td>   <p>42,85</p>   </td>   <td>   <p>42,85</p>   </td>  </tr> </table>
+| 16 | Vacinas, soros e medicamentos de uso não veterinário, inclusive derivados de plantas medicinais, absorventes higiênicos, fraldas, mamadeiras, bicos, gaze, algodão, atadura, esparadrapo, preservativos, seringas, escovas, pastas dentifrícias, provitaminas, vitaminas, contraceptivos, agulhas para seringas e demais produtos especificados na alínea pdo inciso II do art. 19 | 42,85 | 42,85 |
+| --- | --- | --- | --- |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS aprovado pelo Decreto nº 2.460/89 os seguintes dispositivos:
 
@@ -692,7 +719,8 @@ XIII - nome, endereço e números de inscrição, estadual e no CGC, do impresso
 
 XV - o seguinte item ao Anexo 69, surtindo efeitos a partir de 01/10/94:
 
-<table>  <tr>   <td>   <p>19</p>   </td>   <td>   <p>Tintas, vernizes, ceras de polir, massas de polir,   xadrez, piche, impermeabilizantes, removedores, aguarraz e demais produtos   relacionados na alínea tdo inciso II do art. 19 </p>   </td>   <td>   <p>40</p>   </td>   <td>   <p>40</p>   </td>  </tr> </table>
+| 19 | Tintas, vernizes, ceras de polir, massas de polir, xadrez, piche, impermeabilizantes, removedores, aguarraz e demais produtos relacionados na alínea tdo inciso II do art. 19 | 40 | 40 |
+| --- | --- | --- | --- |
 
 **Art. 3** º - A alínea edo inciso XXXIX do art. 71 do Regulamento do ICMS passa a constituir a sua alínea f , acrescentando-se-lhe a seguinte alínea, com efeitos retroativos a 01/1/93:
 
@@ -710,7 +738,11 @@ VI - na mensuração da receita bruta anual, para fins de cotejo com o limite de
 
 **Art. 8º** - Os Anexos 51 e 52 do Regulamento do ICMS passam a ter nova configuração, acrescentando-se os Anexos 52-A e 52-B , atendendo todos eles aos modelos publicados com o presente Decreto:
 
-<table>  <tr>   <td>   <p>I</p>   </td>   <td>   <p>Anexo 51: </p>   </td>   <td>   <p>PEDIDO DE AUTORIZAÇÃO PARA   IMPRESSÃO DE DOCUMENTOS FISCAIS (PAIDF);</p>   </td>  </tr>  <tr>   <td>   <p>II</p>   </td>   <td>   <p>{Anexo   52;decn19943377.doc;DEC 3.377 ANEXO 52}: </p>   </td>   <td>   <p>AUTORIZAÇÃO PARA IMPRESSÃO DE DOCUMENTOS FISCAIS   (AIDF);</p>   </td>  </tr>  <tr>   <td>   <p>III</p>   </td>   <td>   <p>{Anexo   52-A;decn19943377.doc;DEC 3.377 ANEXO 52A}: </p>   </td>   <td>   <p>AUTORIZAÇÃO ÚNICA PARA IMPRESSÃO DE DOCUMENTOS FISCAIS   (USUÁRIO DE SISTEMA ELETRÔNICO DE PROCESSAMENTO DE DADOS) - CONVÊNIO ICMS   95/89;</p>   </td>  </tr>  <tr>   <td>   <p>IV</p>   </td>   <td>   <p>{Anexo   52-B;decn19943377.doc;DEC 3.377 ANEXO 52B}: </p>   </td>   <td>   <p>AUTORIZAÇÃO PARA IMPRESSÃO DE DOCUMENTOS FISCAIS   (USUÁRIO COM REGIME  ESPECIAL).</p>   </td>  </tr> </table>
+| I | Anexo 51: | PEDIDO DE AUTORIZAÇÃO PARA IMPRESSÃO DE DOCUMENTOS FISCAIS (PAIDF); |
+| --- | --- | --- |
+| II | {Anexo 52;decn19943377.doc;DEC 3.377 ANEXO 52}: | AUTORIZAÇÃO PARA IMPRESSÃO DE DOCUMENTOS FISCAIS (AIDF); |
+| III | {Anexo 52-A;decn19943377.doc;DEC 3.377 ANEXO 52A}: | AUTORIZAÇÃO ÚNICA PARA IMPRESSÃO DE DOCUMENTOS FISCAIS (USUÁRIO DE SISTEMA ELETRÔNICO DE PROCESSAMENTO DE DADOS) - CONVÊNIO ICMS 95/89; |
+| IV | {Anexo 52-B;decn19943377.doc;DEC 3.377 ANEXO 52B}: | AUTORIZAÇÃO PARA IMPRESSÃO DE DOCUMENTOS FISCAIS (USUÁRIO COM REGIME ESPECIAL). |
 
 **Art. 9º** - Não surtirá efeito a modificação introduzida no Regulamento do ICMS pelo inciso II do art. 1º do Decreto nº 3.294, de 6 de julho de 1994 (Alteração nº 61).
 

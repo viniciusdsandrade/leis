@@ -43,4 +43,13 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE-D<br> 			MUNICÍPIO: Riachão do Jacuípe - Bahia<br> 			LOCALIDADE: Rua F, Ranchinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>458.050,1400</p> 			</td> 			<td> 			<p>8.693.780,4000</p> 			</td> 			<td> 			<p>116[º]38'21"</p> 			</td> 			<td> 			<p>37,98</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>458.084,0900</p> 			</td> 			<td> 			<p>8.693.763,3700</p> 			</td> 			<td> 			<p>206[º]36'59"</p> 			</td> 			<td> 			<p>44,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>458.064,0100</p> 			</td> 			<td> 			<p>8.693.723,3000</p> 			</td> 			<td> 			<p>303[º]34'21"</p> 			</td> 			<td> 			<p>36,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>458.033,6200</p> 			</td> 			<td> 			<p>8.693.743,4700</p> 			</td> 			<td> 			<p>10[º]25'44"</p> 			</td> 			<td> 			<p>7,02</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>458.034,8900</p> 			</td> 			<td> 			<p>8.693.750,3700</p> 			</td> 			<td> 			<p>26[º]55'21"</p> 			</td> 			<td> 			<p>33,68</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.612,47m²<br> 			Perímetro: 159,97m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Esgoto - EEE-D<br>MUNICÍPIO: Riachão do Jacuípe - Bahia<br>LOCALIDADE: Rua F, Ranchinho</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>458.050,1400</td><td>8.693.780,4000</td><td>116[º]38'21"</td><td>37,98</td></tr>
+<tr><td>V2</td><td>V3</td><td>458.084,0900</td><td>8.693.763,3700</td><td>206[º]36'59"</td><td>44,82</td></tr>
+<tr><td>V3</td><td>V4</td><td>458.064,0100</td><td>8.693.723,3000</td><td>303[º]34'21"</td><td>36,47</td></tr>
+<tr><td>V4</td><td>V5</td><td>458.033,6200</td><td>8.693.743,4700</td><td>10[º]25'44"</td><td>7,02</td></tr>
+<tr><td>V5</td><td>V1</td><td>458.034,8900</td><td>8.693.750,3700</td><td>26[º]55'21"</td><td>33,68</td></tr>
+<tr><td colspan="6">Área: 1.612,47m²<br>Perímetro: 159,97m</td></tr>
+</table>

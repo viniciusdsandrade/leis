@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			MÓVEL: Estação Elevatória de Água Bruta - EEAB 01<br> 			MUNICÍPIO: Marcionílio Souza - Bahia<br> 			LOCALIDADE: Fazenda Miragem, Zona Rural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>331.290,5830</p> 			</td> 			<td> 			<p>8.562.899,0190</p> 			</td> 			<td> 			<p>160°47'08"</p> 			</td> 			<td> 			<p>    39,94 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>331.303,7264</p> 			</td> 			<td> 			<p>8.562.861,3071</p> 			</td> 			<td> 			<p>250°41'41"</p> 			</td> 			<td> 			<p>    40,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>331.265,9755</p> 			</td> 			<td> 			<p>8.562.848,0830</p> 			</td> 			<td> 			<p>340°47'08"</p> 			</td> 			<td> 			<p>    40,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>331.252,8113</p> 			</td> 			<td> 			<p>8.562.885,8548</p> 			</td> 			<td> 			<p>70°47'08"</p> 			</td> 			<td> 			<p>    40,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.598,73m²<br> 			Perímetro: 159,94m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>MÓVEL: Estação Elevatória de Água Bruta - EEAB 01<br>MUNICÍPIO: Marcionílio Souza - Bahia<br>LOCALIDADE: Fazenda Miragem, Zona Rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>331.290,5830</td><td>8.562.899,0190</td><td>160°47'08"</td><td>39,94</td></tr>
+<tr><td>V2</td><td>V3</td><td>331.303,7264</td><td>8.562.861,3071</td><td>250°41'41"</td><td>40,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>331.265,9755</td><td>8.562.848,0830</td><td>340°47'08"</td><td>40,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>331.252,8113</td><td>8.562.885,8548</td><td>70°47'08"</td><td>40,00</td></tr>
+<tr><td colspan="6">Área: 1.598,73m²<br>Perímetro: 159,94m</td></tr>
+</table>

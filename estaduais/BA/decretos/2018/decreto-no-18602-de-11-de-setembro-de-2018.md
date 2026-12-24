@@ -42,6 +42,22 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO I</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Poço 04<br> LOCALIDADE: Município de Brotas de Macaúbas.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coordenada Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>  8.671.225,4637 </p> </td> <td> <p>            106.279,9597 </p> </td> <td> <p>83°50'57''</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>  8.671.226,5352 </p> </td> <td> <p>            106.289,9021 </p> </td> <td> <p>173°50'57''</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>  8.671.216,5928 </p> </td> <td> <p>            106.290,9736 </p> </td> <td> <p>263°50'57''</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>  8.671.215,5213 </p> </td> <td> <p>            106.281,0312 </p> </td> <td> <p>353°50'57''</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 100,00m²<br> Perímetro = 40,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Poço 04<br>LOCALIDADE: Município de Brotas de Macaúbas.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coordenada Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.671.225,4637</td><td>106.279,9597</td><td>83°50'57''</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.671.226,5352</td><td>106.289,9021</td><td>173°50'57''</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.671.216,5928</td><td>106.290,9736</td><td>263°50'57''</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.671.215,5213</td><td>106.281,0312</td><td>353°50'57''</td><td>10,00</td></tr>
+<tr><td colspan="6">Área total = 100,00m²<br>Perímetro = 40,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO II</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Poço 05<br> LOCALIDADE: Município de Brotas de Macaúbas.</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coordenada Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>  8.671.105,7213 </p> </td> <td> <p>            106.717,5909 </p> </td> <td> <p>82°47'55''</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>  8.671.106,9749 </p> </td> <td> <p>            106.727,5120 </p> </td> <td> <p>172°47'55''</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>  8.671.097,0538 </p> </td> <td> <p>            106.728,7656 </p> </td> <td> <p>262°47'55''</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>  8.671.095,8002 </p> </td> <td> <p>            106.718,8445 </p> </td> <td> <p>352°12'15''</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 100,00m²<br> Perímetro = 40,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Poço 05<br>LOCALIDADE: Município de Brotas de Macaúbas.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coordenada Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.671.105,7213</td><td>106.717,5909</td><td>82°47'55''</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.671.106,9749</td><td>106.727,5120</td><td>172°47'55''</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.671.097,0538</td><td>106.728,7656</td><td>262°47'55''</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.671.095,8002</td><td>106.718,8445</td><td>352°12'15''</td><td>10,00</td></tr>
+<tr><td colspan="6">Área total = 100,00m²<br>Perímetro = 40,00m</td></tr>
+</table>

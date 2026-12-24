@@ -24,7 +24,15 @@ D E C R E T A
 
 **Art. 2º** - Ficam criadas as seguintes funções gratificadas, na estrutura de pessoal do DETRAN/BA:
 
-<table> <tbody> <tr> <td> <p>2</p> </td> <td> <p>Chefe de CIRETRAN</p> </td> <td> <p>6 F</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>Chefe de Setor Técnico</p> </td> <td> <p>4 F</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>Chefe de Setor de Cadastro</p> </td> <td> <p>4 F</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>Chefe de Setor de Habilitação</p> </td> <td> <p>4 F</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>Chefe de Setor de Policiamento</p> </td> <td> <p>4 F</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>Chefe de Banca Examinadora</p> </td> <td> <p>4 F</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>Membro de Banca Examinadora</p> </td> <td> <p>2 F</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>Secretário-Assistente</p> </td> <td> <p>2 F</p> </td> </tr> </tbody> </table>
+| 2 | Chefe de CIRETRAN | 6 F |
+| --- | --- | --- |
+| 2 | Chefe de Setor Técnico | 4 F |
+| 2 | Chefe de Setor de Cadastro | 4 F |
+| 2 | Chefe de Setor de Habilitação | 4 F |
+| 2 | Chefe de Setor de Policiamento | 4 F |
+| 2 | Chefe de Banca Examinadora | 4 F |
+| 4 | Membro de Banca Examinadora | 2 F |
+| 2 | Secretário-Assistente | 2 F |
 
 **Art. 3º** - As áreas de atuação das Circunscrições Regionais de Trânsito e das Regiões de Trânsito correspondentes ficam determinadas conforme os anexos I e II, deste decreto.
 

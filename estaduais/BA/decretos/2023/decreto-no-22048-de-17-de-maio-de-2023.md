@@ -41,7 +41,14 @@ D E C R E T A
 
 **REPASSE DO ICMS - COMPOSIÇÃO DO IMED**
 
-<table> 	<tbody> 		<tr> 			<td rowspan="2"> 			<p><strong>Composição do IMED</strong></p> 			</td> 			<td colspan="4"> 			<p>Ano do Repasse (t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2024</p> 			</td> 			<td> 			<p>2025</p> 			</td> 			<td> 			<p>2026</p> 			</td> 			<td> 			<p> a partir de 2027</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total IMED </p> 			</td> 			<td> 			<p>15,00%</p> 			</td> 			<td> 			<p>16,00%</p> 			</td> 			<td> 			<p>17,00%</p> 			</td> 			<td> 			<p>18,00%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Indicador de Alfabetização </p> 			</td> 			<td> 			<p>4,00%</p> 			</td> 			<td> 			<p>5,00%</p> 			</td> 			<td> 			<p>5,00%</p> 			</td> 			<td> 			<p>6,00%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Indicador IDEBA Anos Iniciais e Anos Finais</p> 			</td> 			<td> 			<p>10,00%</p> 			</td> 			<td> 			<p>10,00%</p> 			</td> 			<td> 			<p>11,00%</p> 			</td> 			<td> 			<p>11,00%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Indicador de Termo de Cooperação </p> 			</td> 			<td> 			<p>1,00%</p> 			</td> 			<td> 			<p>1,00%</p> 			</td> 			<td> 			<p>1,00%</p> 			</td> 			<td> 			<p>1,00%</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td rowspan="2"><strong>Composição do IMED</strong></td><td colspan="4">Ano do Repasse (t)</td></tr>
+<tr><td>2024</td><td>2025</td><td>2026</td><td>a partir de 2027</td></tr>
+<tr><td>Total IMED</td><td>15,00%</td><td>16,00%</td><td>17,00%</td><td>18,00%</td></tr>
+<tr><td>Indicador de Alfabetização</td><td>4,00%</td><td>5,00%</td><td>5,00%</td><td>6,00%</td></tr>
+<tr><td>Indicador IDEBA Anos Iniciais e Anos Finais</td><td>10,00%</td><td>10,00%</td><td>11,00%</td><td>11,00%</td></tr>
+<tr><td>Indicador de Termo de Cooperação</td><td>1,00%</td><td>1,00%</td><td>1,00%</td><td>1,00%</td></tr>
+</table>
 
 **Parágrafo único -** A metodologia de cálculo dos indicadores constantes deste artigo estão dispostas no Anexo Único deste Decreto.
 
@@ -83,7 +90,14 @@ O Índice de Melhoria da Educação - IMED dos Municípios baianos será obtido 
 
 **REPASSE DO ICMS - COMPOSIÇÃO DO IMED**
 
-<table> 	<tbody> 		<tr> 			<td rowspan="2"> 			<p><strong>Composição do IMED</strong></p> 			</td> 			<td colspan="4"> 			<p>Ano do Repasse (t)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2024</p> 			</td> 			<td> 			<p>2025</p> 			</td> 			<td> 			<p>2026</p> 			</td> 			<td> 			<p> a partir de 2027</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total IMED </p> 			</td> 			<td> 			<p>15,00%</p> 			</td> 			<td> 			<p>16,00%</p> 			</td> 			<td> 			<p>17,00%</p> 			</td> 			<td> 			<p>18,00%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Indicador de Alfabetização </p> 			</td> 			<td> 			<p>4,00%</p> 			</td> 			<td> 			<p>5,00%</p> 			</td> 			<td> 			<p>5,00%</p> 			</td> 			<td> 			<p>6,00%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Indicador IDEBA Anos Iniciais e Anos Finais</p> 			</td> 			<td> 			<p>10,00%</p> 			</td> 			<td> 			<p>10,00%</p> 			</td> 			<td> 			<p>11,00%</p> 			</td> 			<td> 			<p>11,00%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Indicador de Termo de Cooperação </p> 			</td> 			<td> 			<p>1,00%</p> 			</td> 			<td> 			<p>1,00%</p> 			</td> 			<td> 			<p>1,00%</p> 			</td> 			<td> 			<p>1,00%</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td rowspan="2"><strong>Composição do IMED</strong></td><td colspan="4">Ano do Repasse (t)</td></tr>
+<tr><td>2024</td><td>2025</td><td>2026</td><td>a partir de 2027</td></tr>
+<tr><td>Total IMED</td><td>15,00%</td><td>16,00%</td><td>17,00%</td><td>18,00%</td></tr>
+<tr><td>Indicador de Alfabetização</td><td>4,00%</td><td>5,00%</td><td>5,00%</td><td>6,00%</td></tr>
+<tr><td>Indicador IDEBA Anos Iniciais e Anos Finais</td><td>10,00%</td><td>10,00%</td><td>11,00%</td><td>11,00%</td></tr>
+<tr><td>Indicador de Termo de Cooperação</td><td>1,00%</td><td>1,00%</td><td>1,00%</td><td>1,00%</td></tr>
+</table>
 
 **2. Indicador de Alfabetização - IAL**
 
@@ -149,7 +163,11 @@ A taxa de participação dos estudantes do 2º (segundo) ano do Ensino Fundament
 
 Onde:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Componente</p> 			</td> 			<td> 			<p>Descrição</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Taxa de participação dos estudantes do 2º (segundo) ano do Ensino Fundamental na Avaliação Somativa Padronizada do SABE para o município j no ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Número de estudantes do 2º (segundo) ano do Ensino Fundamental que realizaram a Avaliação Somativa Padronizada do SABE no município j e ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Número de matrículas no 2º (segundo) ano do Ensino Fundamental, baseado na população de referência da avaliação para o município j no ano i.</p> 			</td> 		</tr> 	</tbody> </table>
+| Componente | Descrição |
+| --- | --- |
+|  | Taxa de participação dos estudantes do 2º (segundo) ano do Ensino Fundamental na Avaliação Somativa Padronizada do SABE para o município j no ano i. |
+|  | Número de estudantes do 2º (segundo) ano do Ensino Fundamental que realizaram a Avaliação Somativa Padronizada do SABE no município j e ano i. |
+|  | Número de matrículas no 2º (segundo) ano do Ensino Fundamental, baseado na população de referência da avaliação para o município j no ano i. |
 
 **2.2 Índice de Distribuição do Nível de Escala - INE**
 
@@ -161,11 +179,30 @@ O INE para Matemática do 2º(segundo) ano do Ensino Fundamental é dado por:
 
 Onde:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Componente</strong></p> 			</td> 			<td> 			<p>Descrição</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Índice de Distribuição do Nível de Escala de Língua Portuguesa do 2º (segundo) ano do Ensino Fundamental para o município j no ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Valores entre 0 a 2, contidos na tabela referência de nível de escala de proficiência, para cada Nível de Escala de Aprendizagem (en) da Avaliação Somativa Padronizada do SABE para Língua Portuguesa do 2º (segundo) ano do Ensino Fundamental.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Porcentagem de alunos do 2º (segundo) ano do Ensino Fundamental em cada Nível de Escala de Aprendizagem (en) em Língua Portuguesa da Avaliação Somativa Padronizada do SABE no município j no ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Índice de Distribuição do Nível de Escala de Matemática do 2º (segundo) ano do Ensino Fundamental para o município j no ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Valores entre 0 a 2, contidos na tabela referência de nível de escala de proficiência, para cada Nível de Escala de Aprendizagem (en) do SABE para Matemática do 2º (segundo) ano do Ensino Fundamental.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Porcentagem de alunos do 2º (segundo) ano do Ensino Fundamental em cada Nível de Escala de Aprendizagem (en) em Matemática do SABE no município j no ano i.</p> 			</td> 		</tr> 	</tbody> </table>
+| **Componente** | Descrição |
+| --- | --- |
+|  | Índice de Distribuição do Nível de Escala de Língua Portuguesa do 2º (segundo) ano do Ensino Fundamental para o município j no ano i. |
+|  | Valores entre 0 a 2, contidos na tabela referência de nível de escala de proficiência, para cada Nível de Escala de Aprendizagem (en) da Avaliação Somativa Padronizada do SABE para Língua Portuguesa do 2º (segundo) ano do Ensino Fundamental. |
+|  | Porcentagem de alunos do 2º (segundo) ano do Ensino Fundamental em cada Nível de Escala de Aprendizagem (en) em Língua Portuguesa da Avaliação Somativa Padronizada do SABE no município j no ano i. |
+|  | Índice de Distribuição do Nível de Escala de Matemática do 2º (segundo) ano do Ensino Fundamental para o município j no ano i. |
+|  | Valores entre 0 a 2, contidos na tabela referência de nível de escala de proficiência, para cada Nível de Escala de Aprendizagem (en) do SABE para Matemática do 2º (segundo) ano do Ensino Fundamental. |
+|  | Porcentagem de alunos do 2º (segundo) ano do Ensino Fundamental em cada Nível de Escala de Aprendizagem (en) em Matemática do SABE no município j no ano i. |
 
 A tabela abaixo detalha os valores atribuídos aos alunos de acordo com os níveis de escala de proficiência para cada competência avaliada. Os níveis de escala de proficiência do 2º ano do Ensino Fundamental são baseados nos níveis de escalas de proficiência do Sistema de Avaliação da Educação Básica - SAEB 2019 do 2º ano Ensino Fundamental com algumas adaptações.
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>2º ano do Ensino Fundamental </strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nível de Escala de Proficiência </p> 			</td> 			<td> 			<p>Proficiência em Matemática</p> 			</td> 			<td> 			<p>Valor Matemática</p> 			</td> 			<td> 			<p>Proficiência em Língua Portuguesa</p> 			</td> 			<td> 			<p>Valor Língua Portuguesa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>menor que<br> 			650</p> 			</td> 			<td> 			<p>0,00</p> 			</td> 			<td> 			<p>menor que<br> 			650</p> 			</td> 			<td> 			<p>0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>igual ou maior<br> 			que 650 e menor<br> 			que 675</p> 			</td> 			<td> 			<p>0,25</p> 			</td> 			<td> 			<p>igual ou maior<br> 			que 650 e menor<br> 			que 675</p> 			</td> 			<td> 			<p>0,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>igual ou maior a 675 e menor<br> 			que 700</p> 			</td> 			<td> 			<p>0,50</p> 			</td> 			<td> 			<p>igual ou maior a 675 e menor<br> 			que 700</p> 			</td> 			<td> 			<p>0,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>igual ou maior que 700 e menor<br> 			que 725</p> 			</td> 			<td> 			<p>0,75</p> 			</td> 			<td> 			<p>igual ou maior que 700 e menor<br> 			que 725</p> 			</td> 			<td> 			<p>0,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>igual ou maior que 725 e menor<br> 			que 750</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 			<td> 			<p>igual ou maior que 725 e menor<br> 			que 750</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>igual ou maior que 750 e menor<br> 			que 775</p> 			</td> 			<td> 			<p>1,25</p> 			</td> 			<td> 			<p>igual ou maior que 750 e menor<br> 			que 775</p> 			</td> 			<td> 			<p>1,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>igual ou maior que 775 e menor<br> 			que 800</p> 			</td> 			<td> 			<p>1,50</p> 			</td> 			<td> 			<p>igual ou maior que 775 e menor<br> 			que 800</p> 			</td> 			<td> 			<p>1,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>igual ou maior que 800 e menor<br> 			que 825</p> 			</td> 			<td> 			<p>1,75</p> 			</td> 			<td> 			<p>igual ou maior que 800 e menor<br> 			que 825</p> 			</td> 			<td> 			<p>1,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>igual ou maior a 825</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 			<td> 			<p>igual ou maior a 825</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>2º ano do Ensino Fundamental</strong></td></tr>
+<tr><td>Nível de Escala de Proficiência</td><td>Proficiência em Matemática</td><td>Valor Matemática</td><td>Proficiência em Língua Portuguesa</td><td>Valor Língua Portuguesa</td></tr>
+<tr><td>0</td><td>menor que<br>650</td><td>0,00</td><td>menor que<br>650</td><td>0,00</td></tr>
+<tr><td>1</td><td>igual ou maior<br>que 650 e menor<br>que 675</td><td>0,25</td><td>igual ou maior<br>que 650 e menor<br>que 675</td><td>0,25</td></tr>
+<tr><td>2</td><td>igual ou maior a 675 e menor<br>que 700</td><td>0,50</td><td>igual ou maior a 675 e menor<br>que 700</td><td>0,50</td></tr>
+<tr><td>3</td><td>igual ou maior que 700 e menor<br>que 725</td><td>0,75</td><td>igual ou maior que 700 e menor<br>que 725</td><td>0,75</td></tr>
+<tr><td>4</td><td>igual ou maior que 725 e menor<br>que 750</td><td>1,00</td><td>igual ou maior que 725 e menor<br>que 750</td><td>1,00</td></tr>
+<tr><td>5</td><td>igual ou maior que 750 e menor<br>que 775</td><td>1,25</td><td>igual ou maior que 750 e menor<br>que 775</td><td>1,25</td></tr>
+<tr><td>6</td><td>igual ou maior que 775 e menor<br>que 800</td><td>1,50</td><td>igual ou maior que 775 e menor<br>que 800</td><td>1,50</td></tr>
+<tr><td>7</td><td>igual ou maior que 800 e menor<br>que 825</td><td>1,75</td><td>igual ou maior que 800 e menor<br>que 825</td><td>1,75</td></tr>
+<tr><td>8</td><td>igual ou maior a 825</td><td>2,00</td><td>igual ou maior a 825</td><td>2,00</td></tr>
+</table>
 
 **2.3** Índice de Diferença Socioeconômica da Educação - IDSE
 
@@ -251,7 +288,11 @@ A taxa de participação dos estudantes do 5º (quinto) ano do Ensino Fundamenta
 
 Onde:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Componente</strong></p> 			</td> 			<td> 			<p>Descrição</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Taxa de participação dos estudantes do 5º (quinto) ano do Ensino Fundamental na Avaliação Somativa Padronizada do SABE para o município j no ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Número de estudantes do 5º (quinto) ano do Ensino Fundamental que realizaram a Avaliação Somativa Padronizada do SABE no município j e ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Número de matrículas do 5º  (quinto) ano do Ensino Fundamental, baseado na população de referência da avaliação para o município j no ano i.</p> 			</td> 		</tr> 	</tbody> </table>
+| **Componente** | Descrição |
+| --- | --- |
+|  | Taxa de participação dos estudantes do 5º (quinto) ano do Ensino Fundamental na Avaliação Somativa Padronizada do SABE para o município j no ano i. |
+|  | Número de estudantes do 5º (quinto) ano do Ensino Fundamental que realizaram a Avaliação Somativa Padronizada do SABE no município j e ano i. |
+|  | Número de matrículas do 5º (quinto) ano do Ensino Fundamental, baseado na população de referência da avaliação para o município j no ano i. |
 
 **3.1.2 IDEBA(AF) - Anos Finais**
 
@@ -281,7 +322,11 @@ A taxa de participação dos estudantes do 9º (nono) ano do Ensino Fundamental,
 
 Onde:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Componente</p> 			</td> 			<td> 			<p>Descrição</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Taxa de participação dos estudantes do 9º (nono) ano do Ensino Fundamental na Avaliação Somativa Padronizada do SABE para o município j no ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Número de estudantes do 9º (nono) ano do Ensino Fundamental que realizaram a Avaliação Somativa Padronizada do SABE no município j e ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Número de matrículas no 9º (nono) ano do Ensino Fundamental, baseado na população de referência da avaliação para o município j no ano i.</p> 			</td> 		</tr> 	</tbody> </table>
+| Componente | Descrição |
+| --- | --- |
+|  | Taxa de participação dos estudantes do 9º (nono) ano do Ensino Fundamental na Avaliação Somativa Padronizada do SABE para o município j no ano i. |
+|  | Número de estudantes do 9º (nono) ano do Ensino Fundamental que realizaram a Avaliação Somativa Padronizada do SABE no município j e ano i. |
+|  | Número de matrículas no 9º (nono) ano do Ensino Fundamental, baseado na população de referência da avaliação para o município j no ano i. |
 
 **3.2** Índice de Distribuição do Nível de Escala - INE
 
@@ -297,13 +342,35 @@ O INE para Matemática do 5º ano do Ensino Fundamental é dado por:
 
 Onde:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Componente</strong></p> 			</td> 			<td> 			<p>Descrição</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Índice de Distribuição do Nível de Escala de Língua Portuguesa do 5º ano do Ensino Fundamental para o município j no ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Valores entre 0 a 2, contidos na tabela referência de nível de escala de proficiência, para cada um dos 10 Níveis de Escala de Aprendizagem (en) do SABE para Língua Portuguesa do 5º ano do Ensino Fundamental.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Porcentagem de alunos do 5º ano do Ensino Fundamental em cada Nível de Escala de Aprendizagem (en) em Língua Portuguesa do SABE no município j no ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Índice de Distribuição do Nível de Escala de Matemática do 5º ano do Ensino Fundamental para o município j no ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Valores entre 0 a 2, contidos na tabela referência de nível de escala de proficiência, para cada um dos 11 Níveis de Escala de Aprendizagem (en) do SABE para Matemática do 5º ano do Ensino Fundamental.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Porcentagem de alunos do 5º ano do Ensino Fundamental em cada Nível de Escala de Aprendizagem (en) em Matemática do SABE no município j no ano i.</p> 			</td> 		</tr> 	</tbody> </table>
+| **Componente** | Descrição |
+| --- | --- |
+|  | Índice de Distribuição do Nível de Escala de Língua Portuguesa do 5º ano do Ensino Fundamental para o município j no ano i. |
+|  | Valores entre 0 a 2, contidos na tabela referência de nível de escala de proficiência, para cada um dos 10 Níveis de Escala de Aprendizagem (en) do SABE para Língua Portuguesa do 5º ano do Ensino Fundamental. |
+|  | Porcentagem de alunos do 5º ano do Ensino Fundamental em cada Nível de Escala de Aprendizagem (en) em Língua Portuguesa do SABE no município j no ano i. |
+|  | Índice de Distribuição do Nível de Escala de Matemática do 5º ano do Ensino Fundamental para o município j no ano i. |
+|  | Valores entre 0 a 2, contidos na tabela referência de nível de escala de proficiência, para cada um dos 11 Níveis de Escala de Aprendizagem (en) do SABE para Matemática do 5º ano do Ensino Fundamental. |
+|  | Porcentagem de alunos do 5º ano do Ensino Fundamental em cada Nível de Escala de Aprendizagem (en) em Matemática do SABE no município j no ano i. |
 
 A tabela abaixo detalha os valores atribuídos aos alunos de acordo com os níveis de escala de proficiência para cada competência e etapa de ensino avaliada.
 
 A tabela referente aos níveis de escala de proficiência do 5º ano do Ensino Fundamental será baseada nos níveis de escalas de proficiência do Sistema de Avaliação da Educação Básica - SAEB 2019 do 5º ano do Ensino Fundamental com algumas adaptações.
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>5º ano do Ensino Fundamental </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nível de Escala de Proficiência </p> 			</td> 			<td> 			<p>Proficiência em Matemática</p> 			</td> 			<td> 			<p>Valor Matemática</p> 			</td> 			<td> 			<p>Proficiência em Língua Portuguesa</p> 			</td> 			<td> 			<p>Valor Língua Portuguesa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>menor que 125</p> 			</td> 			<td> 			<p>0,00</p> 			</td> 			<td> 			<p>menor que 125</p> 			</td> 			<td> 			<p>0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>igual ou maior que 125 e menor que 150</p> 			</td> 			<td> 			<p>0,18</p> 			</td> 			<td> 			<p>igual ou maior que 125 e menor que 150</p> 			</td> 			<td> 			<p>0,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>igual ou maior que 150 e menor que 175</p> 			</td> 			<td> 			<p>0,36</p> 			</td> 			<td> 			<p>igual ou maior que 150 e menor que 175</p> 			</td> 			<td> 			<p>0,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>igual ou maior que 175 e menor que 200</p> 			</td> 			<td> 			<p>0,54</p> 			</td> 			<td> 			<p>igual ou maior que 175 e menor que 200</p> 			</td> 			<td> 			<p>0,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>igual ou maior que 200 e menor que 225</p> 			</td> 			<td> 			<p>0,73</p> 			</td> 			<td> 			<p>igual ou maior que 200 e menor que 225</p> 			</td> 			<td> 			<p>0,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>igual ou maior que 225 e menor que 250</p> 			</td> 			<td> 			<p>0,91</p> 			</td> 			<td> 			<p>igual ou maior que 225 e menor que 250</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>igual ou maior que 250 e menor que 275</p> 			</td> 			<td> 			<p> 1,09</p> 			</td> 			<td> 			<p>igual ou maior que 250 e menor que 275</p> 			</td> 			<td> 			<p> 1,20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>igual ou maior que 275 e menor que 300</p> 			</td> 			<td> 			<p>1,27</p> 			</td> 			<td> 			<p>igual ou maior que 275 e menor que 300</p> 			</td> 			<td> 			<p>1,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>igual ou maior que 300 e menor que 325</p> 			</td> 			<td> 			<p>1,45</p> 			</td> 			<td> 			<p>igual ou maior que 300 e menor que 325</p> 			</td> 			<td> 			<p>1,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>igual ou maior que 325 e menor que 350</p> 			</td> 			<td> 			<p>1,63</p> 			</td> 			<td> 			<p>igual ou maior que 325 e menor que 350</p> 			</td> 			<td> 			<p>1,80</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>igual ou maior que 350 e menor que 375</p> 			</td> 			<td> 			<p>1,82</p> 			</td> 			<td> 			<p>igual ou maior a 350</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>igual ou maior a 375</p> 			</td> 			<td> 			<p>2, 00</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">5º ano do Ensino Fundamental</td></tr>
+<tr><td>Nível de Escala de Proficiência</td><td>Proficiência em Matemática</td><td>Valor Matemática</td><td>Proficiência em Língua Portuguesa</td><td>Valor Língua Portuguesa</td></tr>
+<tr><td>0</td><td>menor que 125</td><td>0,00</td><td>menor que 125</td><td>0,00</td></tr>
+<tr><td>1</td><td>igual ou maior que 125 e menor que 150</td><td>0,18</td><td>igual ou maior que 125 e menor que 150</td><td>0,20</td></tr>
+<tr><td>2</td><td>igual ou maior que 150 e menor que 175</td><td>0,36</td><td>igual ou maior que 150 e menor que 175</td><td>0,40</td></tr>
+<tr><td>3</td><td>igual ou maior que 175 e menor que 200</td><td>0,54</td><td>igual ou maior que 175 e menor que 200</td><td>0,60</td></tr>
+<tr><td>4</td><td>igual ou maior que 200 e menor que 225</td><td>0,73</td><td>igual ou maior que 200 e menor que 225</td><td>0,80</td></tr>
+<tr><td>5</td><td>igual ou maior que 225 e menor que 250</td><td>0,91</td><td>igual ou maior que 225 e menor que 250</td><td>1,00</td></tr>
+<tr><td>6</td><td>igual ou maior que 250 e menor que 275</td><td>1,09</td><td>igual ou maior que 250 e menor que 275</td><td>1,20</td></tr>
+<tr><td>7</td><td>igual ou maior que 275 e menor que 300</td><td>1,27</td><td>igual ou maior que 275 e menor que 300</td><td>1,40</td></tr>
+<tr><td>8</td><td>igual ou maior que 300 e menor que 325</td><td>1,45</td><td>igual ou maior que 300 e menor que 325</td><td>1,60</td></tr>
+<tr><td>9</td><td>igual ou maior que 325 e menor que 350</td><td>1,63</td><td>igual ou maior que 325 e menor que 350</td><td>1,80</td></tr>
+<tr><td>10</td><td>igual ou maior que 350 e menor que 375</td><td>1,82</td><td>igual ou maior a 350</td><td>2,00</td></tr>
+<tr><td>11</td><td>igual ou maior a 375</td><td>2, 00</td><td></td><td></td></tr>
+</table>
 
 **3.2.2 INE (AF) - Anos Finais**
 
@@ -315,11 +382,31 @@ O INE para Matemática do 9º ano do Ensino Fundamental é dado por:
 
 Onde:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Componente</strong></p> 			</td> 			<td> 			<p>Descrição</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Índice de Distribuição do Nível de Escala de Língua Portuguesa do 9º ano do Ensino Fundamental para o município j no ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Valores entre 0 a 2, contidos na tabela referência de nível de escala de proficiência, para cada um dos 8 Níveis de Escala de Aprendizagem (en) do SABE para Língua Portuguesa do 9º ano do Ensino Fundamental.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Porcentagem de alunos do 9º ano do Ensino Fundamental em cada Nível de Escala de Aprendizagem (en) em Língua Portuguesa do SABE no município j no ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Índice de Distribuição do Nível de Escala de Matemática do 9º ano do Ensino Fundamental para o município j no ano i.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Valores entre 0 a 2, contidos na tabela referência de nível de escala de proficiência, para cada um dos 9 Níveis de Escala de Aprendizagem (en) do SABE para Matemática do 5º ano do Ensino Fundamental.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Porcentagem de alunos do 5º ano do Ensino Fundamental em cada Nível de Escala de Aprendizagem (en) em Matemática do SABE no município j no ano i.</p> 			</td> 		</tr> 	</tbody> </table>
+| **Componente** | Descrição |
+| --- | --- |
+|  | Índice de Distribuição do Nível de Escala de Língua Portuguesa do 9º ano do Ensino Fundamental para o município j no ano i. |
+|  | Valores entre 0 a 2, contidos na tabela referência de nível de escala de proficiência, para cada um dos 8 Níveis de Escala de Aprendizagem (en) do SABE para Língua Portuguesa do 9º ano do Ensino Fundamental. |
+|  | Porcentagem de alunos do 9º ano do Ensino Fundamental em cada Nível de Escala de Aprendizagem (en) em Língua Portuguesa do SABE no município j no ano i. |
+|  | Índice de Distribuição do Nível de Escala de Matemática do 9º ano do Ensino Fundamental para o município j no ano i. |
+|  | Valores entre 0 a 2, contidos na tabela referência de nível de escala de proficiência, para cada um dos 9 Níveis de Escala de Aprendizagem (en) do SABE para Matemática do 5º ano do Ensino Fundamental. |
+|  | Porcentagem de alunos do 5º ano do Ensino Fundamental em cada Nível de Escala de Aprendizagem (en) em Matemática do SABE no município j no ano i. |
 
 A tabela abaixo detalha os valores atribuídos aos alunos de acordo com os níveis de escala de proficiência para cada competência e etapa de ensino avaliada. A tabela referente aos níveis de escala de proficiência do 9º ano será a transcrição da tabela dos níveis de escalas de proficiência do Sistema de Avaliação da Educação Básica - SAEB 2019 do 9º ano do Ensino Fundamental.
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>9º ano do Ensino Fundamental </strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nível de Escala de Proficiência </p> 			</td> 			<td> 			<p>Proficiência em Matemática</p> 			</td> 			<td> 			<p>Valor Matemática</p> 			</td> 			<td> 			<p>Proficiência em Língua Portuguesa</p> 			</td> 			<td> 			<p>Valor Língua Portuguesa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>menor que 200</p> 			</td> 			<td> 			<p>0,00</p> 			</td> 			<td> 			<p>menor que 200</p> 			</td> 			<td> 			<p>0,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>igual ou maior que 200 e menor que 225</p> 			</td> 			<td> 			<p>0,22</p> 			</td> 			<td> 			<p>igual ou maior que 200 e menor que 225</p> 			</td> 			<td> 			<p>0,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>igual ou maior que 225 e menor que 250</p> 			</td> 			<td> 			<p>0,44</p> 			</td> 			<td> 			<p>igual ou maior que 225 e menor que 250</p> 			</td> 			<td> 			<p>0,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>igual ou maior que 250 e menor que 275</p> 			</td> 			<td> 			<p>0,66</p> 			</td> 			<td> 			<p>igual ou maior que 250 e menor que 275</p> 			</td> 			<td> 			<p>0,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>igual ou maior que 275 e menor que 300</p> 			</td> 			<td> 			<p>0,88</p> 			</td> 			<td> 			<p>igual ou maior que 275 e menor que 300</p> 			</td> 			<td> 			<p>1,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>igual ou maior que 300 e menor que 325</p> 			</td> 			<td> 			<p>1,11</p> 			</td> 			<td> 			<p>igual ou maior que 300 e menor que 325</p> 			</td> 			<td> 			<p>1,25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>igual ou maior que 325 e menor que 350</p> 			</td> 			<td> 			<p>1,33</p> 			</td> 			<td> 			<p>igual ou maior que 325 e menor que 350</p> 			</td> 			<td> 			<p>1,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>igual ou maior que 350 e menor que 375</p> 			</td> 			<td> 			<p>1,55</p> 			</td> 			<td> 			<p>igual ou maior que 350 e menor que 375</p> 			</td> 			<td> 			<p>1,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>igual ou maior que 375 e menor que 400</p> 			</td> 			<td> 			<p>1,77</p> 			</td> 			<td> 			<p>igual ou maior a 375</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>igual ou maior a 400</p> 			</td> 			<td> 			<p>2,00</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>9º ano do Ensino Fundamental</strong></td></tr>
+<tr><td>Nível de Escala de Proficiência</td><td>Proficiência em Matemática</td><td>Valor Matemática</td><td>Proficiência em Língua Portuguesa</td><td>Valor Língua Portuguesa</td></tr>
+<tr><td>0</td><td>menor que 200</td><td>0,00</td><td>menor que 200</td><td>0,00</td></tr>
+<tr><td>1</td><td>igual ou maior que 200 e menor que 225</td><td>0,22</td><td>igual ou maior que 200 e menor que 225</td><td>0,25</td></tr>
+<tr><td>2</td><td>igual ou maior que 225 e menor que 250</td><td>0,44</td><td>igual ou maior que 225 e menor que 250</td><td>0,50</td></tr>
+<tr><td>3</td><td>igual ou maior que 250 e menor que 275</td><td>0,66</td><td>igual ou maior que 250 e menor que 275</td><td>0,75</td></tr>
+<tr><td>4</td><td>igual ou maior que 275 e menor que 300</td><td>0,88</td><td>igual ou maior que 275 e menor que 300</td><td>1,00</td></tr>
+<tr><td>5</td><td>igual ou maior que 300 e menor que 325</td><td>1,11</td><td>igual ou maior que 300 e menor que 325</td><td>1,25</td></tr>
+<tr><td>6</td><td>igual ou maior que 325 e menor que 350</td><td>1,33</td><td>igual ou maior que 325 e menor que 350</td><td>1,50</td></tr>
+<tr><td>7</td><td>igual ou maior que 350 e menor que 375</td><td>1,55</td><td>igual ou maior que 350 e menor que 375</td><td>1,75</td></tr>
+<tr><td>8</td><td>igual ou maior que 375 e menor que 400</td><td>1,77</td><td>igual ou maior a 375</td><td>2,00</td></tr>
+<tr><td>9</td><td>igual ou maior a 400</td><td>2,00</td><td></td><td></td></tr>
+</table>
 
 **3.3 Índice de Diferença Socioeconômica da Educação - IDSE**
 
@@ -329,7 +416,12 @@ O IDSE(EF) do Ensino Fundamental é a razão da média da proficiência padroniz
 
 Onde:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Componente</strong></p> 			</td> 			<td> 			<p>Descrição</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>média da proficiência padronizada 5º (quinto) ano do grupo A (grupo correspondente àqueles que apresentam índices menores ao 1º quartil do Índice Socioeconômico - INSE do município j no ano i).</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>média da proficiência padronizada 9º (nono) ano do grupo A (grupo correspondente àqueles que apresentam índices menores ao 1º quartil do Índice Socioeconômico - INSE do município j no ano i).</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>média da proficiência padronizada 5º (quinto) ano do grupo B (grupo correspondente àqueles que apresentam índices maiores que 3º quartil do Índice Socioeconômico - INSE do município j no ano i).</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>média da proficiência padronizada 9º (nono) ano do grupo B (grupo correspondente àqueles que apresentam índices maiores que 3º quartil do Índice Socioeconômico - INSE do município j no ano i).</p> 			</td> 		</tr> 	</tbody> </table>
+| **Componente** | Descrição |
+| --- | --- |
+|  | média da proficiência padronizada 5º (quinto) ano do grupo A (grupo correspondente àqueles que apresentam índices menores ao 1º quartil do Índice Socioeconômico - INSE do município j no ano i). |
+|  | média da proficiência padronizada 9º (nono) ano do grupo A (grupo correspondente àqueles que apresentam índices menores ao 1º quartil do Índice Socioeconômico - INSE do município j no ano i). |
+|  | média da proficiência padronizada 5º (quinto) ano do grupo B (grupo correspondente àqueles que apresentam índices maiores que 3º quartil do Índice Socioeconômico - INSE do município j no ano i). |
+|  | média da proficiência padronizada 9º (nono) ano do grupo B (grupo correspondente àqueles que apresentam índices maiores que 3º quartil do Índice Socioeconômico - INSE do município j no ano i). |
 
 O Índice Socioeconômico - INSE é calculado a partir das respostas dos estudantes aos questionários contextuais do SABE, aplicados anualmente. O INSE tem como objetivo sintetizar as condições econômicas e sociais do estudante e do público que frequenta uma determinada unidade escolar.
 
@@ -357,6 +449,9 @@ O Indicador do Termo de Cooperação de determinado município baiano *j*, em de
 
 Em que assume valor 0 ou 1 :
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Denominação</strong></p> 			</td> 			<td> 			<p>Valor</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Adesão ao Termo de Cooperação entre município e o estado.</p> 			</td> 			<td> 			<p><strong>  = 1</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Se o município não atender condicionalidade </p> 			</td> 			<td> 			<p><strong>  = 0</strong></p> 			</td> 		</tr> 	</tbody> </table>
+| **Denominação** | Valor |
+| --- | --- |
+| Adesão ao Termo de Cooperação entre município e o estado. | **= 1** |
+| Se o município não atender condicionalidade | **= 0** |
 
 Número de matrículas do 1º (primeiro) ano ao 9º (nono) ano do Ensino Fundamental no município *j* e ano *i*, conforme Censo Escolar da Educação Básica.

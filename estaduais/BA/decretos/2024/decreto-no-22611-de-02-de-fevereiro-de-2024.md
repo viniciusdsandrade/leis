@@ -43,4 +43,12 @@ Sérgio Luís Lacerda Brito
 
 Secretário de Infraestrutura
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			FAIXA: LEITO DE ANODOS DO SISTEMA DE PROTEÇÃO CATÓDICA</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>VÉRTICES</p> 			</td> 			<td colspan="2"> 			<p>COORDENADAS UTM</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E</p> 			</td> 			<td> 			<p>N</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-1</p> 			</td> 			<td> 			<p>329.473,686</p> 			</td> 			<td> 			<p>8.504.393,333</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-2</p> 			</td> 			<td> 			<p>329.632,979</p> 			</td> 			<td> 			<p>8.504.540,126</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-3</p> 			</td> 			<td> 			<p>329.639,767</p> 			</td> 			<td> 			<p>8.504.532,783</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V-4</p> 			</td> 			<td> 			<p>329.483,112</p> 			</td> 			<td> 			<p>8.504.388,415</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>FAIXA: LEITO DE ANODOS DO SISTEMA DE PROTEÇÃO CATÓDICA</td></tr>
+<tr><td rowspan="2">VÉRTICES</td><td colspan="2">COORDENADAS UTM</td></tr>
+<tr><td>E</td><td>N</td></tr>
+<tr><td>V-1</td><td>329.473,686</td><td>8.504.393,333</td></tr>
+<tr><td>V-2</td><td>329.632,979</td><td>8.504.540,126</td></tr>
+<tr><td>V-3</td><td>329.639,767</td><td>8.504.532,783</td></tr>
+<tr><td>V-4</td><td>329.483,112</td><td>8.504.388,415</td></tr>
+</table>

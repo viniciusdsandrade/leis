@@ -42,4 +42,13 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="7"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br> MUNICÍPIO: IPUPIARA<br> LOCALIDADE: CARRAPICHO DE APARÍCIO<br> ÁREA: 73,52m²<br> PERÍMETRO: 75.519m</p> </td> </tr> <tr> <td> <p>SEG</p> </td> <td> <p>UTM X1</p> </td> <td> <p>UTM Y1</p> </td> <td> <p>UTM X2</p> </td> <td> <p>UTM Y2</p> </td> <td> <p>Distância</p> </td> <td> <p>Azimute</p> </td> </tr> <tr> <td> <p>01--02</p> </td> <td> <p>755287,19</p> </td> <td> <p>8697950,04</p> </td> <td> <p>755288,2</p> </td> <td> <p>8697973,28</p> </td> <td> <p>23,26</p> </td> <td> <p>229"22'</p> </td> </tr> <tr> <td> <p>02--03</p> </td> <td> <p>755288,2</p> </td> <td> <p>8697973,28</p> </td> <td> <p>755295</p> </td> <td> <p>8697985,49</p> </td> <td> <p>13,97</p> </td> <td> <p>2907"50'</p> </td> </tr> <tr> <td> <p>03--04</p> </td> <td> <p>755295</p> </td> <td> <p>8697985,49</p> </td> <td> <p>755296,75</p> </td> <td> <p>8697984,51</p> </td> <td> <p>2</p> </td> <td> <p>11907"50'</p> </td> </tr> <tr> <td> <p>04--05</p> </td> <td> <p>755296,75</p> </td> <td> <p>8697984,51</p> </td> <td> <p>755290,18</p> </td> <td> <p>8697972,72</p> </td> <td> <p>13,5</p> </td> <td> <p>20907"50'</p> </td> </tr> <tr> <td> <p>05--06</p> </td> <td> <p>755290,18</p> </td> <td> <p>8697972,72</p> </td> <td> <p>755289,19</p> </td> <td> <p>8697949,96</p> </td> <td> <p>22,79</p> </td> <td> <p>18229"22'</p> </td> </tr> <tr> <td> <p>06--01</p> </td> <td> <p>755289,19</p> </td> <td> <p>8697949,96</p> </td> <td> <p>755287,19</p> </td> <td> <p>8697950,04</p> </td> <td> <p>2</p> </td> <td> <p>27229"22'</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="7"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: ADUTORA/REDE DE DISTRIBUIÇÃO<br>MUNICÍPIO: IPUPIARA<br>LOCALIDADE: CARRAPICHO DE APARÍCIO<br>ÁREA: 73,52m²<br>PERÍMETRO: 75.519m</td></tr>
+<tr><td>SEG</td><td>UTM X1</td><td>UTM Y1</td><td>UTM X2</td><td>UTM Y2</td><td>Distância</td><td>Azimute</td></tr>
+<tr><td>01--02</td><td>755287,19</td><td>8697950,04</td><td>755288,2</td><td>8697973,28</td><td>23,26</td><td>229"22'</td></tr>
+<tr><td>02--03</td><td>755288,2</td><td>8697973,28</td><td>755295</td><td>8697985,49</td><td>13,97</td><td>2907"50'</td></tr>
+<tr><td>03--04</td><td>755295</td><td>8697985,49</td><td>755296,75</td><td>8697984,51</td><td>2</td><td>11907"50'</td></tr>
+<tr><td>04--05</td><td>755296,75</td><td>8697984,51</td><td>755290,18</td><td>8697972,72</td><td>13,5</td><td>20907"50'</td></tr>
+<tr><td>05--06</td><td>755290,18</td><td>8697972,72</td><td>755289,19</td><td>8697949,96</td><td>22,79</td><td>18229"22'</td></tr>
+<tr><td>06--01</td><td>755289,19</td><td>8697949,96</td><td>755287,19</td><td>8697950,04</td><td>2</td><td>27229"22'</td></tr>
+</table>

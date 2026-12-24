@@ -40,4 +40,22 @@ Francisco de Souza Andrade Netto
 
 Secretário da Segurança Pública
 
-<table>  <tr>   <td>   <p>/#DEC_2_911_Anexo_I#/ANEXO I   ÁREA DE ATUAÇÃO DA 26ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS   INTEGRAM</p>   </td>  </tr>  <tr>   <td>   <p>26ª Circunscrição Regional de Trânsito - 26ª CIRETRAN   SEDE: Cidade de Conceição do Coité</p>   </td>  </tr>  <tr>   <td>   <p>1ª Região de Trânsito - RETRAN 01/26   SEDE: Cidade de Conceição do Coité   MUNICÍPIO DE: Retirolândia</p>   </td>  </tr>  <tr>   <td>   <p>2ª Região de Trânsito - RETRAN 02/26   SEDE: Cidade de Serrinha   MUNICÍPIOS DE: Araci                                      Barrocas                                      Biritinga                                      Lamarão                                      Teofilândia</p>   </td>  </tr>  <tr>   <td>   <p>3ª Região de Trânsito - RETRAN 03/26   SEDE: Cidade de Riachão do Jacuípe   MUNICÍPIO DE: Capela do Alto Alegre                                  Gavião                                  Ichu                                  Nova   Fátima                                  Pé de   Serra</p>   </td>  </tr>  <tr>   <td>   <p>4ª Região de Trânsito - RETRAN 04/26   SEDE: Cidade de Valente</p>   </td>  </tr>  <tr>   <td>   <p>5ª Região de Trânsito - RETRAN 05/26   SEDE: Cidade de Santa Luz</p>   </td>  </tr>  <tr>   <td>   <p>6ª Região de Trânsito - RETRAN 06/26   SEDE: Cidade de Queimadas</p>   </td>  </tr>  <tr>   <td>   <p>7ª Região de Trânsito - RETRAN 07/26   SEDE: Cidade de São Domingos</p>   </td>  </tr>  <tr>   <td>   <p>8ª Região de Trânsito - RETRAN 08/26   SEDE: Cidade de Cansanção</p>   </td>  </tr> </table>
+/#DEC\_2\_911\_Anexo\_I#/ANEXO I ÁREA DE ATUAÇÃO DA 26ª CIRETRAN E DAS REGIÕES DE TRÂNSITO - RETRAN'S, QUE AS INTEGRAM
+
+26ª Circunscrição Regional de Trânsito - 26ª CIRETRAN SEDE: Cidade de Conceição do Coité
+
+1ª Região de Trânsito - RETRAN 01/26 SEDE: Cidade de Conceição do Coité MUNICÍPIO DE: Retirolândia
+
+2ª Região de Trânsito - RETRAN 02/26 SEDE: Cidade de Serrinha MUNICÍPIOS DE: Araci Barrocas Biritinga Lamarão Teofilândia
+
+3ª Região de Trânsito - RETRAN 03/26 SEDE: Cidade de Riachão do Jacuípe MUNICÍPIO DE: Capela do Alto Alegre Gavião Ichu Nova Fátima Pé de Serra
+
+4ª Região de Trânsito - RETRAN 04/26 SEDE: Cidade de Valente
+
+5ª Região de Trânsito - RETRAN 05/26 SEDE: Cidade de Santa Luz
+
+6ª Região de Trânsito - RETRAN 06/26 SEDE: Cidade de Queimadas
+
+7ª Região de Trânsito - RETRAN 07/26 SEDE: Cidade de São Domingos
+
+8ª Região de Trânsito - RETRAN 08/26 SEDE: Cidade de Cansanção

@@ -48,7 +48,12 @@ Secretário do Meio Ambiente
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>360609,5</p>   </td>   <td>   <p>8067180,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>360602,5</p>   </td>   <td>   <p>8067180,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>360602,5</p>   </td>   <td>   <p>8067173,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>360609,5</p>   </td>   <td>   <p>8067173,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 360609,5 | 8067180,5 | 7,00m | 90º |
+| M 02 | 360602,5 | 8067180,5 | 7,00m | 180º |
+| M 03 | 360602,5 | 8067173,5 | 7,00m | 270º |
+| M 04 | 360609,5 | 8067173,5 | 7,00m | 360º |
 
 ## ANEXO II — LAJEDÃO - COLHER DE PAU
 
@@ -56,7 +61,12 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>362341,5</p>   </td>   <td>   <p>8059267,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>362334,5</p>   </td>   <td>   <p>8059267,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>362334,5</p>   </td>   <td>   <p>8059260,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>362341,5</p>   </td>   <td>   <p>8059260,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 362341,5 | 8059267,5 | 7,00m | 90º |
+| M 02 | 362334,5 | 8059267,5 | 7,00m | 180º |
+| M 03 | 362334,5 | 8059260,5 | 7,00m | 270º |
+| M 04 | 362341,5 | 8059260,5 | 7,00m | 360º |
 
 ## ANEXO III — LAJEDÃO - PASSOS
 
@@ -64,4 +74,9 @@ POÇO
 
 POÇO
 
-<table>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>360632,5</p>   </td>   <td>   <p>8056080,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>360625,5</p>   </td>   <td>   <p>8056080,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>360625,5</p>   </td>   <td>   <p>8056073,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>360632,5</p>   </td>   <td>   <p>8056073,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+| PONTOS | E | N | DISTÂNCIA | AZIMUTES |
+| --- | --- | --- | --- | --- |
+| M 01 | 360632,5 | 8056080,5 | 7,00m | 90º |
+| M 02 | 360625,5 | 8056080,5 | 7,00m | 180º |
+| M 03 | 360625,5 | 8056073,5 | 7,00m | 270º |
+| M 04 | 360632,5 | 8056073,5 | 7,00m | 360º |

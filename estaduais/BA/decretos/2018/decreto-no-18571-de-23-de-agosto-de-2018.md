@@ -106,4 +106,5 @@ PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 23 de agosto de 2018.
 
 ***RUI COSTA* *Governador***
 
-<table> <tbody> <tr> <td> <p>Carlos Mello<br> Secretário da Casa Civil em exercício</p> </td> <td> <p>Manoel Vitório da Silva Filho<br> Secretário da Fazenda</p> </td> </tr> </tbody> </table>
+| Carlos Mello<br>Secretário da Casa Civil em exercício | Manoel Vitório da Silva Filho<br>Secretário da Fazenda |
+| --- | --- |

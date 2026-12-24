@@ -42,6 +42,22 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO I<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			IMÓVEL: ELEVATÓRIA<br> 			MUNICÍPIO: PALMEIRAS<br> 			LOCALIDADE: CARRASCO<br> 			DATUM: WGS-84<br> 			MERIDIANO CENTRAL: 39º00"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M01</p> 			</td> 			<td> 			<p>M02</p> 			</td> 			<td> 			<p>8625648,23</p> 			</td> 			<td> 			<p>228188,12</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M02</p> 			</td> 			<td> 			<p>M03</p> 			</td> 			<td> 			<p>8625648,23</p> 			</td> 			<td> 			<p>228195,12</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M03</p> 			</td> 			<td> 			<p>M04</p> 			</td> 			<td> 			<p>8625641,23</p> 			</td> 			<td> 			<p>228195,12</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M04</p> 			</td> 			<td> 			<p>MOI</p> 			</td> 			<td> 			<p>8625641,23</p> 			</td> 			<td> 			<p>228188,12</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro = 28,00m<br> 			Área total = 49,00m² - 0,00490ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: ELEVATÓRIA<br>MUNICÍPIO: PALMEIRAS<br>LOCALIDADE: CARRASCO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8625648,23</td><td>228188,12</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8625648,23</td><td>228195,12</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8625641,23</td><td>228195,12</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>MOI</td><td>8625641,23</td><td>228188,12</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO II<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			IMÓVEL: RESERVATÓRIO<br> 			MUNICÍPIO: PALMEIRAS<br> 			LOCALIDADE: CARRASCO<br> 			DATUM: WGS-84<br> 			MERIDIANO CENTRAL: 39º00"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M01</p> 			</td> 			<td> 			<p>M02</p> 			</td> 			<td> 			<p>8625629,79</p> 			</td> 			<td> 			<p>228587,75</p> 			</td> 			<td> 			<p>90°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M02</p> 			</td> 			<td> 			<p>M03</p> 			</td> 			<td> 			<p>8625629,79</p> 			</td> 			<td> 			<p>228594,75</p> 			</td> 			<td> 			<p>180°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M03</p> 			</td> 			<td> 			<p>M04</p> 			</td> 			<td> 			<p>8625622,79</p> 			</td> 			<td> 			<p>228594,75</p> 			</td> 			<td> 			<p>270°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>M04</p> 			</td> 			<td> 			<p>MOI</p> 			</td> 			<td> 			<p>8625622,79</p> 			</td> 			<td> 			<p>228587,75</p> 			</td> 			<td> 			<p>360°00'00"</p> 			</td> 			<td> 			<p>7,00m</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro = 28,00m<br> 			Área total = 49,00m² - 0,00490ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO<br>MUNICÍPIO: PALMEIRAS<br>LOCALIDADE: CARRASCO<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39º00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8625629,79</td><td>228587,75</td><td>90°00'00"</td><td>7,00m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8625629,79</td><td>228594,75</td><td>180°00'00"</td><td>7,00m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8625622,79</td><td>228594,75</td><td>270°00'00"</td><td>7,00m</td></tr>
+<tr><td>M04</td><td>MOI</td><td>8625622,79</td><td>228587,75</td><td>360°00'00"</td><td>7,00m</td></tr>
+<tr><td colspan="6">Perímetro = 28,00m<br>Área total = 49,00m² - 0,00490ha</td></tr>
+</table>

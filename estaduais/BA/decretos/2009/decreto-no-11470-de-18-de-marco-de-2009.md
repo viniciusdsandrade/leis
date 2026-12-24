@@ -28,7 +28,8 @@ I - o inciso V do caput do art. 87:
 
 II - o seguinte item do Anexo 5-A:
 
-<table> <tbody> <tr> <td> <p>8471</p> </td> <td> <p>Máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada e máquinas para processamento desses dados, não especificadas nem compreendidas em outras posições, exceto computadores e notebooks dos códigos NCM 8471.30.12, 8471.30.19 e 8471.50.10</p> </td> </tr> </tbody> </table>
+| 8471 | Máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada e máquinas para processamento desses dados, não especificadas nem compreendidas em outras posições, exceto computadores e notebooks dos códigos NCM 8471.30.12, 8471.30.19 e 8471.50.10 |
+| --- | --- |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, os seguintes dispositivos, produzindo efeitos a partir de 1º de abril de 2009:
 

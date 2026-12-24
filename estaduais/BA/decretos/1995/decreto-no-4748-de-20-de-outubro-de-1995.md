@@ -22,7 +22,33 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados, nas Secretarias do Estado, na forma abaixo indicada, os custos das seguintes atividades:
 
-<table>  <tr>   <td>   <p>UNI. ORÇ.</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR DO ACRÉSC. R$1,00</p>   </td>   <td>   <p>VALOR DA     REDUÇÃO     R$1,00</p>   </td>  </tr>  <tr>   <td>   <p>09.02</p>   </td>   <td>   <p>03070212.004</p>   </td>   <td>   <p>3.1.90.08</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>17.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>16.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>34.000</p>   </td>  </tr>  <tr>   <td>   <p>11.02</p>   </td>   <td>   <p>08421882.337</p>   </td>   <td>   <p>3.1.90.08</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>31.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.347.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.378.000</p>   </td>  </tr>  <tr>   <td>   <p>13.02</p>   </td>   <td>   <p>03070212.004</p>   </td>   <td>   <p>3.1.90.08</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.964.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.972.000</p>   </td>  </tr>  <tr>   <td>   <p>16.02</p>   </td>   <td>   <p>02070212.004</p>   </td>   <td>   <p>3.1.90.08</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>3.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>33.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>36.000</p>   </td>  </tr>  <tr>   <td>   <p>19.02</p>   </td>   <td>   <p>13070212.004</p>   </td>   <td>   <p>3.1.90.08</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>16.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>225.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>241.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>15824952.005</p>   </td>   <td>   <p>3.1.90.03</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>4.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.01</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>6.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>13070212.675</p>   </td>   <td>   <p>3.1.90.08</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>17.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.09</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>425.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.11</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.746.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.16</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.630.000</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.1.90.13</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.818.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>10.485.000</p>   </td>   <td>   <p>10.485.000</p>   </td>  </tr> </table>
+| UNI. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR DO ACRÉSC. R$1,00 | VALOR DA REDUÇÃO R$1,00 |
+| --- | --- | --- | --- | --- | --- |
+| 09.02 | 03070212.004 | 3.1.90.08 | 00 | 1.000 |  |
+|  |  | 3.1.90.09 | 00 | 17.000 |  |
+|  |  | 3.1.90.16 | 00 | 16.000 |  |
+|  |  | 3.1.90.13 | 00 |  | 34.000 |
+| 11.02 | 08421882.337 | 3.1.90.08 | 00 | 31.000 |  |
+|  |  | 3.1.90.09 | 00 | 2.347.000 |  |
+|  |  | 3.1.90.16 | 00 |  | 2.378.000 |
+| 13.02 | 03070212.004 | 3.1.90.08 | 00 | 8.000 |  |
+|  |  | 3.1.90.13 | 00 | 2.964.000 |  |
+|  |  | 3.1.90.16 | 00 |  | 2.972.000 |
+| 16.02 | 02070212.004 | 3.1.90.08 | 00 | 3.000 |  |
+|  |  | 3.1.90.09 | 00 | 33.000 |  |
+|  |  | 3.1.90.13 | 00 |  | 36.000 |
+| 19.02 | 13070212.004 | 3.1.90.08 | 00 | 16.000 |  |
+|  |  | 3.1.90.09 | 00 | 225.000 |  |
+|  |  | 3.1.90.11 | 00 |  | 241.000 |
+|  | 15824952.005 | 3.1.90.03 | 00 | 4.000 |  |
+|  |  | 3.1.90.11 | 00 | 2.000 |  |
+|  |  | 3.1.90.01 | 00 |  | 6.000 |
+|  | 13070212.675 | 3.1.90.08 | 00 | 17.000 |  |
+|  |  | 3.1.90.09 | 00 | 425.000 |  |
+|  |  | 3.1.90.11 | 00 | 2.746.000 |  |
+|  |  | 3.1.90.16 | 00 | 1.630.000 |  |
+|  |  | 3.1.90.13 | 00 |  | 4.818.000 |
+|  |  |  | TOTAL | 10.485.000 | 10.485.000 |
 
 **Art. 2º** - Este decreto entra em vigor na data da sua publicação.
 

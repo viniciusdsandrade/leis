@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Adutora de Água Tratada - AAT<br> 			MUNICÍPIO: Ilhéus - Bahia<br> 			LOCALIDADE: Fazenda Rosário - Distrito de Aritaguá </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>492.674,1666</p> 			</td> 			<td> 			<p>8.370.471,6566</p> 			</td> 			<td> 			<p>180º35'33"</p> 			</td> 			<td> 			<p>1,51 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>492.674,1510</p> 			</td> 			<td> 			<p>8.370.470,1502</p> 			</td> 			<td> 			<p>266º33'04"</p> 			</td> 			<td> 			<p>184,94 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>492.489,5454</p> 			</td> 			<td> 			<p>8.370.459,0244</p> 			</td> 			<td> 			<p>0º34'54"</p> 			</td> 			<td> 			<p>1,51 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>492.489,5607</p> 			</td> 			<td> 			<p>8.370.460,5295</p> 			</td> 			<td> 			<p>86º33'02"</p> 			</td> 			<td> 			<p>184,94 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área:277,79m²<br> 			Perímetro: 372,89m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Adutora de Água Tratada - AAT<br>MUNICÍPIO: Ilhéus - Bahia<br>LOCALIDADE: Fazenda Rosário - Distrito de Aritaguá</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>P1</td><td>P2</td><td>492.674,1666</td><td>8.370.471,6566</td><td>180º35'33"</td><td>1,51</td></tr>
+<tr><td>P2</td><td>P3</td><td>492.674,1510</td><td>8.370.470,1502</td><td>266º33'04"</td><td>184,94</td></tr>
+<tr><td>P3</td><td>P4</td><td>492.489,5454</td><td>8.370.459,0244</td><td>0º34'54"</td><td>1,51</td></tr>
+<tr><td>P4</td><td>P1</td><td>492.489,5607</td><td>8.370.460,5295</td><td>86º33'02"</td><td>184,94</td></tr>
+<tr><td colspan="6">Área:277,79m²<br>Perímetro: 372,89m</td></tr>
+</table>

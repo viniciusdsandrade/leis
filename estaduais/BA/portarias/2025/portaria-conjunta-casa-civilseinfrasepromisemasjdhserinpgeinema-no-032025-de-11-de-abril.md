@@ -21,7 +21,41 @@ R E S O L V E M
 
 **Art. 1º** - Designar para compor a Comissão de Consulta Prévia, os membros a seguir indicados:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>CASA CIVIL<br> 			Titular: Afonso Bandeira Florence Suplente: Fernando Luiz Seixas Maltez</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SECRETARIA DE INFRAESTRUTURA - SEINFRA<br> 			Titular: Mateus da Cunha Dias<br> 			Suplente: Andréa Conceição Brasileiro Lanza</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SECRETARIA DE PROMOÇÃO DA IGUALDADE RACIAL E DOS POVOS E COMUNIDADES TRADICIONAIS - SEPROMI<br> 			Titular: Ângela Cristina Santos Guimarães Suplente: Daniele Costa Silva</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SECRETARIA DO MEIO AMBIENTE - SEMA<br> 			Titular: Eduardo Mendonça Sodré Martins Suplente: Luiz Carlos de Araújo Junior</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SECRETARIA DE JUSTIÇA E DIREITOS HUMANOS - SJDH<br> 			Titular: Felipe da Silva Freitas Suplente: Flora Carvalho da Mata</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>SECRETARIA DE RELAÇÕES INSTITUCIONAIS - SERIN<br> 			Titular: Adolpho Henrique Almeida Loyola Suplente: Joel Meireles Duarte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PROCURADORIA GERAL DO ESTADO - PGE<br> 			Titular: Gertha Mericia Rios Pinheiro de Almeida Suplente: Maíra de Sousa Queiroz</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>INSTITUTO DO MEIO AMBIENTE E RECURSOS HÍDRICOS - INEMA<br> 			Titular: Maria Amélia de Coni e Moura Mattos Lins<br> 			Suplente: Welton Luis Costa Rocha</p> 			</td> 		</tr> 	</tbody> </table>
+CASA CIVIL
+
+Titular: Afonso Bandeira Florence Suplente: Fernando Luiz Seixas Maltez
+
+SECRETARIA DE INFRAESTRUTURA - SEINFRA
+
+Titular: Mateus da Cunha Dias
+
+Suplente: Andréa Conceição Brasileiro Lanza
+
+SECRETARIA DE PROMOÇÃO DA IGUALDADE RACIAL E DOS POVOS E COMUNIDADES TRADICIONAIS - SEPROMI
+
+Titular: Ângela Cristina Santos Guimarães Suplente: Daniele Costa Silva
+
+SECRETARIA DO MEIO AMBIENTE - SEMA
+
+Titular: Eduardo Mendonça Sodré Martins Suplente: Luiz Carlos de Araújo Junior
+
+SECRETARIA DE JUSTIÇA E DIREITOS HUMANOS - SJDH
+
+Titular: Felipe da Silva Freitas Suplente: Flora Carvalho da Mata
+
+SECRETARIA DE RELAÇÕES INSTITUCIONAIS - SERIN
+
+Titular: Adolpho Henrique Almeida Loyola Suplente: Joel Meireles Duarte
+
+PROCURADORIA GERAL DO ESTADO - PGE
+
+Titular: Gertha Mericia Rios Pinheiro de Almeida Suplente: Maíra de Sousa Queiroz
+
+INSTITUTO DO MEIO AMBIENTE E RECURSOS HÍDRICOS - INEMA
+
+Titular: Maria Amélia de Coni e Moura Mattos Lins
+
+Suplente: Welton Luis Costa Rocha
 
 **Art. 2º - Esta Portaria entra em vigor na data de sua publicação.**
 

@@ -590,19 +590,85 @@ g) execução de música, individualmente ou por conjuntos.
 
 XLVIII - a seguinte posição do Anexo 7, surtindo efeitos a partir de 22/04/94 (Conv. ICMS 48/94):
 
-<table>  <tr>   <td>   <p>2601</p>   </td>   <td>   <p>MINÉRIOS DE FERRO E SEUS CONCENTRADOS, INCLUÍDAS AS   PIRITAS DE FERRO USTULADAS (CINZAS DE PIRITA)</p>   </td>   <td>   <p>                                          </p>   <p>53,84</p>   </td>  </tr> </table>
+| 2601 | MINÉRIOS DE FERRO E SEUS CONCENTRADOS, INCLUÍDAS AS PIRITAS DE FERRO USTULADAS (CINZAS DE PIRITA) | 53,84 |
+| --- | --- | --- |
 
 XLIX - as seguintes posições e subposições do Anexo 7, surtindo efeitos a partir de 22/04/94 (Conv. ICMS 7/94):
 
-<table>  <tr>   <td>   <p>4702.00</p>   </td>   <td>   <p>PASTAS QUÍMICAS DE MADEIRA, PARA DISSOLUÇÃO</p>   </td>   <td>   <p>65.38</p>   </td>  </tr>  <tr>   <td>   <p>4703</p>   </td>   <td>   <p>PASTAS QUÍMICAS DE MADEIRA, À SODA OU AO SULFATO,   EXCETO PASTAS PARA DISSOLUÇÃO:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4703.1</p>   </td>   <td>   <p>CRUAS</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4703.11</p>   </td>   <td>   <p>De coníferas</p>   </td>   <td>   <p>30</p>   </td>  </tr>  <tr>   <td>   <p>4703.19</p>   </td>   <td>   <p>De não coníferas</p>   </td>   <td>   <p>65,38</p>   </td>  </tr>  <tr>   <td>   <p>4703.2</p>   </td>   <td>   <p>SEMIBRANQUEADAS OU BRANQUEADAS</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4703.21</p>   </td>   <td>   <p>De coníferas</p>   </td>   <td>   <p>65,38</p>   </td>  </tr>  <tr>   <td>   <p>4703.29</p>   </td>   <td>   <p>De não coníferas</p>   </td>   <td>   <p>65,38</p>   </td>  </tr>  <tr>   <td>   <p>4704</p>   </td>   <td>   <p>PASTAS QUÍMICAS DE MADEIRA AO BISSULFITO, EXCETO PASTAS   PARA DISSOLUÇÃO:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4704.1</p>   </td>   <td>   <p>CRUAS</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4704.11</p>   </td>   <td>   <p>De coníferas</p>   </td>   <td>   <p>65,38</p>   </td>  </tr>  <tr>   <td>   <p>4704.19</p>   </td>   <td>   <p>De não coníferas</p>   </td>   <td>   <p>30</p>   </td>  </tr>  <tr>   <td>   <p>4704.2</p>   </td>   <td>   <p>SEMIBRANQUEADAS OU BRANQUEADAS</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4704.21</p>   </td>   <td>   <p>De coníferas</p>   </td>   <td>   <p>65,38</p>   </td>  </tr>  <tr>   <td>   <p>4704.29</p>   </td>   <td>   <p>De não coníferas</p>   </td>   <td>   <p>30</p>   </td>  </tr> </table>
+| 4702.00 | PASTAS QUÍMICAS DE MADEIRA, PARA DISSOLUÇÃO | 65.38 |
+| --- | --- | --- |
+| 4703 | PASTAS QUÍMICAS DE MADEIRA, À SODA OU AO SULFATO, EXCETO PASTAS PARA DISSOLUÇÃO: |  |
+| 4703.1 | CRUAS |  |
+| 4703.11 | De coníferas | 30 |
+| 4703.19 | De não coníferas | 65,38 |
+| 4703.2 | SEMIBRANQUEADAS OU BRANQUEADAS |  |
+| 4703.21 | De coníferas | 65,38 |
+| 4703.29 | De não coníferas | 65,38 |
+| 4704 | PASTAS QUÍMICAS DE MADEIRA AO BISSULFITO, EXCETO PASTAS PARA DISSOLUÇÃO: |  |
+| 4704.1 | CRUAS |  |
+| 4704.11 | De coníferas | 65,38 |
+| 4704.19 | De não coníferas | 30 |
+| 4704.2 | SEMIBRANQUEADAS OU BRANQUEADAS |  |
+| 4704.21 | De coníferas | 65,38 |
+| 4704.29 | De não coníferas | 30 |
 
 L - as seguintes posições do Anexo 7, surtindo efeitos a partir de 01/05/94 (Conv. ICMS 4/94):
 
-<table>  <tr>   <td>   <p>4702.00</p>   </td>   <td>   <p>PASTAS QUÍMICAS DE MADEIRA, PARA DISSOLUÇÃO</p>   </td>   <td>   <p>65.38</p>   </td>  </tr>  <tr>   <td>   <p>4703</p>   </td>   <td>   <p>PASTAS QUÍMICAS DE MADEIRA, À SODA OU AO SULFATO,   EXCETO PASTAS PARA DISSOLUÇÃO:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4703.1</p>   </td>   <td>   <p>CRUAS</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4703.11</p>   </td>   <td>   <p>De coníferas</p>   </td>   <td>   <p>30</p>   </td>  </tr>  <tr>   <td>   <p>4703.19</p>   </td>   <td>   <p>De não coníferas</p>   </td>   <td>   <p>65,38</p>   </td>  </tr>  <tr>   <td>   <p>4703.2</p>   </td>   <td>   <p>SEMIBRANQUEADAS OU BRANQUEADAS</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4703.21</p>   </td>   <td>   <p>De coníferas</p>   </td>   <td>   <p>65,38</p>   </td>  </tr>  <tr>   <td>   <p>4703.29</p>   </td>   <td>   <p>De não coníferas</p>   </td>   <td>   <p>65,38</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4704</p>   </td>   <td>   <p>PASTAS QUÍMICAS DE MADEIRA AO BISSULFITO, EXCETO PASTAS   PARA DISSOLUÇÃO:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>4704.1</p>   </td>   <td>   <p>CRUAS</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p>7101</p>   </td>   <td>   <p>PÉROLAS NATURAIS OU CULTIVADAS, MESMO TRABALHADAS OU   COMBINADAS, MAS NÃO ENFIADAS, NEM MONTADAS, NEM ENGASTADAS; PÉROLAS NATURAIS   OU CULTIVADAS, NÃO COMBINADAS, ENFIA-DAS TEMPORARIAMENTE PARA FACILIDA-DE DE   TRANSPORTE:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/5/94 a 30/4/95</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7102</p>   </td>   <td>   <p>DIAMANTES, MESMO TRABALHADOS, MAS NÃO MONTADOS NEM   ENGASTADOS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/05/94 a 30/04/95</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7103</p>   </td>   <td>   <p>PEDRAS PRECIOSAS (EXCETO DIAMANTES) OU SEMIPRECIOSAS,   MESMO TRABALHA-DAS OU COMBINADAS, MAS NÃO ENFIADAS, NEM MONTADAS, NEM   ENGASTADAS; PEDRAS PRECIOSAS (EXCETO DIAMANTES) OU SEMIPRECIOSAS, NÃO   COMBINADAS, ENFIADAS TEMPORARIAMENTE PARA FACILIDADE DE TRANSPORTE:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/05/94 a 30/04/95</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7104</p>   </td>   <td>   <p>PEDRAS SINTÉTICAS OU RECONSTITUÍDAS, MESMO TRABALHADAS   OU COMBINADAS, MAS NÃO ENFIADAS, NEM MONTADAS, NEM ENGASTADAS; PEDRAS   SINTÉTICAS OU RECONSTITUÍDAS, NÃO COMBINADAS, ENFIADAS TEMPORARIAMENTE PARA   FACI-LIDADE DE TRANSPORTE:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/05/94 a 30/04/95</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7105</p>   </td>   <td>   <p>PÓ DE DIAMANTES, DE PEDRAS PRECIOSAS OU SEMIPRECIOSAS   OU DE PEDRAS SINTÉTICAS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/05/94 a 30/04/95</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7106</p>   </td>   <td>   <p>PRATA (INCLUÍDA A PRATA DOURADA OU PLATINADA), EM   FORMAS BRUTAS OU SEMIMANUFATURADAS, OU EM PÓ:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/05/94 a 30/04/95</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7107.00</p>   </td>   <td>   <p>METAIS COMUNS FOLHEADOS OU CHAPEADOS DE PRATA, EM   FORMAS BRUTAS OU SEMIMANUFATURADAS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/05/94 a 30/04/95</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7108</p>   </td>   <td>   <p>OURO (INCLUÍDO O OURO PLATINADO), EM FORMAS BRUTAS OU   SEMIMANUFATU-RADAS, OU EM PÓ:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/05/94 a 30/04/95</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7109</p>   </td>   <td>   <p>METAIS COMUNS OU PRATA, FOLHEADOS OU CHAPEADOS DE OURO,   EM FORMAS BRUTAS OU SEMIMANUFATURADAS</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/05/94 a 30/04/95</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7110</p>   </td>   <td>   <p>PLATINA, EM FORMAS BRUTAS OU SEMIMA-NUFATURADAS, OU EM   PÓ:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/05/94 a 30/04/95</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7111.00</p>   </td>   <td>   <p>METAIS COMUNS, PRATA OU OURO FOLHE-ADOS OU CHAPEADOS DE   PLATINA, EM FORMAS BRUTAS OU SEMIMANUFATU-RADAS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/05/94 a 30/04/95</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr>  <tr>   <td>   <p>7112</p>   </td>   <td>   <p>DESPERDÍCIOS E RESÍDUOS, DE METAIS PRECIOSOS OU DE   METAIS  FOLHEADOS OU CHAPEADOS DE   METAIS PRECIOSOS:</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>a) de 01/05/94 a 30/04/95</p>   </td>   <td>   <p>92,30</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>b) dessa data em diante</p>   </td>   <td>   <p>80</p>   </td>  </tr> </table>
+| 4702.00 | PASTAS QUÍMICAS DE MADEIRA, PARA DISSOLUÇÃO | 65.38 |
+| --- | --- | --- |
+| 4703 | PASTAS QUÍMICAS DE MADEIRA, À SODA OU AO SULFATO, EXCETO PASTAS PARA DISSOLUÇÃO: |  |
+| 4703.1 | CRUAS |  |
+| 4703.11 | De coníferas | 30 |
+| 4703.19 | De não coníferas | 65,38 |
+| 4703.2 | SEMIBRANQUEADAS OU BRANQUEADAS |  |
+| 4703.21 | De coníferas | 65,38 |
+| 4703.29 | De não coníferas | 65,38 |
+| 4704 | PASTAS QUÍMICAS DE MADEIRA AO BISSULFITO, EXCETO PASTAS PARA DISSOLUÇÃO: |  |
+| 4704.1 | CRUAS |  |
+| 7101 | PÉROLAS NATURAIS OU CULTIVADAS, MESMO TRABALHADAS OU COMBINADAS, MAS NÃO ENFIADAS, NEM MONTADAS, NEM ENGASTADAS; PÉROLAS NATURAIS OU CULTIVADAS, NÃO COMBINADAS, ENFIA-DAS TEMPORARIAMENTE PARA FACILIDA-DE DE TRANSPORTE: |  |
+|  | a) de 01/5/94 a 30/4/95 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7102 | DIAMANTES, MESMO TRABALHADOS, MAS NÃO MONTADOS NEM ENGASTADOS: |  |
+|  | a) de 01/05/94 a 30/04/95 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7103 | PEDRAS PRECIOSAS (EXCETO DIAMANTES) OU SEMIPRECIOSAS, MESMO TRABALHA-DAS OU COMBINADAS, MAS NÃO ENFIADAS, NEM MONTADAS, NEM ENGASTADAS; PEDRAS PRECIOSAS (EXCETO DIAMANTES) OU SEMIPRECIOSAS, NÃO COMBINADAS, ENFIADAS TEMPORARIAMENTE PARA FACILIDADE DE TRANSPORTE: |  |
+|  | a) de 01/05/94 a 30/04/95 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7104 | PEDRAS SINTÉTICAS OU RECONSTITUÍDAS, MESMO TRABALHADAS OU COMBINADAS, MAS NÃO ENFIADAS, NEM MONTADAS, NEM ENGASTADAS; PEDRAS SINTÉTICAS OU RECONSTITUÍDAS, NÃO COMBINADAS, ENFIADAS TEMPORARIAMENTE PARA FACI-LIDADE DE TRANSPORTE: |  |
+|  | a) de 01/05/94 a 30/04/95 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7105 | PÓ DE DIAMANTES, DE PEDRAS PRECIOSAS OU SEMIPRECIOSAS OU DE PEDRAS SINTÉTICAS: |  |
+|  | a) de 01/05/94 a 30/04/95 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7106 | PRATA (INCLUÍDA A PRATA DOURADA OU PLATINADA), EM FORMAS BRUTAS OU SEMIMANUFATURADAS, OU EM PÓ: |  |
+|  | a) de 01/05/94 a 30/04/95 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7107.00 | METAIS COMUNS FOLHEADOS OU CHAPEADOS DE PRATA, EM FORMAS BRUTAS OU SEMIMANUFATURADAS: |  |
+|  | a) de 01/05/94 a 30/04/95 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7108 | OURO (INCLUÍDO O OURO PLATINADO), EM FORMAS BRUTAS OU SEMIMANUFATU-RADAS, OU EM PÓ: |  |
+|  | a) de 01/05/94 a 30/04/95 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7109 | METAIS COMUNS OU PRATA, FOLHEADOS OU CHAPEADOS DE OURO, EM FORMAS BRUTAS OU SEMIMANUFATURADAS |  |
+|  | a) de 01/05/94 a 30/04/95 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7110 | PLATINA, EM FORMAS BRUTAS OU SEMIMA-NUFATURADAS, OU EM PÓ: |  |
+|  | a) de 01/05/94 a 30/04/95 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7111.00 | METAIS COMUNS, PRATA OU OURO FOLHE-ADOS OU CHAPEADOS DE PLATINA, EM FORMAS BRUTAS OU SEMIMANUFATU-RADAS: |  |
+|  | a) de 01/05/94 a 30/04/95 | 92,30 |
+|  | b) dessa data em diante | 80 |
+| 7112 | DESPERDÍCIOS E RESÍDUOS, DE METAIS PRECIOSOS OU DE METAIS FOLHEADOS OU CHAPEADOS DE METAIS PRECIOSOS: |  |
+|  | a) de 01/05/94 a 30/04/95 | 92,30 |
+|  | b) dessa data em diante | 80 |
 
 LI - o subitem 13.2 do Anexo 69 (Convs. ICMS 105/92 e 6/94):
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA/PRODUTO</p>   </td>   <td colspan="2">   <p>PERCENTUAIS</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>NA IND.</p>   </td>   <td>   <p>NO ATAC.</p>   </td>  </tr>  <tr>   <td>   <p>13.2</p>   </td>   <td>   <p>lubrificantes</p>   </td>   <td>   <p>30</p>   </td>   <td>   <p>30</p>   </td>  </tr> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA/PRODUTO</td><td colspan="2">PERCENTUAIS</td></tr>
+<tr><td></td><td></td><td>NA IND.</td><td>NO ATAC.</td></tr>
+<tr><td>13.2</td><td>lubrificantes</td><td>30</td><td>30</td></tr>
+</table>
 
 LII - o Anexo 84 , surtindo efeitos a partir de 22/04/94 (Convs. ICMS 52/91 e 11/94):
 
@@ -684,7 +750,17 @@ V - as alíneas r e s ao inciso II do art. 19, surtindo efeitos a partir de 01/0
 
 r) veículos automotores novos compreendidos nas seguintes posições da NBM/SH, observando o disposto no § 3º do art. 76 (Convs. ICMS 132/92, 148/92, 1/93, 87/93 e 44/94):
 
-<table>  <tr>   <td>   <p>8702.90.0000</p>   </td>   <td>   <p>8703.21.9900</p>   </td>   <td>   <p>8703.22.0101</p>   </td>  </tr>  <tr>   <td>   <p>8703.22.0199</p>   </td>   <td>   <p>8703.22.0201</p>   </td>   <td>   <p>8703.22.0299</p>   </td>  </tr>  <tr>   <td>   <p>8703.22.0400</p>   </td>   <td>   <p>8703.22.9900</p>   </td>   <td>   <p>8703.23.0101</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0199</p>   </td>   <td>   <p>8703.23.0201</p>   </td>   <td>   <p>8703.23.0299</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0301</p>   </td>   <td>   <p>8703.23.0399</p>   </td>   <td>   <p>8703.23.0401</p>   </td>  </tr>  <tr>   <td>   <p>8703.23.0499</p>   </td>   <td>   <p>8703.23.0700</p>   </td>   <td>   <p>8703.23.9900</p>   </td>  </tr>  <tr>   <td>   <p>8703.24.0101</p>   </td>   <td>   <p>8703.24.0199</p>   </td>   <td>   <p>8703.24.0201</p>   </td>  </tr>  <tr>   <td>   <p>8703.24.0299</p>   </td>   <td>   <p>8703.24.0300</p>   </td>   <td>   <p>8703.24.0500</p>   </td>  </tr>  <tr>   <td>   <p>8703.24.9900</p>   </td>   <td>   <p>8703.32.0400</p>   </td>   <td>   <p>8703.33.0400</p>   </td>  </tr>  <tr>   <td>   <p>8703.33.9900</p>   </td>   <td>   <p>8704.21.0200</p>   </td>   <td>   <p>8704.31.0200</p>   </td>  </tr> </table>
+| 8702.90.0000 | 8703.21.9900 | 8703.22.0101 |
+| --- | --- | --- |
+| 8703.22.0199 | 8703.22.0201 | 8703.22.0299 |
+| 8703.22.0400 | 8703.22.9900 | 8703.23.0101 |
+| 8703.23.0199 | 8703.23.0201 | 8703.23.0299 |
+| 8703.23.0301 | 8703.23.0399 | 8703.23.0401 |
+| 8703.23.0499 | 8703.23.0700 | 8703.23.9900 |
+| 8703.24.0101 | 8703.24.0199 | 8703.24.0201 |
+| 8703.24.0299 | 8703.24.0300 | 8703.24.0500 |
+| 8703.24.9900 | 8703.32.0400 | 8703.33.0400 |
+| 8703.33.9900 | 8704.21.0200 | 8704.31.0200 |
 
 s) veículos novos de duas rodas motorizadas classificados na posição 8711 da NBM/SH, observado o disposto no § 3º do art. 76 (Convs. ICMS 52/93, 88/93 e 44/94);
 
@@ -702,11 +778,15 @@ II - no Convênio ICMS 52/93 e suas alterações posteriores, nas operações co
 
 VIII - a seguinte posição ao Anexo 7, surtindo efeitos a partir de 22/4/94 (Conv. ICMS 31/94):
 
-<table>  <tr>   <td>   <p>5304.90.0102</p>   </td>   <td>   <p>ESTOPA (bucha) de sisal</p>   </td>   <td>   <p>50</p>   </td>  </tr> </table>
+| 5304.90.0102 | ESTOPA (bucha) de sisal | 50 |
+| --- | --- | --- |
 
 IX - os itens 17 e 18 ao Anexo 69, surtindo efeitos a partir de 01/07/94:
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA/PRODUTO</p>   </td>   <td colspan="2">   <p>PERCENTUAIS</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>NA IND</p>   </td>   <td>   <p>NO ATAC</p>   </td>  </tr> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA/PRODUTO</td><td colspan="2">PERCENTUAIS</td></tr>
+<tr><td></td><td></td><td>NA IND</td><td>NO ATAC</td></tr>
+</table>
 
 **Art. 3º** - O Capítulo IX do Título V do Regulamento do ICMS passa a ser constituído de duas seções, sendo que a SEÇÃO I será denominada DO DIFERIMENTO DO IMPOSTO NAS OPERAÇÕES ATRAVÉS DE BOLSAS DE MERCADORIAS, sendo formada pelos atuais §§ 1º a 18 do art. 317, ao passo que a SEÇÃO II, denominada DO REGIME ESPECIAL NAS VENDAS EM BOLSA DE MERCADORIAS OU DE CEREAIS COM A INTERMEDIAÇÃO DO BANCO DO BRASIL, será composta pelo § 19, com a seguinte redação, surtindo efeitos a partir de 01/05/94:
 

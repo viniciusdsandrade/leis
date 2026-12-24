@@ -45,4 +45,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Coletor Tronco - Bacia B/C - Trecho 02<br> 			MUNICÍPIO: Ruy Barbosa - Bahia<br> 			LOCALIDADE: Rua Largo Dois de Julho, s/n, Bairro Centro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>337.124,1538</p> 			</td> 			<td> 			<p>8.641.315,9274</p> 			</td> 			<td> 			<p>114°55'42"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>337.133,2221</p> 			</td> 			<td> 			<p>8.641.311,7126</p> 			</td> 			<td> 			<p>204°55'40"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>337.124,7926</p> 			</td> 			<td> 			<p>8.641.293,5759</p> 			</td> 			<td> 			<p>294°55'41"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>337.115,7242</p> 			</td> 			<td> 			<p>8.641.297,7907</p> 			</td> 			<td> 			<p>24°55'41"</p> 			</td> 			<td> 			<p>20,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 200,00m²<br> 			Perímetro: 60,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Coletor Tronco - Bacia B/C - Trecho 02<br>MUNICÍPIO: Ruy Barbosa - Bahia<br>LOCALIDADE: Rua Largo Dois de Julho, s/n, Bairro Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>337.124,1538</td><td>8.641.315,9274</td><td>114°55'42"</td><td>10,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>337.133,2221</td><td>8.641.311,7126</td><td>204°55'40"</td><td>20,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>337.124,7926</td><td>8.641.293,5759</td><td>294°55'41"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>337.115,7242</td><td>8.641.297,7907</td><td>24°55'41"</td><td>20,00</td></tr>
+<tr><td colspan="6">Área: 200,00m²<br>Perímetro: 60,00m</td></tr>
+</table>

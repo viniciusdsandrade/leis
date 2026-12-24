@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE - C<br> 			MUNICÍPIO: Inhambupe - Bahia<br> 			LOCALIDADE: Avenida Agenor Batista da Silva, Centro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>570.691,01</p> 			</td> 			<td> 			<p>8.696.467,28</p> 			</td> 			<td> 			<p>18,00</p> 			</td> 			<td> 			<p>351°39'46"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>570.688,40</p> 			</td> 			<td> 			<p>8.696.485,09</p> 			</td> 			<td> 			<p>29,00</p> 			</td> 			<td> 			<p>81°37'57"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>570.717,09</p> 			</td> 			<td> 			<p>8.696.489,31</p> 			</td> 			<td> 			<p>18,00</p> 			</td> 			<td> 			<p>171°37'53"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>570.719,71</p> 			</td> 			<td> 			<p>8.696.471,50</p> 			</td> 			<td> 			<p>29,01</p> 			</td> 			<td> 			<p>261°38'07"</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 522,09m²<br> 			Perímetro: 94,01m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM.<br>IMÓVEL: Estação Elevatória de Esgoto - EEE - C<br>MUNICÍPIO: Inhambupe - Bahia<br>LOCALIDADE: Avenida Agenor Batista da Silva, Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Dist. (m)</td><td>Azimute</td></tr>
+<tr><td>V1</td><td>V2</td><td>570.691,01</td><td>8.696.467,28</td><td>18,00</td><td>351°39'46"</td></tr>
+<tr><td>V2</td><td>V3</td><td>570.688,40</td><td>8.696.485,09</td><td>29,00</td><td>81°37'57"</td></tr>
+<tr><td>V3</td><td>V4</td><td>570.717,09</td><td>8.696.489,31</td><td>18,00</td><td>171°37'53"</td></tr>
+<tr><td>V4</td><td>V1</td><td>570.719,71</td><td>8.696.471,50</td><td>29,01</td><td>261°38'07"</td></tr>
+<tr><td colspan="6">Área: 522,09m²<br>Perímetro: 94,01m</td></tr>
+</table>

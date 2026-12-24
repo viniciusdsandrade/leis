@@ -47,4 +47,15 @@ Eures Ribeiro Pereira
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 1.777,58m²<br> 			LOCALIDADE: Avenida João Ortélio, à margem esquerda da Rodovia BA-51, Bairro Centro<br> 			MUNICÍPIO: Itororó - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p> 8.328.029,53</p> 			</td> 			<td> 			<p> 386.075,20</p> 			</td> 			<td> 			<p> 261°17'06"</p> 			</td> 			<td> 			<p>21,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p> 8.328.026,25</p> 			</td> 			<td> 			<p> 386.053,86</p> 			</td> 			<td> 			<p> 357°49'28"</p> 			</td> 			<td> 			<p>48,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p> 8.328.075,06</p> 			</td> 			<td> 			<p> 386.052,01</p> 			</td> 			<td> 			<p> 28°41'17"</p> 			</td> 			<td> 			<p>2,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p> 8.328.077,60</p> 			</td> 			<td> 			<p> 386.053,40</p> 			</td> 			<td> 			<p>17°56'37"</p> 			</td> 			<td> 			<p>0,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p> 8.328.078,25</p> 			</td> 			<td> 			<p> 386.053,61</p> 			</td> 			<td> 			<p> 2°13'32"</p> 			</td> 			<td> 			<p>34,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p> 8.328.112,31</p> 			</td> 			<td> 			<p> 386.054,93</p> 			</td> 			<td> 			<p> 92°51'09"</p> 			</td> 			<td> 			<p>18,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p> 8.328.111,41</p> 			</td> 			<td> 			<p> 386.072,97</p> 			</td> 			<td> 			<p> 178°26'21"</p> 			</td> 			<td> 			<p>81,92</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro:  208,08m<br> 			Área Total: 1.777,58m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 1.777,58m²<br>LOCALIDADE: Avenida João Ortélio, à margem esquerda da Rodovia BA-51, Bairro Centro<br>MUNICÍPIO: Itororó - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância (m)</td></tr>
+<tr><td>1</td><td>8.328.029,53</td><td>386.075,20</td><td>261°17'06"</td><td>21,59</td></tr>
+<tr><td>2</td><td>8.328.026,25</td><td>386.053,86</td><td>357°49'28"</td><td>48,84</td></tr>
+<tr><td>3</td><td>8.328.075,06</td><td>386.052,01</td><td>28°41'17"</td><td>2,90</td></tr>
+<tr><td>4</td><td>8.328.077,60</td><td>386.053,40</td><td>17°56'37"</td><td>0,69</td></tr>
+<tr><td>5</td><td>8.328.078,25</td><td>386.053,61</td><td>2°13'32"</td><td>34,09</td></tr>
+<tr><td>6</td><td>8.328.112,31</td><td>386.054,93</td><td>92°51'09"</td><td>18,06</td></tr>
+<tr><td>7</td><td>8.328.111,41</td><td>386.072,97</td><td>178°26'21"</td><td>81,92</td></tr>
+<tr><td colspan="5">Perímetro: 208,08m<br>Área Total: 1.777,58m²</td></tr>
+</table>

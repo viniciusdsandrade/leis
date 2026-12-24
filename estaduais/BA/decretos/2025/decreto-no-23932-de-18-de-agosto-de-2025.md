@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Acesso da Estação de Tratamento de Água - ETA - Campinhos - Área 01<br> 			MUNICÍPIO: Planaltino - Bahia<br> 			LOCALIDADE: Sítio Bom Viver</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>340.757,7522</p> 			</td> 			<td> 			<p>8.540.604,6301</p> 			</td> 			<td> 			<p>115°24'31''</p> 			</td> 			<td> 			<p>7,87</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>340.764,8593</p> 			</td> 			<td> 			<p>8.540.601,2541</p> 			</td> 			<td> 			<p>186°46'04''</p> 			</td> 			<td> 			<p>8,90</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>340.763,8099</p> 			</td> 			<td> 			<p>8.540.592,4113</p> 			</td> 			<td> 			<p>291°56'14"</p> 			</td> 			<td> 			<p>14,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>340.750,4581</p> 			</td> 			<td> 			<p>8.540.597,7888</p> 			</td> 			<td> 			<p>46°50'05"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 98,48m²<br> 			Perímetro: 41,16m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Acesso da Estação de Tratamento de Água - ETA - Campinhos - Área 01<br>MUNICÍPIO: Planaltino - Bahia<br>LOCALIDADE: Sítio Bom Viver</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>340.757,7522</td><td>8.540.604,6301</td><td>115°24'31''</td><td>7,87</td></tr>
+<tr><td>V2</td><td>V3</td><td>340.764,8593</td><td>8.540.601,2541</td><td>186°46'04''</td><td>8,90</td></tr>
+<tr><td>V3</td><td>V4</td><td>340.763,8099</td><td>8.540.592,4113</td><td>291°56'14"</td><td>14,39</td></tr>
+<tr><td>V4</td><td>V1</td><td>340.750,4581</td><td>8.540.597,7888</td><td>46°50'05"</td><td>10,00</td></tr>
+<tr><td colspan="6">Área: 98,48m²<br>Perímetro: 41,16m</td></tr>
+</table>

@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> 			IMÓVEL:  Rede Coletora de Esgoto <br> 			MUNICÍPIO: Ilhéus - Bahia<br> 			LOCALIDADE: Rua R, Loteamento Pérola do Mar, Bairro Nossa Senhora da Vitória.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.359.390,7650</p> 			</td> 			<td> 			<p>496.760,3550</p> 			</td> 			<td> 			<p>79[º]23'04''</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.359.391,6860</p> 			</td> 			<td> 			<p>496.765,2690</p> 			</td> 			<td> 			<p>349[º]22'55''</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.359.421,1730</p> 			</td> 			<td> 			<p>496.759,7410</p> 			</td> 			<td> 			<p>259[º]22'24''</p> 			</td> 			<td> 			<p>5,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.359.420,2510</p> 			</td> 			<td> 			<p>496.754,8270</p> 			</td> 			<td> 			<p>169º22'53''</p> 			</td> 			<td> 			<p>30,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 70,00m<br> 			Área:  150,00m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Ilhéus - Bahia<br>LOCALIDADE: Rua R, Loteamento Pérola do Mar, Bairro Nossa Senhora da Vitória.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.359.390,7650</td><td>496.760,3550</td><td>79[º]23'04''</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.359.391,6860</td><td>496.765,2690</td><td>349[º]22'55''</td><td>30,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.359.421,1730</td><td>496.759,7410</td><td>259[º]22'24''</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.359.420,2510</td><td>496.754,8270</td><td>169º22'53''</td><td>30,00</td></tr>
+<tr><td colspan="6">Perímetro: 70,00m<br>Área: 150,00m²</td></tr>
+</table>

@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong></p><p></p>  <p></p><p>Cálculo Analítico de Área. Azimute. Coordenadas UTM</p>  <p></p><p>IMÓVEL: Quadro de Comando da Captação de Água Bruta</p>  <p>MUNICÍPIO: Itamaraju - Bahia</p>  <p>LOCALIDADE: Conjunto Paraizo, Distrito de Nova Alegria</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>402.750,1534</p> </td> <td> <p>8.134.000,5243</p> </td> <td> <p>30°00'01"</p> </td> <td> <p>        5,00</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>402.752,6534</p> </td> <td> <p>8.134.004,8544</p> </td> <td> <p>120°00'01"</p> </td> <td> <p>        5,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>402.756,9833</p> </td> <td> <p>8.134.002,3545</p> </td> <td> <p>209°59'51"</p> </td> <td> <p>        5,00</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>402.754,4835</p> </td> <td> <p>8.133.998,0243</p> </td> <td> <p>300°00'01"</p> </td> <td> <p>        5,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área: 25,00m²</p>  <p>Perímetro: 20,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Quadro de Comando da Captação de Água Bruta<br>MUNICÍPIO: Itamaraju - Bahia<br>LOCALIDADE: Conjunto Paraizo, Distrito de Nova Alegria</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>402.750,1534</td><td>8.134.000,5243</td><td>30°00'01"</td><td>5,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>402.752,6534</td><td>8.134.004,8544</td><td>120°00'01"</td><td>5,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>402.756,9833</td><td>8.134.002,3545</td><td>209°59'51"</td><td>5,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>402.754,4835</td><td>8.133.998,0243</td><td>300°00'01"</td><td>5,00</td></tr>
+<tr><td colspan="6">Área: 25,00m²<br>Perímetro: 20,00m</td></tr>
+</table>

@@ -42,6 +42,22 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO I</p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA</p>  <p>MUNICÍPIO: MAIQUINIQUE</p>  <p>LOCALIDADE: POUSO ALEGRE</p>  <p>DATUM: WGS-84</p>  <p>MERIDIANO CENTRAL: 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8255209,75</p> </td> <td> <p>355801,45</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8255209,75</p> </td> <td> <p>355808,45</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8255202,75</p> </td> <td> <p>355808,45</p> </td> <td> <p>270°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8255202,75</p> </td> <td> <p>355801,45</p> </td> <td> <p>360°00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 49,00m² - 0,00490ha</p>  <p>Perímetro = 28,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA<br>MUNICÍPIO: MAIQUINIQUE<br>LOCALIDADE: POUSO ALEGRE<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8255209,75</td><td>355801,45</td><td>90°00'00"</td><td>7,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8255209,75</td><td>355808,45</td><td>180°00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8255202,75</td><td>355808,45</td><td>270°00'00"</td><td>7,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8255202,75</td><td>355801,45</td><td>360°00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 49,00m² - 0,00490ha<br>Perímetro = 28,00m</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="6"> <p>ANEXO II </p>  <p>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</p>  <p>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E FUSTE DUPLO</p>  <p>MUNICÍPIO: MAIQUINIQUE</p>  <p>LOCALIDADE: POUSO ALEGRE</p>  <p>DATUM: WGS-84</p>  <p>MERIDIANO CENTRAL: 39°00"</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte(m)</p> </td> <td> <p>Coord. Este(m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>M01</p> </td> <td> <p>M02</p> </td> <td> <p>8250748,64</p> </td> <td> <p>358450,65</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>14,00</p> </td> </tr> <tr> <td> <p>M02</p> </td> <td> <p>M03</p> </td> <td> <p>8250748,64</p> </td> <td> <p>358464,65</p> </td> <td> <p>180º00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td> <p>M03</p> </td> <td> <p>M04</p> </td> <td> <p>8250741,64</p> </td> <td> <p>358464,65</p> </td> <td> <p>270º00'00"</p> </td> <td> <p>14,00 </p> </td> </tr> <tr> <td> <p>M04</p> </td> <td> <p>M01</p> </td> <td> <p>8250741,64</p> </td> <td> <p>358450,65</p> </td> <td> <p>360º00'00"</p> </td> <td> <p>7,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 98,00m² - 0,00980ha </p>  <p>Perímetro = 42,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: RESERVATÓRIO DE DISTRIBUIÇÃO E FUSTE DUPLO<br>MUNICÍPIO: MAIQUINIQUE<br>LOCALIDADE: POUSO ALEGRE<br>DATUM: WGS-84<br>MERIDIANO CENTRAL: 39°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8250748,64</td><td>358450,65</td><td>90º00'00"</td><td>14,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8250748,64</td><td>358464,65</td><td>180º00'00"</td><td>7,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8250741,64</td><td>358464,65</td><td>270º00'00"</td><td>14,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8250741,64</td><td>358450,65</td><td>360º00'00"</td><td>7,00</td></tr>
+<tr><td colspan="6">Área total = 98,00m² - 0,00980ha<br>Perímetro = 42,00m</td></tr>
+</table>

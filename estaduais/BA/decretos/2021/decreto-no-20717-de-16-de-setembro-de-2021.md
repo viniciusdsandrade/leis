@@ -43,4 +43,11 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação de Tratamento de Esgoto<br> 			MUNICÍPIO: Irecê - Bahia<br> 			LOCALIDADE: Bairro São Francisco de Assis, Zona Rural</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>185.751,020</p> 			</td> 			<td> 			<p>8.750.475,980</p> 			</td> 			<td> 			<p>307°26'36"</p> 			</td> 			<td> 			<p>228,46 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>185.569,630</p> 			</td> 			<td> 			<p>8.750.614,880</p> 			</td> 			<td> 			<p>80°32'17"</p> 			</td> 			<td> 			<p>334,20 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>185.899,280</p> 			</td> 			<td> 			<p>8.750.669,820</p> 			</td> 			<td> 			<p>217°24'39"</p> 			</td> 			<td> 			<p>244,04 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 27.876,98m²<br> 			Perímetro: 806,70m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação de Tratamento de Esgoto<br>MUNICÍPIO: Irecê - Bahia<br>LOCALIDADE: Bairro São Francisco de Assis, Zona Rural</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>185.751,020</td><td>8.750.475,980</td><td>307°26'36"</td><td>228,46</td></tr>
+<tr><td>V2</td><td>V3</td><td>185.569,630</td><td>8.750.614,880</td><td>80°32'17"</td><td>334,20</td></tr>
+<tr><td>V3</td><td>V1</td><td>185.899,280</td><td>8.750.669,820</td><td>217°24'39"</td><td>244,04</td></tr>
+<tr><td colspan="6">Área: 27.876,98m²<br>Perímetro: 806,70m</td></tr>
+</table>

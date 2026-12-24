@@ -49,4 +49,13 @@ Jusmari Terezinha de Souza Oliveira
 
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação da Unidade Escolar<br> 			ÁREA: 3.322,57m²<br> 			LOCALIDADE: Rodovia para Jussiape, s/n, Distrito de Marcolino Moura<br> 			MUNICÍPIO: Rio de Contas - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8494860,19</p> 			</td> 			<td> 			<p>209208,04</p> 			</td> 			<td> 			<p>154°59'32''</p> 			</td> 			<td> 			<p>64,18</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8494802,03</p> 			</td> 			<td> 			<p>209235,17</p> 			</td> 			<td> 			<p>263°26'16''</p> 			</td> 			<td> 			<p>35,35</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8494797,99</p> 			</td> 			<td> 			<p>209200,05</p> 			</td> 			<td> 			<p>234°18'39''</p> 			</td> 			<td> 			<p>29,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8494780,55</p> 			</td> 			<td> 			<p>209175,77</p> 			</td> 			<td> 			<p>345°25'56''</p> 			</td> 			<td> 			<p>60,91</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-05</p> 			</td> 			<td> 			<p>8494839,50</p> 			</td> 			<td> 			<p>209160,45</p> 			</td> 			<td> 			<p>66°30'10''</p> 			</td> 			<td> 			<p>51,89</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 242,22m<br> 			Área Total: 3.322,57m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação da Unidade Escolar<br>ÁREA: 3.322,57m²<br>LOCALIDADE: Rodovia para Jussiape, s/n, Distrito de Marcolino Moura<br>MUNICÍPIO: Rio de Contas - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8494860,19</td><td>209208,04</td><td>154°59'32''</td><td>64,18</td></tr>
+<tr><td>P-02</td><td>8494802,03</td><td>209235,17</td><td>263°26'16''</td><td>35,35</td></tr>
+<tr><td>P-03</td><td>8494797,99</td><td>209200,05</td><td>234°18'39''</td><td>29,89</td></tr>
+<tr><td>P-04</td><td>8494780,55</td><td>209175,77</td><td>345°25'56''</td><td>60,91</td></tr>
+<tr><td>P-05</td><td>8494839,50</td><td>209160,45</td><td>66°30'10''</td><td>51,89</td></tr>
+<tr><td colspan="5">Perímetro: 242,22m<br>Área Total: 3.322,57m²</td></tr>
+</table>

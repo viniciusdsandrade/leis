@@ -42,4 +42,24 @@ Secretário da Casa Civil em exercício
 Jusmari Terezinha de Souza Oliveira  
 Secretária de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br> 			OBJETO: Execução de obras de contenção e estabilização de encostas<br> 			MUNICÍPIO: Candeias - Bahia</p>  			<p>LOCALIDADE: Rua Getúlio Vargas Malembá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E (m)</p> 			</td> 			<td> 			<p>N (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>549.656,20</p> 			</td> 			<td> 			<p>8.598.675,30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>549.662,81</p> 			</td> 			<td> 			<p>8.598.691,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>549.683,24</p> 			</td> 			<td> 			<p>8.598.717,70</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>549.693,55</p> 			</td> 			<td> 			<p>8.598.746,89</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>549.721,76</p> 			</td> 			<td> 			<p>8.598.736,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>549.755,02</p> 			</td> 			<td> 			<p>8.598.726,07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>549.783,04</p> 			</td> 			<td> 			<p>8.598.718,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>549.809,10</p> 			</td> 			<td> 			<p>8.598.708,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>549.806,38</p> 			</td> 			<td> 			<p>8.598.697,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>549.802,29</p> 			</td> 			<td> 			<p>8.598.697,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>549.778,95</p> 			</td> 			<td> 			<p>8.598.706,42</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>549.763,78</p> 			</td> 			<td> 			<p>8.598.700,39</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>549.726,23</p> 			</td> 			<td> 			<p>8.598.686,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>549.692,57</p> 			</td> 			<td> 			<p>8.598.648,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>549.686,15</p> 			</td> 			<td> 			<p>8.598.645,34</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Área: 6.272,64m²</p>  			<p>Perímetro: 400,70m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM.<br>OBJETO: Execução de obras de contenção e estabilização de encostas<br>MUNICÍPIO: Candeias - Bahia<br>LOCALIDADE: Rua Getúlio Vargas Malembá</td></tr>
+<tr><td>Vértice</td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>549.656,20</td><td>8.598.675,30</td></tr>
+<tr><td>2</td><td>549.662,81</td><td>8.598.691,64</td></tr>
+<tr><td>3</td><td>549.683,24</td><td>8.598.717,70</td></tr>
+<tr><td>4</td><td>549.693,55</td><td>8.598.746,89</td></tr>
+<tr><td>5</td><td>549.721,76</td><td>8.598.736,58</td></tr>
+<tr><td>6</td><td>549.755,02</td><td>8.598.726,07</td></tr>
+<tr><td>7</td><td>549.783,04</td><td>8.598.718,09</td></tr>
+<tr><td>8</td><td>549.809,10</td><td>8.598.708,76</td></tr>
+<tr><td>9</td><td>549.806,38</td><td>8.598.697,47</td></tr>
+<tr><td>10</td><td>549.802,29</td><td>8.598.697,67</td></tr>
+<tr><td>11</td><td>549.778,95</td><td>8.598.706,42</td></tr>
+<tr><td>12</td><td>549.763,78</td><td>8.598.700,39</td></tr>
+<tr><td>13</td><td>549.726,23</td><td>8.598.686,58</td></tr>
+<tr><td>14</td><td>549.692,57</td><td>8.598.648,64</td></tr>
+<tr><td>15</td><td>549.686,15</td><td>8.598.645,34</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+<tr><td colspan="3">Área: 6.272,64m²<br>Perímetro: 400,70m</td></tr>
+</table>

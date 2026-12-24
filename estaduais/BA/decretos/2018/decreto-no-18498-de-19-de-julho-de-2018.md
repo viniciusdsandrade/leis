@@ -52,7 +52,12 @@ MUNICÍPIO: Ibirapuã - Bahia
 
 LOCALIDADE: Fazenda Ouro Branco
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>P1</p> </td> <td> <p>P2</p> </td> <td> <p>8.041.739,6712</p> </td> <td> <p>379.192,6402</p> </td> <td> <p>288°58'17"</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>P2</p> </td> <td> <p>P3</p> </td> <td> <p>8.041.740,6465</p> </td> <td> <p>379.189,8031</p> </td> <td> <p>18°58'21"</p> </td> <td> <p>388,56</p> </td> </tr> <tr> <td> <p>P3</p> </td> <td> <p>P4</p> </td> <td> <p>8.042.108,1008</p> </td> <td> <p>379.316,1307</p> </td> <td> <p>111°00'1"</p> </td> <td> <p>3,00</p> </td> </tr> <tr> <td> <p>P4</p> </td> <td> <p>P1</p> </td> <td> <p>8.042.107,0249</p> </td> <td> <p>379.318,9331</p> </td> <td> <p>198°58'21"</p> </td> <td> <p>388,46</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Leste (m) | Azimute | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| P1 | P2 | 8.041.739,6712 | 379.192,6402 | 288°58'17" | 3,00 |
+| P2 | P3 | 8.041.740,6465 | 379.189,8031 | 18°58'21" | 388,56 |
+| P3 | P4 | 8.042.108,1008 | 379.316,1307 | 111°00'1" | 3,00 |
+| P4 | P1 | 8.042.107,0249 | 379.318,9331 | 198°58'21" | 388,46 |
 
 Área Total: 1.165,53m²
 

@@ -47,4 +47,12 @@ Jairo Silveira Magalhães
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 17.305,48m²<br> 			LOCALIDADE: Avenida Engenheiro Antônio Leite do Vale, s/n<br> 			MUNICÍPIO: Oliveira dos Brejinhos - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p><strong>Coord. Norte (m)</strong></p> 			</td> 			<td> 			<p><strong>Coord. Leste (m)</strong></p> 			</td> 			<td> 			<p><strong>Azimute</strong></p> 			</td> 			<td> 			<p>Distância<br> 			(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-01</p> 			</td> 			<td> 			<p>8637210,4763</p> 			</td> 			<td> 			<p>729790,8952</p> 			</td> 			<td> 			<p>98°36'15,34''</p> 			</td> 			<td> 			<p>79,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-02</p> 			</td> 			<td> 			<p>8637198,5146</p> 			</td> 			<td> 			<p>729869,9485</p> 			</td> 			<td> 			<p>9°23'28,48''</p> 			</td> 			<td> 			<p>208,82</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-03</p> 			</td> 			<td> 			<p>8637404,5404</p> 			</td> 			<td> 			<p>729904,0235</p> 			</td> 			<td> 			<p>279°07'40,95''</p> 			</td> 			<td> 			<p>85,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P-04</p> 			</td> 			<td> 			<p>8637418,1039</p> 			</td> 			<td> 			<p>729819,6083</p> 			</td> 			<td> 			<p>187°52'24,86''</p> 			</td> 			<td> 			<p>209,60</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 583,88m<br> 			Área Total: 17.305,48m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 17.305,48m²<br>LOCALIDADE: Avenida Engenheiro Antônio Leite do Vale, s/n<br>MUNICÍPIO: Oliveira dos Brejinhos - Bahia</td></tr>
+<tr><td>Ponto</td><td><strong>Coord. Norte (m)</strong></td><td><strong>Coord. Leste (m)</strong></td><td><strong>Azimute</strong></td><td>Distância<br>(m)</td></tr>
+<tr><td>P-01</td><td>8637210,4763</td><td>729790,8952</td><td>98°36'15,34''</td><td>79,95</td></tr>
+<tr><td>P-02</td><td>8637198,5146</td><td>729869,9485</td><td>9°23'28,48''</td><td>208,82</td></tr>
+<tr><td>P-03</td><td>8637404,5404</td><td>729904,0235</td><td>279°07'40,95''</td><td>85,50</td></tr>
+<tr><td>P-04</td><td>8637418,1039</td><td>729819,6083</td><td>187°52'24,86''</td><td>209,60</td></tr>
+<tr><td colspan="5">Perímetro: 583,88m<br>Área Total: 17.305,48m²</td></tr>
+</table>

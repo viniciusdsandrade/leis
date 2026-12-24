@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada<br> 			MUNICÍPIO: Cícero Dantas - Bahia<br> 			LOCALIDADE: Povoado de Sobrado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>581.180,10</p> 			</td> 			<td> 			<p>8.838.052,53</p> 			</td> 			<td> 			<p>  73°20'47"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>581.185,85</p> 			</td> 			<td> 			<p>8.838.054,25</p> 			</td> 			<td> 			<p>161°32'05"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>581.187,75</p> 			</td> 			<td> 			<p>8.838.048,56</p> 			</td> 			<td> 			<p>253°20'47"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>581.182,00</p> 			</td> 			<td> 			<p>8.838.046,84</p> 			</td> 			<td> 			<p>341°32'05"</p> 			</td> 			<td> 			<p>      6,00 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 36,00m²<br> 			Perímetro: 24,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada<br>MUNICÍPIO: Cícero Dantas - Bahia<br>LOCALIDADE: Povoado de Sobrado</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>581.180,10</td><td>8.838.052,53</td><td>73°20'47"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>581.185,85</td><td>8.838.054,25</td><td>161°32'05"</td><td>6,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>581.187,75</td><td>8.838.048,56</td><td>253°20'47"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>581.182,00</td><td>8.838.046,84</td><td>341°32'05"</td><td>6,00</td></tr>
+<tr><td colspan="6">Área: 36,00m²<br>Perímetro: 24,00m</td></tr>
+</table>

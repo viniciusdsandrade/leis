@@ -172,11 +172,16 @@ I-A - a fabricação do formulário de segurança, de que trata o inciso V do §
 
 XXI - o item 5-B do Anexo 86 (Prots. ICMS 04/06 e 09/06):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/indústria)</p> </td> </tr> <tr> <td> <p>05-B</p> </td> <td> <p>Massas alimentícias não cozidas, nem recheadas, biscoitos, bolachas, bolos, wafers, pães, panetones e outros produtos similares, classificados nas posições 1902.1 e 1905.</p> </td> <td> <p>Protocolo ICMS 50/05</p> </td> <td> <p>AL, BA, CE, PB, PE, PI, RN e SE (Ver nota 17)</p> </td> <td colspan="2"> <p>a) nas operações com massas alimentícias e pães: 20% (vinte por cento); b) nas operações com demais produtos: 30% (trinta por cento).</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td>ACORDO</td><td>ESTADOS SIGNATÁRIOS</td><td>BASE DE CÁLCULO</td><td>M.V.A. (atacado/indústria)</td></tr>
+<tr><td>05-B</td><td>Massas alimentícias não cozidas, nem recheadas, biscoitos, bolachas, bolos, wafers, pães, panetones e outros produtos similares, classificados nas posições 1902.1 e 1905.</td><td>Protocolo ICMS 50/05</td><td>AL, BA, CE, PB, PE, PI, RN e SE (Ver nota 17)</td><td colspan="2">a) nas operações com massas alimentícias e pães: 20% (vinte por cento); b) nas operações com demais produtos: 30% (trinta por cento).</td></tr>
+</table>
 
 XXII - o item 19 do Anexo 86 (Prot. ICMS 06/06), produzindo efeitos retroativos a 1 de maio de 2006:
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/industria)</p> </td> </tr> <tr> <td> <p>19</p> </td> <td> <p>SORVETE</p> </td> <td> <p>Protocolo ICMS 45/91 (adesão da BA: Protocolo ICMS 16/99)</p> </td> <td> <p>AC, AP, BA, ES,  PA, PE, PI, RN e RS</p> </td> <td> <p>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</p> </td> <td> <p>Na falta de tabela de preços: 70%</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/industria) |
+| --- | --- | --- | --- | --- | --- |
+| 19 | SORVETE | Protocolo ICMS 45/91 (adesão da BA: Protocolo ICMS 16/99) | AC, AP, BA, ES, PA, PE, PI, RN e RS | Ver Nota 2 (na falta de tabela de preços: ver Nota 1) | Na falta de tabela de preços: 70% |
 
 XXIII - a Nota 3 do Anexo 86:
 
@@ -234,7 +239,9 @@ c) Piauí, a partir de 01/07/06.;
 
 X - o seguinte código ao Anexo 96:
 
-<table> <tbody> <tr> <td> <p>CNAE-Fiscal</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr> <tr> <td> <p>6024-0/03</p> </td> <td> <p>Transporte rodoviário de passageiros, regular, interestadual</p> </td> </tr> </tbody> </table>
+| CNAE-Fiscal | DESCRIÇÃO |
+| --- | --- |
+| 6024-0/03 | Transporte rodoviário de passageiros, regular, interestadual |
 
 **Art. 3º** - O caput do art. 6º e o art. 7 º do , de maio de 2000, passam a vigorar com as seguintes alterações:
 

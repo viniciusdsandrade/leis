@@ -28,7 +28,13 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Canarana</p>   </td>   <td>   <p>137, de 04 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Ibipitanga</p>   </td>   <td>   <p>63, de 02 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Piritiba</p>   </td>   <td>   <p>1326, de 02 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Quixabeira</p>   </td>   <td>   <p>020, de 02 de dezembro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Várzea Nova</p>   </td>   <td>   <p>25, de 25 de outubro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Canarana | 137, de 04 de dezembro de 2002 |
+| Ibipitanga | 63, de 02 de dezembro de 2002 |
+| Piritiba | 1326, de 02 de dezembro de 2002 |
+| Quixabeira | 020, de 02 de dezembro de 2002 |
+| Várzea Nova | 25, de 25 de outubro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

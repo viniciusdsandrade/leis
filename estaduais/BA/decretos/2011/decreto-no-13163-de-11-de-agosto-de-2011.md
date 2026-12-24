@@ -44,16 +44,44 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>COCOS - GALHEIRO</p>   <p>ÁREA - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>551830,5</p>   </td>   <td>   <p>8443177,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>551823,5</p>   </td>   <td>   <p>8443177,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>551823,5</p>   </td>   <td>   <p>8443170,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>551830,5</p>   </td>   <td>   <p>8443170,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">COCOS - GALHEIRO<br>ÁREA - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>551830,5</td><td>8443177,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>551823,5</td><td>8443177,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>551823,5</td><td>8443170,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>551830,5</td><td>8443170,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>COCOS - HOSPITAL MUNICIPAL</p>   <p>ÁREA - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>550504,5</p>   </td>   <td>   <p>8432627,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>550497,5</p>   </td>   <td>   <p>8432627,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>550497,5</p>   </td>   <td>   <p>8432620,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>550504,5</p>   </td>   <td>   <p>8432620,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">COCOS - HOSPITAL MUNICIPAL<br>ÁREA - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>550504,5</td><td>8432627,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>550497,5</td><td>8432627,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>550497,5</td><td>8432620,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>550504,5</td><td>8432620,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>COCOS - RIACHO JACARÉ</p>   <p>ÁREA - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>529930,5</p>   </td>   <td>   <p>8423231,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>529923,5</p>   </td>   <td>   <p>8423231,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>529923,5</p>   </td>   <td>   <p>8423224,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>529930,5</p>   </td>   <td>   <p>8423224,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">COCOS - RIACHO JACARÉ<br>ÁREA - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>529930,5</td><td>8423231,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>529923,5</td><td>8423231,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>529923,5</td><td>8423224,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>529930,5</td><td>8423224,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>  <tr>   <td colspan="5">   <p>COCOS - VEREDA DA CRUZ</p>   <p>ÁREA - 49,00m²</p>   <p>Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>519413,5</p>   </td>   <td>   <p>8411051,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>519406,5</p>   </td>   <td>   <p>8411051,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>519406,5</p>   </td>   <td>   <p>8411044,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>519413,5</p>   </td>   <td>   <p>8411044,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">COCOS - VEREDA DA CRUZ<br>ÁREA - 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>519413,5</td><td>8411051,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>519406,5</td><td>8411051,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>519406,5</td><td>8411044,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>519413,5</td><td>8411044,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

@@ -17,7 +17,9 @@ PORTARIA Nº 403735 DE 06 DE ABRIL DE 2022
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL,** no uso de suas atribuições e tendo em vista o disposto no(a) art. 107 a art.110, da Lei 6.677, de 26 de setembro de 1994, e/ou art.3º ao 7º da Lei nº 13.471, de 30 de dezembro de 2015, resolve conceder o direito à Licença-Prêmio ao(s) servidor(es) integrante(s) do Quadro de Pessoal deste órgão, abaixo relacionado(s):
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Matrícula</p> 			</td> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Quinquênio</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 			<td> 			<p>Data Fim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14179813</p> 			</td> 			<td> 			<p>ARIVALDO LOPES</p> 			</td> 			<td> 			<p>27.07.2004/26.07.2009</p> 			</td> 			<td> 			<p>02.05.2022</p> 			</td> 			<td> 			<p>31.05.2022</p> 			</td> 		</tr> 	</tbody> </table>
+| Matrícula | Nome | Quinquênio | Data Início | Data Fim |
+| --- | --- | --- | --- | --- |
+| 14179813 | ARIVALDO LOPES | 27.07.2004/26.07.2009 | 02.05.2022 | 31.05.2022 |
 
 CARLOS MELLO
 

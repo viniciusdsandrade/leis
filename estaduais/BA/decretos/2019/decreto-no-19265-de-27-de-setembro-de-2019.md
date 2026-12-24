@@ -48,4 +48,147 @@ Bruno Dauster
 
 Secretário da Casa Civil
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Nº</strong></p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Abaré</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Adustina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>América Dourada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Anguera</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Antas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Antônio Cardoso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Antônio Gonçalves</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Araci</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Barra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Barra do Mendes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Barro Alto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Biritinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Bom Jesus da Lapa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Boninal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Boquira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Botuporã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Brejões</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Brotas de Macaubas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Brumado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Caem</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Caetité</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>Cafarnaum</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>Caldeirão Grande</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>Campo Alegre de Lourdes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>Campo Formoso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>Canarana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>Candeal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>Cansanção</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>Capim Grosso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>Caturama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>Central</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>Cícero Dantas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>Conceição do Coité</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>Contendas do Sincorá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>Dom Basílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36</p> 			</td> 			<td> 			<p>Érico Cardoso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>37</p> 			</td> 			<td> 			<p>Euclides da Cunha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>38</p> 			</td> 			<td> 			<p>Feira de Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>39</p> 			</td> 			<td> 			<p>Filadélfia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>40</p> 			</td> 			<td> 			<p>Gavião</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>41</p> 			</td> 			<td> 			<p>Gentio do Ouro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>42</p> 			</td> 			<td> 			<p>Glória</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>43</p> 			</td> 			<td> 			<p>Heliópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44</p> 			</td> 			<td> 			<p>Iaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>45</p> 			</td> 			<td> 			<p>Ibiassucê</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>46</p> 			</td> 			<td> 			<p>Ibipeba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>47</p> 			</td> 			<td> 			<p>Ibipitanga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>48</p> 			</td> 			<td> 			<p>Ibiquera</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>49</p> 			</td> 			<td> 			<p>Ibitiara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>50</p> 			</td> 			<td> 			<p>Ibititá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>51</p> 			</td> 			<td> 			<p>Ichu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>52</p> 			</td> 			<td> 			<p>Ipecaetá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>53</p> 			</td> 			<td> 			<p>Irajuba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>54</p> 			</td> 			<td> 			<p>Iramaia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>55</p> 			</td> 			<td> 			<p>Iraquara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>56</p> 			</td> 			<td> 			<p>Irará</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>57</p> 			</td> 			<td> 			<p>Itaberaba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>58</p> 			</td> 			<td> 			<p>Itaguaçu da Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>59</p> 			</td> 			<td> 			<p>Itaquara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>60</p> 			</td> 			<td> 			<p>Itatim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>61</p> 			</td> 			<td> 			<p>Ituaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>62</p> 			</td> 			<td> 			<p>Jaguarari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>63</p> 			</td> 			<td> 			<p>Jeremoabo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>64</p> 			</td> 			<td> 			<p>Juazeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>65</p> 			</td> 			<td> 			<p>Jussara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>66</p> 			</td> 			<td> 			<p>Jussiape</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>67</p> 			</td> 			<td> 			<p>Lafaiete Coutinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>68</p> 			</td> 			<td> 			<p>Lagoa Real</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>69</p> 			</td> 			<td> 			<p>Lajedinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>70</p> 			</td> 			<td> 			<p>Lamarão</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>71</p> 			</td> 			<td> 			<p>Lençois</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>72</p> 			</td> 			<td> 			<p>Livramento de Nossa Senhora</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>73</p> 			</td> 			<td> 			<p>Macaúbas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>74</p> 			</td> 			<td> 			<p>Mairi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>75</p> 			</td> 			<td> 			<p>Malhada de Pedras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>76</p> 			</td> 			<td> 			<p>Marcionílio Souza</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>77</p> 			</td> 			<td> 			<p>Miguel Calmon</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>78</p> 			</td> 			<td> 			<p>Mirangaba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>79</p> 			</td> 			<td> 			<p>Morpará</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>80</p> 			</td> 			<td> 			<p>Mortugaba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>81</p> 			</td> 			<td> 			<p>Morro do Chapéu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>82</p> 			</td> 			<td> 			<p>Mulungu do Morro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>83</p> 			</td> 			<td> 			<p>Mundo Novo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>84</p> 			</td> 			<td> 			<p>Nova Fátima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>85</p> 			</td> 			<td> 			<p>Nova Itarana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>86</p> 			</td> 			<td> 			<p>Nova Redenção</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>87</p> 			</td> 			<td> 			<p>Nova Soure</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>88</p> 			</td> 			<td> 			<p>Novo Triunfo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>89</p> 			</td> 			<td> 			<p>Ourolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>90</p> 			</td> 			<td> 			<p>Palmeiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>91</p> 			</td> 			<td> 			<p>Paramirim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92</p> 			</td> 			<td> 			<p>Paulo Afonso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>93</p> 			</td> 			<td> 			<p>Paratinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>94</p> 			</td> 			<td> 			<p>Pé de Serra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>95</p> 			</td> 			<td> 			<p>Pedro Alexandre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>96</p> 			</td> 			<td> 			<p>Pilão Arcado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>97</p> 			</td> 			<td> 			<p>Pindaí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>98</p> 			</td> 			<td> 			<p>Pindobaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>99</p> 			</td> 			<td> 			<p>Pintadas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>100</p> 			</td> 			<td> 			<p>Piritiba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>101</p> 			</td> 			<td> 			<p>Ponto Novo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>102</p> 			</td> 			<td> 			<p>Presidente Dutra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>103</p> 			</td> 			<td> 			<p>Quixabeira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>104</p> 			</td> 			<td> 			<p>Rafael Jambeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>105</p> 			</td> 			<td> 			<p>Retirolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>106</p> 			</td> 			<td> 			<p>Riachão do Jacuípe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>107</p> 			</td> 			<td> 			<p>Rio do Antônio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>108</p> 			</td> 			<td> 			<p>Rio do Pires</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>109</p> 			</td> 			<td> 			<p>Rodelas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>110</p> 			</td> 			<td> 			<p>Ruy Barbosa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>111</p> 			</td> 			<td> 			<p>Santa Bárbara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>112</p> 			</td> 			<td> 			<p>Santa Brígida</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>113</p> 			</td> 			<td> 			<p>Santa Inês</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>114</p> 			</td> 			<td> 			<p>Santaluz</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>115</p> 			</td> 			<td> 			<p>Santanópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>116</p> 			</td> 			<td> 			<p>Santa Teresinha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>117</p> 			</td> 			<td> 			<p>São Domingos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>118</p> 			</td> 			<td> 			<p>São Félix do Coribe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>119</p> 			</td> 			<td> 			<p>São Gabriel</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>120</p> 			</td> 			<td> 			<p>São José do Jacuípe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>121</p> 			</td> 			<td> 			<p>Saúde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>122</p> 			</td> 			<td> 			<p>Senhor do Bonfim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>123</p> 			</td> 			<td> 			<p>Sento Sé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>124</p> 			</td> 			<td> 			<p>Serra Preta</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>125</p> 			</td> 			<td> 			<p>Serra do Ramalho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>126</p> 			</td> 			<td> 			<p>Serrolândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>127</p> 			</td> 			<td> 			<p>Sítio do Quinto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>128</p> 			</td> 			<td> 			<p>Sobradinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>129</p> 			</td> 			<td> 			<p>Souto Soares</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>130</p> 			</td> 			<td> 			<p>Tanque Novo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>131</p> 			</td> 			<td> 			<p>Tanquinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>132</p> 			</td> 			<td> 			<p>Tucano</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>133</p> 			</td> 			<td> 			<p>Uibaí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>134</p> 			</td> 			<td> 			<p>Umburanas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>135</p> 			</td> 			<td> 			<p>Utinga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>136</p> 			</td> 			<td> 			<p>Valente</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>137</p> 			</td> 			<td> 			<p>Várzea da Roça</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>138</p> 			</td> 			<td> 			<p>Várzea do Poço</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>139</p> 			</td> 			<td> 			<p>Várzea Nova</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>140</p> 			</td> 			<td> 			<p>Wagner</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">ANEXO ÚNICO</td></tr>
+<tr><td><strong>Nº</strong></td><td>MUNICÍPIO</td></tr>
+<tr><td>1</td><td>Abaré</td></tr>
+<tr><td>2</td><td>Adustina</td></tr>
+<tr><td>3</td><td>América Dourada</td></tr>
+<tr><td>4</td><td>Anguera</td></tr>
+<tr><td>5</td><td>Antas</td></tr>
+<tr><td>6</td><td>Antônio Cardoso</td></tr>
+<tr><td>7</td><td>Antônio Gonçalves</td></tr>
+<tr><td>8</td><td>Araci</td></tr>
+<tr><td>9</td><td>Barra</td></tr>
+<tr><td>10</td><td>Barra do Mendes</td></tr>
+<tr><td>11</td><td>Barro Alto</td></tr>
+<tr><td>12</td><td>Biritinga</td></tr>
+<tr><td>13</td><td>Bom Jesus da Lapa</td></tr>
+<tr><td>14</td><td>Boninal</td></tr>
+<tr><td>15</td><td>Boquira</td></tr>
+<tr><td>16</td><td>Botuporã</td></tr>
+<tr><td>17</td><td>Brejões</td></tr>
+<tr><td>18</td><td>Brotas de Macaubas</td></tr>
+<tr><td>19</td><td>Brumado</td></tr>
+<tr><td>20</td><td>Caem</td></tr>
+<tr><td>21</td><td>Caetité</td></tr>
+<tr><td>22</td><td>Cafarnaum</td></tr>
+<tr><td>23</td><td>Caldeirão Grande</td></tr>
+<tr><td>24</td><td>Campo Alegre de Lourdes</td></tr>
+<tr><td>25</td><td>Campo Formoso</td></tr>
+<tr><td>26</td><td>Canarana</td></tr>
+<tr><td>27</td><td>Candeal</td></tr>
+<tr><td>28</td><td>Cansanção</td></tr>
+<tr><td>29</td><td>Capim Grosso</td></tr>
+<tr><td>30</td><td>Caturama</td></tr>
+<tr><td>31</td><td>Central</td></tr>
+<tr><td>32</td><td>Cícero Dantas</td></tr>
+<tr><td>33</td><td>Conceição do Coité</td></tr>
+<tr><td>34</td><td>Contendas do Sincorá</td></tr>
+<tr><td>35</td><td>Dom Basílio</td></tr>
+<tr><td>36</td><td>Érico Cardoso</td></tr>
+<tr><td>37</td><td>Euclides da Cunha</td></tr>
+<tr><td>38</td><td>Feira de Santana</td></tr>
+<tr><td>39</td><td>Filadélfia</td></tr>
+<tr><td>40</td><td>Gavião</td></tr>
+<tr><td>41</td><td>Gentio do Ouro</td></tr>
+<tr><td>42</td><td>Glória</td></tr>
+<tr><td>43</td><td>Heliópolis</td></tr>
+<tr><td>44</td><td>Iaçu</td></tr>
+<tr><td>45</td><td>Ibiassucê</td></tr>
+<tr><td>46</td><td>Ibipeba</td></tr>
+<tr><td>47</td><td>Ibipitanga</td></tr>
+<tr><td>48</td><td>Ibiquera</td></tr>
+<tr><td>49</td><td>Ibitiara</td></tr>
+<tr><td>50</td><td>Ibititá</td></tr>
+<tr><td>51</td><td>Ichu</td></tr>
+<tr><td>52</td><td>Ipecaetá</td></tr>
+<tr><td>53</td><td>Irajuba</td></tr>
+<tr><td>54</td><td>Iramaia</td></tr>
+<tr><td>55</td><td>Iraquara</td></tr>
+<tr><td>56</td><td>Irará</td></tr>
+<tr><td>57</td><td>Itaberaba</td></tr>
+<tr><td>58</td><td>Itaguaçu da Bahia</td></tr>
+<tr><td>59</td><td>Itaquara</td></tr>
+<tr><td>60</td><td>Itatim</td></tr>
+<tr><td>61</td><td>Ituaçu</td></tr>
+<tr><td>62</td><td>Jaguarari</td></tr>
+<tr><td>63</td><td>Jeremoabo</td></tr>
+<tr><td>64</td><td>Juazeiro</td></tr>
+<tr><td>65</td><td>Jussara</td></tr>
+<tr><td>66</td><td>Jussiape</td></tr>
+<tr><td>67</td><td>Lafaiete Coutinho</td></tr>
+<tr><td>68</td><td>Lagoa Real</td></tr>
+<tr><td>69</td><td>Lajedinho</td></tr>
+<tr><td>70</td><td>Lamarão</td></tr>
+<tr><td>71</td><td>Lençois</td></tr>
+<tr><td>72</td><td>Livramento de Nossa Senhora</td></tr>
+<tr><td>73</td><td>Macaúbas</td></tr>
+<tr><td>74</td><td>Mairi</td></tr>
+<tr><td>75</td><td>Malhada de Pedras</td></tr>
+<tr><td>76</td><td>Marcionílio Souza</td></tr>
+<tr><td>77</td><td>Miguel Calmon</td></tr>
+<tr><td>78</td><td>Mirangaba</td></tr>
+<tr><td>79</td><td>Morpará</td></tr>
+<tr><td>80</td><td>Mortugaba</td></tr>
+<tr><td>81</td><td>Morro do Chapéu</td></tr>
+<tr><td>82</td><td>Mulungu do Morro</td></tr>
+<tr><td>83</td><td>Mundo Novo</td></tr>
+<tr><td>84</td><td>Nova Fátima</td></tr>
+<tr><td>85</td><td>Nova Itarana</td></tr>
+<tr><td>86</td><td>Nova Redenção</td></tr>
+<tr><td>87</td><td>Nova Soure</td></tr>
+<tr><td>88</td><td>Novo Triunfo</td></tr>
+<tr><td>89</td><td>Ourolândia</td></tr>
+<tr><td>90</td><td>Palmeiras</td></tr>
+<tr><td>91</td><td>Paramirim</td></tr>
+<tr><td>92</td><td>Paulo Afonso</td></tr>
+<tr><td>93</td><td>Paratinga</td></tr>
+<tr><td>94</td><td>Pé de Serra</td></tr>
+<tr><td>95</td><td>Pedro Alexandre</td></tr>
+<tr><td>96</td><td>Pilão Arcado</td></tr>
+<tr><td>97</td><td>Pindaí</td></tr>
+<tr><td>98</td><td>Pindobaçu</td></tr>
+<tr><td>99</td><td>Pintadas</td></tr>
+<tr><td>100</td><td>Piritiba</td></tr>
+<tr><td>101</td><td>Ponto Novo</td></tr>
+<tr><td>102</td><td>Presidente Dutra</td></tr>
+<tr><td>103</td><td>Quixabeira</td></tr>
+<tr><td>104</td><td>Rafael Jambeiro</td></tr>
+<tr><td>105</td><td>Retirolândia</td></tr>
+<tr><td>106</td><td>Riachão do Jacuípe</td></tr>
+<tr><td>107</td><td>Rio do Antônio</td></tr>
+<tr><td>108</td><td>Rio do Pires</td></tr>
+<tr><td>109</td><td>Rodelas</td></tr>
+<tr><td>110</td><td>Ruy Barbosa</td></tr>
+<tr><td>111</td><td>Santa Bárbara</td></tr>
+<tr><td>112</td><td>Santa Brígida</td></tr>
+<tr><td>113</td><td>Santa Inês</td></tr>
+<tr><td>114</td><td>Santaluz</td></tr>
+<tr><td>115</td><td>Santanópolis</td></tr>
+<tr><td>116</td><td>Santa Teresinha</td></tr>
+<tr><td>117</td><td>São Domingos</td></tr>
+<tr><td>118</td><td>São Félix do Coribe</td></tr>
+<tr><td>119</td><td>São Gabriel</td></tr>
+<tr><td>120</td><td>São José do Jacuípe</td></tr>
+<tr><td>121</td><td>Saúde</td></tr>
+<tr><td>122</td><td>Senhor do Bonfim</td></tr>
+<tr><td>123</td><td>Sento Sé</td></tr>
+<tr><td>124</td><td>Serra Preta</td></tr>
+<tr><td>125</td><td>Serra do Ramalho</td></tr>
+<tr><td>126</td><td>Serrolândia</td></tr>
+<tr><td>127</td><td>Sítio do Quinto</td></tr>
+<tr><td>128</td><td>Sobradinho</td></tr>
+<tr><td>129</td><td>Souto Soares</td></tr>
+<tr><td>130</td><td>Tanque Novo</td></tr>
+<tr><td>131</td><td>Tanquinho</td></tr>
+<tr><td>132</td><td>Tucano</td></tr>
+<tr><td>133</td><td>Uibaí</td></tr>
+<tr><td>134</td><td>Umburanas</td></tr>
+<tr><td>135</td><td>Utinga</td></tr>
+<tr><td>136</td><td>Valente</td></tr>
+<tr><td>137</td><td>Várzea da Roça</td></tr>
+<tr><td>138</td><td>Várzea do Poço</td></tr>
+<tr><td>139</td><td>Várzea Nova</td></tr>
+<tr><td>140</td><td>Wagner</td></tr>
+</table>

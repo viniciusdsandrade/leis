@@ -22,15 +22,40 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Agricultura, Irrigação e Reforma Agrária, o crédito suplementar no valor de R$13.284.731,00 (treze milhões, duzentos e oitenta e quatro mil, setecentos e trinta e um reais), a ser consignado às atividades a seguir mencionadas:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE DESPESA</p>   </td>   <td>   <p>VALOR               (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04163536.134</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>11.540.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04181116.139</p>   </td>   <td>   <p>3.1.00.00</p>   </td>   <td>   <p>1.736.731</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.00.00</p>   </td>   <td>   <p>8.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>13.284.731</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$1,00) |
+| --- | --- | --- | --- |
+| 10.02 | 04163536.134 | 3.1.00.00 | 11.540.000 |
+|  | 04181116.139 | 3.1.00.00 | 1.736.731 |
+|  |  | 3.4.00.00 | 8.000 |
+|  |  | TOTAL | 13.284.731 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04163536.134</p>   </td>   <td>   <p>3.1.14.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>11.540.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04181116.139</p>   </td>   <td>   <p>3.1.13.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.736.731</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.13.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>13.284.731</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 10.02 | 04163536.134 | 3.1.14.44 | 00 | 11.540.000 |
+|  | 04181116.139 | 3.1.13.44 | 00 | 1.736.731 |
+|  |  | 3.4.13.44 | 00 | 8.000 |
+|  |  | TOTAL |  | 13.284.731 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo aos projetos e atividades a seguir mencionados:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NAT. DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR          (R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>10.02</p>   </td>   <td>   <p>04171031.215</p>   </td>   <td>   <p>3.4.90.39</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>8.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04150896.136</p>   </td>   <td>   <p>3.1.13.44</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>25.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>04130666.120</p>   </td>   <td>   <p>3.1.11.41</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>180.000</p>   </td>  </tr>  <tr>   <td>   <p>12.02</p>   </td>   <td>   <p>16885395.227</p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>2.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>16885327.081</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>16905637.082</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>2.000.000</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>587.070</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>16875237.077</p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>806.700</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>4.5.90.99</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>831.880</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>16885375.281</p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>28.200</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>16885355.157</p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>59.420</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>09512675.223</p>   </td>   <td>   <p>4.5.14.42</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>34.049</p>   </td>  </tr>  <tr>   <td>   <p>23.02</p>   </td>   <td>   <p>11653641.499</p>   </td>   <td>   <p>4.5.90.51</p>   </td>   <td>   <p>01</p>   </td>   <td>   <p>4.724.412</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p></p>   </td>   <td>   <p>13.284.731</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR (R$1,00) |
+| --- | --- | --- | --- | --- |
+| 10.02 | 04171031.215 | 3.4.90.39 | 00 | 8.000 |
+|  | 04150896.136 | 3.1.13.44 | 00 | 25.000 |
+|  | 04130666.120 | 3.1.11.41 | 00 | 180.000 |
+| 12.02 | 16885395.227 | 4.5.11.42 | 01 | 2.000.000 |
+|  | 16885327.081 | 4.5.90.99 | 00 | 2.000.000 |
+|  | 16905637.082 | 4.5.90.99 | 00 | 2.000.000 |
+|  |  | 4.5.90.99 | 01 | 587.070 |
+|  | 16875237.077 | 4.5.90.99 | 00 | 806.700 |
+|  |  | 4.5.90.99 | 01 | 831.880 |
+|  | 16885375.281 | 4.5.11.42 | 01 | 28.200 |
+|  | 16885355.157 | 4.5.11.42 | 00 | 59.420 |
+|  | 09512675.223 | 4.5.14.42 | 01 | 34.049 |
+| 23.02 | 11653641.499 | 4.5.90.51 | 01 | 4.724.412 |
+|  |  | TOTAL |  | 13.284.731 |
 
 **Art. 3º** - Este Decreto entra em vigor na data da sua publicação, retroagindo seus efeitos a 28 de outubro do corrente ano.
 

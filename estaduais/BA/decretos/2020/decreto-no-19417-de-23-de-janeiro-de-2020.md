@@ -42,4 +42,14 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Ampliação de Unidade Escolar<br> 			ÁREA: 4.919,77m²<br> 			LOCALIDADE: Avenida Antônio Sérgio Carneiro, s/n<br> 			MUNICÍPIO: Água Fria</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 			<td> 			<p>Coord.Este(m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.685.954,43</p> 			</td> 			<td> 			<p>525.165,84</p> 			</td> 			<td> 			<p>288[º]18'28"</p> 			</td> 			<td> 			<p>69,15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.685.976,15</p> 			</td> 			<td> 			<p>525.100,19</p> 			</td> 			<td> 			<p>20[º]12'26"</p> 			</td> 			<td> 			<p>69,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.686.041,81</p> 			</td> 			<td> 			<p>525.124,36</p> 			</td> 			<td> 			<p>106[º]46'52"</p> 			</td> 			<td> 			<p>38,36</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.686.030,74</p> 			</td> 			<td> 			<p>525.161,08</p> 			</td> 			<td> 			<p>105[º]20'13"</p> 			</td> 			<td> 			<p>14,12</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.686.027,00</p> 			</td> 			<td> 			<p>525.174,71</p> 			</td> 			<td> 			<p>113[º]29'42"</p> 			</td> 			<td> 			<p>17,59</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.686.019,99</p> 			</td> 			<td> 			<p>525.190,84</p> 			</td> 			<td> 			<p>200[º]52'26"</p> 			</td> 			<td> 			<p>70,16</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 279,35m<br> 			Área total:4.919,77m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Ampliação de Unidade Escolar<br>ÁREA: 4.919,77m²<br>LOCALIDADE: Avenida Antônio Sérgio Carneiro, s/n<br>MUNICÍPIO: Água Fria</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte(m)</td><td>Coord.Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>1</td><td>8.685.954,43</td><td>525.165,84</td><td>288[º]18'28"</td><td>69,15</td></tr>
+<tr><td>2</td><td>8.685.976,15</td><td>525.100,19</td><td>20[º]12'26"</td><td>69,96</td></tr>
+<tr><td>3</td><td>8.686.041,81</td><td>525.124,36</td><td>106[º]46'52"</td><td>38,36</td></tr>
+<tr><td>4</td><td>8.686.030,74</td><td>525.161,08</td><td>105[º]20'13"</td><td>14,12</td></tr>
+<tr><td>5</td><td>8.686.027,00</td><td>525.174,71</td><td>113[º]29'42"</td><td>17,59</td></tr>
+<tr><td>6</td><td>8.686.019,99</td><td>525.190,84</td><td>200[º]52'26"</td><td>70,16</td></tr>
+<tr><td colspan="5">Perímetro: 279,35m<br>Área total:4.919,77m²</td></tr>
+</table>

@@ -38,7 +38,11 @@ D E C R E T A
 
 **Art. 4º** - Ficam destinados à Delegacia de Proteção à Mulher em Juazeiro, do atual Quadro de Pessoal da Secretaria da Segurança Pública, observados os quantitativos de sua lotação, os seguintes Cargos em Comissão:
 
-<table>  <tr>   <td>   <p>01 DELEGADO DE POLÍCIA MUNICIPAL 1ª CLASSE</p>   </td>   <td>   <p>DAI-5</p>   </td>  </tr>  <tr>   <td>   <p>01 CHEFE DE CARTÓRIO</p>   </td>   <td>   <p>DAI-7</p>   </td>  </tr>  <tr>   <td>   <p>01 CHEFE DE SETOR II</p>   </td>   <td>   <p>DAI-7</p>   </td>  </tr>  <tr>   <td>   <p>01 CHEFE DE SETOR III</p>   </td>   <td>   <p>DAI-8</p>   </td>  </tr> </table>
+| 01 DELEGADO DE POLÍCIA MUNICIPAL 1ª CLASSE | DAI-5 |
+| --- | --- |
+| 01 CHEFE DE CARTÓRIO | DAI-7 |
+| 01 CHEFE DE SETOR II | DAI-7 |
+| 01 CHEFE DE SETOR III | DAI-8 |
 
 **Art. 5º** - Este Decreto entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 

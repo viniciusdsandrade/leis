@@ -31,4 +31,10 @@ ADOLPHO LOYOLA
 
 Chefe do Gabinete do Governador
 
-<table> 	<tbody> 		<tr> 			<td colspan="4"> 			<p>ANEXO I</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nº</p> 			</td> 			<td> 			<p>MATRÍCULA</p> 			</td> 			<td> 			<p>NOME</p> 			</td> 			<td> 			<p>PERÍODO AQUISITIVO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>68.000.022</p> 			</td> 			<td> 			<p>CONSTANTINO BARBOSA DE SANTANA</p> 			</td> 			<td> 			<p>2014 a 2019</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>72.453.751</p> 			</td> 			<td> 			<p>CLEBER RODRIGO DE ALMEIDA RODRIGUEZ</p> 			</td> 			<td> 			<p>2018 a 2023</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>09.380.592</p> 			</td> 			<td> 			<p>VITÓRIO TIBIRIÇA NASCIMENTO</p> 			</td> 			<td> 			<p>2017 a 2022</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="4">ANEXO I</td></tr>
+<tr><td>Nº</td><td>MATRÍCULA</td><td>NOME</td><td>PERÍODO AQUISITIVO</td></tr>
+<tr><td>01</td><td>68.000.022</td><td>CONSTANTINO BARBOSA DE SANTANA</td><td>2014 a 2019</td></tr>
+<tr><td>02</td><td>72.453.751</td><td>CLEBER RODRIGO DE ALMEIDA RODRIGUEZ</td><td>2018 a 2023</td></tr>
+<tr><td>03</td><td>09.380.592</td><td>VITÓRIO TIBIRIÇA NASCIMENTO</td><td>2017 a 2022</td></tr>
+</table>

@@ -42,10 +42,67 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO I </p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: ELEVATÓRIA</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: GENTIO DO OURO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: IBITUNANE</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 45°00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8720509,5</p>   </td>   <td>   <p>747009,5</p>   </td>   <td>   <p>90º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8720509,5</p>   </td>   <td>   <p>747016,5</p>   </td>   <td>   <p>180º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8720502,5</p>   </td>   <td>   <p>747016,5</p>   </td>   <td>   <p>270º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8720502,5</p>   </td>   <td>   <p>747009,5</p>   </td>   <td>   <p>360º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 28.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 49.00m² - 0.00490ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO I<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: ELEVATÓRIA</td></tr>
+<tr><td colspan="6">MUNICÍPIO: GENTIO DO OURO</td></tr>
+<tr><td colspan="6">LOCALIDADE: IBITUNANE</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 45°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8720509,5</td><td>747009,5</td><td>90º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8720509,5</td><td>747016,5</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8720502,5</td><td>747016,5</td><td>270º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8720502,5</td><td>747009,5</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO II</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: GENTIO DO OURO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: IBITUNANE</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 45°00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8775744,5</p>   </td>   <td>   <p>747377,5</p>   </td>   <td>   <p>90º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8775744,5</p>   </td>   <td>   <p>747384,5</p>   </td>   <td>   <p>180º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8775737,5</p>   </td>   <td>   <p>747384,5</p>   </td>   <td>   <p>270º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8775737,5</p>   </td>   <td>   <p>747377,5</p>   </td>   <td>   <p>360º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 28.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área total = 49.00m² - 0.00490ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO II<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: RESERVATÓRIO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: GENTIO DO OURO</td></tr>
+<tr><td colspan="6">LOCALIDADE: IBITUNANE</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 45°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8775744,5</td><td>747377,5</td><td>90º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8775744,5</td><td>747384,5</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8775737,5</td><td>747384,5</td><td>270º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8775737,5</td><td>747377,5</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+</table>
 
-<table>  <tr>   <td colspan="8">   <p>ANEXO III</p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="8">   <p>IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</p>   </td>  </tr>  <tr>   <td colspan="8">   <p>MUNICÍPIO: GENTIO DO OURO</p>   </td>  </tr>  <tr>   <td colspan="8">   <p>LOCALIDADE: RIO DE CONTAS</p>   </td>  </tr>  <tr>   <td colspan="8">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="8">   <p>MERIDIANO CENTRAL: 45°00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td colspan="2">   <p>Vante</p>   </td>   <td colspan="2">   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td colspan="2">   <p>M02</p>   </td>   <td colspan="2">   <p>8722041,5</p>   </td>   <td>   <p>743778,5</p>   </td>   <td>   <p>90º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td colspan="2">   <p>M03</p>   </td>   <td colspan="2">   <p>8722041,5</p>   </td>   <td>   <p>743785,5</p>   </td>   <td>   <p>180º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td colspan="2">   <p>M04</p>   </td>   <td colspan="2">   <p>8722034,5</p>   </td>   <td>   <p>743785,5</p>   </td>   <td>   <p>270º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td colspan="2">   <p>M01</p>   </td>   <td colspan="2">   <p>8722034,5</p>   </td>   <td>   <p>743778,5</p>   </td>   <td>   <p>360º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro =</p>   </td>   <td>   <p>28.00m</p>   </td>   <td colspan="2">   <p> </p>   </td>   <td colspan="2">   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="4">   <p>Área total = 49.00m² - 0.00490ha</p>   </td>   <td colspan="2">   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>                          </tr>   </table>
+<table>
+<tr><td colspan="8">ANEXO III<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="8">IMÓVEL: LOCAÇÃO DA ELEVATÓRIA</td></tr>
+<tr><td colspan="8">MUNICÍPIO: GENTIO DO OURO</td></tr>
+<tr><td colspan="8">LOCALIDADE: RIO DE CONTAS</td></tr>
+<tr><td colspan="8">DATUM: WGS-84</td></tr>
+<tr><td colspan="8">MERIDIANO CENTRAL: 45°00"</td></tr>
+<tr><td>Estação</td><td colspan="2">Vante</td><td colspan="2">Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td colspan="2">M02</td><td colspan="2">8722041,5</td><td>743778,5</td><td>90º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td colspan="2">M03</td><td colspan="2">8722041,5</td><td>743785,5</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td colspan="2">M04</td><td colspan="2">8722034,5</td><td>743785,5</td><td>270º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td colspan="2">M01</td><td colspan="2">8722034,5</td><td>743778,5</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>Perímetro =</td><td>28.00m</td><td colspan="2"></td><td colspan="2"></td><td></td><td></td></tr>
+<tr><td colspan="4">Área total = 49.00m² - 0.00490ha</td><td colspan="2"></td><td></td><td></td></tr>
+<tr></tr>
+</table>
 
-<table>  <tr>   <td colspan="6">   <p>ANEXO IV </p>   <p>Cálculo Analítico de Área. Azimute. Coordenadas   Geográficas e UTM</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MUNICÍPIO: GENTIO DO OURO</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>LOCALIDADE: RIO DE CONTAS</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>DATUM: WGS-84</p>   </td>  </tr>  <tr>   <td colspan="6">   <p>MERIDIANO CENTRAL: 45°00"</p>   </td>  </tr>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord. Norte(m)</p>   </td>   <td>   <p>Coord. Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8721919,5</p>   </td>   <td>   <p>743656,5</p>   </td>   <td>   <p>90º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8721919,5</p>   </td>   <td>   <p>743663,5</p>   </td>   <td>   <p>180º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8721912,5</p>   </td>   <td>   <p>743663,5</p>   </td>   <td>   <p>270º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8721912,5</p>   </td>   <td>   <p>743656,5</p>   </td>   <td>   <p>360º 00' 00"</p>   </td>   <td>   <p>7.00 m</p>   </td>  </tr>  <tr>   <td colspan="2">   <p>Perímetro = 28.00m</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>  <tr>   <td colspan="3">   <p>Área total = 49.00m² - 0.00490ha</p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>   <td>   <p> </p>   </td>  </tr>   </table>
+<table>
+<tr><td colspan="6">ANEXO IV<br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM</td></tr>
+<tr><td colspan="6">IMÓVEL: LOCAÇÃO DO RESERVATÓRIO</td></tr>
+<tr><td colspan="6">MUNICÍPIO: GENTIO DO OURO</td></tr>
+<tr><td colspan="6">LOCALIDADE: RIO DE CONTAS</td></tr>
+<tr><td colspan="6">DATUM: WGS-84</td></tr>
+<tr><td colspan="6">MERIDIANO CENTRAL: 45°00"</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte(m)</td><td>Coord. Este(m)</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td>M01</td><td>M02</td><td>8721919,5</td><td>743656,5</td><td>90º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M02</td><td>M03</td><td>8721919,5</td><td>743663,5</td><td>180º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M03</td><td>M04</td><td>8721912,5</td><td>743663,5</td><td>270º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td>M04</td><td>M01</td><td>8721912,5</td><td>743656,5</td><td>360º 00' 00"</td><td>7.00 m</td></tr>
+<tr><td colspan="2">Perímetro = 28.00m</td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="3">Área total = 49.00m² - 0.00490ha</td><td></td><td></td><td></td></tr>
+</table>

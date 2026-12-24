@@ -52,7 +52,15 @@ DATUM: SAD-69
 
 MERID CENTRAL: 39º EGr
 
-<table>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte(m)</p>   </td>   <td>   <p>Coord Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8411425,36</p>   </td>   <td>   <p>332117,09</p>   </td>   <td>   <p>100º36'55"</p>   </td>   <td>   <p>9,00</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8411410,62</p>   </td>   <td>   <p>332114,32</p>   </td>   <td>   <p>190º36'55"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8411412,28</p>   </td>   <td>   <p>332105,48</p>   </td>   <td>   <p>280º36'55"</p>   </td>   <td>   <p>9,00</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8411427,02</p>   </td>   <td>   <p>332108,24</p>   </td>   <td>   <p>10º36'55"</p>   </td>   <td>   <p>15,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="5">   <p>48,00</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>135,00m²</p>   </td>   <td>   <p>0,013500ha</p>   </td>   <td colspan="3">   <p></p>   </td>  </tr> </table>
+<table>
+<tr><td>Estação</td><td>Vante</td><td>Coord Norte(m)</td><td>Coord Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8411425,36</td><td>332117,09</td><td>100º36'55"</td><td>9,00</td></tr>
+<tr><td>M02</td><td>M03</td><td>8411410,62</td><td>332114,32</td><td>190º36'55"</td><td>15,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8411412,28</td><td>332105,48</td><td>280º36'55"</td><td>9,00</td></tr>
+<tr><td>M04</td><td>M01</td><td>8411427,02</td><td>332108,24</td><td>10º36'55"</td><td>15,00</td></tr>
+<tr><td>Perímetro:</td><td colspan="5">48,00</td></tr>
+<tr><td>Área Total:</td><td>135,00m²</td><td>0,013500ha</td><td colspan="3"></td></tr>
+</table>
 
 ## ANEXO II — IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA
 
@@ -64,7 +72,15 @@ DATUM: SAD-69
 
 MERID CENTRAL: 39º EGr
 
-<table>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte(m)</p>   </td>   <td>   <p>Coord Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8410112,35</p>   </td>   <td>   <p>338569,16</p>   </td>   <td>   <p>162º37'46"</p>   </td>   <td>   <p>27,59</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8410109,42</p>   </td>   <td>   <p>338559,60</p>   </td>   <td>   <p>253º00'32"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8410135,75</p>   </td>   <td>   <p>338551,36</p>   </td>   <td>   <p>342º37'46"</p>   </td>   <td>   <p>27,59</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8410138,68</p>   </td>   <td>   <p>338560,93</p>   </td>   <td>   <p>73º00'32"</p>   </td>   <td>   <p>10,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="5">   <p>75,18m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>275,90m²</p>   </td>   <td>   <p>0,027590ha</p>   </td>   <td colspan="3">   <p></p>   </td>  </tr> </table>
+<table>
+<tr><td>Estação</td><td>Vante</td><td>Coord Norte(m)</td><td>Coord Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8410112,35</td><td>338569,16</td><td>162º37'46"</td><td>27,59</td></tr>
+<tr><td>M02</td><td>M03</td><td>8410109,42</td><td>338559,60</td><td>253º00'32"</td><td>10,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8410135,75</td><td>338551,36</td><td>342º37'46"</td><td>27,59</td></tr>
+<tr><td>M04</td><td>M01</td><td>8410138,68</td><td>338560,93</td><td>73º00'32"</td><td>10,00</td></tr>
+<tr><td>Perímetro:</td><td colspan="5">75,18m</td></tr>
+<tr><td>Área Total:</td><td>275,90m²</td><td>0,027590ha</td><td colspan="3"></td></tr>
+</table>
 
 ## ANEXO III — IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO ? 10m3
 
@@ -76,7 +92,15 @@ DATUM: SAD-69
 
 MERID CENTRAL: 39º EGr
 
-<table>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte(m)</p>   </td>   <td>   <p>Coord Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8411694,22</p>   </td>   <td>   <p>332927,34</p>   </td>   <td>   <p>93º29'29"</p>   </td>   <td>   <p>9,10</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8411688,23</p>   </td>   <td>   <p>332926,97</p>   </td>   <td>   <p>183º29'29"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8411688,79</p>   </td>   <td>   <p>332917,89</p>   </td>   <td>   <p>273º29'29"</p>   </td>   <td>   <p>9,10</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8411694,78</p>   </td>   <td>   <p>332918,25</p>   </td>   <td>   <p>3º29'29"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="5">   <p>30,20m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>54,61m²</p>   </td>   <td>   <p>0,005461ha</p>   </td>   <td colspan="3">   <p></p>   </td>  </tr> </table>
+<table>
+<tr><td>Estação</td><td>Vante</td><td>Coord Norte(m)</td><td>Coord Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8411694,22</td><td>332927,34</td><td>93º29'29"</td><td>9,10</td></tr>
+<tr><td>M02</td><td>M03</td><td>8411688,23</td><td>332926,97</td><td>183º29'29"</td><td>6,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8411688,79</td><td>332917,89</td><td>273º29'29"</td><td>9,10</td></tr>
+<tr><td>M04</td><td>M01</td><td>8411694,78</td><td>332918,25</td><td>3º29'29"</td><td>6,00</td></tr>
+<tr><td>Perímetro:</td><td colspan="5">30,20m</td></tr>
+<tr><td>Área Total:</td><td>54,61m²</td><td>0,005461ha</td><td colspan="3"></td></tr>
+</table>
 
 ## ANEXO IV — IMÓVEL: RESERVATÓRIO ELEVADO DE DISTRIBUIÇÃO ? 10m3
 
@@ -88,4 +112,12 @@ DATUM: SAD-69
 
 MERID CENTRAL: 39º EGr
 
-<table>  <tr>   <td>   <p>Estação</p>   </td>   <td>   <p>Vante</p>   </td>   <td>   <p>Coord Norte(m)</p>   </td>   <td>   <p>Coord Este(m)</p>   </td>   <td>   <p>Azimute</p>   </td>   <td>   <p>Distância(m)</p>   </td>  </tr>  <tr>   <td>   <p>M01</p>   </td>   <td>   <p>M02</p>   </td>   <td>   <p>8413888,33</p>   </td>   <td>   <p>328038,83</p>   </td>   <td>   <p>93º45'17"</p>   </td>   <td>   <p>9,10</p>   </td>  </tr>  <tr>   <td>   <p>M02</p>   </td>   <td>   <p>M03</p>   </td>   <td>   <p>8413882,35</p>   </td>   <td>   <p>328038,42</p>   </td>   <td>   <p>183º51'41"</p>   </td>   <td>   <p>6,00</p>   </td>  </tr>  <tr>   <td>   <p>M03</p>   </td>   <td>   <p>M04</p>   </td>   <td>   <p>8413882,96</p>   </td>   <td>   <p>328029,34</p>   </td>   <td>   <p>273º51'41"</p>   </td>   <td>   <p>9,10</p>   </td>  </tr>  <tr>   <td>   <p>M04</p>   </td>   <td>   <p>M01</p>   </td>   <td>   <p>8413888,93</p>   </td>   <td>   <p>328029,75</p>   </td>   <td>   <p>3º52'20"</p>   </td>   <td>   <p>5,98</p>   </td>  </tr>  <tr>   <td>   <p>Perímetro:</p>   </td>   <td colspan="5">   <p>30,18m</p>   </td>  </tr>  <tr>   <td>   <p>Área Total:</p>   </td>   <td>   <p>54,53m²</p>   </td>   <td>   <p>0,005453ha</p>   </td>   <td colspan="3">   <p></p>   </td>  </tr> </table>
+<table>
+<tr><td>Estação</td><td>Vante</td><td>Coord Norte(m)</td><td>Coord Este(m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>M01</td><td>M02</td><td>8413888,33</td><td>328038,83</td><td>93º45'17"</td><td>9,10</td></tr>
+<tr><td>M02</td><td>M03</td><td>8413882,35</td><td>328038,42</td><td>183º51'41"</td><td>6,00</td></tr>
+<tr><td>M03</td><td>M04</td><td>8413882,96</td><td>328029,34</td><td>273º51'41"</td><td>9,10</td></tr>
+<tr><td>M04</td><td>M01</td><td>8413888,93</td><td>328029,75</td><td>3º52'20"</td><td>5,98</td></tr>
+<tr><td>Perímetro:</td><td colspan="5">30,18m</td></tr>
+<tr><td>Área Total:</td><td>54,53m²</td><td>0,005453ha</td><td colspan="3"></td></tr>
+</table>

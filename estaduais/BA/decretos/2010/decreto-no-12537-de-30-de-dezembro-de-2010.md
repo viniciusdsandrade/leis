@@ -72,7 +72,12 @@ I - os itens 40.4 e 40.5 ao inciso II do caput do art. 353, produzindo efeitos a
 
 II - os subitens 43.4 e 43.5 ao Anexo 88, produzindo efeitos a partir de 01/01/2011:
 
-<table>  <tr>   <td>   <p>ITEM</p>   </td>   <td>   <p>MERCADORIA</p>   </td>   <td colspan="2">   <p>MVA (%)</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>AQUISIÇÕES NA INDÚSTRIA</p>   </td>   <td>   <p>AQUISIÇÕES NO ATACADO</p>   </td>  </tr>  <tr>   <td>   <p>43.4</p>   </td>   <td>   <p>Vergalhões - NCM 7213</p>   </td>   <td colspan="2">   <p>As constantes no Anexo Único do Protocolo ICMS 26/2010,   ajustadas nos termos da Cláusula Terceira em relação às aquisições   interestaduais.</p>   </td>  </tr>  <tr>   <td>   <p>43.5</p>   </td>   <td>   <p>Banheira de hidromassagem - NCM 7019</p>   </td>   <td colspan="2">   <p>As constantes no Anexo Único do Protocolo ICMS 26/2010,   ajustadas nos termos da Cláusula Terceira em relação às aquisições   interestaduais..</p>   </td>  </tr> </table>
+<table>
+<tr><td>ITEM</td><td>MERCADORIA</td><td colspan="2">MVA (%)</td></tr>
+<tr><td></td><td></td><td>AQUISIÇÕES NA INDÚSTRIA</td><td>AQUISIÇÕES NO ATACADO</td></tr>
+<tr><td>43.4</td><td>Vergalhões - NCM 7213</td><td colspan="2">As constantes no Anexo Único do Protocolo ICMS 26/2010, ajustadas nos termos da Cláusula Terceira em relação às aquisições interestaduais.</td></tr>
+<tr><td>43.5</td><td>Banheira de hidromassagem - NCM 7019</td><td colspan="2">As constantes no Anexo Único do Protocolo ICMS 26/2010, ajustadas nos termos da Cláusula Terceira em relação às aquisições interestaduais..</td></tr>
+</table>
 
 **Art. 3º** - No inciso XV do art. 1º do Decreto nº 12.534, publicado no Diário Oficial de 24/12/2010, onde se lê "XV - o art. 6º-A do art. 353:", leia-se "XV - o § 6º-A do art. 353:".
 

@@ -28,7 +28,15 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de "Situação de Emergência" a seguir indicados:
 
-<table>  <tr>   <td>   <p><strong>MUNICÍPIO</strong></p>   </td>   <td>   <p><strong>DECRETO N</strong><strong>os</strong></p>   </td>  </tr>  <tr>   <td>   <p>Boninal</p>   </td>   <td>   <p>898, de 26 de junho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Iuiu</p>   </td>   <td>   <p>024, de 30 de junho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Mansidão</p>   </td>   <td>   <p>029, de 03 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Piripá</p>   </td>   <td>   <p>09, de 10 de junho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Planaltino</p>   </td>   <td>   <p>012, de 11 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Riachão do Jacuípe</p>   </td>   <td>   <p>895, de 08 de julho de 2003</p>   </td>  </tr>  <tr>   <td>   <p>Tremedal</p>   </td>   <td>   <p>08, de 03 de julho de 2003</p>   </td>  </tr>   </table>
+| **MUNICÍPIO** | **DECRETO Nos** |
+| --- | --- |
+| Boninal | 898, de 26 de junho de 2003 |
+| Iuiu | 024, de 30 de junho de 2003 |
+| Mansidão | 029, de 03 de julho de 2003 |
+| Piripá | 09, de 10 de junho de 2003 |
+| Planaltino | 012, de 11 de julho de 2003 |
+| Riachão do Jacuípe | 895, de 08 de julho de 2003 |
+| Tremedal | 08, de 03 de julho de 2003 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

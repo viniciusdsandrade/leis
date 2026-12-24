@@ -22,7 +22,16 @@ D E C R E T A
 
 **Art. 1º** - Fica alterado, na conformidade dos quadros em anexo , que integram o presente Decreto, o 2º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td colspan="3">   <p>(R$1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA/ÓRGÃO</p>   </td>   <td colspan="3">   <p>RECURSOS ACUMULADOS DO 2º PTA</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>14.00</p>   </td>   <td>   <p>GOVERNO</p>   </td>   <td>   <p>2.088.000</p>   </td>   <td>   <p></p>   </td>   <td>   <p>2.088.000</p>   </td>  </tr>  <tr>   <td>   <p>16.00</p>   </td>   <td>   <p>JUSTIÇA E DIREITOS HUMANOS</p>   </td>   <td>   <p>                     3.604.500</p>   </td>   <td>   <p></p>   </td>   <td>   <p>                 3.604.500</p>   </td>  </tr>  <tr>   <td>   <p>20.00</p>   </td>   <td>   <p>SEGURANÇA PÚBLICA</p>   </td>   <td>   <p>5.969.000</p>   </td>   <td>   <p>48.000</p>   </td>   <td>   <p>6.017.000</p>   </td>  </tr>  <tr>   <td>   <p>23.00</p>   </td>   <td>   <p>CULTURA E TURISMO</p>   </td>   <td>   <p>6.566.180</p>   </td>   <td>   <p></p>   </td>   <td>   <p>6.566.180</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>                  113.712.800</p>   </td>   <td>   <p>                  95.262.867</p>   </td>   <td>   <p>                208.975.667</p>   </td>  </tr> </table>
+<table>
+<tr><td></td><td></td><td colspan="3">(R$1,00)</td></tr>
+<tr><td>CÓDIGO</td><td>SECRETARIA/ÓRGÃO</td><td colspan="3">RECURSOS ACUMULADOS DO 2º PTA</td></tr>
+<tr><td></td><td></td><td>ORDINÁRIOS</td><td>VINCULADOS</td><td>TOTAL</td></tr>
+<tr><td>14.00</td><td>GOVERNO</td><td>2.088.000</td><td></td><td>2.088.000</td></tr>
+<tr><td>16.00</td><td>JUSTIÇA E DIREITOS HUMANOS</td><td>3.604.500</td><td></td><td>3.604.500</td></tr>
+<tr><td>20.00</td><td>SEGURANÇA PÚBLICA</td><td>5.969.000</td><td>48.000</td><td>6.017.000</td></tr>
+<tr><td>23.00</td><td>CULTURA E TURISMO</td><td>6.566.180</td><td></td><td>6.566.180</td></tr>
+<tr><td></td><td>ACUMULADO DO ESTADO</td><td>113.712.800</td><td>95.262.867</td><td>208.975.667</td></tr>
+</table>
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

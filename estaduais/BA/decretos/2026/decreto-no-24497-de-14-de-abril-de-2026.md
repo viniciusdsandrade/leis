@@ -43,4 +43,12 @@ Marise Prado de Oliveira Chastinet
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Tanque de Alimentação Unidirecional - TAU<br> 			MUNICÍPIO: Barra do Choça- Bahia<br> 			LOCALIDADE: Fazenda Guarujá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>326.336,5300</p> 			</td> 			<td> 			<p>8.350.497,1990</p> 			</td> 			<td> 			<p>116°20'01"</p> 			</td> 			<td> 			<p>20,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>326.354,9960</p> 			</td> 			<td> 			<p>8.350.488,0590</p> 			</td> 			<td> 			<p>176°09'12"</p> 			</td> 			<td> 			<p>51,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>326.358,4510</p> 			</td> 			<td> 			<p>8.350.436,6730</p> 			</td> 			<td> 			<p>296°13'55"</p> 			</td> 			<td> 			<p>46,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V5</p> 			</td> 			<td> 			<p>326.316,3570</p> 			</td> 			<td> 			<p>8.350.457,4150</p> 			</td> 			<td> 			<p>26°53'16"</p> 			</td> 			<td> 			<p>44,61</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.505,21m²<br> 			Perímetro: 163,64m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Tanque de Alimentação Unidirecional - TAU<br>MUNICÍPIO: Barra do Choça- Bahia<br>LOCALIDADE: Fazenda Guarujá</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>326.336,5300</td><td>8.350.497,1990</td><td>116°20'01"</td><td>20,60</td></tr>
+<tr><td>V2</td><td>V3</td><td>326.354,9960</td><td>8.350.488,0590</td><td>176°09'12"</td><td>51,50</td></tr>
+<tr><td>V3</td><td>V4</td><td>326.358,4510</td><td>8.350.436,6730</td><td>296°13'55"</td><td>46,93</td></tr>
+<tr><td>V4</td><td>V5</td><td>326.316,3570</td><td>8.350.457,4150</td><td>26°53'16"</td><td>44,61</td></tr>
+<tr><td colspan="6">Área: 1.505,21m²<br>Perímetro: 163,64m</td></tr>
+</table>

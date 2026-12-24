@@ -54,15 +54,22 @@ c) notas explicativas de interesse para a arrecadação e a fiscalização do IC
 
 VI - a coluna "Mercadoria-NCM" dos subitens 15.1 e 15.2 do Anexo I, produzindo efeitos a partir de 01/03/2014:
 
-<table> <tbody> <tr> <td> <p>"Item</p> </td> <td> <p>Mercadoria - NCM</p> </td> </tr> <tr> <td> <p>15.1</p> </td> <td> <p>Colchões - 9404.2</p> </td> </tr> <tr> <td> <p>15.2</p> </td> <td> <p>Suportes para cama (somiês), inclusive "box" ? 9404.1";</p> </td> </tr> </tbody> </table>
+| "Item | Mercadoria - NCM |
+| --- | --- |
+| 15.1 | Colchões - 9404.2 |
+| 15.2 | Suportes para cama (somiês), inclusive "box" ? 9404.1"; |
 
 VII - a coluna "Mercadoria - NCM" dos itens 17 e 34 do Anexo 1:
 
-<table> <tbody> <tr> <td> <p>"Item</p> </td> <td> <p>Mercadoria - NCM</p> </td> </tr> <tr> <td> <p>17</p> </td> <td> <p>Discos fonográficos ? 8523.8;</p> <p>Fitas magnéticas não gravadas e gravadas- 8523.29.2 e 8523.29.3;</p> <p>Outros suportes magnéticos ? 8523.29.90; Suportes ópticos ? 8523.4</p> </td> </tr> <tr> <td> <p>34</p> </td> <td> <p>"Produtos comestíveis resultantes do abate de gado bovino, bufalino, suíno, ovino e caprino em estado natural, refrigerados, congelados, defumados, secos salgados ou temperados, exceto charque - 0201; 0202; 0203; 0204; 0206; 0209 e 0210";</p> </td> </tr> </tbody> </table>
+| "Item | Mercadoria - NCM |
+| --- | --- |
+| 17 | Discos fonográficos ? 8523.8;<br>Fitas magnéticas não gravadas e gravadas- 8523.29.2 e 8523.29.3;<br>Outros suportes magnéticos ? 8523.29.90; Suportes ópticos ? 8523.4 |
+| 34 | "Produtos comestíveis resultantes do abate de gado bovino, bufalino, suíno, ovino e caprino em estado natural, refrigerados, congelados, defumados, secos salgados ou temperados, exceto charque - 0201; 0202; 0203; 0204; 0206; 0209 e 0210"; |
 
 VIII - as colunas "MVA nas aquisições de UF signatária de acordo interestadual (conforme a Alíq. interestadual aplicada no estado de origem)", "MVA nas aquisições de UF não signatária de acordo interestadual (conforme a Alíq. interestadual aplicada no estado de origem)" e "MVA nas operações internas" do subitem 24.2 do Anexo 1:
 
-<table> <tbody> <tr> <td> <p>"24.2</p> </td> <td> <p>56,14% (Aliq. 4%)</p> <p>51,27% (Alíq. 7%)</p> </td> <td> <p>56,14% (Aliq. 4%)<br> 51,27% (Alíq. 7%)<br>    43,13% (Alíq. 12%)".<br> </p> </td> <td> <p>35%"</p> </td> </tr> </tbody> </table>
+| "24.2 | 56,14% (Aliq. 4%)<br>51,27% (Alíq. 7%) | 56,14% (Aliq. 4%)<br>51,27% (Alíq. 7%)<br>43,13% (Alíq. 12%)". | 35%" |
+| --- | --- | --- | --- |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 13.780, de 16 de março de 2012, os seguintes dispositivos:
 

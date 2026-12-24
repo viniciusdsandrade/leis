@@ -87,4 +87,46 @@ Ricardo César Mandarino Barretto
 
 Secretário da Segurança Pública
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p><strong>ANEXO ÚNICO</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Barra da Estiva</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>Boquira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>Botuporã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>04</p> 			</td> 			<td> 			<p>Brumado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>05</p> 			</td> 			<td> 			<p>Caculé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>06</p> 			</td> 			<td> 			<p>Caetité</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>07</p> 			</td> 			<td> 			<p>Candiba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>08</p> 			</td> 			<td> 			<p>Carinhanha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>09</p> 			</td> 			<td> 			<p>Caturama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Contendas do Sincorá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Dom Basílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Érico Cardoso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Feira da Mata</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Guanambi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Ibiassucê</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Ibicoara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Ibipitanga</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Igaporã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Ituaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Iuiú</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Jacaraci</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>Jussiape</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>Lagoa Real</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>Licínio de Almeida</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>Livramento de Nossa Senhora</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>Macaúbas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>Malhada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>Matina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>Mortugaba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>Palmas de Monte Alto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>Paramirim</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>Pindaí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>Riacho de Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>Rio de Contas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>Rio do Antônio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36</p> 			</td> 			<td> 			<p>Rio do Pires</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>37</p> 			</td> 			<td> 			<p>Sebastião Laranjeiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>38</p> 			</td> 			<td> 			<p>Tanhaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>39</p> 			</td> 			<td> 			<p>Tanque Novo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>40</p> 			</td> 			<td> 			<p>Urandi</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2"><strong>ANEXO ÚNICO</strong></td></tr>
+<tr><td>01</td><td>Barra da Estiva</td></tr>
+<tr><td>02</td><td>Boquira</td></tr>
+<tr><td>03</td><td>Botuporã</td></tr>
+<tr><td>04</td><td>Brumado</td></tr>
+<tr><td>05</td><td>Caculé</td></tr>
+<tr><td>06</td><td>Caetité</td></tr>
+<tr><td>07</td><td>Candiba</td></tr>
+<tr><td>08</td><td>Carinhanha</td></tr>
+<tr><td>09</td><td>Caturama</td></tr>
+<tr><td>10</td><td>Contendas do Sincorá</td></tr>
+<tr><td>11</td><td>Dom Basílio</td></tr>
+<tr><td>12</td><td>Érico Cardoso</td></tr>
+<tr><td>13</td><td>Feira da Mata</td></tr>
+<tr><td>14</td><td>Guanambi</td></tr>
+<tr><td>15</td><td>Ibiassucê</td></tr>
+<tr><td>16</td><td>Ibicoara</td></tr>
+<tr><td>17</td><td>Ibipitanga</td></tr>
+<tr><td>18</td><td>Igaporã</td></tr>
+<tr><td>19</td><td>Ituaçu</td></tr>
+<tr><td>20</td><td>Iuiú</td></tr>
+<tr><td>21</td><td>Jacaraci</td></tr>
+<tr><td>22</td><td>Jussiape</td></tr>
+<tr><td>23</td><td>Lagoa Real</td></tr>
+<tr><td>24</td><td>Licínio de Almeida</td></tr>
+<tr><td>25</td><td>Livramento de Nossa Senhora</td></tr>
+<tr><td>26</td><td>Macaúbas</td></tr>
+<tr><td>27</td><td>Malhada</td></tr>
+<tr><td>28</td><td>Matina</td></tr>
+<tr><td>29</td><td>Mortugaba</td></tr>
+<tr><td>30</td><td>Palmas de Monte Alto</td></tr>
+<tr><td>31</td><td>Paramirim</td></tr>
+<tr><td>32</td><td>Pindaí</td></tr>
+<tr><td>33</td><td>Riacho de Santana</td></tr>
+<tr><td>34</td><td>Rio de Contas</td></tr>
+<tr><td>35</td><td>Rio do Antônio</td></tr>
+<tr><td>36</td><td>Rio do Pires</td></tr>
+<tr><td>37</td><td>Sebastião Laranjeiras</td></tr>
+<tr><td>38</td><td>Tanhaçu</td></tr>
+<tr><td>39</td><td>Tanque Novo</td></tr>
+<tr><td>40</td><td>Urandi</td></tr>
+</table>

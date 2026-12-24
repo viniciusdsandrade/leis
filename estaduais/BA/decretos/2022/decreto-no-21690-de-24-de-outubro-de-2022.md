@@ -43,4 +43,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			SISTEMA DE ESGOTAMENTO SANITÁRIO<br> 			IMÓVEL: Estação Elevatória de Esgoto - EEE<br> 			MUNICÍPIO: Barreiras - Bahia<br> 			LOCALIDADE: Avenida Aylon Macedo, nº 1601, Lote - 01, Bairro Maria Percilia II</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>499.341,625</p> 			</td> 			<td> 			<p>8.657.173,321</p> 			</td> 			<td> 			<p>112°40'19"</p> 			</td> 			<td> 			<p>    15,91 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>499.356,309</p> 			</td> 			<td> 			<p>8.657.167,187</p> 			</td> 			<td> 			<p>23°23'12"</p> 			</td> 			<td> 			<p>  211,82 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>499.440,388</p> 			</td> 			<td> 			<p>8.657.361,607</p> 			</td> 			<td> 			<p>262°40'46"</p> 			</td> 			<td> 			<p>      9,30 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>499.431,164</p> 			</td> 			<td> 			<p>8.657.360,422</p> 			</td> 			<td> 			<p>205°34'26"</p> 			</td> 			<td> 			<p>  207,42 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 2.495,16m²<br> 			Perímetro: 444,46m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>SISTEMA DE ESGOTAMENTO SANITÁRIO<br>IMÓVEL: Estação Elevatória de Esgoto - EEE<br>MUNICÍPIO: Barreiras - Bahia<br>LOCALIDADE: Avenida Aylon Macedo, nº 1601, Lote - 01, Bairro Maria Percilia II</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>499.341,625</td><td>8.657.173,321</td><td>112°40'19"</td><td>15,91</td></tr>
+<tr><td>V2</td><td>V3</td><td>499.356,309</td><td>8.657.167,187</td><td>23°23'12"</td><td>211,82</td></tr>
+<tr><td>V3</td><td>V4</td><td>499.440,388</td><td>8.657.361,607</td><td>262°40'46"</td><td>9,30</td></tr>
+<tr><td>V4</td><td>V1</td><td>499.431,164</td><td>8.657.360,422</td><td>205°34'26"</td><td>207,42</td></tr>
+<tr><td colspan="6">Área: 2.495,16m²<br>Perímetro: 444,46m</td></tr>
+</table>

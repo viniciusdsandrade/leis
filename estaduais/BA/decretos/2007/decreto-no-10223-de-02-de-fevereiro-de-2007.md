@@ -60,7 +60,8 @@ c) conservar, sob sua guarda, uma cópia do arquivo eletrônico contendo os dado
 
 VIII - o item 22 do Anexo 6 (Conv. ICMS 157/06):
 
-<table> <tbody> <tr> <td> <p>22</p> </td> <td> <p>8701.90.90</p> </td> <td> <p>Tratores agrícolas de rodas, sem esteiras</p> </td> </tr> </tbody> </table>
+| 22 | 8701.90.90 | Tratores agrícolas de rodas, sem esteiras |
+| --- | --- | --- |
 
 IX - o anexo 96:
 
@@ -68,7 +69,59 @@ IX - o anexo 96:
 
 ATIVIDADES COM FORMA DE PAGAMENTO EM FUNÇÃO DA RECEITA BRUTA (a que se refere o § 1º do art. 118)
 
-<table> <tbody> <tr> <td> <p>CNAE-Fiscal</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr> <tr> <td> <p>1351-1/00</p> </td> <td> <p>Fabricação de artefatos têxteis para uso doméstico</p> </td> </tr> <tr> <td> <p>1354-5/00</p> </td> <td> <p>Fabricação de tecidos especiais, inclusive artefatos</p> </td> </tr> <tr> <td> <p>1411-8/01</p> </td> <td> <p>Confecção de roupas íntimas</p> </td> </tr> <tr> <td> <p>1411-8/02</p> </td> <td> <p>Facção de roupas íntimas</p> </td> </tr> <tr> <td> <p>1412-6/01</p> </td> <td> <p>Confecção de peças de vestuário, exceto roupas íntimas e as confeccionadas sob medida</p> </td> </tr> <tr> <td> <p>1412-6/02</p> </td> <td> <p>Confecção, sob medida, de peças do vestuário, exceto roupas íntimas</p> </td> </tr> <tr> <td> <p>1412-6/02</p> </td> <td> <p>Confecção, sob medida, de peças do vestuário, exceto roupas íntimas</p> </td> </tr> <tr> <td> <p>1412-6/03</p> </td> <td> <p>Facção de peças do vestuário, exceto roupas íntimas</p> </td> </tr> <tr> <td> <p>1413-4/01</p> </td> <td> <p>Confecção de roupas profissionais, exceto sob medida</p> </td> </tr> <tr> <td> <p>1413-4/02</p> </td> <td> <p>Confecção, sob medida, de roupas profissionais</p> </td> </tr> <tr> <td> <p>1413-4/03</p> </td> <td> <p>Facção de roupas profissionais</p> </td> </tr> <tr> <td> <p>1414-2/00</p> </td> <td> <p>Fabricação de acessórios do vestuário, exceto para segurança e proteção</p> </td> </tr> <tr> <td> <p>1421-5/00</p> </td> <td> <p>Fabricação de meias</p> </td> </tr> <tr> <td> <p>1422-3/00</p> </td> <td> <p>Fabricação de artigos do vestuário, produzidos em malharias e tricotagens, exceto meias</p> </td> </tr> <tr> <td> <p>1521-1/00</p> </td> <td> <p>Fabricação de artigos para viagem, bolsas e semelhantes de qualquer material</p> </td> </tr> <tr> <td> <p>1531-9/01</p> </td> <td> <p>Fabricação de calçados de couro</p> </td> </tr> <tr> <td> <p>1531-9/02</p> </td> <td> <p>Acabamento de calçados de couro sob contrato</p> </td> </tr> <tr> <td> <p>1532-7/00</p> </td> <td> <p>Fabricação de tênis de qualquer material</p> </td> </tr> <tr> <td> <p>1533-5/00</p> </td> <td> <p>Fabricação de calçados de material sintético</p> </td> </tr> <tr> <td> <p>1539-4/00</p> </td> <td> <p>Fabricação de calçados de materiais não especificados anteriormente</p> </td> </tr> <tr> <td> <p>1540-8/00</p> </td> <td> <p>Fabricação de partes para calçados, de qualquer material</p> </td> </tr> <tr> <td> <p>3292-2/01</p> </td> <td> <p>Fabricação de roupas de proteção e segurança e resistentes a fogo</p> </td> </tr> <tr> <td> <p>3299-0/99</p> </td> <td> <p>Fabricação de produtos diversos não especificados anteriormente</p> </td> </tr> <tr> <td> <p>4721-1/02</p> </td> <td> <p>Padaria e confeitaria com predominância de revenda</p> </td> </tr> <tr> <td> <p>4721-1/03</p> </td> <td> <p>Comércio varejista de laticínios e frios</p> </td> </tr> <tr> <td> <p>4721-1/04</p> </td> <td> <p>Comércio varejista de doces, balas, bombons e semelhantes</p> </td> </tr> <tr> <td> <p>4729-6/99</p> </td> <td> <p>Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificados anteriormente</p> </td> </tr> <tr> <td> <p>4729-6/99</p> </td> <td> <p>Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificados anteriormente</p> </td> </tr> <tr> <td> <p>4912-4/01</p> </td> <td> <p>Transporte ferroviário de passageiros, intermunicipal e interestadual</p> </td> </tr> <tr> <td> <p>4912-4/02</p> </td> <td> <p>Transporte ferroviário de passageiros municipal e intermunicipal metropolitano</p> </td> </tr> <tr> <td> <p>4921-3/02</p> </td> <td> <p>Transporte rodoviário de passageiros, regular, intermunicipal metropolitano</p> </td> </tr> <tr> <td> <p>4922-1/01</p> </td> <td> <p>Transporte rodoviário de passageiros, regular, intermunicipal</p> </td> </tr> <tr> <td> <p>4922-1/02</p> </td> <td> <p>Transporte rodoviário de passageiros, regular, interestadual</p> </td> </tr> <tr> <td> <p>5022-0/01</p> </td> <td> <p>Transporte por navegação interior de passageiros, intermunicipal não urbano, interestadual e internacional</p> </td> </tr> <tr> <td> <p>5091-2/02</p> </td> <td> <p>Transporte aquaviário intermunicipal, urbano</p> </td> </tr> <tr> <td> <p>5510-8/01</p> </td> <td> <p>Hotel</p> </td> </tr> <tr> <td> <p>5510-8/02</p> </td> <td> <p>Aparte Hotel</p> </td> </tr> <tr> <td> <p>5510-8/03</p> </td> <td> <p>Motel</p> </td> </tr> <tr> <td> <p>5590-6/01</p> </td> <td> <p>Albergues, exceto assistenciais</p> </td> </tr> <tr> <td> <p>5590-6/02</p> </td> <td> <p>Campings</p> </td> </tr> <tr> <td> <p>5590-6/03</p> </td> <td> <p>Pensões</p> </td> </tr> <tr> <td> <p>5590-6/99</p> </td> <td> <p>Outros tipos de alojamento</p> </td> </tr> <tr> <td> <p>5611-2/01</p> </td> <td> <p>Restaurantes e similares</p> </td> </tr> <tr> <td> <p>5611-2/02</p> </td> <td> <p>Bares e outros estabelecimentos especializados em servir bebidas</p> </td> </tr> <tr> <td> <p>5611-2/03</p> </td> <td> <p>Lanchonetes, casas de chá, de sucos e similares</p> </td> </tr> <tr> <td> <p>5612-1/00</p> </td> <td> <p>Serviços ambulantes de alimentação</p> </td> </tr> <tr> <td> <p>5620-1/01</p> </td> <td> <p>Fornecimento de alimentos preparados preponderantemente para empresas</p> </td> </tr> <tr> <td> <p>5620-1/02</p> </td> <td> <p>Serviços de alimentação para eventos e recepções bufê</p> </td> </tr> <tr> <td> <p>5620-1/03</p> </td> <td> <p>Cantinas - serviços de alimentação privativos</p> </td> </tr> <tr> <td> <p>5620-1/03</p> </td> <td> <p>Cantina (serviço de alimentação privativo) - exploração por terceiros</p> </td> </tr> <tr> <td> <p>5620-1/04</p> </td> <td> <p>Fornecimento de alimentos preparados preponderantemente para consumo domiciliar</p> </td> </tr> </tbody> </table>
+| CNAE-Fiscal | DESCRIÇÃO |
+| --- | --- |
+| 1351-1/00 | Fabricação de artefatos têxteis para uso doméstico |
+| 1354-5/00 | Fabricação de tecidos especiais, inclusive artefatos |
+| 1411-8/01 | Confecção de roupas íntimas |
+| 1411-8/02 | Facção de roupas íntimas |
+| 1412-6/01 | Confecção de peças de vestuário, exceto roupas íntimas e as confeccionadas sob medida |
+| 1412-6/02 | Confecção, sob medida, de peças do vestuário, exceto roupas íntimas |
+| 1412-6/02 | Confecção, sob medida, de peças do vestuário, exceto roupas íntimas |
+| 1412-6/03 | Facção de peças do vestuário, exceto roupas íntimas |
+| 1413-4/01 | Confecção de roupas profissionais, exceto sob medida |
+| 1413-4/02 | Confecção, sob medida, de roupas profissionais |
+| 1413-4/03 | Facção de roupas profissionais |
+| 1414-2/00 | Fabricação de acessórios do vestuário, exceto para segurança e proteção |
+| 1421-5/00 | Fabricação de meias |
+| 1422-3/00 | Fabricação de artigos do vestuário, produzidos em malharias e tricotagens, exceto meias |
+| 1521-1/00 | Fabricação de artigos para viagem, bolsas e semelhantes de qualquer material |
+| 1531-9/01 | Fabricação de calçados de couro |
+| 1531-9/02 | Acabamento de calçados de couro sob contrato |
+| 1532-7/00 | Fabricação de tênis de qualquer material |
+| 1533-5/00 | Fabricação de calçados de material sintético |
+| 1539-4/00 | Fabricação de calçados de materiais não especificados anteriormente |
+| 1540-8/00 | Fabricação de partes para calçados, de qualquer material |
+| 3292-2/01 | Fabricação de roupas de proteção e segurança e resistentes a fogo |
+| 3299-0/99 | Fabricação de produtos diversos não especificados anteriormente |
+| 4721-1/02 | Padaria e confeitaria com predominância de revenda |
+| 4721-1/03 | Comércio varejista de laticínios e frios |
+| 4721-1/04 | Comércio varejista de doces, balas, bombons e semelhantes |
+| 4729-6/99 | Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificados anteriormente |
+| 4729-6/99 | Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificados anteriormente |
+| 4912-4/01 | Transporte ferroviário de passageiros, intermunicipal e interestadual |
+| 4912-4/02 | Transporte ferroviário de passageiros municipal e intermunicipal metropolitano |
+| 4921-3/02 | Transporte rodoviário de passageiros, regular, intermunicipal metropolitano |
+| 4922-1/01 | Transporte rodoviário de passageiros, regular, intermunicipal |
+| 4922-1/02 | Transporte rodoviário de passageiros, regular, interestadual |
+| 5022-0/01 | Transporte por navegação interior de passageiros, intermunicipal não urbano, interestadual e internacional |
+| 5091-2/02 | Transporte aquaviário intermunicipal, urbano |
+| 5510-8/01 | Hotel |
+| 5510-8/02 | Aparte Hotel |
+| 5510-8/03 | Motel |
+| 5590-6/01 | Albergues, exceto assistenciais |
+| 5590-6/02 | Campings |
+| 5590-6/03 | Pensões |
+| 5590-6/99 | Outros tipos de alojamento |
+| 5611-2/01 | Restaurantes e similares |
+| 5611-2/02 | Bares e outros estabelecimentos especializados em servir bebidas |
+| 5611-2/03 | Lanchonetes, casas de chá, de sucos e similares |
+| 5612-1/00 | Serviços ambulantes de alimentação |
+| 5620-1/01 | Fornecimento de alimentos preparados preponderantemente para empresas |
+| 5620-1/02 | Serviços de alimentação para eventos e recepções bufê |
+| 5620-1/03 | Cantinas - serviços de alimentação privativos |
+| 5620-1/03 | Cantina (serviço de alimentação privativo) - exploração por terceiros |
+| 5620-1/04 | Fornecimento de alimentos preparados preponderantemente para consumo domiciliar |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284 , de 14 de março de 1997, os seguintes dispositivos:
 
@@ -84,7 +137,9 @@ g) à base de malato de sunitinibe - NBM/SH 3004.90.69;";
 
 III - o item 120 ao inciso VIII do caput do art. 17 (Conv. ICMS 148/06):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>FÁRMACOS</p> </td> <td> <p>NBM/SH FÁRMACOS</p> </td> <td> <p>MEDICAMENTOS</p> </td> <td> <p>NBM/SH MEDICAMENTOS</p> </td> </tr> <tr> <td> <p>120</p> </td> <td> <p>Deferasirox</p> </td> <td> <p>2933.99.69</p> </td> <td> <p>Deferasirox 125 mg por comprimido Deferasirox 250 mg por comprimido Deferasirox 500 mg por comprimido</p> </td> <td> <p>3003.90.79/ 3004.90.69</p> </td> </tr> </tbody> </table>
+| ITEM | FÁRMACOS | NBM/SH FÁRMACOS | MEDICAMENTOS | NBM/SH MEDICAMENTOS |
+| --- | --- | --- | --- | --- |
+| 120 | Deferasirox | 2933.99.69 | Deferasirox 125 mg por comprimido Deferasirox 250 mg por comprimido Deferasirox 500 mg por comprimido | 3003.90.79/ 3004.90.69 |
 
 IV - a alínea f ao inciso II do caput do art. 27 (Conv. ICMS 146/06):
 
@@ -110,7 +165,9 @@ b) fará o recolhimento complementar da antecipação do imposto apurado na form
 
 VII - o item 21 ao Anexo 86, efeitos a partir de 01 de março de 2007 (Conv. ICMS 135/06):
 
-<table> <tbody> <tr> <td> <p>ITEM</p> </td> <td> <p>MERCADORIA</p> </td> <td> <p>ACORDO</p> </td> <td> <p>ESTADOS SIGNATÁRIOS</p> </td> <td> <p>BASE DE CÁLCULO</p> </td> <td> <p>M.V.A. (atacado/indústria)</p> </td> </tr> <tr> <td> <p>21</p> </td> <td> <p>APARELHOS DE TELEFONIA CELULAR</p> </td> <td> <p>Convênio ICMS 135/06</p> </td> <td> <p>TODOS</p> </td> <td> <p>Ver Nota 2 (na falta de tabela de preços: ver Nota 1)</p> </td> <td> <p>Ver art. 61, inciso XIII</p> </td> </tr> </tbody> </table>
+| ITEM | MERCADORIA | ACORDO | ESTADOS SIGNATÁRIOS | BASE DE CÁLCULO | M.V.A. (atacado/indústria) |
+| --- | --- | --- | --- | --- | --- |
+| 21 | APARELHOS DE TELEFONIA CELULAR | Convênio ICMS 135/06 | TODOS | Ver Nota 2 (na falta de tabela de preços: ver Nota 1) | Ver art. 61, inciso XIII |
 
 **Art. 3º** - Fica acrescentado o parágrafo único ao art. 79 do Regulamento do Processo Administrativo Fiscal, aprovado pelo Decreto nº 7.629 , de 09 de julho de 1999, com a seguinte redação:
 

@@ -47,4 +47,12 @@ Nelson Vicente Portela Pellegrino
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Distância e Coordenadas UTM<br> 			OBJETO: Construção de Unidade Escolar<br> 			ÁREA: 5.300m²<br> 			LOCALIDADE: Avenida Professor Nelson Almeida Santiago, s/n, Centro<br> 			MUNICÍPIO: Crisópolis - Bahia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>8.729.195,957</p> 			</td> 			<td> 			<p>591.068,653</p> 			</td> 			<td> 			<p>145º09'05"</p> 			</td> 			<td> 			<p>100,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.729.113,890</p> 			</td> 			<td> 			<p>591.125,794</p> 			</td> 			<td> 			<p>235º09'05"</p> 			</td> 			<td> 			<p>53,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.729.083,606</p> 			</td> 			<td> 			<p>591.082,299</p> 			</td> 			<td> 			<p>325º09'05"</p> 			</td> 			<td> 			<p>100,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.729.165,672</p> 			</td> 			<td> 			<p>591.025,158</p> 			</td> 			<td> 			<p>55º09'05"</p> 			</td> 			<td> 			<p>53,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 306m?<br> 			Área total: 5.300m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO<br>Cálculo de Área, Distância e Coordenadas UTM<br>OBJETO: Construção de Unidade Escolar<br>ÁREA: 5.300m²<br>LOCALIDADE: Avenida Professor Nelson Almeida Santiago, s/n, Centro<br>MUNICÍPIO: Crisópolis - Bahia</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Azimute</td><td>Distância(m)</td></tr>
+<tr><td>0</td><td>8.729.195,957</td><td>591.068,653</td><td>145º09'05"</td><td>100,00</td></tr>
+<tr><td>1</td><td>8.729.113,890</td><td>591.125,794</td><td>235º09'05"</td><td>53,00</td></tr>
+<tr><td>2</td><td>8.729.083,606</td><td>591.082,299</td><td>325º09'05"</td><td>100,00</td></tr>
+<tr><td>3</td><td>8.729.165,672</td><td>591.025,158</td><td>55º09'05"</td><td>53,00</td></tr>
+<tr><td colspan="5">Perímetro: 306m?<br>Área total: 5.300m²</td></tr>
+</table>

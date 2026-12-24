@@ -237,4 +237,17 @@ Secretário do Planejamento, Ciência e Tecnologia
 
 ## ANEXO I — CARGOS EM COMISSÃO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>CARGOS</p> 			</td> 			<td> 			<p>SÍMBOLO</p> 			</td> 			<td> 			<p>QUANTIDADE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Chefe de Gabinete</p> 			</td> 			<td> 			<p>3-C</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Assessor Chefe</p> 			</td> 			<td> 			<p>3-C</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenador</p> 			</td> 			<td> 			<p>3-C</p> 			</td> 			<td> 			<p>03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Diretor de Inspetoria Setorial de Finanças</p> 			</td> 			<td> 			<p>3-C</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenador Adjunto</p> 			</td> 			<td> 			<p>4-C</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Assessor</p> 			</td> 			<td> 			<p>4-C</p> 			</td> 			<td> 			<p>08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Diretor do Centro Regional Integrado - CERIN</p> 			</td> 			<td> 			<p>4-C</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Diretor do Serviço de Administração Geral - SAG</p> 			</td> 			<td> 			<p>5-C</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretário-Executivo do Conselho Estadual de Desenvolvimento Econômico – CEDE</p> 			</td> 			<td> 			<p>5-C</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Secretário-Executivo do Conselho Estadual de Desenvolvimento Social - CEDS</p> 			</td> 			<td> 			<p>5-C</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Assessor</p> 			</td> 			<td> 			<p>6-C</p> 			</td> 			<td> 			<p>07</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Oficial de Gabinete</p> 			</td> 			<td> 			<p>10-C</p> 			</td> 			<td> 			<p>01</p> 			</td> 		</tr> 	</tbody> </table>
+| CARGOS | SÍMBOLO | QUANTIDADE |
+| --- | --- | --- |
+| Chefe de Gabinete | 3-C | 01 |
+| Assessor Chefe | 3-C | 01 |
+| Coordenador | 3-C | 03 |
+| Diretor de Inspetoria Setorial de Finanças | 3-C |  |
+| Coordenador Adjunto | 4-C | 01 |
+| Assessor | 4-C | 08 |
+| Diretor do Centro Regional Integrado - CERIN | 4-C |  |
+| Diretor do Serviço de Administração Geral - SAG | 5-C |  |
+| Secretário-Executivo do Conselho Estadual de Desenvolvimento Econômico – CEDE | 5-C |  |
+| Secretário-Executivo do Conselho Estadual de Desenvolvimento Social - CEDS | 5-C | 01 |
+| Assessor | 6-C | 07 |
+| Oficial de Gabinete | 10-C | 01 |

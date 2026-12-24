@@ -52,7 +52,12 @@ MUNICÍPIO: Antas - BA
 
 LOCALIDADE: Rua do Bom Conselho, s/n
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.848.077,8668</p> </td> <td> <p>572.913,3393</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>35,14</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.848.077,8668</p> </td> <td> <p>572.948,4807</p> </td> <td> <p>180°00'00"</p> </td> <td> <p>20,43</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.848.057,4306</p> </td> <td> <p>572.948,4807</p> </td> <td> <p>89°17'03"</p> </td> <td> <p>37,57</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V5</p> </td> <td> <p>8.848.057,9000</p> </td> <td> <p>572.910,9125</p> </td> <td> <p>356°04'12"</p> </td> <td> <p>20,11</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.848.077,8668 | 572.913,3393 | 90°00'00" | 35,14 |
+| V2 | V3 | 8.848.077,8668 | 572.948,4807 | 180°00'00" | 20,43 |
+| V3 | V4 | 8.848.057,4306 | 572.948,4807 | 89°17'03" | 37,57 |
+| V4 | V5 | 8.848.057,9000 | 572.910,9125 | 356°04'12" | 20,11 |
 
 Área Total: 734,70m²
 

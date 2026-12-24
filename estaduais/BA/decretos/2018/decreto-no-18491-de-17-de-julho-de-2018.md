@@ -52,7 +52,12 @@ MUNICÍPIO: Macajuba - Bahia
 
 LOCALIDADE: Fazenda Floresta, Rodovia BA 130, Km 106,50
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Ângulo</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.658.123,88</p> </td> <td> <p>352.585,99</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>19,48</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.658.117,10</p> </td> <td> <p>352.604,23</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>25,54</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.658.093,01</p> </td> <td> <p>352.595,44</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>19,46</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.658.099,70</p> </td> <td> <p>352.577,15</p> </td> <td> <p>90°00'00"</p> </td> <td> <p>25,73</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Leste (m) | Ângulo | Dist. (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.658.123,88 | 352.585,99 | 90°00'00" | 19,48 |
+| V2 | V3 | 8.658.117,10 | 352.604,23 | 90°00'00" | 25,54 |
+| V3 | V4 | 8.658.093,01 | 352.595,44 | 90°00'00" | 19,46 |
+| V4 | V1 | 8.658.099,70 | 352.577,15 | 90°00'00" | 25,73 |
 
 Área Total: 499,77m²
 

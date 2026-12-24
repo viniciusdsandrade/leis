@@ -22,23 +22,33 @@ D E C R E T A
 
 **Art. 1º** - Fica aberto, ao Orçamento Fiscal, na Secretaria da Indústria, Comércio e Turismo, o crédito suplementar no valor de R$1.893.493,90 (hum milhão, oitocentos e noventa e três mil, quatrocentos e noventa e três reais e noventa centavos), a ser consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE    DESPESA</p>   </td>   <td>   <p>VALOR                      (R$)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11623465.447</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>1.893.493,90</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$) |
+| --- | --- | --- | --- |
+| 15.02 | 11623465.447 | 4.5.00.00 | 1.893.493,90 |
 
 **Parágrafo único** - Os acréscimos resultantes da suplementação de que se trata este artigo são detalhados e apropriados no Orçamento Analítico vigente do Poder Executivo da seguinte forma:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR               (R$)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11623465.447</p>   </td>   <td>   <p>4.5.11.42</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.893.493,90</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (R$) |
+| --- | --- | --- | --- | --- |
+| 15.02 | 11623465.447 | 4.5.11.42 | 00 | 1.893.493,90 |
 
 **Art. 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta da anulação da dotação consignada no Orçamento Analítico vigente do Poder Executivo ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>UNIDADE ORÇAMENTÁRIA</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR            (R$)</p>   </td>  </tr>  <tr>   <td>   <p>15.02</p>   </td>   <td>   <p>11653641.499</p>   </td>   <td>   <p>4.5.90.51</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.893.493,90</p>   </td>  </tr> </table>
+| UNIDADE ORÇAMENTÁRIA | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DE RECURSOS | VALOR (R$) |
+| --- | --- | --- | --- | --- |
+| 15.02 | 11653641.499 | 4.5.90.51 | 00 | 1.893.493,90 |
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica aberto ao Orçamento vigente na Superintendência de Desenvolvimento Industrial e Comercial - SUDIC, o crédito suplementar que será consignado ao seguinte projeto:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>GRUPO DE               DESPESA</p>   </td>   <td>   <p>VALOR                        (R$)</p>   </td>  </tr>  <tr>   <td>   <p>15.62</p>   </td>   <td>   <p>11623463.549</p>   </td>   <td>   <p>4.5.00.00</p>   </td>   <td>   <p>1.893.493,90</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | GRUPO DE DESPESA | VALOR (R$) |
+| --- | --- | --- | --- |
+| 15.62 | 11623463.549 | 4.5.00.00 | 1.893.493,90 |
 
 **§ 1º** - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade da seguinte forma:
 
-<table>  <tr>   <td>   <p>ENTIDADE</p>   </td>   <td>   <p>PROJETO/ ATIVIDADE</p>   </td>   <td>   <p>NATUREZA DA DESPESA</p>   </td>   <td>   <p>FONTE DERECURSOS</p>   </td>   <td>   <p>VALOR             (R$)</p>   </td>  </tr>  <tr>   <td>   <p>15.62</p>   </td>   <td>   <p>11623463.549</p>   </td>   <td>   <p>4.5..90.51</p>   </td>   <td>   <p>00</p>   </td>   <td>   <p>1.893.493,90</p>   </td>  </tr> </table>
+| ENTIDADE | PROJETO/ ATIVIDADE | NATUREZA DA DESPESA | FONTE DERECURSOS | VALOR (R$) |
+| --- | --- | --- | --- | --- |
+| 15.62 | 11623463.549 | 4.5..90.51 | 00 | 1.893.493,90 |
 
 **§ 2º** - As despesas decorrentes da abertura do presente crédito suplementar correrão por conta do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do Processo nº 16.837/94 - SEPLANTEC.
 

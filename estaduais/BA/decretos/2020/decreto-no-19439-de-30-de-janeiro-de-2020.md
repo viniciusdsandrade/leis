@@ -46,4 +46,13 @@ Tereza Cristina Paim Xavier Carvalho
 
 Secretária da Saúde em exercício
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>ANEXO ÚNICO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte</p> 			</td> 			<td> 			<p>Coord.Este</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p>(m)</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.569.869,93</p> 			</td> 			<td> 			<p>553.472,12</p> 			</td> 			<td> 			<p>145[º]38'58"</p> 			</td> 			<td> 			<p>32,49</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.569.843,11</p> 			</td> 			<td> 			<p>553.490,45</p> 			</td> 			<td> 			<p>231[º]45'30"</p> 			</td> 			<td> 			<p>122,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.569.767,46</p> 			</td> 			<td> 			<p>553.394,46</p> 			</td> 			<td> 			<p>314[º]30'43"</p> 			</td> 			<td> 			<p>29,06</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.569.787,83</p> 			</td> 			<td> 			<p>553.373,74</p> 			</td> 			<td> 			<p>50[º]09'16"</p> 			</td> 			<td> 			<p>128,14</p> 			</td> 		</tr> 		<tr> 			<td colspan="5"> 			<p>Perímetro: 311,90m<br> 			Área total: 3.833,11m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO ÚNICO</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte</td><td>Coord.Este</td><td>Azimute</td><td>Distância</td></tr>
+<tr><td></td><td>(m)</td><td>(m)</td><td></td><td>(m)</td></tr>
+<tr><td>1</td><td>8.569.869,93</td><td>553.472,12</td><td>145[º]38'58"</td><td>32,49</td></tr>
+<tr><td>2</td><td>8.569.843,11</td><td>553.490,45</td><td>231[º]45'30"</td><td>122,22</td></tr>
+<tr><td>3</td><td>8.569.767,46</td><td>553.394,46</td><td>314[º]30'43"</td><td>29,06</td></tr>
+<tr><td>4</td><td>8.569.787,83</td><td>553.373,74</td><td>50[º]09'16"</td><td>128,14</td></tr>
+<tr><td colspan="5">Perímetro: 311,90m<br>Área total: 3.833,11m²</td></tr>
+</table>

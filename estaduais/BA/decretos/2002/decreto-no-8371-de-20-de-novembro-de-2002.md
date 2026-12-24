@@ -28,7 +28,12 @@ D E C R E T A
 
 **Art. 1º** - Ficam homologados os Decretos Municipais de Situação de Emergência a seguir indicados:
 
-<table>  <tr>   <td>   <p>MUNICÍPIO</p>   </td>   <td>   <p>DECRETO</p>   </td>  </tr>  <tr>   <td>   <p>Coronel João Sá</p>   </td>   <td>   <p>192, de 29 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Queimadas</p>   </td>   <td>   <p>013, de 30 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Quijingue</p>   </td>   <td>   <p>011, de 23 de outubro de 2002</p>   </td>  </tr>  <tr>   <td>   <p>Rodelas</p>   </td>   <td>   <p>16, de 07 de novembro de 2002</p>   </td>  </tr> </table>
+| MUNICÍPIO | DECRETO |
+| --- | --- |
+| Coronel João Sá | 192, de 29 de outubro de 2002 |
+| Queimadas | 013, de 30 de outubro de 2002 |
+| Quijingue | 011, de 23 de outubro de 2002 |
+| Rodelas | 16, de 07 de novembro de 2002 |
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação.
 

@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Poço II<br> 			MUNICÍPIO: Entre Rios - Bahia<br> 			LOCALIDADE: Fazenda Rancho Mascarenhas.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8.675.074,7910 </p> 			</td> 			<td> 			<p>598.090,2780 </p> 			</td> 			<td> 			<p>51°56'29"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8.675.084,0380 </p> 			</td> 			<td> 			<p>598.102,0880 </p> 			</td> 			<td> 			<p>321°56'28"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8.675.095,8480 </p> 			</td> 			<td> 			<p>598.092,8410 </p> 			</td> 			<td> 			<p>231°56'29"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8.675.086,6010 </p> 			</td> 			<td> 			<p>598.081,0300 </p> 			</td> 			<td> 			<p>141°56'28"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 225,00m²<br> 			Perímetro: 60,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Poço II<br>MUNICÍPIO: Entre Rios - Bahia<br>LOCALIDADE: Fazenda Rancho Mascarenhas.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.675.074,7910</td><td>598.090,2780</td><td>51°56'29"</td><td>15,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.675.084,0380</td><td>598.102,0880</td><td>321°56'28"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.675.095,8480</td><td>598.092,8410</td><td>231°56'29"</td><td>15,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.675.086,6010</td><td>598.081,0300</td><td>141°56'28"</td><td>15,00</td></tr>
+<tr><td colspan="6">Área: 225,00m²<br>Perímetro: 60,00m</td></tr>
+</table>

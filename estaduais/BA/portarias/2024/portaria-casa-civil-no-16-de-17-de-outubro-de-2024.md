@@ -113,7 +113,15 @@ EDITAL Nº 01 DE 17 DE OUTUBRO DE 2024
 
 **Art. 7º** - O presente Processo Eletivo obedecerá ao seguinte cronograma:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>ETAPA</p> 			</td> 			<td> 			<p>DATA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Abertura das inscrições</p> 			</td> 			<td> 			<p>18/10/2024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Encerramento das inscrições</p> 			</td> 			<td> 			<p>01/11/2024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Publicação do resultado da etapa de habilitação</p> 			</td> 			<td> 			<p>06/11/2024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Prazo para interposição de recurso sobre o resultado da habilitação</p> 			</td> 			<td> 			<p>08/11/2024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado dos recursos da etapa de habilitação</p> 			</td> 			<td> 			<p>13/11/2024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Assembleia de eleição das organizações habilitadas - Plenária Eleitoral</p> 			</td> 			<td> 			<p>26/11/2024</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Publicação do resultado final da relação de entidades e redes que comporão o CEAPO</p> 			</td> 			<td> 			<p>29/11/2024</p> 			</td> 		</tr> 	</tbody> </table>
+| ETAPA | DATA |
+| --- | --- |
+| Abertura das inscrições | 18/10/2024 |
+| Encerramento das inscrições | 01/11/2024 |
+| Publicação do resultado da etapa de habilitação | 06/11/2024 |
+| Prazo para interposição de recurso sobre o resultado da habilitação | 08/11/2024 |
+| Resultado dos recursos da etapa de habilitação | 13/11/2024 |
+| Assembleia de eleição das organizações habilitadas - Plenária Eleitoral | 26/11/2024 |
+| Publicação do resultado final da relação de entidades e redes que comporão o CEAPO | 29/11/2024 |
 
 **Parágrafo único -** Os prazos referidos no cronograma constante no *caput* deste artigo poderão ser prorrogados por até 30 (trinta) dias, por ato da Comissão Eleitoral, a ser amplamente divulgado no sítio eletrônico *https://bahiasemfome.ba.gov.br/comissao-estadual-de-agroecologia-e-prod….*
 
@@ -199,13 +207,28 @@ Coordenador da CEAPO
 
 ## ANEXO I — FORMULÁRIO DE INSCRIÇÃO
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>IDENTIFICAÇÃO DA ORGANIZAÇÃO (CANDIDATA)</p>  			<p>Entidades da sociedade civil, das entidades públicas acadêmicas e de pesquisa, e das redes de escolas comunitárias do campo </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome da Entidade:</p> 			</td> 			<td> 			<p>CNPJ:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Endereço:</p> 			</td> 			<td> 			<p>Município:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E-mail:</p> 			</td> 			<td> 			<p>Telefone:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><em>Site </em>(opcional):</p> 			</td> 			<td> 			<p>Território de Identidade:</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Tempo de atuação no campo de agroecologia e produção orgânica: </p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Qual o âmbito de atuação da organização?                                Municipal (   )   Estadual (   )</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>IDENTIFICAÇÃO DO REPRESENTANTE LEGAL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome do (a) representante legal:</p>  			<p>Data de nascimento:</p> 			</td> 			<td> 			<p>RG: </p>  			<p>Órgão: </p>  			<p>Data Exp:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Identificação Étnico-racial (conforme categorias IBGE):</p>  			<p>(   )Preto     (   )Branco</p>  			<p>(   )Pardo    (   )Amarelo          (   )Indígena</p> 			</td> 			<td> 			<p>Endereço residencial:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E-mail:</p> 			</td> 			<td> 			<p>Telefone:</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">IDENTIFICAÇÃO DA ORGANIZAÇÃO (CANDIDATA)<br>Entidades da sociedade civil, das entidades públicas acadêmicas e de pesquisa, e das redes de escolas comunitárias do campo</td></tr>
+<tr><td>Nome da Entidade:</td><td>CNPJ:</td></tr>
+<tr><td>Endereço:</td><td>Município:</td></tr>
+<tr><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td><em>Site</em> (opcional):</td><td>Território de Identidade:</td></tr>
+<tr><td colspan="2">Tempo de atuação no campo de agroecologia e produção orgânica:</td></tr>
+<tr><td colspan="2">Qual o âmbito de atuação da organização? Municipal ( ) Estadual ( )</td></tr>
+<tr><td colspan="2">IDENTIFICAÇÃO DO REPRESENTANTE LEGAL</td></tr>
+<tr><td>Nome do (a) representante legal:<br>Data de nascimento:</td><td>RG:<br>Órgão:<br>Data Exp:</td></tr>
+<tr><td>Identificação Étnico-racial (conforme categorias IBGE):<br>( )Preto ( )Branco<br>( )Pardo ( )Amarelo ( )Indígena</td><td>Endereço residencial:</td></tr>
+<tr><td>E-mail:</td><td>Telefone:</td></tr>
+</table>
 
 ## ANEXO II — INDICAÇÃO DE MEMBROS
 
 Indico os(as) representantes, titulares e suplentes, abaixo discriminados para representar \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ (nome da entidade ou rede) na Plenária Eleitoral da Comissão Estadual de Agroecologia - CEAPO, conforme disposto no Edital de Convocação CEAPO nº \_\_\_\_\_\_\_\_ de \_\_\_\_\_ de \_\_\_\_\_\_\_\_\_ de 2024:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>NOME</p> 			</td> 			<td> 			<p>CPF</p> 			</td> 			<td> 			<p>TITULARIDADE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Titular</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Suplente</p> 			</td> 		</tr> 	</tbody> </table>
+| NOME | CPF | TITULARIDADE |
+| --- | --- | --- |
+|  |  | Titular |
+|  |  | Suplente |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

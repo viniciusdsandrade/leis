@@ -44,16 +44,48 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DA ELEVATÓRIA MUNICÍPIO : CORDEIROS LOCALIDADE : FAZENDA BANDARRA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8351788,5 </td>   <td> 192931,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8351788,5 </td>   <td> 192938,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8351781,5 </td>   <td> 192938,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8351781,5 </td>   <td> 192931,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DA ELEVATÓRIA MUNICÍPIO : CORDEIROS LOCALIDADE : FAZENDA BANDARRA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8351788,5 | 192931,5 | 90º 00' 00" | 7.00m |
+| M02 | M03 | 8351788,5 | 192938,5 | 180º 00' 00" | 7.00m |
+| M03 | M04 | 8351781,5 | 192938,5 | 270º 00' 00" | 7.00m |
+| M04 | M01 | 8351781,5 | 192931,5 | 360º 00' 00" | 7.00m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |
 
 ## ANEXO II
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : CORDEIROS LOCALIDADE : FAZENDA BANDARRA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8350870,5 </td>   <td> 192841,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8350870,5 </td>   <td> 192848,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8350863,5 </td>   <td> 192848,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8350863,5 </td>   <td> 192841,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : CORDEIROS LOCALIDADE : FAZENDA BANDARRA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8350870,5 | 192841,5 | 90º 00' 00" | 7.00m |
+| M02 | M03 | 8350870,5 | 192848,5 | 180º 00' 00" | 7.00m |
+| M03 | M04 | 8350863,5 | 192848,5 | 270º 00' 00" | 7.00m |
+| M04 | M01 | 8350863,5 | 192841,5 | 360º 00' 00" | 7.00m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |
 
 ## ANEXO III
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : CORDEIROS LOCALIDADE : FAZENDA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8345706,5 </td>   <td> 190251,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8345706,5 </td>   <td> 190258,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8345699,5 </td>   <td> 190258,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8345699,5 </td>   <td> 190251,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : CORDEIROS LOCALIDADE : FAZENDA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8345706,5 | 190251,5 | 90º 00' 00" | 7.00m |
+| M02 | M03 | 8345706,5 | 190258,5 | 180º 00' 00" | 7.00m |
+| M03 | M04 | 8345699,5 | 190258,5 | 270º 00' 00" | 7.00m |
+| M04 | M01 | 8345699,5 | 190251,5 | 360º 00' 00" | 7.00m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |
 
 ## ANEXO IV
 
-<table>  <tr>  <th> IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : CORDEIROS LOCALIDADE : FLORESTA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" </th>   </tr>  <tr>  <td> Estação </td>   <td> Vante </td>   <td> Coord. Norte(m) </td>   <td> Coord. Este(m) </td>   <td> Azimute </td>   <td> Distância </td>   </tr>  <tr>  <td> M01 </td>   <td> M02 </td>   <td> 8344845,5 </td>   <td> 190340,5 </td>   <td> 90º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M02 </td>   <td> M03 </td>   <td> 8344845,5 </td>   <td> 190347,5 </td>   <td> 180º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M03 </td>   <td> M04 </td>   <td> 8344838,5 </td>   <td> 190347,5 </td>   <td> 270º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> M04 </td>   <td> M01 </td>   <td> 8344838,5 </td>   <td> 190340,5 </td>   <td> 360º 00' 00" </td>   <td> 7.00m </td>   </tr>  <tr>  <td> Perímetro = 28.00m </td>   </tr>  <tr>  <td> Área total  = 49.00m²    - 0.00490ha </td>   </tr>  </table>
+| IMÓVEL :LOCAÇÃO DO RESERVATÓRIO MUNICÍPIO : CORDEIROS LOCALIDADE : FLORESTA DATUM : WGS-84 MERIDIANO CENTRAL : 39º00" |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Estação | Vante | Coord. Norte(m) | Coord. Este(m) | Azimute | Distância |
+| M01 | M02 | 8344845,5 | 190340,5 | 90º 00' 00" | 7.00m |
+| M02 | M03 | 8344845,5 | 190347,5 | 180º 00' 00" | 7.00m |
+| M03 | M04 | 8344838,5 | 190347,5 | 270º 00' 00" | 7.00m |
+| M04 | M01 | 8344838,5 | 190340,5 | 360º 00' 00" | 7.00m |
+| Perímetro = 28.00m |  |  |  |  |  |
+| Área total = 49.00m² - 0.00490ha |  |  |  |  |  |

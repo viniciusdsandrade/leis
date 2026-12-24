@@ -44,12 +44,33 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>OLIVEIRA DOS BREJINHOS - SACO DE PEDRA</p>   <p>Área - 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>763285,5</p>   </td>   <td>   <p>8622914,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>763278,5</p>   </td>   <td>   <p>8622914,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>763278,5</p>   </td>   <td>   <p>8622907,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>763285,5</p>   </td>   <td>   <p>8622907,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">OLIVEIRA DOS BREJINHOS - SACO DE PEDRA<br>Área - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>763285,5</td><td>8622914,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>763278,5</td><td>8622914,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>763278,5</td><td>8622907,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>763285,5</td><td>8622907,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>OLIVEIRA DOS BREJINHOS - SACO DE FOGO DE CIMA</p>   <p>Área - 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>735540,5</p>   </td>   <td>   <p>8618082,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>735533,5</p>   </td>   <td>   <p>8618082,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>735533,5</p>   </td>   <td>   <p>8618075,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>735540,5</p>   </td>   <td>   <p>8618075,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">OLIVEIRA DOS BREJINHOS - SACO DE FOGO DE CIMA<br>Área - 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>735540,5</td><td>8618082,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>735533,5</td><td>8618082,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>735533,5</td><td>8618075,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>735540,5</td><td>8618075,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>  <tr>   <td colspan="5">   <p>OLIVEIRA DOS BREJINHOS - SACO DE FOGO DE CIMA</p>   <p>Área - 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>735602,5</p>   </td>   <td>   <p>8618204,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>735595,5</p>   </td>   <td>   <p>8618204,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>735595,5</p>   </td>   <td>   <p>8618197,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>735602,5</p>   </td>   <td>   <p>8618197,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">OLIVEIRA DOS BREJINHOS - SACO DE FOGO DE CIMA<br>Área - 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>735602,5</td><td>8618204,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>735595,5</td><td>8618204,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>735595,5</td><td>8618197,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>735602,5</td><td>8618197,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

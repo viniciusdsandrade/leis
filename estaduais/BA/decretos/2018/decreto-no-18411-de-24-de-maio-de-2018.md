@@ -42,4 +42,12 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas UTM:<br> IMÓVEL:Caixa Quebra Pressão<strong> - </strong>2<br> MUNICÍPIO:Caetité - Bahia<br> LOCALIDADE:Travessa Idalino B. da Silva, s/n, Centro</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Leste (m)</p> </td> <td> <p>Ângulo Interno</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.442.871,15</p> </td> <td> <p>771.627,77</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>8,50</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.442.868,83</p> </td> <td> <p>771.637,20</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>12,00</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.442.857,31</p> </td> <td> <p>771.632,44</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>8,50</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.442.858,98</p> </td> <td> <p>771.624,08</p> </td> <td> <p>90º00'00"</p> </td> <td> <p>12,00</p> </td> </tr> <tr> <td colspan="6"> <p>Área total = 102,00m2<br> Perímetro = 41,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM:<br>IMÓVEL:Caixa Quebra Pressão <strong>-</strong> 2<br>MUNICÍPIO:Caetité - Bahia<br>LOCALIDADE:Travessa Idalino B. da Silva, s/n, Centro</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Leste (m)</td><td>Ângulo Interno</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.442.871,15</td><td>771.627,77</td><td>90º00'00"</td><td>8,50</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.442.868,83</td><td>771.637,20</td><td>90º00'00"</td><td>12,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.442.857,31</td><td>771.632,44</td><td>90º00'00"</td><td>8,50</td></tr>
+<tr><td>V4</td><td>V1</td><td>8.442.858,98</td><td>771.624,08</td><td>90º00'00"</td><td>12,00</td></tr>
+<tr><td colspan="6">Área total = 102,00m2<br>Perímetro = 41,00m</td></tr>
+</table>

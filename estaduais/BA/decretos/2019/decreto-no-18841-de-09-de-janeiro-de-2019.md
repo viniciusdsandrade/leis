@@ -42,4 +42,13 @@ Cássio Ramos Peixoto
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="5"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Reservatório Apoiado de Distribuição<br> MUNICÍPIO: Santa Cruz da Vitória - Bahia<br> LOCALIDADE: Fazenda Mãe Bede </p> </td> </tr> <tr> <td> <p>Ponto</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist (m)</p> </td> </tr> <tr> <td> <p>P-1 - P-2</p> </td> <td> <p>8.365.832.8957</p> </td> <td> <p>409.900,4869</p> </td> <td> <p>71°39'55"</p> </td> <td> <p>15,00</p> </td> </tr> <tr> <td> <p>P-2 - P-3</p> </td> <td> <p>8.365.823.4033</p> </td> <td> <p>409.903,6326</p> </td> <td> <p>161°39'55"</p> </td> <td> <p>10,00</p> </td> </tr> <tr> <td> <p>P-3 - P-4</p> </td> <td> <p>8.365.818.6571</p> </td> <td> <p>409.905,2055</p> </td> <td> <p>161°39'55"</p> </td> <td> <p>5,00</p> </td> </tr> <tr> <td> <p>P-4 - P-5</p> </td> <td> <p>8.365.813.9386</p> </td> <td> <p>409.890,9669</p> </td> <td> <p>251°39'55"</p> </td> <td> <p>15,00</p> </td> </tr> <tr> <td> <p>P-5 - P-1</p> </td> <td> <p>8.365.828.1772</p> </td> <td> <p>409.886,2484</p> </td> <td> <p>341°39'55"</p> </td> <td> <p>15,00</p> </td> </tr> <tr> <td colspan="5"> <p>Área Total: 225,00m²<br> Perímetro: 60,00m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Reservatório Apoiado de Distribuição<br>MUNICÍPIO: Santa Cruz da Vitória - Bahia<br>LOCALIDADE: Fazenda Mãe Bede</td></tr>
+<tr><td>Ponto</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist (m)</td></tr>
+<tr><td>P-1 - P-2</td><td>8.365.832.8957</td><td>409.900,4869</td><td>71°39'55"</td><td>15,00</td></tr>
+<tr><td>P-2 - P-3</td><td>8.365.823.4033</td><td>409.903,6326</td><td>161°39'55"</td><td>10,00</td></tr>
+<tr><td>P-3 - P-4</td><td>8.365.818.6571</td><td>409.905,2055</td><td>161°39'55"</td><td>5,00</td></tr>
+<tr><td>P-4 - P-5</td><td>8.365.813.9386</td><td>409.890,9669</td><td>251°39'55"</td><td>15,00</td></tr>
+<tr><td>P-5 - P-1</td><td>8.365.828.1772</td><td>409.886,2484</td><td>341°39'55"</td><td>15,00</td></tr>
+<tr><td colspan="5">Área Total: 225,00m²<br>Perímetro: 60,00m</td></tr>
+</table>

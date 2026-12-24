@@ -42,18 +42,74 @@ Eugênio Spengler
 
 Secretário do Meio Ambiente
 
-<table> <tbody> <tr> <td colspan="5"> <p>ANEXO I</p> <p>Cotegipe - Beija Mão<br> Área 49,00m²</p> <p>Poço</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>590612,5</p> </td> <td> <p>8677707,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>590605,5</p> </td> <td> <p>8677707,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>590605,5</p> </td> <td> <p>8677700,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>590612,5</p> </td> <td> <p>8677700,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO I<br>Cotegipe - Beija Mão<br>Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>590612,5</td><td>8677707,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>590605,5</td><td>8677707,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>590605,5</td><td>8677700,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>590612,5</td><td>8677700,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p>ANEXO II</p> <p>Cotegipe - Beija Mão<br> Área 49,00m²</p> <p>Reservatório</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>590602,5</p> </td> <td> <p>8677670,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>590595,5</p> </td> <td> <p>8677670,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>590595,5</p> </td> <td> <p>8677663,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>590602,5</p> </td> <td> <p>8677663,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO II<br>Cotegipe - Beija Mão<br>Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>590602,5</td><td>8677670,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>590595,5</td><td>8677670,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>590595,5</td><td>8677663,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>590602,5</td><td>8677663,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p>ANEXO III</p> <p>Cotegipe - Manezinho<br> Área 49,00m²</p> <p>Reservatório</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>596431,5</p> </td> <td> <p>8676930,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>596424,5</p> </td> <td> <p>8676930,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>596424,5</p> </td> <td> <p>8676923,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>596431,5</p> </td> <td> <p>8676923,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO III<br>Cotegipe - Manezinho<br>Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>596431,5</td><td>8676930,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>596424,5</td><td>8676930,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>596424,5</td><td>8676923,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>596431,5</td><td>8676923,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p>ANEXO IV</p> <p>Cotegipe - Manezinho<br> Área 49,00m²</p> <p>Poço</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>596404,5</p> </td> <td> <p>8676930,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>596397,5</p> </td> <td> <p>8676930,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>596397,5</p> </td> <td> <p>8676923,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>596404,5</p> </td> <td> <p>8676923,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO IV<br>Cotegipe - Manezinho<br>Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>596404,5</td><td>8676930,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>596397,5</td><td>8676930,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>596397,5</td><td>8676923,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>596404,5</td><td>8676923,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p>ANEXO V</p> <p>Cotegipe - Várzea de Baixo<br> Área 49,00m²</p> <p>Poço</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>575224,5</p> </td> <td> <p>8677270,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>575217,5</p> </td> <td> <p>8677270,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>575217,5</p> </td> <td> <p>8677263,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>575224,5</p> </td> <td> <p>8677263,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO V<br>Cotegipe - Várzea de Baixo<br>Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>575224,5</td><td>8677270,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>575217,5</td><td>8677270,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>575217,5</td><td>8677263,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>575224,5</td><td>8677263,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p>ANEXO VI</p> <p>Cotegipe - Várzea de Baixo<br> Área 49,00m²</p> <p>Reservatório</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>575267,5</p> </td> <td> <p>8677282,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>575260,5</p> </td> <td> <p>8677282,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>575260,5</p> </td> <td> <p>8677275,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>575267,5</p> </td> <td> <p>8677275,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO VI<br>Cotegipe - Várzea de Baixo<br>Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>575267,5</td><td>8677282,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>575260,5</td><td>8677282,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>575260,5</td><td>8677275,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>575267,5</td><td>8677275,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p>ANEXO VII</p> <p>Cotegipe - Vila Santana<br> Área 49,00m²</p> <p>Poço</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>580773,5</p> </td> <td> <p>8666670,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>580766,5</p> </td> <td> <p>8666670,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>580766,5</p> </td> <td> <p>8666663,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>580773,5</p> </td> <td> <p>8666663,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO VII<br>Cotegipe - Vila Santana<br>Área 49,00m²<br>Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>580773,5</td><td>8666670,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>580766,5</td><td>8666670,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>580766,5</td><td>8666663,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>580773,5</td><td>8666663,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="5"> <p>ANEXO VIII</p> <p>Cotegipe - Vila Santana<br> Área 49,00m²</p> <p>Reservatório</p> </td> </tr> <tr> <td> <p>PONTOS</p> </td> <td> <p>E</p> </td> <td> <p>N</p> </td> <td> <p>DISTÂNCIA</p> </td> <td> <p>AZIMUTES</p> </td> </tr> <tr> <td> <p>M 01</p> </td> <td> <p>580319,5</p> </td> <td> <p>8666598,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>90º</p> </td> </tr> <tr> <td> <p>M 02</p> </td> <td> <p>580312,5</p> </td> <td> <p>8666598,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>180º</p> </td> </tr> <tr> <td> <p>M 03</p> </td> <td> <p>580312,5</p> </td> <td> <p>8666591,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>270º</p> </td> </tr> <tr> <td> <p>M 04</p> </td> <td> <p>580319,5</p> </td> <td> <p>8666591,5</p> </td> <td> <p>7,00m</p> </td> <td> <p>360º</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">ANEXO VIII<br>Cotegipe - Vila Santana<br>Área 49,00m²<br>Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>580319,5</td><td>8666598,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>580312,5</td><td>8666598,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>580312,5</td><td>8666591,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>580319,5</td><td>8666591,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

@@ -42,4 +42,12 @@ Jerônimo Rodrigues Souza
 
 Secretário da Educação
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO </strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			OBJETO: Implantação de Unidade Escolar<br> 			ÁREA: 14.600,66m²<br> 			LOCALIDADE: BA-142, Centro<br> 			MUNICÍPIO: Ituaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ponto</p> 			</td> 			<td> 			<p>Coord.Norte(m)</p> 			</td> 			<td> 			<p>Coord.Este(m)</p> 			</td> 			<td> 			<p>Az Plano</p> 			</td> 			<td> 			<p>Az Real</p> 			</td> 			<td> 			<p>Distância(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8470776,38</p> 			</td> 			<td> 			<p>251836,37</p> 			</td> 			<td> 			<p>180°12'4,02"</p> 			</td> 			<td> 			<p>179°39'9,12"</p> 			</td> 			<td> 			<p>173,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8470602,60</p> 			</td> 			<td> 			<p>251835,76</p> 			</td> 			<td> 			<p>270°06'45,23"</p> 			</td> 			<td> 			<p>269°33'50,33"</p> 			</td> 			<td> 			<p>86,53</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8470602,77</p> 			</td> 			<td> 			<p>251749,23</p> 			</td> 			<td> 			<p>01°01'58,73"</p> 			</td> 			<td> 			<p>00°29'3,83"</p> 			</td> 			<td> 			<p>168,63</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8470771,37</p> 			</td> 			<td> 			<p>251752,27</p> 			</td> 			<td> 			<p>86°35'26,91"</p> 			</td> 			<td> 			<p>86°02'32,01"</p> 			</td> 			<td> 			<p>84,25</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 513,19m<br> 			Área total: 14.600,66m²</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>OBJETO: Implantação de Unidade Escolar<br>ÁREA: 14.600,66m²<br>LOCALIDADE: BA-142, Centro<br>MUNICÍPIO: Ituaçu</td></tr>
+<tr><td>Ponto</td><td>Coord.Norte(m)</td><td>Coord.Este(m)</td><td>Az Plano</td><td>Az Real</td><td>Distância(m)</td></tr>
+<tr><td>1</td><td>8470776,38</td><td>251836,37</td><td>180°12'4,02"</td><td>179°39'9,12"</td><td>173,78</td></tr>
+<tr><td>2</td><td>8470602,60</td><td>251835,76</td><td>270°06'45,23"</td><td>269°33'50,33"</td><td>86,53</td></tr>
+<tr><td>3</td><td>8470602,77</td><td>251749,23</td><td>01°01'58,73"</td><td>00°29'3,83"</td><td>168,63</td></tr>
+<tr><td>4</td><td>8470771,37</td><td>251752,27</td><td>86°35'26,91"</td><td>86°02'32,01"</td><td>84,25</td></tr>
+<tr><td colspan="6">Perímetro: 513,19m<br>Área total: 14.600,66m²</td></tr>
+</table>

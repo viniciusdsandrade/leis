@@ -17,7 +17,9 @@ PORTARIA Nº 00761878 DE 07 DE MARÇO DE 2024
 
 **O(A) SECRETÁRIO(A) DE ESTADO do(a) CASA CIVIL - CASA CIVIL**, no uso de suas atribuições legais, resolve nomear o(s) listado(s) abaixo para o cargo em comissão:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>Cargo</p> 			</td> 			<td> 			<p>Símbolo</p> 			</td> 			<td> 			<p>Lotação</p> 			</td> 			<td> 			<p>Data Início</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> JUAREZ DA SILVA</p> 			</td> 			<td> 			<p> Coordenador IV</p> 			</td> 			<td> 			<p>DAI-5</p> 			</td> 			<td> 			<p>SERV DE ADM DE PALACIOS</p> 			</td> 			<td> 			<p>04 de Março de 2024</p> 			</td> 		</tr> 	</tbody> </table>
+| Nome | Cargo | Símbolo | Lotação | Data Início |
+| --- | --- | --- | --- | --- |
+| JUAREZ DA SILVA | Coordenador IV | DAI-5 | SERV DE ADM DE PALACIOS | 04 de Março de 2024 |
 
 AFONSO BANDEIRA FLORENCE
 

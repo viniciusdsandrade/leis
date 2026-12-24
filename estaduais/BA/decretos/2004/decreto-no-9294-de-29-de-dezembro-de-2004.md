@@ -70,4 +70,7 @@ Recursos Próprios do Tesouro Estadual
 
 Valor em R$ 1,00
 
-<table> <tbody> <tr> <td> <p><strong>SECRETARIA E ÓRGÃOS</strong></p> </td> <td> <p><strong>Limites da Despesa de Custeio Administrativo</strong></p> </td> </tr> <tr> <td> <p>Secretaria da Cultura e Turismo</p> </td> <td> <p><strong>31.113.980,00</strong></p> </td> </tr> <tr> <td> <p>Secretaria da Segurança Pública</p> </td> <td> <p><strong>101.326.939,00</strong></p> </td> </tr> </tbody> </table>
+| **SECRETARIA E ÓRGÃOS** | **Limites da Despesa de Custeio Administrativo** |
+| --- | --- |
+| Secretaria da Cultura e Turismo | **31.113.980,00** |
+| Secretaria da Segurança Pública | **101.326.939,00** |

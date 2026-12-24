@@ -43,4 +43,14 @@ Joaquim Belarmino Cardoso Neto
 
 Secretário de Desenvolvimento Urbano
 
-<table> 	<tbody> 		<tr> 			<td colspan="3"> 			<p>ANEXO ÚNICO<br> 			Cálculo de Área, Azimute, Distância e Coordenadas UTM<br> 			Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br> 			Localidade: Rua do Tanque, Ilha de Bom Jesus dos Passos<br> 			Município: Salvador - Bahia<br> 			Área: 5.599,22m²<br> 			Perímetro: 300,90m</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vértice</p> 			</td> 			<td> 			<p>E(m)</p> 			</td> 			<td> 			<p>N(m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>8.589.356,79</p> 			</td> 			<td> 			<p>538.871,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>8.589.379,00</p> 			</td> 			<td> 			<p>538.928,47</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>8.589.296,40</p> 			</td> 			<td> 			<p>538.973,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>8.589.282,13</p> 			</td> 			<td> 			<p>538.939,10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>8.589.284,16</p> 			</td> 			<td> 			<p>538.919,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>8.589.305,43</p> 			</td> 			<td> 			<p>538.896,99</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>Referenciado ao SIRGAS2000, Fuso 24</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO ÚNICO<br>Cálculo de Área, Azimute, Distância e Coordenadas UTM<br>Objeto: Execução de Obras de Contenção e Estabilização de Encostas<br>Localidade: Rua do Tanque, Ilha de Bom Jesus dos Passos<br>Município: Salvador - Bahia<br>Área: 5.599,22m²<br>Perímetro: 300,90m</td></tr>
+<tr><td>Vértice</td><td>E(m)</td><td>N(m)</td></tr>
+<tr><td>1</td><td>8.589.356,79</td><td>538.871,19</td></tr>
+<tr><td>2</td><td>8.589.379,00</td><td>538.928,47</td></tr>
+<tr><td>3</td><td>8.589.296,40</td><td>538.973,58</td></tr>
+<tr><td>4</td><td>8.589.282,13</td><td>538.939,10</td></tr>
+<tr><td>5</td><td>8.589.284,16</td><td>538.919,96</td></tr>
+<tr><td>6</td><td>8.589.305,43</td><td>538.896,99</td></tr>
+<tr><td colspan="3">Referenciado ao SIRGAS2000, Fuso 24</td></tr>
+</table>

@@ -42,4 +42,16 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> <tbody> <tr> <td colspan="6"> <p><strong>ANEXO ÚNICO</strong><br> Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br> IMÓVEL: Rede Coletora de Esgoto<br> MUNICÍPIO: Itaberaba - Bahia<br> LOCALIDADE: 2ª Travessa Aloisio Sampaio, Bairro RM</p> </td> </tr> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Dist. (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.612.996,3390</p> </td> <td> <p>358.250,7960</p> </td> <td> <p>338°08'47"</p> </td> <td> <p>5,002</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.613.000,5880</p> </td> <td> <p>358.248,1560</p> </td> <td> <p>56°30'49"</p> </td> <td> <p>86,653</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.613.048,3980</p> </td> <td> <p>358.320,4620</p> </td> <td> <p>52°00'13"</p> </td> <td> <p>125,940</p> </td> </tr> <tr> <td> <p>V4 </p> </td> <td> <p>V5</p> </td> <td> <p>8.613.125,9280</p> </td> <td> <p>358.419,6730</p> </td> <td> <p>135°47'14"</p> </td> <td> <p>48,180</p> </td> </tr> <tr> <td> <p>V5</p> </td> <td> <p>V6</p> </td> <td> <p>8.613.091,3950</p> </td> <td> <p>358.453,2700</p> </td> <td> <p>225°47'39"</p> </td> <td> <p>5,000</p> </td> </tr> <tr> <td> <p>V6</p> </td> <td> <p>V7</p> </td> <td> <p>8.613.087,9090</p> </td> <td> <p>358.449,6860</p> </td> <td> <p>315°47'11"</p> </td> <td> <p>43,693</p> </td> </tr> <tr> <td> <p>V7</p> </td> <td> <p>V8</p> </td> <td> <p>8.613.119,2260</p> </td> <td> <p>358.419,2170</p> </td> <td> <p>231°59'38"</p> </td> <td> <p>121,623</p> </td> </tr> <tr> <td> <p>V8</p> </td> <td> <p>V1</p> </td> <td> <p>8.613.044,3370</p> </td> <td> <p>358.323,3850</p> </td> <td> <p>236°31'34"</p> </td> <td> <p>87,023</p> </td> </tr> <tr> <td colspan="6"> <p>Área Total: 1.285,02m²<br> Perímetro: 523,11m</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM<br>IMÓVEL: Rede Coletora de Esgoto<br>MUNICÍPIO: Itaberaba - Bahia<br>LOCALIDADE: 2ª Travessa Aloisio Sampaio, Bairro RM</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8.612.996,3390</td><td>358.250,7960</td><td>338°08'47"</td><td>5,002</td></tr>
+<tr><td>V2</td><td>V3</td><td>8.613.000,5880</td><td>358.248,1560</td><td>56°30'49"</td><td>86,653</td></tr>
+<tr><td>V3</td><td>V4</td><td>8.613.048,3980</td><td>358.320,4620</td><td>52°00'13"</td><td>125,940</td></tr>
+<tr><td>V4</td><td>V5</td><td>8.613.125,9280</td><td>358.419,6730</td><td>135°47'14"</td><td>48,180</td></tr>
+<tr><td>V5</td><td>V6</td><td>8.613.091,3950</td><td>358.453,2700</td><td>225°47'39"</td><td>5,000</td></tr>
+<tr><td>V6</td><td>V7</td><td>8.613.087,9090</td><td>358.449,6860</td><td>315°47'11"</td><td>43,693</td></tr>
+<tr><td>V7</td><td>V8</td><td>8.613.119,2260</td><td>358.419,2170</td><td>231°59'38"</td><td>121,623</td></tr>
+<tr><td>V8</td><td>V1</td><td>8.613.044,3370</td><td>358.323,3850</td><td>236°31'34"</td><td>87,023</td></tr>
+<tr><td colspan="6">Área Total: 1.285,02m²<br>Perímetro: 523,11m</td></tr>
+</table>

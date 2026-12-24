@@ -42,4 +42,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br> 			IMÓVEL: Adutora de Água Tratada - AAT-45<br> 			MUNICÍPIO: Vitória da Conquista - Bahia<br> 			LOCALIDADE: Área desmembrada do Sítio Nova Esperança, localidade de Choça</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>       307.891,4626 </p> 			</td> 			<td> 			<p>  8.358.424,1445 </p> 			</td> 			<td> 			<p>61°46'54"</p> 			</td> 			<td> 			<p>      3,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>       307.894,1081 </p> 			</td> 			<td> 			<p>  8.358.425,5641 </p> 			</td> 			<td> 			<p>329°30'47"</p> 			</td> 			<td> 			<p>    47,30 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>       307.870,1133 </p> 			</td> 			<td> 			<p>  8.358.466,3204 </p> 			</td> 			<td> 			<p>239°30'47"</p> 			</td> 			<td> 			<p>      3,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>       307.867,5281 </p> 			</td> 			<td> 			<p>  8.358.464,7984 </p> 			</td> 			<td> 			<p>149°30'47"</p> 			</td> 			<td> 			<p>    47,18 </p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 141,71m²<br> 			Perímetro: 100,47m </p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área. Azimute. Coordenadas SIRGAS<br>IMÓVEL: Adutora de Água Tratada - AAT-45<br>MUNICÍPIO: Vitória da Conquista - Bahia<br>LOCALIDADE: Área desmembrada do Sítio Nova Esperança, localidade de Choça</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>307.891,4626</td><td>8.358.424,1445</td><td>61°46'54"</td><td>3,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>307.894,1081</td><td>8.358.425,5641</td><td>329°30'47"</td><td>47,30</td></tr>
+<tr><td>V3</td><td>V4</td><td>307.870,1133</td><td>8.358.466,3204</td><td>239°30'47"</td><td>3,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>307.867,5281</td><td>8.358.464,7984</td><td>149°30'47"</td><td>47,18</td></tr>
+<tr><td colspan="6">Área: 141,71m²<br>Perímetro: 100,47m</td></tr>
+</table>

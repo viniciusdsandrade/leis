@@ -28,7 +28,489 @@ D E C R E T A
 
 **Art. 1º** - Fica decretada situação de emergência, decorrente do estado de calamidade pública, nas áreas abrangidas pelos seguintes municípios:
 
-<table> <tbody> <tr> <td> <p>Acajutiba</p> </td> </tr> <tr> <td> <p>Alagoinhas</p> </td> </tr> <tr> <td> <p>Aporá</p> </td> </tr> <tr> <td> <p>Catú</p> </td> </tr> <tr> <td> <p>Conde</p> </td> </tr> <tr> <td> <p>Ubaiá</p> </td> </tr> <tr> <td> <p>Abaré</p> </td> </tr> <tr> <td> <p>Adustina</p> </td> </tr> <tr> <td> <p>Andorinha</p> </td> </tr> <tr> <td> <p>Antas</p> </td> </tr> <tr> <td> <p>Antonio Gonçalves</p> </td> </tr> <tr> <td> <p>Araci</p> </td> </tr> <tr> <td> <p>Banzaê</p> </td> </tr> <tr> <td> <p>Biritinga</p> </td> </tr> <tr> <td> <p>Caem</p> </td> </tr> <tr> <td> <p>Caldeirão Grande</p> </td> </tr> <tr> <td> <p>Cansanção</p> </td> </tr> <tr> <td> <p>Canudos</p> </td> </tr> <tr> <td> <p>Chorrochó</p> </td> </tr> <tr> <td> <p>Cícero Dantas</p> </td> </tr> <tr> <td> <p>Cipó</p> </td> </tr> <tr> <td> <p>Conceição do Coité</p> </td> </tr> <tr> <td> <p>Coronel João Sá</p> </td> </tr> <tr> <td> <p>Curaçá</p> </td> </tr> <tr> <td> <p>Euclides da Cunha</p> </td> </tr> <tr> <td> <p>Fátima</p> </td> </tr> <tr> <td> <p>Filadélfia</p> </td> </tr> <tr> <td> <p>Glória</p> </td> </tr> <tr> <td> <p>Heliópolis</p> </td> </tr> <tr> <td> <p>Itapicuru</p> </td> </tr> <tr> <td> <p>Itiúba</p> </td> </tr> <tr> <td> <p>Jaguarari</p> </td> </tr> <tr> <td> <p>Jeremoabo</p> </td> </tr> <tr> <td> <p>Juazeiro</p> </td> </tr> <tr> <td> <p>Andaraí</p> </td> </tr> <tr> <td> <p>Anguera</p> </td> </tr> <tr> <td> <p>Baixa Grande</p> </td> </tr> <tr> <td> <p>Barra da Estiva</p> </td> </tr> <tr> <td> <p>Boa Vista do Tupim</p> </td> </tr> <tr> <td> <p>Bonito</p> </td> </tr> <tr> <td> <p>Cafarnaum</p> </td> </tr> <tr> <td> <p>Candeal</p> </td> </tr> <tr> <td> <p>Capela do Alto Alegre</p> </td> </tr> <tr> <td> <p>Castro Alves</p> </td> </tr> <tr> <td> <p>Conceição de Feira</p> </td> </tr> <tr> <td> <p>Elísio Medrado</p> </td> </tr> <tr> <td> <p>Feira de Santana</p> </td> </tr> <tr> <td> <p>Gavião</p> </td> </tr> <tr> <td> <p>Iaçu</p> </td> </tr> <tr> <td> <p>Ibiquara</p> </td> </tr> <tr> <td> <p>Ibiquera</p> </td> </tr> <tr> <td> <p>Ichú</p> </td> </tr> <tr> <td> <p>Ipirá</p> </td> </tr> <tr> <td> <p>Itaberaba</p> </td> </tr> <tr> <td> <p>Itaeté</p> </td> </tr> <tr> <td> <p>Itatim</p> </td> </tr> <tr> <td> <p>Lagedinho</p> </td> </tr> <tr> <td> <p>Lamarão</p> </td> </tr> <tr> <td> <p>Anagé</p> </td> </tr> <tr> <td> <p>Brejões</p> </td> </tr> <tr> <td> <p>Candido Sales</p> </td> </tr> <tr> <td> <p>Cravolândia</p> </td> </tr> <tr> <td> <p>Campo Alegre de Lourdes</p> </td> </tr> <tr> <td> <p>Casa Nova</p> </td> </tr> <tr> <td> <p>Pilão Arcado</p> </td> </tr> <tr> <td> <p>América Dourada</p> </td> </tr> <tr> <td> <p>Barra do Mendes</p> </td> </tr> <tr> <td> <p>Barro Alto</p> </td> </tr> <tr> <td> <p>Campo Formoso</p> </td> </tr> <tr> <td> <p>Canarana</p> </td> </tr> <tr> <td> <p>Capim Grosso</p> </td> </tr> <tr> <td> <p>Central</p> </td> </tr> <tr> <td> <p>Gentio do Ouro</p> </td> </tr> <tr> <td> <p>Ibipeba</p> </td> </tr> <tr> <td> <p>Ibititá</p> </td> </tr> <tr> <td> <p>Irecê</p> </td> </tr> <tr> <td> <p>Itaguaçu da Bahia</p> </td> </tr> <tr> <td> <p>Jacobina</p> </td> </tr> <tr> <td> <p>João Dourado</p> </td> </tr> <tr> <td> <p>Jussara</p> </td> </tr> <tr> <td> <p>Água Quente</p> </td> </tr> <tr> <td> <p>Aracatu</p> </td> </tr> <tr> <td> <p>Boquira</p> </td> </tr> <tr> <td> <p>Botuporã</p> </td> </tr> <tr> <td> <p>Brotas de Macaúbas</p> </td> </tr> <tr> <td> <p>Brumado</p> </td> </tr> <tr> <td> <p>Caculé</p> </td> </tr> <tr> <td> <p>Caetité</p> </td> </tr> <tr> <td> <p>Candiba</p> </td> </tr> <tr> <td> <p>Caraíbas</p> </td> </tr> <tr> <td> <p>Caturama</p> </td> </tr> <tr> <td> <p>Condeúba</p> </td> </tr> <tr> <td> <p>Esplanada</p> </td> </tr> <tr> <td> <p>Inhambupe</p> </td> </tr> <tr> <td> <p>Jandaíra</p> </td> </tr> <tr> <td> <p>Ouriçangas</p> </td> </tr> <tr> <td> <p>Sátiro Dias</p> </td> </tr> <tr> <td> <p>Macururê</p> </td> </tr> <tr> <td> <p>Monte Santo</p> </td> </tr> <tr> <td> <p>Nordestina</p> </td> </tr> <tr> <td> <p>Nova Soure</p> </td> </tr> <tr> <td> <p>Novo Triunfo</p> </td> </tr> <tr> <td> <p>Olindina</p> </td> </tr> <tr> <td> <p>Paripiranga</p> </td> </tr> <tr> <td> <p>Paulo Afonso</p> </td> </tr> <tr> <td> <p>Pedro Alexandre</p> </td> </tr> <tr> <td> <p>Pindobaçú</p> </td> </tr> <tr> <td> <p>Ponto Novo</p> </td> </tr> <tr> <td> <p>Queimadas</p> </td> </tr> <tr> <td> <p>Quinjingue</p> </td> </tr> <tr> <td> <p>Retirolândia</p> </td> </tr> <tr> <td> <p>Ribeira do Amparo</p> </td> </tr> <tr> <td> <p>Ribeira do Pombal</p> </td> </tr> <tr> <td> <p>Rodelas</p> </td> </tr> <tr> <td> <p>Santa Brígida</p> </td> </tr> <tr> <td> <p>Santa Luz</p> </td> </tr> <tr> <td> <p>São Domingos</p> </td> </tr> <tr> <td> <p>Saúde</p> </td> </tr> <tr> <td> <p>Senhor do Bonfim</p> </td> </tr> <tr> <td> <p>Sítio do Quinto</p> </td> </tr> <tr> <td> <p>Sobradinho</p> </td> </tr> <tr> <td> <p>Teofilândia</p> </td> </tr> <tr> <td> <p>Tucano</p> </td> </tr> <tr> <td> <p>Uauá</p> </td> </tr> <tr> <td> <p>Valente</p> </td> </tr> <tr> <td> <p>Mairi</p> </td> </tr> <tr> <td> <p>Marcionílio Souza</p> </td> </tr> <tr> <td> <p>Milagres</p> </td> </tr> <tr> <td> <p>Mucugê</p> </td> </tr> <tr> <td> <p>Nova Fátima</p> </td> </tr> <tr> <td> <p>Nova Redenção</p> </td> </tr> <tr> <td> <p>Palmeiras</p> </td> </tr> <tr> <td> <p>Pé de Serra</p> </td> </tr> <tr> <td> <p>Rafael Jambeiro</p> </td> </tr> <tr> <td> <p>Riachão do Jacuípe</p> </td> </tr> <tr> <td> <p>Rui Barbosa</p> </td> </tr> <tr> <td> <p>Santa Bárbara</p> </td> </tr> <tr> <td> <p>Santa Terezinha</p> </td> </tr> <tr> <td> <p>Santo Estevão</p> </td> </tr> <tr> <td> <p>Seabra</p> </td> </tr> <tr> <td> <p>Serra Preta</p> </td> </tr> <tr> <td> <p>Serrinha</p> </td> </tr> <tr> <td> <p>Souto Soares</p> </td> </tr> <tr> <td> <p>Tanquinho</p> </td> </tr> <tr> <td> <p>Tapiramutá</p> </td> </tr> <tr> <td> <p>Teodoro Sampaio</p> </td> </tr> <tr> <td> <p>Utinga</p> </td> </tr> <tr> <td> <p>Várzea da Roça</p> </td> </tr> <tr> <td> <p>Wagner</p> </td> </tr> <tr> <td> <p>Encruzilhada</p> </td> </tr> <tr> <td> <p>Nova Itarana</p> </td> </tr> <tr> <td> <p>Santa Inês</p> </td> </tr> <tr> <td> <p>Remanso</p> </td> </tr> <tr> <td> <p>Sento Sé</p> </td> </tr> <tr> <td> <p>Lapão</p> </td> </tr> <tr> <td> <p>Miguel Calmon</p> </td> </tr> <tr> <td> <p>Mirangaba</p> </td> </tr> <tr> <td> <p>Morro do Chapéu</p> </td> </tr> <tr> <td> <p>Ourolândia</p> </td> </tr> <tr> <td> <p>Presidente Dutra</p> </td> </tr> <tr> <td> <p>Quixabeira</p> </td> </tr> <tr> <td> <p>São Gabriel</p> </td> </tr> <tr> <td> <p>São José do Jacuípe</p> </td> </tr> <tr> <td> <p>Serrolândia</p> </td> </tr> <tr> <td> <p>Uibaí</p> </td> </tr> <tr> <td> <p>Umburanas</p> </td> </tr> <tr> <td> <p>Várzea do Poço</p> </td> </tr> <tr> <td> <p>Várzea Nova</p> </td> </tr> <tr> <td> <p>Xique-Xique</p> </td> </tr> <tr> <td> <p>Lagoa Real</p> </td> </tr> <tr> <td> <p>Licínio de Almeida</p> </td> </tr> <tr> <td> <p>Livramento do Brumado</p> </td> </tr> <tr> <td> <p>Macaúbas</p> </td> </tr> <tr> <td> <p>Maetinga</p> </td> </tr> <tr> <td> <p>Malhada de Pedras</p> </td> </tr> <tr> <td> <p>Matina</p> </td> </tr> <tr> <td> <p>Morpará</p> </td> </tr> <tr> <td> <p>Mortugaba</p> </td> </tr> <tr> <td> <p>Novo Horizonte</p> </td> </tr> <tr> <td> <p>Oliveira dos Brejinhos</p> </td> </tr> <tr> <td> <p>Palmas de Monte Alto</p> </td> </tr> <tr> <td> <p>Contendas do Sincurá</p> </td> </tr> <tr> <td> <p>Cordeiros</p> </td> </tr> <tr> <td> <p>Dom Basílio</p> </td> </tr> <tr> <td> <p>Guajeru</p> </td> </tr> <tr> <td> <p>Gaunambi</p> </td> </tr> <tr> <td> <p>Ibiassucê</p> </td> </tr> <tr> <td> <p>Ibipitanga</p> </td> </tr> <tr> <td> <p>Ibitiara</p> </td> </tr> <tr> <td> <p>Igaporã</p> </td> </tr> <tr> <td> <p>Ipupiara</p> </td> </tr> <tr> <td> <p>Ituaçu</p> </td> </tr> <tr> <td> <p>Jacaraci</p> </td> </tr> <tr> <td> <p>Jussiape</p> </td> </tr> <tr> <td> <p>Angical</p> </td> </tr> <tr> <td> <p>Baianópolis</p> </td> </tr> <tr> <td> <p>Barra</p> </td> </tr> <tr> <td> <p>Barreiras</p> </td> </tr> <tr> <td> <p>Bom Jesus da Lapa</p> </td> </tr> <tr> <td> <p>Brejolândia</p> </td> </tr> <tr> <td> <p>Buritirama</p> </td> </tr> <tr> <td> <p>Canápolis</p> </td> </tr> <tr> <td> <p>Carinhanha</p> </td> </tr> <tr> <td> <p>Catolândia</p> </td> </tr> <tr> <td> <p>Cocos</p> </td> </tr> <tr> <td> <p>Coribe</p> </td> </tr> <tr> <td> <p>Correntina</p> </td> </tr> <tr> <td> <p>Cotegipe</p> </td> </tr> <tr> <td> <p>Cristópolis</p> </td> </tr> <tr> <td> <p>Feira da Mata</p> </td> </tr> <tr> <td> <p>Formosa do Rio Preto</p> </td> </tr> <tr> <td> <p>Ibotirama</p> </td> </tr> <tr> <td> <p>Iuiu</p> </td> </tr> <tr> <td> <p>Jaborandi</p> </td> </tr> <tr> <td> <p>Malhada</p> </td> </tr> <tr> <td> <p>Mansidão</p> </td> </tr> <tr> <td> <p>Muquém do São Francisco</p> </td> </tr> <tr> <td> <p>Paratinga</p> </td> </tr> <tr> <td> <p>Paramirim</p> </td> </tr> <tr> <td> <p>Pindaí</p> </td> </tr> <tr> <td> <p>Piripá</p> </td> </tr> <tr> <td> <p>Presidente Jânio Quadros</p> </td> </tr> <tr> <td> <p>Riacho de Santana</p> </td> </tr> <tr> <td> <p>Rio de Contas</p> </td> </tr> <tr> <td> <p>Rio do Antonio</p> </td> </tr> <tr> <td> <p>Rio do Pires</p> </td> </tr> <tr> <td> <p>Sebastião Laranjeiras</p> </td> </tr> <tr> <td> <p>Tanhaçu</p> </td> </tr> <tr> <td> <p>Tanque Novo</p> </td> </tr> <tr> <td> <p>Tremedal</p> </td> </tr> <tr> <td> <p>Urandi</p> </td> </tr> <tr> <td> <p>Riachão das Neves</p> </td> </tr> <tr> <td> <p>Santa Maria da Vitória</p> </td> </tr> <tr> <td> <p>Santa Rita de Cássia</p> </td> </tr> <tr> <td> <p>Santana</p> </td> </tr> <tr> <td> <p>São Desidério</p> </td> </tr> <tr> <td> <p>São Félix do Coribe</p> </td> </tr> <tr> <td> <p>Serra do Ramalho</p> </td> </tr> <tr> <td> <p>Serra Dourada</p> </td> </tr> <tr> <td> <p>Sítio do Mato</p> </td> </tr> <tr> <td> <p>Tabocas do Brejo Velho</p> </td> </tr> <tr> <td> <p>Wanderley</p> </td> </tr> </tbody> </table>
+Acajutiba
+
+Alagoinhas
+
+Aporá
+
+Catú
+
+Conde
+
+Ubaiá
+
+Abaré
+
+Adustina
+
+Andorinha
+
+Antas
+
+Antonio Gonçalves
+
+Araci
+
+Banzaê
+
+Biritinga
+
+Caem
+
+Caldeirão Grande
+
+Cansanção
+
+Canudos
+
+Chorrochó
+
+Cícero Dantas
+
+Cipó
+
+Conceição do Coité
+
+Coronel João Sá
+
+Curaçá
+
+Euclides da Cunha
+
+Fátima
+
+Filadélfia
+
+Glória
+
+Heliópolis
+
+Itapicuru
+
+Itiúba
+
+Jaguarari
+
+Jeremoabo
+
+Juazeiro
+
+Andaraí
+
+Anguera
+
+Baixa Grande
+
+Barra da Estiva
+
+Boa Vista do Tupim
+
+Bonito
+
+Cafarnaum
+
+Candeal
+
+Capela do Alto Alegre
+
+Castro Alves
+
+Conceição de Feira
+
+Elísio Medrado
+
+Feira de Santana
+
+Gavião
+
+Iaçu
+
+Ibiquara
+
+Ibiquera
+
+Ichú
+
+Ipirá
+
+Itaberaba
+
+Itaeté
+
+Itatim
+
+Lagedinho
+
+Lamarão
+
+Anagé
+
+Brejões
+
+Candido Sales
+
+Cravolândia
+
+Campo Alegre de Lourdes
+
+Casa Nova
+
+Pilão Arcado
+
+América Dourada
+
+Barra do Mendes
+
+Barro Alto
+
+Campo Formoso
+
+Canarana
+
+Capim Grosso
+
+Central
+
+Gentio do Ouro
+
+Ibipeba
+
+Ibititá
+
+Irecê
+
+Itaguaçu da Bahia
+
+Jacobina
+
+João Dourado
+
+Jussara
+
+Água Quente
+
+Aracatu
+
+Boquira
+
+Botuporã
+
+Brotas de Macaúbas
+
+Brumado
+
+Caculé
+
+Caetité
+
+Candiba
+
+Caraíbas
+
+Caturama
+
+Condeúba
+
+Esplanada
+
+Inhambupe
+
+Jandaíra
+
+Ouriçangas
+
+Sátiro Dias
+
+Macururê
+
+Monte Santo
+
+Nordestina
+
+Nova Soure
+
+Novo Triunfo
+
+Olindina
+
+Paripiranga
+
+Paulo Afonso
+
+Pedro Alexandre
+
+Pindobaçú
+
+Ponto Novo
+
+Queimadas
+
+Quinjingue
+
+Retirolândia
+
+Ribeira do Amparo
+
+Ribeira do Pombal
+
+Rodelas
+
+Santa Brígida
+
+Santa Luz
+
+São Domingos
+
+Saúde
+
+Senhor do Bonfim
+
+Sítio do Quinto
+
+Sobradinho
+
+Teofilândia
+
+Tucano
+
+Uauá
+
+Valente
+
+Mairi
+
+Marcionílio Souza
+
+Milagres
+
+Mucugê
+
+Nova Fátima
+
+Nova Redenção
+
+Palmeiras
+
+Pé de Serra
+
+Rafael Jambeiro
+
+Riachão do Jacuípe
+
+Rui Barbosa
+
+Santa Bárbara
+
+Santa Terezinha
+
+Santo Estevão
+
+Seabra
+
+Serra Preta
+
+Serrinha
+
+Souto Soares
+
+Tanquinho
+
+Tapiramutá
+
+Teodoro Sampaio
+
+Utinga
+
+Várzea da Roça
+
+Wagner
+
+Encruzilhada
+
+Nova Itarana
+
+Santa Inês
+
+Remanso
+
+Sento Sé
+
+Lapão
+
+Miguel Calmon
+
+Mirangaba
+
+Morro do Chapéu
+
+Ourolândia
+
+Presidente Dutra
+
+Quixabeira
+
+São Gabriel
+
+São José do Jacuípe
+
+Serrolândia
+
+Uibaí
+
+Umburanas
+
+Várzea do Poço
+
+Várzea Nova
+
+Xique-Xique
+
+Lagoa Real
+
+Licínio de Almeida
+
+Livramento do Brumado
+
+Macaúbas
+
+Maetinga
+
+Malhada de Pedras
+
+Matina
+
+Morpará
+
+Mortugaba
+
+Novo Horizonte
+
+Oliveira dos Brejinhos
+
+Palmas de Monte Alto
+
+Contendas do Sincurá
+
+Cordeiros
+
+Dom Basílio
+
+Guajeru
+
+Gaunambi
+
+Ibiassucê
+
+Ibipitanga
+
+Ibitiara
+
+Igaporã
+
+Ipupiara
+
+Ituaçu
+
+Jacaraci
+
+Jussiape
+
+Angical
+
+Baianópolis
+
+Barra
+
+Barreiras
+
+Bom Jesus da Lapa
+
+Brejolândia
+
+Buritirama
+
+Canápolis
+
+Carinhanha
+
+Catolândia
+
+Cocos
+
+Coribe
+
+Correntina
+
+Cotegipe
+
+Cristópolis
+
+Feira da Mata
+
+Formosa do Rio Preto
+
+Ibotirama
+
+Iuiu
+
+Jaborandi
+
+Malhada
+
+Mansidão
+
+Muquém do São Francisco
+
+Paratinga
+
+Paramirim
+
+Pindaí
+
+Piripá
+
+Presidente Jânio Quadros
+
+Riacho de Santana
+
+Rio de Contas
+
+Rio do Antonio
+
+Rio do Pires
+
+Sebastião Laranjeiras
+
+Tanhaçu
+
+Tanque Novo
+
+Tremedal
+
+Urandi
+
+Riachão das Neves
+
+Santa Maria da Vitória
+
+Santa Rita de Cássia
+
+Santana
+
+São Desidério
+
+São Félix do Coribe
+
+Serra do Ramalho
+
+Serra Dourada
+
+Sítio do Mato
+
+Tabocas do Brejo Velho
+
+Wanderley
 
 **Art. 2º** - Fica constituída uma COMISSÃO ESPECIAL para avaliar, definir e executar ações governamentais nos municípios relacionados no artigo anterior, e em outros a que o Estado venha igualmente identificar como em situação de calamidade pública, bem como sugerir outras providências que se fizerem necessárias, com a seguinte composição:
 

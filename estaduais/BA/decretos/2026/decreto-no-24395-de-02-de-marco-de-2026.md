@@ -43,4 +43,12 @@ Larissa Gomes Moraes
 
 Secretária de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute e Coordenadas UTM<br> 			IMÓVEL: Tanque Unidirecional Simplificado - TUS<br> 			MUNICÍPIO: Brumado - Bahia<br> 			LOCALIDADE: Fazenda Malhada Branca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Leste (m)</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>214.451,9670</p> 			</td> 			<td> 			<p>8.429.478,3520</p> 			</td> 			<td> 			<p>120°28'19''</p> 			</td> 			<td> 			<p>12,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>214.462,9333</p> 			</td> 			<td> 			<p>8.429.471,8996</p> 			</td> 			<td> 			<p>172°16'37''</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>214.464,2771</p> 			</td> 			<td> 			<p>8.429.461,9905</p> 			</td> 			<td> 			<p>262°16'40"</p> 			</td> 			<td> 			<p>10,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>214.454,3678</p> 			</td> 			<td> 			<p>8.429.460,6468</p> 			</td> 			<td> 			<p>352°16'40"</p> 			</td> 			<td> 			<p>17,87</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 139,33m²<br> 			Perímetro: 50,59m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute e Coordenadas UTM<br>IMÓVEL: Tanque Unidirecional Simplificado - TUS<br>MUNICÍPIO: Brumado - Bahia<br>LOCALIDADE: Fazenda Malhada Branca</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coord. Leste (m)</td><td>Coord. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>214.451,9670</td><td>8.429.478,3520</td><td>120°28'19''</td><td>12,72</td></tr>
+<tr><td>V2</td><td>V3</td><td>214.462,9333</td><td>8.429.471,8996</td><td>172°16'37''</td><td>10,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>214.464,2771</td><td>8.429.461,9905</td><td>262°16'40"</td><td>10,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>214.454,3678</td><td>8.429.460,6468</td><td>352°16'40"</td><td>17,87</td></tr>
+<tr><td colspan="6">Área: 139,33m²<br>Perímetro: 50,59m</td></tr>
+</table>

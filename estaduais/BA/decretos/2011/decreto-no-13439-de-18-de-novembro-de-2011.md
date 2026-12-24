@@ -106,11 +106,27 @@ V - o caput e os §§ 1º e 3º do art. 824-G:
 
 VI - a coluna "M.V.A. (atacado/indústria)" do item 9 do Anexo 86 (Conv ICMS 85/93), produzindo efeitos a partir 01/12/2011 (Conv ICMS 92/11):
 
-<table> <tbody> <tr> <td> <p>MVA-ST original (%)</p> </td> </tr> <tr> <td> <p>9.1. pneus, dos tipos utilizados em automóveis de passageiros (incluídos os veículos de uso misto - camionetas e os automóveis de corrida - NCM 40.11:  Interna : 42% Alíquota 7%: 59,11% Alíquota 12%: 50,55%</p> </td> </tr> <tr> <td> <p>9.2  pneus, dos tipos utilizados em caminhões (inclusive para os fora-de-estrada), ônibus, aviões, máquinas de terraplenagem, de construção e conservação de estradas, máquinas e tratores agrícolas, pá-carregadeira NCM 40.11: Interna : 32% Alíquota 7%: 47,90% Alíquota 12%: 39,95%</p> </td> </tr> <tr> <td> <p> 9.3 pneus para motocicletas NCM 40.11: Interna : 60% Alíquota 7%: 79,28% Alíquota 12%: 69,64%</p> </td> </tr> <tr> <td> <p>9.4 outros tipos de pneus NCM 40.11: Interna : 45% Alíquota 7%: 62,47 Alíquota 12%: 53,73%</p> </td> </tr> <tr> <td> <p>9.5 protetores, câmaras de ar NCM 4012.90 e 40.13: Interna : 45% Alíquota 7%: 62,47 Alíquota 12%: 53,73%</p> </td> </tr> </tbody> </table>
+MVA-ST original (%)
+
+9.1. pneus, dos tipos utilizados em automóveis de passageiros (incluídos os veículos de uso misto - camionetas e os automóveis de corrida - NCM 40.11: Interna : 42% Alíquota 7%: 59,11% Alíquota 12%: 50,55%
+
+9.2 pneus, dos tipos utilizados em caminhões (inclusive para os fora-de-estrada), ônibus, aviões, máquinas de terraplenagem, de construção e conservação de estradas, máquinas e tratores agrícolas, pá-carregadeira NCM 40.11: Interna : 32% Alíquota 7%: 47,90% Alíquota 12%: 39,95%
+
+9.3 pneus para motocicletas NCM 40.11: Interna : 60% Alíquota 7%: 79,28% Alíquota 12%: 69,64%
+
+9.4 outros tipos de pneus NCM 40.11: Interna : 45% Alíquota 7%: 62,47 Alíquota 12%: 53,73%
+
+9.5 protetores, câmaras de ar NCM 4012.90 e 40.13: Interna : 45% Alíquota 7%: 62,47 Alíquota 12%: 53,73%
 
 VII - o item 18 do Anexo 88 (Conv ICMS 85/93), produzindo efeitos a partir 01/12/2011 (Conv ICMS 92/11):
 
-<table> <tbody> <tr> <td> <p>18</p> </td> <td> <p>Pneumáticos, câmaras de ar e protetores</p> </td> <td> </td> </tr> <tr> <td> <p>18.1</p> </td> <td> <p>pneus, dos tipos utilizados em automóveis de passageiros (incluídos os veículos de uso misto - camionetas e os automóveis de corrida - NCM 40.11:</p> </td> <td> <p>Interna : 42%</p> <p>Alíquota 7%: 59,11%</p> <p>Alíquota 12%: 50,55%</p> </td> </tr> <tr> <td> <p>18.2</p> </td> <td> <p>Pneus, dos tipos utilizados em caminhões (inclusive para os fora-de-estrada), ônibus, aviões, máquinas de terraplenagem, de construção e conservação de estradas, máquinas e tratores agrícolas, pá-carregadeira NCM 40.11:</p> </td> <td> <p>Interna : 32%</p> <p>Alíquota 7%: 47,90%</p> <p>Alíquota 12%: 39,95%</p> </td> </tr> <tr> <td> <p>18.3</p> </td> <td> <p>Pneus para motocicletas NCM 40.11:</p> </td> <td> <p>Interna : 60%</p> <p>Alíquota 7%: 79,28%</p> <p>Alíquota 12%: 69,64%</p> </td> </tr> <tr> <td> <p>18.4</p> </td> <td> <p>Outros tipos de pneus NCM 40.11:</p> </td> <td> <p>Interna : 45%</p> <p>Alíquota 7%: 62,47</p> <p>Alíquota 12%: 53,73%</p> </td> </tr> <tr> <td> <p>18.5</p> </td> <td> <p>Protetores, câmaras de ar NCM 4012.90 e 40.13:</p> </td> <td> <p>Interna : 45%</p> <p>Alíquota 7%: 62,47</p> <p>Alíquota 12%: 53,73%</p> </td> </tr> </tbody> </table>
+| 18 | Pneumáticos, câmaras de ar e protetores |  |
+| --- | --- | --- |
+| 18.1 | pneus, dos tipos utilizados em automóveis de passageiros (incluídos os veículos de uso misto - camionetas e os automóveis de corrida - NCM 40.11: | Interna : 42%<br>Alíquota 7%: 59,11%<br>Alíquota 12%: 50,55% |
+| 18.2 | Pneus, dos tipos utilizados em caminhões (inclusive para os fora-de-estrada), ônibus, aviões, máquinas de terraplenagem, de construção e conservação de estradas, máquinas e tratores agrícolas, pá-carregadeira NCM 40.11: | Interna : 32%<br>Alíquota 7%: 47,90%<br>Alíquota 12%: 39,95% |
+| 18.3 | Pneus para motocicletas NCM 40.11: | Interna : 60%<br>Alíquota 7%: 79,28%<br>Alíquota 12%: 69,64% |
+| 18.4 | Outros tipos de pneus NCM 40.11: | Interna : 45%<br>Alíquota 7%: 62,47<br>Alíquota 12%: 53,73% |
+| 18.5 | Protetores, câmaras de ar NCM 4012.90 e 40.13: | Interna : 45%<br>Alíquota 7%: 62,47<br>Alíquota 12%: 53,73% |
 
 **Art. 2º** - Ficam acrescentados ao Regulamento do ICMS, aprovado pelo Decreto nº 6.284, de 14 de março de 1997, os seguintes dispositivos:
 

@@ -54,4 +54,18 @@ Secretário da Administração
 
 ANEXO ÚNICO
 
-<table>  <tr>   <td>   <p>PERFIL OCUPACIONAL</p>   </td>  </tr>  <tr>   <td>   <p>CARGO: Perito Odonto-Legal</p>   </td>  </tr>  <tr>   <td>   <p>GRUPO OCUPACIONAL: Segurança Pública</p>   </td>  </tr>  <tr>   <td>   <p>FORMAÇÃO: Nível superior em Odontologia.</p>   </td>  </tr>  <tr>   <td>   <p>DESCRIÇÃO SUMÁRIA</p>   </td>  </tr>  <tr>   <td>   <p>Realizar exames periciais especializados e pesquisas   técnicas no campo da odontologia legal, no âmbito de aparelho   estomatognático, de interesse da investigação criminal, com vistas à   identificação civil complementar de necropsias.</p>   </td>  </tr>  <tr>   <td>   <p>DESCRIÇÃO DETALHADA</p>   </td>  </tr>  <tr>   <td>   <p> A -   RESPONSABILIDADE E RESULTADOS ESPERADOS       Perícia Odonto-Legal:      ·             Perícias de   lesões corporais;   ·       Identificação de autoria;   ·       Subsídios a processo criminais;   ·       Identificações antropológicas;   ·       Laudos técnico-periciais;   ·       Trabalhos científicos e   pesquisas técnicas no campo da odontologia legal.      Social:      ·       Prestação de serviços   qualificados e éticos à sociedade;   ·       Atendimento qualificado ao   cidadão;   ·       Respeito aos direitos humanos.      B - CARACTERISTICAS PESSOAIS      ESTILO DE TRABALHO: dinâmico, discreto, ágil, objetivo, humano;   ESTILO INTERPESSOAL: equilibrado, cooperativo, comunicativo e social;   ESTILO DE PENSAMENTO: lógico, flexível, adaptável, analítico, minucioso.      C  CAPACIDADES      Técnica:      ·       Tecnologias utilizadas na sua   área de atuação;   ·       Legislação e Jurisprudência;   ·       Perícias de lesões corporais -   dano do aparelho estomatognático, de natureza funcional, estética e/ou   fonética;   ·       Técnicas fotográficas;   ·       Gestão da informação;   ·       Técnica de mensuração de   resultados.      Comportamental:      ·       Relacionamento interpessoal;   ·       Trabalho em equipe;   ·       Comunicação verbal e escrita;   ·       Ética;   ·       Articulação;   ·       Negociação.</p>   </td>  </tr> </table>
+PERFIL OCUPACIONAL
+
+CARGO: Perito Odonto-Legal
+
+GRUPO OCUPACIONAL: Segurança Pública
+
+FORMAÇÃO: Nível superior em Odontologia.
+
+DESCRIÇÃO SUMÁRIA
+
+Realizar exames periciais especializados e pesquisas técnicas no campo da odontologia legal, no âmbito de aparelho estomatognático, de interesse da investigação criminal, com vistas à identificação civil complementar de necropsias.
+
+DESCRIÇÃO DETALHADA
+
+A - RESPONSABILIDADE E RESULTADOS ESPERADOS Perícia Odonto-Legal: · Perícias de lesões corporais; · Identificação de autoria; · Subsídios a processo criminais; · Identificações antropológicas; · Laudos técnico-periciais; · Trabalhos científicos e pesquisas técnicas no campo da odontologia legal. Social: · Prestação de serviços qualificados e éticos à sociedade; · Atendimento qualificado ao cidadão; · Respeito aos direitos humanos. B - CARACTERISTICAS PESSOAIS ESTILO DE TRABALHO: dinâmico, discreto, ágil, objetivo, humano; ESTILO INTERPESSOAL: equilibrado, cooperativo, comunicativo e social; ESTILO DE PENSAMENTO: lógico, flexível, adaptável, analítico, minucioso. C CAPACIDADES Técnica: · Tecnologias utilizadas na sua área de atuação; · Legislação e Jurisprudência; · Perícias de lesões corporais - dano do aparelho estomatognático, de natureza funcional, estética e/ou fonética; · Técnicas fotográficas; · Gestão da informação; · Técnica de mensuração de resultados. Comportamental: · Relacionamento interpessoal; · Trabalho em equipe; · Comunicação verbal e escrita; · Ética; · Articulação; · Negociação.

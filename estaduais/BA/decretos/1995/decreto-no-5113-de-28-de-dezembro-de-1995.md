@@ -22,7 +22,15 @@ DECRETA
 
 **Art. 1º** - Fica alterado, na Conformidade dos quadros em anexo , que integram o presente Decreto, o 4º Plano Trimestral de Aplicação das Secretarias abaixo indicadas:
 
-<table>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>(R$ 1,00)</p>   </td>  </tr>  <tr>   <td>   <p>CÓDIGO</p>   </td>   <td>   <p>SECRETARIA /ÓRGÃO</p>   </td>   <td>   <p>RECURSOS</p>   </td>   <td>   <p>ACUMULADOS</p>   </td>   <td>   <p>DO 4º PTA </p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>ORDINÁRIOS</p>   </td>   <td>   <p>VINCULADOS</p>   </td>   <td>   <p>TOTAL</p>   </td>  </tr>  <tr>   <td>   <p>11.00</p>   </td>   <td>   <p>EDUCAÇÃO</p>   </td>   <td>   <p>67.595.572</p>   </td>   <td>   <p>72.872.927</p>   </td>   <td>   <p>140.468.499</p>   </td>  </tr>  <tr>   <td>   <p>13.00</p>   </td>   <td>   <p>FAZENDA</p>   </td>   <td>   <p>10.244.085</p>   </td>   <td>   <p></p>   </td>   <td>   <p>10.244.085</p>   </td>  </tr>  <tr>   <td>   <p>19.00</p>   </td>   <td>   <p>SAÚDE</p>   </td>   <td>   <p>16.919.755</p>   </td>   <td>   <p>9.280.581</p>   </td>   <td>   <p>26.200.336</p>   </td>  </tr>  <tr>   <td>   <p>21.00</p>   </td>   <td>   <p>TRABALHO E AÇÃO SOCIAL</p>   </td>   <td>   <p>8.286.000</p>   </td>   <td>   <p>4.980.485</p>   </td>   <td>   <p>13.266.485</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p>ACUMULADO DO ESTADO</p>   </td>   <td>   <p>197.504.025</p>   </td>   <td>   <p>114.533.366</p>   </td>   <td>   <p>312.037.391</p>   </td>  </tr> </table>
+|  |  |  |  | (R$ 1,00) |
+| --- | --- | --- | --- | --- |
+| CÓDIGO | SECRETARIA /ÓRGÃO | RECURSOS | ACUMULADOS | DO 4º PTA |
+|  |  | ORDINÁRIOS | VINCULADOS | TOTAL |
+| 11.00 | EDUCAÇÃO | 67.595.572 | 72.872.927 | 140.468.499 |
+| 13.00 | FAZENDA | 10.244.085 |  | 10.244.085 |
+| 19.00 | SAÚDE | 16.919.755 | 9.280.581 | 26.200.336 |
+| 21.00 | TRABALHO E AÇÃO SOCIAL | 8.286.000 | 4.980.485 | 13.266.485 |
+|  | ACUMULADO DO ESTADO | 197.504.025 | 114.533.366 | 312.037.391 |
 
 **Art. 2º** - Os demais projetos e atividades constantes do Plano Trimestral de Aplicação, continuam vigorando com seus valores originalmente aprovados ou modificados por decretos anteriores.
 

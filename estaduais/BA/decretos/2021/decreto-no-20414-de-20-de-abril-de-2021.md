@@ -43,6 +43,22 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO I</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM.<br> 			IMÓVEL: Interceptor de Esgoto 2 - Área 1<br> 			MUNICÍPIO: Ilhéus - Bahia<br> 			LOCALIDADE: Caminho 24, Bairro Ilhéus II.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>496.064,371</p> 			</td> 			<td> 			<p>8.359.979,407</p> 			</td> 			<td> 			<p>213º11'41"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>496.061,086</p> 			</td> 			<td> 			<p>8.359.974,386</p> 			</td> 			<td> 			<p>123º10'52"</p> 			</td> 			<td> 			<p>15,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>496.074,022</p> 			</td> 			<td> 			<p>8.359.965,927</p> 			</td> 			<td> 			<p>33º12'09"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>496.077,306</p> 			</td> 			<td> 			<p>8.359.970,945</p> 			</td> 			<td> 			<p>303º11'33"</p> 			</td> 			<td> 			<p>15,46</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 92,72m²<br> 			Perímetro: 42,91m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO I</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM.<br>IMÓVEL: Interceptor de Esgoto 2 - Área 1<br>MUNICÍPIO: Ilhéus - Bahia<br>LOCALIDADE: Caminho 24, Bairro Ilhéus II.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>496.064,371</td><td>8.359.979,407</td><td>213º11'41"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>496.061,086</td><td>8.359.974,386</td><td>123º10'52"</td><td>15,46</td></tr>
+<tr><td>V3</td><td>V4</td><td>496.074,022</td><td>8.359.965,927</td><td>33º12'09"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>496.077,306</td><td>8.359.970,945</td><td>303º11'33"</td><td>15,46</td></tr>
+<tr><td colspan="6">Área: 92,72m²<br>Perímetro: 42,91m</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO II</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM.<br> 			IMÓVEL: Interceptor de Esgoto 2 - Área 2<br> 			MUNICÍPIO: Ilhéus - Bahia<br> 			LOCALIDADE: Caminho 24, Bairro Ilhéus II.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>496.077,300</p> 			</td> 			<td> 			<p>8.359.970,949</p> 			</td> 			<td> 			<p>213º04'13"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>496.074,026</p> 			</td> 			<td> 			<p>8.359.965,921</p> 			</td> 			<td> 			<p>123º11'36"</p> 			</td> 			<td> 			<p>15,45</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>496.086,953</p> 			</td> 			<td> 			<p>8.359.957,464</p> 			</td> 			<td> 			<p>33º11'41"</p> 			</td> 			<td> 			<p>6,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>496.090,238</p> 			</td> 			<td> 			<p>8.359.962,485</p> 			</td> 			<td> 			<p>303º11'33"</p> 			</td> 			<td> 			<p>15,46</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 92,73m²<br> 			Perímetro: 42,91m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO II</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas Geográficas e UTM.<br>IMÓVEL: Interceptor de Esgoto 2 - Área 2<br>MUNICÍPIO: Ilhéus - Bahia<br>LOCALIDADE: Caminho 24, Bairro Ilhéus II.</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>496.077,300</td><td>8.359.970,949</td><td>213º04'13"</td><td>6,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>496.074,026</td><td>8.359.965,921</td><td>123º11'36"</td><td>15,45</td></tr>
+<tr><td>V3</td><td>V4</td><td>496.086,953</td><td>8.359.957,464</td><td>33º11'41"</td><td>6,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>496.090,238</td><td>8.359.962,485</td><td>303º11'33"</td><td>15,46</td></tr>
+<tr><td colspan="6">Área: 92,73m²<br>Perímetro: 42,91m</td></tr>
+</table>

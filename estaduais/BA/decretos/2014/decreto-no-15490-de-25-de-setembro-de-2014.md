@@ -198,7 +198,14 @@ II - o inciso II-A do art. 2º, mantida a redação de suas alíneas:
 
 **Art. 4º** - Fica acrescentado o item 5 ao Anexo único do Decreto nº 14.213, de 22 de novembro de 2012, com a seguinte redação:
 
-<table> <tbody> <tr> <td colspan="5"> <p>5. PERNAMBUCO</p> </td> </tr> <tr> <td> <p><strong>ITEM</strong></p> </td> <td> <p><strong>MERCADORIA</strong></p> </td> <td> <p><strong>BENEFÍCIO</strong></p> </td> <td> <p><strong>CRÉDITO ADMITIDO</strong></p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>5.1</p> </td> <td> <p>Produtos importados</p> </td> <td> <p>Crédito presumido de 47,5% - Lei nº 11.675/99 e art. 9º, II, "b" do Decreto nº 21.959/1999</p> </td> <td> <p>2,1% sobre a base de cálculo.</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>5.2</p> </td> <td> <p>Produtos remetidos por central de distribuição</p> </td> <td> <p>Crédito presumido de 3% - Lei nº 11.675/1999 e art. 10, I do Decreto nº 21.959/1999</p> </td> <td> <p>9% sobre a base de cálculo</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>5.3</p> </td> <td> <p>Carnes de aves e demais produtos comestíveis frescos, resfriados, congelados, salgados, secos ou temperados, resultantes de seu abate</p> </td> <td> <p>Crédito presumido de 7% - art. 1º, I, "b" da Lei nº 12.430/2003</p> </td> <td> <p>5% sobre a base de cálculo</p> </td> <td> <p> </p> </td> </tr> <tr> <td> <p>5.4</p> </td> <td> <p>Produtos de informática remetidos de estabelecimento atacadista</p> </td> <td> <p>Crédito presumido de forma que a carga tributária seja 2% - Lei nº 14.501/11 e Decreto nº 37.711/11</p> </td> <td> <p>2% sobre a base de cálculo</p> </td> <td> <p> </p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="5">5. PERNAMBUCO</td></tr>
+<tr><td><strong>ITEM</strong></td><td><strong>MERCADORIA</strong></td><td><strong>BENEFÍCIO</strong></td><td><strong>CRÉDITO ADMITIDO</strong></td><td></td></tr>
+<tr><td>5.1</td><td>Produtos importados</td><td>Crédito presumido de 47,5% - Lei nº 11.675/99 e art. 9º, II, "b" do Decreto nº 21.959/1999</td><td>2,1% sobre a base de cálculo.</td><td></td></tr>
+<tr><td>5.2</td><td>Produtos remetidos por central de distribuição</td><td>Crédito presumido de 3% - Lei nº 11.675/1999 e art. 10, I do Decreto nº 21.959/1999</td><td>9% sobre a base de cálculo</td><td></td></tr>
+<tr><td>5.3</td><td>Carnes de aves e demais produtos comestíveis frescos, resfriados, congelados, salgados, secos ou temperados, resultantes de seu abate</td><td>Crédito presumido de 7% - art. 1º, I, "b" da Lei nº 12.430/2003</td><td>5% sobre a base de cálculo</td><td></td></tr>
+<tr><td>5.4</td><td>Produtos de informática remetidos de estabelecimento atacadista</td><td>Crédito presumido de forma que a carga tributária seja 2% - Lei nº 14.501/11 e Decreto nº 37.711/11</td><td>2% sobre a base de cálculo</td><td></td></tr>
+</table>
 
 **Art. 5º** - Os dispositivos do Decreto nº 15.352, de 08 de agosto de 2014, a seguir indicados, passam a vigorar com as seguintes redações:
 

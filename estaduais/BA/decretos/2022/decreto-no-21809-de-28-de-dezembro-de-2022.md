@@ -45,4 +45,12 @@ Murilo Dias Sampaio
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área. Azimute. Coordenadas UTM<br> 			IMÓVEL: Estação Elevatória de Água Tratada - EEAT 01<br> 			MUNICÍPIO: Maracás - Bahia<br> 			LOCALIDADE: Fazenda Canabrava, Estrada Planaltino/ Maracás, BA 252, Km 20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coor. Leste (m)</p> 			</td> 			<td> 			<p>Coor. Norte (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Dist. (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>343.398,8743</p> 			</td> 			<td> 			<p>8.526.576,9411</p> 			</td> 			<td> 			<p>36°51'48"</p> 			</td> 			<td> 			<p>37,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>343.421,0731</p> 			</td> 			<td> 			<p>8.526.606,5466</p> 			</td> 			<td> 			<p>127°39'52"</p> 			</td> 			<td> 			<p>33,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>343.447,1932</p> 			</td> 			<td> 			<p>8.526.586,3846</p> 			</td> 			<td> 			<p>216°51'28"</p> 			</td> 			<td> 			<p>37,00 </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>343.424,9975</p> 			</td> 			<td> 			<p>8.526.556,7773</p> 			</td> 			<td> 			<p>307°39'49"</p> 			</td> 			<td> 			<p>33,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Área: 1.220,93m²<br> 			Perímetro: 140,00m</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área. Azimute. Coordenadas UTM<br>IMÓVEL: Estação Elevatória de Água Tratada - EEAT 01<br>MUNICÍPIO: Maracás - Bahia<br>LOCALIDADE: Fazenda Canabrava, Estrada Planaltino/ Maracás, BA 252, Km 20</td></tr>
+<tr><td>Estação</td><td>Vante</td><td>Coor. Leste (m)</td><td>Coor. Norte (m)</td><td>Azimute</td><td>Dist. (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>343.398,8743</td><td>8.526.576,9411</td><td>36°51'48"</td><td>37,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>343.421,0731</td><td>8.526.606,5466</td><td>127°39'52"</td><td>33,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>343.447,1932</td><td>8.526.586,3846</td><td>216°51'28"</td><td>37,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>343.424,9975</td><td>8.526.556,7773</td><td>307°39'49"</td><td>33,00</td></tr>
+<tr><td colspan="6">Área: 1.220,93m²<br>Perímetro: 140,00m</td></tr>
+</table>

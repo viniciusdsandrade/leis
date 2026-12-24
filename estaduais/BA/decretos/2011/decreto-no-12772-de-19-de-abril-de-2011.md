@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>Várzea Nova - Felipe   Área 49,00m²   Poço</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>268491,5</p>   </td>   <td>   <p>8776902,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>268484,5</p>   </td>   <td>   <p>8776902,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>268484,5</p>   </td>   <td>   <p>8776895,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>268491,5</p>   </td>   <td>   <p>8776895,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Várzea Nova - Felipe Área 49,00m² Poço</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>268491,5</td><td>8776902,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>268484,5</td><td>8776902,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>268484,5</td><td>8776895,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>268491,5</td><td>8776895,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>Várzea Nova - Felipe   Área 49,00m²   Reservatório</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>M 01</p>   </td>   <td>   <p>268858,5</p>   </td>   <td>   <p>8776658,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>M 02</p>   </td>   <td>   <p>268851,5</p>   </td>   <td>   <p>8776658,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>M 03</p>   </td>   <td>   <p>268851,5</p>   </td>   <td>   <p>8776651,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>M 04</p>   </td>   <td>   <p>268858,5</p>   </td>   <td>   <p>8776651,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">Várzea Nova - Felipe Área 49,00m² Reservatório</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>M 01</td><td>268858,5</td><td>8776658,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>M 02</td><td>268851,5</td><td>8776658,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>M 03</td><td>268851,5</td><td>8776651,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>M 04</td><td>268858,5</td><td>8776651,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

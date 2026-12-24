@@ -44,6 +44,34 @@ Manoel Ribeiro
 
 Secretário de Desenvolvimento Urbano
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO I</p> <p>Poligonal de Utilidade Pública</p> <p>Área I</p> </td> </tr> <tr> <td> <p>Pontos</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>553.708,76</p> </td> <td> <p>8.566.877,71</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>553.713,54</p> </td> <td> <p>8.566.874,46</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>533.718,49</p> </td> <td> <p>8.566.876,84</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>553.725,46</p> </td> <td> <p>8.566.876,14</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>553.733,64</p> </td> <td> <p>8.566.896,36</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>553.742,18</p> </td> <td> <p>8.566.919,25</p> </td> </tr> <tr> <td> <p>7</p> </td> <td> <p>553.741,23</p> </td> <td> <p>8.566.919,61</p> </td> </tr> <tr> <td> <p>8</p> </td> <td> <p>553.752,44</p> </td> <td> <p>8.566.949,04</p> </td> </tr> <tr> <td> <p>9</p> </td> <td> <p>553.753,19</p> </td> <td> <p>856.698,76</p> </td> </tr> <tr> <td> <p>10</p> </td> <td> <p>553.755,37</p> </td> <td> <p>8.566.953,25</p> </td> </tr> <tr> <td> <p>11</p> </td> <td> <p>553.741,73</p> </td> <td> <p>8.56.696,80</p> </td> </tr> <tr> <td> <p>12</p> </td> <td> <p>553.733,48</p> </td> <td> <p>8.566.944,24</p> </td> </tr> <tr> <td> <p>13</p> </td> <td> <p>553.728,33</p> </td> <td> <p>8.566.930,53</p> </td> </tr> <tr> <td> <p>14</p> </td> <td> <p>553.712,73</p> </td> <td> <p>8.566.888,65</p> </td> </tr> <tr> <td colspan="3"> <p>Área da Poligonal: 1.449,59m²</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO I<br>Poligonal de Utilidade Pública<br>Área I</td></tr>
+<tr><td>Pontos</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>553.708,76</td><td>8.566.877,71</td></tr>
+<tr><td>2</td><td>553.713,54</td><td>8.566.874,46</td></tr>
+<tr><td>3</td><td>533.718,49</td><td>8.566.876,84</td></tr>
+<tr><td>4</td><td>553.725,46</td><td>8.566.876,14</td></tr>
+<tr><td>5</td><td>553.733,64</td><td>8.566.896,36</td></tr>
+<tr><td>6</td><td>553.742,18</td><td>8.566.919,25</td></tr>
+<tr><td>7</td><td>553.741,23</td><td>8.566.919,61</td></tr>
+<tr><td>8</td><td>553.752,44</td><td>8.566.949,04</td></tr>
+<tr><td>9</td><td>553.753,19</td><td>856.698,76</td></tr>
+<tr><td>10</td><td>553.755,37</td><td>8.566.953,25</td></tr>
+<tr><td>11</td><td>553.741,73</td><td>8.56.696,80</td></tr>
+<tr><td>12</td><td>553.733,48</td><td>8.566.944,24</td></tr>
+<tr><td>13</td><td>553.728,33</td><td>8.566.930,53</td></tr>
+<tr><td>14</td><td>553.712,73</td><td>8.566.888,65</td></tr>
+<tr><td colspan="3">Área da Poligonal: 1.449,59m²</td></tr>
+</table>
 
-<table> <tbody> <tr> <td colspan="3"> <p>ANEXO II</p> <p>Poligonal de Utilidade Pública</p> <p>Área I</p> </td> </tr> <tr> <td> <p>Pontos</p> </td> <td> <p>X</p> </td> <td> <p>Y</p> </td> </tr> <tr> <td> <p>1</p> </td> <td> <p>553.750,15</p> </td> <td> <p>8.566.935,92</p> </td> </tr> <tr> <td> <p>2</p> </td> <td> <p>553.753,22</p> </td> <td> <p>8.566.935,09</p> </td> </tr> <tr> <td> <p>3</p> </td> <td> <p>553.758,40</p> </td> <td> <p>8.566.946,44</p> </td> </tr> <tr> <td> <p>4</p> </td> <td> <p>553.753,58</p> </td> <td> <p>8.566.948,64</p> </td> </tr> <tr> <td> <p>5</p> </td> <td> <p>553.749,70</p> </td> <td> <p>8.566.940,73</p> </td> </tr> <tr> <td> <p>6</p> </td> <td> <p>553.751,87</p> </td> <td> <p>8.566.939,80</p> </td> </tr> <tr> <td colspan="3"> <p>Área da Poligonal: 60,23m²</p> </td> </tr> </tbody> </table>
+<table>
+<tr><td colspan="3">ANEXO II<br>Poligonal de Utilidade Pública<br>Área I</td></tr>
+<tr><td>Pontos</td><td>X</td><td>Y</td></tr>
+<tr><td>1</td><td>553.750,15</td><td>8.566.935,92</td></tr>
+<tr><td>2</td><td>553.753,22</td><td>8.566.935,09</td></tr>
+<tr><td>3</td><td>553.758,40</td><td>8.566.946,44</td></tr>
+<tr><td>4</td><td>553.753,58</td><td>8.566.948,64</td></tr>
+<tr><td>5</td><td>553.749,70</td><td>8.566.940,73</td></tr>
+<tr><td>6</td><td>553.751,87</td><td>8.566.939,80</td></tr>
+<tr><td colspan="3">Área da Poligonal: 60,23m²</td></tr>
+</table>

@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p><strong>ANEXO ÚNICO</strong><br> 			Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br> 			SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br> 			Imóvel: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO - RAD<br> 			Município: MONTE SANTO<br> 			Localidade: PEDRA VERMELHA                                           UF: Bahia<br> 			Datum: Sirgas 2000<br> 			Meridiano Central: 39ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8854604,32</p> 			</td> 			<td> 			<p>445247,43</p> 			</td> 			<td> 			<p>148°40'58"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8854591,50</p> 			</td> 			<td> 			<p>445255,23</p> 			</td> 			<td> 			<p>238°41'44"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8854583,71</p> 			</td> 			<td> 			<p>445242,42</p> 			</td> 			<td> 			<p>328°39'46"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8854596,52</p> 			</td> 			<td> 			<p>445234,62</p> 			</td> 			<td> 			<p>58°39'46"</p> 			</td> 			<td> 			<p>15,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 60,00m<br> 			Área Total: 225,00m² - 0,0225ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6"><strong>ANEXO ÚNICO</strong><br>Cálculo Analítico de Área, Azimute, Lados e Coordenadas UTM<br>SISTEMA INTEGRADO DE ABASTECIMENTO DE ÁGUA<br>Imóvel: RESERVATÓRIO APOIADO DE DISTRIBUIÇÃO - RAD<br>Município: MONTE SANTO<br>Localidade: PEDRA VERMELHA UF: Bahia<br>Datum: Sirgas 2000<br>Meridiano Central: 39ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8854604,32</td><td>445247,43</td><td>148°40'58"</td><td>15,00</td></tr>
+<tr><td>V2</td><td>V3</td><td>8854591,50</td><td>445255,23</td><td>238°41'44"</td><td>15,00</td></tr>
+<tr><td>V3</td><td>V4</td><td>8854583,71</td><td>445242,42</td><td>328°39'46"</td><td>15,00</td></tr>
+<tr><td>V4</td><td>V1</td><td>8854596,52</td><td>445234,62</td><td>58°39'46"</td><td>15,00</td></tr>
+<tr><td colspan="6">Perímetro: 60,00m<br>Área Total: 225,00m² - 0,0225ha</td></tr>
+</table>

@@ -22,7 +22,11 @@ D E C R E T A
 
 **Art. 1º** - Ficam alterados na Secretaria da Saúde, na forma abaixo indicada, os custos da seguinte atividade:
 
-<table>  <tr>   <td>   <p>UNID. ORÇ.</p>   </td>   <td>   <p>PROJETO/     ATIVIDADE</p>   </td>   <td>   <p>NAT.  DA DESPESA</p>   </td>   <td>   <p>FONTE DE RECURSOS</p>   </td>   <td>   <p>VALOR     ACRÉSC.    (CR$)</p>   </td>   <td>   <p>VALOR DA    REDUÇÃO     (CR$)</p>   </td>  </tr>  <tr>   <td>   <p>19.02</p>   </td>   <td>   <p>13754282.684</p>   </td>   <td>   <p>3.4.90.93</p>   </td>   <td>   <p>07</p>   </td>   <td>   <p>500.000.000,00</p>   </td>   <td>   <p></p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>3.4.90.30</p>   </td>   <td>   <p>07</p>   </td>   <td>   <p></p>   </td>   <td>   <p>500.000.000,00</p>   </td>  </tr>  <tr>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p></p>   </td>   <td>   <p>TOTAL</p>   </td>   <td>   <p>500.000.000,00</p>   </td>   <td>   <p>500.000.000,00</p>   </td>  </tr> </table>
+| UNID. ORÇ. | PROJETO/ ATIVIDADE | NAT. DA DESPESA | FONTE DE RECURSOS | VALOR ACRÉSC. (CR$) | VALOR DA REDUÇÃO (CR$) |
+| --- | --- | --- | --- | --- | --- |
+| 19.02 | 13754282.684 | 3.4.90.93 | 07 | 500.000.000,00 |  |
+|  |  | 3.4.90.30 | 07 |  | 500.000.000,00 |
+|  |  |  | TOTAL | 500.000.000,00 | 500.000.000,00 |
 
 **Art. 2º** - Este Decreto entra em vigor na data da sua publicação.
 

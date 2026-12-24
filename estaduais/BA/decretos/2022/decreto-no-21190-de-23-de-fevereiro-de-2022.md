@@ -43,4 +43,12 @@ Leonardo Góes Silva
 
 Secretário de Infraestrutura Hídrica e Saneamento
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ANEXO ÚNICO<br> 			Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br> 			IMÓVEL:  ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA - EEAT9<br> 			MUNICÍPIO: MACAÚBAS<br> 			LOCALIDADE: SEDE NUNICIPAL<br> 			DATUM: Sirgas 2000<br> 			MERIDIANO CENTRAL: 45ºWGr</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Estação (1)</p> 			</td> 			<td> 			<p>Vante</p> 			</td> 			<td> 			<p>Coord. Norte (m)</p> 			</td> 			<td> 			<p>Coord. Este (m)</p> 			</td> 			<td> 			<p>Azimute</p> 			</td> 			<td> 			<p>Distância (m)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>8558594,55</p> 			</td> 			<td> 			<p>750851,44</p> 			</td> 			<td> 			<p>152º45'56"</p> 			</td> 			<td> 			<p>26,03</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V2</p> 			</td> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>8558571,41</p> 			</td> 			<td> 			<p>750863,35</p> 			</td> 			<td> 			<p>245º25'42"</p> 			</td> 			<td> 			<p>23,78</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V3</p> 			</td> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>8558561,52</p> 			</td> 			<td> 			<p>750841,72</p> 			</td> 			<td> 			<p>314º06'01"</p> 			</td> 			<td> 			<p>27,92</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>V4</p> 			</td> 			<td> 			<p>V1</p> 			</td> 			<td> 			<p>8558580,95</p> 			</td> 			<td> 			<p>750821,67</p> 			</td> 			<td> 			<p>65º26'51"</p> 			</td> 			<td> 			<p>32,73</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Perímetro: 110,46m<br> 			Área Total: 734,71m2 - 0,0735ha</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ANEXO ÚNICO<br>Cálculo Analítico de Área, Azimute, Lados, Coordenadas Geográficas e UTM<br>IMÓVEL: ESTAÇÃO ELEVATÓRIA DE ÁGUA TRATADA - EEAT9<br>MUNICÍPIO: MACAÚBAS<br>LOCALIDADE: SEDE NUNICIPAL<br>DATUM: Sirgas 2000<br>MERIDIANO CENTRAL: 45ºWGr</td></tr>
+<tr><td>Estação (1)</td><td>Vante</td><td>Coord. Norte (m)</td><td>Coord. Este (m)</td><td>Azimute</td><td>Distância (m)</td></tr>
+<tr><td>V1</td><td>V2</td><td>8558594,55</td><td>750851,44</td><td>152º45'56"</td><td>26,03</td></tr>
+<tr><td>V2</td><td>V3</td><td>8558571,41</td><td>750863,35</td><td>245º25'42"</td><td>23,78</td></tr>
+<tr><td>V3</td><td>V4</td><td>8558561,52</td><td>750841,72</td><td>314º06'01"</td><td>27,92</td></tr>
+<tr><td>V4</td><td>V1</td><td>8558580,95</td><td>750821,67</td><td>65º26'51"</td><td>32,73</td></tr>
+<tr><td colspan="6">Perímetro: 110,46m<br>Área Total: 734,71m2 - 0,0735ha</td></tr>
+</table>

@@ -44,8 +44,22 @@ Secretário do Meio Ambiente
 
 ## ANEXO I
 
-<table>  <tr>   <td colspan="5">   <p>BREJOLÂNDIA/SOCORRO   ÁREA DE 49,00m²</p>   <p>POÇO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>615376,5</p>   </td>   <td>   <p>8598568,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>615369,5</p>   </td>   <td>   <p>8598568,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>615369,5</p>   </td>   <td>   <p>8598561,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>615376,5</p>   </td>   <td>   <p>8598561,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BREJOLÂNDIA/SOCORRO ÁREA DE 49,00m²<br>POÇO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>1</td><td>615376,5</td><td>8598568,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>2</td><td>615369,5</td><td>8598568,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>3</td><td>615369,5</td><td>8598561,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>4</td><td>615376,5</td><td>8598561,5</td><td>7,00m</td><td>360º</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>  <tr>   <td colspan="5">   <p>BREJOLÂNDIA/SOCORRO   ÁREA DE 49,00m²</p>   <p>RESERVATÓRIO</p>   </td>  </tr>  <tr>   <td>   <p>PONTOS</p>   </td>   <td>   <p>E</p>   </td>   <td>   <p>N</p>   </td>   <td>   <p>DISTÂNCIA</p>   </td>   <td>   <p>AZIMUTES</p>   </td>  </tr>  <tr>   <td>   <p>1</p>   </td>   <td>   <p>605744,5</p>   </td>   <td>   <p>8600034,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>90º</p>   </td>  </tr>  <tr>   <td>   <p>2</p>   </td>   <td>   <p>605737,5</p>   </td>   <td>   <p>8600034,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>180º</p>   </td>  </tr>  <tr>   <td>   <p>3</p>   </td>   <td>   <p>605737,5</p>   </td>   <td>   <p>8600027,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>270º</p>   </td>  </tr>  <tr>   <td>   <p>4</p>   </td>   <td>   <p>605744,5</p>   </td>   <td>   <p>8600027,5</p>   </td>   <td>   <p>7,00m</p>   </td>   <td>   <p>360º</p>   </td>  </tr> </table>
+<table>
+<tr><td colspan="5">BREJOLÂNDIA/SOCORRO ÁREA DE 49,00m²<br>RESERVATÓRIO</td></tr>
+<tr><td>PONTOS</td><td>E</td><td>N</td><td>DISTÂNCIA</td><td>AZIMUTES</td></tr>
+<tr><td>1</td><td>605744,5</td><td>8600034,5</td><td>7,00m</td><td>90º</td></tr>
+<tr><td>2</td><td>605737,5</td><td>8600034,5</td><td>7,00m</td><td>180º</td></tr>
+<tr><td>3</td><td>605737,5</td><td>8600027,5</td><td>7,00m</td><td>270º</td></tr>
+<tr><td>4</td><td>605744,5</td><td>8600027,5</td><td>7,00m</td><td>360º</td></tr>
+</table>

@@ -52,7 +52,12 @@ MUNICÍPIO: Dias D'Ávila - Bahia.
 
 LOCALIDADE: Avenida Garcia D’Ávila, Bosque de Dias D’Ávila
 
-<table> <tbody> <tr> <td> <p>Estação</p> </td> <td> <p>Vante</p> </td> <td> <p>Coord. Norte (m)</p> </td> <td> <p>Coord. Este (m)</p> </td> <td> <p>Azimute</p> </td> <td> <p>Distância (m)</p> </td> </tr> <tr> <td> <p>V1</p> </td> <td> <p>V2</p> </td> <td> <p>8.604.614,2620</p> </td> <td> <p>578.286,1050</p> </td> <td> <p>88°36'8''</p> </td> <td> <p>15,30</p> </td> </tr> <tr> <td> <p>V2</p> </td> <td> <p>V3</p> </td> <td> <p>8.604.610,7470</p> </td> <td> <p>578.301,0000</p> </td> <td> <p>92°54'50''</p> </td> <td> <p>13,89</p> </td> </tr> <tr> <td> <p>V3</p> </td> <td> <p>V4</p> </td> <td> <p>8.604.597,0790</p> </td> <td> <p>578.298,5000</p> </td> <td> <p>89°50'12''</p> </td> <td> <p>15,67</p> </td> </tr> <tr> <td> <p>V4</p> </td> <td> <p>V1</p> </td> <td> <p>8.604.599,9430</p> </td> <td> <p>578.283,0920</p> </td> <td> <p>88°38'49''</p> </td> <td> <p>14,63</p> </td> </tr> </tbody> </table>
+| Estação | Vante | Coord. Norte (m) | Coord. Este (m) | Azimute | Distância (m) |
+| --- | --- | --- | --- | --- | --- |
+| V1 | V2 | 8.604.614,2620 | 578.286,1050 | 88°36'8'' | 15,30 |
+| V2 | V3 | 8.604.610,7470 | 578.301,0000 | 92°54'50'' | 13,89 |
+| V3 | V4 | 8.604.597,0790 | 578.298,5000 | 89°50'12'' | 15,67 |
+| V4 | V1 | 8.604.599,9430 | 578.283,0920 | 88°38'49'' | 14,63 |
 
 Área = 220,808m2
 
