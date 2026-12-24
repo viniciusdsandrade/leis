@@ -10,11 +10,9 @@ uf: "BA"
 codigo_ibge: "2927408"
 revogada: null
 versao_texto: "publicação original no Diário Oficial do Município (CMS/Dioly)"
-extrator: "dioly-raw-v2"
-sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
-sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
-sha256_pdf: "8c89b35334df5aa4f9764bfe6f250f489ca2778c695869b26971b33925941358"
-sha256_texto: "83b9ba84c0a8257702e5f3d9a964c151b4beec64d37af8db58b6311476a88ab4"
+extrator: "dom-salvador-v1"
+sha256_pdf: "834af2357dbc1fed44a2739949170d65ff2fca865cdd7fed6a8cfb0535597fa2"
+sha256_texto: "1ebd9e29c88808f7d82d55a88f80d73342e45c39c95543292c81206857238c4a"
 publicacao: "DOM nº 5675 de 17/08/2012"
 data_publicacao: 2012-08-17
 codigo_identificador: "DOM-5675-LO-8303"
@@ -25,8 +23,26 @@ baixado_em: 2026-10-28
 
 # Lei nº 8303, de 16 de agosto de 2012
 
-LEI Nº 8.303/2012 Considera de Utilidade Pública Municipal o Esporte Clube Ypiranga. O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA, Faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:
+LEI Nº 8.303/2012
+
+Considera de Utilidade Pública Municipal o Esporte Clube Ypiranga.
+
+O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA, Faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica considerada de Utilidade Pública Municipal o Esporte Clube Ypiranga, com sede e foro nesta Capital.
 
-**Art. 2º** Esta Lei entra em vigor na data de sua publicação. GABINETE DO PREFEITO MUNICIPAL DO SALVADOR, em 16 de agosto de 2012 . JOÃO HENRIQUE Prefeito GERALDO DIAS ABBEHUSEN Chefe da Casa Civil OSCIMAR ALVES TORRES Secretário Municipal de Planejamento, Tecnologia e Gestão
+**Art. 2º** Esta Lei entra em vigor na data de sua publicação.
+
+GABINETE DO PREFEITO MUNICIPAL DO SALVADOR, em 16 de agosto de 2012.
+
+JOÃO HENRIQUE
+
+Prefeito
+
+GERALDO DIAS ABBEHUSEN
+
+Chefe da Casa Civil
+
+OSCIMAR ALVES TORRES
+
+Secretário Municipal de Planejamento, Tecnologia e Gestão

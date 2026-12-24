@@ -10,11 +10,9 @@ uf: "BA"
 codigo_ibge: "2927408"
 revogada: null
 versao_texto: "publicação original no Diário Oficial do Município (CMS/Dioly)"
-extrator: "dioly-raw-v2"
-sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
-sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
-sha256_pdf: "363478f8047798c62961fd4b019b98b0d579ff363b6c267862366512b46c5077"
-sha256_texto: "74d741048af06a63f79ac18309df1ffe32a4b05bd1a25c6ccdafab41e9dc9257"
+extrator: "dom-salvador-v1"
+sha256_pdf: "407bca9a2811b68f4de8306b358aafbd016a201bb6cec46309a5341de5341727"
+sha256_texto: "76b164d2d39bcba8ffd4d42a377bcfd4b1e52273db3a4a6a7046cefb49f25299"
 publicacao: "DOM nº 5759 de 21/12/2012"
 data_publicacao: 2012-12-21
 codigo_identificador: "DOM-5759-LO-8377"
@@ -25,9 +23,17 @@ baixado_em: 2026-10-28
 
 # Lei nº 8377, de 20 de dezembro de 2012
 
-LEI Nº 8.377/2012 Altera a redação do art. 4º da Lei nº 7.014/2006, prorroga o prazo do Contrato de Concessão firmado com o Consórcio Parques Urbanos e dá outras providências. O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA, Faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:
+LEI Nº 8.377/2012
 
-**Art. 1º** O art. 4º da Lei nº 7.014/2006 passa a vigorar com a seguinte redação: “Art. 4º O contrato de concessão firmado entre o Município de Salvador e o Consórcio Parques Urbanos fica prorrogado por 30 anos, contados a partir de 2026.
+Altera a redação do art. 4º da Lei nº 7.014/2006, prorroga o prazo do Contrato de Concessão firmado com o Consórcio Parques Urbanos e dá outras providências.
+
+O PREFEITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA,
+
+Faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:
+
+**Art. 1º** O art. 4º da Lei nº 7.014/2006 passa a vigorar com a seguinte redação:
+
+“Art. 4º O contrato de concessão firmado entre o Município de Salvador e o Consórcio Parques Urbanos fica prorrogado por 30 anos, contados a partir de 2026.
 
 **Parágrafo único.** No prazo de prorrogação do contrato, de que trata o caput do artigo, já se encontram incluídos os 10 (dez) anos previstos na Lei nº 7.014/2006, em sua redação originária.” (NR)
 
@@ -43,8 +49,54 @@ II - construção de Passarela, ligando o AEROCLUBE ao Bairro da Boca do Rio;
 
 III - apresentação de Projetos aprovados pela SUCOM e SMA, e, se necessário, de outros órgãos Municipais, Estadual e Federal;
 
+e
+
+| Educação | Saúde Gestão Pública Civil |  | Transporte Sustentável Turismo Cultura |  | Total |
+|---|---|---|---|---|---|
+|  | Ordem Defesa |  |  |  |  |
+|  |  | e |  |  |  |
+|  | e |  |  |  |  |
+|  |  |  | Cidade |  |  |
+|  | Infraestrutura Urbanismo |  |  | Desenvolvimento, |  |
+|  |  |  | 1 | 2 | 5 |
+|  |  |  |  | 2 | 4 |
+|  |  |  | 1 | 1 | 3 |
+|  |  |  | 2 | 2 | 4 |
+|  |  |  |  |  | 1 |
+|  |  |  | 1 |  | 1 |
+|  |  | 1 | 6 | 3 | 13 |
+|  |  |  |  |  | 12 |
+|  |  |  |  |  | 1 |
+|  |  |  |  | 2 | 4 |
+|  |  | 5 |  |  | 5 |
+|  |  |  |  | 2 | 2 |
+|  |  |  | 1 |  | 1 |
+|  |  |  |  | 1 | 1 |
+|  |  |  |  |  | 1 |
+| 1 | 2 | 2 | 1 | 4 | 14 |
+|  |  |  |  |  | 3 |
+|  |  |  |  |  | 2 |
+|  |  |  |  |  | 3 |
+|  |  |  |  |  | 2 |
+|  |  |  |  |  | 10 |
+|  |  |  |  |  | 5 |
+
+1 5
+
 IV - apresentação de Certidões Negativas de FGTS e da PREVIDÊNCIA SOCIAL;
 
 V - apresentação de Certidões Negativas de Débitos Federais, Estaduais e Municipais.
 
-**Art. 5º** Esta Lei entra em vigor na data de sua publicação. GABINETE DO PREFEITO MUNICIPAL DO SALVADOR, em 20 de dezembro de 2012 . JOÃO HENRIQUE Prefeito GERALDO DIAS ABBEHUSEN Chefe da Casa Civil PAULO SÉRGIO DAMASCENO SILVA Secretário Municipal de Desenvolvimento Urbano, Habitação e Meio Ambiente
+**Art. 5º** Esta Lei entra em vigor na data de sua publicação. GABINETE DO PREFEITO MUNICIPAL DO SALVADOR, em 20 de dezembro de 2012.
+
+JOÃO HENRIQUE
+
+Prefeito
+
+GERALDO DIAS ABBEHUSEN
+
+Chefe da Casa Civil
+
+PAULO SÉRGIO DAMASCENO SILVA
+
+Secretário Municipal de Desenvolvimento Urbano, Habitação e Meio Ambiente
