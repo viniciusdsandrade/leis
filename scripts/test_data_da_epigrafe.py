@@ -26,6 +26,12 @@ class DataDaEpigrafe(unittest.TestCase):
             self.assertIsNone(d.data_da_norma(data, LEI, "5509"), data)
         self.assertIsNone(d.data_da_norma("2021-07-05", "> Texto obtido por OCR a partir de PDF escaneado.\n\n" + LEI, "5509"))
 
+    def test_a_data_da_ficha_que_esta_no_fecho_vence_a_epigrafe(self):
+        corpo = ("DECRETO Nº 48.012, DE 1 DE MAIO DE 2011.\n\n" + "**Art. 1º** Fica aberto o crédito suplementar. " * 12 +
+                 "\n\nPALÁCIO PIRATINI, em Porto Alegre, 11 de maio de 2011.\n")
+        self.assertIsNone(d.data_da_norma("2011-05-11", corpo, "48012"))
+        self.assertEqual(d.data_da_norma("2011-05-12", corpo, "48012"), "2011-05-01")
+
     def test_titulo(self):
         self.assertEqual(d.titulo_com_a_data("Lei nº 5.509, de 05 de julho de 2021", "2021-07-05", "2021-07-01"), "Lei nº 5.509, de 01 de julho de 2021")
         self.assertEqual(d.titulo_com_a_data("Lei nº 11071, de 27/12/2019", "2019-12-27", "2019-12-26"), "Lei nº 11071, de 26/12/2019")

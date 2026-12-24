@@ -3,7 +3,8 @@
 
 As fichas do Amazonas, de Rondônia e de Mato Grosso dão muitas vezes a data do Diário Oficial: a Lei 5.509/2021 do Amazonas é "de 1.º de julho", e a
 ficha diz 5 de julho. Este script põe a data da epígrafe em `data` e no título e guarda a da ficha em `data_da_ficha`, que é a que o coletor compara
-com o índice. Só mexe quando o texto não vem de OCR, a epígrafe tem o número da norma e a data dela é de 1 a 15 dias antes da outra.
+com o índice. Só mexe quando o texto não vem de OCR, a epígrafe tem o número da norma e a data dela é de 1 a 15 dias antes da outra. Se é a data da
+ficha que está no fecho, e a da epígrafe não, quem erra é a epígrafe: o Decreto 48.012/2011 do RS diz "1 de maio" no alto e "11 de maio" no fim.
 
 Com --pelo-fecho a prova é outra, e serve a qualquer fonte: a data da epígrafe tem de ser também a do fecho ("Palácio Paiaguás, em Cuiabá, 26 de junho
 de 2013"), e a da ficha não pode estar em nenhum fecho. Só vale dentro do mesmo ano: em janeiro é comum a própria lei errar o ano nas duas datas.
@@ -120,6 +121,9 @@ def data_da_norma(data, corpo, numero):
         return None
     epigrafe = data_da_epigrafe(corpo, numero)
     if not epigrafe:
+        return None
+    fecho = datas_do_fecho(corpo)
+    if data in fecho and epigrafe not in fecho:
         return None
     dias = (dt.date.fromisoformat(data) - dt.date.fromisoformat(epigrafe)).days
     return epigrafe if 1 <= dias <= MAIOR_INTERVALO else None

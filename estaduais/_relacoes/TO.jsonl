@@ -37,10 +37,10 @@
 {"norma":"TO/leis-complementares/2000/lc-25-2000-aleto6260","altera":{"TO/leis-complementares/1996/lc-10-1996":[]}}
 {"norma":"TO/leis-complementares/2000/lc-26-2000-aleto6262","altera":{"TO/leis-complementares/1996/lc-10-1996":[]},"revoga":{"TO/leis-complementares/1996/lc-10-1996":["Art. 75, Parágrafo Único"]}}
 {"norma":"TO/leis-complementares/2002/lc-34-2002-aleto6279","altera":{"TO/leis-complementares/1996/lc-10-1996":["Art. 14, Caput"]}}
-{"norma":"TO/leis-complementares/2002/lc-35-2002-aleto6280","altera":{"TO/leis-complementares/1996/lc-10-1996":[]}}
+{"norma":"TO/leis-complementares/2002/lc-35-2002-aleto6280","altera":{"TO/leis-complementares/1996/lc-10-1996":["Art. 35","Art. 36, Caput"]},"revoga":{"TO/leis-complementares/1996/lc-10-1996":["Art. 36, Inciso III"]}}
 {"norma":"TO/leis-complementares/2009/lc-56-2009-aleto20735","altera":{"TO/leis-complementares/1996/lc-10-1996":["Art. 25, § 1"]}}
-{"norma":"TO/leis-complementares/2009/lc-62-2009-aleto23705","altera":{"TO/leis-complementares/1996/lc-10-1996":[]}}
-{"norma":"TO/leis-complementares/2016/lc-102-2016-aleto38772","altera":{"TO/leis-complementares/1996/lc-10-1996":[]}}
+{"norma":"TO/leis-complementares/2009/lc-62-2009-aleto23705","altera":{"TO/leis-complementares/1996/lc-10-1996":["Art. 25"]}}
+{"norma":"TO/leis-complementares/2016/lc-102-2016-aleto38772","altera":{"TO/leis-complementares/1996/lc-10-1996":["Art. 34","Art. 35","Art. 36","Art. 39"]}}
 {"norma":"TO/leis-complementares/2019/lc-116-2019-aleto48282","altera":{"TO/leis-complementares/1996/lc-10-1996":["Art. 15","Art. 24-A"]}}
 {"norma":"TO/leis-complementares/2022/lei-complementar-137-2022-id398","altera":{"TO/leis-complementares/1999/lc-20-1999":[]},"revoga":{"TO/leis-complementares/1999/lc-20-1999":["Art. 26, § 3"]}}
 {"norma":"TO/leis-complementares/2022/lei-complementar-138-2022-id387","altera":{"TO/leis-complementares/1996/lc-10-1996":["Art. 80"]}}
@@ -221,34 +221,36 @@
 {"norma":"TO/leis-ordinarias/2000/l-1174-2000-aleto7420","revoga":{"TO/leis-ordinarias/1992/lei-433-1992":[""],"TO/leis-ordinarias/1995/lei-770-1995":[""]}}
 {"norma":"TO/leis-ordinarias/2000/l-1177-2000-aleto7423","altera":{"TO/leis-ordinarias/1999/lei-1074-1999":["Art. 2"]}}
 {"norma":"TO/leis-ordinarias/2000/l-1183-2000-aleto7429","altera":{"TO/leis-ordinarias/1996/lei-836-1996":["Art. 2, § 1"],"TO/leis-ordinarias/2000/l-1144-2000-aleto7390":["Art. 1, § 2","Art. 2, Parágrafo Único","Art. 4"]}}
-{"norma":"TO/leis-ordinarias/2000/l-1188-2000-aleto7434","altera":{"TO/leis-ordinarias/1998/lei-1017-1998":["Art. 6","Art. 7","Art. 9","Art. 12","Art. 25","Art. 41","Art. 57"]}}
+{"norma":"TO/leis-ordinarias/2000/l-1188-2000-aleto7434","altera":{"TO/leis-ordinarias/1998/lei-1017-1998":["Art. 6","Art. 7","Art. 9","Art. 12","Art. 25","Art. 41","Art. 57"]},"revoga":{"TO/leis-ordinarias/1998/lei-1017-1998":["Art. 44, § 5"]}}
 {"norma":"TO/leis-ordinarias/2001/l-1205-2001-aleto7450","altera":{"TO/leis-ordinarias/1999/lei-1095-1999":["Art. 2"]}}
 {"norma":"TO/leis-ordinarias/2001/l-1236-2001-aleto7481","altera":{"TO/leis-ordinarias/1995/lei-771-1995":["Art. 9","Art. 10","Art. 13"]}}
 {"norma":"TO/leis-ordinarias/2001/l-1257-2001-aleto7502","altera":{"TO/leis-ordinarias/1990/lei-127-1990":["Art. 21, Caput"]}}
-{"norma":"TO/leis-ordinarias/2002/l-1296-2002-aleto7541","altera":{"TO/leis-ordinarias/1998/lei-992-1998":["Art. 2","Art. 3","Art. 7"]}}
+{"norma":"TO/leis-ordinarias/2002/l-1296-2002-aleto7541","altera":{"TO/leis-ordinarias/1998/lei-992-1998":["Art. 2","Art. 3","Art. 4, § 1","Art. 7"]}}
 {"norma":"TO/leis-ordinarias/2002/l-1300-2002-aleto7545","revoga":{"TO/leis-ordinarias/2001/l-1252-2001-aleto7497":[""]}}
 {"norma":"TO/leis-ordinarias/2002/l-1331-2002-aleto7576","altera":{"TO/leis-ordinarias/1993/lei-581-1993":["Art. 222, Caput"]}}
-{"norma":"TO/leis-ordinarias/2002/l-1348-2002-aleto7593","altera":{"TO/leis-ordinarias/1990/lei-127-1990":[]}}
+{"norma":"TO/leis-ordinarias/2002/l-1348-2002-aleto7593","altera":{"TO/leis-ordinarias/1990/lei-127-1990":["Art. 3, Parágrafo Único","Art. 21, Parágrafo Único"]}}
 {"norma":"TO/leis-ordinarias/2003/l-1368-2003-aleto7613","altera":{"TO/leis-ordinarias/1997/lei-934-1997":[]}}
 {"norma":"TO/leis-ordinarias/2003/l-1394-2003-aleto7639","altera":{"TO/leis-ordinarias/1996/lei-821-1996":[]},"revoga":{"TO/leis-ordinarias/1996/lei-821-1996":["Art. 2"]}}
 {"norma":"TO/leis-ordinarias/2003/l-1405-2003-aleto7650","revoga":{"TO/leis-ordinarias/1991/lei-310-1991":[""]}}
 {"norma":"TO/leis-ordinarias/2004/l-1509-2004-aleto7755","altera":{"TO/leis-ordinarias/1997/lei-933-1997":["Art. 3"]}}
-{"norma":"TO/leis-ordinarias/2005/l-1550-2005-aleto7796","altera":{"TO/leis-ordinarias/1999/lei-1050-1999":[]}}
+{"norma":"TO/leis-ordinarias/2004/l-1511-2004-aleto7757","altera":{"TO/leis-ordinarias/1995/lei-789-1995":["Art. 1, Inciso VII"]}}
+{"norma":"TO/leis-ordinarias/2005/l-1550-2005-aleto7796","altera":{"TO/leis-ordinarias/1999/lei-1050-1999":["Art. 61","Art. 63, Parágrafo Único","Art. 64"]}}
 {"norma":"TO/leis-ordinarias/2005/l-1595-2005-aleto7841","revoga":{"TO/leis-ordinarias/2003/l-1409-2003-aleto7654":[""]}}
 {"norma":"TO/leis-ordinarias/2005/l-1638-2005-aleto7884","revoga":{"TO/leis-ordinarias/2005/l-1610-2005-aleto7856":[""]}}
-{"norma":"TO/leis-ordinarias/2006/l-1717-2006-aleto7963","altera":{"TO/leis-ordinarias/1991/lei-242-1991":[]}}
+{"norma":"TO/leis-ordinarias/2006/l-1717-2006-aleto7963","altera":{"TO/leis-ordinarias/1991/lei-242-1991":["Art. 3, Inciso IV"]}}
 {"norma":"TO/leis-ordinarias/2006/l-1718-2006-aleto7964","altera":{"TO/leis-ordinarias/1998/lei-954-1998":["Art. 5, Inciso II"]}}
 {"norma":"TO/leis-ordinarias/2006/l-1719-2006-aleto7965","revoga":{"TO/leis-ordinarias/2002/l-1354-2002-aleto7599":[""]}}
 {"norma":"TO/leis-ordinarias/2007/l-1794-2007-aleto8121","altera":{"TO/leis-ordinarias/1995/lei-765-1995":["Art. 2"]}}
 {"norma":"TO/leis-ordinarias/2007/l-1849-2007-aleto8402","altera":{"TO/leis-ordinarias/1989/lei-87-1989":[]},"acrescenta":{"TO/leis-ordinarias/1989/lei-87-1989":["Art. 15-A"]}}
 {"norma":"TO/leis-ordinarias/2009/l-2013-2009-aleto15724","altera":{"TO/leis-ordinarias/1998/lei-960-1998":["Art. 1, Parágrafo Único"]}}
+{"norma":"TO/leis-ordinarias/2009/l-2144-2009-aleto23120","revoga":{"TO/leis-ordinarias/2009/l-2048-2009-aleto20621":[""]}}
 {"norma":"TO/leis-ordinarias/2009/l-2155-2009-aleto22949","revoga":{"TO/leis-ordinarias/2009/l-2144-2009-aleto23120":[""]}}
-{"norma":"TO/leis-ordinarias/2009/l-2210-2009-aleto23354","altera":{"TO/leis-ordinarias/1989/lei-87-1989":[]}}
+{"norma":"TO/leis-ordinarias/2009/l-2210-2009-aleto23354","altera":{"TO/leis-ordinarias/1989/lei-87-1989":["Art. 3"]}}
 {"norma":"TO/leis-ordinarias/2009/l-2233-2009-aleto23558","altera":{"TO/leis-ordinarias/1998/lei-954-1998":["Art. 2, Inciso I"]}}
 {"norma":"TO/leis-ordinarias/2010/l-2321-2010-aleto31650","altera":{"TO/leis-ordinarias/1990/lei-127-1990":["Art. 3"]}}
 {"norma":"TO/leis-ordinarias/2010/l-2335-2010-aleto25025","altera":{"TO/leis-ordinarias/1990/lei-125-1990":["Art. 10, Inciso V"]}}
 {"norma":"TO/leis-ordinarias/2010/l-2407-2010-aleto26124","revoga":{"TO/leis-ordinarias/1998/lei-954-1998":["Art. 2, Inciso X"]}}
-{"norma":"TO/leis-ordinarias/2011/l-2438-2011-aleto27180","altera":{"TO/leis-ordinarias/1995/lei-765-1995":[]}}
+{"norma":"TO/leis-ordinarias/2011/l-2438-2011-aleto27180","altera":{"TO/leis-ordinarias/1995/lei-765-1995":["Art. 2"]}}
 {"norma":"TO/leis-ordinarias/2016/l-3125-2016-aleto39944","altera":{"TO/leis-ordinarias/1992/lei-503-1992":[]}}
 {"norma":"TO/leis-ordinarias/2019/l-3596-2019-aleto51217","revoga":{"TO/leis-ordinarias/2001/l-1259-2001-aleto51229":[""]}}
 {"norma":"TO/leis-ordinarias/2020/lei-ordinaria-3.662-2020-id9","altera":{"TO/leis-ordinarias/1998/lei-954-1998":["Art. 1"]}}

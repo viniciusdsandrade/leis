@@ -2407,6 +2407,7 @@
 {"norma":"RS/decretos/2007/dec-45359-2007-id51198","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2007/dec-45360-2007-id51199","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2007/dec-45365-2007-id51212","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
+{"norma":"RS/decretos/2007/dec-45366-2007-id51209","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2007/dec-45367-2007-id51213","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2007/dec-45368-2007-id51207","altera":{"RS/decretos/2004/dec-43337-2004-id47951":["Art. 2, Inciso V"]}}
 {"norma":"RS/decretos/2007/dec-45371-2007-id51215","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
@@ -2449,13 +2450,13 @@
 {"norma":"RS/decretos/2008/dec-45544-2008-id51491","altera":{"RS/decretos/2007/dec-45282-2007-id51072":["Art. 1","Art. 2","Art. 4"]}}
 {"norma":"RS/decretos/2008/dec-45554-2008-id51507","regulamenta":{"RS/leis-ordinarias/1997/lei-11019-1997-id8175":[]}}
 {"norma":"RS/decretos/2008/dec-45556-2008-id51509","altera":{"RS/decretos/2008/dec-45542-2008-id51489":["Art. 3"]}}
-{"norma":"RS/decretos/2008/dec-45558-2008-id51510","altera":{"RS/decretos/2003/dec-42304-2003-id46455":[],"RS/decretos/1997/dec-37699-1997-id8068":[]}}
+{"norma":"RS/decretos/2008/dec-45558-2008-id51510","altera":{"RS/decretos/2003/dec-42304-2003-id46455":["Art. 1, Inciso II"],"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2008/dec-45559-2008-id51511","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2008/dec-45561-2008-id51514","altera":{"RS/decretos/1967/dec-18446-1967-id41567":[],"RS/decretos/1971/dec-21363-1971-id37188":[]}}
 {"norma":"RS/decretos/2008/dec-45573-2008-id51530","altera":{"RS/decretos/1991/dec-33959-1991-id16793":["Art. 1, § 1"]}}
 {"norma":"RS/decretos/2008/dec-45575-2008-id51533","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2008/dec-45577-2008-id51535","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]},"revoga":{"RS/decretos/2007/dec-45428-2007-id51337":[""]}}
-{"norma":"RS/decretos/2008/dec-45581-2008-id51549","altera":{"RS/decretos/2006/dec-44632-2006-id50018":["Art. 2"]}}
+{"norma":"RS/decretos/2008/dec-45581-2008-id51549","altera":{"RS/decretos/2006/dec-44632-2006-id50018":["Art. 2"],"RS/decretos/2004/dec-42985-2004-id47414":[]}}
 {"norma":"RS/decretos/2008/dec-45589-2008-id51560","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2008/dec-45592-2008-id51562","altera":{"RS/decretos/2008/dec-45473-2008-id51394":["Art. 1"]}}
 {"norma":"RS/decretos/2008/dec-45594-2008-id51565","altera":{"RS/decretos/2003/dec-42162-2003-id409":["Art. 3"]}}
@@ -2505,7 +2506,10 @@
 {"norma":"RS/decretos/2008/dec-45821-2008-id51968","revoga":{"RS/decretos/1996/dec-37107-1996-id9656":[""],"RS/decretos/1997/dec-37965-1997-id9260":[""],"RS/decretos/1999/dec-39893-1999-id4149":[""],"RS/decretos/2003/dec-42608-2003-id46903":[""]}}
 {"norma":"RS/decretos/2008/dec-45825-2008-id51966","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2008/dec-45826-2008-id51967","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
+{"norma":"RS/decretos/2008/dec-45850-2008-id52005","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2008/dec-45852-2008-id52009","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
+{"norma":"RS/decretos/2008/dec-45859-2008-id52015","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
+{"norma":"RS/decretos/2008/dec-45860-2008-id52016","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2008/dec-45861-2008-id52017","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2008/dec-45865-2008-id52026","altera":{"RS/decretos/1993/dec-34832-1993-id14263":["Art. 3, Parágrafo Único","Art. 4"]}}
 {"norma":"RS/decretos/2008/dec-45869-2008-id52033","regulamenta":{"RS/leis-ordinarias/2005/lei-12395-2005-id49232":["Art. 19"]}}
@@ -2530,7 +2534,7 @@
 {"norma":"RS/decretos/2008/dec-45979-2008-id52190","altera":{"RS/decretos/2004/dec-42871-2004-id47267":["Art. 29","Art. 32, Caput"]}}
 {"norma":"RS/decretos/2008/dec-45980-2008-id52191","altera":{"RS/decretos/2004/dec-43260-2004-id47837":["Anexo"]}}
 {"norma":"RS/decretos/2008/dec-45995-2008-id52214","altera":{"RS/decretos/2008/dec-45445-2008-id51368":["Anexo Único"]}}
-{"norma":"RS/decretos/2008/dec-45997-2008-id52216","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[],"RS/decretos/1985/dec-32144-1985-id21458":[]}}
+{"norma":"RS/decretos/2008/dec-45997-2008-id52216","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[],"RS/decretos/1985/dec-32144-1985-id21458":[],"RS/decretos/1989/dec-33156-1989-id50072":[]}}
 {"norma":"RS/decretos/2008/dec-46007-2008-id52226","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2008/dec-46008-2008-id52227","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2008/dec-46009-2008-id52228","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
@@ -2643,7 +2647,7 @@
 {"norma":"RS/decretos/2009/dec-46659-2009-id53187","altera":{"RS/decretos/2009/dec-46377-2009-id52774":["Art. 2"]}}
 {"norma":"RS/decretos/2009/dec-46674-2009-id53216","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2009/dec-46693-2009-id53244","acrescenta":{"RS/decretos/2005/dec-43787-2005-id48617":["Art. 44, Parágrafo Único"]}}
-{"norma":"RS/decretos/2009/dec-46701-2009-id53277","altera":{"RS/decretos/2008/dec-45868-2008-id52030":["Art. 2"]}}
+{"norma":"RS/decretos/2009/dec-46701-2009-id53277","altera":{"RS/decretos/2008/dec-45868-2008-id52030":["Art. 2","Art. 4, Parágrafo Único"]}}
 {"norma":"RS/decretos/2009/dec-46702-2009-id53278","altera":{"RS/decretos/2009/dec-46186-2009-id52507":["Anexo Único"]}}
 {"norma":"RS/decretos/2009/dec-46704-2009-id53280","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2009/dec-46706-2009-id53286","regulamenta":{"RS/leis-ordinarias/2009/lei-13122-2009-id52432":[]}}
@@ -2651,6 +2655,7 @@
 {"norma":"RS/decretos/2009/dec-46710-2009-id53925","altera":{"RS/decretos/2009/dec-46572-2009-id53069":["Art. 1"]}}
 {"norma":"RS/decretos/2009/dec-46715-2009-id53310","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2009/dec-46725-2009-id53333","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
+{"norma":"RS/decretos/2009/dec-46756-2009-id53379","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2009/dec-46760-2009-id53382","altera":{"RS/decretos/2004/dec-43260-2004-id47837":["Anexo"]}}
 {"norma":"RS/decretos/2009/dec-46767-2009-id53424","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2009/dec-46773-2009-id53430","revoga":{"RS/decretos/2007/dec-45394-2007-id51249":[""]}}
@@ -2674,9 +2679,11 @@
 {"norma":"RS/decretos/2010/dec-46948-2010-id53757","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2010/dec-46949-2010-id53758","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2010/dec-47000-2010-id53815","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
+{"norma":"RS/decretos/2010/dec-47001-2010-id53816","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2010/dec-47021-2010-id53845","revoga":{"RS/decretos/2002/dec-41533-2002-id1191":[""]},"regulamenta":{"RS/leis-complementares/2002/lc-11742-2002-id1464":["Art. 87"]}}
 {"norma":"RS/decretos/2010/dec-47029-2010-id53853","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2010/dec-47040-2010-id53883","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
+{"norma":"RS/decretos/2010/dec-47067-2010-id53918","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2010/dec-47069-2010-id53920","altera":{"RS/decretos/2004/dec-42871-2004-id47267":[]},"acrescenta":{"RS/decretos/2004/dec-42871-2004-id47267":["Art. 15, Inciso VI"]}}
 {"norma":"RS/decretos/2010/dec-47075-2010-id53927","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2010/dec-47089-2010-id53950","altera":{"RS/decretos/2008/dec-45957-2008-id52160":["Art. 1, Caput"]}}
@@ -2733,6 +2740,7 @@
 {"norma":"RS/decretos/2010/dec-47404-2010-id54704","altera":{"RS/decretos/2004/dec-43260-2004-id47837":["Anexo"]}}
 {"norma":"RS/decretos/2010/dec-47411-2010-id54711","altera":{"RS/decretos/2010/dec-47299-2010-id54395":["Art. 1","Art. 2","Art. 3","Art. 4","Art. 5","Anexo"]}}
 {"norma":"RS/decretos/2010/dec-47413-2010-id54755","altera":{"RS/decretos/2008/dec-45808-2008-id51943":["Art. 3"]}}
+{"norma":"RS/decretos/2010/dec-47426-2010-id54786","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2010/dec-47427-2010-id54787","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2010/dec-47434-2010-id54863","altera":{"RS/decretos/2010/dec-47301-2010-id54397":[]}}
 {"norma":"RS/decretos/2010/dec-47441-2010-id54928","altera":{"RS/decretos/1998/dec-39185-1998-id5092":[]}}
@@ -2823,7 +2831,7 @@
 {"norma":"RS/decretos/2011/dec-48000-2011-id56109","altera":{"RS/decretos/2011/dec-47793-2011-id55770":["Anexo Único"]}}
 {"norma":"RS/decretos/2011/dec-48002-2011-id56111","altera":{"RS/decretos/2009/dec-46395-2009-id52796":["Art. 1, § 1"]}}
 {"norma":"RS/decretos/2011/dec-48008-2011-id56100","altera":{"RS/decretos/2011/dec-47793-2011-id55770":["Anexo Único"]}}
-{"norma":"RS/decretos/2011/dec-48022-2011-id56125","altera":{"RS/decretos/2011/dec-47932-2011-id55956":[]}}
+{"norma":"RS/decretos/2011/dec-48022-2011-id56125","altera":{"RS/decretos/2011/dec-47932-2011-id55956":["Art. 1"]}}
 {"norma":"RS/decretos/2011/dec-48039-2011-id56155","altera":{"RS/decretos/2010/dec-47715-2010-id55581":[]},"acrescenta":{"RS/decretos/2010/dec-47715-2010-id55581":["Art. 14-A"]}}
 {"norma":"RS/decretos/2011/dec-48043-2011-id56158","altera":{"RS/decretos/2009/dec-46265-2009-id52606":["Art. 2","Art. 3","Anexo Único"]},"acrescenta":{"RS/decretos/2009/dec-46265-2009-id52606":["Anexo II"]}}
 {"norma":"RS/decretos/2011/dec-48048-2011-id56163","altera":{"RS/decretos/2010/dec-47140-2010-id54064":[]}}
@@ -2832,9 +2840,9 @@
 {"norma":"RS/decretos/2011/dec-48083-2011-id56217","altera":{"RS/decretos/2002/dec-41513-2002-id1142":[]}}
 {"norma":"RS/decretos/2011/dec-48097-2011-id56235","revoga":{"RS/decretos/2011/dec-48050-2011-id56169":[""]}}
 {"norma":"RS/decretos/2011/dec-48100-2011-id56239","altera":{"RS/decretos/2003/dec-42791-2003-id47174":[]}}
-{"norma":"RS/decretos/2011/dec-48105-2011-id56246","altera":{"RS/decretos/2011/dec-48078-2011-id56209":[]}}
+{"norma":"RS/decretos/2011/dec-48105-2011-id56246","altera":{"RS/decretos/2011/dec-48078-2011-id56209":["Art. 1"]}}
 {"norma":"RS/decretos/2011/dec-48110-2011-id56252","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
-{"norma":"RS/decretos/2011/dec-48111-2011-id56253","altera":{"RS/decretos/1971/dec-21072-1971-id37695":["Art. 22","Art. 51"]}}
+{"norma":"RS/decretos/2011/dec-48111-2011-id56253","altera":{"RS/decretos/1971/dec-21072-1971-id37695":["Art. 22","Art. 49","Art. 51"]}}
 {"norma":"RS/decretos/2011/dec-48113-2011-id56255","altera":{"RS/decretos/2010/dec-47657-2010-id55484":["Art. 1"]}}
 {"norma":"RS/decretos/2011/dec-48116-2011-id56264","altera":{"RS/decretos/2010/dec-47715-2010-id55581":[]},"acrescenta":{"RS/decretos/2010/dec-47715-2010-id55581":["Art. 20-A"]}}
 {"norma":"RS/decretos/2011/dec-48129-2011-id56286","altera":{"RS/decretos/1998/dec-38356-1998-id6792":["Anexo Único","Art. 30"]}}
@@ -2857,7 +2865,7 @@
 {"norma":"RS/decretos/2011/dec-48193-2011-id56416","altera":{"RS/decretos/2011/dec-48149-2011-id56322":["Art. 1","Art. 2"]}}
 {"norma":"RS/decretos/2011/dec-48199-2011-id56457","altera":{"RS/decretos/2011/dec-48042-2011-id56156":["Art. 5"]}}
 {"norma":"RS/decretos/2011/dec-48202-2011-id56438","altera":{"RS/decretos/2010/dec-47164-2010-id54100":["Art. 1","Anexo Único"]}}
-{"norma":"RS/decretos/2011/dec-48204-2011-id56442","altera":{"RS/decretos/2008/dec-45659-2008-id51704":["Art. 14","Art. 15, § 1","Art. 18"]}}
+{"norma":"RS/decretos/2011/dec-48204-2011-id56442","altera":{"RS/decretos/2008/dec-45659-2008-id51704":["Art. 10, Caput","Art. 14","Art. 15, § 1","Art. 18"]}}
 {"norma":"RS/decretos/2011/dec-48223-2011-id56468","altera":{"RS/decretos/2011/dec-48056-2011-id56175":["Art. 3"]}}
 {"norma":"RS/decretos/2011/dec-48224-2011-id56469","altera":{"RS/decretos/2010/dec-47258-2010-id54233":["Art. 24"]}}
 {"norma":"RS/decretos/2011/dec-48241-2011-id56490","altera":{"RS/decretos/2011/dec-48136-2011-id56297":[]},"acrescenta":{"RS/decretos/2011/dec-48136-2011-id56297":["Art. 2-A"]}}
@@ -2889,7 +2897,7 @@
 {"norma":"RS/decretos/2011/dec-48415-2011-id56727","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2011/dec-48425-2011-id56739","altera":{"RS/decretos/2011/dec-48391-2011-id56687":["Art. 1"]}}
 {"norma":"RS/decretos/2011/dec-48436-2011-id56755","altera":{"RS/decretos/2011/dec-48053-2011-id56172":["Art. 1"]}}
-{"norma":"RS/decretos/2011/dec-48437-2011-id56757","altera":{"RS/decretos/2010/dec-47571-2010-id55358":[]},"acrescenta":{"RS/decretos/2010/dec-47571-2010-id55358":["Art. 26-A"]}}
+{"norma":"RS/decretos/2011/dec-48437-2011-id56757","altera":{"RS/decretos/2010/dec-47571-2010-id55358":["Art. 9","Art. 18","Art. 26","Art. 37"]},"acrescenta":{"RS/decretos/2010/dec-47571-2010-id55358":["Art. 26-A"]}}
 {"norma":"RS/decretos/2011/dec-48449-2011-id56765","altera":{"RS/decretos/2011/dec-48387-2011-id56682":["Art. 1"]}}
 {"norma":"RS/decretos/2011/dec-48453-2011-id56775","revoga":{"RS/decretos/2010/dec-47666-2010-id55497":[""]}}
 {"norma":"RS/decretos/2011/dec-48454-2011-id56776","revoga":{"RS/decretos/2011/dec-48137-2011-id56309":[""]}}
@@ -3040,13 +3048,13 @@
 {"norma":"RS/decretos/2012/dec-49230-2012-id57866","revoga":{"RS/decretos/2008/dec-46050-2008-id52293":[""]}}
 {"norma":"RS/decretos/2012/dec-49237-2012-id57873","altera":{"RS/decretos/2011/dec-48654-2011-id57039":["Art. 1"]}}
 {"norma":"RS/decretos/2012/dec-49248-2012-id57888","altera":{"RS/decretos/1994/dec-35619-1994-id12739":[]}}
-{"norma":"RS/decretos/2012/dec-49253-2012-id57897","altera":{"RS/decretos/2008/dec-45465-2008-id51386":["Art. 7, Parágrafo Único","Art. 8, Parágrafo Único"]}}
+{"norma":"RS/decretos/2012/dec-49253-2012-id57897","altera":{"RS/decretos/2008/dec-45465-2008-id51386":[]}}
 {"norma":"RS/decretos/2012/dec-49258-2012-id57902","altera":{"RS/decretos/2011/dec-47933-2011-id55962":[]}}
 {"norma":"RS/decretos/2012/dec-49259-2012-id57903","revoga":{"RS/decretos/2004/dec-43178-2004-id47706":[""]}}
 {"norma":"RS/decretos/2012/dec-49268-2012-id57912","altera":{"RS/decretos/2011/dec-47866-2011-id55862":[]}}
 {"norma":"RS/decretos/2012/dec-49271-2012-id57915","altera":{"RS/decretos/2012/dec-49242-2012-id57881":["Art. 2"]}}
 {"norma":"RS/decretos/2012/dec-49272-2012-id57916","altera":{"RS/decretos/2012/dec-49168-2012-id57792":["Art. 1"]}}
-{"norma":"RS/decretos/2012/dec-49276-2012-id57922","altera":{"RS/decretos/2012/dec-49033-2012-id57622":["Art. 6","Art. 7"]}}
+{"norma":"RS/decretos/2012/dec-49276-2012-id57922","altera":{"RS/decretos/2012/dec-49033-2012-id57622":["Art. 7"]}}
 {"norma":"RS/decretos/2012/dec-49281-2012-id57927","revoga":{"RS/decretos/2005/dec-43714-2005-id48492":[""]}}
 {"norma":"RS/decretos/2012/dec-49282-2012-id57928","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2012/dec-49289-2012-id57943","altera":{"RS/decretos/2012/dec-49148-2012-id57768":[]},"acrescenta":{"RS/decretos/2012/dec-49148-2012-id57768":["Art. 3, § 5"]}}
@@ -3127,13 +3135,13 @@
 {"norma":"RS/decretos/2012/dec-49719-2012-id58486","altera":{"RS/decretos/2012/dec-49690-2012-id58453":["Art. 2"]}}
 {"norma":"RS/decretos/2012/dec-49740-2012-id58509","altera":{"RS/decretos/2012/dec-48767-2012-id57225":["Anexo Único"]}}
 {"norma":"RS/decretos/2012/dec-49748-2012-id58527","altera":{"RS/decretos/2012/dec-49408-2012-id58117":["Art. 2","Art. 3"]}}
-{"norma":"RS/decretos/2012/dec-49749-2012-id58528","altera":{"RS/decretos/2011/dec-48284-2011-id56549":["Art. 1, § 3","Art. 5","Art. 6"]}}
+{"norma":"RS/decretos/2012/dec-49749-2012-id58528","altera":{"RS/decretos/2011/dec-48284-2011-id56549":[]}}
 {"norma":"RS/decretos/2012/dec-49769-2012-id58562","altera":{"RS/decretos/2012/dec-49714-2012-id58481":[]}}
 {"norma":"RS/decretos/2012/dec-49771-2012-id58565","altera":{"RS/decretos/2000/dec-40503-2000-id2473":[]}}
 {"norma":"RS/decretos/2012/dec-49772-2012-id58566","altera":{"RS/decretos/2012/dec-48768-2012-id57226":["Art. 1, Inciso IV"]}}
 {"norma":"RS/decretos/2012/dec-49777-2012-id58574","altera":{"RS/decretos/2012/dec-49727-2012-id58495":["Art. 28, § 4"]}}
 {"norma":"RS/decretos/2012/dec-49781-2012-id58578","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
-{"norma":"RS/decretos/2012/dec-49782-2012-id58579","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[],"RS/decretos/1985/dec-32144-1985-id21458":[]}}
+{"norma":"RS/decretos/2012/dec-49782-2012-id58579","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[],"RS/decretos/1985/dec-32144-1985-id21458":[],"RS/decretos/1989/dec-33156-1989-id50072":[]}}
 {"norma":"RS/decretos/2012/dec-49794-2012-id58591","altera":{"RS/decretos/2012/dec-49608-2012-id58367":["Art. 1"]}}
 {"norma":"RS/decretos/2012/dec-49799-2012-id58609","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2012/dec-49820-2012-id58633","altera":{"RS/decretos/1976/dec-24846-1976-id32315":["Art. 1","Art. 6, Caput"]}}
@@ -3252,7 +3260,7 @@
 {"norma":"RS/decretos/2013/dec-50331-2013-id59330","altera":{"RS/decretos/2011/dec-48228-2011-id56475":["Art. 6, Inciso II"]}}
 {"norma":"RS/decretos/2013/dec-50332-2013-id59331","altera":{"RS/decretos/2013/dec-50320-2013-id59316":["Art. 1"]}}
 {"norma":"RS/decretos/2013/dec-50334-2013-id59333","altera":{"RS/decretos/2010/dec-47715-2010-id55581":["Art. 6"]}}
-{"norma":"RS/decretos/2013/dec-50337-2013-id59337","altera":{"RS/decretos/2006/dec-44365-2006-id49498":["Art. 5","Art. 7"]}}
+{"norma":"RS/decretos/2013/dec-50337-2013-id59337","altera":{"RS/decretos/2006/dec-44365-2006-id49498":["Art. 5","Art. 6","Art. 7"]}}
 {"norma":"RS/decretos/2013/dec-50349-2013-id59349","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2013/dec-50353-2013-id59353","altera":{"RS/decretos/2013/dec-50061-2013-id58985":["Anexo Único"]}}
 {"norma":"RS/decretos/2013/dec-50354-2013-id59354","revoga":{"RS/decretos/2012/dec-49090-2012-id57695":[""]}}
@@ -3272,7 +3280,7 @@
 {"norma":"RS/decretos/2013/dec-50435-2013-id59457","altera":{"RS/decretos/2012/dec-49205-2012-id57836":["Art. 14, Inciso II"]}}
 {"norma":"RS/decretos/2013/dec-50436-2013-id59458","revoga":{"RS/decretos/2011/dec-48513-2011-id56862":[""]}}
 {"norma":"RS/decretos/2013/dec-50443-2013-id59466","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
-{"norma":"RS/decretos/2013/dec-50453-2013-id59477","altera":{"RS/decretos/2013/dec-50110-2013-id59040":["Art. 2"]},"acrescenta":{"RS/decretos/2013/dec-50110-2013-id59040":["Art. 5-B"]}}
+{"norma":"RS/decretos/2013/dec-50453-2013-id59477","altera":{"RS/decretos/2013/dec-50110-2013-id59040":["Art. 2"]},"acrescenta":{"RS/decretos/2013/dec-50110-2013-id59040":["Art. 5-B","Art. 5-C"]}}
 {"norma":"RS/decretos/2013/dec-50454-2013-id59478","altera":{"RS/decretos/2013/dec-50018-2013-id58936":["Art. 3"],"RS/decretos/2013/dec-50198-2013-id59146":["Art. 4","Anexo Único"]}}
 {"norma":"RS/decretos/2013/dec-50458-2013-id59482","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2013/dec-50461-2013-id59485","altera":{"RS/decretos/2012/dec-49899-2012-id58725":["Art. 2, § 1"]}}
@@ -3376,7 +3384,7 @@
 {"norma":"RS/decretos/2013/dec-50928-2013-id60125","altera":{"RS/decretos/2013/dec-50061-2013-id58985":["Anexo Único"]}}
 {"norma":"RS/decretos/2013/dec-50931-2013-id60128","altera":{"RS/decretos/2013/dec-50775-2013-id59905":["Art. 1"]}}
 {"norma":"RS/decretos/2013/dec-50934-2013-id60138","altera":{"RS/decretos/2004/dec-43260-2004-id47837":["Anexo"]}}
-{"norma":"RS/decretos/2013/dec-50967-2013-id60171","altera":{"RS/decretos/2012/dec-49538-2012-id58282":["Art. 3, Inciso II"]}}
+{"norma":"RS/decretos/2013/dec-50967-2013-id60171","altera":{"RS/decretos/2012/dec-49538-2012-id58282":["Art. 3, Inciso II","Anexo Único"]}}
 {"norma":"RS/decretos/2013/dec-50969-2013-id60173","altera":{"RS/decretos/2013/dec-50884-2013-id60073":["Art. 1, Caput"]}}
 {"norma":"RS/decretos/2013/dec-50991-2013-id60199","altera":{"RS/decretos/2013/dec-50785-2013-id59926":["Art. 7"]}}
 {"norma":"RS/decretos/2013/dec-50992-2013-id60200","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
@@ -3472,6 +3480,7 @@
 {"norma":"RS/decretos/2014/dec-51393-2014-id60809","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2014/dec-51397-2014-id60813","altera":{"RS/decretos/2014/dec-51344-2014-id60707":["Art. 2"]}}
 {"norma":"RS/decretos/2014/dec-51402-2014-id60818","altera":{"RS/decretos/2013/dec-50832-2013-id59997":[]}}
+{"norma":"RS/decretos/2014/dec-51408-2014-id60826","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2014/dec-51412-2014-id60830","altera":{"RS/decretos/2005/dec-43876-2005-id48740":[]}}
 {"norma":"RS/decretos/2014/dec-51413-2014-id60831","altera":{"RS/decretos/2014/dec-51138-2014-id60456":[]}}
 {"norma":"RS/decretos/2014/dec-51414-2014-id60833","altera":{"RS/decretos/2014/dec-51171-2014-id60502":["Anexo Único"]}}
@@ -3519,7 +3528,6 @@
 {"norma":"RS/decretos/2014/dec-51593-2014-id61043","altera":{"RS/decretos/2011/dec-48641-2011-id57019":["Art. 4"]}}
 {"norma":"RS/decretos/2014/dec-51596-2014-id61046","altera":{"RS/decretos/2014/dec-51519-2014-id60952":[]},"acrescenta":{"RS/decretos/2014/dec-51519-2014-id60952":["Art. 1, Inciso III"]}}
 {"norma":"RS/decretos/2014/dec-51597-2014-id61047","altera":{"RS/decretos/1989/dec-33156-1989-id50072":[]}}
-{"norma":"RS/decretos/2014/dec-51602-2014-id61056","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2014/dec-51608-2014-id61069","altera":{"RS/decretos/2014/dec-51273-2014-id60627":[]}}
 {"norma":"RS/decretos/2014/dec-51621-2014-id61089","revoga":{"RS/decretos/2014/dec-51614-2014-id61091":[""]}}
 {"norma":"RS/decretos/2014/dec-51624-2014-id61095","altera":{"RS/decretos/2014/dec-51621-2014-id61089":[]}}
@@ -3549,7 +3557,7 @@
 {"norma":"RS/decretos/2014/dec-51707-2014-id61210","altera":{"RS/decretos/2014/dec-51672-2014-id61171":["Art. 1"]}}
 {"norma":"RS/decretos/2014/dec-51708-2014-id61211","altera":{"RS/decretos/1971/dec-21213-1971-id36995":[]}}
 {"norma":"RS/decretos/2014/dec-51710-2014-id61216","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
-{"norma":"RS/decretos/2014/dec-51716-2014-id61224","altera":{"RS/decretos/2011/dec-48136-2011-id56297":[]}}
+{"norma":"RS/decretos/2014/dec-51716-2014-id61224","altera":{"RS/decretos/2011/dec-48136-2011-id56297":["Art. 1"]}}
 {"norma":"RS/decretos/2014/dec-51723-2014-id61231","altera":{"RS/decretos/2014/dec-51542-2014-id60977":["Art. 2"]}}
 {"norma":"RS/decretos/2014/dec-51725-2014-id61233","altera":{"RS/decretos/2013/dec-50782-2013-id59923":[]}}
 {"norma":"RS/decretos/2014/dec-51727-2014-id61236","altera":{"RS/decretos/2014/dec-51621-2014-id61089":[]}}
@@ -3607,7 +3615,7 @@
 {"norma":"RS/decretos/2014/dec-51939-2014-id61483","altera":{"RS/decretos/2013/dec-50503-2013-id59562":["Art. 3, Inciso XV"]}}
 {"norma":"RS/decretos/2014/dec-51940-2014-id61484","altera":{"RS/decretos/2014/dec-51852-2014-id61380":["Art. 1"]}}
 {"norma":"RS/decretos/2014/dec-51945-2014-id61492","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
-{"norma":"RS/decretos/2014/dec-51972-2014-id61521","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[],"RS/decretos/1989/dec-33156-1989-id50072":[]}}
+{"norma":"RS/decretos/2014/dec-51972-2014-id61521","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[],"RS/decretos/1985/dec-32144-1985-id21458":[],"RS/decretos/1989/dec-33156-1989-id50072":[]}}
 {"norma":"RS/decretos/2014/dec-51974-2014-id61523","altera":{"RS/decretos/2008/dec-46063-2008-id52318":[]}}
 {"norma":"RS/decretos/2014/dec-51978-2014-id61527","altera":{"RS/decretos/2003/dec-42162-2003-id409":["Art. 3"]}}
 {"norma":"RS/decretos/2014/dec-51981-2014-id61530","altera":{"RS/decretos/2014/dec-51655-2014-id61129":["Art. 2"]}}
@@ -3629,7 +3637,7 @@
 {"norma":"RS/decretos/2014/dec-52080-2014-id61633","altera":{"RS/decretos/2014/dec-51899-2014-id61435":["Art. 2, Inciso III","Anexo Único"]}}
 {"norma":"RS/decretos/2014/dec-52082-2014-id61635","altera":{"RS/decretos/2013/dec-51037-2013-id60250":[]}}
 {"norma":"RS/decretos/2014/dec-52083-2014-id61636","altera":{"RS/decretos/2014/dec-51587-2014-id61034":["Art. 4"]}}
-{"norma":"RS/decretos/2014/dec-52085-2014-id61638","altera":{"RS/decretos/2011/dec-48743-2011-id57183":["Art. 19","Art. 21, Inciso V"]}}
+{"norma":"RS/decretos/2014/dec-52085-2014-id61638","altera":{"RS/decretos/2011/dec-48743-2011-id57183":["Anexo I","Art. 19","Art. 21, Inciso V"]}}
 {"norma":"RS/decretos/2014/dec-52088-2014-id61645","revoga":{"RS/decretos/2014/dec-51968-2014-id61517":[""]}}
 {"norma":"RS/decretos/2014/dec-52094-2014-id61651","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2014/dec-52099-2014-id61656","altera":{"RS/decretos/2005/dec-44050-2005-id49010":["Anexo"]}}
@@ -3694,9 +3702,10 @@
 {"norma":"RS/decretos/2015/dec-52332-2015-id62021","altera":{"RS/decretos/2014/dec-51810-2014-id61343":[]},"acrescenta":{"RS/decretos/2014/dec-51810-2014-id61343":["Art. 1, Parágrafo Único"]}}
 {"norma":"RS/decretos/2015/dec-52333-2015-id62022","altera":{"RS/decretos/2014/dec-51805-2014-id61325":[]}}
 {"norma":"RS/decretos/2015/dec-52334-2015-id62024","altera":{"RS/decretos/1985/dec-32144-1985-id21458":[]}}
+{"norma":"RS/decretos/2015/dec-52346-2015-id62038","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2015/dec-52352-2015-id62044","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2015/dec-52354-2015-id62046","altera":{"RS/decretos/2002/dec-41673-2002-id841":[]}}
-{"norma":"RS/decretos/2015/dec-52368-2015-id62068","altera":{"RS/decretos/2007/dec-45123-2007-id50786":["Art. 2","Art. 4, § 1","Art. 5, § 1","Art. 7, Inciso VII","Art. 8, Inciso II","Art. 9"]}}
+{"norma":"RS/decretos/2015/dec-52368-2015-id62068","altera":{"RS/decretos/2007/dec-45123-2007-id50786":["Art. 2","Art. 4, § 1","Art. 5, § 1","Art. 6","Art. 7, Inciso VII","Art. 8, Inciso II","Art. 9"]}}
 {"norma":"RS/decretos/2015/dec-52370-2015-id62073","altera":{"RS/decretos/2015/dec-52311-2015-id61994":[]}}
 {"norma":"RS/decretos/2015/dec-52376-2015-id62084","altera":{"RS/decretos/2010/dec-47590-2010-id55378":[]}}
 {"norma":"RS/decretos/2015/dec-52377-2015-id62085","altera":{"RS/decretos/2012/dec-49205-2012-id57836":[]}}
@@ -3788,7 +3797,7 @@
 {"norma":"RS/decretos/2015/dec-52810-2015-id62696","revoga":{"RS/decretos/2009/dec-46152-2009-id52463":[""]}}
 {"norma":"RS/decretos/2015/dec-52813-2015-id62699","revoga":{"RS/decretos/2009/dec-46631-2009-id53159":[""]}}
 {"norma":"RS/decretos/2015/dec-52814-2015-id62700","altera":{"RS/decretos/2003/dec-42605-2003-id46884":["Art. 1","Art. 2","Art. 3"]}}
-{"norma":"RS/decretos/2015/dec-52823-2015-id62709","altera":{"RS/decretos/1995/dec-35994-1995-id12304":["Art. 1","Art. 2"]}}
+{"norma":"RS/decretos/2015/dec-52823-2015-id62709","altera":{"RS/decretos/1995/dec-35994-1995-id12304":["Art. 1","Art. 2"]},"revoga":{"RS/decretos/1995/dec-35994-1995-id12304":["Art. 3"]}}
 {"norma":"RS/decretos/2015/dec-52824-2015-id62719","altera":{"RS/decretos/1989/dec-33156-1989-id50072":[]}}
 {"norma":"RS/decretos/2015/dec-52826-2015-id62721","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2015/dec-52827-2015-id62722","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
@@ -3855,9 +3864,10 @@
 {"norma":"RS/decretos/2016/dec-53028-2016-id63068","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2016/dec-53031-2016-id63071","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2016/dec-53033-2016-id63077","revoga":{"RS/decretos/2011/dec-48056-2011-id56175":[""]}}
-{"norma":"RS/decretos/2016/dec-53045-2016-id63092","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
+{"norma":"RS/decretos/2016/dec-53045-2016-id63092","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[],"RS/decretos/2015/dec-52845-2015-id62768":["Art. 1"]}}
 {"norma":"RS/decretos/2016/dec-53047-2016-id63094","altera":{"RS/decretos/2016/dec-52979-2016-id62987":["Art. 1"]}}
 {"norma":"RS/decretos/2016/dec-53050-2016-id63097","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
+{"norma":"RS/decretos/2016/dec-53054-2016-id63101","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2016/dec-53061-2016-id63116","altera":{"RS/decretos/2015/dec-52592-2015-id62393":[]},"acrescenta":{"RS/decretos/2015/dec-52592-2015-id62393":["Art. 2, § 3"]}}
 {"norma":"RS/decretos/2016/dec-53064-2016-id63119","altera":{"RS/decretos/2003/dec-42162-2003-id409":[]}}
 {"norma":"RS/decretos/2016/dec-53066-2016-id63121","revoga":{"RS/decretos/2014/dec-51653-2014-id61127":[""]}}
@@ -3921,6 +3931,7 @@
 {"norma":"RS/decretos/2016/dec-53253-2016-id63405","revoga":{"RS/decretos/2012/dec-49632-2012-id58392":[""]}}
 {"norma":"RS/decretos/2016/dec-53255-2016-id63408","altera":{"RS/decretos/2015/dec-52752-2015-id62616":[]}}
 {"norma":"RS/decretos/2016/dec-53256-2016-id63409","altera":{"RS/decretos/2016/dec-52866-2016-id62783":[]}}
+{"norma":"RS/decretos/2016/dec-53259-2016-id63412","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2016/dec-53266-2016-id63421","altera":{"RS/decretos/1994/dec-35693-1994-id12837":[]}}
 {"norma":"RS/decretos/2016/dec-53267-2016-id63422","revoga":{"RS/decretos/2009/dec-46632-2009-id53161":[""]}}
 {"norma":"RS/decretos/2016/dec-53271-2016-id63426","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
@@ -3979,7 +3990,7 @@
 {"norma":"RS/decretos/2017/dec-53454-2017-id63739","altera":{"RS/decretos/2012/dec-49111-2012-id57723":[]}}
 {"norma":"RS/decretos/2017/dec-53455-2017-id63740","altera":{"RS/decretos/2014/dec-51111-2014-id60395":["Anexo Único"]}}
 {"norma":"RS/decretos/2017/dec-53465-2017-id63750","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
-{"norma":"RS/decretos/2017/dec-53466-2017-id63751","altera":{"RS/decretos/1987/dec-32588-1987-id20753":["Art. 1","Art. 2"]}}
+{"norma":"RS/decretos/2017/dec-53466-2017-id63751","altera":{"RS/decretos/1987/dec-32588-1987-id20753":["Art. 1","Art. 2","Art. 3"]}}
 {"norma":"RS/decretos/2017/dec-53469-2017-id63754","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[],"RS/decretos/2016/dec-53210-2016-id63354":["Art. 2"]}}
 {"norma":"RS/decretos/2017/dec-53474-2017-id63759","revoga":{"RS/decretos/2015/dec-52650-2015-id62459":[""]}}
 {"norma":"RS/decretos/2017/dec-53475-2017-id63760","revoga":{"RS/decretos/2013/dec-50502-2013-id59559":[""],"RS/decretos/2014/dec-51474-2014-id60902":[""]}}
@@ -4015,7 +4026,7 @@
 {"norma":"RS/decretos/2017/dec-53563-2017-id63894","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2017/dec-53565-2017-id63896","altera":{"RS/decretos/2015/dec-52471-2015-id62211":["Art. 2","Art. 3, § 1","Art. 11, § 2"]}}
 {"norma":"RS/decretos/2017/dec-53567-2017-id63898","altera":{"RS/decretos/2014/dec-52072-2014-id61624":[]}}
-{"norma":"RS/decretos/2017/dec-53569-2017-id63900","altera":{"RS/decretos/1985/dec-32144-1985-id21458":[],"RS/decretos/1989/dec-33156-1989-id50072":[]}}
+{"norma":"RS/decretos/2017/dec-53569-2017-id63900","altera":{"RS/decretos/1985/dec-32144-1985-id21458":[],"RS/decretos/1989/dec-33156-1989-id50072":[],"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2017/dec-53570-2017-id63901","altera":{"RS/decretos/2013/dec-51037-2013-id60250":["Art. 9"]}}
 {"norma":"RS/decretos/2017/dec-53576-2017-id63911","altera":{"RS/decretos/1998/dec-38903-1998-id5708":["Art. 3"]}}
 {"norma":"RS/decretos/2017/dec-53577-2017-id63912","altera":{"RS/decretos/2017/dec-53390-2017-id63646":["Anexo Único"]}}
@@ -4079,7 +4090,7 @@
 {"norma":"RS/decretos/2017/dec-53840-2017-id64274","altera":{"RS/decretos/2017/dec-53425-2017-id63704":[]}}
 {"norma":"RS/decretos/2017/dec-53842-2017-id64276","altera":{"RS/decretos/2013/dec-50390-2013-id59396":[]}}
 {"norma":"RS/decretos/2017/dec-53845-2017-id64282","altera":{"RS/decretos/1974/dec-23430-1974-id34731":[]}}
-{"norma":"RS/decretos/2017/dec-53846-2017-id64286","altera":{"RS/decretos/2016/dec-53356-2016-id63602":[],"RS/decretos/2017/dec-53838-2017-id64272":[]}}
+{"norma":"RS/decretos/2017/dec-53846-2017-id64286","altera":{"RS/decretos/2016/dec-53356-2016-id63602":[],"RS/decretos/2017/dec-53838-2017-id64272":["Art. 1, Inciso VI"]}}
 {"norma":"RS/decretos/2017/dec-53847-2017-id64287","regulamenta":{"RS/leis-ordinarias/2017/lei-15007-2017-id63984":[]}}
 {"norma":"RS/decretos/2017/dec-53848-2017-id64288","regulamenta":{"RS/leis-ordinarias/2017/lei-15027-2017-id64054":[]}}
 {"norma":"RS/decretos/2017/dec-53849-2017-id64289","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
@@ -4234,7 +4245,7 @@
 {"norma":"RS/decretos/2018/dec-54261-2018-id64937","revoga":{"RS/decretos/2015/dec-52778-2015-id62653":[""]}}
 {"norma":"RS/decretos/2018/dec-54272-2018-id64950","altera":{"RS/decretos/2017/dec-53481-2017-id63771":[]},"acrescenta":{"RS/decretos/2017/dec-53481-2017-id63771":["Art. 4, Inciso XXXII"]}}
 {"norma":"RS/decretos/2018/dec-54284-2018-id64962","revoga":{"RS/decretos/2010/dec-47289-2010-id54385":[""]}}
-{"norma":"RS/decretos/2018/dec-54285-2018-id64963","altera":{"RS/decretos/2004/dec-43337-2004-id47951":[]}}
+{"norma":"RS/decretos/2018/dec-54285-2018-id64963","altera":{"RS/decretos/2004/dec-43337-2004-id47951":[],"RS/leis-complementares/1994/lc-10098-1994-id13900":[]}}
 {"norma":"RS/decretos/2018/dec-54290-2018-id64973","altera":{"RS/decretos/2010/dec-47571-2010-id55358":["Art. 3, Parágrafo Único"]}}
 {"norma":"RS/decretos/2018/dec-54291-2018-id64974","altera":{"RS/decretos/1998/dec-38903-1998-id5708":["Art. 3"]}}
 {"norma":"RS/decretos/2018/dec-54292-2018-id64975","altera":{"RS/decretos/2016/dec-53196-2016-id63324":[]},"acrescenta":{"RS/decretos/2016/dec-53196-2016-id63324":["Art. 2, § 4"]}}
@@ -4332,7 +4343,7 @@
 {"norma":"RS/decretos/2019/dec-54668-2019-id65473","altera":{"RS/decretos/2012/dec-49111-2012-id57723":[]}}
 {"norma":"RS/decretos/2019/dec-54670-2019-id65479","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2019/dec-54678-2019-id65491","altera":{"RS/decretos/2016/dec-53312-2016-id63497":[]}}
-{"norma":"RS/decretos/2019/dec-54679-2019-id65492","altera":{"RS/decretos/2017/dec-53481-2017-id63771":[]},"acrescenta":{"RS/decretos/2017/dec-53481-2017-id63771":["Art. 12, Parágrafo Único"]}}
+{"norma":"RS/decretos/2019/dec-54679-2019-id65492","altera":{"RS/decretos/2017/dec-53481-2017-id63771":[]}}
 {"norma":"RS/decretos/2019/dec-54680-2019-id65493","altera":{"RS/decretos/2015/dec-52549-2015-id62326":[]}}
 {"norma":"RS/decretos/2019/dec-54684-2019-id65505","revoga":{"RS/decretos/2014/dec-51823-2014-id61350":[""]}}
 {"norma":"RS/decretos/2019/dec-54686-2019-id65507","altera":{"RS/decretos/2015/dec-52607-2015-id62414":[]}}
@@ -4350,12 +4361,13 @@
 {"norma":"RS/decretos/2019/dec-54734-2019-id65568","altera":{"RS/decretos/2012/dec-49123-2012-id57736":[]}}
 {"norma":"RS/decretos/2019/dec-54737-2019-id65572","altera":{"RS/decretos/2018/dec-53898-2018-id64435":[],"RS/decretos/2018/dec-53912-2018-id64439":[]}}
 {"norma":"RS/decretos/2019/dec-54738-2019-id65573","altera":{"RS/decretos/2018/dec-54255-2018-id64930":[]}}
-{"norma":"RS/decretos/2019/dec-54745-2019-id65584","revoga":{"RS/decretos/1971/dec-21079-1971-id37702":[""],"RS/decretos/1975/dec-23755-1975-id33897":[""],"RS/decretos/1976/dec-25163-1976-id31740":[""],"RS/decretos/1979/dec-28649-1979-id27877":[""],"RS/decretos/1979/dec-28651-1979-id27879":[""],"RS/decretos/1979/dec-28653-1979-id27881":[""],"RS/decretos/1979/dec-29165-1979-id26910":[""],"RS/decretos/1979/dec-29394-1979-id26377":[""],"RS/decretos/1982/dec-30822-1982-id24043":[""],"RS/decretos/1983/dec-31042-1983-id23927":[""],"RS/decretos/1983/dec-31120-1983-id23995":[""],"RS/decretos/1983/dec-31182-1983-id23316":[""],"RS/decretos/1983/dec-31293-1983-id23482":[""]}}
+{"norma":"RS/decretos/2019/dec-54745-2019-id65584","revoga":{"RS/decretos/1971/dec-21079-1971-id37702":[""],"RS/decretos/1975/dec-23755-1975-id33897":[""],"RS/decretos/1976/dec-25163-1976-id31740":[""],"RS/decretos/1979/dec-28649-1979-id27877":[""],"RS/decretos/1979/dec-28651-1979-id27879":[""],"RS/decretos/1979/dec-28653-1979-id27881":[""],"RS/decretos/1979/dec-29165-1979-id26910":[""],"RS/decretos/1979/dec-29394-1979-id26377":[""],"RS/decretos/1982/dec-30822-1982-id24043":[""],"RS/decretos/1983/dec-31042-1983-id23927":[""],"RS/decretos/1983/dec-31120-1983-id23995":[""],"RS/decretos/1983/dec-31182-1983-id23316":[""],"RS/decretos/1983/dec-31293-1983-id23482":[""],"RS/decretos/1984/dec-31559-1984-id22463":[""],"RS/decretos/1984/dec-31643-1984-id23719":[""],"RS/decretos/1985/dec-31969-1985-id22159":[""],"RS/decretos/1986/dec-32167-1986-id21500":[""],"RS/decretos/1986/dec-32399-1986-id20934":[""],"RS/decretos/1986/dec-32438-1986-id21031":[""],"RS/decretos/1986/dec-32426-1986-id21001":[""],"RS/decretos/1987/dec-32515-1987-id21123":[""],"RS/decretos/1987/dec-32516-1987-id21124":[""],"RS/decretos/1987/dec-32580-1987-id20727":[""],"RS/decretos/1987/dec-32595-1987-id20764":[""],"RS/decretos/1987/dec-32622-1987-id20823":[""],"RS/decretos/1988/dec-32814-1988-id19892":[""],"RS/decretos/1988/dec-32980-1988-id19825":[""],"RS/decretos/1988/dec-32994-1988-id19332":[""],"RS/decretos/1988/dec-33052-1988-id19449":[""],"RS/decretos/1988/dec-33077-1988-id19486":[""],"RS/decretos/1989/dec-33163-1989-id19218":[""],"RS/decretos/1989/dec-33306-1989-id19068":[""],"RS/decretos/1989/dec-33326-1989-id18610":[""],"RS/decretos/1990/dec-33415-1990-id18079":[""],"RS/decretos/1990/dec-33425-1990-id18159":[""],"RS/decretos/1990/dec-33604-1990-id17960":[""],"RS/decretos/1990/dec-33669-1990-id17562":[""],"RS/decretos/1991/dec-33849-1991-id17082":[""],"RS/decretos/1991/dec-33980-1991-id16852":[""],"RS/decretos/1991/dec-33992-1991-id16867":[""],"RS/decretos/1991/dec-34008-1991-id16891":[""],"RS/decretos/1992/dec-34176-1992-id16492":[""],"RS/decretos/1992/dec-34193-1992-id16013":[""],"RS/decretos/1992/dec-34198-1992-id16018":[""],"RS/decretos/1992/dec-34211-1992-id16041":[""],"RS/decretos/1992/dec-34468-1992-id15341":[""],"RS/decretos/1992/dec-34572-1992-id15065":[""],"RS/decretos/1993/dec-34774-1993-id14172":[""],"RS/decretos/1993/dec-34867-1993-id14316":[""],"RS/decretos/1994/dec-35140-1994-id13443":[""],"RS/decretos/1994/dec-35144-1994-id13447":[""],"RS/decretos/1994/dec-35195-1994-id13539":[""],"RS/decretos/1994/dec-35248-1994-id13621":[""],"RS/decretos/1994/dec-35250-1994-id13623":[""],"RS/decretos/1994/dec-35281-1994-id13279":[""],"RS/decretos/1994/dec-35298-1994-id13307":[""],"RS/decretos/1994/dec-35309-1994-id13322":[""],"RS/decretos/1994/dec-35450-1994-id12986":[""],"RS/decretos/1994/dec-35452-1994-id12988":[""],"RS/decretos/1994/dec-35480-1994-id13028":[""],"RS/decretos/1994/dec-35481-1994-id13029":[""],"RS/decretos/1994/dec-35560-1994-id13119":[""],"RS/decretos/1994/dec-35579-1994-id12648":[""],"RS/decretos/1994/dec-35587-1994-id12656":[""],"RS/decretos/1994/dec-35588-1994-id12657":[""],"RS/decretos/1994/dec-35592-1994-id13130":[""],"RS/decretos/1994/dec-35593-1994-id13131":[""],"RS/decretos/1994/dec-35600-1994-id12667":[""],"RS/decretos/1994/dec-35632-1994-id12755":[""],"RS/decretos/1994/dec-35642-1994-id12774":[""],"RS/decretos/1994/dec-35649-1994-id12786":[""],"RS/decretos/1994/dec-35660-1994-id12799":[""],"RS/decretos/1994/dec-35663-1994-id12802":[""],"RS/decretos/1994/dec-35676-1994-id12819":[""],"RS/decretos/1994/dec-35677-1994-id12820":[""],"RS/decretos/1994/dec-35678-1994-id12821":[""],"RS/decretos/1994/dec-35703-1994-id12851":[""],"RS/decretos/1995/dec-35803-1995-id12546":[""],"RS/decretos/1995/dec-35815-1995-id12563":[""],"RS/decretos/1995/dec-35836-1995-id13189":[""],"RS/decretos/1995/dec-35933-1995-id12190":[""],"RS/decretos/1995/dec-35951-1995-id12219":[""],"RS/decretos/1995/dec-35952-1995-id15738":[""],"RS/decretos/1995/dec-36037-1995-id12362":[""]}}
 {"norma":"RS/decretos/2019/dec-54746-2019-id65585","altera":{"RS/decretos/2015/dec-52471-2015-id62211":[]}}
 {"norma":"RS/decretos/2019/dec-54763-2019-id65602","regulamenta":{"RS/leis-ordinarias/2011/lei-13678-2011-id55755":[]}}
 {"norma":"RS/decretos/2019/dec-54766-2019-id65605","altera":{"RS/decretos/2019/dec-54671-2019-id65480":["Art. 2"]}}
 {"norma":"RS/decretos/2019/dec-54769-2019-id65609","altera":{"RS/decretos/2013/dec-50046-2013-id58966":["Anexo Único"]}}
 {"norma":"RS/decretos/2019/dec-54773-2019-id65613","revoga":{"RS/decretos/2016/dec-52971-2016-id62955":[""],"RS/decretos/2014/dec-51787-2014-id61302":[""]}}
+{"norma":"RS/decretos/2019/dec-54783-2019-id65626","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2019/dec-54793-2019-id65643","altera":{"RS/decretos/2011/dec-48401-2011-id56708":[]}}
 {"norma":"RS/decretos/2019/dec-54813-2019-id65699","altera":{"RS/decretos/2013/dec-50018-2013-id58936":[]}}
 {"norma":"RS/decretos/2019/dec-54817-2019-id65708","altera":{"RS/decretos/2017/dec-53481-2017-id63771":[]},"acrescenta":{"RS/decretos/2017/dec-53481-2017-id63771":["Art. 18-B"]}}
@@ -4364,8 +4376,8 @@
 {"norma":"RS/decretos/2019/dec-54842-2019-id65739","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2019/dec-54844-2019-id65741","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2019/dec-54849-2019-id65758","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
-{"norma":"RS/decretos/2019/dec-54851-2019-id65760","revoga":{"RS/decretos/1968/dec-18951-1968-id40395":[""],"RS/decretos/1973/dec-22498-1973-id35626":[""],"RS/decretos/1974/dec-22971-1974-id34845":[""],"RS/decretos/1974/dec-23247-1974-id34190":[""],"RS/decretos/1974/dec-23342-1974-id34291":[""],"RS/decretos/1975/dec-23847-1975-id33487":[""],"RS/decretos/1976/dec-24471-1976-id32450":[""],"RS/decretos/1978/dec-27960-1978-id28665":[""],"RS/decretos/1979/dec-28655-1979-id27886":[""],"RS/decretos/1979/dec-28656-1979-id27887":[""],"RS/decretos/1981/dec-30460-1981-id25012":[""],"RS/decretos/1981/dec-30461-1981-id25013":[""]}}
-{"norma":"RS/decretos/2019/dec-54852-2019-id65761","revoga":{"RS/decretos/1989/dec-33113-1989-id19568":[""],"RS/decretos/1989/dec-33155-1989-id19177":[""],"RS/decretos/1989/dec-33184-1989-id19315":[""],"RS/decretos/1989/dec-33195-1989-id18812":[""],"RS/decretos/1989/dec-33205-1989-id18858":[""],"RS/decretos/1989/dec-33249-1989-id18918":[""],"RS/decretos/1989/dec-33285-1989-id18993":[""],"RS/decretos/1989/dec-33314-1989-id18590":[""],"RS/decretos/1989/dec-33315-1989-id18591":[""],"RS/decretos/1989/dec-33316-1989-id18592":[""],"RS/decretos/1989/dec-33329-1989-id18614":[""],"RS/decretos/1989/dec-33371-1989-id18344":[""],"RS/decretos/1989/dec-33388-1989-id18423":[""],"RS/decretos/1990/dec-33421-1990-id18149":[""],"RS/decretos/1990/dec-33447-1990-id18223":[""],"RS/decretos/1990/dec-33453-1990-id18235":[""],"RS/decretos/1990/dec-33507-1990-id18306":[""]}}
+{"norma":"RS/decretos/2019/dec-54851-2019-id65760","revoga":{"RS/decretos/1968/dec-18951-1968-id40395":[""],"RS/decretos/1973/dec-22498-1973-id35626":[""],"RS/decretos/1974/dec-22971-1974-id34845":[""],"RS/decretos/1974/dec-23247-1974-id34190":[""],"RS/decretos/1974/dec-23342-1974-id34291":[""],"RS/decretos/1975/dec-23847-1975-id33487":[""],"RS/decretos/1976/dec-24471-1976-id32450":[""],"RS/decretos/1978/dec-26917-1978-id29596":[""],"RS/decretos/1978/dec-27960-1978-id28665":[""],"RS/decretos/1979/dec-28655-1979-id27886":[""],"RS/decretos/1979/dec-28656-1979-id27887":[""],"RS/decretos/1981/dec-30460-1981-id25012":[""],"RS/decretos/1981/dec-30461-1981-id25013":[""],"RS/decretos/1985/dec-31964-1985-id22145":[""],"RS/decretos/1987/dec-32609-1987-id20784":[""],"RS/decretos/1987/dec-32625-1987-id20841":[""],"RS/decretos/1988/dec-32888-1988-id19656":[""],"RS/decretos/1988/dec-32889-1988-id19657":[""],"RS/decretos/1988/dec-33060-1988-id19466":[""],"RS/decretos/1989/dec-33119-1989-id19574":[""],"RS/decretos/1989/dec-33219-1989-id18876":[""],"RS/decretos/1989/dec-33288-1989-id19001":[""],"RS/decretos/1989/dec-33373-1989-id18364":[""],"RS/decretos/1989/dec-33404-1989-id18573":[""],"RS/decretos/1990/dec-33484-1990-id18279":[""],"RS/decretos/1990/dec-33485-1990-id18269":[""],"RS/decretos/1990/dec-33512-1990-id18313":[""],"RS/decretos/1990/dec-33523-1990-id17822":[""],"RS/decretos/1990/dec-33555-1990-id17865":[""],"RS/decretos/1990/dec-33527-1990-id17828":[""],"RS/decretos/1990/dec-33535-1990-id17840":[""],"RS/decretos/1990/dec-33671-1990-id17564":[""],"RS/decretos/1990/dec-33681-1990-id17586":[""],"RS/decretos/1990/dec-33702-1990-id17667":[""],"RS/decretos/1990/dec-33744-1990-id17787":[""],"RS/decretos/1996/dec-36884-1996-id10056":[""],"RS/decretos/1991/dec-33896-1991-id17136":[""],"RS/decretos/1991/dec-33971-1991-id16827":[""],"RS/decretos/1996/dec-36976-1996-id9853":[""],"RS/decretos/1991/dec-34039-1991-id19967":[""],"RS/decretos/1991/dec-34100-1991-id16664":[""],"RS/decretos/1992/dec-34246-1992-id16088":[""],"RS/decretos/1992/dec-34247-1992-id16089":[""],"RS/decretos/1992/dec-34307-1992-id15874":[""],"RS/decretos/1992/dec-34308-1992-id15875":[""],"RS/decretos/1992/dec-34395-1992-id15684":[""],"RS/decretos/1992/dec-34409-1992-id15238":[""],"RS/decretos/1992/dec-34424-1992-id15268":[""],"RS/decretos/1992/dec-34427-1992-id15271":[""],"RS/decretos/1992/dec-34433-1992-id15285":[""],"RS/decretos/1992/dec-34473-1992-id15346":[""],"RS/decretos/1992/dec-34474-1992-id15347":[""],"RS/decretos/1992/dec-34587-1992-id15147":[""],"RS/decretos/1992/dec-34601-1992-id14703":[""],"RS/decretos/1992/dec-34604-1992-id14706":[""],"RS/decretos/1992/dec-34605-1992-id14707":[""],"RS/decretos/1993/dec-34651-1993-id14872":[""],"RS/decretos/1993/dec-34666-1993-id14896":[""],"RS/decretos/1993/dec-34681-1993-id14927":[""],"RS/decretos/1993/dec-34734-1993-id14613":[""],"RS/decretos/1993/dec-34764-1993-id14662":[""],"RS/decretos/1993/dec-34812-1993-id14229":[""],"RS/decretos/1993/dec-34861-1993-id14310":[""],"RS/decretos/1993/dec-34862-1993-id14311":[""],"RS/decretos/1993/dec-34863-1993-id14312":[""],"RS/decretos/1993/dec-34886-1993-id14340":[""],"RS/decretos/1993/dec-34894-1993-id14358":[""],"RS/decretos/1993/dec-34912-1993-id14385":[""],"RS/decretos/1993/dec-34967-1993-id14019":[""],"RS/decretos/1994/dec-35115-1994-id13402":[""],"RS/decretos/1994/dec-35136-1994-id13437":[""],"RS/decretos/1994/dec-35163-1994-id13472":[""],"RS/decretos/1994/dec-35164-1994-id13473":[""],"RS/decretos/1994/dec-35165-1994-id13474":[""],"RS/decretos/1994/dec-35166-1994-id13475":[""],"RS/decretos/1994/dec-35386-1994-id12906":[""],"RS/decretos/1994/dec-35390-1994-id12910":[""],"RS/decretos/1994/dec-35398-1994-id12922":[""],"RS/decretos/1994/dec-35399-1994-id12923":[""],"RS/decretos/1994/dec-35435-1994-id12966":[""],"RS/decretos/1994/dec-35439-1994-id12974":[""],"RS/decretos/1994/dec-35595-1994-id12660":[""],"RS/decretos/1994/dec-35442-1994-id12977":[""],"RS/decretos/1994/dec-35567-1994-id13126":[""]}}
+{"norma":"RS/decretos/2019/dec-54852-2019-id65761","revoga":{"RS/decretos/1989/dec-33113-1989-id19568":[""],"RS/decretos/1989/dec-33155-1989-id19177":[""],"RS/decretos/1989/dec-33184-1989-id19315":[""],"RS/decretos/1989/dec-33195-1989-id18812":[""],"RS/decretos/1989/dec-33205-1989-id18858":[""],"RS/decretos/1989/dec-33249-1989-id18918":[""],"RS/decretos/1989/dec-33285-1989-id18993":[""],"RS/decretos/1989/dec-33314-1989-id18590":[""],"RS/decretos/1989/dec-33315-1989-id18591":[""],"RS/decretos/1989/dec-33316-1989-id18592":[""],"RS/decretos/1989/dec-33329-1989-id18614":[""],"RS/decretos/1989/dec-33371-1989-id18344":[""],"RS/decretos/1989/dec-33388-1989-id18423":[""],"RS/decretos/1990/dec-33421-1990-id18149":[""],"RS/decretos/1990/dec-33447-1990-id18223":[""],"RS/decretos/1990/dec-33453-1990-id18235":[""],"RS/decretos/1990/dec-33507-1990-id18306":[""],"RS/decretos/1990/dec-33511-1990-id18310":[""],"RS/decretos/1990/dec-33519-1990-id17815":[""],"RS/decretos/1990/dec-33524-1990-id17823":[""],"RS/decretos/1990/dec-33531-1990-id17834":[""],"RS/decretos/1990/dec-33544-1990-id17859":[""],"RS/decretos/1990/dec-33606-1990-id17962":[""],"RS/decretos/1990/dec-33616-1990-id17985":[""],"RS/decretos/1990/dec-33621-1990-id17996":[""],"RS/decretos/1990/dec-33638-1990-id18030":[""],"RS/decretos/1990/dec-33656-1990-id18059":[""],"RS/decretos/1990/dec-33673-1990-id17573":[""],"RS/decretos/1990/dec-33683-1990-id17588":[""],"RS/decretos/1991/dec-33785-1991-id17509":[""],"RS/decretos/1991/dec-33832-1991-id17059":[""],"RS/decretos/1991/dec-33952-1991-id17256":[""],"RS/decretos/1991/dec-33970-1991-id16820":[""],"RS/decretos/1991/dec-33974-1991-id16838":[""],"RS/decretos/1991/dec-34018-1991-id16918":[""],"RS/decretos/1991/dec-34032-1991-id16942":[""],"RS/decretos/1991/dec-34038-1991-id16956":[""],"RS/decretos/1991/dec-34045-1991-id19981":[""],"RS/decretos/1991/dec-34048-1991-id19987":[""],"RS/decretos/1991/dec-34059-1991-id16539":[""],"RS/decretos/1991/dec-34060-1991-id16540":[""],"RS/decretos/1991/dec-34099-1991-id16663":[""],"RS/decretos/1991/dec-34102-1991-id16666":[""],"RS/decretos/1991/dec-34108-1991-id16707":[""],"RS/decretos/1991/dec-34124-1991-id16268":[""],"RS/decretos/1991/dec-34125-1991-id16269":[""],"RS/decretos/1992/dec-34210-1992-id16040":[""],"RS/decretos/1992/dec-34245-1992-id16087":[""],"RS/decretos/1992/dec-34251-1992-id16198":[""],"RS/decretos/1992/dec-34263-1992-id15817":[""],"RS/decretos/1992/dec-34314-1992-id15890":[""],"RS/decretos/1992/dec-34361-1992-id15568":[""],"RS/decretos/1992/dec-34410-1992-id15239":[""],"RS/decretos/1992/dec-34411-1992-id15240":[""],"RS/decretos/1992/dec-34429-1992-id15279":[""],"RS/decretos/1992/dec-34471-1992-id15344":[""],"RS/decretos/1992/dec-34483-1992-id15371":[""],"RS/decretos/1992/dec-34520-1992-id15439":[""],"RS/decretos/1992/dec-34530-1992-id15460":[""],"RS/decretos/1992/dec-34602-1992-id14704":[""],"RS/decretos/1993/dec-34667-1993-id14897":[""],"RS/decretos/1993/dec-34671-1993-id14903":[""],"RS/decretos/1993/dec-34689-1993-id14443":[""],"RS/decretos/1993/dec-34698-1993-id14512":[""],"RS/decretos/1993/dec-34700-1993-id14514":[""],"RS/decretos/1993/dec-34701-1993-id14515":[""],"RS/decretos/1993/dec-34707-1993-id14523":[""],"RS/decretos/1993/dec-34725-1993-id14593":[""],"RS/decretos/1993/dec-34763-1993-id14661":[""],"RS/decretos/1993/dec-34773-1993-id14170":[""],"RS/decretos/1993/dec-34815-1993-id14232":[""],"RS/decretos/1993/dec-34826-1993-id14254":[""],"RS/decretos/1993/dec-34899-1993-id14365":[""],"RS/decretos/1993/dec-34920-1993-id14401":[""],"RS/decretos/1993/dec-34987-1993-id14045":[""],"RS/decretos/1993/dec-34997-1993-id14056":[""],"RS/decretos/1994/dec-35080-1994-id13832":[""],"RS/decretos/1994/dec-35081-1994-id13833":[""],"RS/decretos/1994/dec-35093-1994-id13875":[""],"RS/decretos/1994/dec-35098-1994-id13887":[""],"RS/decretos/1994/dec-35156-1994-id13461":[""],"RS/decretos/1994/dec-35180-1994-id13514":[""],"RS/decretos/1994/dec-35205-1994-id13555":[""],"RS/decretos/1994/dec-35222-1994-id13586":[""],"RS/decretos/1994/dec-35265-1994-id13142":[""],"RS/decretos/1994/dec-35268-1994-id13145":[""]}}
 {"norma":"RS/decretos/2019/dec-54864-2019-id65790","altera":{"RS/decretos/1996/dec-36498-1996-id11169":[]}}
 {"norma":"RS/decretos/2019/dec-54865-2019-id65791","altera":{"RS/decretos/2011/dec-48108-2011-id56250":[]},"acrescenta":{"RS/decretos/2011/dec-48108-2011-id56250":["Art. 8, Parágrafo Único"]}}
 {"norma":"RS/decretos/2019/dec-54876-2019-id65809","altera":{"RS/decretos/2019/dec-54853-2019-id65762":[]}}
@@ -4407,6 +4419,7 @@
 {"norma":"RS/decretos/2020/dec-55010-2020-id66031","revoga":{"RS/decretos/2012/dec-49231-2012-id57867":[""]}}
 {"norma":"RS/decretos/2020/dec-55013-2020-id66034","altera":{"RS/decretos/2013/dec-50832-2013-id59997":[]}}
 {"norma":"RS/decretos/2020/dec-55014-2020-id66035","altera":{"RS/decretos/2019/dec-54932-2019-id65924":["Art. 2, Inciso XLI","Anexo Único"]}}
+{"norma":"RS/decretos/2020/dec-55016-2020-id66037","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2020/dec-55027-2020-id66049","altera":{"RS/decretos/2019/dec-54887-2019-id65842":[]}}
 {"norma":"RS/decretos/2020/dec-55031-2020-id66054","revoga":{"RS/decretos/2018/dec-54414-2018-id65121":[""]}}
 {"norma":"RS/decretos/2020/dec-55032-2020-id66055","altera":{"RS/decretos/2008/dec-45816-2008-id51953":["Art. 2"]}}
@@ -4430,7 +4443,7 @@
 {"norma":"RS/decretos/2020/dec-55130-2020-id66186","altera":{"RS/decretos/2020/dec-55128-2020-id66175":["Art. 2, § 6","Art. 12-A"]}}
 {"norma":"RS/decretos/2020/dec-55134-2020-id66190","revoga":{"RS/decretos/2007/dec-45201-2007-id50898":[""]}}
 {"norma":"RS/decretos/2020/dec-55135-2020-id66191","altera":{"RS/decretos/2020/dec-55128-2020-id66175":["Art. 2, § 9"]}}
-{"norma":"RS/decretos/2020/dec-55136-2020-id66192","altera":{"RS/decretos/2020/dec-55128-2020-id66175":["Art. 2"]}}
+{"norma":"RS/decretos/2020/dec-55136-2020-id66192","altera":{"RS/decretos/2020/dec-55128-2020-id66175":[]}}
 {"norma":"RS/decretos/2020/dec-55141-2020-id66214","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2020/dec-55148-2020-id66221","altera":{"RS/decretos/2014/dec-51803-2014-id61323":["Art. 7-D, Parágrafo Único"]}}
 {"norma":"RS/decretos/2020/dec-55149-2020-id66222","altera":{"RS/decretos/2020/dec-55128-2020-id66175":["Art. 2"]}}
@@ -4461,7 +4474,7 @@
 {"norma":"RS/decretos/2020/dec-55285-2020-id66522","altera":{"RS/decretos/2020/dec-55240-2020-id66393":[]}}
 {"norma":"RS/decretos/2020/dec-55286-2020-id66523","altera":{"RS/decretos/2020/dec-55208-2020-id66299":["Art. 2","Art. 3"]}}
 {"norma":"RS/decretos/2020/dec-55295-2020-id66578","altera":{"RS/decretos/2017/dec-53481-2017-id63771":[]},"acrescenta":{"RS/decretos/2017/dec-53481-2017-id63771":["Art. 16, Inciso III"]}}
-{"norma":"RS/decretos/2020/dec-55296-2020-id66582","revoga":{"RS/decretos/1968/dec-19330-1968-id40320":[""],"RS/decretos/1968/dec-19331-1968-id40321":[""],"RS/decretos/1969/dec-19801-1969-id39453":[""],"RS/decretos/1970/dec-20818-1970-id37791":[""],"RS/decretos/1971/dec-20872-1971-id37890":[""],"RS/decretos/1971/dec-21112-1971-id37273":[""],"RS/decretos/1972/dec-21926-1972-id36374":[""],"RS/decretos/1979/dec-29065-1979-id27305":[""],"RS/decretos/1979/dec-29066-1979-id27306":[""],"RS/decretos/1980/dec-29777-1980-id26358":[""],"RS/decretos/1980/dec-29834-1980-id25921":[""]}}
+{"norma":"RS/decretos/2020/dec-55296-2020-id66582","revoga":{"RS/decretos/1968/dec-19330-1968-id40320":[""],"RS/decretos/1968/dec-19331-1968-id40321":[""],"RS/decretos/1969/dec-19801-1969-id39453":[""],"RS/decretos/1970/dec-20818-1970-id37791":[""],"RS/decretos/1971/dec-20872-1971-id37890":[""],"RS/decretos/1971/dec-21112-1971-id37273":[""],"RS/decretos/1972/dec-21926-1972-id36374":[""],"RS/decretos/1979/dec-29065-1979-id27305":[""],"RS/decretos/1979/dec-29066-1979-id27306":[""],"RS/decretos/1980/dec-29777-1980-id26358":[""],"RS/decretos/1980/dec-29834-1980-id25921":[""],"RS/decretos/1980/dec-29956-1980-id25653":[""],"RS/decretos/1981/dec-30132-1981-id25417":[""],"RS/decretos/1981/dec-30403-1981-id24859":[""],"RS/decretos/1981/dec-30433-1981-id27037":[""],"RS/decretos/1982/dec-30719-1982-id24388":[""],"RS/decretos/1982/dec-30752-1982-id24464":[""],"RS/decretos/1982/dec-30796-1982-id24531":[""],"RS/decretos/1983/dec-31060-1983-id23947":[""],"RS/decretos/1983/dec-31099-1983-id23972":[""],"RS/decretos/1983/dec-31144-1983-id23627":[""],"RS/decretos/1983/dec-31195-1983-id23665":[""],"RS/decretos/1984/dec-31455-1984-id22791":[""],"RS/decretos/1984/dec-31585-1984-id22508":[""],"RS/decretos/1984/dec-31722-1984-id22196":[""],"RS/decretos/1985/dec-31875-1985-id21929":[""],"RS/decretos/1986/dec-32276-1986-id21220":[""],"RS/decretos/1986/dec-32287-1986-id21244":[""],"RS/decretos/1987/dec-32549-1987-id20653":[""],"RS/decretos/1987/dec-32561-1987-id20665":[""],"RS/decretos/1988/dec-32752-1988-id20286":[""],"RS/decretos/1988/dec-32922-1988-id19735":[""],"RS/decretos/1988/dec-32977-1988-id19822":[""],"RS/decretos/1988/dec-32997-1988-id19342":[""],"RS/decretos/1988/dec-33085-1988-id19507":[""],"RS/decretos/1989/dec-33123-1989-id19583":[""],"RS/decretos/1989/dec-33191-1989-id19331":[""],"RS/decretos/1989/dec-33215-1989-id18872":[""],"RS/decretos/1989/dec-33270-1989-id18967":[""],"RS/decretos/1989/dec-33297-1989-id19053":[""],"RS/decretos/1989/dec-33337-1989-id18654":[""],"RS/decretos/1989/dec-33374-1989-id18365":[""],"RS/decretos/1990/dec-33460-1990-id18242":[""],"RS/decretos/1990/dec-33501-1990-id18297":[""],"RS/decretos/1990/dec-33562-1990-id17898":[""],"RS/decretos/1990/dec-33563-1990-id17903":[""],"RS/decretos/1990/dec-33672-1990-id17565":[""],"RS/decretos/1990/dec-33682-1990-id17587":[""],"RS/decretos/1990/dec-33741-1990-id17782":[""],"RS/decretos/1991/dec-33845-1991-id17077":[""],"RS/decretos/1991/dec-33856-1991-id17089":[""],"RS/decretos/1991/dec-33857-1991-id17091":[""],"RS/decretos/1991/dec-33858-1991-id17092":[""],"RS/decretos/1991/dec-33949-1991-id17251":[""],"RS/decretos/1991/dec-33950-1991-id17226":[""],"RS/decretos/1991/dec-33972-1991-id16835":[""],"RS/decretos/1991/dec-33976-1991-id16841":[""],"RS/decretos/1991/dec-34058-1991-id16538":[""],"RS/decretos/1991/dec-34101-1991-id16665":[""],"RS/decretos/1991/dec-34143-1991-id19997":[""],"RS/decretos/1992/dec-34212-1992-id16042":[""],"RS/decretos/1992/dec-34213-1992-id16043":[""],"RS/decretos/1992/dec-34249-1992-id16091":[""],"RS/decretos/1992/dec-34255-1992-id16210":[""],"RS/decretos/1992/dec-34256-1992-id16211":[""],"RS/decretos/1992/dec-34281-1992-id15845":[""],"RS/decretos/1992/dec-34328-1992-id15937":[""],"RS/decretos/1992/dec-34332-1992-id15945":[""],"RS/decretos/1992/dec-34417-1992-id15247":[""],"RS/decretos/1992/dec-34454-1992-id15983":[""],"RS/decretos/1992/dec-34484-1992-id15372":[""],"RS/decretos/1992/dec-34575-1992-id15081":[""],"RS/decretos/1993/dec-34634-1993-id14849":[""],"RS/decretos/1993/dec-34717-1993-id14542":[""],"RS/decretos/1993/dec-34759-1993-id14644":[""],"RS/decretos/1993/dec-34774-1993-id14172":[""],"RS/decretos/1993/dec-34979-1993-id14036":[""],"RS/decretos/1993/dec-35007-1993-id14081":[""],"RS/decretos/1994/dec-35054-1994-id15543":[""],"RS/decretos/1994/dec-35056-1994-id15545":[""],"RS/decretos/1994/dec-35112-1994-id13399":[""],"RS/decretos/1994/dec-35194-1994-id13538":[""],"RS/decretos/1994/dec-35220-1994-id13579":[""]}}
 {"norma":"RS/decretos/2020/dec-55299-2020-id66581","altera":{"RS/decretos/2020/dec-55240-2020-id66393":["Art. 24"]}}
 {"norma":"RS/decretos/2020/dec-55302-2020-id66586","altera":{"RS/decretos/2004/dec-42871-2004-id47267":[]}}
 {"norma":"RS/decretos/2020/dec-55309-2020-id66609","altera":{"RS/decretos/2020/dec-55240-2020-id66393":[]}}
@@ -4512,8 +4525,10 @@
 {"norma":"RS/decretos/2020/dec-55514-2020-id69692","altera":{"RS/decretos/2020/dec-55240-2020-id66393":[]}}
 {"norma":"RS/decretos/2020/dec-55518-2020-id69768","altera":{"RS/decretos/2000/dec-40455-2000-id2866":["Art. 3"]}}
 {"norma":"RS/decretos/2020/dec-55520-2020-id69770","altera":{"RS/decretos/2005/dec-43680-2005-id48452":["Art. 2"]}}
+{"norma":"RS/decretos/2020/dec-55521-2020-id69771","altera":{"RS/decretos/1997/dec-37699-1997-id8068":[]}}
 {"norma":"RS/decretos/2020/dec-55524-2020-id69919","altera":{"RS/decretos/2018/dec-54263-2018-id64939":[]}}
 {"norma":"RS/decretos/2020/dec-55525-2020-id69920","altera":{"RS/decretos/2010/dec-47199-2010-id54128":[]}}
+{"norma":"RS/decretos/2020/dec-55526-2020-id69995","altera":{"RS/decretos/1985/dec-32144-1985-id21458":[]}}
 {"norma":"RS/decretos/2020/dec-55530-2020-id69999","revoga":{"RS/decretos/2018/dec-54374-2018-id65078":[""]}}
 {"norma":"RS/decretos/2020/dec-55533-2020-id70044","altera":{"RS/decretos/1989/dec-33156-1989-id50072":[]}}
 {"norma":"RS/decretos/2020/dec-55537-2020-id70171","altera":{"RS/decretos/2020/dec-55523-2020-id69918":["Anexo I"]}}
@@ -4643,7 +4658,7 @@
 {"norma":"RS/decretos/2021/dec-55971-2021-id71831","revoga":{"RS/decretos/2016/dec-53097-2016-id63162":[""]}}
 {"norma":"RS/decretos/2021/dec-55984-2021-id71849","altera":{"RS/decretos/2019/dec-54567-2019-id65354":["Art. 3"]}}
 {"norma":"RS/decretos/2021/dec-55986-2021-id71851","altera":{"RS/decretos/2020/dec-55647-2020-id71361":[]}}
-{"norma":"RS/decretos/2021/dec-55993-2021-id71869","revoga":{"RS/decretos/1995/dec-35845-1995-id12591":[""],"RS/decretos/2003/dec-42603-2003-id46891":[""],"RS/decretos/2006/dec-44687-2006-id50110":[""],"RS/decretos/2017/dec-53773-2017-id64177":[""],"RS/decretos/2018/dec-54431-2018-id65155":[""]}}
+{"norma":"RS/decretos/2021/dec-55993-2021-id71869","revoga":{"RS/decretos/1995/dec-35845-1995-id12591":[""],"RS/decretos/2003/dec-42603-2003-id46891":[""],"RS/decretos/2006/dec-44687-2006-id50110":[""],"RS/decretos/2017/dec-53773-2017-id64177":[""],"RS/decretos/2018/dec-54431-2018-id65155":[""],"RS/decretos/2006/dec-44684-2006-id50099":[""]}}
 {"norma":"RS/decretos/2021/dec-56014-2021-id71903","altera":{"RS/decretos/2021/dec-55975-2021-id71838":[]},"acrescenta":{"RS/decretos/2021/dec-55975-2021-id71838":["Art. 2, § 3"]}}
 {"norma":"RS/decretos/2021/dec-56025-2021-id71909","altera":{"RS/decretos/2021/dec-55882-2021-id71700":["Anexo Único"]}}
 {"norma":"RS/decretos/2021/dec-56034-2021-id71926","altera":{"RS/decretos/2021/dec-55882-2021-id71700":["Anexo Único"]}}
@@ -5256,7 +5271,7 @@
 {"norma":"RS/decretos/2026/dec-59070-2026-id77532","altera":{"RS/decretos/1998/dec-39116-1998-id5339":[]}}
 {"norma":"RS/decretos/2026/dec-59071-2026-id77533","altera":{"RS/decretos/1999/dec-39637-1999-id4624":[]}}
 {"norma":"RS/decretos/2026/dec-59074-2026-id77536","altera":{"RS/decretos/2026/dec-58979-2026-id77429":["Art. 3, Inciso III"]}}
-{"norma":"RS/decretos/2026/dec-59084-2026-id77558","altera":{"RS/decretos/2026/dec-58597-2026-id76853":[],"RS/leis-complementares/2011/lc-13757-2011-id56366":["Art. 8","Art. 8-A","Art. 8-B","Art. 10"],"RS/leis-complementares/2018/lc-15143-2018-id64555":["Art. 13, Inciso III"]}}
+{"norma":"RS/decretos/2026/dec-59084-2026-id77558","altera":{"RS/decretos/2026/dec-58597-2026-id76853":[]}}
 {"norma":"RS/decretos/2026/dec-59085-2026-id77559","altera":{"RS/decretos/2018/dec-54458-2018-id65183":[]}}
 {"norma":"RS/decretos-lei/1945/dl-947-1945-id56259","altera":{"RS/decretos/1935/dec-5975-1935-id56248":[],"RS/decretos/1939/dec-7858-1939-id60561":["Art. 3","Art. 5"]}}
 {"norma":"RS/decretos-lei/1945/dl-948-1945-id56260","altera":{"RS/decretos/1935/dec-5975-1935-id56248":[]}}
@@ -7558,6 +7573,7 @@
 {"norma":"RS/leis-ordinarias/2023/lei-15946-2023-id73163","altera":{"RS/leis-ordinarias/2019/lei-15326-2019-id65668":["Anexo"]}}
 {"norma":"RS/leis-ordinarias/2023/lei-15947-2023-id73164","altera":{"RS/leis-ordinarias/2010/lei-13467-2010-id54360":[]}}
 {"norma":"RS/leis-ordinarias/2023/lei-15948-2023-id73165","altera":{"RS/leis-ordinarias/2008/lei-13088-2008-id52321":[]}}
+{"norma":"RS/leis-ordinarias/2023/lei-15950-2023-id73177","revoga":{"RS/leis-ordinarias/1955/lei-2721-1955-id53309":[""],"RS/leis-ordinarias/1963/lei-4547-1963-id45641":[""],"RS/leis-ordinarias/1965/lei-4973-1965-id43410":[""],"RS/leis-ordinarias/1965/lei-5016-1965-id43031":[""],"RS/leis-ordinarias/1976/lei-7022-1976-id32064":[""],"RS/leis-ordinarias/1979/lei-7279-1979-id27249":[""],"RS/leis-ordinarias/1980/lei-7439-1980-id25602":["Art. 2","Art. 3"],"RS/leis-ordinarias/1981/lei-7517-1981-id25572":[""],"RS/leis-ordinarias/1981/lei-7544-1981-id25275":[""],"RS/leis-ordinarias/1983/lei-7807-1983-id23662":[""],"RS/leis-ordinarias/1987/lei-8352-1987-id20811":[""],"RS/leis-ordinarias/1987/lei-8480-1987-id20171":[""],"RS/leis-ordinarias/1988/lei-8645-1988-id20099":[""],"RS/leis-ordinarias/1988/lei-8677-1988-id19700":[""],"RS/leis-ordinarias/1988/lei-8692-1988-id19716":[""],"RS/leis-ordinarias/1988/lei-8727-1988-id19355":[""],"RS/leis-ordinarias/1989/lei-8814-1989-id19553":["Art. 1","Art. 2"],"RS/leis-ordinarias/1991/lei-9405-1991-id16623":[""],"RS/leis-ordinarias/1991/lei-9428-1991-id16702":[""],"RS/leis-ordinarias/1993/lei-9843-1993-id14925":[""],"RS/leis-ordinarias/1993/lei-9845-1993-id14438":[""],"RS/leis-ordinarias/1993/lei-9969-1993-id13963":[""],"RS/leis-ordinarias/1994/lei-10118-1994-id13485":[""],"RS/leis-ordinarias/1994/lei-10204-1994-id13286":[""],"RS/leis-ordinarias/1998/lei-11077-1998-id7455":[""],"RS/leis-ordinarias/1998/lei-11300-1998-id5155":[""],"RS/leis-ordinarias/1999/lei-11306-1999-id5170":[""],"RS/leis-ordinarias/1999/lei-11308-1999-id5171":[""],"RS/leis-ordinarias/1999/lei-11361-1999-id4623":[""],"RS/leis-ordinarias/1999/lei-11371-1999-id4224":[""],"RS/leis-ordinarias/1999/lei-11382-1999-id4403":[""],"RS/leis-ordinarias/1999/lei-11384-1999-id4405":[""],"RS/leis-ordinarias/1999/lei-11401-1999-id4146":[""],"RS/leis-ordinarias/2000/lei-11448-2000-id5656":[""],"RS/leis-ordinarias/2000/lei-11449-2000-id5657":[""],"RS/leis-ordinarias/2000/lei-11542-2000-id2394":[""],"RS/leis-ordinarias/2001/lei-11573-2001-id2578":[""],"RS/leis-ordinarias/2001/lei-11575-2001-id46630":[""],"RS/leis-ordinarias/2001/lei-11592-2001-id2209":[""],"RS/leis-ordinarias/2001/lei-11595-2001-id2212":[""],"RS/leis-ordinarias/2001/lei-11625-2001-id2278":[""],"RS/leis-ordinarias/2001/lei-11642-2001-id1868":[""],"RS/leis-ordinarias/2001/lei-11675-2001-id1632":[""],"RS/leis-ordinarias/2001/lei-11676-2001-id1644":[""],"RS/leis-ordinarias/2001/lei-11693-2001-id1302":[""],"RS/leis-ordinarias/2001/lei-11694-2001-id1303":[""],"RS/leis-ordinarias/2002/lei-11717-2002-id1418":[""],"RS/leis-ordinarias/2002/lei-11726-2002-id1437":[""],"RS/leis-ordinarias/2002/lei-11804-2002-id846":[""],"RS/leis-ordinarias/2002/lei-11859-2002-id707":[""],"RS/leis-ordinarias/2003/lei-11887-2003-id329":[""],"RS/leis-ordinarias/2003/lei-11893-2003-id338":[""],"RS/leis-ordinarias/2003/lei-11902-2003-id46341":[""],"RS/leis-ordinarias/2003/lei-11907-2003-id46358":[""],"RS/leis-ordinarias/2003/lei-11929-2003-id46461":["Art. 2"],"RS/leis-ordinarias/2003/lei-11938-2003-id46478":[""],"RS/leis-ordinarias/2003/lei-11949-2003-id46607":[""],"RS/leis-ordinarias/2003/lei-11950-2003-id46660":[""],"RS/leis-ordinarias/2003/lei-11973-2003-id46739":[""],"RS/leis-ordinarias/2003/lei-11981-2003-id46839":[""],"RS/leis-ordinarias/2003/lei-11994-2003-id46893":[""],"RS/leis-ordinarias/2003/lei-11999-2003-id46918":[""],"RS/leis-ordinarias/2003/lei-12000-2003-id46914":[""],"RS/leis-ordinarias/2003/lei-12005-2003-id46941":[""],"RS/leis-ordinarias/2003/lei-12007-2003-id46972":[""],"RS/leis-ordinarias/2003/lei-12009-2003-id46974":[""],"RS/leis-ordinarias/2003/lei-12013-2003-id47044":[""],"RS/leis-ordinarias/2003/lei-12019-2003-id47097":[""],"RS/leis-ordinarias/2003/lei-12048-2003-id47142":[""],"RS/leis-ordinarias/2004/lei-12078-2004-id47532":[""],"RS/leis-ordinarias/2004/lei-12079-2004-id47533":[""],"RS/leis-ordinarias/2004/lei-12096-2004-id47604":[""],"RS/leis-ordinarias/2004/lei-12117-2004-id47761":[""],"RS/leis-ordinarias/2004/lei-12126-2004-id47802":[""],"RS/leis-ordinarias/2004/lei-12169-2004-id48091":[""],"RS/leis-ordinarias/2005/lei-12229-2005-id48292":[""],"RS/leis-ordinarias/2005/lei-12259-2005-id48578":[""],"RS/leis-ordinarias/2005/lei-12278-2005-id48656":[""],"RS/leis-ordinarias/2005/lei-12318-2005-id48913":[""],"RS/leis-ordinarias/2005/lei-12321-2005-id48938":[""],"RS/leis-ordinarias/2005/lei-12322-2005-id48939":[""],"RS/leis-ordinarias/2005/lei-12330-2005-id48992":[""],"RS/leis-ordinarias/2005/lei-12347-2005-id49060":[""],"RS/leis-ordinarias/2005/lei-12365-2005-id49085":[""],"RS/leis-ordinarias/2005/lei-12366-2005-id49086":["Art. 2","Art. 3"],"RS/leis-ordinarias/2005/lei-12367-2005-id49091":[""],"RS/leis-ordinarias/2005/lei-12373-2005-id49133":[""]}}
 {"norma":"RS/leis-ordinarias/2023/lei-15951-2023-id73180","altera":{"RS/leis-ordinarias/2019/lei-15322-2019-id65657":[]}}
 {"norma":"RS/leis-ordinarias/2023/lei-15952-2023-id73181","altera":{"RS/leis-ordinarias/2009/lei-13320-2009-id53569":[]}}
 {"norma":"RS/leis-ordinarias/2023/lei-15960-2023-id73342","altera":{"RS/leis-ordinarias/1974/lei-6672-1974-id34462":[]}}
@@ -7785,7 +7801,7 @@
 {"norma":"RS/leis-ordinarias/2026/lei-16560-2026-id77383","altera":{"RS/leis-ordinarias/1985/lei-8109-1985-id21415":[]}}
 {"norma":"RS/leis-ordinarias/2026/lei-16563-2026-id77402","altera":{"RS/leis-ordinarias/2021/lei-15766-2021-id72286":["Art. 1, Inciso II"]}}
 {"norma":"RS/leis-ordinarias/2026/lei-16564-2026-id77403","altera":{"RS/leis-ordinarias/2008/lei-12903-2008-id51348":[]}}
-{"norma":"RS/leis-ordinarias/2026/lei-16570-2026-id77610","altera":{"RS/leis-ordinarias/2021/lei-15737-2021-id72203":["Anexo II"],"RS/leis-ordinarias/1980/lei-7356-1980-id26547":[]},"revoga":{"RS/leis-ordinarias/1980/lei-7356-1980-id26547":["Art. 147"]}}
+{"norma":"RS/leis-ordinarias/2026/lei-16570-2026-id77610","altera":{"RS/leis-ordinarias/2021/lei-15737-2021-id72203":["Anexo II"],"RS/leis-ordinarias/1980/lei-7356-1980-id26547":[]},"acrescenta":{"RS/leis-ordinarias/1980/lei-7356-1980-id26547":["Art. 249-A","Art. 249-B"]},"revoga":{"RS/leis-ordinarias/1980/lei-7356-1980-id26547":["Art. 147"]}}
 {"norma":"RS/leis-ordinarias/2026/lei-16576-2026-id77616","altera":{"RS/leis-ordinarias/2018/lei-15172-2018-id64647":[]}}
 {"norma":"RS/leis-ordinarias/2026/lei-16580-2026-id77620","altera":{"RS/leis-ordinarias/1998/lei-11173-1998-id6374":[]}}
 {"norma":"RS/leis-ordinarias/2026/lei-16582-2026-id77622","altera":{"RS/leis-ordinarias/2022/lei-15875-2022-id72797":[]}}
@@ -7866,7 +7882,7 @@
 {"norma":"RS/resolucoes/1990/res-2264-1990-id17683","revoga":{"RS/resolucoes/1987/res-2073-1987-id20819":[""]}}
 {"norma":"RS/resolucoes/1990/res-mesa-291-1990-id17806","altera":{"RS/resolucoes/1987/res-mesa-237-1987-id21095":[]}}
 {"norma":"RS/resolucoes/1990/res-mesa-295-1990-id17770","altera":{"RS/resolucoes/1987/res-mesa-237-1987-id21095":[]}}
-{"norma":"RS/resolucoes/1991/res-2284-1991-id20423","altera":{"RS/leis-ordinarias/1981/lei-7478-1981-id25770":["Art. 6"]},"revoga":{"RS/leis-ordinarias/1977/lei-7098-1977-id30319":["Art. 24, Parágrafo Único"],"RS/resolucoes/1989/res-2216-1989-id18362":["Art. 4"]}}
+{"norma":"RS/resolucoes/1991/res-2284-1991-id20423","altera":{"RS/leis-ordinarias/1981/lei-7478-1981-id25770":["Art. 6"]}}
 {"norma":"RS/resolucoes/1991/res-2285-1991-id20425","altera":{"RS/leis-ordinarias/1974/lei-6677-1974-id37480":["Art. 24"]}}
 {"norma":"RS/resolucoes/1991/res-2286-1991-id20426","altera":{"RS/leis-ordinarias/1987/lei-8331-1987-id23749":[]}}
 {"norma":"RS/resolucoes/1991/res-2296-1991-id17219","altera":{"RS/resolucoes/1987/res-2057-1987-id20681":["Art. 1"]},"revoga":{"RS/resolucoes/1990/res-mesa-295-1990-id17770":[""],"RS/resolucoes/1987/res-mesa-241-1987-id21119":[""],"RS/resolucoes/1990/res-mesa-292-1990-id17854":[""]}}
@@ -7889,9 +7905,9 @@
 {"norma":"RS/resolucoes/1992/res-2419-1992-id15365","revoga":{"RS/resolucoes/1988/res-2136-1988-id19409":["Art. 5","Art. 6"]}}
 {"norma":"RS/resolucoes/1992/res-2421-1992-id15367","altera":{"RS/resolucoes/1991/res-2288-1991-id20428":["Art. 232"]}}
 {"norma":"RS/resolucoes/1992/res-2427-1992-id15334","altera":{"RS/resolucoes/1990/res-2250-1990-id17914":["Art. 1, § 4","Art. 1"]}}
-{"norma":"RS/resolucoes/1993/res-2482-1993-id14677","altera":{"RS/resolucoes/1992/res-2399-1992-id15956":["Art. 1","Art. 2","Art. 6"]}}
 {"norma":"RS/resolucoes/1993/res-2512-1993-id14044","altera":{"RS/resolucoes/1992/res-2399-1992-id15956":["Art. 1"]}}
 {"norma":"RS/resolucoes/1993/res-2513-1993-id14058","altera":{"RS/resolucoes/1991/res-2288-1991-id20428":["Art. 152"]}}
+{"norma":"RS/resolucoes/1993/res-2514-1993-id14059","altera":{"RS/resolucoes/1991/res-2288-1991-id20428":["Art. 280"]}}
 {"norma":"RS/resolucoes/1993/res-2515-1993-id14079","altera":{"RS/leis-ordinarias/1977/lei-7098-1977-id30319":["Art. 23"]}}
 {"norma":"RS/resolucoes/1993/res-mesa-322-1993-id14299","altera":{"RS/resolucoes/1993/res-mesa-318-1993-id14211":[]}}
 {"norma":"RS/resolucoes/1993/res-mesa-323-1993-id14357","altera":{"RS/resolucoes/1993/res-mesa-321-1993-id14298":["Art. 3"]}}
@@ -7993,6 +8009,7 @@
 {"norma":"RS/resolucoes/2004/res-mesa-616-2004-id47945","altera":{"RS/resolucoes/2002/res-mesa-460-2002-id1043":[]}}
 {"norma":"RS/resolucoes/2004/res-mesa-624-2004-id48142","altera":{"RS/resolucoes/2001/res-mesa-416-2001-id2171":[]}}
 {"norma":"RS/resolucoes/2005/res-2936-2005-id48581","altera":{"RS/resolucoes/2003/res-2888-2003-id46658":["Art. 3"]}}
+{"norma":"RS/resolucoes/2005/res-2939-2005-id48786","revoga":{"RS/resolucoes/2003/res-2888-2003-id46658":[""],"RS/resolucoes/2005/res-2936-2005-id48581":[""]}}
 {"norma":"RS/resolucoes/2005/res-2953-2005-id49148","revoga":{"RS/resolucoes/2004/res-2932-2004-id48221":[""]}}
 {"norma":"RS/resolucoes/2005/res-2957-2005-id49216","altera":{"RS/resolucoes/1999/res-2766-1999-id4430":["Art. 3, Parágrafo Único"],"RS/resolucoes/2002/res-2868-2002-id811":[]}}
 {"norma":"RS/resolucoes/2005/res-2958-2005-id49217","altera":{"RS/resolucoes/1991/res-2288-1991-id20428":[]}}
@@ -8155,6 +8172,7 @@
 {"norma":"RS/resolucoes/2014/res-3123-2014-id61132","altera":{"RS/resolucoes/1999/res-2771-1999-id4201":[],"RS/resolucoes/2008/res-3030-2008-id52371":[]},"revoga":{"RS/resolucoes/2005/res-2937-2005-id48582":[""]}}
 {"norma":"RS/resolucoes/2014/res-3124-2014-id61276","altera":{"RS/resolucoes/1991/res-2288-1991-id20428":["Art. 56"]}}
 {"norma":"RS/resolucoes/2014/res-3126-2014-id61328","altera":{"RS/resolucoes/1991/res-2288-1991-id20428":["Art. 50, Inciso IX","Art. 56, Inciso IX"]}}
+{"norma":"RS/resolucoes/2014/res-3130-2014-id61739","altera":{"RS/resolucoes/2002/res-2872-2002-id857":["Anexo Único"]}}
 {"norma":"RS/resolucoes/2014/res-3131-2014-id61809","altera":{"RS/resolucoes/1991/res-2288-1991-id20428":[]}}
 {"norma":"RS/resolucoes/2014/res-mesa-1248-2014-id60564","altera":{"RS/resolucoes/2001/res-mesa-451-2001-id1364":[]}}
 {"norma":"RS/resolucoes/2014/res-mesa-1252-2014-id60580","altera":{"RS/resolucoes/2011/res-mesa-1093-2011-id57135":[]}}
@@ -8243,7 +8261,7 @@
 {"norma":"RS/resolucoes/2018/res-mesa-1587-2018-id65133","altera":{"RS/resolucoes/2001/res-mesa-451-2001-id1364":[]}}
 {"norma":"RS/resolucoes/2019/res-3193-2019-id65352","altera":{"RS/resolucoes/2002/res-2872-2002-id857":[]}}
 {"norma":"RS/resolucoes/2019/res-3194-2019-id65353","altera":{"RS/resolucoes/2013/res-3104-2013-id59136":[]},"revoga":{"RS/resolucoes/2013/res-3104-2013-id59136":["Art. 1"]}}
-{"norma":"RS/resolucoes/2019/res-3200-2019-id65712","altera":{"RS/resolucoes/1997/res-2703-1997-id8309":[]}}
+{"norma":"RS/resolucoes/2019/res-3200-2019-id65712","altera":{"RS/resolucoes/1997/res-2703-1997-id8309":[]},"revoga":{"RS/resolucoes/1997/res-2703-1997-id8309":["Art. 3-A"],"RS/resolucoes/2013/res-3111-2013-id59917":["Art. 1, Inciso II"],"RS/resolucoes/2015/res-3132-2015-id61954":[""]}}
 {"norma":"RS/resolucoes/2019/res-3201-2019-id65797","altera":{"RS/resolucoes/1997/res-2708-1997-id8034":[]}}
 {"norma":"RS/resolucoes/2019/res-mesa-1595-2019-id65272","altera":{"RS/resolucoes/2001/res-mesa-451-2001-id1364":[]}}
 {"norma":"RS/resolucoes/2019/res-mesa-1596-2019-id65287","altera":{"RS/resolucoes/2016/res-mesa-1415-2016-id63226":[]}}
