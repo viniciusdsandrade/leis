@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO mARIO OFICIAL NESTA DATA .tl.:.) . .0.4.\_-1\_.0.6- EM:..•. Cas a Civil do Gov ernador ESTADO DA PARAÍBA
-
-LEI N° 7.980 ,DE 10 DE ABRIL DE 2006
+LEI Nº 7.980, DE 10 DE ABRIL DE 2006.
 
 Concede Título de Cidadão Paraibano ao Publicitário Jurandir Pínteiro de Miranda e dá outras providências.
 

@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10923"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10923/10923_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.850, de 06 de julho de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. paw os d~v jn os fins . ['I"":.';é ' '- L EI f .:') ,· r u .bl ·, ............. '.- , ".',.., :.. 1 1 {\ t 'I 0 0 , O+- . Nt;,sIO D ~lt r~ \_\_ ...D..L ...... .. ~ . W('0 I~ J.M" ' ,// \_\_\_\_ V-~1fZ:... ,·-f."'~'·~ f ·O"><J\7\ .. Gafóndl' r..X'1C\J :I'HI t· ' " '::.) "":. ';- ': -:; ' . LO[llsJBç....~o di) CH$;) Civi l d ') (,o't'ernél"t)·
+LEI Nº 9.850, DE 06 DE JULHO DE 2012.
 
-ESTADO DA PARAíBA
-
-LEI NU 9 . 850 , DE 06 DE JULHO DE 2012 AUTORIA: DEPUTADA OLENKA MARANHÃO
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
 Institui o Dia da Associação Internacional de Lions Clube.
 

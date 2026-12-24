@@ -10,14 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9553"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9553/9553_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.099, de 07 de maio de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devIdos- i~m.", -;, .. ,,- LE::I foi publicada no DOE, n0st8 Da~8 ~ql c "r , ""'..s2\..--
+LEI Nº 9.099, DE 07 DE MAIO DE 2010.
 
-LEI N° 9.099 ,DE 07 D ,eré,. !;l,.cutiv. DIl!~l6de A.to" AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR Lec"slaçãO Ga Casa Civil do "ov.".".do'
+AUTORIA: DEPUTADO TRÓCOLLI JÚNIOR
 
 Reconhece de Utilidade Pública a Igreja Evangélica Assembléia de Deus Ministério Estrela da Manhã, localizada na Cidade Verde, Mangabeira VIII, no Município de João Pessoa, neste Estado.
 

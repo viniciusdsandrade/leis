@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8387"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8387/8387_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.164, de 05 de janeiro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA ~: \_ ç-\* ,\_\_ \_ Qf..\_.~ ···º~-- Çttu C\vU do Gov er nador V:h, ESTADO DA PARAÍBA
-
-LEI No :a. l64 ,DE 05 DE JANEIRO DE2007
+LEI Nº 8.164, DE 05 DE JANEIRO DE 2007.
 
 Denomina de Francisco Velton Braga a PB-034, que liga o municfpio de Alhandra à BR- 101/ Mata Redonda.
 

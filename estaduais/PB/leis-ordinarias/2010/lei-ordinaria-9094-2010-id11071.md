@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,para os davidos fins, que esta
+LEI Nº 9.094, DE 07 DE MAIO DE 2010.
 
-LEI fOI publicada no DOE, Na". D."". ",J1~j7Q ?\_\_ .!2QJi.l . .\(,) I \_' IJ\ 0\ ...-r '-' {7I.. Ge\_r~ncla Executiva de Registro de Atos '"", L.~lslaçAo da Casa Civil do Governador e EST}\J)() DA PARAÍBA
-
-LEI N° 9.094 , DE 07 DE MAIO DE 2010 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza a abertura de Crédito Especial a Secretaria de Estado elas Finanças, e dá outras providências.
 

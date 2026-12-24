@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/15376"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2022/15376/15376_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 175, de 02 de maio de 2022
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cert\_ T\CQ, para Ü Q(:,'/hJ I l:j Ili I l\Ut; ç: ;:i t c
+LEI COMPLEMENTAR Nº 175, DE 02 DE MAIO DE 2022.
 
-LEl COtJPLEMElH/!,K foi publicada nc º(%Qata \03~/Jli.j~ 9~ Gerência Executiva de Registro de Atos e ESTADO DA PARAÍBA Ltt0i~lp,Cb,Q da Casa Civil do Governado·
-
-LEI COMPLEMENTAR Nº -4115 DE Q:l, DE JU°Nt1.U DE 2022. AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA
+AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA
 
 Dispõe sobre o Quadro de Pessoal, Institui o Plano de Cargos, Carreira e Remuneração dos Servidores da Defensoria Pública do Estado da Paraíba, previsto no artigo 253 da Lei Complementar Estadual nº 104, de 23 de maio de 2012, acrescentada pela Lei Complementar Estadual nº 169, de 28 de dezembro de 2021 e dá outras providências.
 

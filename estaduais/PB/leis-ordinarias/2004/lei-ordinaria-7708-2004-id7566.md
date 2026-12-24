@@ -10,18 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7566"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7566/7566_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.708, de 22 de dezembro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-- PUBLICADO NO .' NEs7·11 D.ARIO OF/ClAL ·~DATA ,Em,~ 1~ GAaw 11~ /~
-
-• taG.1Vll-OoGru, - ' . '·"''ERNAl:ài1r; ··d·
-
-ESTADO DA PARAÍBA
-
-LEI N° 7. 1os 'DE 22 DE DEZEMBRO DE2004
+LEI Nº 7.708, DE 22 DE DEZEMBRO DE 2004.
 
 Declara de Utilidade Pública o Grupo Especializado em Tecnologia e Extensão Comunitária - GETEC, do Municipio de João Pessoa, neste Estado.
 

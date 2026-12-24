@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11236"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11236/11236_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.151, de 10 de junho de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Gertlfico . para OS dev idos [in ". que es(" LE I foi publicada no DOE , ~ esla Data
+LEI Nº 9.151, DE 10 DE JUNHO DE 2010.
 
-,. . ~~,. ·i/[~~7tas. (c,2{J/o.\_ " cr. ; Á-'\c..::.~ .. . 'A \_ \_ \_ o
-
-. .' ··~. . ;Br6 nc: a E )(~IV~. da Rp.gistre: do: N (\':-, f-
-
-LEI N° 9.151 , DE 10 DE JUNHO • AUTORIA: DEPUTADO LEONARDO GADELHA 7. I A()Ic;l tJç~() da Ca sa Clvií ar:: \;;I)V0ri1 i).:.! '~ ·
-
-DE 2010
+AUTORIA: DEPUTADO LEONARDO GADELHA
 
 Dá preferência aos imóveis tombados pelo Patrimônio Histórico nos contratos de aluguel realizados pela administração pública.
 

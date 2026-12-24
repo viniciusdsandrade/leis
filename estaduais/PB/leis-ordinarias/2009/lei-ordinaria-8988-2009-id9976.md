@@ -10,20 +10,15 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/9976"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9976/9976_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.988, de 11 de dezembro de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qUE.: esta
+LEI Nº 8.988, DE 11 DE DEZEMBRO DE 2009.
 
-:.- . . Z12 " .~. I.\_EI foí Pub!jc~da no DOE. neste Data ~c~ PL=1Gi. l=~;':·S.f;
-
-&J I"!.
-
-.," . ;-.;prencia \_Executiva de Registro d'e Atos;- ~ L ~,j'sl<3çao da Casa Civil do Governador
-
-LEI N".8. 988 DE 11 DE DEZEMBRO IlE 2009 AUTORIA: DEPUTADO NIVALDO MANOEL
+AUTORIA: DEPUTADO NIVALDO MANOEL
 
 Dispõe sobre o "Selo Empresa Solidária Com a Vida"' e dá outras providências.
 

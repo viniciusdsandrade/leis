@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OfiCIAL NESTA DATA EM:...3~\_~/.tJ.-á- Cas a Civil do Govern ador ESTADO DA PARAÍBA
-
-LEIN' 8 . 007 ,DE 29 DE MAIO DE 2006
+LEI Nº 8.007, DE 29 DE MAIO DE 2006.
 
 Concede o Título de Cidadão Paraibano ao Vereador Edivaldo Estima e dá outras providências.
 

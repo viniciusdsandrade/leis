@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9507"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9507/9507_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.069, de 30 de março de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qU€I e,;;ta LE
+LEI Nº 9.069, DE 30 DE MARÇO DE 2010.
 
-FSTADO DA PARAÍBA Gerência Execuüvade Registro de Atos e • LeQI:,Iaç:lo da Casa Civi! d0 Govemado' ASSEMBLEIA LEGISLATIVA Ca..'Ul N. P.pitác:io Pessoa
-
-LEI N" 9.fi69. DE lO DE MA,RÇO DE 1010. AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
+AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
 
 Reajusta vencimentos dos cargos efetivos e comissionados do Quadro de Servidores Auxiliares do Ministério Público. e dá outras providências.
 

@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10863"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10863/10863_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.866, de 13 de julho de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, rFlr~ os devidos fins, qlJe!!S';)
+LEI Nº 9.866, DE 13 DE JULHO DE 2012.
 
-LEI fel ;.1ublic ada n l" , !-\i'
-
-N O"', [7A~q ~1- .r .?O1Q.. --1(d?,.J.1\_Q.\ \_ Y g \_.".. ~-'l Gerência Executiva dd Haglstfó jl;l .'~I.::.. v Legislação da Casa Civll do Governador
-
-\* ESTADO DA PARAlsA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.866 DEJ3DE JULHO DE 2012 AUTORIA: DEPUTADO CAIO ROBERTO
+AUTORIA: DEPUTADO CAIO ROBERTO
 
 Dispõe sobre a proibiçiio de cohrança de taxa referente a documentos escolares nas escolas e faculdades privadas no Estado da Paraíba .
 

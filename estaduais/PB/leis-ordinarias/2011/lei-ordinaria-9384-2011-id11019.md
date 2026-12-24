@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11019"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/11019/11019_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.384, de 15 de junho de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cartifico. para os deviáos lins. qll~~~~a
+LEI Nº 9.384, DE 15 DE JUNHO DE 2011.
 
-LEI foi publicada nO O "." , !..J2E.:.-JU-- ~>i I QJ1 ( , ----09.- ("
-
-S J~l utlva de Regi'Jtro de Atos e Gerfmcla EXdOC a Civil do Governador C Legls1açAO a as ESTADO DA PAIlAlBA ASSD.l:BJ.ilA LItGlSLATIV A CasO' tk EpildcitJ PUJ04
-
-LEI N°g .384, DE 15 DE JUNHO DE 2011 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera a Lei nO 9.339, de 30 de março de 2011, qne dispõe sobre a dispensa on a redução de juros, multas e atualização monetária, bem como sobre a concessão de parcelamento de débito fiscal, relacionados com o ICMS.
 

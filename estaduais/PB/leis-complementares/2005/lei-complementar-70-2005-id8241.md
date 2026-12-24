@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/8241"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8241/8241_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 70, de 09 de dezembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA \_J.Q../..J~/ Q5 EM: .. Casa Civil· do Governa~
-
-\* ESTADO DA PARAÍBA
-
-LEICOMPLEMENTARNº 70 ,DE 09 DE DEZEMBRO DE2005
+LEI COMPLEMENTAR Nº 70, DE 09 DE DEZEMBRO DE 2005.
 
 Disciplina a escolha do Defensor Público-Geral, do Defensor Público- Geral Adjunto e do Corregedor Geral da Defensoria Pública no Estado da Paraíba, em observância ao disposto na Lei Complementar Federal nº 80, de 12 de janeiro de 1994.
 

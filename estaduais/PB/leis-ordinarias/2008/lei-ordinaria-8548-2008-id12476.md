@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos ins, qui: este
-
-LEI foi publicada no DOE, neste Data 21/ 05/0
-
-Gerência Executiva de Registro de Atos e
-
-|  | ESTADO DA PARAÍBA |  |  |  | Legislação da Casa Civil do Governane |
-|---|---|---|---|---|---|
-| LEI N° 8.548 | , DE | 20 | DE | MAIO | DE 2008 |
+LEI Nº 8.548, DE 20 DE MAIO DE 2008.
 
 Reconhece de Utilidade Pública Estadual a Fundação Assistencial Mãe Aninha de Albuquerque - FAMAA, localizada na cidade de Cajazeiras, neste Estado, e dá outras providências.
 

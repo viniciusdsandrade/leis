@@ -10,6 +10,7 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11526"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2013/11526/11526_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 121, de 06 de dezembro de 2013
 

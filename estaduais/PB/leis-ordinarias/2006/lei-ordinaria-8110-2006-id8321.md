@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8321"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8321/8321_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.110, de 11 de dezembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIAqiO OFICIAL NESTA DATA Jt:\_ \_ , IPJ oP EM: \_\_ Cós a C i vi! d"a'Governa dor
-
-ESTADO DA PARAÍBA
-
-LEI No a.110 ,DE 11 DE DEZEMBRO DE 2006
+LEI Nº 8.110, DE 11 DE DEZEMBRO DE 2006.
 
 Reconhece de Utilidade Pública Estadual a Fundação Vale do Piranhas - FUMVAP, localizada na cidade de São Bento - PB, e dá outras providências.
 

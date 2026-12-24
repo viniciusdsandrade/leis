@@ -15,14 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-,ertifico, para os devidos fins, 4 \* --13 =, nesta Dat:
-
-129/040 0000E, nesta Data -/OX
-
-|  |  |  |  | ESTADO DA PARAÍBA | Prência Executiva de Registro de Atos n |
-|---|---|---|---|---|---|
-|  |  |  |  |  | Leslacão de Caso Civit do Governaco |
-| LEI N° | 8.670 | , DE | 25 | DE SETEMBRO | DE 2008 |
+LEI Nº 8.670, DE 25 DE SETEMBRO DE 2008.
 
 Reconhece de Utilidade Pública Estadual o Lar Doce Aconchego, localizado no município de Campina Grande, neste Estado.
 

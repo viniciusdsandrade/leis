@@ -10,22 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/12371"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/12371/12371_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.914, de 06 de outubro de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos !\ns. quê €l~l",
+LEI Nº 8.914, DE 06 DE OUTUBRO DE 2009.
 
-LEI foi publicada no DOE. nesta Data
-
--(lJi d~ =-VIi,. JJtLJ \_lI."fc1,...l l l .f;' \_ ' v'D!< .. • <~ , Gerência Executiva de Registro de At·:" e ~-, Lears1ação da Casa Civil do Governado!
-
-.~
-
-ESTADO DA PARAlBA
-
-LEI N° 8 . 914 DE 06 DE OUTUllno DE 2009. AUTORIA : DEPUTADO JOÃO HENRIQUE
+AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Reconhece de Utilidade .Pública o Centro Esportivo José Cândido, localizado no Município de Sapé, neste Estado.
 

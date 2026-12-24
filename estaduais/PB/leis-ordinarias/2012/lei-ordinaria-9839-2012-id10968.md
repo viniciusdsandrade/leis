@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10968"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10968/10968_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.839, de 06 de julho de 2012
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEl foi publicada no DOE. Nosa Da12 08 1 07/2012 era nicia Sá Gerência Executiva de Registro de Atos o Legislação da Casa Civil do Governador 5
-
-ESTADO DA PARAÍBA
-
-LEI N° 06 DE JULHO DE 2012
+LEI Nº 9.839, DE 06 DE JULHO DE 2012.
 
 AUTORIA: DEPUTADO CAIO ROBERTO
 

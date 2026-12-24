@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEl foi publicada no
-
-|  |  | Nesta Da13 24/08 10. |
-|---|---|---|
-|  |  | GereRia Exacutiva de Regisiro vc m..• |
-|  |  | Legislação da Casa Civil do Governadoi |
-| LEI N" 9.213 , DE 23 | DE AGOSTO | DE 2010 |
+LEI Nº 9.213, DE 23 DE AGOSTO DE 2010.
 
 AUTORIA: DEPUTADO ZENÓBIO TOSCANO
 

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico para os devidos in Boe esta
-
-Gerência Executiva de Registro de Atos o
-
-| Leanação da Casa Civi do Governador | ESTADO DA PARAÍBA |  |  |
-|---|---|---|---|
-| LEI N° 8.703 | , DE 27 DE | NOVEMBRO | DE 2008 |
+LEI Nº 8.703, DE 27 DE NOVEMBRO DE 2008.
 
 Dispõe sobre alteração da Lei n° 7.956, de 05 de abril de 2006, e dá outras providências.
 

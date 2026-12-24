@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, pnrÇ ú~ fk vi do!l fjos., ',{uü ~!-; t~ 1. E I fll': r·. ::;:" "': 1:,' no D ü i: r/e';!o L' ... . . Q'f.. .'.UL ..2(:1:1 liõi'~ib.)V}C;: .di'!~'i{S': ;i:«;~\;;: r. i.cg i~!~!,;[: ~: . ,I . :,.: :, ': .:,Ii: ~ .. ~;'f ~11;· !.t;?i''::''
+LEI Nº 9.947, DE 27 DE DEZEMBRO DE 2012.
 
-ESTADO DA PARAÍBA
-
-LEI N° 9 . 947 , DE 27 DE DEZEMI3HO DE 2012 AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
+AUTORIA: MINISTÉRIO PÚBLICO DO ESTADO
 
 Modifica dispositivo da Lei Estadual n° 5.508 de 21 de novembro de 1991.
 

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OftCW NESTA DATA . Em,.i:JR.1..JJL 1.!il
-
-\* GABINE!EJll\IJLCO GOVERNA?!J\_\_
-
-ESTADO DA PA.RAÍBA
-
-LEI N" 7. 687 ,DE 21 DE DEZEMBRO DE 2004
+LEI Nº 7.687, DE 21 DE DEZEMBRO DE 2004.
 
 Autoriza a abertura de Crédito Suplementar ao DETRAN e dá outras providências.
 

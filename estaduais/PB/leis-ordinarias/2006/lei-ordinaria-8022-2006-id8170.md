@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8170"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8170/8170_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.022, de 12 de junho de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--PUBLICADO NO DIA~IO O~H~IAb. NESTA DATA EM:... J .3.J. . .O~. 06\_ Casa Civil do ~'l§ffiai!J§t
-
-ESTADO DA PARAÍBA
-
-LEI Nº a.022 ,DE 12 DE JUNHO DE2006
+LEI Nº 8.022, DE 12 DE JUNHO DE 2006.
 
 Reconhece de Utilidade Pública Estadual o Centro de Ação Cultural - CENTRAC e dá outras providências.
 

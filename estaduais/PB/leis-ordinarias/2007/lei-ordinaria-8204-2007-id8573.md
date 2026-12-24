@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8573"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8573/8573_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.204, de 12 de abril de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-t:: ::r~lfícc. para os devk!J1<i>~lflti$Ll i!WO I~~~I LEJ foi publicada no 0016Jlr!l~~ta iP~~~ I 3 C> o Gerência Executiva de ~lstt(j, ~e ~MO~ I.P.~1sla ç~o da Casa Ci i
-
-ESTADO DA PARAÍBA
-
-LEI No a . 204 ,DE 12 DE ABRI L DE 2007
+LEI Nº 8.204, DE 12 DE ABRIL DE 2007.
 
 Denomina a Escola Estadual de Ensino Fundamental do Povoado de Pedro Velho de Professora Elzira Gomes de Medeiros, no Município de Aroeiras - PB.
 

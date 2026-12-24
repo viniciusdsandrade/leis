@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA Ó EM: ..... 6. .\_I ...:;r. .\_1Q ....- Casa Civil do Gov ernador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.044 ,DE 05 DE JULHO DE 2006
+LEI Nº 8.044, DE 05 DE JULHO DE 2006.
 
 Concede Título de Cidadão Paraibano ao Senhor Marilo Costa.
 

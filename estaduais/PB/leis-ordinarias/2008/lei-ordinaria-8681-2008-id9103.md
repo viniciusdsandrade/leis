@@ -15,14 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Curtico. para os devidos fins, que esta O foi publicada na DOE, nesta Data 061
-
-|  |  | ESTADO DA PARAÍBA Gerênca Executiva de Registro de Alos e |
-|---|---|---|
-|  |  | Legislação da Casa Civil do Governador |
-|  |  | ASSEMBLÉIA LEGISLATIVA |
-|  |  | "Casa de Epitácio Pessoa" |
-| LEI N° | 8.681 | , DE 04 DE NOVMBRO DE 2008 |
+LEI Nº 8.681, DE 04 DE NOVEMBRO DE 2008.
 
 Altera os Anexos I, Il e Ill da Lei n° 7.419, de 15 de outubro de 2003, alterada pela Lei n° 8.555, de 04 de junho de 2008.
 

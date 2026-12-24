@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA
-
-ru. . .-l..~.-/ . . EM: ... ../tf:d.\_d.- Casa Civil do Gove~or ·
-
-LEI No -8.148 ,DE 05 DE JANEIRO DE2007
+LEI Nº 8.148, DE 05 DE JANEIRO DE 2007.
 
 Fixa , o limite entre os municfpios de Agua Branca e Imaculada e dá outras providências.
 

@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIAHIO OFICIAL NESTA DATA EM:. ..... ft~..1 ..........ÍÍ.! o~ Casa Civil do Gov;·r·ii~-i!ãr {/;rtO'\.
-
-ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLA TIVA "Casa de Epitácio Pessoa"
-
-LEI Nº 7.869 DE 24 DENOVEMBRODE 2005
+LEI Nº 7.869, DE 24 DE NOVEMBRO DE 2005.
 
 Altera dispositivos da Lei nº 7.694, de 22 de dezembro de 2004, e dá outras providências.
 

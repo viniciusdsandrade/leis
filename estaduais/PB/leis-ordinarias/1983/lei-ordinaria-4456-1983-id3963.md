@@ -10,14 +10,15 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/3963"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1983/3963/3963_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 4.456, de 18 de março de 1983
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEl foi publicada no DOE, NestaData, 15 1 03 : 1983 Vera dúvia cá GOVERNO DA PARAIBA Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador , de 18 de
+LEI Nº 4.456, DE 18 DE MARÇO DE 1983.
 
-LEI N.° 4,456 de 19 83 março Dispõe sobre a criação da Secretaria de Recursos ¡li- dricos e dã outras providen - cias.
+Dispõe sobre a criação da Secretaria de Recursos ¡li- dricos e dã outras providen - cias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

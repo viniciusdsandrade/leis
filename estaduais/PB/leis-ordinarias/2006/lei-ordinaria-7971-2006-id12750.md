@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12750"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/12750/12750_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.971, de 06 de abril de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIAR10 ORelAI.. NESTA DATA ~u~ • •• w: ...t:. . . .j .4. . . . . ./)i2... Cbs a Civil do Governador \_1 . ' ~~f ' '-l ~. t~ ' ~-4t ~'. ' .. -' .... ..... . -:.
-
-LEI N° 7.971 ,DE 06 DE abri 1 DE 2006
+LEI Nº 7.971, DE 06 DE ABRIL DE 2006.
 
 Autoriza remanejamento parcial de dotações orçamentárias para suplementação de despesas de Unidades dos Orçamentos Fiscal e da Seguridade Social e dá outras providências.
 

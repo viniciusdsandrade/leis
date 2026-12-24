@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA Em, cf2.?J /~ /\_d/\_ GABINETE CIVILQO GOVERNADO~
-
-LEI Nº 7. 694 'DE 22 DE DEZEMBRO DE 2004.
+LEI Nº 7.694, DE 22 DE DEZEMBRO DE 2004.
 
 Institui, no âmbito da Administração Pública Estadual, o Registro dos Mestres das Artes - Canhoto da Paraíba (REMA- PB) e dá outras providências.
 

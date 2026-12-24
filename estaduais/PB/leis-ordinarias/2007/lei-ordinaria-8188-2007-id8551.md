@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8551"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8551/8551_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.188, de 16 de março de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA EM· {\_"1 • i1I ·-Cl\_\_.-:t. ··-- -CT.:- Casa . ,\_\_\_; -~T- r , "'1..\_ -. IV do Gove~
-
-ESTADO DA PARAÍBA
-
-LEI~ B. UJB , DE t6 DE MARÇO DE 2007
+LEI Nº 8.188, DE 16 DE MARÇO DE 2007.
 
 Dispõe sobre a marca in~titucional do Governo do Estado da Parafba e dá outras providências.
 

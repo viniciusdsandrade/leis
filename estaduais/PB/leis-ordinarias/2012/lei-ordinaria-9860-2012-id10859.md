@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10859"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10859/10859_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.860, de 13 de julho de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certific o, para os dovldos fins, '.l"P o· , ~ L. E I f o i publi cada n .:. I',' ~I ,,·; '" YC'" \_,13; () 3" J ·01 ;L ...\_.k.:::,,[": ~l9cQ,\_ .•M ""9.>..5'o( . G l:ró~IICi d u l iv u (.~ !;:d~J hl r'.: dI .J LoOit: I;'J/; ào.:1 d a C iJ bG C ivi l do GO,/f!;rn:.:idv(
+LEI Nº 9.860, DE 13 DE JULHO DE 2012.
 
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.860 DE.i3JULBO DE 2012 AUTORIA: DEPUTADO JANDUHY CARNEIRO
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Altera a Lei n° 9.534, de 30 de novembro de 2011, que dispõe sobre direitos e obrigações das entidades filantrópicas e empresas concessionárias de serviços públicos, e dá outras providências.
 

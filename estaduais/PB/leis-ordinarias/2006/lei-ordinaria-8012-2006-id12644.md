@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12644"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/12644/12644_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.012, de 29 de maio de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO mARIO OFICIAL NESTA DATA EM:..8. 0-, 6 d)á... Casa Civil do Goverllador
-
-ESTADO DA PARAÍBA
-
-LEI N" 8.0 12 , DE 29 DE tllAIO DE 2006
+LEI Nº 8.012, DE 29 DE MAIO DE 2006.
 
 Concede Titulo de Cidadão Paraibano ao Senhor Daniel Nu nes da Silva e dá outras providências.
 

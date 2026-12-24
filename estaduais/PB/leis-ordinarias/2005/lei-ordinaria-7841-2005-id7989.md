@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÀRIO OFICIAL
-
-\* NEST~DATA EM\_çj\_L/ \\ /~ .
-
-• GABINETE CIVIL DO GOVERNAD~
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7. 841 ' DE 31 DE OUTUBRO DE2005
+LEI Nº 7.841, DE 31 DE OUTUBRO DE 2005.
 
 Concede Título de Cidadão Paraibano ao Vice-Almirante Luiz Augusto Correia e dá outras providências.
 

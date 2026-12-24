@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9059"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9059/9059_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.631, de 31 de julho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cerfifico. para os devidos fins. que esta
-
-LEI foi publicada no DOE. nesta Data
-
-=O 'JtilJ~il!ie.. Se.,,-- Ger~n~l;? Exaçuliva de Registro de Atos o Lcqislac:.:!\o d?: Casa CII/II do Go\:crmldor
-
-LE I N° 8.6 3 1 ,DE 3] DE JUL1:-IO DE 2008
+LEI Nº 8.631, DE 31 DE JULHO DE 2008.
 
 Autoriza o Poder Executivo a instituir a Fundação Senador Ruy Carneil'o e dá outras providências.
 

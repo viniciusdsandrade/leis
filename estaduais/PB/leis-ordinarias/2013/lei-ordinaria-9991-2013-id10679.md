@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10679"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2013/10679/10679_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.991, de 22 de maio de 2013
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C^co, para (jsdev^osfínMué esta Ceft\flco, para os devidos I\n~ . que esi.a LL6 E IHoi publicada no foi publiçada no O O DOE,E. <, (l1;, , 0<) cA. Nesta Oatar-rr 2 ,^ ' "^T>
+LEI Nº 9.991, DE 22 DE MAIO DE 2013.
 
-?L^stóçio ciaGm Civil do Govorn.dor e LeglslaçOO da Cata Civil dO Gaveft1'
-
-ESTADO DA DA PARAÍBA PARAÍBA
-
-LEIN° N° 9.991 ,DE 22 DE maio MAI O DE 2013. AUTORIA: DEPUTADO JUTAY JUTAY MENESES
+AUTORIA: DEPUTADO JUTAY JUTAY MENESES
 
 Institui oo ano de 2013 como Ano Estadual da Juventude.
 

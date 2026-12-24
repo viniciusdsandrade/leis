@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~E}. foiApublicada no DOE, nesta Data ~~...,.,J;fl~,r. r ,4~~~~~~ ~~~ Ci53 •• ·• :~: ·.<:1(::: ;:.\. >:'!..;t;,,..,~ d(; Eogistm de Atos o Lc;; ·: · .: ; ·. · :.' '} C3~::.: Civ;i do Governador ESTADO DA PARAÍBA
-
-LEI No 8.488 , DE 03 DE MARÇO DE 2008
+LEI Nº 8.488, DE 03 DE MARÇO DE 2008.
 
 Dispõe sobre o pagamento de jetom aos membros das Turmas Recursais dos Juizados Especiais do Estado da Paraíba e dá outras providências.
 

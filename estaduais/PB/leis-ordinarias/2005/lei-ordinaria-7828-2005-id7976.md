@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL QO NESTA DATA ~ EM.~/ fQ I GABINETE CIVIL DO GOVERNA
-
-LEI Nº 7. 828 \* ESTADO DA PARAÍBA
-
-' DE 27 DE OUTUBRO DE2005
+LEI Nº 7.828, DE 27 DE OUTUBRO DE 2005.
 
 Concede Título de Cidadão Paraibano ao Senhor Domingos Paulo Alves Teixeira.
 

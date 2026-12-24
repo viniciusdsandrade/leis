@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA
-
-S!.':t.. Q.~ EM: ...... \_\)\_~-Õr- ..! ... \_\_ ... Ciat.& C\vil do Governa
-
-'; V!hc=, ESTADO DA PARAIBA
-
-LEI No 8.161 ,DE 05 DE JANEIRO DE 2007
+LEI Nº 8.161, DE 05 DE JANEIRO DE 2007.
 
 Reconhece de Utilidade Pública a Fundação Dr. Duarte Dantas, com sede no Município de Patos-PB.
 

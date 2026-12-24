@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA EM: l J\_oJ.\_jJ.J. O..\_.f\_ Casa Civil do Goveroador, "~ ESTÂoo DA PARAÍBA
-
-LEI No 8.141 ,DE 05 DE JANEIRO DE2007
+LEI Nº 8.141, DE 05 DE JANEIRO DE 2007.
 
 Concede Título de Cidadão Paraibano ao Doutor Luiz Antônio Santini Rodrigues da Silva.
 

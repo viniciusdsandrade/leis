@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9040"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9040/9040_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.635, de 18 de agosto de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os deviàc .. fins, aue esta
-
-LEI k•t pub11c::lda n':> 00~ nesta Data
-
-~t éa~liú;a J23- e~- - Gerl:ncia E'<e'~'.J., <'de RP.g ••>.1.J d3Alos e L1•c:'".ta~o ca Cas Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI Nº 8. 635 , DE 18 DE AGOSTO DE 2008
+LEI Nº 8.635, DE 18 DE AGOSTO DE 2008.
 
 Concede a Comenda de Incentivo à Educação Darcy Ribeiro à Fundação Francisco Mascarenhas.
 

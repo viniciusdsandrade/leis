@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8092"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8092/8092_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.942, de 05 de janeiro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA
-
-~...al:...Jd Caaa Clvll do G•varnattt
-
-ESTADO DA PARAÍBA
-
-LEI N" 1. 942 ,DE os DE JANEIRO DE2006
+LEI Nº 7.942, DE 05 DE JANEIRO DE 2006.
 
 Estendem-se os efeitos da Lei nº 7.335, de 08 de maio de 2003, e dá outras providências.
 

@@ -10,16 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7950"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7950/7950_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.801, de 13 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-para os devidos fim>, q...;;; ...:-..' -· Cc: e0 • ,.. ta Data
-
-LEI foi publicada ~x: Õ \_j lt 1 rPI l ~mO\.. -~· . ·va de Registro de Atos e Gerência Execu~ Civil do Governador Legislação da
-
-FSfADO DA PARAÚIA ,DE 13 DE SBINQW()
+LEI Nº 7.801, DE 13 DE SETEMBRO DE 2005.
 
 Dispõe sobre a criação do Conselho Estadual de Juventude da Parafba - CEJUP e dá outras providências.
 

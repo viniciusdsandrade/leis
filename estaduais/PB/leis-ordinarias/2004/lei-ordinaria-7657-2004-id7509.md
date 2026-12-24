@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTA DATA Em,\_1.]\_1 'f 1..BÍ\_ , GABIHE.TE.Cl\fll... 00 GOVSRNADCR ESTADO DA PARAIBA
-
-LEI Nº 7 .657 , DE 15 DE SETEMBRO DE2004
+LEI Nº 7.657, DE 15 DE SETEMBRO DE 2004.
 
 Institui o dia 15 de setembro como o Dia do Cliente e dá outras providências.
 

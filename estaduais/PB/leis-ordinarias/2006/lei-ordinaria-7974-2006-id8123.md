@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8123"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8123/8123_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.974, de 06 de abril de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA
-
-Q.1:...1.....Qf!.. QQ.\_.\_ \* EM:..... ..1 Cua Civil do Governador ESTADO DA PARAÍBA
-
-LEI Nº 1 .974 , DE 06 DE abril DE2006
+LEI Nº 7.974, DE 06 DE ABRIL DE 2006.
 
 Revoga a Lei nº 7.942, de 06 de janeiro de 2006.
 

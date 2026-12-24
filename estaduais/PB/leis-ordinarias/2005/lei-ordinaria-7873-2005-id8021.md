@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8021"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8021/8021_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.873, de 28 de novembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIAR•O O,\_t,A\:. NESTA DATA EM:n.:t.!J..~1 ...i.L ....1 JJ,6:\_'"' casa Civil do GoverntdUf
-
-LEI Nº 1. 873
-
-' DE 2 8 DE NOVEMBRO DE2005
+LEI Nº 7.873, DE 28 DE NOVEMBRO DE 2005.
 
 Dispõe sobre o Quadro de Servidores Auxiliares do Ministério Público do Estado da Paraiba, cria e extingue cargos e dá outras providências.
 

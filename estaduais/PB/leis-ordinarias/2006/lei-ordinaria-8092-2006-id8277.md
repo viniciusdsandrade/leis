@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8277"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8277/8277_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.092, de 01 de novembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OA W:STA DATA
-
-EM:... t.?i2.. ../. . .li\_../~ Casa Civil do ~r~
-
-ESTADO DA PARAÍBA
-
-LEI No 8.092 , DE 01 I>E NO\tEMBRO I>E 2006
+LEI Nº 8.092, DE 1º DE NOVEMBRO DE 2006.
 
 Denomina de lgor Cunha Lima o Conjunto Colina do Sol e dá outras providências.
 

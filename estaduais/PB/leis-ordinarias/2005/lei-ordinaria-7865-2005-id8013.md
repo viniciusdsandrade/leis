@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8013"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8013/8013_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.865, de 18 de novembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICI'"'' \_C)f'\NESTA DATA \_ EM.~/ \\ /~ GABINETE CIVIL DO GOVERNA~~
-
-LEI Nº 1. 865
-
-' DE 18 DE NOVEMBRO DE2005
+LEI Nº 7.865, DE 18 DE NOVEMBRO DE 2005.
 
 Dispõe sobre a nonnatização de atividades relativas à transição dos governos municipais, no âmbito do Estado da Paraíba, e dá outras providências.
 

@@ -10,16 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7585"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7585/7585_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.725, de 28 de abril de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que frs'i.;: l. E 1 fo; publicada no D O F, Ncst. Da' ,~ . 9'± / ;,/,Qc,')- JV - ' ~( ~--
-
-\* G -- 1~renc1a Executiva de Registro dl! Ar,\_:·,· e- Legislação da Casa Civil do Govern.id~\_;'. ESTADO DA PARAÍBA
-
-LEINº 1.12s 'DE 28 DE ABRIL DE 2005
+LEI Nº 7.725, DE 28 DE ABRIL DE 2005.
 
 Cria cargos no Poder Judiciário e dá outras providências.
 

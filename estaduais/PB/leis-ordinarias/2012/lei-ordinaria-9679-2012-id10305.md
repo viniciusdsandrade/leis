@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.679, DE 18 DE ABRIL DE 2012.
 
-LEI foi publicada no DOE, Nesta Dela, .J,;l...,L. O~.\_.LfK!1 J v, .,.L..... -:" .\ /'~ ,)..IvI~~\_.~f.;~ \_\_ \_ Gerência Executiva de RegIstro da Atos e EST~ Di\. I'ARAJBA legislação da Casa Civil do Governador .4$SEMBl.I':IA LEGISLATIVA Gua de Epilácfu P~(la
-
-LEI N° 9.679, DE 18 DE ABRIL DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera o Anexo Único da Lei nO 8.814, de 09 de junho de 2009, que concede redução nas bases de cálculo do ICMS, em relação às operações realizadas por microempresa e empresas de pequeno porte optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuição - Simples Nacional, e dá outras providências.
 

@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO D/AR/O OFICIAL : ":STA DATA fE l~\_ 1\_cl
-
-Em, Gêlllli!Uf.Cl\lil.JlO GUV~
-
-LEINº 7.715 'DE 28 DE DEZEMBRO DE2004
+LEI Nº 7.715, DE 28 DE DEZEMBRO DE 2004.
 
 Dispõe sobre a obrigatoriedade de fixação de informe sobre o direito da pessoa idosa ao desconto de SOo/o (cinqüenta por cento) na aquisição de ingressos para shows culturais e esportivos.
 

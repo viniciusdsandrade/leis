@@ -10,18 +10,17 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10402"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10402/10402_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.787, de 08 de junho de 2012
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Certífico, para os devidos fins, que esta
+LEI Nº 9.787, DE 08 DE JUNHO DE 2012.
 
-LEI foi publicada no DOE, Nesta Data, 09 ; 06:2012 era síria Já Gerência ZxeniVa v 2006. ...... Legislação da Caco Cadi do Covomado
+AUTORIA: DEPUTADO ANDRÉ GADELHA
 
-, DE 08 DE
-
-LEI N° 9.787 DE 2012 JUNHO AUTORIA: DEPUTADO ANDRÉ GADELHA Institui o Selo Verde Agrícola no Estado da Paraíba e dá outras providências.
+Institui o Selo Verde Agrícola no Estado da Paraíba e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

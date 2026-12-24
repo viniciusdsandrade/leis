@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.699, DE 04 DE MAIO DE 2012.
 
-LEI foi publicada no DOr' N•• ta pata, 9Ji..L..Q!L.Li?P.1YZ L,,~:?-~~w~:C.{ ,n,~\_ "G....ro-::-'AC"',."'E"'·xecutiva do H~gi5tro da I\k.: tl LegisfaçãO da Casa Civil do Governador ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.699, DE 04 DE MAIO DE 2012 AUTORIA: DEPUTADO JANDUHY CARNEIRO
+AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
 Dispõe sobre a contratação de mão-de-obra por empresa que firmar convênio ou contrato com o Governo do Estado.
 

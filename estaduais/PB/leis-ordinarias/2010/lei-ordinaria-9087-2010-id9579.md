@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9579"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9579/9579_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.087, de 12 de maio de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cár\itico, para os devidos fins, que es... LEI
+LEI Nº 9.087, DE 12 DE MAIO DE 2010.
 
-ESTADO DA PARAíBA Gerênt::ia Executiva dB Regi$!ra de Atos e l ~ÇllslélÇaO da Casa Civil do GO'lemadc'
-
-LEI N' 9.087 DE 12 DE MAIO DE 211lU' AUTORIA: DEPUTADO JOÃO GONÇALVES
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Concede o Títnlo de Cidadão Paraibano ao Zootecnista Walter MoUa Ferreira.
 

@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--PUBLICADO NO OIÃqiO OFICIAL NESTA DATA
-
-•- ESTADO DA PARAÍBA Ec~~-~~-j d?~;~'§dõl cl(
-
-LEI No 8.198 ,DE 28 DE MARÇO DE 2007
+LEI Nº 8.198, DE 28 DE MARÇO DE 2007.
 
 Denomina de Evaldo Agra qe Farias o Posto Fiscal da cidade de Picuí e dá outras providências.
 

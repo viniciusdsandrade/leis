@@ -10,22 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/11292"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11292/11292_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.208, de 03 de agosto de 2010
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-| Certifico, para os devidos fins, que este |  | Certifico, para os devidos fins. que esta |
-|---|---|---|
-|  |  | no DOE. nesta Da! |
-| a pesada 1 De nesta del |  | 05010 |
-| 1100/0 |  |  |
-| •Terência Executiva de Regin, de 2im |  | Gerência Executiva de Registro de Alos r |
-|  |  | i eniciacão da Casa Civil de Governado |
-| do Cace Comi |  |  |
-| LEI N° 9.208 | DE AGOSTO | DE 2010 |
+LEI Nº 9.208, DE 03 DE AGOSTO DE 2010.
 
-AUTORIA: PODER EXECUTIVO DE 03
+AUTORIA: PODER EXECUTIVO
 
 Altera dispositivos da Lei n° 8.427, de 10 de dezembro de 2007, que "institui o Plano de Cargos, Carreiras e Remuneração - PCCR do Grupo Ocupacional de Servidores Fiscais Tributários - SFT do Estado da Paraíba, e dá outras providências.
 

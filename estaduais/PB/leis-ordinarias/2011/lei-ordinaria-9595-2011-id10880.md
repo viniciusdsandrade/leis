@@ -10,22 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10880"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10880/10880_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.595, de 16 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico,.para os devi~os fins, Que es!,
+LEI Nº 9.595, DE 16 DE DEZEMBRO DE 2011.
 
-LEI fOI publicada no DOE • '0· Nesla Da:? l .... ~c.. -f q .I~ .' .... .- ("
-
-:"~I " CI\ \ -,..- '" ," .. i :::·. . '.~ .....~ ."
-
-'\1''''II'~ .. " Gerência Exocúliva de R9gIS~ U':AloS e LeglBIQç.!Io do Casa Civil do Governador .. .. 0 ••
-
-ESTADO DA PARAÍBA
-
-LEI N' 9.595 , DE 1 6 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO TOINHO DO SOPÃO
+AUTORIA: DEPUTADO TOINHO DO SOPÃO
 
 Dispõe sobre a proibição da remoção de paciente internado em Unidade de Terapia Intensiva (UTO de hospitais da rede privada de saúde, no âmbito do Estado da Paraíba, por falta de pagamento de diárias, e dá outras providências
 

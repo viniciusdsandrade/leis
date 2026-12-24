@@ -10,18 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9295"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9295/9295_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.871, de 14 de agosto de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, (l t Jt: esta
+LEI Nº 8.871, DE 14 DE AGOSTO DE 2009.
 
-\*. LEI foi publicada no DOE, nesta Data
-
-~ti~ J!:~tL ·:;J • Gerê ncia Executiva de Registro de Atos e Leq1slação da Casa Civil do Governador ..
-
-LEI N.0 ,, 8. 871 , DE 14 DE AGOSTO DE 2009 AUTO~A:~ODEREXECUTIVO
+AUTO~A:~ODEREXECUTIVO
 
 Redefine atribuições, estrutura e denominação da Secretaria de Estado da Ciência e Tecnologia e do Meio Ambiente - SECTMA; dá nova redação e revoga dispositivos da Lei nº 7.779 de 07 de julho de 2005, que criou a Agência Executiva de Gestão de Águas do Estado da Paraíba - AESA e da Lei nº. 8.186, de 16 de março de 2007, que define a estrutura organizacional da Administração Direta do Poder Executivo Estadual e dá outras providências.
 

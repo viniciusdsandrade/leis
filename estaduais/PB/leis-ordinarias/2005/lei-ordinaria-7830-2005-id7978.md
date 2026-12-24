@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIMIO OFICIAL
-
-ESTADO DA PARAíBA
-
-LEI Nº 7.830, DE 27 DE OUTUBRO DE 2005
+LEI Nº 7.830, DE 27 DE OUTUBRO DE 2005.
 
 Altera a Lei n• 7.131, de 05 de julho de 2002, qne trata do Imposto sohre a Propriedade de Veiculos Automotores - IPVA, e dá outras providências.
 

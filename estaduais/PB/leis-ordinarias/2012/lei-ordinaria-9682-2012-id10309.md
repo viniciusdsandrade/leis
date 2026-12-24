@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 9.682, DE 20 DE ABRIL DE 2012.
 
-LEI foi publicada no DOE, ~ : 1 ,;' , ' / } - Nesta Data. ;:é~ w\_,,)... .. ,:./..... \_,f',. L • (" -
-
-(Aí-, CÁ ~",,~:;:;:;;;.{...\_ Gerência Exocutiva (je r~oglstro de Atos e .. Legislaçao da Casa Civil do Governador ESTADO DA PARAIBA
-
-LEI N° 9.682 , DE 20 DE ABRIL DE 2012 AUTORIA: DEPUTADO JOÃO GONÇALVES
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Reconhece de Utilidade Púhliea o Espaço Terapêutieo Muudo Autista - ETMA, localizado no Muuicípio de João Pessoa, neste Estado.
 

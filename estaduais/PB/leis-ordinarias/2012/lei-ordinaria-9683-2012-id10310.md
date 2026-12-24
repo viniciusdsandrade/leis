@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.683, DE 20 DE ABRIL DE 2012.
 
-LEI foi publicada no DOE, r~" ,1 'c,."~" Nesta Oal~-\_... I L''; .t,} r/~-- ,~" \_. . -~ (, <---- d6~:':9::;t··~-:;;;· Ger ncia Executiva de.""-~-- F;t:,glstro de I\W3 e Legislação da Casa Civil do Governador ESTADO DA PARAiBA
-
-LEI N° 9.683 , DE 20 DE ABRIL DE 2012 AUTORIA: DEPUTADO GERVÁSIO MAIA
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Reconhece de Utilidade Pública a Associação de Proteção de Assistência à Saúde, à Educação e à Difusão Cônego Manoel Jácome, localizada no Município de São João do Rio do Peixe, neste Estado.
 

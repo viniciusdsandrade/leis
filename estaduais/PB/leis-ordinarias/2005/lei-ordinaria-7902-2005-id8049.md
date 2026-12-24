@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8049"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8049/8049_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.902, de 22 de dezembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--PUBLICADO NO DIARIO OFICIA NESTA DATA
-
-.J.;;.. ../ 0.5 EM:....~...t .. Casa Civll do Governarto
-
-LEI N° 7. 902 \*
-
-'DE 2 2 DE DEZEMBRO DE2005
+LEI Nº 7.902, DE 22 DE DEZEMBRO DE 2005.
 
 Proíbe as empresas concessionárias de serviço público de energia elétrica de efetuarem, às sextas-feiras após o meio-dia, nos finais de semana e em feriados, os serviços por falta de pagamento.
 

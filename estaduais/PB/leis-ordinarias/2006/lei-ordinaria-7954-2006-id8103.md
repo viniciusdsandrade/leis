@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8103"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8103/8103_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.954, de 29 de março de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OflCIAL NESTA DATA ..,. .50 3 J J (!) 6 Cua (" vil llo Governad or
-
-LEINº 7.9S4 \* ESTADO DA PARAÍBA ,DE 29 DE MARÇO DE2006
+LEI Nº 7.954, DE 29 DE MARÇO DE 2006.
 
 Concede o Titulo de Cidadão Paraibano ao Delegado da Policia Federal, Dr. Zulmar Pimentel dos Santos, e dá outras providências.
 

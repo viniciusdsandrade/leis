@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9015"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/9015/9015_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.587, de 18 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certificn, para os devJcJq~, · · - .....;:8
-
-LEI io1 pub!JC:'!Ga JF} DC..:.. n<:;!.>~G iJDt"' b~J...O.~- ~ - I' ~ rO'\. <rx ~ ·-...:~-...---- \_,..\_ Get ência Execulv'-a ,,I:) Ro~.JJS! •· ''I' · "
-
-LEI No 8.S87 \* ESTADO DA PARAÍBA
-
-,DE 18 DE L Pntslac~o da Casa Ctvil dr. Go.,..,,,,.;v•.:•
-
-JUNHO DE 2008
+LEI Nº 8.587, DE 18 DE JUNHO DE 2008.
 
 Denomina de Professor Cícero Severo Lopes, o Prédio da Escola Estadual de Ensino Fundamental e Médio do município de São Domingos de Pombal, neste Estado.
 

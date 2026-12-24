@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-U;.J foi publicada no DOE nesta o~ta .:;?:-~"I o 6" J{Pt?f ' d , ··;erência Executiva de Registro d Atos e .. í. P(]!SI<'?r.Fic; da Casa Civil do Governador ESTADO DA PARAffiA
-
-LEI No 8.229 ,DE 24 DE MAIO DE 2007
+LEI Nº 8.229, DE 24 DE MAIO DE 2007.
 
 -Reconhece de Utilidade Pública Estadual o Clube dos Amigos do Vinho da Paraíba, localizado no município de João Pessoa, neste Estado, e dá outras providências.
 

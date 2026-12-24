@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIA'dO OFI l•c NESTA DATA EM;. 2.S::.1\_.iL.1....J2.L Casa Civil do Gove~
-
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA ªCasa de Epitácio Pessoa"
-
-LEI Nº 7. 868 DE 24 DE NOVEMBRO DE 2005
+LEI Nº 7.868, DE 24 DE NOVEMBRO DE 2005.
 
 Acrescenta dispositivo à Lei nº 7 .867 de 22 de novembro de 2005, e dá outras providências.
 

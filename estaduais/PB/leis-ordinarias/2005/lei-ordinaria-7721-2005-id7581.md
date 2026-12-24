@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO ,..~,C!AL NEST/\ DAT/'. Em, ~ t\_À\_ 1...QJ.:. GAB!NETE CIVJLOO GOVERNADO~ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epilácio Pessoa !f
-
-LEI Nº 7. 721, DE 27 DE abril DE 2005
+LEI Nº 7.721, DE 27 DE ABRIL DE 2005.
 
 Autoriza a fusão de Secretarias de Estado, denomina órgão resultante da fusão e dá outras providências.
 

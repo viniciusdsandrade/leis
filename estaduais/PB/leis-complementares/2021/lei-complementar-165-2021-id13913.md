@@ -10,22 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/13913"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2021/13913/13913_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 165, de 13 de janeiro de 2021
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos .tíns, que esta
+LEI COMPLEMENTAR Nº 165, DE 13 DE JANEIRO DE 2021.
 
-LEI COMPLEM:NTAR foi publi>a~a~ 't A
-
-.\*. . DOE, ~fos.~: ~;:,10 .1~-41-~~, 1 Q\ ~()\ sdº" ~
-
-·
-
-• ESTADO DA PARAÍBA Gerência E):c;cutiva';êle Registro d~Ato · e'legisla~õo ~ -,... · · Ci"il do Gove r 11 o d 0
-
-LEI COMPLEMENTAR Nº 16°5 DE DE JANEIRO DE13 2021. AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA
+AUTORIA: DEFENSORIA PÚBLICA DO ESTADO DA PARAÍBA
 
 Altera dispositivos da Lei Complementar nº 104, de 23 de maio de 2012, que dispõe sobre cargos de natureza administrativa e de atividades meio da Defensoria Pública do Estado da Paraíba e exclui a obrigatoriedade do pagamento da inscrição profissional.
 

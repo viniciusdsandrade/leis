@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17011"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/17011/17011_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 195, de 01 de julho de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que est2
+LEI COMPLEMENTAR Nº 195, DE 1º DE JULHO DE 2024.
 
-LEI COMPLEMENTAR fol publicada nc DOE. Nesta Data ~ I Oi- I ~!J
-
-ESTADO DA PARAÍBA c~~°'~q Gerência Executiva de Registro de Atos e leaislacão da Casa Civil do Govern<Jd<Y
-
-LEI COMPLEMENTAR Nº 195 DE 01 DE . JULHO DE 2024. AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Dispõe sobre o reajuste das gratificações previstas no anexo único da Lei Complementar Estadual nº 164, de 21 de dezembro de 2020.
 

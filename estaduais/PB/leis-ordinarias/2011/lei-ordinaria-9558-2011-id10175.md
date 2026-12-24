@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os de'Vidos fins, que esta
+LEI Nº 9.558, DE 06 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, Nesta OataF..Q1...Lll,.\_...L~.Jj i/.( ! ,3?1 "'-.~' /,/ <.., a.".~".c:<:\.\_. \_\_ Gerência Executiva de HeJ~stro de Atos e Legislação da Casa Civil do Governador ESTADO DA PARAIBA
-
-LEI N° 9.558 • DE 06 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADA OLENKA MARANHÃO
+AUTORIA: DEPUTADA OLENKA MARANHÃO
 
 Institui o Dia Estadnal de Prevenção e Combate ao Câncer Infanto-Jnvenil e dá outras providências.
 

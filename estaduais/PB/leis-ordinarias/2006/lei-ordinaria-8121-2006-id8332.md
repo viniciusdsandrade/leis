@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO nrAqiO OFICIAL NESTA DATA
-
-EM:~i.2\_..J j~ \_\_\_ \_! ~~-- Ca sa Civ il do Gove r nador
-
-ESTADO DA PARAÍBA
-
-LEI No 8.121 ,DE 18 DE DEZEMBRO DE 2006
+LEI Nº 8.121, DE 18 DE DEZEMBRO DE 2006.
 
 Declara de Utilidade Pública Estadual a Associação Radicais do Bem e dá outras providências.
 

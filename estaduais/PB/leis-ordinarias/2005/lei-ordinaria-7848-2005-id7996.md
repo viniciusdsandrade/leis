@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/7996"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7996/7996_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.848, de 04 de novembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL r-NESTADATA EM \)~, l\ I GS GABINETE CIVIL DO GOVE~
-
-LEI Nº 7. 848 \* ESTADO DA PARAÍBA
-
-' DE o4 DE NOVEMBRO DE2005
+LEI Nº 7.848, DE 04 DE NOVEMBRO DE 2005.
 
 Inclui, no Calendário Turístico do Estado da Paraíba, a Festa da Padroeira Senhora Santana, Município de Barra de Santana/PB.
 

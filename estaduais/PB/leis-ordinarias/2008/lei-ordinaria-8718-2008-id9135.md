@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Gcrênet ee Uva de Registro de Atos e I"'ClI~laçà() da asa CivIl do Governador ESTADO DA l'ARAÍBA
-
-LEI N° 8 . 718 ,DE 06 DE DEZEMBRO DE 2008
+LEI Nº 8.718, DE 06 DE DEZEMBRO DE 2008.
 
 Altera a Lei n° 7.419, de 15 de outubro de 2003, e dá outras providências.
 

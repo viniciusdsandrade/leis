@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8959"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8959/8959_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.555, de 04 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Ccrfifico. para O!=; devidos fins, que esta
+LEI Nº 8.555, DE 04 DE JUNHO DE 2008.
 
-LEI foi publicnda no DOE, nesta Dnta
-
-~l~~~r -·-.&::5:!-~~~ . ;. ~ Gerência Executiva de R1gistro do Atos e ESTADO DA PARAÍBA Le9tslaç;'1p dr.t Casa Civi~ de Governador ASSEMBLÉIA LEGISLATIVA "Casa de Epitácio Pessoa"
-
-LEI N°8.555 , DE 04 DE JUNHO DE·2008
+DE·2008
 
 Dispõe sobre alteração nos Anexos I, 11 e 111 da Lei no 7.419, de 15 de outubro de 2003 e dá outras providências.
 

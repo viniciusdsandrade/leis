@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-- PUBLICADO NO DIÁRlO OFtCIAL NESTA DATA EM. ru 1e .oJ' I I
-
-\* GABINETE CIVll DO r-;(l\'FRN.400?
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7. 882 'DE 02 DE DEZEMBRO DE2005
+LEI Nº 7.882, DE 02 DE DEZEMBRO DE 2005.
 
 Concede Título de Cidadão Paraibano ao Empresário Henrique Geraldo Lara e dá outras providências.
 

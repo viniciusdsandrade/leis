@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10129"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10129/10129_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.501, de 11 de novembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para 08 duvldos fins, que "5ta
-
-LEI foi publicada no DOe:, . 1';1 Nesta Data>',-~~~ '\_1.11 ..:\_,~ ...1<)4/ ,l?,::::,'l1; \_ C':&:1J:1..:..-. .\_.~0\_\_~--~.. ESTADO DA rARAIBA Gerência ExQ(;-u~l\'n J~ Rtlgigtn,:; de .,\to:~ e ASSEMBLtIA LEGISLATIVA Legisla~o da Case civil do Governador Caril' dI! EpIIlfclu PUlO,.
-
-LEI N° 9 \_501 ,DEl IDE NOVEMBRO DE 2011 A1Jl'ORIA: PODER EXECUTIVO
+LEI Nº 9.501, DE 11 DE NOVEMBRO DE 2011.
 
 Dispõe sobre a abertura de Crédito Extraordinário no valor de R$ 5.000.000,00, na forma que especifica, e autoriza a utilização de recursos remanescentes do Programa Emergencial de Financiamento aos Estados e ao Distrito Federal- PEF, na forma que especifica.
 

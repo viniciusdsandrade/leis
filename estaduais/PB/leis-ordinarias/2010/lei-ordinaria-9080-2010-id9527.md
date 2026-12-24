@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9527"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9527/9527_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.080, de 15 de abril de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE,
-
-N•• '. D~~to ( Y'M ~><l 'g m~r;;:m " 'iL~(O Gerência Executiva do R~9;i,lro d(~ 1,'•.-;:.' '" ESTADO DA PARAIBA Legialaçêo da Casa Civil do GOlo'ernador A8SEMBL~'A LEGISLATIVA Casa de Epitacio Pes!Joa
-
-LEI N° 9,080, DE 15 DE ABRIL DE 20lO.
+LEI Nº 9.080, DE 15 DE ABRIL DE 2010.
 
 Altera dispositivos da Lei nO. 8.641, de 28 de agosto de 2008, que criou o Grupo Ocupacional Fiscalização Agropecuária - FAP-1300 DO Quadro Permanente do Estado e estrutura seu Plano de Cargos, Carreiras e Remuneração, e dá outras providências.
 

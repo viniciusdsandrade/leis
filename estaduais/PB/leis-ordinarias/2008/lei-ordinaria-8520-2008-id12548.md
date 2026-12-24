@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-'t!iYWllf f \_ E : ""lO D,"
-
-• ~ ESTADO DA PARAÍBA • ~&fl n 'j-odeA'osP G . ência Executiva de h6(1!S , .- er I ~ d ~ Casa Civil do Governador L ('915 ac",o '" .
-
-LEI N° 8.520 ,DE 23 DE ABRIL DE 2008
+LEI Nº 8.520, DE 23 DE ABRIL DE 2008.
 
 Cria o cargo de Capelão Militar, no âmbito da Polícia Militar do Estado da Paraíba, e dá outras providências.
 

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos ins, que, cora
-
-LEI foi publicada no DOE, neste Data 06/06/07
-
-ESTADO DA PARAÍBA Gerência Executiva de Registro de Atos e ASSEMBLÉIA LEGISLATIVA tenislação da Casa Civil do Governador "Casa de Epitácio Pessoa"
-
-LEI N° 8.247 ,DE 31 DE MAIO DE 2007
+LEI Nº 8.247, DE 31 DE MAIO DE 2007.
 
 Altera dispositivos da Lei n° 6.379, de 02 de dezembro de 1996, que trata do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transportes Interestadual e Intermunicipal e de Comunicação - ICMS, e dá outras providências.
 

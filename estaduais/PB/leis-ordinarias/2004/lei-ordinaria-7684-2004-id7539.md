@@ -10,16 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7539"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7539/7539_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.684, de 16 de dezembro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAI. NESTA DATA\_ / Em,....f§..1\_,L,(..1.,(L!!L ~ECMl.00 OOVERNADQll
-
-ESTADO DA PARAiBA
-
-LEI N" 1 .684 ,DE 16 DE DEZEMBRO DE 2004
+LEI Nº 7.684, DE 16 DE DEZEMBRO DE 2004.
 
 Altera a Lei nº 7.520, de 14 de janeiro de 2004, e dá outras providências.
 

@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Cert'lfico. para os devidos fins, qUE; eSl"
-
-LEI foi publicada no DOE, neste Data ' '.~;)
-
-:1 I %J;0t- j •
-
-Gerência Executiva de Registro de Aios e L(!!JISI"çao da Casa Civil do Governador '
-
-LEI N° 8.355 ,DE 19 DE JUTUBRO DE 2007
+LEI Nº 8.355, DE 19 DE OUTUBRO DE 2007.
 
 Institui, no Estado da Paraíba, o Serviço Auxiliar Voluntário, nos termos da Lei Federal n° 10.029, de 20 de outubro de 2000, e dá outras providências.
 

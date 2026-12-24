@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/11116"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/11116/11116_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.207, de 02 de agosto de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, paro os devidos fIOS, Que esta
+LEI Nº 9.207, DE 02 DE AGOSTO DE 2010.
 
-LEI foi publicada no D O r.::,
-
-Ne.ttd:/toJ~~j:;: \_\_ Gerência Executiva do RO(Jlutrú <l O /-"~ws o Legislaç.ão da Csso Civil d'O Governador
-
-LEI N° 9.207 , DE 02 DE AGOSTO DE 201(l AUTORIA: DEPUTADO BRANCO MENDES
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Autoriza o Poder Executivo a estadualizar a rodovia que liga Alhalldra à PB-008, cruzando os assentamentos da Fazenda Abiaí, com 10 Km de extensão, e dá outras providências.
 

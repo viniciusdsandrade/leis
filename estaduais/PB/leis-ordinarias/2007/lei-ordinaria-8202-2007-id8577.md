@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8577"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8577/8577_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.202, de 12 de abril de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. que e~!C1 i " ","-' nSSla l:>ata
-
-Gerência • EST ADO DA P ARAIBA
-
-LEI N° 8.202 • DE 12 ABR IL DE 200'7
+LEI Nº 8.202, DE 12 DE ABRIL DE 2007.
 
 Concede o Título de Cidadão Paraibano ao Vice-Almirante Paulo César Dias de Lima e dá outras providências.
 

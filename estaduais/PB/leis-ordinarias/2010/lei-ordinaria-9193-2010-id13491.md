@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/13491"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/13491/13491_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.193, de 09 de julho de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-(.. ertITlCo, para os aevlUu~ 1l11~, lIUt:: t:~ll·.
+LEI Nº 9.193, DE 09 DE JULHO DE 2010.
 
-(?,erência Executiva de Registro de Atos e
-
-'\* L0(11"lqri\ .... rl~ Casa Civ~ do Governaclry
-
-LEI N' 9.193 ,DE 09 ,DE JULHO , DE 2010 AUTORIA: DEPUTADO TROCOLLI JUNIOR
+AUTORIA: DEPUTADO TROCOLLI JUNIOR
 
 Denomina de José Guabiraba de Carvalho, o Ginásio de Esportes da Escola Estadual de l' e 2' Grau Monsenhor Odilon Alves Pedrosa, localizado no Município de Sapé, neste Estado.
 

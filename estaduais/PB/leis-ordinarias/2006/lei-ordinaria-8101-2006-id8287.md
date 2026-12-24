@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8287"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8287/8287_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.101, de 01 de novembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--PUBLICADO NO DIARIO OFICIAL ~\* NESTA- DATA
-
-Q?.1.....! ... AA. ..í ....0.6\_\_\_\_ EM: ....
-
-LEI No a.101 • ESTADO DA PARAÍBA
-
-,DE 01 DE NOVEMBRO ,Ç~~~ Ç!vi~ dg Governador
-
-DE 2006
+LEI Nº 8.101, DE 1º DE NOVEMBRO DE 2006.
 
 Institui a "Semana do Turismo" e dá outras providências.
 

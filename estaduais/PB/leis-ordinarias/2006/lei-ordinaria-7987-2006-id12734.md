@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12734"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/12734/12734_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.987, de 18 de abril de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-pUBLICADO NO OIARIO OFICIAL NESTA DATA EM:\_J.Jl... I . .o4. . ./ .fr6 \_\_ Casa Civil do Govornado r
-
-ESTADO DA PARAÍBA
-
-LEI N° 7.98~ ,DE 18 DE ABRIl DE 2006
+LEI Nº 7.987, DE 18 DE ABRIL DE 2006.
 
 Dispõe sobre a instituição do Dia do Ecologista no âmbito do Estado da Paraiba e dá outras providências.
 

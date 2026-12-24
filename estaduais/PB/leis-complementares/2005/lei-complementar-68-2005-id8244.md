@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/8244"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/8244/8244_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 68, de 31 de outubro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NEStA DATA .l.. . ../.. . . JJ 05. EM: ....... I Casa Civil do Go~~~r~
-
-LEI COMPLEMENTAR Nº 68 •
-
-, DE 31 DE OUTUBRO DE 2005
+LEI COMPLEMENTAR Nº 68, DE 31 DE OUTUBRO DE 2005.
 
 Modifica dispositivos da Lei de Organização Judiciária do Estado e dá outras providências.
 

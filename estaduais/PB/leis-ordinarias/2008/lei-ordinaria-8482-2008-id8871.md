@@ -10,24 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8871"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8871/8871_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.482, de 09 de janeiro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para óS dêvldos fins, Que esta
-
-=r1j~~il~:~i~2~ \_
-
-LEI foi pubficada nc ~~C· \~:, ~~ ..
-
-LEI No 8.482 •
-
-, DE 09 "
-
-DE Gerência Executiva de Reg istro f~u f' to:o .:: Legislação da Casa Civil do Governador
-
-JANEIRO DE 2008
+LEI Nº 8.482, DE 09 DE JANEIRO DE 2008.
 
 Dispõe sobre a utilização pela Secreta ria de Estado da Segurança e da Defesa Social de veículos apreendidos, nas condições que menciona, e dá outras providências.
 

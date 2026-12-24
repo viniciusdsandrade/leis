@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-\* CctW&~o. pa ri! os devidos fins. qUL esta
-
-'ElYitl'K"~' o"" OE. ""ta D'" ESTADO DA PARAÍBALeni51."·,, N,
-
-LEI N° 8.506 ,DE 03 DE ABRIL DE 2008
+LEI Nº 8.506, DE 03 DE ABRIL DE 2008.
 
 Reconhece de Utilidade Pública Estadual o Instituto de Desenvolvimento Integrado de Associativismo Sustentável - IDEIAS, localizado na cidade de João Pessoa, neste Estado, e dá outras providências.
 

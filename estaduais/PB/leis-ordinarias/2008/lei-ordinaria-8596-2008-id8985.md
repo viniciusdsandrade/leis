@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8985"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8985/8985_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.596, de 30 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEI No 8.596 \* ESTADO DA PARAÍBA
-
-,DE 30 DE JUNHO Gerêncta Executil{a (je Registro de Atos e Lrqtslaçào da Casa Civil do Governador
-
-DE 2008
+LEI Nº 8.596, DE 30 DE JUNHO DE 2008.
 
 Concede o Título de Cidadão Paraibano ao Senhor Argileu Martins da Silva e dá outras providências.
 

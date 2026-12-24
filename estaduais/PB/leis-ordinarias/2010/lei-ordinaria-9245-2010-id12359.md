@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12359"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/12359/12359_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.245, de 30 de outubro de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certt1lco, pare os devidos fins, que esta
-
-LEI foi publicada no DOE,
-
-Ne8ter~:~ ( f!LO :g ' O Gerência exacutiva de Registro do f, tos o Legistaç40 da Casa Civil do Govornador ESTADO DA PARAíBA
-
-LEI N' 9.245, DE 30 DE OUTUBRO m: 2010.
+LEI Nº 9.245, DE 30 DE OUTUBRO DE 2010.
 
 Altera e acresce dispositivos à Lei n' 9.082, de 15 de abril de 2010, e dá outra. providências.
 

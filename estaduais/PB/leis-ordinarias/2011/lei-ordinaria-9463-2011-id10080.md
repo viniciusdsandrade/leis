@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, par. os devidos fins, ~u,e\_~~a LEt foi publicada ,,,, ','- :-' , " , j fJ..' (O :)o( ( .,<jjir~1 .... -,j.'i,;~'- Nest8/i;3t. -,\_.",." ".~" ...... ~' ( dU70. <l'\~ ~ ~-::\ ,- . - .- \ J; ~~~;~ Gerência Executiva de RegIstro dt) Alu .. tJ LegislaçAo da Casa Civil do Governador -, ''"' ...• ESTADO DA PARAíBA
+LEI Nº 9.463, DE 11 DE OUTUBRO DE 2011.
 
-LEI N° 9.463 ,DE 11 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO ANTÔNIO MINERAL
+AUTORIA: DEPUTADO ANTÔNIO MINERAL
 
 Denomina de Terezinha Cruz a nova Unidade de Terapia Intensiva - UTI da Maternidade Peregrino Filho, localizada no Município de Patos, neste Estado.
 

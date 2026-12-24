@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/18472"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2026/18472/lei_lc_219.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 219, de 09 de janeiro de 2026
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-o-ertitico, para os devidos fins, que esto
+LEI COMPLEMENTAR Nº 219, DE 09 DE JANEIRO DE 2026.
 
-LEI COMPLEMENTAR foi publicada no D0 E
-
-Nesta Data,.dSL /o i/ã o â á LássfiCkdijSísí \_\_\_\_>C7\ Gerência Executiva de Registro de Atos Legislação da Casa Civil do Governador ESTADO DA PARAÍBA
-
-LEI COMPLEMENTAR N °o^i 9 DE O 9 DE JANEIRO DE 2026. AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera a Lei Complementar n° 191, de 26 de abril de 2024, que dispõe sobre a Organização Estrutural e Funcional do Corpo de Bombeiros Militar da Paraíba.
 

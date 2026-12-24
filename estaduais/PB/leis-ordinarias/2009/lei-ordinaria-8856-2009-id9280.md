@@ -15,13 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-•entitico. para os devidos fins, que esta -El foi publicada no DOE, neste Data
+LEI Nº 8.856, DE 30 DE JUNHO DE 2009.
 
-| LEI N° 8.856 | , DE 30 DE | JUNHO | DE 2009/ 101 101 |
-|---|---|---|---|
-| AUTORIA: DEPUTADO RODRIGO SOARES |  |  | era diva Sá |
+/ 101 101
 
-Gerência Executiva de Registro de Atos e tacao da Casa Civil do Goverader
+AUTORIA: DEPUTADO RODRIGO SOARES
 
 Obriga os estabelecimentos comerciais no Estado da Paraíba a utilizar para o acondicionamento de produtos embalagens plásticas oxibiodegradáveis (OBP's).
 

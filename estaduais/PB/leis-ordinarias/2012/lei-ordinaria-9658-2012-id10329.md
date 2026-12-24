@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10329"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10329/10329_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.658, de 06 de janeiro de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.658, DE 06 DE JANEIRO DE 2012.
 
-LEI foi publicada no DOE,
-
-Gerência Executiva do Reglslro d\*Aloc ê LogfsJaçáo da Casa Civil do Governador ESTADO DA PARAÍBA
-
-LEIN0 9-658 >M; 06 DE janeiro DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Estima a Receita e fixa a Despesa do Estado para o Exercício Financeiro de 2012 e dá outras providências.
 

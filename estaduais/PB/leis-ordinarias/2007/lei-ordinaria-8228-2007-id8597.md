@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--e c .. 'k ... para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data sJs-J 1:J 1f Ih~$4~ ~erência Executiva de Registre;~ Legislação da Casa Civil do Governador ESTADO DA PARAÍBA
-
-LEIN° 8.228 ,DE 24 DE MAIO DE 2007
+LEI Nº 8.228, DE 24 DE MAIO DE 2007.
 
 Denomina de Adernar Batista de Morais o Ginásio de Esportes, localizado no Distrito de Malhada da Roça, Município de São João do Cariri, neste Estado, e dá outras providências.
 

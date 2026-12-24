@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8786"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8786/8786_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.399, de 27 de novembro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-,. . ·::rtlfico, para os devidos fins, que esta &i ilB ;..[J puLda no DOE, nesta Data rt 1 J\_m?
-
-LEI N° 8.399 - ESTADO DA PARAÍBA
-
-,DE 27 DE Gerência Executiva de Registro de Atos e Legislação da Casa Civil do Governador
-
-NOVEMBRO DE 2007
+LEI Nº 8.399, DE 27 DE NOVEMBRO DE 2007.
 
 Inclui, no Calendário de Eventos Turísticos do Estado da Paraíba, o "Boqueirão Verão".
 

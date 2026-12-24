@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, r: \* nota E joi publicada na DOE, nesta Dat 08 105108 - Cara dicio Só Serência Executiva de Registro de Atos e Legislaçãe de Casa Civil do Govemada
+LEI Nº 8.533, DE 07 DE MAIO DE 2008.
 
-ESTADO DA PARAÍBA
-
-| LEI N° 8.533 | , DE | 07 DE | MAIO | DE 2008 |
-|---|---|---|---|---|
-|  |  | Institui • Dia Estadual |  | da |
+Institui • Dia Estadual da
 
 Ressuscitação Cardiopulmonar.
 

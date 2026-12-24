@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA P..J......../ EM:..\_\_\_"}.\_\_\_\_\_/ .. rd\_\_ Casa Civil do Govern~
-
-ESTADO DA PARAÍBA
-
-LEI No 8.143 , DE 05 DE JANEIRO DE 2007
+LEI Nº 8.143, DE 05 DE JANEIRO DE 2007.
 
 Concede Titulo de Cidadão Paraibano ao Senhor Marçal José Cavalcanti Silva e dá outras providências.
 

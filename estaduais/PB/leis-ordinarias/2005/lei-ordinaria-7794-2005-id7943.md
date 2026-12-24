@@ -10,20 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7943"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7943/7943_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.794, de 06 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Ctrfüic··, nt: ,.~ .. -: · idos fins. que e.;.'.t..
-
-LEI foi riut!i::. ~ · ~E. nesta Dat3 a:t i ..a9:-1-.°'~ ~Ô\ ---·
-
-LEI N9 1. 794· , DE • ESTADO DA PARAÍBA
-
-06 DE SETEMBRO Gertne!;; L :-.~c~.: ~ Registro de Ate:::·· L~s!,:1r.'\., ·?'~ -· Jlil do Govemado1
-
-DE2005
+LEI Nº 7.794, DE 06 DE SETEMBRO DE 2005.
 
 Concede Titulo de Cidadão Paraibano ao Professor José Ubireval Delgado (BIRA).
 

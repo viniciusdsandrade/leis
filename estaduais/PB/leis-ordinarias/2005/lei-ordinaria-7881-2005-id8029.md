@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-- PUBLICADO NO DIÀRIOOFICIAl NEStADATA EM o.:J , 1.(; 1 os=\_ GAàlNETE CIVIL Õ~AOOí•
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7. 881 ,DE 02 DE DEZEMBRO DE2005
+LEI Nº 7.881, DE 02 DE DEZEMBRO DE 2005.
 
 Concede Título de Cidadão Paraibano ao Capitão-de-Fragata Marcello Lima de Oliveira e dá outras providências.
 

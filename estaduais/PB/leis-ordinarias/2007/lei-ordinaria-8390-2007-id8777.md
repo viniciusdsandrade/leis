@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8777"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8777/8777_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.390, de 27 de novembro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-1' :~~.;:.:: ,pa ra os devidos fins, qut:i c;:;to l. - ' foi publicada no DOE, nesta Data
-
-\* a2Z L/1 to?
-
-LEI N° 8.390 • ESTADO DA PARAIBA
-
-,DE 27 DE , Gerência Executiva de Registro de Atos e Leg1slaçao da Casa Civil do Governador
-
-NOVEMBRO DE 2007
+LEI Nº 8.390, DE 27 DE NOVEMBRO DE 2007.
 
 Institui a Semana Estadual do Artesanato e dá outras providências.
 

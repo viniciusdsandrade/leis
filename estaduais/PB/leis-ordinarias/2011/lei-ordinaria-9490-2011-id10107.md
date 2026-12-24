@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos lins, que éSla
+LEI Nº 9.490, DE 27 DE OUTUBRO DE 2011.
 
-LEI foi publicada no DOE, 'L
-
-Nosta.Data, ; '(' I' .~J;:....\_.l ./1. . ~ , /' ~
-
-3.c~ ~ '-'0 /
-
-Gerência EX$CUUV9 de Registro de Atos e Legislação da Casa Civil do Governador ESTADO DA PARAlsA
-
-LEI N" 9 • 490 , DE 27 DE OUTUBRO DE 2011 AUTORIA: DEPUTADO TIÃO GOMES
+AUTORIA: DEPUTADO TIÃO GOMES
 
 Dispõe sobre a criação do Programa Estadual de Apoio e Tratamento aos Portadores de Psoríase, e dá outras providências.
 

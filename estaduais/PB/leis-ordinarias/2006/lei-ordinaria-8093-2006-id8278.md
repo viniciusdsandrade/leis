@@ -15,15 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-.PUBliCADO NO DIARIO OFICIAL NESTA DATA
-
-~M:.\_Qc·~...:..:!..A..! 06
-
-\* -~~~ lVII ·do Go vÕr.na·d-~r
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.093 , DE .01 DE NOVEMBRO DE 2006
+LEI Nº 8.093, DE 1º DE NOVEMBRO DE 2006.
 
 Denomina de Emílio Farias o Conjunto 3 Irmãs e dá outras providências.
 

@@ -10,14 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10942"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10942/10942_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.870, de 14 de agosto de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico par~ os d 'd l E I fO'j '" I b" eVI os fins, Que est& "fi ",cada no DOE lJ,• Nosla D,, ) . I C& 1'?t- . ..10X:;.-:-- :~~~ > f ~" - \_fL&/vt ' ." - ~Q) " - .- .•~~~?'... . ,i ~ • ,p~" '" Gerôncin E-;~:"::-'" - ---;;v;:'C'\ :-7-"7-\_ LeQí51~Cão' d'~ " ~~~: ~~ Rt2yiSlro de AIos .~ . Ivlf do G<:Jvornador • \_ " ••."i .- ....
+LEI Nº 9.870, DE 14 DE AGOSTO DE 2012.
 
-LEI N° 9.870 , DE 111 DE AGOS'l'O DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autori7..ll remanejamento total ou parcial de dotações orçamentárias e dá outras providências,
 

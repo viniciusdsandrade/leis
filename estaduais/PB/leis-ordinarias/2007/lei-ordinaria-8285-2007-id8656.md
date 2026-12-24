@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8656"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8656/8656_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.285, de 06 de julho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-cc" para os devidos foros , qUF. ,:: :,t~ .. d foi publicada no DOE. nesta Data oi I 0 7- I O~ ~ 4Ma ....Gerêncidxecutiva de Registro de Atos 6 Le(l'~! ,rJS " ria Casa Civil do Govemador
-
-ESTADO DA PARAÍBA
-
-LEI N° 8,285 ,DE 06 DE JUlJ10 DE 2007
+LEI Nº 8.285, DE 06 DE JULHO DE 2007.
 
 Reconhece de Utilidade Pública Estadual a Escola Freudiana de João Pessoa, localizada na cidade de João Pessoa, neste Estado, e dá outras providências.
 

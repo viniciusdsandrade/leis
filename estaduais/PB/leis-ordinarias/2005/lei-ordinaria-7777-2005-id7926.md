@@ -10,18 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7926"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7926/7926_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.777, de 23 de junho de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Ccrt'ifico, para os devidos fins, q1.1~ ,\_ ...:J
-
-LEI foi pubhyada no D\_9E, nesta Data ~b / OtJ J O!j
-
-Gerônc1a Executiva de Rec1istr::> c!s/''p~ e l ••· ;';:e ·.- . 'n Caso Civil úu 30\1em~1dor
-
-LEI Nº 1. 111 ,DE 23 DE JUNHO DE 2005
+LEI Nº 7.777, DE 23 DE JUNHO DE 2005.
 
 Institui o Cadastro Estadual de Entidades Ambientais do Estado da Paraíba - CEEA - PB - e dá outras providências.
 

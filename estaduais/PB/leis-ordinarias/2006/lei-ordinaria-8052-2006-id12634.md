@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO !'!h: 'lO OFICIAL
-
-EM. • o. t NEST \ [;/\ T , ~ :t. . . . ...-' ... d - CasféiVIl do Governa or ESTADO DA IJARAÍBA
-
-LEI N° 8.052 ,DE 05 DE JULHO DE 2006
+LEI Nº 8.052, DE 05 DE JULHO DE 2006.
 
 Concede Titulo de Cidadão Paraibano ao Cantor e Compositor Jarbas Mariz e dá outras providências.
 

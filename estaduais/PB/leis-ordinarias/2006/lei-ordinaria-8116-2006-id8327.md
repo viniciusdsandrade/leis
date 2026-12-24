@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8327"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8327/8327_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.116, de 18 de dezembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-pUBlICADO NO mARIO OfICIAL NESTA DATA EM' j Q I ).L,. M ,. C."i'fáVií · d-ô GO'l.;'ri.Yo'r
-
-ESTADO DA PARAÍBA
-
-LEI N° B.116 ,DE lB DE DEZEMBRO DE 2006
+LEI Nº 8.116, DE 18 DE DEZEMBRO DE 2006.
 
 Concede Título de Cidadão Paraibano ao Comandante de Inteligência Senhor Lino Fonseca da Silva Sobrinho e dá outras providências.
 

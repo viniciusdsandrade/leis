@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-.i foi publicada no DOE, nesta Data 101 27 12010 Lara mícia Ea
-
-LEI N° 9.187 , DE 09 DE JULHO DE 2010
+LEI Nº 9.187, DE 09 DE JULHO DE 2010.
 
 AUTORIA: DEPUTADA IRAÊ LUCENA
 

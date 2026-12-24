@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10836"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10836/10836_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.875, de 24 de agosto de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que p.~t~
+LEI Nº 9.875, DE 24 DE AGOSTO DE 2012.
 
-LEI foi publicada nc. D C" , C)C g Ne.'a DCa,,~ J '-f---,.:J/;J- 5J- ;:::--;---,""-".,xJ 7q. ç.,'G\ ~ C-,,\ Ger,énci a Exo culivü dl!t Rog i st;'~"~'~ : :. . ,:-: ' l6gl,la~o da CA~D Cjvil do Cov e rn ,HJ ol
-
-ESTADO DA PARAíBA
-
-LEI N" 9 \_875 ,DE;>'l DE AGO STO DE 2012 AUTORIA: DEPUTADO FREI ANASTÁCIO
+AUTORIA: DEPUTADO FREI ANASTÁCIO
 
 Reconhece de Utilidade Pública () Instituto Bomtempo, localizado no Município de Sousa, neste Estado.
 

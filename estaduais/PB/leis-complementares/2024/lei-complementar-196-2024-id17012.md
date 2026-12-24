@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/17012"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2024/17012/17012_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 196, de 01 de julho de 2024
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Ce1tifico. p2ra os devidos fins que esta
+LEI COMPLEMENTAR Nº 196, DE 1º DE JULHO DE 2024.
 
-LEI Côt'JPL~MEi~TAH foi publicada no DOE. Nesta Data~/\_ Of/ ~~~
-
-Cdíi(; ~~ sa: Gerência Exec:.iiiva de Reg1slro de Atos ·e DE 01 rtEislr&1J:o ªi)~ d~&2~rnarlil' 5 1
-
-LEI COMPLEMENTAR Nº 196 AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
+AUTORIA: TRIBUNAL DE JUSTIÇA DO ESTADO DA PARAÍBA
 
 Altera a Lei Complementar Estadual nº 96/2010, para dispor sobre a criação da contadoria estadualizada e dá outras providências.
 

@@ -10,20 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7948"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7948/7948_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.799, de 06 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEI D t o f ;pub~uda/OS no ::f'; E, nesta Data
-
-" ~..Q.m..s G~rénoa Executiva de Registro de Atos e \_
-
-\* ESTADO DA PARAÍBA
-
-, DE 06 DE se'tembro Lfl'a·~~o d;; Casa Civd do Governador
-
-DE2005
+LEI Nº 7.799, DE 06 DE SETEMBRO DE 2005.
 
 Denomina de José Soares Noto o prédio onde funciona a Secretaria da Receita Estadual
 

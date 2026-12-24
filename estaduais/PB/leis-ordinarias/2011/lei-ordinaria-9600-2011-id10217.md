@@ -15,17 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, par. os devidos fins, que bsls
+LEI Nº 9.600, DE 21 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no DOE, NesC/&!., -2~~ -I'> 'd.C·J1 .- 1. \_\_ ,-....
-
-M •
-
-' - o
-
-~ ~ ~.j.c?,L..' . (.,'1 CZl '-'B Gerência t:,,<,I.~'~:,1\'3 {Ia Rflgistro de Atos e Legislaçao da Casa Civil do Governador ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9.600,DE 21 DE DEZEMBRO DE 2011 AUTORIA: DEPUTADO ASSIS QUINTANS
+AUTORIA: DEPUTADO ASSIS QUINTANS
 
 Disciplina a participação dos Muuicípios ua arrecadação do Imposto sobre a Circulação de Mercadorias ICMS, mediante repasse ecológico, e dá outras providências.
 

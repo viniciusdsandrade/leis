@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8122"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8122/8122_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.973, de 06 de abril de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OACIAL NESTA DATA :j \_flit\_ 1 f}Ó
-
-• EM:. (} J Casa Clvlt do Gov ernad or
-
-ESTADO DA PARAÍBA LEIN° 7.9~3 ,DE 06 DE abril DE2006
+LEI Nº 7.973, DE 06 DE ABRIL DE 2006.
 
 Dispõe sobre a inclusão da Marcha para Jesus no Calendário de Eventos Turísticos do Estado.
 

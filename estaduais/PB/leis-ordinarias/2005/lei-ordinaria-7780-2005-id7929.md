@@ -10,16 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7929"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7929/7929_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.780, de 07 de julho de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÃRIO OFICIAL NESTA DATA
-
-EM. O f I ('J f I 0 Ç GABINETE CIVIl 00 COVERNAOOR (/(.'la.
-
-LEI N° 1.1ao , DE 07 DE JULHO DE 2005
+LEI Nº 7.780, DE 07 DE JULHO DE 2005.
 
 Dispõe sobre as Diretrizes para a Elaboração da Lei Orçamentária para o Exercício de 2006 e dá outras providências
 

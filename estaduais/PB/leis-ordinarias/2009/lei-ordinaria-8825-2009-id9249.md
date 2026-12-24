@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9249"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9249/9249_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.825, de 12 de junho de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico pzm3 os de'Jidc:- nn~:. ·:uc >?.SlS LEl to; puhli~~;d;\ no oo::. no:: itl Ca~é: \_f !i / <~-~-q-<1... , ~ S3,.,\_ \_ \_\_ -~~..a~ Q\...~ r
+LEI Nº 8.825, DE 12 DE JUNHO DE 2009.
 
-t;::r;• ncl~: f? ,.\_,::-:::•Jiiva r.~t: • '•"'•\_ .~ l (l clr. Alüs e 1,-o•s·nÇ::i::.• ó'J Ca::>ZJ Ct·.:.i ci"• ,\_~o·:omedor
-
-LEI N° R . R2S , DE 1 2 DE JUNHO DE 2009 AUTORIA: DEPUTADO RODRIGO SOARES
+AUTORIA: DEPUTADO RODRIGO SOARES
 
 Concede o Título de Cidadão Paraibano ao Secretário de Desenvolvimento Territorial do Ministério do Desenvolvimento Agrário, José Humberto Oliveira.
 

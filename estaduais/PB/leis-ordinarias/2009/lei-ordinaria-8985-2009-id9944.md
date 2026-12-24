@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, qur colo
+LEI Nº 8.985, DE 11 DE DEZEMBRO DE 2009.
 
-LEI foi publicada no DOE, neste Data 13112/09
-
-=
-
-| LEI N°.8.985 DE 11 DE DEZEMBRO | DE 2009 | Gerencia Executiva de Registro de Alos e |
-|---|---|---|
-| ALTORIA: DEPUTADO GERVÁSIO MAIA |  | Iraislação da Casa Civil do Governador |
+AUTORIA: DEPUTADO GERVÁSIO MAIA
 
 Denomina de Judite Ferreira da Silva, o Prédio do Centro de Referência de Assistência Social - CREAS, localizada no Município de Prata, neste Estado.
 

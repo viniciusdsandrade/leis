@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8281"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8281/8281_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.095, de 01 de novembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA ~~:.\_JJ.~.·---.1. A../ \_\_\_QQ\_ wala CivU do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° a.o9s , DE 01 DE NOVEMBRO DE 2006
+LEI Nº 8.095, DE 1º DE NOVEMBRO DE 2006.
 
 Denomina de Benedita Silva Carlos a Escola Estadual do Ensino Fundamental em Lagoa do Mato, no Município de Remígio, e dá outras providências.
 

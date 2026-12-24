@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8988"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8988/8988_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.599, de 30 de junho de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico , para os devirio~ In.;; lfL!e esta
-
-LEI Wi publicada no DOE. nesta Dala \_Q.J..i...Q\_\_LL..f5.. r C<:".P.~.~-'3,~o.,\_\_~
-
-LEIN° 8.S99 \* ESTADO DA PARAÍBA
-
-, DE 30 DE JUNHO Gerênc1a EJCecutiva~dt:: Regtstro de Atos e Lr~C]tslaçàn ôa Casa Civil do Governado'
-
-DE 2008
+LEI Nº 8.599, DE 30 DE JUNHO DE 2008.
 
 Denomina de Centro Cultural do Terceiro Setor "João Balula", o prédio do antigo Grupo Escolar Thomaz Mindelo, localizado na cidade de João Pessoa, neste Estado e dá outras providências.
 

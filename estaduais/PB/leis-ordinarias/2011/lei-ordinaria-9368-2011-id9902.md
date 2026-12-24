@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/9902"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/9902/9902_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.368, de 03 de junho de 2011
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, Nesta Data, 021.0612011 Vira Gerência Executiva de Registro de Atos o Legislação da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI N° , DI 03 JUNHO DE 2011
-
-9.368 •UTORIA: DEPUTADO FREI ANASTÁCIO
+LEI Nº 9.368, DE 03 DE JUNHO DE 2011.
 
 Reconhece de Utilidade Pública a Associação Francesa de Solidariedade : Internacional - ESSOR, localizada no Município de João Pessoa, neste Estado.
 

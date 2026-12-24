@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8369"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8369/8369_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.146, de 05 de janeiro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO otARIO OFICIAL NESTA DATA r\_\_\_\_/\_O..L...-1 Jl}\_\_ EM:,\_\_\_ Casa Civil do GovernaJ~
-
-~
-
-ESTADO DA PARAffiA
-
-LEI No 8.146 ,DE os DE JANEIRO DE 2007
+LEI Nº 8.146, DE 05 DE JANEIRO DE 2007.
 
 Denomina de Débora Maroja Guedes a Escola de Ensino Fundamental do Municfpio de Juripiranga, do 2° Núcleo de EducaçAo do Estado, e dá outras providências.
 

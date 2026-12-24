@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, Que esta
+LEI Nº 9.325, DE 11 DE JANEIRO DE 2011.
 
-LEI foi publicada nO DOE, O' ., f
-
-E ' ti a de RegistrO de Atos 9 G8r~n~~1i. )(dec~a~ Civil do Governador Leglsl-.-O a
-
-ESTADO DA PARAÍBA
-
-LEI N" 9.325 , DE 11 DE JANEIRO DE 2011 AUTORIA: DEPUTADA FRANCISCA MOTTA
+AUTORIA: DEPUTADA FRANCISCA MOTTA
 
 Denomina de Pedro Nunes a Rodovia Estadual PB-276, que liga os Municípios de São José do Bonfim e Mãe D'água.
 

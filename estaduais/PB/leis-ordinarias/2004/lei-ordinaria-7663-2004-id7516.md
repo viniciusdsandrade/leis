@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTA DATA . ( Em,..JJ...1.!l\_ tt' · GABINETE CML 00 GOVERNADOR
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7 .663 , DE 16 DE SETEMBRO DE2004
+LEI Nº 7.663, DE 16 DE SETEMBRO DE 2004.
 
 Concede o Títnlo de Cidadão Paraibano ao Juiz do Tribunal Regional do Trabalho o Senhor Paulo Américo Maia de Vasconcelos Filho e dá outras providências.
 

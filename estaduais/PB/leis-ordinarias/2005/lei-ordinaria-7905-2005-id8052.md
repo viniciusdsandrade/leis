@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÃRIO OFICIAL NESTA DATA EM:.•..~...1 ../..~...10$ Casa Civil do .-. ····· ······-~
-
-\* "overnador
-
-LEI Nº 7. 905 'DE 27 DE DEZEMBRO DE2005
+LEI Nº 7.905, DE 27 DE DEZEMBRO DE 2005.
 
 Institui, no âmbito do Estado da Paraíba, o Serviço de Transporte BUGGYTUR e dá outras providências.
 

@@ -10,16 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7941"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7941/7941_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.792, de 06 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIOOFICIAL
-
-• '1 NESTA~TA EM, ~/ ~ '\_[} s::. GABINETECIVIL DO GOV~RNÃÕõR ESTADO DA PARAÍBA
-
-LEI Nº' 1 . 7g,2 , DE O6 DE SETEMBRO DE2005
+LEI Nº 7.792, DE 06 DE SETEMBRO DE 2005.
 
 Concede Titulo de Cidadão Paraibano ao Advogado e Ex-Deputado Federal Francisco Evangelista de Freitas e dá outras providências.
 

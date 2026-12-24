@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8641"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8641/8641_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.270, de 06 de julho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-·-:'crtlflco. para 09 devidos fins, que é$::. •EI foi publicada no DOE, nesta Data O-ll~~ Ce r ênclaxE!CUtiV3 de Registro de Afr." -
-
-LEIN" 8.270 \* ESTADO DA PARAíBA ,DE 06 DE leglsl;;, . - 19 Casa Civil do Govemador
-
-JULHO DE 2007
+LEI Nº 8.270, DE 06 DE JULHO DE 2007.
 
 Concede o Titulo de Cidadão Paraibano ao Senhor Robério Ferreira dos Santos, Chefe Geral da EMBRAPA ALGODÃO, e dá outras providências,
 

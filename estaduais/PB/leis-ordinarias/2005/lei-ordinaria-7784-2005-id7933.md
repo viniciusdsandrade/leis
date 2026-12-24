@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRiO OFICIAL NESTA DATA
-
-EM,i2&\_/ 01::1~ ESTAD0 DA PARAÍBA GABINETF. r.rvu 00 G~~~~?OR
-
-LEI~ 7.784 , DE 07 DE JULHO DE 2005 ~
+LEI Nº 7.784, DE 07 DE JULHO DE 2005.
 
 Autoriza a concessio de uso de uma área de terra localizada na zona rural de Mamanguape à Companhia de Á- gua e Esgotos da Paraíba - CAGEPA e dá outras providências.
 

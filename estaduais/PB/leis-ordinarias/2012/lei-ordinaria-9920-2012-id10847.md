@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Cerifico, para os devidos fias, que esta
-
-Gerência taroova
-
-|  |  |  | ESTADO DA PARAÍBA | e Logistaçãu zicsa Ci / Sovernater |
-|---|---|---|---|---|
-| LEI N° | 9.920 | , DE | 21 DE NOVEMBRO | DE 2012 |
+LEI Nº 9.920, DE 21 DE NOVEMBRO DE 2012.
 
 AUTORIA: DEPUTADO ASSIS QUINTANS
 

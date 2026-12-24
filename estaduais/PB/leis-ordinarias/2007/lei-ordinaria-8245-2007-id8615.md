@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8615"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8615/8615_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.245, de 01 de junho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-C:fl·rtHico, para os devidos fins, que esta Lêl ft>i publicada n .. QOE, n~ste Data
-
-ESTADO DA PARAIBA , Gerên... ªexecutiva de RegisfnHSe Atos-e · Legisl~i\oitâ casa Civil do Governador
-
-LEI No a 245 'DE 01 DE .i unho DE 2007
+LEI Nº 8.245, DE 1º DE JUNHO DE 2007.
 
 Autoriza a transferência de um terreno do domínio do Estado da Paraíba, por doação, para o Município de Cajazeiras.
 

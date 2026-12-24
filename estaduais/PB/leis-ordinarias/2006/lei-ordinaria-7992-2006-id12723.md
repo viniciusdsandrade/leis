@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO oIA<lIO OFICIAL · .\_. ~~I. ' NEST/\ DATA I ..~~ • ...f" . .~~. EM:.â?rs. ..t ...?.. 06- Ca sa Civil do Gov ern ad or ",~~~ . ...... :.
-
-ESTADO DA PARAÍBA
-
-LEI N° 7 .992 ,DE 27 DE ABRIL DE 2006
+LEI Nº 7.992, DE 27 DE ABRIL DE 2006.
 
 Concede Titulo de Cidadão Paraibano ao Senhor Pompeu Borba.
 

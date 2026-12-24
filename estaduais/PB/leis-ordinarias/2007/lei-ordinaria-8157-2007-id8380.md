@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIA.L NESTA DATA
-
-EM:..\_.\_2\_\_\_\_\_ /... o1...\_./ Q\_f\_\_ C&sa Civ i l do Gov e rn ~~ ~
-
-ESTADO DA PARAIBA
-
-LEI N° 8.157 ,DE 05 DE JANEIRO DE 2007
+LEI Nº 8.157, DE 05 DE JANEIRO DE 2007.
 
 Declara de Utilidade Pública Estadual a AssociaçAo de Pais e Amigos do Autista da ·Paraiba - AMA.
 

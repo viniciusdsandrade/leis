@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÂRIO OFICIAL NESTA DATA EM:•...'2 '5° l ...t'J.L.J lfl/f5 Casa mvit do Governaatr
-
-LEI N" 7. 931 ,DE 04 DE JANEIRO DE2006
+LEI Nº 7.931, DE 04 DE JANEIRO DE 2006.
 
 Altera Lei nº 7.269, de 27 de dezembro de 2002, e dá outras providências.
 

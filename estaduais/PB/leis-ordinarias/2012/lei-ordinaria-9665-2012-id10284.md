@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10284"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10284/10284_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.665, de 09 de março de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.665, DE 09 DE MARÇO DE 2012.
 
-LEI foi publicada no DOE, Nesta Da~.1l, t4 i O. Qj:( ...;i
-
-Gerênci xecuU'Ia de Reglstl'o de Atos e Legislação da Casa Civil de:> Grnmrnador
-
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA casa de Epltécio Pessoa
-
-LEI N° 9.665,DE 09 MARÇO DE 2012 AUTORIA: DEPUTADO BRANCO MENDES
+AUTORIA: DEPUTADO BRANCO MENDES
 
 Obriga as empresas permissionárias eJou concessionárias do sistema de transporte intermunicipal do Estado da Paraíba a programarem uma escala de 2 (dois) motoristas a cada viagem com distância igualou superior a 300 (trezentos) quilômetros.
 

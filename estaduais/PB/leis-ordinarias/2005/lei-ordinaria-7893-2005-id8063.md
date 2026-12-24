@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIÀRIO OFICIAI..
-
-,. . . J&."i ~ESTA DATA EM: l I fJfL
-
-LEINº 7.893 • ESTADO DA PARAÍBA , DE 13 DE DEZEMBRO DE2005
+LEI Nº 7.893, DE 13 DE DEZEMBRO DE 2005.
 
 Denomina de Professor Adalberto de Sousa Oliveira a Escola Estadual de Ensino Fundamental e Médio do Município de Cachoeira dos Índios, neste Estado, e dá outras providências.
 

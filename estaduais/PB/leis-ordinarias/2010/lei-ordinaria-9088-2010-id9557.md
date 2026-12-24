@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9557"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9557/9557_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.088, de 07 de maio de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos im.:,. ; .. <,.,
+LEI Nº 9.088, DE 07 DE MAIO DE 2010.
 
-LEI foi public·ada no DOE, ne::.tâ D~ . c r
-
-LE;I N°. 9.088 , DE 07 DE -- AUTORIA: DEPUTADO JOÃO GONÇALVES
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Concede Titulo de Cidadão Paraibano ao Senbor Salim Dornellas Ouverney, Veterano da ONU.
 

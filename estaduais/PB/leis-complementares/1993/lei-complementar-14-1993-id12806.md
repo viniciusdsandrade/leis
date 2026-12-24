@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/12806"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1993/12806/12806_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 14, de 08 de janeiro de 1993
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devid0sfins que esta
-
-LEI COMPLEMENT;"i\ f01 ~~blicad9 no é.~ DOE. Ne~2:J 1~11g.fl3 V)l}]<Z\ , 01 k 5 0;.,. ESTADO DA PARAíB-,ªerêncla E"'G :!:!iv~ de Re;;'sl ro ce Aios e LCGis lac~J C~ Cõsõ (,v:1 C~ GO'iernadof
-
-LEI COMPLEMENTAR NQ 14 , de 08 de janeir o de 1993
+LEI COMPLEMENTAR Nº 14, DE 08 DE JANEIRO DE 1993.
 
 Altera a redação de Dispositivos da
 

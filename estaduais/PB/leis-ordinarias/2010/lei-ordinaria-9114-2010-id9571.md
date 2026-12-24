@@ -10,16 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9571"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9571/9571_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.114, de 07 de maio de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifiéo, para os devidos fins,
-
-LEI foi publicada no DOE, nesl
-
-LEI N° 9.114 , DE 07 DE MAIO ::1Bf~~~\_\_ AUTOlUA: DEPUTADO ROMERO RODRIGUES (;erênci8 EXt~('.utiva df~ Hegisi:!'o ( -L f"!rJlsI8ç~(J da Caso C!vii ao Gnv
+LEI Nº 9.114, DE 07 DE MAIO DE 2010.
 
 Institui campanha, sob responsabilidade da Secretaria Estadual da Saúde, para divulgar as conseqüência do uso indiscriminado de medicamentos pelas pessoas da 38 idade.
 

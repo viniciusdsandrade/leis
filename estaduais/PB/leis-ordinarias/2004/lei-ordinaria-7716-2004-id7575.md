@@ -10,18 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7575"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7575/7575_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.716, de 28 de dezembro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA J Em,dJL/ / Z IO .,
-
-LEI Nº 7. 716
-
-'DE 2 8 DE DEZEMBRO ~INE.TE\_CIVJLOO GOVERtilAOOB
-
-DE2004
+LEI Nº 7.716, DE 28 DE DEZEMBRO DE 2004.
 
 Dispõe sobre a isenção do pagamento da taxa de inscrição, em concursos públicos nos órgãos estaduais da administração direta e indireta, para pessoas doadoras de sangue à rede hospitalar pública ou conveniada com o SUS no Estado da Paraíba.
 

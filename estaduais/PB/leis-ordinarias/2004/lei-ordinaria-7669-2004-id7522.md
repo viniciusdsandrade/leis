@@ -10,16 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/7522"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2004/7522/7522_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.669, de 06 de outubro de 2004
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NES"T,,;,\ DATA Em, Of 1jQ\_\_ 1\_Q}f\_.
-
-GABINETE CIVIL DO GOVERNADOR
-
-LEI N° -7. 669 ' DE o6 DE OUTUBRO DE2004
+LEI Nº 7.669, DE 06 DE OUTUBRO DE 2004.
 
 Dispõe sobre a criação do "Banco do Livro", no Estado da Paraíba, e dá outras providências.
 

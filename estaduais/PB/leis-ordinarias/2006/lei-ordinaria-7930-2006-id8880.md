@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8880"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8880/8880_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.930, de 04 de janeiro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devic:los fins, que esta
-
-\* LEI foi publicacla n~O Ei aesta Oata . f>5' 01 :C..,. JLP ·
-
-LEI N9 7.930 •
-
-,DE 04 DE Gerência Executiva df; : ··"oistro de Atos e l egislação da Casa Civi1do Governador
-
-JANEIRO DE2006
+LEI Nº 7.930, DE 04 DE JANEIRO DE 2006.
 
 Altera dispositivo da Lei nº 5.432 de 19 de agosto de 1991, que "Cria as Casas Abrigos para Mulheres Vitimas de Violência e dá outras providências".
 

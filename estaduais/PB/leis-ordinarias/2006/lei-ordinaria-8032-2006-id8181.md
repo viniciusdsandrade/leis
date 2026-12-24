@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OACIAL NESTA DATA EM:\_tl...é2\_1 ..tJ.. ~/ \_czfz Cas a Civil do Gov ern ado r
-
-ESTADO DA PARAÍBA
-
-LEI Nº 8.032 , DE 19 DE JUNHO DE 2006
+LEI Nº 8.032, DE 19 DE JUNHO DE 2006.
 
 Denomina de Teresinha Lins Pessoa a PB-102 e dá outras providências.
 

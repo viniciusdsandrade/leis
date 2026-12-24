@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10209"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10209/10209_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.592, de 15 de dezembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.592, DE 15 DE DEZEMBRO DE 2011.
 
-LEI foi publicada no De"', Nasto [Da!a~,.J..!(L .(;; I "/,/ ..."-.... !)e/( '" . ' ..".. ~
-
-'\* \_\_ ( .., ,..fl - / , .. ",-,,l, " \ Gerência Executiva de Hegtstro de AlU" I:' Legislação da Casa Civil do Governador ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-9,592
-
-LEI N" , DE1~E DEZEMBRO DE 2011 AUTORIA: DEPUTADO JOÃO GONÇALVES
+AUTORIA: DEPUTADO JOÃO GONÇALVES
 
 Altera dispositivo da Lei n" 8.958, de 30 de ontubro de 2009.
 

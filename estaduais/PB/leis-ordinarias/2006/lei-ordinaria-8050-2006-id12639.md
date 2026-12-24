@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DlA~IO OFICIAl NESTA DATA
-
-EM: .. -.ó..\_. ..I ....;t. . ..:.!2t! Cbsa Civil do Governador
-
-ESTADO DA PARAíBA
-
-LEI N° 8.050 ,DE 05 DE JULHO DE 2006
+LEI Nº 8.050, DE 05 DE JULHO DE 2006.
 
 Concede Titulo de Cidadão Paraibano ao Senhor Edilson Matos de Paiva e dá outras providências.
 

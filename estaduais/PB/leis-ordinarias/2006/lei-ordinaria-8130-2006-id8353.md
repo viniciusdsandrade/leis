@@ -10,14 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8353"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8353/8353_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.130, de 26 de dezembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBliCADO NO OIARIO OfiCIAL NEST~ DATAG EM:.:J.1\_, /Z . g .. Caaa Civil do Governador
-
-LEI N" e .1ao ,DE 26 DE DEZEMBRO DE2006
+LEI Nº 8.130, DE 26 DE DEZEMBRO DE 2006.
 
 Dé nova redaçAo a dispositivos da Lei no 7.718, de 06 de janeiro de 2005, e dá outras providências.
 

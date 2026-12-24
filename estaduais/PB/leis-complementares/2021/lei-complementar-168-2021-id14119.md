@@ -10,14 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/14119"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2021/14119/14119_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 168, de 22 de junho de 2021
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins que esta LEf COMPLEMENTAR foi publicada no DO~, Ne ~Data ~3 I OfO 1omi~ \ ,.-- ' ,,,,.,,.,. ,.- 5?Jí O\ N.MC/\ C\ <LO\ Ger~nci~ Executiva de Registro de Atos e leorslacao da Casa Civil do Governador
+LEI COMPLEMENTAR Nº 168, DE 22 DE JUNHO DE 2021.
 
-LEI COMPLEMENTA R Nº /j 63 DE :);1 DE JUNHO DE 2021. AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Institui as Microrregiões de Água e Esgoto do Alto Piranhas, do Espinharas, da Borborema e do Litoral e suas respectivas estruturas de governança.
 

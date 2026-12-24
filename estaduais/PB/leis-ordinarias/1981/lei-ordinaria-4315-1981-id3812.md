@@ -10,16 +10,15 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/3812"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/1981/3812/3812_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 4.315, de 04 de dezembro de 1981
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Centrico, para os devidos aja, que este
+LEI Nº 4.315, DE 04 DE DEZEMBRO DE 1981.
 
-DECRETO foL republicado ng D. nesta Data + / O/ Certifico, para os devidos fins, que este. Cera dicia Ja DEla 2 P PUÇa pO DOE, nOSIGOVERNO DA PARAIBA Gerência Executiva de Registro de Alos e Legislação da Casa Civil do Goverador era dicia 5áí Gerência Executiva de Registro de Atos e 1 postação da Casa Civil do Govemador
-
-LEI N.° 4.315 de 1981 , de 04 de dezembro Autoriza a instituição da FUN DAÇÃO ESPAÇO CULTURAL DA PARAIBA - FUNESC e dá outras providências.
+Autoriza a instituição da FUN DAÇÃO ESPAÇO CULTURAL DA PARAIBA - FUNESC e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -10,16 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9267"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9267/9267_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.843, de 25 de junho de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que est& .r'
+LEI Nº 8.843, DE 25 DE JUNHO DE 2009.
 
-LEI C.v;. ·,;"~ . t. ·. c:·:·.·; . foi publicada na DOE, nesta Qata ?2 C2 L o G L C[ ° (ÁÓH> '~" y v, :; v; Gerência Executiva de Registro de Atos e Legista<;ao da Casa Civil do Governador
-
-LEI No n. 843 , OE ;:>5 OE JUNHO DE 2009 AUTORIA: DEPUTADO ASSIS QlJINTANS
+AUTORIA: DEPUTADO ASSIS QlJINTANS
 
 Concede o Título de Cidadão Paraibano ao Dr. Elias Fer·nandes Neto.
 

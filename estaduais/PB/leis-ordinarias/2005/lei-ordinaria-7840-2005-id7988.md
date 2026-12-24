@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/7988"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7988/7988_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.840, de 27 de outubro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTA DATA EM, ~~\i .. ,/ \Ü 1\_ffi\_ \(\ GABhITTfcMl 00 GOVERNADO~
-
-LEI Nº 7. s4o
-
-ESTADO DA PARAÍBA ' DE 27 DE OUTUBRO DE2005
+LEI Nº 7.840, DE 27 DE OUTUBRO DE 2005.
 
 Altera a Tabela "A" da Lei nº 5.127, de 27 de janeiro de 1989, e dá outras providências.
 

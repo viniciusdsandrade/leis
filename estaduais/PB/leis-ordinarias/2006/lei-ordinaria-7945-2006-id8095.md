@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO-DIARIO OFlcfAL NESTA DATA )A. ..t ..D.l . . . . . ~á . EM:... ~ e s a êf~ il cto Go v er r. J :: r
-
-ESTADO DA PARAÍBA
-
-LEI N° 7. 945 , DE 10 DE JANEIRO DE2006
+LEI Nº 7.945, DE 10 DE JANEIRO DE 2006.
 
 Altera dispositivo da Lei nº 7.643, de 06 de agosto de 2004, e dá outras providências.
 

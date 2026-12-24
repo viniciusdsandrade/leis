@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12579"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/12579/12579_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.363, de 09 de novembro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico . para os devidos fins. que eSI:J
-
-LEI foi p!:cada no DOE. neste Data : ·1IJ,iz ; 12:; ~ r/ a"rônci;! ExecuUva de f\9gls1rc del'\fos c - ·<:' -, t ? ... J' J.-. Ca , t'.(~-"'·.'·'· .. ·.·..-= u~ Z,:lt~.... .M'I cJQGovemad/J r ESTADO DA PARAlBA
-
-LEI N° 8. 3 63 ,DE 09 DE- NO VEMBRO DE 2007
+LEI Nº 8.363, DE 09 DE NOVEMBRO DE 2007.
 
 Concede o Título de Cidadão Paraibano ao Senhor Edir Macedo Bezerra, proprietário da Rede de Televisão RECORD e Mentor Espiritual da Igreja Universal do Reino de Deus.
 

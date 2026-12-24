@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO ORCIAL NESTA DATA
-
-EM: ao ()/J a/z I Casa Civil do 8 over nldor
-
-LEI N° 8.039 ,DE 19 DE JUNHO DE 2006
+LEI Nº 8.039, DE 19 DE JUNHO DE 2006.
 
 Autoriza o Poder Executivo a permutar, com a Prefeitura Municipal de Alagoa Grande, o imóvel que menciona e dá outras providências:
 

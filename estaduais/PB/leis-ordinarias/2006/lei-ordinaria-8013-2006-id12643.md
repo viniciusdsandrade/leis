@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO olARIO OFICIAL NESTA DATA ECM:3CO asa j l\_o Q.\_\_/p6 . vII do Governador
-
-ESTAOO DA PARAÍBA
-
-LEI N° 8.013 ,DE 29 DE MAIO DE 2006
+LEI Nº 8.013, DE 29 DE MAIO DE 2006.
 
 Denomina de Joseilton Alves da Pau.ão o Ginásio Esportivo da Cidade de Baraún8, recentemente concluído pelo Governo do Estado, e dá out~ providências.
 

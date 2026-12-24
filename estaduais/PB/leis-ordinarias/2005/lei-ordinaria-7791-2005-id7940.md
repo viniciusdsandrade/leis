@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NODIÁRIO OFICIAL , NESTª ATA EM, 4r I 1!)5 GABINETE CIVIL DO GOVERNADOR ESTADO DA PARAiBA
-
-LEI Nº 7 . 791 ' DE 06 DE SETEMBRO DE 2005
+LEI Nº 7.791, DE 06 DE SETEMBRO DE 2005.
 
 Concede Titulo de Cidadão Paraibano ao Promotor de Justiça Doutor Francisco Sagres Macedo Vieira e dá outras providências.
 

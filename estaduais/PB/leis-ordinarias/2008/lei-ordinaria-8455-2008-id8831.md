@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8831"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8831/8831_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.455, de 08 de janeiro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CertIfico, para os devidos fins, que esta
-
-LEI foi publicada no DOE, nesta Data
-
-O tJ-t% á;{ S'?\ À Gerência Executiva de Registro de Atos e
-
-LEI N° 8.455 " EST ADO DA PARAÍBA ,DE 08 DE Leg'slacllo da Casa Civil do Govemavof
-
-JANEIRO DE 2008
+LEI Nº 8.455, DE 08 DE JANEIRO DE 2008.
 
 Concede Título de Cidadão Paraibano ao Senhor Francisco Muniz de Medeiros e dá outras providências.
 

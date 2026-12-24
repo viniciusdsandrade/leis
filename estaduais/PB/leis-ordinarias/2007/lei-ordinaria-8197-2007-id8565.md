@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL
-
-~M:asa .. NESTA DATA ..~ª·../ 9\_;5.\_\_\_\_ / o+ Civil do Goverõã\_d\_Õr\_ ESTADO DA PARAÍBA elo
-
-LEI No 8.197 ,DE 28 DE MARÇO DE 2007
+LEI Nº 8.197, DE 28 DE MARÇO DE 2007.
 
 Denomina de Dr. Vicente Claudino de Pontes a Unidade de Medicina Legal de Guarabira e dá outras providências.
 

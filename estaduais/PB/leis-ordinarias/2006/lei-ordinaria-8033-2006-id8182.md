@@ -10,18 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8182"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8182/8182_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.033, de 19 de junho de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-.\* ~ PUBLICADO NO DIÃRIO OFTCIAL NESTA DATA
-
-LEI Nº 8 . 033 • ESTADO DA PARAÍBA
-
-,DE 19 DE JUNHO ~~: .2.(!.. J \_~f. .. 1 0& sa Ci vil do Gover.~<id-;;r
-
-DE 2006
+LEI Nº 8.033, DE 19 DE JUNHO DE 2006.
 
 Denomina de José Rosendo Primo a Rodovia PB-317 e dá outras providências.
 

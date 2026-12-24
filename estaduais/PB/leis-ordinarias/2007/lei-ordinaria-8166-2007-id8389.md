@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8389"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8389/8389_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.166, de 05 de janeiro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA
-
-et•:~J);;J;, \_\_\_\_DA...~ ----~--- ~ Clvll do Governa or 9-tq ,. ESTADO DA PARAIBA
-
-LEIN° 8.166 ,DE os DE JANEIRO DE 2007
+LEI Nº 8.166, DE 05 DE JANEIRO DE 2007.
 
 Dispõe sobre a colocação de cadeiras em elevadores monitorados por ascensoristas.
 

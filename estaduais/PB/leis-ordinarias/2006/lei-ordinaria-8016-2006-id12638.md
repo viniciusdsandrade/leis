@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OFICIAL. NESTA DAT .~ 6 EM:.-ªº\_I . .6....... () ...\_ Casa Civil do Gov ern ad or
-
-ESTADO DA PARAÍBA
-
-LEI N° 801 6 , DE 29 DE MAIO DE 2006
+LEI Nº 8.016, DE 29 DE MAIO DE 2006.
 
 Dispõe sobre a inclusão do Carnaval do Município de Itabaiana no Calendário de Eventos Turísticos do Estado.
 

@@ -15,14 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LEl foi publicada no DO E Nesta rata, 09/0112008
-
-|  |  |  |  |  | Vera Lúcia 20 |
-|---|---|---|---|---|---|
-|  |  |  |  |  | Gerência Executiva de Registro de Atos |
-|  |  |  |  |  | e Legisiação da Casa Civil do Governado |
-|  | ESTADO DA PARAÍBA |  |  |  |  |
-| LEI N° 8.463 | , DE | 08 | DE | JANEIRO | DE 2008 |
+LEI Nº 8.463, DE 08 DE JANEIRO DE 2008.
 
 Concede Título de Cidadão Paraibano ao Presidente do Conselho Regional de Óptica e Optometria do Estado da Paraíba - CROO/PB, Senhor José Acélio de Queiroz, e dá outras providências.
 

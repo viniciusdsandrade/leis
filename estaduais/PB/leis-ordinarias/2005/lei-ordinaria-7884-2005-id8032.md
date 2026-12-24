@@ -15,9 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-!PUBLICADO NO DIÁRIO OFICIAL NESTA DATA • 3 ,\_\_ /.!... ../ \_ Q\_s\_ EM· ··--~·, d Governador cas.a C1v1 o
-
-LEI Nº 7. 884 • ESTADO DA PARAÍBA 'DE 02 DE DEZEMBRO DE2005
+LEI Nº 7.884, DE 02 DE DEZEMBRO DE 2005.
 
 Transforma cargos criados pela Lei nº 7.409 e dá outras providências.
 

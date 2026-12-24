@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8275"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8275/8275_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.090, de 01 de novembro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBliCADO NO DIARIO OFICIAl NESTA DATA
-
-~/-...J...A../....º.~-- EM:.....
-
-\* Casa Civ ~1 d-o .Gov ernador
-
-ESTADO DA PARAÍBA
-
-LEI No s.o9o , DE ·o:t. DE NOVEMBRO DE 2006
+LEI Nº 8.090, DE 1º DE NOVEMBRO DE 2006.
 
 Concede Título de Cidadão Paraibano ao Engenheiro Elétrico Ivan Muller Botelho.
 

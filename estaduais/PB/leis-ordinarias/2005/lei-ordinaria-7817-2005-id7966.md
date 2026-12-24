@@ -10,18 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7966"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7966/7966_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.817, de 22 de setembro de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-CeMico, pata os dovldO·.nns, que Csl~ L E I foi publicada no O O E, ;} ~OO N9.13 O.la,
-
-..
-
-LEmsuç}.O R.ev0jAd& . n- " ,- <i PCl1. Lei D.O.E. I I~· .~ .'l !I ,' /..., '..,: - .. ( . ....
-
-LEIN° 7.817 ,DE 22 DE SETENORO DE 2005
+LEI Nº 7.817, DE 22 DE SETEMBRO DE 2005.
 
 Dá nova redaçlio ao art. 36 da Lei nO S.360, de 17 de janeiro de 1991, e Lei n° 7.091, de 25 de j unho de 2002, altera dispositivos da Lei n° 7.S89, de 09 de junho de 20M, e dá outras providências.
 

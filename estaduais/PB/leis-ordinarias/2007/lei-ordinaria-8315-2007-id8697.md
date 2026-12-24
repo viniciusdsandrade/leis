@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-ncln Executiva de Regi~tro de Atos e · Geré\_ L~slaçi!o r:~.casa Civil do Govem~dor
-
-LEIN° 8.315 • ESTADO DA PARAÍBA
-
-,DE 03 DE SETEMBRO DE2007
+LEI Nº 8.315, DE 03 DE SETEMBRO DE 2007.
 
 Institui, no Calendário Oficial do Estado da Parafba, o Dia do Ouvidor e da Ouvidora e dá outras providências.
 

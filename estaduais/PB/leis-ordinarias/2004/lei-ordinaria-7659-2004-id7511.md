@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTA DATA Em,\_J\_j/ 'f 1.ll:L GABINETE CIVIL DO GOVERNADOR
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7 .659 , DE 16 DE SETEMBRO DE 2004
+LEI Nº 7.659, DE 16 DE SETEMBRO DE 2004.
 
 Dispõe sobre a garantia de obtenção de vagas em creches e escolas públicas para pessoas portadoras de deficiência próximas de suas residências e dá outras providências.
 

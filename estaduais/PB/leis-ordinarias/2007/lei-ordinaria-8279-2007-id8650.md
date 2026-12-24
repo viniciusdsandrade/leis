@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8650"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8650/8650_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.279, de 06 de julho de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-, ... ara os devidos [j(,>.. " " ~ .;:;ta LE.I foi publicada no DOE. nesta Data
-
-~ .. OI I Q+t~=t- . 'li • ';.;;. I,~ ,~ ~ . M' , ,":' ' . .•~ .
-
-::: .... , ~, 3. . , ~8 rência Executiva de Registro de Atos e l.' ' .. - ' - " 'I Casa Civil do Govemador
-
-ESTADO DA PARAíBA
-
-LEI N° 8.279 ,DE :)6 DE j llLHO DE 2007
+LEI Nº 8.279, DE 06 DE JULHO DE 2007.
 
 Reconhece de Utilidade Pública a Associação de Desenvolvimento Comunitário de Baraúna ADECOB, localizada na cidade de Baraúna, neste Estado, e dá outras providências.
 

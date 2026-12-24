@@ -10,22 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8849"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2008/8849/8849_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.473, de 08 de janeiro de 2008
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certlflco, para os devidos fins, que esta
-
-LEI oi publicada no DOE, nesta Data
-
-LEI N° 8.473 \* ESTADO DA PARAÍBA
-
-,DE 08 DE .. ~-0.n?i:"' Ex~cutiva de Registro de Atrv· --
-
-JANEIRO \_... Casa Civil do Govem&e....,
-
-DE 2008
+LEI Nº 8.473, DE 08 DE JANEIRO DE 2008.
 
 Inclui, no Calendário de Eventos Turísticos do Estado da Paraiba, o Balaio Cultural de Boqueirão.
 

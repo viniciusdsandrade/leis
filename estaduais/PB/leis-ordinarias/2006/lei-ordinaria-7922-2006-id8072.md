@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--PUBLICADO NO DIARIO OFICIAL NESTA DATA.
-
-EM: 2.. \_) . . . J.. . . . -1 .D.6.....- Ca s·ã· Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7. 922 ,DE 04 DE JANEIRO DE2006
+LEI Nº 7.922, DE 04 DE JANEIRO DE 2006.
 
 Fica denominada de José Ramalho Neto a Rodovia Estadual PB nº 383, que liga o municfpio de Sousa ao municfpio do Lastro, neste Estado.
 

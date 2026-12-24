@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10128"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10128/10128_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.512, de 14 de novembro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, Que esta
+LEI Nº 9.512, DE 14 DE NOVEMBRO DE 2011.
 
-LEI foi publicada no DOE, No.ta Data, ..1!iLiJ..\_. .L2\_c:iJ ((&~CA.. ()U...\..L, \,.../ " (..~\_c..~\_\_ \_ Gerênc:ia Executiva de Registro de Ato:, e LegfsfaçAo da Casa Civil do Governador ESTADO DA PARAiBA
-
-LEI N° 9.51~ ,DE 14 DE NOVEMBRO DE 2011 AUTORIA: DEPTUADO VITURIANO DE ABREU
+AUTORIA: DEPTUADO VITURIANO DE ABREU
 
 Institni O dia 24 de jnlho como o Dia Estadual da Agricultura Familiar no Estado da Paraíba
 

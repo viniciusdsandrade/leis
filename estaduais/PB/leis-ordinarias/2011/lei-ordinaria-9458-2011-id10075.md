@@ -10,18 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10075"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2011/10075/10075_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.458, de 07 de outubro de 2011
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.458, DE 07 DE OUTUBRO DE 2011.
 
-LEI foi pUblicada no DOE, Ne." D.la, º- 8. l\_~ ar v '! "O\_\_ J1\_",.J\_ f/' -).M' ~- k .<::.'-/0. ~'-;l c;'\ ~ ':L-- Ger6ncia Executiva de Rogistro de Atos e Legtstaçlo da Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-L~:l N° 9.458 , DE DE OUTUBRO 07 DE 2011 AUTORIA: DEPUTADO ANDRÉ GADELHA
+AUTORIA: DEPUTADO ANDRÉ GADELHA
 
 Reconhece de Utilidade Pública a Associação Abrigo Amor de Mãe - AAAM, localizada no Município de Lucena, neste Estado.
 

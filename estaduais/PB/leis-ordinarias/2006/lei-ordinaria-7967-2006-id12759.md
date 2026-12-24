@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12759"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/12759/12759_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.967, de 06 de abril de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO orARIO OFIGIAL
-
-., ESTADO DA PARAÍBA NE ST/\ Cf. r!" EM:•.T...\_. \_I Lt I tO 6 CU8 Civil "d'~"'Gii'~ ';-;'~;;-d'';;-
-
-LEIN° 7.967 ,DE 06 DE al)ril DE 2006
+LEI Nº 7.967, DE 06 DE ABRIL DE 2006.
 
 Reconhece de Utilidade Pública a Associação de Pais e Amigos de Excepcionais - APAE de São João do Rio do Peixe e dá outras providências.
 

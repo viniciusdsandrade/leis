@@ -10,14 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9574"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9574/9574_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.117, de 13 de maio de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins. que .s
+LEI Nº 9.117, DE 13 DE MAIO DE 2010.
 
-LEI f . reN'bllcada no DOE. nesta Da "~C; O ESTADO DA PARAíBA .. 17\ Gerência Executiva de Registro de Atos j I~eaislacao da Casa Civil do G('IvemÁ'(lf' LEIN' 9.117 DE 13 DE MAIO 2010 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Autoriza a transferência de um Imóvel do domínio do Estado da Paraíba, por doação, para o Município de São Bento.
 

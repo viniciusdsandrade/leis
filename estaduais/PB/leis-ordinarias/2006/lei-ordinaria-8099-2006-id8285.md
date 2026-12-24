@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-pUBLICADO NO OIARIO OFICIAL NESTA DATA EM: oô---,\_. \_tA,-~ Caaa Clvll do Governador
-
-LEI N° 8.099 \* ESTADO DA PARAÍBA
-
-,DE 01 DE NOVEMBRO DE 2006
+LEI Nº 8.099, DE 1º DE NOVEMBRO DE 2006.
 
 Denomina de Manoel Raimundo de Souza o Centro de Couro Calçadista de Campina Grande e dá outras providências.
 

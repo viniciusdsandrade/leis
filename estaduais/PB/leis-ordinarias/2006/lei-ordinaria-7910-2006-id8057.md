@@ -10,20 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8057"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2006/8057/8057_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.910, de 04 de janeiro de 2006
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA
-
-5.,.. . J. . . . .../ EM: ..... ..1 .. .Q.é\_\_
-
-\* Casa Civil do Governador
-
-ESTADO DA PARAÍBA
-
-LEI Nº 7. 910 'DE o4 DE JANEIRO DE2006
+LEI Nº 7.910, DE 04 DE JANEIRO DE 2006.
 
 Concede o Título de Cidadão Paraibano ao Excelentissimo Senhor Juiz Federal Rogério Roberto Gonçalves de Abreu.
 

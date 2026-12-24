@@ -15,15 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado, da imagem da página, por dois leitores que se conferem, sem revisão; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta LE cada no DOE, nesta Dala 12/04109 11 Shen Geriacis Expcutiva de Registro de Atos e Legistação de Cana Civi de Governador
+LEI Nº 8.758, DE 15 DE ABRIL DE 2009.
 
-ESTADO DA PARAIBA
-
-| LEI N° | 8.758 | DE | 15 DE | ABRIL | DE 2009. |
-|---|---|---|---|---|---|
-|  |  |  |  |  | Concede o Título de Cidadão |
-|  |  |  |  |  | Paraibano ao Senhor Antonio José |
-|  |  |  |  |  | Cavalcante (Tom |
+Concede o Título de Cidadão Paraibano ao Senhor Antonio José Cavalcante (Tom
 
 Cavalcante).
 

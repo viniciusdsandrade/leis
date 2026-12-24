@@ -15,17 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO mARIO ORClAL .-. ' .~~ NESTA DATA
-
-e.fs.. . 4..... ../ . º.q;; : r It·
-
-. ' :~ ;.~: • .~:.:
-
-\_..... . :. ... . EM: ... .I .. Casa Civil do Governa
-
-ESTADO DA PARAÍBA
-
-LEI N° 7.996 ,DE 27 DE ABRIL DE 2006
+LEI Nº 7.996, DE 27 DE ABRIL DE 2006.
 
 Institui o Dia Estadual da Mulher Evangélica.
 

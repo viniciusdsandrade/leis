@@ -10,18 +10,15 @@ publicacao: "doe"
 fonte: "https://sapl.al.pb.leg.br/norma/13213"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2017/13213/13213_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Complementar nº 144, de 29 de junho de 2017
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-LEI' COMPLEMENTAR foi publicado no DOE/ko~~
+LEI COMPLEMENTAR Nº 144, DE 29 DE JUNHO DE 2017.
 
-LEI COMPLEMENTAR N° 14'-i • ESTADO DA PARAÍBA
-
-DE ó09 DE Gertncio Executivo de Registro de Ato:· e tegislo\óo .:. ~ Ci,il d, G o ver n O ~ , ,
-
-JUNHO DE 2017. AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera .. Lei Complementar n° 87, de 02 de dezembro de 2008, que dispõe sobre a Organização Estrutural e Funcional da Polícia Militar do Estado da Paraíba e dá outras providências.
 

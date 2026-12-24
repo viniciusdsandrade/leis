@@ -10,16 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10302"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10302/10302_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.675, de 18 de abril de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.675, DE 18 DE ABRIL DE 2012.
 
-LEI foi publicada no DOE, Jfi..LQ!L.L@L::2 Nasta Data, , /./1c~ ~ ~- (~ s.~~.!::'\ ...- Gerência Executiva de Registro de Atos e ESTADO DA rARAJBA LeglslaçAo da Casa Civil do Governador ASSEMBLÉlA LEGISLATIVA C\_ de EplttJdo Pessoa
-
-LEI N° 9.675, DE lsDE ABRIL DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Revoga as Leis nOs 9.599, de 16 de dezembro de 2011, e 9.640, de 19 de dezembro de 2011.
 

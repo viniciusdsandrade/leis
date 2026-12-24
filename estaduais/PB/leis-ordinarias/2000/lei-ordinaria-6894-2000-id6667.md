@@ -10,18 +10,13 @@ publicacao: "DIARIO OFICIAL"
 fonte: "https://sapl.al.pb.leg.br/norma/6667"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2000/6667/6667_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 6.894, de 02 de junho de 2000
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-eer Ltfi co. pata Os CICvluGS li\ • I" ' ) <>
-
-LEI foi publicada no DOE. nesta Data
-
-- o".,j~O.O- ,, e, ~o- ~~\_;;.:::.>~ª==------ Gerência E.xecutrvo d& R~gistro de Atos e , eau l.eÇ)l.slaç.êo da ()-.AI do Governador ESTADO DA PARAIBA
-
-LEI N.0 6.894, DE 02 DE JUNHO DE 2000
+LEI Nº 6.894, DE 02 DE JUNHO DE 2000.
 
 Cria o Programa Estadual de Incentivo à Cultura (PROCULT) e dá outras providências.
 

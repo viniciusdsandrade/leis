@@ -10,18 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9551"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9551/9551_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.097, de 07 de maio de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos t!ll::;! "' ,:.':
+LEI Nº 9.097, DE 07 DE MAIO DE 2010.
 
-LEI foi plIblicada no DOE, nesta Oaw.
-
-:::~:~ .....;..,..--
-
-LEI N° DE 07 ~é,ç;'Wi<ro'ltiva d. F{~~",ll~'.'i'n," 9.097 , >qlslaçac.da CasaCivil~~~A'M:rje' AUTORIA: DEPUTADO BRANCO MENDE .
+AUTORIA: DEPUTADO BRANCO MENDE
 
 Dispõe sobre a criação de Campanha de Orientação e Prevenção do Câncer de Intestino, e dá outras providências.
 

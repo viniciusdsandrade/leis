@@ -10,18 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7928"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7928/7928_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.779, de 07 de julho de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIÁRIO OFICIAL NESTA DATA
-
-EM, Q ~I o-+ I '0<:) GABINETE CIVIL 00 GOVERNADOR
-
-~
-
-LEI \_NO 1. 779 'J , DE 07 DE julho DE 2005
+LEI Nº 7.779, DE 07 DE JULHO DE 2005.
 
 Cria a Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA e dá outras providências.
 

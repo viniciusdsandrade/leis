@@ -10,16 +10,13 @@ publicacao: "Diario Oficial"
 fonte: "https://sapl.al.pb.leg.br/norma/7905"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2005/7905/7905_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 7.756, de 15 de junho de 2005
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIARIO OACIA\. NESTA..DATA ~ \_.01...\_1 \_tJ~\_
-
-LEI Nº 7. 756 \* ESTADO DA PARAÍBA ' DE 15 DE JUNHO Cau Clv il do Governador
-
-DE2005
+LEI Nº 7.756, DE 15 DE JUNHO DE 2005.
 
 Altera dispositivos da Lei oº 7.518, de 09 de janeiro de 2004.
 

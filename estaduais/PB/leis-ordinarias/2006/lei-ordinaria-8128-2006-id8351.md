@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO rliAqtO OACIAL NESlA DATA
-
-fi\_, ,!.g· · O 6 EM: ... Cua Civil do Governa do!
-
-ESTADO DA PARAÍBA
-
-LEI N° 8.128 I ,DE 26 DE DEZEMBRO DE2006
+LEI Nº 8.128, DE 26 DE DEZEMBRO DE 2006.
 
 Denomina de Antônio Franco da Costa o Ginásio de Esportes da cidade de Diamante-PB e dá outras providências.
 

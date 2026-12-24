@@ -10,18 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9525"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9525/9525_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.082, de 15 de abril de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certi1ico, para os devidos fins, que e~a
-
-LEI foi publicada no DO .- •
-
-Nesta Data .>WJt tf...J.Pf!10 O r "- F '-:-- 6 I];CA ~'-~'Atõ~;;- Gerência Exocuti\l3 da Re{jt ~MO \.13 do Legietac;lo <la Ca~a Civil do Govcma r EST A.DO DA PARAlsA ASSEMBLÉIA LEGISLATIVA Casa de Epirácio Pessoa
-
-LEI N' 9.082. DE lsDE ABRIL DE 2010.
+LEI Nº 9.082, DE 15 DE ABRIL DE 2010.
 
 Cria o subsídío para o Grupo GPC Polícia Civil da Paraíba e dá outras providências.
 

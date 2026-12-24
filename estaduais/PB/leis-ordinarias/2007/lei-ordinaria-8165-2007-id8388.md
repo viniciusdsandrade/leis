@@ -10,16 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/8388"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/8388/8388_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.165, de 05 de janeiro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OFICIAL NESTA DATA fA.t . . .O..A...~...al\_ lM:....... eua Civil do G ov eWt~'
-
-ESTADO DA PARAÍBA
-
-LEI No 8 .165 ,DE 05 DE J ANEI RO DE2007
+LEI Nº 8.165, DE 05 DE JANEIRO DE 2007.
 
 Reconhece de Utilidade Pública a AssociaçAo dos Praças da PoHcia e Bombeiro Militares da Paraíba (ASPRA-PB) e dá outras providências.
 

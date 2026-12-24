@@ -15,11 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que esta
+LEI Nº 9.653, DE 05 DE JANEIRO DE 2012.
 
-LEI foi pUblicada no DOI", ~/ I C' II L'1 Nesta Data, -....l..2.t:... o ..... )[))A <JZ [/-L.:/~ /:<..-1CA· '\v. (7\ ",=') w\_.\_ Gerência Executiva de Registro da Atos (jt Legislação da Casa Civil do Governador ESTADO DA PARAíBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
-
-LEI N° 9,653, DE 05 DE JANEIRO DE 2012 AUTORIA: DEPUTADO LUCIANO CARTAXO
+AUTORIA: DEPUTADO LUCIANO CARTAXO
 
 Dispõe sobre a obrigatoriedade das concessionanas de antomóveis de plantarem árvores para mitigação do efeito estufa no Estado da Paraíba, e dá outras providências.
 

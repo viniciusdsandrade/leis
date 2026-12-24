@@ -10,20 +10,13 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9272"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2009/9272/9272_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.848, de 25 de junho de 2009
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico. para os devidos fins, que estér .
-
-LEI foi publicada no DOE. neste Data J~ ( c ~ Lc ~ . . l \ L \ v4Yd .
-
-Gerência Executiva de Registro de Atos e L ~~fJI51aç<)o da Casa Civil do Governador
-
-LEI N 8. 848
-
-~ DE DE 25 JUNHO , DE 2009 AliTORIA: DEPUTADO ROMERO RODRIGUES
+LEI Nº 8.848, DE 25 DE JUNHO DE 2009.
 
 Dispõe sob1·e a obrigatoriedade em todo o território do Estado da Paraíba do uso de computadores adaptados para pessoas com deficiência visual em estabelecimentos comerciais, como Lan Houses, Cyber Cafés c similares, no percentual 5/ 1.
 

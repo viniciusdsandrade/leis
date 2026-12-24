@@ -10,22 +10,13 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/12621"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2007/12621/12621_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 8.351, de 19 de outubro de 2007
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-:':ertlfico, para os devidos fins, c; . ·' ·· · ·3
-
-LEI foi publicada r:l DOE, nestE!.Datét" lJ '/. . O
-
-Gerêncl Executiva de Registro de Atos e
-
-LEI N° 8.351 '\*'
-
-,DE 19 DE Legislaçêo d"i! Casa Civil do Govérngdor
-
-OUTUBRO DE 2007
+LEI Nº 8.351, DE 19 DE OUTUBRO DE 2007.
 
 Altera dispositivos da Lei n° 7.517/2003 alterados pela Lei n° 8.185/2007, e dá outras providências.
 

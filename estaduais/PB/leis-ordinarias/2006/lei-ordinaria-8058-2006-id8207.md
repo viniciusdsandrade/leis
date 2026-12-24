@@ -15,11 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DJAQIO OACIAL NESTA DATA \_.â... . ) . . .1 . . . .f2á EM:.. Cas a Ci vi l do Gov er nad or
-
-ESTADO DA PARAÍBA
-
-LEI No 8 .05 8 , DE 05 DE JULHO DE2006
+LEI Nº 8.058, DE 05 DE JULHO DE 2006.
 
 Denomina de Severino Ribeiro Sobrinho a Rodovia PB-169 de acesso à cidade de Baraúnas e dá outras providências.
 

@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO DIARIO OACIAÍ. NESTA DATA
-
-Grdor EM:.. ~\_/ \_\_Q\_fJ\_..f.QL c ••• civil do
-
-ESTADO DA PARAÍBA
-
-LEI No 8.199 , DE 28 DE MARÇO DE 2007
+LEI Nº 8.199, DE 28 DE MARÇO DE 2007.
 
 Declara de Utilidade Pública a FUNDEQ - Fundação Eulália Queiroga e dá outras providências.
 

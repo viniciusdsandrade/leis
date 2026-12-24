@@ -10,18 +10,15 @@ publicacao: ""
 fonte: "https://sapl.al.pb.leg.br/norma/9587"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2010/9587/9587_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.127, de 27 de maio de 2010
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
--·:t~rtifico. para os devidos fins, q,.;ó: i~.sl{-
+LEI Nº 9.127, DE 27 DE MAIO DE 2010.
 
-I\_EI foi publicada no DOE, nesta Data
-
-~~:/R~~\_\_ ;8( 2riClél Executhm (;~; :·;:'~giBtrll de p.,hJS (~ .- ",,-1-,(.<$,-, ,~;-. Ca!;'?: Civil do G(\_1\)~~(r,ac!(Y
-
-LEIN° 9.127 ,DE 27 DE AUTORIA: DEPUTADO JOÃO HENRIQUE \* MAIO DE 2010
+AUTORIA: DEPUTADO JOÃO HENRIQUE
 
 Determina que o Departamento de Trânsito do Estado da Paraíba DETRANIPB divulgue trimestralmente os valores arrecadados com multas de trânsito e sua destinação.
 

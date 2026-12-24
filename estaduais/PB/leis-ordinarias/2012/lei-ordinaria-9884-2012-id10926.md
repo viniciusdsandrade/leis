@@ -10,20 +10,15 @@ publicacao: "DOE"
 fonte: "https://sapl.al.pb.leg.br/norma/10926"
 arquivo: "https://sapl.al.pb.leg.br/media/sapl/public/normajuridica/2012/10926/10926_texto_integral.pdf"
 baixado_em: 2026-10-13
+observacao_fonte: "O carimbo de publicação cobre a epígrafe no original, e o número e o dia são manuscritos: o que não estava legível foi completado pela ficha da Assembleia."
 ---
 # Lei Ordinária nº 9.884, de 19 de setembro de 2012
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-~ertitico, para os devidos fins , Que 9~ti
+LEI Nº 9.884, DE 19 DE SETEMBRO DE 2012.
 
-LEI foi publicada no D OE
-
-ilit N•• t(8~Dal. ~QOb? Og\_1.:2...C.~~l
-
-- M ~ ~ , ,--".- =+:L-~:":"':= ~. ,\....' V ) Gerência Exac~- R09i !>t'rõ' ~~':~t~s e l6QJaJaçAo da Casa Civil do Gov orna dor
-
-LEI N° 9.88" ,DE 19 DE SE 'I'EMBHO DE 2012 AUTORIA: PODER EXECUTIVO
+AUTORIA: PODER EXECUTIVO
 
 Altera a Lei n° 6.379, de 2 de dezembro de 1996, que trata do ICMS, e dá outras providências.
 

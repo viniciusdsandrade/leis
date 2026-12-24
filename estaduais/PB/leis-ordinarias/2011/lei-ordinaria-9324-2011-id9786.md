@@ -15,13 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-Certifico, para os devidos fins, que e~a
+LEI Nº 9.324, DE 11 DE JANEIRO DE 2011.
 
-LEI foi publicada no DO ... , ."1, Q.{' :1of. { Nesta Data, ~ J- .\.r-, .r"- , I~v.. ...,.\_~
-
-Gerência Executiva de Registro de Atos a L.egislaçlo da Casa Civil do Governador ESTADO DA PARAíBA
-
-LEI N" 9.324 ,DE 11 DE JANEIRO DE 2011 AUTORIA: DEPUTADO ROMERO RODRIGUES
+AUTORIA: DEPUTADO ROMERO RODRIGUES
 
 Concede o Título de Cidadão Paraibauo ao Seuhor Marcus Robertsun Scarpa.
 

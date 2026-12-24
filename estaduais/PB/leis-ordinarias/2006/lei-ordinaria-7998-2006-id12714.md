@@ -15,13 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR: é a camada de texto que acompanha o PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO OIA'lIO OFICiAl NEST.\ CAT :\
-
-EM:.dJi\_-,...4.. . .. 06.- Casa Civil do Govern ador
-
-ESTADO DA PARAÍBA
-
-LEI N° 7 . 998 ,DE 27 DE ABRIL DE 2006
+LEI Nº 7.998, DE 27 DE ABRIL DE 2006.
 
 Institui o Dia Estadual do Ministro Evangélico.
 
