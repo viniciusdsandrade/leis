@@ -15,11 +15,9 @@ baixado_em: 2026-12-23
 ---
 # Lei Ordinária nº 1715/1990
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  1715/1990</td><td><br> <strong> Data da Lei</strong></td><td><br>  26/10/1990</td></tr> </table>
+**LEI Nº 1715, DE 12 DE OUTUBRO DE 1990.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 1715, DE 12 DE OUTUBRO DE 1990.**
-
-<table> <tr><td><strong>REAJUSTA, NA FORMA QUE MENCIONA, O AUXÍLIO PECUNIÁRIO PREVISTO NO ARTIGO 33, INCISO I, DO DECRETO LEI Nº 220, DE 18/7/75.</strong></td></tr> </table>
+**REAJUSTA, NA FORMA QUE MENCIONA, O AUXÍLIO PECUNIÁRIO PREVISTO NO ARTIGO 33, INCISO I, DO DECRETO LEI Nº 220, DE 18/7/75.**
 
 **O Governador do Estado do Rio de Janeiro,**  
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

@@ -14,13 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 4042/2002
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  4042/2002</td><td><br> <strong> Data da Lei</strong></td><td><br>  30/12/2002</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ] O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO,** em conformidade com o que dispõe o § 3º do artigo 115 da Constituição Estadual, promulga a Lei nº **4042**, de 30 de dezembro de 2002, oriunda do Projeto de Lei nº **3177** de 2002.
+**O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO,** em conformidade com o que dispõe o § 3º do artigo 115 da Constituição Estadual, promulga a Lei nº **4042**, de 30 de dezembro de 2002, oriunda do Projeto de Lei nº **3177** de 2002.
 
 **LEI Nº 4042, DE 30 DE DEZEMBRO DE 2002.**
 
-<table> <tr><td><strong>AUTORIZA O PODER EXECUTIVO A REGULARIZAR DOAÇÃO E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**AUTORIZA O PODER EXECUTIVO A REGULARIZAR DOAÇÃO E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **A ASSEMBLÉIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO**
 

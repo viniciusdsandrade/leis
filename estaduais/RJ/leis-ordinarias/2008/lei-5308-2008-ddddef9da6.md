@@ -14,15 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 5308/2008
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  5308/2008</td><td><br> <strong> Data da Lei</strong></td><td><br>  14/11/2008</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ]**
-
 O Presidente da Assembléia Legislativa do Estado do Rio de Janeiro, em conformidade com o que dispõe o §5º, combinado com o §7º, do artigo 115 da Constituição Estadual, promulga a Lei nº 5.308, de 14 de novembro de 2008, oriunda do Projeto de Lei nº 171, de 2007.
 
 **LEI Nº 5308, DE 14 DE NOVEMBRO DE 2008.**
 
-<table> <tr><td><strong>DISPÕE SOBRE A OBRIGATORIEDADE DE AFIXAÇÃO DE CARTAZES COM INFORMAÇÕES SOBRE AS DOENÇAS SEXUALMENTE TRANSMISSÍVEIS – DSTS NOS SANITÁRIOS DE USO PÚBLICO DO ESTADO DO RIO DE JANEIRO.</strong></td></tr> </table>
+**DISPÕE SOBRE A OBRIGATORIEDADE DE AFIXAÇÃO DE CARTAZES COM INFORMAÇÕES SOBRE AS DOENÇAS SEXUALMENTE TRANSMISSÍVEIS – DSTS NOS SANITÁRIOS DE USO PÚBLICO DO ESTADO DO RIO DE JANEIRO.**
 
 **A ASSEMBLÉIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO D E C R E T A: Art. 1º** Fica obrigatória a afixação de cartazes educativos nos sanitários de uso público, em local de fácil visualização e leitura, contendo informações básicas sobre as Doenças Sexualmente Transmissíveis – DSTs, bem como sobre as formas de evitá-las.
 

@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 607/1982
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  607/1982</td><td><br> <strong> Data da Lei</strong></td><td><br>  25/11/1982</td></tr> </table>
+**LEI Nº 607, DE 25 DE NOVEMBRO DE 1982.**
 
-**Texto da Lei [ Revogado ] LEI Nº 607, DE 25 DE NOVEMBRO DE 1982.**
-
-<table> <tr><td><strong>ALTERA DISPOSIÇÕES DOS DECRETOS-LEIS NºS 51, DE 03-04-75 E 58, DE 04-04-75.</strong></td></tr> </table>
+**ALTERA DISPOSIÇÕES DOS DECRETOS-LEIS NºS 51, DE 03-04-75 E 58, DE 04-04-75.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

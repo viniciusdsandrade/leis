@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 6176/2012
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  6176/2012</td><td><br> <strong> Data da Lei</strong></td><td><br>  07/03/2012</td></tr> </table>
+**LEI Nº 6176, DE 07 DE MARÇO DE 2012.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 6176, DE 07 DE MARÇO DE 2012.**
-
-<table> <tr><td><strong>DECLARA DE UTILIDADE PÚBLICA A AMI - ASSOCIAÇÃO DE MULHERES DE ITAPERUNA.</strong></td></tr> </table>
+**DECLARA DE UTILIDADE PÚBLICA A AMI - ASSOCIAÇÃO DE MULHERES DE ITAPERUNA.**
 
 O GOVERNADOR DO ESTADO DO RIO DE JANEIRO<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -26,7 +24,6 @@ Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e 
 **Art.1º** Fica declarado de Utilidade Pública a AMI - Associação de Mulheres de Itaperuna.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
-
 
 Rio de Janeiro, em 07 de março de 2012.
 

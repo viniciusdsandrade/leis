@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 4763/2006
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  4763/2006</td><td><br> <strong> Data da Lei</strong></td><td><br>  10/05/2006</td></tr> </table>
+**LEI Nº 4.763 DE 10 DE MAIO DE 2006.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 4.763 DE 10 DE MAIO DE 2006.**
-
-<table> <tr><td><strong>CONSIDERA DE UTILIDADE PÚBLICA O CLUBE IDEAL -  SOCIEDADE IDEAL DOS APOSENTADOS E PENSIONISTAS.</strong></td></tr> </table>
+**CONSIDERA DE UTILIDADE PÚBLICA O CLUBE IDEAL - SOCIEDADE IDEAL DOS APOSENTADOS E PENSIONISTAS.**
 
 **A Governadora do Estado do Rio de Janeiro,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -30,5 +28,3 @@ Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e 
 Rio de Janeiro, em 10 de maio de 2006.
 
 **ROSINHA GAROTINHO Governadora**
-
-**Informações Básicas**

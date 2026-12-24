@@ -5,6 +5,9 @@ tipo: "Emenda Constitucional"
 numero: "59"
 data: 2015-04-09
 ementa: "MODIFICA O INCISO II DO ARTIGO 89, ALTERA O INCISO I DO §1º DO ARTIGO 128 E O INCISO VI DO ARTIGO 156, E ACRESCENTA DISPOSITIVO AO ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS DA CONSTITUIÇÃO ESTADUAL, RELATIVO AO LIMITE DE IDADE PARA A APOSENTADORIA COMPULSÓRIA DO SERVIDOR PÚBLICO EM GERAL."
+data_publicacao: "2015-04-10"
+projeto: "01-A/2015"
+autoria: "LUIZ PAULO"
 situacao: "Em Vigor"
 revogada: false
 versao_texto: "texto da base de legislação da ALERJ"
@@ -14,15 +17,11 @@ baixado_em: 2026-12-06
 ---
 # Emenda Constitucional nº 59/2015
 
-<table> <tr><td><strong> Emenda Constitucional nº</strong></td><td> 59/2015</td><td><strong> Data da promulgação</strong></td><td>09/04/2015</td></tr> </table>
-
-**Texto da Emenda Constitucional [ Em Vigor ]**
-
 A Mesa Diretora da Assembleia Legislativa do Estado do Rio de Janeiro, nos termos do art. 111, §2°, da Constituição Estadual, faz saber que foi aprovada e, por este ato, é promulgada a seguinte
 
 **EMENDA CONSTITUCIONAL N° 59, DE 2015**
 
-<table> <tr><td><strong>MODIFICA O INCISO II DO ARTIGO 89, ALTERA O INCISO I DO §1º DO ARTIGO 128 E O INCISO VI DO ARTIGO 156, E ACRESCENTA DISPOSITIVO AO ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS DA CONSTITUIÇÃO ESTADUAL, RELATIVO AO LIMITE DE IDADE PARA A APOSENTADORIA COMPULSÓRIA DO SERVIDOR PÚBLICO EM GERAL.</strong></td></tr> </table>
+**MODIFICA O INCISO II DO ARTIGO 89, ALTERA O INCISO I DO §1º DO ARTIGO 128 E O INCISO VI DO ARTIGO 156, E ACRESCENTA DISPOSITIVO AO ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS DA CONSTITUIÇÃO ESTADUAL, RELATIVO AO LIMITE DE IDADE PARA A APOSENTADORIA COMPULSÓRIA DO SERVIDOR PÚBLICO EM GERAL.**
 
 **A ASSEMBLÉIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO D E C R E T A: Art. 1º** O inciso II do artigo 89 da Constituição Estadual passa a vigorar com a seguinte redação:
 
@@ -55,7 +54,3 @@ Assembleia Legislativa do Estado do Rio de Janeiro, em 08 de abril de 2015.
 **DEPUTADO JORGE PICCIANI Presidente**
 
 **Deputado WAGNER MONTES Deputado ANDRÉ CECILIANO 1º Vice-Presidente 2º Vice-Presidente Deputado MARCUS VINICIUS Deputado CARLOS MACEDO 3º Vice-Presidente 4º Vice-Presidente Deputado GERALDO PUDIM Deputada SAMUEL MALAFAIA 1º Secretário 2º Secretário Deputado FÁBIO SILVA Deputado PEDRO AUGUSTO 3º Secretário 4º Secretário Deputado ZITO Deputado BEBETO 1º Vogal 2º Vogal Deputado RENATO COZZOLINO Deputado MÁRCIO CANELLA 3º Vogal 4º Vogal**
-
-<table> <tr><td><br> </td><td><br> </td></tr>  <tr><td><br> <strong>Proposta de Emenda </strong><br> <strong>Constitucional nº</strong></td><td><br>  <ul> 01-A/2015</ul> </td></tr>  <tr><td><br> <strong>Autoria</strong></td><td><br>  <ul> LUIZ PAULO</ul> </td></tr>  <tr><td><br> <strong>Mensagem nº</strong></td><td><br>  <ul> </ul> </td></tr>  <tr><td><br> <strong>Data de publicação</strong></td><td><br>  <ul> 10/04/2015</ul> </td></tr> </table>
-
-<table> <tr><td> <ul><strong> Tipo de Revogação</strong></ul> </td><td> <ul> Em Vigor</ul> </td></tr>  <tr><td> <ul><strong> Revogação</strong></ul> </td><td> <ul> </ul> </td></tr> </table>

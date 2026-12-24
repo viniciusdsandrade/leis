@@ -6,6 +6,7 @@ Texto: API v2 da ALMG; XML com o HTML da norma em <conteudo>.
 import csv
 import datetime as dt
 import gzip
+import html
 import os
 import re
 import sys
@@ -16,6 +17,7 @@ from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from comum import RAIZ_ESTADUAIS, Rede, caminhos, executar, gravar, html_para_md  # noqa: E402
+from tabela_enxuta import tabelas_enxutas
 
 UF = "MG"
 CSV_URL = "https://dadosabertos.almg.gov.br/arquivo/legislacao-mineira/download?ano={}"
@@ -66,6 +68,38 @@ class TextoNorma(HTMLParser):
 
     def handle_charref(self, nome):
         self.handle_data(f"&#{nome};")
+
+
+def pagina_do_site(r):
+    q = ([("comp", r["Complemento"])] if r["Complemento"] else []) + ([("cons", "1")] if r["LinkTextoAtualizado"] else [])
+    return f"https://www.almg.gov.br/legislacao-mineira/texto/{r['Tipo']}/{r['Numero']}/{r['Ano']}/" + ("?" + urllib.parse.urlencode(q) if q else "")
+
+
+def so_letras(md):
+    return re.sub(r"[\W_]", "", re.sub(r"<[^>]+>", "", html.unescape(md))).lower()
+
+
+def forma_do_site(r, conteudo, cache):
+    """(conteúdo, URL) da página do site da ALMG, se ela traz as mesmas letras e algarismos que a API; senão, None.
+
+    A API entrega cada tabela numa linha só e apaga o risco dos dispositivos revogados, que assim parecem valer. A página traz os dois."""
+    url = pagina_do_site(r)
+    arquivo = cache.replace(".xml.gz", ".pagina.html.gz")
+    if os.path.exists(arquivo):
+        with gzip.open(arquivo, "rb") as f:
+            pagina = f.read()
+    else:
+        st, pagina, _ = rede.get(url)
+        if st in (401, 403, 429):
+            bloqueado.set()
+        if st != 200:
+            return None
+        with gzip.open(arquivo, "wb") as f:
+            f.write(pagina)
+    parser = TextoNorma()
+    parser.feed(pagina.decode("utf-8", errors="replace"))
+    do_site = "".join(parser.partes)
+    return (do_site, url) if so_letras(html_para_md(do_site)) == so_letras(html_para_md(conteudo)) else None
 
 
 def indice():
@@ -145,7 +179,9 @@ def processar(r):
             url = url_html
     if not conteudo.strip():
         return "sem_texto", {"norma": slug, "url": url, "motivo": "conteúdo vazio"}
-    corpo = html_para_md(conteudo)
+    if "/legislacao-mineira/texto/" not in url and len(so_letras(html_para_md(conteudo))) >= 20:
+        conteudo, url = forma_do_site(r, conteudo, cache) or (conteudo, url)
+    corpo = tabelas_enxutas(html_para_md(conteudo))
     if len(re.sub(r"\W", "", corpo)) < 20:
         return "sem_texto", {"norma": slug, "url": url, "motivo": "conteúdo sem texto normativo após conversão"}
     d, m, a = r["DataLegislacao"].split("/") if r["DataLegislacao"] else ("", "", "")

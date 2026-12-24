@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 4631/2005
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  4631/2005</td><td><br> <strong> Data da Lei</strong></td><td><br>  27/10/2005</td></tr> </table>
+**LEI Nº 4.631, DE 27 DE OUTUBRO DE 2005.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 4.631, DE 27 DE OUTUBRO DE 2005.**
-
-<table> <tr><td><strong>DETERMINA A APLICAÇÃO AOS MEMBROS DO PODER JUDICIÁRIO DO ESTADO DO RIO DE JANEIRO DE DISPOSITIVOS A LEI FEDERAL Nº 10.474, DE 27 DE JUNHO DE 2002 E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**DETERMINA A APLICAÇÃO AOS MEMBROS DO PODER JUDICIÁRIO DO ESTADO DO RIO DE JANEIRO DE DISPOSITIVOS A LEI FEDERAL Nº 10.474, DE 27 DE JUNHO DE 2002 E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **A Governadora do Estado do Rio de Janeiro,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

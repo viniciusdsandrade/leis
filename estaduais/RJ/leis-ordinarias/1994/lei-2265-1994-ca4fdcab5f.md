@@ -15,11 +15,9 @@ baixado_em: 2026-12-23
 ---
 # Lei Ordinária nº 2265/1994
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  2265/1994</td><td><br> <strong> Data da Lei</strong></td><td><br>  02/08/1994</td></tr> </table>
+**LEI Nº 2265, 14 DE JUNHO DE 1994.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 2265, 14 DE JUNHO DE 1994.**
-
-<table> <tr><td><strong>CONSIDERA DE UTILIDADE PÚBLICA A SOCIEDADE DE ASSISTÊNCIA E CULTURA SAGRADO CORAÇÃO DE JESUS.</strong></td></tr> </table>
+**CONSIDERA DE UTILIDADE PÚBLICA A SOCIEDADE DE ASSISTÊNCIA E CULTURA SAGRADO CORAÇÃO DE JESUS.**
 
 **O Governador do Estado do Rio de Janeiro,**  
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei.

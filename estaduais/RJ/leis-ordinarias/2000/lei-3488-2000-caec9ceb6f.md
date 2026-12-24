@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 3488/2000
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  3488/2000</td><td><br> <strong> Data da Lei</strong></td><td><br>  13/11/2000</td></tr> </table>
+**LEI Nº 3488, DE 13 DE NOVEMBRO DE 2000**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 3488, DE 13 DE NOVEMBRO DE 2000**
-
-<table> <tr><td><strong>AUTORIZA O PODER EXECUTIVO A IMPLANTAR A UNIDADE QUE MENCIONA E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**AUTORIZA O PODER EXECUTIVO A IMPLANTAR A UNIDADE QUE MENCIONA E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **O Governador do Estado do Rio de Janeiro,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

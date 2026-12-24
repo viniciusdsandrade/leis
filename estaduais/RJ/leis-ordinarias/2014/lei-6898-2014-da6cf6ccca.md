@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 6898/2014
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  6898/2014</td><td><br> <strong> Data da Lei</strong></td><td><br>  29/09/2014</td></tr> </table>
+**LEI Nº 6898 DE 29 DE SETEMBRO DE 2014.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 6898 DE 29 DE SETEMBRO DE 2014.**
-
-<table> <tr><td><strong>DISPÕE SOBRE PROCEDIMENTOS A SEREM ADOTADOS POR EMPRESAS, FARMÁCIAS E UNIDADES DE SAÚDE QUE MANIPULAM NUTRIÇÃO PARENTERAL NO ÂMBITO DO ESTADO DO RIO DE JANEIRO.</strong></td></tr> </table>
+**DISPÕE SOBRE PROCEDIMENTOS A SEREM ADOTADOS POR EMPRESAS, FARMÁCIAS E UNIDADES DE SAÚDE QUE MANIPULAM NUTRIÇÃO PARENTERAL NO ÂMBITO DO ESTADO DO RIO DE JANEIRO.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -72,7 +70,6 @@ XXII – a documentação existente deverá possibilitar o rastreamento de todo 
 **Art. 2° -** O descumprimento de qualquer item desta Lei, sujeita os responsáveis as sanções previstas na legislação sanitária, sem prejuízo de eventuais cíveis e criminais.
 
 **Art. 3º -** Esta Lei entrará em vigor na data de sua publicação, revogando-se a Lei n° 4472 de 03 de dezembro de 2004.
-
 
 Rio de Janeiro, em 29 de setembro de 2014.
 

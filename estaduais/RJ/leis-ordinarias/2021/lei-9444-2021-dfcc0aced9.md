@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 9444/2021
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  9444/2021</td><td><br> <strong> Data da Lei</strong></td><td><br>  29/10/2021</td></tr> </table>
+**LEI Nº 9444 DE 29 DE OUTUBRO DE 2021.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 9444 DE 29 DE OUTUBRO DE 2021.**
-
-<table> <tr><td><strong>DISPÕE SOBRE A AMPLIAÇÃO DAS FORMAS DE PAGAMENTO DOS PLANOS PRIVADOS DE ASSISTÊNCIA À SAÚDE E ODONTOLÓGICA, INDIVIDUAIS OU COLETIVOS, NO ESTADO DO RIO DE JANEIRO.</strong></td></tr> </table>
+**DISPÕE SOBRE A AMPLIAÇÃO DAS FORMAS DE PAGAMENTO DOS PLANOS PRIVADOS DE ASSISTÊNCIA À SAÚDE E ODONTOLÓGICA, INDIVIDUAIS OU COLETIVOS, NO ESTADO DO RIO DE JANEIRO.**
 
 **GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -32,7 +30,6 @@ Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e e
 **Art. 4º** O descumprimento desta Lei sujeitará o responsável ao pagamento de multa, nos termos do Código de Defesa do Consumidor, que deverá ser revertido ao Fundo Especial de Apoio a Programas de Proteção e Defesa do Consumidor – FEPROCON.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
-
 
 Rio de Janeiro, 29 de outubro de 2021.
 

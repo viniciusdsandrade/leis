@@ -14,9 +14,7 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 8174/2018
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  8174/2018</td><td><br> <strong> Data da Lei</strong></td><td><br>  30/11/2018</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ] Norma submetida a ação de inconstitucionalidade - ADI 6133; RI 0025903-71.2019.8.19.0000; RI 0026054-37.2019.8.19.0000; RI 0025645-61.2019.8.19.0000; RI 0025476-74.2019.8.19.0000.**
+**Norma submetida a ação de inconstitucionalidade - ADI 6133; RI 0025903-71.2019.8.19.0000; RI 0026054-37.2019.8.19.0000; RI 0025645-61.2019.8.19.0000; RI 0025476-74.2019.8.19.0000.**
 
 http://portal.stf.jus.br/processos/detalhe.asp?incidente=5693442<br>
 http://www4.tjrj.jus.br/ejud/ConsultaProcesso.aspx?N=201900700145<br>
@@ -28,7 +26,7 @@ http://www4.tjrj.jus.br/ejud/ConsultaProcesso.aspx?N=201900700141
 
 **LEI Nº 8174 DE 30 DE NOVEMBRO 2018.**
 
-<table> <tr><td><strong>INSTITUI, NO ÂMBITO DO ESTADO DO RIO DE JANEIRO, O SEGUNDO DOMINGO DE MAIO COMO FERIADO ESTADUAL.</strong></td></tr> </table>
+**INSTITUI, NO ÂMBITO DO ESTADO DO RIO DE JANEIRO, O SEGUNDO DOMINGO DE MAIO COMO FERIADO ESTADUAL.**
 
 **A ASSEMBLEIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO**
 
@@ -39,6 +37,5 @@ http://www4.tjrj.jus.br/ejud/ConsultaProcesso.aspx?N=201900700141
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 Assembleia Legislativa do Estado do Rio de Janeiro, em 30 de novembro de 2018.
-
 
 **DEPUTADO ANDRÉ CECILIANO 2 º Vice-Presidente**

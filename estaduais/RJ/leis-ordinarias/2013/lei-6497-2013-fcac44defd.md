@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 6497/2013
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  6497/2013</td><td><br> <strong> Data da Lei</strong></td><td><br>  18/07/2013</td></tr> </table>
+**LEI Nº 6497 DE 18 DE JULHO DE 2013.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 6497 DE 18 DE JULHO DE 2013.**
-
-<table> <tr><td><strong> MODIFICA A LEI Nº 2.837, DE 19 DE NOVEMBRO DE 1997, QUE CRIA O CONSELHO ESTADUAL DOS DIREITOS DA MULHER – CEDIM/RJ E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**MODIFICA A LEI Nº 2.837, DE 19 DE NOVEMBRO DE 1997, QUE CRIA O CONSELHO ESTADUAL DOS DIREITOS DA MULHER – CEDIM/RJ E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -30,6 +28,5 @@ Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e 
 **Art. 2º** Esta Lei entrará em vigor na data de sua publicação.
 
 Rio de Janeiro, em 18 de julho de 2013.
-
 
 **SÉRGIO CABRAL Governador**

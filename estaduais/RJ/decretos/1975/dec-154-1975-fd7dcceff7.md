@@ -15,15 +15,9 @@ baixado_em: 2026-12-06
 ---
 # Decreto nº 154/1975
 
-**Decretos Estaduais**
-
-<table> <tr><td><strong> Decreto nº:</strong></td><td> 154/1975</td><td><strong> Data do Decreto:</strong></td><td> 10/06/1975</td></tr> </table>
-
-**Texto do Decreto Estadual [ Em Vigor ]**
-
 DECRETO N.º 154 DE 10 DE JUNHO DE 1975
 
-<table> <tr><td>CRIA FUNÇÕES GRATIFICADAS NO QUADRO PERMANENTE DO ESTADO DO RIO DE JANEIRO, NA SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.</td></tr> </table>
+CRIA FUNÇÕES GRATIFICADAS NO QUADRO PERMANENTE DO ESTADO DO RIO DE JANEIRO, NA SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.
 
 O GOVERNO DO ESTADO DO RIO DE JANEIRO, no uso da atribuição que lhe confere o art. 7º do Decreto-lei nº 1, de 15 de março de 1975.
 
@@ -40,7 +34,6 @@ Governador
 
 Publicação 10/06/75
 
-
 ANEXO A QUE SE REFERE O DECRETO N.º 154, DE 10 DE JUNHO DE 1975
 
 SECRETARIA DE ESTADO DE SEGURANÇA PÚBLICA
@@ -49,7 +42,10 @@ DEPARTAMENTO DE TELECOMUNICAÇÕES – DETEL
 
 FUNÇÕES GRATIFICADAS
 
-<table> <tr><td><div>Símbolo</div></td><td><div>Denominação</div></td><td><div>N.º de Funções</div></td></tr>  <tr><td><div>CAI – 6</div></td><td><div>Assistente II</div></td><td><div>2</div></td></tr>  <tr><td><div>CAI - 4</div></td><td><div>Secretário I</div></td><td><div>2</div></td></tr> </table>
+| Símbolo | Denominação | N.º de Funções |
+| --- | --- | --- |
+| CAI – 6 | Assistente II | 2 |
+| CAI - 4 | Secretário I | 2 |
 
 DECRETO 154 DE 10-6-75
 
@@ -73,9 +69,3 @@ Onde se lê:<br>
 
 Leia-se:<br>
 CAI – 4 Secretário I
-
-<table> <tr><td><strong> Área:</strong></td><td></td></tr>  <tr><td><strong>Data de publicação:</strong></td><td>10/06/1975</td></tr> </table>
-
-**Texto da Revogação :**
-
-<table> <tr><td> <strong>Tipo de Revogação:</strong></td><td>Em Vigor</td></tr> </table>

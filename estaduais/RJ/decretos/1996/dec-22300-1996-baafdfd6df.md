@@ -15,14 +15,9 @@ baixado_em: 2026-12-06
 ---
 # Decreto nº 22300/1996
 
-**Decretos Estaduais**
-
-<table> <tr><td><strong> Decreto nº:</strong></td><td> 22300/1996</td><td><strong> Data do Decreto:</strong></td><td> 26/06/1996</td></tr> </table>
-
-**Texto do Decreto Estadual [ Em Vigor ]**<br>
 DECRETO Nº 22.300 DE 26 DE JUNHO DE 1996.
 
-<table> <tr><td>RETIFICA enquadramentos formalizados nos termos da Lei nº 1.348, de 22.09.88, e dá outras providências.</td></tr> </table>
+RETIFICA enquadramentos formalizados nos termos da Lei nº 1.348, de 22.09.88, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DO RIO DE JANEIRO: no uso de suas atribuições legais, tendo em vista o que consta do processo nº E-01/00819/96, e
 
@@ -41,9 +36,3 @@ Rio de Janeiro, 26 de junho de 1996.
 MARCELLO ALENCAR
 
 PUBLICAÇÃO: 27/06/96
-
-<table> <tr><td><strong> Área:</strong></td><td></td></tr>  <tr><td><strong>Data de publicação:</strong></td><td>27/06/1996</td></tr> </table>
-
-**Texto da Revogação :**
-
-<table> <tr><td> <strong>Tipo de Revogação:</strong></td><td>Em Vigor</td></tr> </table>

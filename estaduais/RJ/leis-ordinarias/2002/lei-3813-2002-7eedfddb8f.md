@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 3813/2002
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  3813/2002</td><td><br> <strong> Data da Lei</strong></td><td><br>  16/04/2002</td></tr> </table>
+**LEI Nº 3813, DE 16 DE ABRIL DE 2002. \***
 
-**Texto da Lei [ Em Vigor ] LEI Nº 3813, DE 16 DE ABRIL DE 2002. \***
-
-<table> <tr><td><strong>PROÍBE AS EMPRESAS CONCESSIONÁRIAS DE DISTRIBUIÇÃO DE ENERGIA ELÉTRICA NO ESTADO DO RIO DE JANEIRO DE REALIZAREM A COBRANÇA DA TAXA DE ILUMINAÇÃO PÚBLICA NA CONTA DE ENERGIA ELÉTRICA.</strong></td></tr> </table>
+**PROÍBE AS EMPRESAS CONCESSIONÁRIAS DE DISTRIBUIÇÃO DE ENERGIA ELÉTRICA NO ESTADO DO RIO DE JANEIRO DE REALIZAREM A COBRANÇA DA TAXA DE ILUMINAÇÃO PÚBLICA NA CONTA DE ENERGIA ELÉTRICA.**
 
 **A GOVERNADORA DO ESTADO DO RIO DE JANEIRO,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

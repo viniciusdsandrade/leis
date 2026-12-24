@@ -15,11 +15,9 @@ baixado_em: 2026-12-23
 ---
 # Lei Ordinária nº 869/1985
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  869/1985</td><td><br> <strong> Data da Lei</strong></td><td><br>  10/06/1985</td></tr> </table>
+**LEI Nº 869, DE 10 DE JULHO DE 1985.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 869, DE 10 DE JULHO DE 1985.**
-
-<table> <tr><td><strong>ALTERA DISPOSITIVOS DO CÓDIGO DE ORGANIZAÇÃO E DIVISÃO JUDICIÁRIAS DO ESTADO DO RIO DE JANEIRO.</strong></td></tr> </table>
+**ALTERA DISPOSITIVOS DO CÓDIGO DE ORGANIZAÇÃO E DIVISÃO JUDICIÁRIAS DO ESTADO DO RIO DE JANEIRO.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO,**  
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

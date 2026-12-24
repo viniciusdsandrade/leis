@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 6242/2012
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  6242/2012</td><td><br> <strong> Data da Lei</strong></td><td><br>  18/05/2012</td></tr> </table>
+**LEI Nº 6242, DE 18 DE MAIO DE 2012.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 6242, DE 18 DE MAIO DE 2012.**
-
-<table> <tr><td><strong>INSTITUI, JUNTO AOS REGISTROS CIVIS DAS PESSOAS NATURAIS, SERVIÇOS ITINERANTES DE REGISTROS, APOIADOS PELOS PODERES PÚBLICOS ESTADUAL E MUNICIPAL, NO ÂMBITO DO ESTADO DO RIO DE JANEIRO, EM REGULAMENTAÇÃO AO ARTIGO 7º DA LEI Nº. 9.534/97 E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**INSTITUI, JUNTO AOS REGISTROS CIVIS DAS PESSOAS NATURAIS, SERVIÇOS ITINERANTES DE REGISTROS, APOIADOS PELOS PODERES PÚBLICOS ESTADUAL E MUNICIPAL, NO ÂMBITO DO ESTADO DO RIO DE JANEIRO, EM REGULAMENTAÇÃO AO ARTIGO 7º DA LEI Nº. 9.534/97 E DÁ OUTRAS PROVIDÊNCIAS.**
 
 O GOVERNADOR DO ESTADO DO RIO DE JANEIRO<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -34,7 +32,6 @@ Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e 
 **Art. 5º** Esta Lei entrará em vigor na data de sua publicação.
 
 Rio de Janeiro, em 18 de maio de 2012.
-
 
 **SÉRGIO CABRAL**<br>
 GOVERNADOR

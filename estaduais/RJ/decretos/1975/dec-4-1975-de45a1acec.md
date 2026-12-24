@@ -6,6 +6,7 @@ numero: "4"
 data: 1975-03-15
 data_publicacao: "1975-03-13"
 ementa: "ESTABELECE A COMPETÊNCIA, APROVA A ESTRUTURA BÁSICA DA SECRETARIA DE ESTADO DE ADMINISTRAÇÃO, E DÁ OUTRAS PROVIDÊNCIAS."
+revogada_por: "REVOGADO PELODECRETO Nº 20.750 DE 20/10/94"
 situacao: "Revogado"
 revogada: true
 versao_texto: "texto da base de legislação da ALERJ"
@@ -15,16 +16,10 @@ baixado_em: 2026-12-06
 ---
 # Decreto nº 4/1975
 
-**Decretos Estaduais**
-
-<table> <tr><td><strong> Decreto nº:</strong></td><td> 4/1975</td><td><strong> Data do Decreto:</strong></td><td> 15/03/1975</td></tr> </table>
-
-**Texto do Decreto Estadual [ Revogado ]**
-
 DECRETO Nº 4 DE 15 DE MARÇO DE 1975.<br>
 REVOGADO PELO DECRETO Nº 20.750 DE 20/10/94
 
-<table> <tr><td>ESTABELECE A COMPETÊNCIA, APROVA A ESTRUTURA BÁSICA DA SECRETARIA DE ESTADO DE ADMINISTRAÇÃO, E DÁ OUTRAS PROVIDÊNCIAS.</td></tr> </table>
+ESTABELECE A COMPETÊNCIA, APROVA A ESTRUTURA BÁSICA DA SECRETARIA DE ESTADO DE ADMINISTRAÇÃO, E DÁ OUTRAS PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DO RIO DE JANEIRO, no uso da atribuição que lhe confere o art. 7º do Decreto-Lei nº 1, de 15 de março de 1975,
 
@@ -209,9 +204,3 @@ FLORIANO FARIA LIMA
 ILMAR PENNA MARINHO JÚNIOR, RONALDO COSTA COUTO.
 
 DORJ 1 de 15.03.75
-
-<table> <tr><td><strong> Área:</strong></td><td></td></tr>  <tr><td><strong>Data de publicação:</strong></td><td>13/03/1975</td></tr> </table>
-
-**Texto da Revogação :** REVOGADO PELODECRETO Nº 20.750 DE 20/10/94
-
-<table> <tr><td> <strong>Tipo de Revogação:</strong></td><td>Expressa</td></tr> </table>

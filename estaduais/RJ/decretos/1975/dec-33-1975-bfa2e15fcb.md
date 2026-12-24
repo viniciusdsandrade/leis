@@ -6,6 +6,7 @@ numero: "33"
 data: 1975-03-24
 data_publicacao: "1975-04-02"
 ementa: "DISPÕE SOBRE A ESTRUTURA DO GABINETE MILITAR DA GOVERNADORIA DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS"
+revogada_por: "(Revogado: Dec. nº 169 de 18-06-75 e publicado na mesma data)."
 situacao: "Revogado"
 revogada: true
 versao_texto: "texto da base de legislação da ALERJ"
@@ -15,13 +16,9 @@ baixado_em: 2026-12-23
 ---
 # Decreto nº 33/1975
 
-**Decretos Estaduais**
+**DECRETO Nº 33 Em 24 de março de 1975 (Revogado: Dec. 169 de 18-06-75 e publicado na mesma data)**
 
-<table> <tr><td><strong> Decreto nº:</strong></td><td> 33/1975</td><td><strong> Data do Decreto:</strong></td><td> 24/03/1975</td></tr> </table>
-
-**Texto do Decreto Estadual [ Revogado ] DECRETO Nº 33 Em 24 de março de 1975 (Revogado: Dec. 169 de 18-06-75 e publicado na mesma data)**
-
-<table> <tr><td>DISPÕE SOBRE A ESTRUTURA DO GABINETE MILITAR DA GOVERNADORIA DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS</td></tr> </table>
+DISPÕE SOBRE A ESTRUTURA DO GABINETE MILITAR DA GOVERNADORIA DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS
 
 O GOVERNADOR DO ESTADO DO RIO DE JANEIRO no uso da atribuição que lhe confere o art. 7º do Decreto-lei nº 1, de 15 de março de 1975,
 
@@ -272,9 +269,3 @@ Onde se lê:
   
 Leia-se:  
 ...das respectivas funções considerando "comissão...
-
-<table> <tr><td><strong> Área:</strong></td><td></td></tr>  <tr><td><strong>Data de publicação:</strong></td><td>02/04/1975</td></tr> </table>
-
-**Texto da Revogação : (Revogado: Dec. nº 169 de 18-06-75 e publicado na mesma data).**
-
-<table> <tr><td> <strong>Tipo de Revogação:</strong></td><td>Expressa</td></tr> </table>

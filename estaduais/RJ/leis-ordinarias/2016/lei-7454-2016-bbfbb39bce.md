@@ -14,10 +14,6 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 7454/2016
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  7454/2016</td><td><br> <strong> Data da Lei</strong></td><td><br>  18/10/2016</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ]**
-
 Norma submetida a ação de inconstitucionalidade - RI 0052217-20.2020.8.19.0000
 
 https://www3.tjrj.jus.br/consultaprocessual/#/consultapublica?numProcessoCNJ=0052217-20.2020.8.19.0000
@@ -26,7 +22,7 @@ O Presidente da Assembleia Legislativa do Estado do Rio de Janeiro, em conformid
 
 **LEI Nº 7454 DE 18 DE OUTUBRO DE 2016.**
 
-<table> <tr><td><strong>AUTORIZA O PODER EXECUTIVO A REDUZIR A JORNADA DE TRABALHO DE SERVIDORES PÚBLICOS OU MILITARES QUE SEJAM LEGALMENTE RESPONSÁVEIS POR PESSOA COM DEFICIÊNCIA QUE REQUEIRAM ATENÇÃO PERMANENTE.</strong></td></tr> </table>
+**AUTORIZA O PODER EXECUTIVO A REDUZIR A JORNADA DE TRABALHO DE SERVIDORES PÚBLICOS OU MILITARES QUE SEJAM LEGALMENTE RESPONSÁVEIS POR PESSOA COM DEFICIÊNCIA QUE REQUEIRAM ATENÇÃO PERMANENTE.**
 
 **A ASSEMBLEIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO**
 

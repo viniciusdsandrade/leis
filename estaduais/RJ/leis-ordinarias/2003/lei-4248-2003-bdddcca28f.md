@@ -15,11 +15,9 @@ baixado_em: 2026-12-23
 ---
 # Lei Ordinária nº 4248/2003
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  4248/2003</td><td><br> <strong> Data da Lei</strong></td><td><br>  11/11/2003</td></tr> </table>
+**LEI Nº 4248, DE 16 DE DEZEMBRO DE 2003.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 4248, DE 16 DE DEZEMBRO DE 2003.**
-
-<table> <tr><td><strong>INSTITUI O PROGRAMA DE CAPTAÇÃO DE ÁGUAS PLUVIAIS NO ÂMBITO DO ESTADO DO RIO DE JANEIRO</strong></td></tr> </table>
+**INSTITUI O PROGRAMA DE CAPTAÇÃO DE ÁGUAS PLUVIAIS NO ÂMBITO DO ESTADO DO RIO DE JANEIRO**
 
 **A Governadora do Estado do Rio de Janeiro,**  
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

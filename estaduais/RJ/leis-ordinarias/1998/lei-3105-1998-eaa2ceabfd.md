@@ -14,15 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 3105/1998
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  3105/1998</td><td><br> <strong> Data da Lei</strong></td><td><br>  16/11/1998</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ]**
-
 O Presidente da Assembléia Legislativa do Estado do Rio de Janeiro, em conformidade com o que dispõe o § 3º combinado com o § 7º do Artigo 115 da Constituição Estadual, promulga a Lei nº 3.105, de 16 de novembro de 1998, oriunda do Projeto de Lei nº 1.151, de 1997.
 
 **LEI Nº 3105, DE 16 DE NOVEMBRO DE 1998.**
 
-<table> <tr><td><strong>DISPÕE SOBRE A EXPOSIÇÃO E COMERCIALIZAÇÃO DE REVISTAS E PUBLICAÇÕES PORNOGRÁFICAS EM BANCAS DE JORNAIS E SIMILARES E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**DISPÕE SOBRE A EXPOSIÇÃO E COMERCIALIZAÇÃO DE REVISTAS E PUBLICAÇÕES PORNOGRÁFICAS EM BANCAS DE JORNAIS E SIMILARES E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **A ASSEMBLÉIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO D E C R E T A :**
 

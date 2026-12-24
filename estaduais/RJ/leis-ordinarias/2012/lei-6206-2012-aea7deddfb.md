@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 6206/2012
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  6206/2012</td><td><br> <strong> Data da Lei</strong></td><td><br>  16/04/2012</td></tr> </table>
+**LEI Nº 6206, DE 16 DE ABRIL DE 2012.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 6206, DE 16 DE ABRIL DE 2012.**
-
-<table> <tr><td><strong>ALTERA DISPOSITIVOS DO CÓDIGO DE ORGANIZAÇÃO E DIVISÃO JUDICIÁRIAS DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**ALTERA DISPOSITIVOS DO CÓDIGO DE ORGANIZAÇÃO E DIVISÃO JUDICIÁRIAS DO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS.**
 
 O GOVERNADOR DO ESTADO DO RIO DE JANEIRO<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
@@ -164,7 +162,6 @@ Deste ponto, pelas serras de Cantagalo e Inhoíba, compreendendo assim somente t
 **Art. 8°**.Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Rio de Janeiro, em 16 de abril de 2012.
-
 
 **SÉRGIO CABRAL**<br>
 GOVERNADOR

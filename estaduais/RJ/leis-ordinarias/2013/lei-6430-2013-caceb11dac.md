@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 6430/2013
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  6430/2013</td><td><br> <strong> Data da Lei</strong></td><td><br>  05/04/2013</td></tr> </table>
+**LEI Nº 6430, DE 05 DE ABRIL DE 2013.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 6430, DE 05 DE ABRIL DE 2013.**
-
-<table> <tr><td><strong>CONCEDE O TÍTULO DE UTILIDADE PÚBLICA AO “CENTRO EXCURSIONISTA PETROPOLITANO”.</strong></td></tr> </table>
+**CONCEDE O TÍTULO DE UTILIDADE PÚBLICA AO “CENTRO EXCURSIONISTA PETROPOLITANO”.**
 
 O GOVERNADOR DO ESTADO DO RIO DE JANEIRO<br>
 Faço saber que a Assembleia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

@@ -15,15 +15,9 @@ baixado_em: 2026-12-06
 ---
 # Decreto nº 25154/1998
 
-**Decretos Estaduais**
-
-<table> <tr><td><strong> Decreto nº:</strong></td><td> 25154/1998</td><td><strong> Data do Decreto:</strong></td><td> 30/12/1998</td></tr> </table>
-
-**Texto do Decreto Estadual [ Em Vigor ]**
-
 DECRETO N.º 25.154 DE 30 DE DEZEMBRO DE 1998
 
-<table> <tr><td>DISPÕE SOBRE A CONCESSÃO DE INCENTIVOS FISCAIS PARA A PRODUÇÃO DE PROJETOS CULTURAIS NA ÁREA AUDIOVISUAL.</td></tr> </table>
+DISPÕE SOBRE A CONCESSÃO DE INCENTIVOS FISCAIS PARA A PRODUÇÃO DE PROJETOS CULTURAIS NA ÁREA AUDIOVISUAL.
 
 O Governador do Estado do Rio de Janeiro , no uso de suas atribuições legais,
 
@@ -59,13 +53,6 @@ Parágrafo Único – Caso o valor do patrocínio ultrapasse 4% (quatro por cent
 
 Rio de janeiro, 30 de dezembro de 1998.
 
-
 MARCELLO ALENCAR
 
 Publicação: 31/12/98.
-
-<table> <tr><td><strong> Área:</strong></td><td></td></tr>  <tr><td><strong>Data de publicação:</strong></td><td>31/12/1998</td></tr> </table>
-
-**Texto da Revogação :**
-
-<table> <tr><td> <strong>Tipo de Revogação:</strong></td><td>Em Vigor</td></tr> </table>

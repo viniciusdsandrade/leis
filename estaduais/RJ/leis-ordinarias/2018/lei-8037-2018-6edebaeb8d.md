@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 8037/2018
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  8037/2018</td><td><br> <strong> Data da Lei</strong></td><td><br>  02/07/2018</td></tr> </table>
+**O Presidente da Assembleia Legislativa do Estado do Rio de Janeiro, em conformidade com o que dispõe o §5º combinado com o §7º do artigo 115 da Constituição Estadual, promulga a Lei nº 8.037, de 02 de julho de 2018, oriunda do Projeto de Lei nº 1560-A, de 2016. LEI Nº 8037 DE 02 DE JULHO DE 2018.**
 
-**Texto da Lei [ Em Vigor ] O Presidente da Assembleia Legislativa do Estado do Rio de Janeiro, em conformidade com o que dispõe o §5º combinado com o §7º do artigo 115 da Constituição Estadual, promulga a Lei nº 8.037, de 02 de julho de 2018, oriunda do Projeto de Lei nº 1560-A, de 2016. LEI Nº 8037 DE 02 DE JULHO DE 2018.**
-
-<table> <tr><td><strong>MODIFICA O ARTIGO 5º DA LEI Nº 2.804, DE 08 DE OUTUBRO DE 1997, ESTABELECENDO A OFERTA DE LINHA SOCIAL PARA O TRAJETO CHARITAS-PRAÇA XV NO SERVIÇO DE TRANSPORTE AQUAVIÁRIO DE PASSAGEIROS NO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS. </strong></td></tr> </table>
+**MODIFICA O ARTIGO 5º DA LEI Nº 2.804, DE 08 DE OUTUBRO DE 1997, ESTABELECENDO A OFERTA DE LINHA SOCIAL PARA O TRAJETO CHARITAS-PRAÇA XV NO SERVIÇO DE TRANSPORTE AQUAVIÁRIO DE PASSAGEIROS NO ESTADO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **A ASSEMBLEIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO**
 
@@ -40,6 +38,5 @@ V – a introdução da linha social não implicará em revisão tarifária da l
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 
 Assembleia Legislativa do Estado do Rio de Janeiro, em 02 de julho de 2018.
-
 
 **DEPUTADO ANDRÉ CECILIANO 2º Vice-Presidente**

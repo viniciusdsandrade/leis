@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 1454/1989
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  1454/1989</td><td><br> <strong> Data da Lei</strong></td><td><br>  21/04/1989</td></tr> </table>
+**LEI Nº 1454, DE 21 DE ABRIL DE 1989.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 1454, DE 21 DE ABRIL DE 1989.**
-
-<table> <tr><td><strong>DISPÕE SOBRE REAJUSTE DE VENCIMENTOS E PROVENTOS DO MAGISTÉRIO PÚBLICO ESTADUAL E DÁ OUTRAS PROVIDÊNCIAS.</strong></td></tr> </table>
+**DISPÕE SOBRE REAJUSTE DE VENCIMENTOS E PROVENTOS DO MAGISTÉRIO PÚBLICO ESTADUAL E DÁ OUTRAS PROVIDÊNCIAS.**
 
 **O GOVERNADOR DE ESTADO DO RIO DE JANEIRO,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

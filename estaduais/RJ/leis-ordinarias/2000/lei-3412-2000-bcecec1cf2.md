@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 3412/2000
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  3412/2000</td><td><br> <strong> Data da Lei</strong></td><td><br>  29/05/2000</td></tr> </table>
+**LEI Nº 3412, DE 29 DE MAIO DE 2000**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 3412, DE 29 DE MAIO DE 2000**
-
-<table> <tr><td><strong>CONSIDERA DE UTILIDADE PÚBLICA A COMUNIDADE PEREGRINOS DE JESUS</strong></td></tr> </table>
+**CONSIDERA DE UTILIDADE PÚBLICA A COMUNIDADE PEREGRINOS DE JESUS**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:

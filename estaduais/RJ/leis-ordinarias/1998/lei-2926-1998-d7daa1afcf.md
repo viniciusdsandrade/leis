@@ -14,15 +14,11 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 2926/1998
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  2926/1998</td><td><br> <strong> Data da Lei</strong></td><td><br>  22/04/1998</td></tr> </table>
-
-**Texto da Lei [ Em Vigor ]**
-
 O Presidente da Assembléia Legislativa do Estado do Rio de Janeiro, em conformidade com o que dispõe o § 3º combinado com o § 7º do artigo 115 da Constituição Estadual, promulga a Lei nº 2.926, de 22 de abril de 1998, oriunda do Projeto de Lei nº 1.313, de 1997.
 
 **LEI Nº 2926, DE 22 DE ABRIL DE 1998.**
 
-<table> <tr><td><strong>ALTERA DISPOSITIVO DA LEI Nº 2.497/95 </strong><strong>, RESTABELECENDO FRONTEIRAS DO TERRITÓRIO DE SÃO SEBASTIÃO DO ALTO.</strong></td></tr> </table>
+**ALTERA DISPOSITIVO DA LEI Nº 2.497/95 , RESTABELECENDO FRONTEIRAS DO TERRITÓRIO DE SÃO SEBASTIÃO DO ALTO.**
 
 **A ASSEMBLÉIA LEGISLATIVA DO ESTADO DO RIO DE JANEIRO D E C R E T A:**
 

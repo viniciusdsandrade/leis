@@ -14,11 +14,9 @@ baixado_em: 2026-12-06
 ---
 # Lei Ordinária nº 1876/1991
 
-<table> <tr><td><br> <strong> Lei nº</strong></td><td><br>  1876/1991</td><td><br> <strong> Data da Lei</strong></td><td><br>  31/10/1991</td></tr> </table>
+**LEI Nº 1876, DE 31 DE OUTUBRO DE 1991.**
 
-**Texto da Lei [ Em Vigor ] LEI Nº 1876, DE 31 DE OUTUBRO DE 1991.**
-
-<table> <tr><td><strong>ESTABELECE NORMAS PROCEDIMENTAIS EM MATÉRIA PROCESSUAL, APLICÁVEIS A ARROLAMENTOS SUMÁRIOS E A PROCESSOS DE INVENTÁRIO PELO RITO COMUM.</strong></td></tr> </table>
+**ESTABELECE NORMAS PROCEDIMENTAIS EM MATÉRIA PROCESSUAL, APLICÁVEIS A ARROLAMENTOS SUMÁRIOS E A PROCESSOS DE INVENTÁRIO PELO RITO COMUM.**
 
 **O GOVERNADOR DO ESTADO DO RIO DE JANEIRO,**<br>
 Faço saber que a Assembléia Legislativa do Estado do Rio de Janeiro decreta e eu sanciono a seguinte Lei:
