@@ -65,6 +65,13 @@ class TestBlocoDoPdf(unittest.TestCase):
         self.assertNotIn("Art. 2º", bloco)
         self.assertIn("a) na data de sua publicação;", novo)  # o espaço depois da alínea não é coluna
 
+    def test_numero_solto_junto_da_tabela(self):
+        # é célula da tabela, e não número de página: sem ele o texto não batia, e o documento inteiro era recusado
+        novo = b.refeito(corpo(TABELA.replace("Decretos:\n", "Decretos:\n\n12\n\n")))
+        self.assertIn("Decretos:\n\n12\n\n```text", novo)
+        novo = b.refeito(corpo(TABELA.replace("Cruzaltense 548/2011\n", "Cruzaltense 548/2011\n\n34\n")))
+        self.assertIn("```\n\n34\n\n**Art. 2º**", novo)
+
     def test_corpo_com_outra_coisa_nao_muda(self):
         self.assertIsNone(b.refeito(corpo(P1) + "\n## Anexo\n\nTranscrito à parte.\n"))
         self.assertIsNone(b.refeito("Art. 1º Texto comum.\n"))

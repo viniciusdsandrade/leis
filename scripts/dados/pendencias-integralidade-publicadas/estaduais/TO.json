@@ -19,6 +19,422 @@
           "caracteres_no_corpo": 216327
         }
       }
+    },
+    {
+      "path": "estaduais/TO/leis-complementares/2002/lc-33-2002-aleto6277.md",
+      "sha256_md": "92718d39f74fa6ce5e22cd5aa3f171805c65cf34ef2283652fbb11f41a8588aa",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O PDF do portal é uma imagem: o texto saiu do OCR, conferido por regras, sem revisão humana.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/6277",
+        "sha256_fonte": "7f4a3eae6cdf770f3ebc05c1977b29ddbdcffb767993cfa3722973e17d665d7e",
+        "regra": "PDF sem camada de texto, lido por OCR",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, lido da imagem por OCR",
+          "imagens_nao_transcritas": 0
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2005/l-1620-2005-aleto7866.md",
+      "sha256_md": "5038c4cf4a93f5a06d285cad7796dde1332d652425b9d1850b5dd9c368c28beb",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/7866",
+        "sha256_fonte": "02630692fc92c917fc03ea0a1cd6fced97911ef43b3d7436aa608dbcd9ebd2a0",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 1585
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2008/l-2008-2008-aleto15201.md",
+      "sha256_md": "18f93921361cc25b6f08392a603386c2351edb6308566be4bd8db0e69c99780c",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/15201",
+        "sha256_fonte": "4e359499b45c0f7b8cf175b91e7db4dd9b2eca5f0416f99f3b9d2b3c8066e1d3",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 15
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2009/l-2045-2009-aleto19863.md",
+      "sha256_md": "3953fd55fa4854c5b5318328d120f29da2113ce0b2a67583b4841cfe17c9824a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/19863",
+        "sha256_fonte": "ddfe463410e862589a06c3af963b56587b8bdfa0eb1a6e1695eb621efb4665f1",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 24
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2009/l-2173-2009-aleto26113.md",
+      "sha256_md": "ebd10a1a5e09f12f5a1794fb2dcf71cc8109e2ce0676c47505a6860242bfec19",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/26113",
+        "sha256_fonte": "cd9c53b91fcd5134dcddaeec7a6d1a94c0e5ce59bd1fbe3c481dc4c59a89007f",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 17
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2010/l-2408-2010-aleto26200.md",
+      "sha256_md": "f4d13adc71f0d96187942a497fb1f584f4c814357d9a52075ef03f69a7123eea",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/26200",
+        "sha256_fonte": "4e994bdf8b1b47a44f1ae738ae0fc19c2c117bdd379091a63881eb291f798850",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 10
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2011/l-2530-2011-aleto28720.md",
+      "sha256_md": "e248cce51c752af7d3107e347b197cc8c2482f63bbfc01eb2898367262a260b4",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/28720",
+        "sha256_fonte": "c71c1f54e4d5b381f63923a0a57ee576fc68a36dc5b36cea9bf16d74fc2518e4",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 403
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2012/l-2645-2012-aleto32839.md",
+      "sha256_md": "595775cf253b90e9c340e669105ef49ab278df9d43d2cdc09c3fee129b4f1a0c",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/32839",
+        "sha256_fonte": "d004d6e18963c4cab86f170e5367959e4358eea879afe1e67ddddc0dc6cb4f06",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 56
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2013/l-2779-2013-aleto34022.md",
+      "sha256_md": "dbd7aacb669ad237f4db45dcf0a6a8ffbdb424608c359cb35d3ab92f556cbfb7",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/34022",
+        "sha256_fonte": "a07c5991433f978d8d1a7b3508f57e201ed214995f22856625aea58bb5e9565d",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 48
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2013/l-2816-2013-aleto34204.md",
+      "sha256_md": "93d138b4d79159b04a68d7629b640549ba931e123e9a9901ebe2f0d65b0fbbf4",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/34204",
+        "sha256_fonte": "748a71fcf4a61428a5c635cb82180c7bea0848f5dedfb6531701b19ba6f705c3",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 2
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2004/l-1533-2004-aleto35441.md",
+      "sha256_md": "6fdf38c653a73ede2d2e3791fea7a3e50986ce534208d18e1dd46a3085412422",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O PDF do portal é uma imagem: o texto saiu do OCR, conferido por regras, sem revisão humana.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/35441",
+        "sha256_fonte": "e7b4d674c9cdb7d1a357f8eb5bc0f264cc336fe6c68609cdca106c938d9edd86",
+        "regra": "PDF sem camada de texto, lido por OCR",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, lido da imagem por OCR",
+          "imagens_nao_transcritas": 0
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2009/l-2141-2009-aleto35444.md",
+      "sha256_md": "b970839bb71507a35d653f3169a7ecacfc6c158999d7df640bc1c225616d2dc6",
+      "estado": "texto_por_ocr_sem_revisao",
+      "motivo": "O PDF do portal é uma imagem: o texto saiu do OCR, conferido por regras, sem revisão humana.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/35444",
+        "sha256_fonte": "4de5f517f2b9ccde9c58ab8766dedb7b0f152c1cf31162402e5445f9e64c6ad6",
+        "regra": "PDF sem camada de texto, lido por OCR",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, lido da imagem por OCR",
+          "imagens_nao_transcritas": 0
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2015/l-3048-2015-aleto38756.md",
+      "sha256_md": "0689113f1c646de9aca1b1e8f52c52b74f875e7e29b4d851cf61394d42e72d9b",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/38756",
+        "sha256_fonte": "6f9a17a201df47b75f294383cf6ff8f45c5a103306446b276c529f0a60a8a76c",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 9231
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2016/l-3175-2016-aleto40638.md",
+      "sha256_md": "d0212884e1dc1230c117620f3eef0764c5303464355d34fa3dbd1a946352ead9",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/40638",
+        "sha256_fonte": "6599cb99a0e2c8cf116119e69740481d4406d565416d7c248dd16a9c31f990db",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 6
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2017/l-3253-2017-aleto42080.md",
+      "sha256_md": "154a3996b5a75fd745821e3afea866198ecfac3918909d6d18a3df22c1527120",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/42080",
+        "sha256_fonte": "27e99e8aee94463ec60222ea157aff4fe86d358e462e15655bfe82f3d85e51ef",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 1
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2017/l-3309-2017-aleto43576.md",
+      "sha256_md": "14bad2ddfe3ce31d89a11f6a811f7a52e350742de4789722163a84742df5b284",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/43576",
+        "sha256_fonte": "082b7676c2f61344af888312d2a837fd2b7db43b1be75599eff3e76dd73905e1",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 3158
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2018/l-3405-2018-aleto48090.md",
+      "sha256_md": "5b13dc1df8fa9a194333c39f38476143a0006c6c5ed955f4904ee7c8c8e6e2f5",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/48090",
+        "sha256_fonte": "ff3a84da2c0e3048688a2813c0181aea41ba906d26135c83108ca667e321403d",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 4
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2017/l-3190-2017-aleto48534.md",
+      "sha256_md": "74e2c616d9107ecbb63a864e153f938146e4a53ebd410cbe57b654bafe89e57e",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/48534",
+        "sha256_fonte": "24f7b677c1e45cda56cefeda928541fbb2f1051781b1da5eddc05dab453c784a",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 47404
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2019/l-3609-2019-aleto51343.md",
+      "sha256_md": "daeebb82b51afd2db7bda9edb3ddf485494457475a7642872c0b1e39b012f6f7",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/51343",
+        "sha256_fonte": "ebb403b20c613a13cf3ddd8731f8416140ec1f22a2ed940ed30d878d574bd349",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 1
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2020/l-3677-2020-aleto51669.md",
+      "sha256_md": "69cb73f1526f1b75fcb68012376fdcc9ab135cc707e763575544305b5184eb37",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/51669",
+        "sha256_fonte": "b236d1524435e66499e43835f6f583b524b39a85f3b16588d786ff0fdfb055f9",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 1
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2020/l-3687-2020-aleto51696.md",
+      "sha256_md": "57c8860435015289b739573459979065b03b6652cbf385f6bbe2790046de0362",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/51696",
+        "sha256_fonte": "5ad8bdffbdf9bd757306f479623fe8281724cda1937655e26582bbef2c79d90b",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 1
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2020/l-3742-2020-aleto53528.md",
+      "sha256_md": "fd738d3e0c39b497abed5b9f46d04ee4f4507a23ea7a4b0b717475ff90638854",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/53528",
+        "sha256_fonte": "36004f016a194ae7b444deda9f8be4419f83afddc70ac10642a9e2efc1cdc7df",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 2
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2021/l-3786-2021-aleto54569.md",
+      "sha256_md": "be0704f92a74fefd13baba18cd0cae139eb9ad048a9d42afe3faeba778dcc79a",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/54569",
+        "sha256_fonte": "4ae1d46158660e934ca31e9abe5fa235b69ec72d44ffd546ac50e4f7bac8ca57",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 1
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2007/l-1787-2007-aleto56120.md",
+      "sha256_md": "5b7a9a27426c340284a55ddafe873db3cb1b96c34c5cd18c416d67949ee2f034",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/56120",
+        "sha256_fonte": "b677f7c43c0fa1c33ac055fd9f1df5426d1e4759cee7bc170cb813486cdb8cd2",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 13
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2019/l-3421-2019-aleto67999.md",
+      "sha256_md": "4cc4f3a08138fdd12d6feba42de471f03841ef0b9c623f3005ce9c8fb968c715",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/67999",
+        "sha256_fonte": "b8968063c617afa9f07701f6b5986b37205eda40161d12cfe7f391f3377afac2",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 2
+        }
+      }
+    },
+    {
+      "path": "estaduais/TO/leis-ordinarias/2026/l-4986-2026-aleto80162.md",
+      "sha256_md": "193b02119f290ea04ad0b9d5d6b38ed9eb53c4015f9a1b9c595e24b75504fafb",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do portal traz imagem que este arquivo não transcreve.",
+      "evidencia": {
+        "fonte": "https://www.al.to.leg.br/arquivo/80162",
+        "sha256_fonte": "b4c8e27b79ee3d30df1f9daacc242424b0f55ce92781434524464813936184fe",
+        "regra": "imagem no corpo do PDF, fora o brasão e o timbre",
+        "detectado_por": "scripts/estados/to_portal.py, 2026-12-24",
+        "trecho": {
+          "versao_texto": "PDF do portal da Assembleia Legislativa, pela camada textual",
+          "imagens_nao_transcritas": 1
+        }
+      }
     }
   ]
 }
