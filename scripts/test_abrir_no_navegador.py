@@ -109,6 +109,12 @@ class NoNavegador(unittest.TestCase):
                 f.write(texto.replace(antes, depois, 1))
         return mexer
 
+    def test_o_pedaco_so_perdoa_a_pagina_que_nao_foi_gerada(self):
+        with tempfile.TemporaryDirectory() as pasta, contextlib.redirect_stdout(io.StringIO()) as saida:
+            open(os.path.join(pasta, "nasci.html"), "w").close()
+            self.assertEqual([t for t, _c in abrir.telas_do_pedaco(pasta)], [t for t in CONDICOES if t[:1] in ("", "#") or t == "nasci" or t.startswith("nao-existe")])
+        self.assertIn("direitos: não existe neste pedaço", saida.getvalue())
+
     @unittest.skipUnless(CHROME, "sem o Chrome")
     def test_o_site_gerado_abre(self):
         codigo, saida = self.resultado(["", "direitos", "curiosidades", "nasci", "constituicao", "#/p/federal", "nao-existe-xxxxxxxx"])

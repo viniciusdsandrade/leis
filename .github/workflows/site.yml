@@ -154,7 +154,9 @@ jobs:
           python3 -I scripts/conferir_site.py "$RUNNER_TEMP/site" --no-ar "$RUNNER_TEMP/no-ar.json" $ACEITAR
 
       - name: Abrir o site num navegador
-        run: python3 -I scripts/abrir_no_navegador.py "$RUNNER_TEMP/site"
+        env:
+          PEDACO: ${{ github.event_name == 'pull_request' && '--pedaco' || '' }}
+        run: python3 -I scripts/abrir_no_navegador.py "$RUNNER_TEMP/site" $PEDACO
 
       - name: Empacotar o site
         if: github.event_name != 'pull_request'

@@ -37,6 +37,7 @@ NAVEGADORES = ("google-chrome", "chromium", "chromium-browser", "/Applications/G
 ESPERA = 20                  # segundos até uma tela ficar pronta
 VISIVEL = "[...document.querySelectorAll('h1')].find(e => e.getClientRects().length)"
 LEITOR = "constituicao.md"
+NAO_EXISTE = "document.getElementById('erro-404')"
 TELAS = (                    # (endereço, o que precisa ser verdade na tela)
     ("", "document.querySelector('input[type=search]')"),
     ("direitos", "document.querySelectorAll('main a[href*=\"#art-\"]').length"),
@@ -45,7 +46,7 @@ TELAS = (                    # (endereço, o que precisa ser verdade na tela)
     ("constituicao", "document.getElementById('art-5') && document.querySelector('.acoes button')"),   # os botões vêm de pagina.js
     ("#/p/federal", "document.querySelectorAll('main a[href*=\"federal/\"]').length"),
     ("#/busca?q=microempresa", "document.querySelectorAll('.norma').length"),
-    ("nao-existe-" + "x" * 8, "document.getElementById('erro-404')"),
+    ("nao-existe-" + "x" * 8, NAO_EXISTE),
 )
 PLANTAR = """(() => { window.__plantado = 0; const s = document.createElement('script'); s.textContent = 'window.__plantado = 1'; document.body.append(s);
 const d = document.createElement('div'); d.innerHTML = '<p onclick="window.__plantado = 2">x</p>'; document.body.append(d); d.firstChild.click(); const r = window.__plantado; d.remove(); s.remove(); return r; })()"""
@@ -213,9 +214,18 @@ def abrir_tela(nav, base, tela, condicao):
     return defeitos
 
 
-def conferir(nav, base, no_ar=False):
+def telas_do_pedaco(pasta):
+    """As telas que existem num site gerado só com parte do acervo: a dos direitos, por exemplo, depende das leis que cita."""
+    ha = [t for t in TELAS if t[0][:1] in ("", "#") or t[1] == NAO_EXISTE or os.path.exists(os.path.join(pasta, t[0] + ".html"))]
+    for tela, _condicao in TELAS:
+        if tela not in dict(ha):
+            print(f"-     {tela}: não existe neste pedaço", flush=True)
+    return tuple(ha)
+
+
+def conferir(nav, base, no_ar=False, telas=None):
     """{tela: [defeito]} das telas com defeito."""
-    telas = TELAS + ((("#/d/" + LEITOR, "document.querySelectorAll('.texto p').length > 100"),) if no_ar else ())
+    telas = (telas or TELAS) + ((("#/d/" + LEITOR, "document.querySelectorAll('.texto p').length > 100"),) if no_ar else ())
     achados, sem = {}, None
     for tela, condicao in telas:
         try:
@@ -265,7 +275,7 @@ def uma_vez(args, base):
     nav = Navegador(achar_navegador(args.navegador))
     try:
         estado = esperar_versao(nav, base, args.versao, args.espera) if args.no_ar else {}
-        achados = conferir(nav, base, bool(args.no_ar))
+        achados = conferir(nav, base, bool(args.no_ar), telas_do_pedaco(args.pasta) if args.pedaco else None)
     finally:
         nav.fechar()
     if args.espaco and aviso_de_espaco(estado):
@@ -312,14 +322,18 @@ def main(argv=None):
     onde = ap.add_mutually_exclusive_group(required=True)
     onde.add_argument("pasta", nargs="?", help="a pasta que catalogo_site.py gerou")
     onde.add_argument("--no-ar", metavar="ENDEREÇO", help="conferir o site publicado")
+    ap.add_argument("--pedaco", action="store_true", help="a pasta tem só parte do acervo: pular as telas que ela não tem")
     ap.add_argument("--versao", help="o commit que tem de estar no ar")
     ap.add_argument("--espera", type=int, default=300, help="segundos até a versão entrar no ar")
     ap.add_argument("--tentativas", type=int, default=1, help="quantas vezes conferir antes de dizer que há defeito")
     ap.add_argument("--pausa", type=int, default=30, help="segundos entre as tentativas")
     ap.add_argument("--espaco", action="store_true", help="reprovar também se o espaço das páginas estiver no fim")
     ap.add_argument("--navegador", help="o programa do Chrome")
+    args = ap.parse_args(argv)
+    if args.pedaco and args.no_ar:
+        ap.error("--pedaco é para a pasta gerada")
     try:
-        return rodar(ap.parse_args(argv))
+        return rodar(args)
     except SemConferencia as e:
         print(f"::error::não deu para conferir: {e}")
         return 2
