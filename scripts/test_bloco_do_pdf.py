@@ -1,3 +1,4 @@
+import hashlib
 import unittest
 
 import bloco_do_pdf as b
@@ -77,12 +78,13 @@ class TestBlocoDoPdf(unittest.TestCase):
             b.texto_pdf_para_md = original
 
     def test_cabecalho(self):
-        arquivo = ('---\ntitulo: "x"\nrepresentacao_corpo: "camada-textual-preformatada-pdf-aleto-v1"\nedicao: "PDF. Camada textual inteira preservada '
+        arquivo = ('---\ntitulo: "x"\nsha256_texto: "' + "0" * 64 + '"\nrepresentacao_corpo: "camada-textual-preformatada-pdf-aleto-v1"\nedicao: "PDF. Camada textual inteira preservada '
                    'com linhas, números e paginação; nenhum OCR."\n---\n# x\n\n' + corpo(P1))
         novo = b.arquivo_refeito(arquivo)
         self.assertIn('representacao_corpo: "camada-textual-em-paragrafos-pdf-aleto-v2"', novo)
         self.assertIn("Camada textual inteira, em parágrafos; nenhum OCR.", novo)
         self.assertIn("\n---\n# x\n\nDECRETO Nº 48.321", novo)
+        self.assertIn(f'\nsha256_texto: "{hashlib.sha256(novo.split("# x", 1)[1].lstrip().encode("utf-8")).hexdigest()}"\n', novo)
         self.assertIsNone(b.arquivo_refeito(novo))
 
 

@@ -11,6 +11,7 @@ forem, o arquivo não muda.
     git ls-files 'estaduais/RS/*.md' | python3 -I scripts/bloco_do_pdf.py --gravar
 """
 import collections
+import hashlib
 import os
 import re
 import sys
@@ -132,6 +133,11 @@ def refeito(corpo):
     return novo if so_texto(re.sub(r"(?m)^```text$", "", novo)) == so_texto("".join(linhas)) else None
 
 
+def com_o_hash_do_texto(cabecalho, corpo):
+    """O cabeçalho com o `sha256_texto`, se ele tem o campo, do corpo novo (o texto depois do título)."""
+    return re.sub(r'(?m)^(sha256_texto: "?)[0-9a-f]{64}', lambda m: m[1] + hashlib.sha256(corpo.encode("utf-8")).hexdigest(), cabecalho, count=1)
+
+
 def arquivo_refeito(texto):
     """O arquivo com o corpo em parágrafos, ou None."""
     cabecalho, sep, resto = texto.partition("\n---\n")
@@ -144,7 +150,7 @@ def arquivo_refeito(texto):
     cabecalho = cabecalho.replace('representacao_corpo: "camada-textual-preformatada-pdf-aleto-v1"',
                                   'representacao_corpo: "camada-textual-em-paragrafos-pdf-aleto-v2"')
     cabecalho = cabecalho.replace("Camada textual inteira preservada com linhas, números e paginação;", "Camada textual inteira, em parágrafos;")
-    return cabecalho + sep + titulo[0] + corpo
+    return com_o_hash_do_texto(cabecalho, corpo) + sep + titulo[0] + corpo
 
 
 def main():

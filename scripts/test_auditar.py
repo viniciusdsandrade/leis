@@ -27,6 +27,12 @@ class TextoIlegivelTest(unittest.TestCase):
     def test_texto_legivel_passa(self):
         self.assertEqual(self.erros("Art. 1º Fica\taberto.\n\n\x0cArt. 2º Vigência.\n" * 30), ([], []))
 
+    def test_hash_do_texto_acompanha_o_corpo(self):
+        corpo = "Art. 1º Fica aberto o crédito.\n"
+        certo = CABECALHO.replace("\n---\n# ", f'\nsha256_texto: "{hashlib.sha256(corpo.encode()).hexdigest()}"\n---\n# ')
+        self.assertEqual(auditar.validar(certo + corpo, "estaduais/PI/leis/lei-1.md", HOJE)[0], [])
+        self.assertEqual(auditar.validar(certo + corpo + "Art. 2º\n", "estaduais/PI/leis/lei-1.md", HOJE)[0], [auditar.HASH_DE_OUTRO_TEXTO])
+
     def test_poucos_caracteres_so_avisam(self):
         erros, avisos = self.erros("Art. 1º jus\x02tificado " * 19)
         self.assertEqual((erros, avisos), ([], ["caractere de controle, de uso privado ou U+FFFD"]))
