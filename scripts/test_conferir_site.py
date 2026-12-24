@@ -58,6 +58,7 @@ class SiteInteiro(unittest.TestCase):
         for mexer, problema in ((self.trocar(pagina, "</main>", '<a href="../nao-existe">x</a></main>'), "link quebrado"),
                                 (self.trocar(pagina, "</main>", '<a href="/outro-site/">x</a></main>'), "link quebrado"),
                                 (self.trocar(pagina, "</main>", "<p>CPF 111.444.777-35</p></main>"), "CPF inteiro"),
+                                (self.trocar(pagina, "</main>", "<p>x\U000e0069</p></main>"), "letra invisível, que só um agente lê"),
                                 (self.trocar(pagina, "Content-Security-Policy", "x"), "página sem a CSP"),
                                 (self.trocar(pagina, "</main>", '<p style="color:red">x</p></main>'), "estilo ou evento embutido, que a CSP recusa"),
                                 (self.trocar(pagina, "</main>", "<script>alert(1)</script></main>"), "código embutido fora da CSP"),

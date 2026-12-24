@@ -3,7 +3,7 @@
 
     python3 -I scripts/conferir_site.py PASTA [--pedaco] [--no-ar ESTADO.json] [--aceitar-queda]
 
-Reprova: link do site que não leva a arquivo nenhum; página sem a CSP, ou com script ou estilo embutido que ela recusaria; CPF inteiro;
+Reprova: link do site que não leva a arquivo nenhum; página sem a CSP, ou com script ou estilo embutido que ela recusaria; CPF inteiro; letra invisível;
 arquivo essencial que falta; site maior do que o GitHub Pages aceita com folga; e, com --no-ar, menos normas ou menos páginas do que as
 que estão no ar, além de QUEDA_MAXIMA. ESTADO.json é o dados/<versão>/estado.json do site publicado, que o workflow baixa: aqui não há
 pedido à rede. A queda que é de propósito passa com --aceitar-queda: no GitHub, "Run workflow" traz a opção.
@@ -26,7 +26,7 @@ from urllib.parse import unquote, urlsplit
 
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))  # python3 -I não procura módulos na pasta do script
 from catalogo_site import endereco_do_site, tamanho_da_pasta  # noqa: E402
-from marcacao_site import CPF, cpf_valido  # noqa: E402
+from marcacao_site import CPF, INVISIVEIS, cpf_valido  # noqa: E402
 from paginas_site import LIMITE_DO_SITE  # noqa: E402
 
 QUEDA_MAXIMA = 0.03
@@ -47,6 +47,8 @@ def problemas_da_pagina(arquivo, html, existe, raiz):
     saida = []
     if tem_cpf(html):
         saida.append(("CPF inteiro", ""))   # o número não vai para o registro, que é público
+    if INVISIVEIS.search(html):
+        saida.append(("letra invisível, que só um agente lê", ""))
     pasta = posixpath.dirname(arquivo)
     for link in set(LINK.findall(html)):
         caminho = unescape(link).split("#")[0].split("?")[0]
