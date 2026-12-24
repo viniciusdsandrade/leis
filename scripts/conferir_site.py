@@ -30,6 +30,7 @@ from marcacao_site import CPF, INVISIVEIS, cpf_valido  # noqa: E402
 from paginas_site import LIMITE_DO_SITE  # noqa: E402
 
 QUEDA_MAXIMA = 0.03
+QUASE_CHEIO = 0.97           # do espaço das páginas: daí em diante, avisa. Cheio, o gerador deixa sem página as normas do fim da fila
 ESSENCIAIS = ("index.html", "404.html", "app.js", "pagina.js", "estilo.css", "sitemap.xml", "llms.txt", "dados/atual.json", ".nojekyll")
 LINK = re.compile(r'\s(?:href|src|action)="([^"]*)"')
 EMBUTIDO = re.compile(r"<[a-z][^<>]*\s(?:style|on[a-z]+)=")
@@ -101,10 +102,27 @@ def listar(pasta):
     return [os.path.relpath(os.path.join(raiz, nome), pasta).replace(os.sep, "/") for raiz, _dirs, nomes in os.walk(pasta) for nome in nomes]
 
 
+def estado_do_site(pasta):
+    with open(os.path.join(pasta, "dados", "atual.json"), encoding="utf-8") as f:
+        versao = json.load(f)["versao"]
+    with open(os.path.join(pasta, "dados", versao, "estado.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
 def queda(novo, no_ar):
     """[problema] para cada conta que caiu além do combinado."""
     return [f"{nome}: {no_ar[chave]} no ar e {novo.get(chave) or 0} agora" for chave, nome in (("total", "normas"), ("paginas", "páginas"))
             if no_ar.get(chave) and (novo.get(chave) or 0) < no_ar[chave] * (1 - QUEDA_MAXIMA)]
+
+
+def aviso_de_espaco(estado):
+    """O que dizer quando o espaço das páginas acabou ou está no fim, ou None. `estado` é o estado.json."""
+    e = estado.get("espaco") or {}
+    if e.get("sem_pagina"):
+        return f"o espaço das páginas acabou: {e['sem_pagina']} normas ficaram sem página própria"
+    if e.get("limite") and e["usado"] > e["limite"] * QUASE_CHEIO:
+        return f"o espaço das páginas está no fim: {e['usado'] / 1e6:.0f} de {e['limite'] / 1e6:.0f} MB"
+    return None
 
 
 def conferir(pasta, pedaco=False, no_ar=None, aceitar_queda=False):
@@ -127,11 +145,10 @@ def conferir(pasta, pedaco=False, no_ar=None, aceitar_queda=False):
                 problemas[problema].append(f"{arquivo}: {detalhe}" if detalhe else arquivo)
     if pedaco:
         problemas.pop("link quebrado", None)
+    novo = estado_do_site(pasta)
+    if aviso_de_espaco(novo):
+        print("::warning::" + aviso_de_espaco(novo))
     if no_ar:
-        with open(os.path.join(pasta, "dados", "atual.json"), encoding="utf-8") as f:
-            versao = json.load(f)["versao"]
-        with open(os.path.join(pasta, "dados", versao, "estado.json"), encoding="utf-8") as f:
-            novo = json.load(f)
         caiu = queda(novo, no_ar)
         if caiu and aceitar_queda:
             print("queda aceita: " + "; ".join(caiu))

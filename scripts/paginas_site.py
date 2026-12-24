@@ -38,7 +38,7 @@ from marcacao_site import No, atributo as a_, escapar as e_
 EM_LETRAS_NORMAIS = "A fonte a publica em maiúsculas. Aqui ela está em letras normais, por conversão automática."
 TEM_PAGINA = 16              # marca, na lista da pasta, da norma que tem página própria (as outras marcas estão em catalogo_site.py)
 LIMITE_DO_SITE = 950_000_000  # bytes do site inteiro; o GitHub Pages aceita até 1 GB
-LIMITE_DAS_PAGINAS = 700_000_000  # e o das páginas: o que sobra é para o catálogo crescer sem tirar página do ar
+LIMITE_DAS_PAGINAS = 720_000_000  # e o das páginas: o que sobra é para o catálogo (207 MB em dez/2026) crescer sem tirar página do ar
 CASCA, PESO_DO_TEXTO = 9950, 1.21  # quanto pesa uma página: o que cerca o texto, em bytes, e o texto em HTML para cada byte em Markdown (medidos)
 MINIMO_DE_TEXTO = 200        # caracteres: abaixo disso a fonte não trouxe o texto, e a página não teria o que mostrar
 ARTIGOS_DE_LEI_ORGANICA = 30  # as câmaras cadastram com esse tipo emendas, leis comuns e até portarias; a menor de verdade tem 36 artigos
@@ -324,7 +324,7 @@ def quem_revogou(sofre):
 # --- a página ---------------------------------------------------------------------------------------------
 
 def icone(raiz, nome, classe=""):
-    return f'<svg class="icone{classe and " " + classe}" aria-hidden="true" focusable="false"><use href="{raiz}icones.svg#{nome}"/></svg>'
+    return f'<svg class="icone{classe and " " + classe}" aria-hidden="true"><use href="{raiz}icones.svg#{nome}"/></svg>'
 
 
 def avisar(texto):
@@ -435,6 +435,7 @@ class Site:
             usado += custo
             self.normas[n.caminho] = n
             self.textos[n.caminho] = campos, corpo
+        self.espaco = {"usado": usado, "limite": livre, "sem_pagina": cortadas}
         self.por_pasta = collections.defaultdict(list)
         for n in self.normas.values():
             self.por_pasta[n.pasta].append(n)
@@ -564,7 +565,7 @@ class Site:
         return f"""<body class="pagina">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo"><div class="env topo-linha">
-<a class="marca" href="{raiz or './'}"><svg class="marca-icone" aria-hidden="true" focusable="false"><use href="{raiz}icones.svg#marca"/></svg><span class="marca-nome">Legislação <span>brasileira</span></span></a>
+<a class="marca" href="{raiz or './'}"><svg class="marca-icone" aria-hidden="true"><use href="{raiz}icones.svg#marca"/></svg><span class="marca-nome">Legislação <span>brasileira</span></span></a>
 <form class="busca busca-topo" role="search" action="{raiz or './'}" aria-label="Buscar no acervo"><div class="busca-caixa"><input name="q" type="search" placeholder="Buscar no acervo" aria-label="Buscar no acervo por número, ano ou palavras da ementa" autocomplete="off" enterkeyhint="search"><button class="busca-enviar" type="submit" aria-label="Buscar">{icone(raiz, 'lupa')}</button></div></form>
 <div class="topo-acoes"><a class="icone-botao" id="abrir-busca" href="{raiz}#/busca" aria-label="Buscar no acervo">{icone(raiz, 'lupa')}</a><button class="icone-botao" id="alternar-tema" type="button" aria-label="Mudar o tema" hidden>{icone(raiz, 'lua', 'tema-lua')}{icone(raiz, 'sol', 'tema-sol')}</button></div>
 </div></header>

@@ -1550,7 +1550,7 @@ def gerar(args):
             buscar_ausentes(repo, blobs, args.lote)
         cortadas = site.caber(ler_blobs(repo, blobs, inteiros=set(blobs)), tamanho_da_pasta(saida))
         if cortadas:
-            print(f"aviso: {cortadas} normas ficaram sem página, por falta de espaço no site", file=sys.stderr)
+            paginas_site.avisar(f"{cortadas} normas ficaram sem página, por falta de espaço no site")
         contas = site.escrever(raiz, rotulo_municipio, contagem, recentes[:RECENTES_NA_CAPA], total)
         for pasta, com_pagina in site.por_pasta.items():  # a marca que diz ao leitor do site que a norma tem página
             arquivo = os.path.join(base, arquivo_pasta(pasta))
@@ -1560,7 +1560,7 @@ def gerar(args):
             for doc in dados["docs"]:
                 doc[6] |= paginas_site.TEM_PAGINA if doc[0] in nomes else 0
             gravar_json(arquivo, dados)
-        estado["marcas"]["pagina"], estado["paginas"] = paginas_site.TEM_PAGINA, contas["paginas"]
+        estado["marcas"]["pagina"], estado["paginas"], estado["espaco"] = paginas_site.TEM_PAGINA, contas["paginas"], site.espaco
         estado["codigos"] = [[d["sigla"], d["nome"], d["ref"], d["caminho"] + ".md", [d["slug"], *d.get("apelidos", ()), *d.get("buscas", ())]] for d in site.destaques["codigos"]]
         contagem.update(contas)
     if endereco:
