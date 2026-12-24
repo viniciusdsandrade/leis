@@ -18,7 +18,8 @@ sha256_texto: "18cbb01938ca1ffa95e9c128d89a5d6692002ba40ba640598b9f0d16ad22703f"
 publicacao: "DOM nº 6509 de 26/01/2016"
 data_publicacao: 2016-01-26
 codigo_identificador: "DOM-6509-LO-9011"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/7fa59f95-9253-4110-a881-e3597f5f7167_dom-6509-26-01-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW3ZZ3QR3HD47J7E9S3M8/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/7fa59f95-9253-4110-a881-e3597f5f7167_dom-6509-26-01-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "a6b38f474c4e8996229cd1fa503540661de254d28264a15da6815b46848781c9"
 publicacao: "DOM nº 6834 de 05/05/2017"
 data_publicacao: 2017-05-05
 codigo_identificador: "DOM-6834-LO-9211"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a809341f-883d-43a8-98a5-7ae99e1fe2c9_dom-6834-05-05-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTQYKBCJMT23RK2E5G0QA/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a809341f-883d-43a8-98a5-7ae99e1fe2c9_dom-6834-05-05-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

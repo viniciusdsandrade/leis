@@ -18,7 +18,8 @@ sha256_texto: "7a779288737661dbc0e285cfd8aabaa7ac9c7b3f79e718e2cf7b670c1721e3cb"
 publicacao: "DOM nº 6855 de 03/06/2017"
 data_publicacao: 2017-06-03
 codigo_identificador: "DOM-6855-LO-9220"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/d3fedacf-7871-4dc5-94ba-e9f787b2b3c2_dom-6855-03-06-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTR89YS3AP5RJ2YBPWRGK/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/d3fedacf-7871-4dc5-94ba-e9f787b2b3c2_dom-6855-03-06-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

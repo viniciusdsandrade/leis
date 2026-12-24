@@ -18,7 +18,8 @@ sha256_texto: "58f0d88279cf9ddb6c7eb19680bea73f7d5af45a006d123276513c64aa8c8470"
 publicacao: "DOM nº 6709 de 01/11/2016"
 data_publicacao: 2016-11-01
 codigo_identificador: "DOM-6709-LO-9179"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9cb2d113-4e6c-4d05-abf9-4b8853a173dd_dom-6709-01-11-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW73WXQVRNHN6PQQHF9KF/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9cb2d113-4e6c-4d05-abf9-4b8853a173dd_dom-6709-01-11-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

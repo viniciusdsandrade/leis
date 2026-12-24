@@ -18,7 +18,8 @@ sha256_texto: "8a48ff775aea2dfcc2b91c1c6cb1a723646b1fa2a5a2d249c657ce81d2986598"
 publicacao: "DOM nº 6654 de 16/08/2016"
 data_publicacao: 2016-08-16
 codigo_identificador: "DOM-6654-LO-9143"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4ab8faf3-eee3-4106-a036-6521cfea5f07_dom-6654-16-08-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW673115FKQABGXV2WWSS/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4ab8faf3-eee3-4106-a036-6521cfea5f07_dom-6654-16-08-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

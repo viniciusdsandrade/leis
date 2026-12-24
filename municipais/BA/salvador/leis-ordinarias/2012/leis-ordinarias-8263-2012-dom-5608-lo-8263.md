@@ -18,7 +18,8 @@ sha256_texto: "203463df813bbd8f9e4ee3f16689b54d9cdd73cd562595efff0a6795e13dfd0b"
 publicacao: "DOM nº 5608 de 10/05/2012"
 data_publicacao: 2012-05-10
 codigo_identificador: "DOM-5608-LO-8263"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/63c4c2f9-4836-445d-8cbe-07892cf25713_DOM-5608-10-05-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYVMD70XZW8X8F5ECZ0QP/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/63c4c2f9-4836-445d-8cbe-07892cf25713_DOM-5608-10-05-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

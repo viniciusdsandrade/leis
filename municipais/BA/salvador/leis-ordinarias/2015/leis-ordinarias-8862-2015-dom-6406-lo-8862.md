@@ -18,7 +18,8 @@ sha256_texto: "393985b546ce28b6632ce4ac734ebb1cc0e9dca547d0b76fc4edc893038de8ae"
 publicacao: "DOM nº 6406 de 24/08/2015"
 data_publicacao: 2015-08-24
 codigo_identificador: "DOM-6406-LO-8862"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/bd92497f-3fab-4693-84c9-ddabf21d9810_dom-6406-22-08-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWA8WHDBWDV4EX0YE07JJ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/bd92497f-3fab-4693-84c9-ddabf21d9810_dom-6406-22-08-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

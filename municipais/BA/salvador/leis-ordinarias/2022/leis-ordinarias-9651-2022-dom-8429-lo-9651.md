@@ -18,7 +18,8 @@ sha256_texto: "f385e0abd70f7a431ba57af11e008ce0b3c4151a524befaa257fb3b27d4aa2b9"
 publicacao: "DOM nº 8429 de 15/12/2022"
 data_publicacao: 2022-12-15
 codigo_identificador: "DOM-8429-LO-9651"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e6b81b0d-d85f-471a-a014-b41c26b837de_dom-8429-15-12-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRQ5R74BZS5CEJGS1AGWG/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e6b81b0d-d85f-471a-a014-b41c26b837de_dom-8429-15-12-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "4e4d5b2fe9b5eb522c7cdcc85ee3e6621a9bcbac938e1e846916d51577f30adc"
 publicacao: "DOM nº 6303 de 23/03/2015"
 data_publicacao: 2015-03-23
 codigo_identificador: "DOM-6303-LO-8739"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0baeaec2-51be-4eb9-9f1d-3c174591f401_dom-6303-21-03-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW8N5X4P26BKHNWF6JV1A/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0baeaec2-51be-4eb9-9f1d-3c174591f401_dom-6303-21-03-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

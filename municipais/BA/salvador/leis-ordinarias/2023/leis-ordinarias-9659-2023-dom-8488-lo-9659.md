@@ -18,7 +18,8 @@ sha256_texto: "c5ae561df785e8a589fa1e93d518f0f50737b287a197d5211d7d829f1260dc9e"
 publicacao: "DOM nº 8488 de 07/03/2023"
 data_publicacao: 2023-03-07
 codigo_identificador: "DOM-8488-LO-9659"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/f2f492ac-906c-474b-8630-269ff3309299_dom-8488-07-03-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRGBGW288XEK6JQYE0SDJ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/f2f492ac-906c-474b-8630-269ff3309299_dom-8488-07-03-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

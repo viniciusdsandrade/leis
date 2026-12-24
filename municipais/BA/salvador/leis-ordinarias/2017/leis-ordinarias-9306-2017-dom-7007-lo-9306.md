@@ -18,7 +18,8 @@ sha256_texto: "58ccdeed3bcc040670f2ab8f1b133f9a4fc3f2def892fdc257d4d7ae4f380ae3"
 publicacao: "DOM nº 7007 de 28/12/2017"
 data_publicacao: 2017-12-28
 codigo_identificador: "DOM-7007-LO-9306"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a1276aac-b10f-4464-88e8-0bd8585a139d_dom-7007-28-12-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTTJAH4FDTEJ9RSNQPDN1/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a1276aac-b10f-4464-88e8-0bd8585a139d_dom-7007-28-12-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

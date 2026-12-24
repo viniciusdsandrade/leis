@@ -18,7 +18,8 @@ sha256_texto: "f2040ec40fe98914ab1e8f324986e61cce9893f51ec62e69465ff5c0a22dff48"
 publicacao: "DOM nº 7138 de 19/06/2018"
 data_publicacao: 2018-06-19
 codigo_identificador: "DOM-7138-LO-9373"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/faae316d-ca6a-421e-8408-42108cf25f51_dom-7138-19-06-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTMW4MZ1W63K3XTZ8X237/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/faae316d-ca6a-421e-8408-42108cf25f51_dom-7138-19-06-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

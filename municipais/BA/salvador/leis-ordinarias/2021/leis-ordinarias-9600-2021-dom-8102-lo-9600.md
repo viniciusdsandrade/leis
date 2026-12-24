@@ -18,7 +18,8 @@ sha256_texto: "17f01ecaa4c1d3736c63884812c9b373159e7a1468b0f7f468ba5bdb5f3c9368"
 publicacao: "DOM nº 8102 de 01/09/2021"
 data_publicacao: 2021-09-01
 codigo_identificador: "DOM-8102-LO-9600"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a04de457-15d9-44ac-b21b-2f32f697f109_dom-8102-01-09-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRTMBZXGH9WQH6YM30WP5/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a04de457-15d9-44ac-b21b-2f32f697f109_dom-8102-01-09-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "a74b0425cc16155924e027531b5a8267d4b596d146441f937f53f556dbce8bcc"
 publicacao: "DOM nº 6482 de 16/12/2015"
 data_publicacao: 2015-12-16
 codigo_identificador: "DOM-6482-LO-8953"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/64646eed-9446-4585-8578-542f193efd67_dom-6482-16-12-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWBPPZWA6FJ2X4RERDAEX/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/64646eed-9446-4585-8578-542f193efd67_dom-6482-16-12-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

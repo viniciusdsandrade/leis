@@ -18,7 +18,8 @@ sha256_texto: "60cd98bb4d93eeb0e7ab258a70193caf4ef00394a6f98360d73ddbbeb1f85ed6"
 publicacao: "DOM nº 6413 de 02/09/2015"
 data_publicacao: 2015-09-02
 codigo_identificador: "DOM-6413-LO-8894"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/267662fe-fd52-4633-9d9f-a18818c7c062_dom-6413-02-09-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWACQJ011789T6VX4XZND/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/267662fe-fd52-4633-9d9f-a18818c7c062_dom-6413-02-09-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

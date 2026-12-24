@@ -18,7 +18,8 @@ sha256_texto: "c2277d6b498bc929f72b828dd17f4c83252eb49215a196116a5c30fed3e303b5"
 publicacao: "DOM nº 6951 de 21/10/2017"
 data_publicacao: 2017-10-21
 codigo_identificador: "DOM-6951-LO-9284"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/61b806ad-45f9-4adc-9218-392712c2601e_dom-6951-21-10-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTSR6B0PWR98QZXXGQ2NF/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/61b806ad-45f9-4adc-9218-392712c2601e_dom-6951-21-10-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

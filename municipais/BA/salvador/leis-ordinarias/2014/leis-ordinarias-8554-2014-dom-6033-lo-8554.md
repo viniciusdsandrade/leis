@@ -18,7 +18,8 @@ sha256_texto: "fd7cf0d1d23e62778c724c3c3cbb0355fd8fc218a68de8e1724974e7c9cb5db8"
 publicacao: "DOM nº 6033 de 06/02/2014"
 data_publicacao: 2014-02-06
 codigo_identificador: "DOM-6033-LO-8554"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3805fe78-4609-42d2-b09a-b378cb20b7d3_dom-6033-06-02-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWCBT0DW618GF6QSFA7N1/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3805fe78-4609-42d2-b09a-b378cb20b7d3_dom-6033-06-02-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

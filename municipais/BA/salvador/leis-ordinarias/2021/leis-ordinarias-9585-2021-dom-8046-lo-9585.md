@@ -18,7 +18,8 @@ sha256_texto: "2fbb2d4168cf98a0f901cb3c6fde854ca8639e89ede5c29cfe63a94d0f2c323a"
 publicacao: "DOM nº 8046 de 17/06/2021"
 data_publicacao: 2021-06-17
 codigo_identificador: "DOM-8046-LO-9585"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/18c7523f-e346-434e-8056-659ccf9a89ab_dom-8046-17-06-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRSS9CAHDCSXSZ7Y8TYJ4/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/18c7523f-e346-434e-8056-659ccf9a89ab_dom-8046-17-06-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

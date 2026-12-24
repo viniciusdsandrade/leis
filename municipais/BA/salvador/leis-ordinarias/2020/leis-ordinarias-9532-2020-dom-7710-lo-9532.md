@@ -18,7 +18,8 @@ sha256_texto: "15801f264cf3249e3c4e9165204aa7d134806b9690fcb17273146a6fa2248fcc"
 publicacao: "DOM nº 7710 de 03/07/2020"
 data_publicacao: 2020-07-03
 codigo_identificador: "DOM-7710-LO-9532"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9b009cb8-9a9c-4b23-9a51-5711e4a2f5d7_dom-7710-03-07-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTCCS0KXEVFR6FA42JC7Q/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9b009cb8-9a9c-4b23-9a51-5711e4a2f5d7_dom-7710-03-07-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

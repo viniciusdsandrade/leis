@@ -18,7 +18,8 @@ sha256_texto: "1827bc41bfbf7d96447c285a1d40368f96a287a2838255be5f9943b2dd9b2afc"
 publicacao: "DOM nº 9331 de 18/08/2026"
 data_publicacao: 2026-08-18
 codigo_identificador: "DOM-9331-LO-10027"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/2644bcf3-f387-4117-a304-ac4606d65c15_dom-9331-18-08-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01M6S98F22FSDNDAFC40BQZ6A2/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/2644bcf3-f387-4117-a304-ac4606d65c15_dom-9331-18-08-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

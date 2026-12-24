@@ -18,7 +18,8 @@ sha256_texto: "6575ca4d1ce985f05225f0ccb9e9247627408f9c294fb88548bb686cbb33af8e"
 publicacao: "DOM nº 6245 de 22/12/2014"
 data_publicacao: 2014-12-22
 codigo_identificador: "DOM-6245-LO-8722"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/31550295-6daf-43e9-bbc1-3726b48dc437_dom-6245-20-12-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWFTQQ0BETQEV94HYGB55/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/31550295-6daf-43e9-bbc1-3726b48dc437_dom-6245-20-12-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

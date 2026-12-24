@@ -18,7 +18,8 @@ sha256_texto: "e93d153afc4bf8426795daf48289146858b9c401e0240bf3187f7ffa33f45298"
 publicacao: "DOM nº 5921 de 24/08/2013"
 data_publicacao: 2013-08-24
 codigo_identificador: "DOM-5921-LO-8457"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/dd27751d-023b-4bdb-9ebe-040bf0ff9aec_dom-5921-24-08-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJJEZ6Y2X3KVC5D3JNPT/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/dd27751d-023b-4bdb-9ebe-040bf0ff9aec_dom-5921-24-08-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

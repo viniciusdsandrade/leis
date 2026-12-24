@@ -18,7 +18,8 @@ sha256_texto: "96a2e87bbe096765b82397c7bde9bd63a294a9f99fcc49f504d0baba782c158d"
 publicacao: "DOM nº 6568 de 19/04/2016"
 data_publicacao: 2016-04-19
 codigo_identificador: "DOM-6568-LO-9041"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e8419181-1c71-423c-81a0-0fd015a2ae6a_dom-6568-19-04-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW4Y26HEQESPKFNZFW3PM/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e8419181-1c71-423c-81a0-0fd015a2ae6a_dom-6568-19-04-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

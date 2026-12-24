@@ -18,7 +18,8 @@ sha256_texto: "e80f84261a163784dbb0def98e8094c7abb47f1c9016f8f6c0a682d75e26ddb5"
 publicacao: "DOM nº 7419 de 31/07/2019"
 data_publicacao: 2019-07-31
 codigo_identificador: "DOM-7419-LO-9469"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5ae54e9e-be49-4703-9322-5d9988886e6e_dom-7419-31-07-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTGXAWM8DWENDKKBQC44P/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5ae54e9e-be49-4703-9322-5d9988886e6e_dom-7419-31-07-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

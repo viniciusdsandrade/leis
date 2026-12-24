@@ -18,7 +18,8 @@ sha256_texto: "0a5eab05dfb3a21d7c53ca17ea96d6e041b3676685b3023164d845d45a9ab4e8"
 publicacao: "DOM nº 5490 de 10/11/2011"
 data_publicacao: 2011-11-10
 codigo_identificador: "DOM-5490-LO-8142"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/f5b6022d-d93e-428d-aecf-1712f617a866_DOM-5490-10-11-2011.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSZ22TCBJZ1FY9ZNTCECJZ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/f5b6022d-d93e-428d-aecf-1712f617a866_DOM-5490-10-11-2011.pdf"
 baixado_em: 2026-10-28
 ---
 

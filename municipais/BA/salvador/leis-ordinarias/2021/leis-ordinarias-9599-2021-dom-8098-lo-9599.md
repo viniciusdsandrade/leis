@@ -18,7 +18,8 @@ sha256_texto: "bc3bfa1cab1b6fad7181a553a622c156ca474a61959867f16b0a43d31cf49384"
 publicacao: "DOM nº 8098 de 26/08/2021"
 data_publicacao: 2021-08-26
 codigo_identificador: "DOM-8098-LO-9599"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9fc77aae-2969-4f2e-90be-be8dcd794702_dom-8098-26-08-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRTJAVVAT3V6ZQ1E7NW8G/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9fc77aae-2969-4f2e-90be-be8dcd794702_dom-8098-26-08-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

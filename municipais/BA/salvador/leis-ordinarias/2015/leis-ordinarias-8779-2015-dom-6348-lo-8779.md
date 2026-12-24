@@ -18,7 +18,8 @@ sha256_texto: "51f040507ecde79415106636575d01166555bb4ec501cb75cf29e97bd384edd7"
 publicacao: "DOM nº 6348 de 27/05/2015"
 data_publicacao: 2015-05-27
 codigo_identificador: "DOM-6348-LO-8779"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8bc8b193-42cc-4a47-bfcb-a21e790b6cdf_dom-6348-27-05-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW9BCC51EQ1GAPWSWY408/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8bc8b193-42cc-4a47-bfcb-a21e790b6cdf_dom-6348-27-05-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

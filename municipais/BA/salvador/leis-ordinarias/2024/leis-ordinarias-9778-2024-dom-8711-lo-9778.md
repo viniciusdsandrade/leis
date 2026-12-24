@@ -18,7 +18,8 @@ sha256_texto: "14f3d40c96b752bd2d70444412723679f7545eeadfb57532a7b839d4e8a906df"
 publicacao: "DOM nº 8711 de 26/01/2024"
 data_publicacao: 2024-01-26
 codigo_identificador: "DOM-8711-LO-9778"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/7e17b38c-a26c-48d2-9319-39032b52e777_dom-8711-26-01-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRC4YB2263EZ3DNF3XX6W/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/7e17b38c-a26c-48d2-9319-39032b52e777_dom-8711-26-01-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

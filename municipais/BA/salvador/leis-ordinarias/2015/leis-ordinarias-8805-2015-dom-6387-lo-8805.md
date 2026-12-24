@@ -18,7 +18,8 @@ sha256_texto: "36257dca3a02e99a8a820712809a11ddf38458c9e124db25b3b893ceb6f39705"
 publicacao: "DOM nº 6387 de 28/07/2015"
 data_publicacao: 2015-07-28
 codigo_identificador: "DOM-6387-LO-8805"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/2cee0f70-e283-4ed9-b808-2a73cb42d430_dom-6387-28-07-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW9Z1DKVHPYT5JZEQV1YW/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/2cee0f70-e283-4ed9-b808-2a73cb42d430_dom-6387-28-07-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

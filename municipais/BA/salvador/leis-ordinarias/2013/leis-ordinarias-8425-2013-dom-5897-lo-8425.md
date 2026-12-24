@@ -18,7 +18,8 @@ sha256_texto: "7520b3ba5c3aebe4c3b0eebd22dd033c3433c8b743f034ff8e62f6411b2ca443"
 publicacao: "DOM nº 5897 de 23/07/2013"
 data_publicacao: 2013-07-23
 codigo_identificador: "DOM-5897-LO-8425"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/465cb5f3-f519-4e07-976b-c7e3c0efc559_dom-5897-23-07-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJ6JRKR54J6QAD19VSTB/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/465cb5f3-f519-4e07-976b-c7e3c0efc559_dom-5897-23-07-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

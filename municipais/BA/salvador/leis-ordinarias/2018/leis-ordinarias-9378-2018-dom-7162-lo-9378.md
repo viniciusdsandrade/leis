@@ -18,7 +18,8 @@ sha256_texto: "ffd418eea3a055e843d69e993c80e53ab84fa03e71ca092e712e5dc30aa28edd"
 publicacao: "DOM nº 7162 de 24/07/2018"
 data_publicacao: 2018-07-24
 codigo_identificador: "DOM-7162-LO-9378"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b1496fbd-d815-4c82-96c2-bf6fb8e35338_dom-7162-24-07-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTMM4RVCG2DHYPYCCES9X/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b1496fbd-d815-4c82-96c2-bf6fb8e35338_dom-7162-24-07-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

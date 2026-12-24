@@ -18,7 +18,8 @@ sha256_texto: "4dbe1cde16833f1940f33b3009385643b6d9e53925a1e0ab4206b90f54cb23ef"
 publicacao: "DOM nº 6358 de 12/06/2015"
 data_publicacao: 2015-06-12
 codigo_identificador: "DOM-6358-LO-8792"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/6cccba75-4c6a-406b-95ae-c5fc57608100_dom-6358-12-06-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW9GTVJCX0TDH423M70PH/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/6cccba75-4c6a-406b-95ae-c5fc57608100_dom-6358-12-06-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

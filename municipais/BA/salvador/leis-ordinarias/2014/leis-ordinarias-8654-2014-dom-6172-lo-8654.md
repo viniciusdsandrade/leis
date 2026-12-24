@@ -18,7 +18,8 @@ sha256_texto: "7dd53149548508c2a5a13ab08b6598bb984d8552dad283afc1fd5ef2cb34109a"
 publicacao: "DOM nº 6172 de 10/09/2014"
 data_publicacao: 2014-09-10
 codigo_identificador: "DOM-6172-LO-8654"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/be2ca817-22f9-4ec8-8cb6-497f4d14b546_dom-6172-10-09-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWEJ6PT2XH8G84QT9CQV1/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/be2ca817-22f9-4ec8-8cb6-497f4d14b546_dom-6172-10-09-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

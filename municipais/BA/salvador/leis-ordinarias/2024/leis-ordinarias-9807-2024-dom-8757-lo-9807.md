@@ -18,7 +18,8 @@ sha256_texto: "591dd2570bba199d0517fa57a6c818039d256fcc570731a88329938713a3a919"
 publicacao: "DOM nº 8757 de 04/04/2024"
 data_publicacao: 2024-04-04
 codigo_identificador: "DOM-8757-LO-9807"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/f972d361-550c-47de-bd84-eae527f9024d_dom-8757-04-04-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRCV0EREER40RYBJTEB4D/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/f972d361-550c-47de-bd84-eae527f9024d_dom-8757-04-04-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

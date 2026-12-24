@@ -18,7 +18,8 @@ sha256_texto: "8a9f85a516ae99a8c601b94e14acf9b62c1ea449af4c58cec2ebf0c1adc710db"
 publicacao: "DOM nº 6999 de 20/12/2017"
 data_publicacao: 2017-12-20
 codigo_identificador: "DOM-6999-LO-9303"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c5c7ea6f-05b9-4f34-9765-087328a71731_dom-6999-20-12-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTTEEXV38NSDGJM22Z8MT/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c5c7ea6f-05b9-4f34-9765-087328a71731_dom-6999-20-12-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

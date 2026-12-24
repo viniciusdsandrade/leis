@@ -18,7 +18,8 @@ sha256_texto: "bd3007b848814944abd75425c3d80e5b1d5331650981a956735924b9900029cb"
 publicacao: "DOM nº 6620 de 30/06/2016"
 data_publicacao: 2016-06-30
 codigo_identificador: "DOM-6620-LO-9069"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/59331b95-e95d-401a-8fef-80b5220dc737_dom-6620-30-06-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGXQBEQ2E3C6EA1X45W3JTV/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/59331b95-e95d-401a-8fef-80b5220dc737_dom-6620-30-06-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

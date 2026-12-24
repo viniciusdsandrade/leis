@@ -18,7 +18,8 @@ sha256_texto: "9def40473bad6b9826f3da613e6d2570fd315ec86eadd209406a1a24613b4349"
 publicacao: "DOM nº 8436 de 23/12/2022"
 data_publicacao: 2022-12-23
 codigo_identificador: "DOM-8436-LC-84"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/bde82d5c-fbf8-4d17-a824-2b044e81f752_dom-8436-23-12-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRQ977MSK7SQKS4SZJ5N8/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/bde82d5c-fbf8-4d17-a824-2b044e81f752_dom-8436-23-12-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

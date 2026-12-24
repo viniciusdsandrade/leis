@@ -18,7 +18,8 @@ sha256_texto: "337ae25d3d4931f92e55eafc99d2b9a9895f099cecbc702f6827e71c169a0496"
 publicacao: "DOM nº 5924 de 29/08/2013"
 data_publicacao: 2013-08-29
 codigo_identificador: "DOM-5924-LO-8461"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0a811355-5648-46a1-a837-cdb8e54a75e8_dom-5924-29-08-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJM098E364PRFVYWR1SW/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0a811355-5648-46a1-a837-cdb8e54a75e8_dom-5924-29-08-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

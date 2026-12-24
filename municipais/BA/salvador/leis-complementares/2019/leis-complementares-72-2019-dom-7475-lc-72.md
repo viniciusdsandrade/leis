@@ -18,7 +18,8 @@ sha256_texto: "7ba98bec883a0651f3c3b00e13b28a9696b2e9d38a12e0e76f8ad82c28be6b4e"
 publicacao: "DOM nº 7475 de 09/10/2019"
 data_publicacao: 2019-10-09
 codigo_identificador: "DOM-7475-LC-72"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/962c7459-9de5-4a38-a324-c22296f3f00a_dom-7475-09-10-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTHRACCMBS8E8WQRRQEXM/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/962c7459-9de5-4a38-a324-c22296f3f00a_dom-7475-09-10-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

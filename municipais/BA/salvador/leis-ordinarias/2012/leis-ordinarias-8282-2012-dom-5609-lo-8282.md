@@ -18,7 +18,8 @@ sha256_texto: "e1329adf1125cc91fe53c04e7f44937ed7db85d4f0f4acf500a1eb903dc61702"
 publicacao: "DOM nº 5609 de 11/05/2012"
 data_publicacao: 2012-05-11
 codigo_identificador: "DOM-5609-LO-8282"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/fad099a1-c631-4a30-bbea-453f68920150_DOM-5609-11-05-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYVMYV7FMJEDYBS082C1V/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/fad099a1-c631-4a30-bbea-453f68920150_DOM-5609-11-05-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

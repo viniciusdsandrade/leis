@@ -18,7 +18,8 @@ sha256_texto: "9370eddcc2f6e8a734fa6e2479d310a2f681b65d573a83cff967ee99888fd746"
 publicacao: "DOM nº 8538 de 18/05/2023"
 data_publicacao: 2023-05-18
 codigo_identificador: "DOM-8538-LO-9698"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/52942fa0-b6ac-43f8-8872-2491a7e95a3c_dom-8538-18-05-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRH74ZYWT3MS0Y0FR8G1B/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/52942fa0-b6ac-43f8-8872-2491a7e95a3c_dom-8538-18-05-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "2533c808559a3de683cc56c3456a7fd25849d3b2be56a50e90233cd94302c616"
 publicacao: "DOM nº 5591 de 13/04/2012"
 data_publicacao: 2012-04-13
 codigo_identificador: "DOM-5591-LO-8239"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/651a5a45-d644-4864-a4f4-e063d607b42d_DOM-5591-13-04-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYVB0ABDVNEJN69PHF7NH/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/651a5a45-d644-4864-a4f4-e063d607b42d_DOM-5591-13-04-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

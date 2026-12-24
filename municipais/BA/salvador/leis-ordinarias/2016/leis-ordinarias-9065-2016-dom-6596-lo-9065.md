@@ -18,7 +18,8 @@ sha256_texto: "81546def9ce68ea4df669340d38aa54138b44151eb8a61cda4e7a0a33cf17045"
 publicacao: "DOM nº 6596 de 01/06/2016"
 data_publicacao: 2016-06-01
 codigo_identificador: "DOM-6596-LO-9065"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a1c1e389-027e-4f75-8080-e183a06f841f_dom-6596-01-06-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW5BD5E45Y8425PRWZ83G/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a1c1e389-027e-4f75-8080-e183a06f841f_dom-6596-01-06-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

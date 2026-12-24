@@ -18,7 +18,8 @@ sha256_texto: "59c2a6d80514e634dcd055df0af31784add55047bed24da455381a6ed490e4cc"
 publicacao: "DOM nº 7968 de 25/03/2021"
 data_publicacao: 2021-03-25
 codigo_identificador: "DOM-7968-LO-9564"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5265d6d9-a12f-473c-ae72-95c02caf8794_dom-7968-25-03-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRRMBQT6NSKB3FVWF05S6/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5265d6d9-a12f-473c-ae72-95c02caf8794_dom-7968-25-03-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "4c1dabdcf7f5349a2d3c60cbd4c6bc8958bca6f3f3bd895bd599d22a3abe0f87"
 publicacao: "DOM nº 7471 de 04/10/2019"
 data_publicacao: 2019-10-04
 codigo_identificador: "DOM-7471-LO-9488"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/2f97cae5-6356-416a-a550-de2443817588_dom-7471-04-10-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTHPM3Q1VYK0D03XCG27G/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/2f97cae5-6356-416a-a550-de2443817588_dom-7471-04-10-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "3434063fb51ddc10cda77f0b21fbabb5e5cc85dc30e5e154c126585125164d57"
 publicacao: "DOM nº 8633 de 04/10/2023"
 data_publicacao: 2023-10-04
 codigo_identificador: "DOM-8633-LO-9751"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/00eadfa0-601a-4aa6-8d82-0de06beb4fa8_dom-8633-04-10-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRJP5HQ8T6A19G9BFPW0C/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/00eadfa0-601a-4aa6-8d82-0de06beb4fa8_dom-8633-04-10-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "8c5825ade1a83914b95544e93781f20c96fd84159f97395c26b933c5880181a8"
 publicacao: "DOM nº 8171 de 11/12/2021"
 data_publicacao: 2021-12-11
 codigo_identificador: "DOM-8171-LO-9607"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/aa1c9aec-c940-466e-a6f6-f0e5e673ea94_dom-8171-11-12-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRVP2RVDXCBVDGK75F0D0/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/aa1c9aec-c940-466e-a6f6-f0e5e673ea94_dom-8171-11-12-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

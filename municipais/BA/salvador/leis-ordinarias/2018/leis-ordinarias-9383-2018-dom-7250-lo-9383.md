@@ -18,7 +18,8 @@ sha256_texto: "493ced389495eedbafc7c8fea441dd0b3b92925bae484e20c876b425f7d621a1"
 publicacao: "DOM nº 7250 de 28/11/2018"
 data_publicacao: 2018-11-28
 codigo_identificador: "DOM-7250-LO-9383"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/7eb6f93c-41a5-4b0a-a6c6-4c72d9402ea8_dom-7250-28-11-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTP01KEQGWN4CFE6JV6WB/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/7eb6f93c-41a5-4b0a-a6c6-4c72d9402ea8_dom-7250-28-11-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

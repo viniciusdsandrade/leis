@@ -18,7 +18,8 @@ sha256_texto: "aaa7f9702939cffb0b74aa047eea4c52458da9d6cb90568f8b6b2df8650f32da"
 publicacao: "DOM nº 8160 de 25/11/2021"
 data_publicacao: 2021-11-25
 codigo_identificador: "DOM-8160-LO-9606"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3f79a8d8-04a2-44a9-83ec-744d9873f6c2_dom-8160-25-11-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRVG984TKVCABTSJY55R0/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3f79a8d8-04a2-44a9-83ec-744d9873f6c2_dom-8160-25-11-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

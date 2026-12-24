@@ -18,7 +18,8 @@ sha256_texto: "dc5404d3c8bb336d550e7713057354ef331e5ff7c050f27f60e07119f7b2f9cc"
 publicacao: "DOM nº 6623 de 04/07/2016"
 data_publicacao: 2016-07-04
 codigo_identificador: "DOM-6623-LO-9070"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0ae37616-06a3-46c7-bde5-7698bf92e88d_dom-6623-04-07-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW5R2K4GE1GPBZ6XH740F/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0ae37616-06a3-46c7-bde5-7698bf92e88d_dom-6623-04-07-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

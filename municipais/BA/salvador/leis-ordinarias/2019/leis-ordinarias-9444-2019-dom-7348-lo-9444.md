@@ -18,7 +18,8 @@ sha256_texto: "e5f88617197d9063f94284a7003b2fe3dc5e8c0b1b0ad8bd1c7fca7f8e7de983"
 publicacao: "DOM nº 7348 de 13/04/2019"
 data_publicacao: 2019-04-13
 codigo_identificador: "DOM-7348-LO-9444"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/80992d66-97e6-4a96-993f-0cd1705b8eb6_dom-7348-13-04-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTFT04V29F05ZNYK9N9PT/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/80992d66-97e6-4a96-993f-0cd1705b8eb6_dom-7348-13-04-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

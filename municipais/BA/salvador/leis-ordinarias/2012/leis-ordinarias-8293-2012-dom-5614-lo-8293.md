@@ -18,7 +18,8 @@ sha256_texto: "889a0e71c00f8e7cdceb5d725c0adafaa5d082d01bf196fbc75385984c2ae0b1"
 publicacao: "DOM nº 5614 de 18/05/2012"
 data_publicacao: 2012-05-18
 codigo_identificador: "DOM-5614-LO-8293"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/06ba015b-1f1d-4f93-9617-9bbb00475ae5_DOM-5614-18-05-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYVQM92X7HS18HX5RYMC2/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/06ba015b-1f1d-4f93-9617-9bbb00475ae5_DOM-5614-18-05-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

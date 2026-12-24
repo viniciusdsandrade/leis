@@ -18,7 +18,8 @@ sha256_texto: "59ee9afbd1a351c642f39d7e98251ad88a1f46501f63b36e6935fb8cd98499f9"
 publicacao: "DOM nº 6130 de 12/07/2014"
 data_publicacao: 2014-07-12
 codigo_identificador: "DOM-6130-LO-8627"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/65624aa8-d2d2-45e5-9903-0d0a552ce1b6_dom-6130-12-07-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWDW4MFB8NHCTBWJGM9T5/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/65624aa8-d2d2-45e5-9903-0d0a552ce1b6_dom-6130-12-07-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

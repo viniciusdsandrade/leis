@@ -18,7 +18,8 @@ sha256_texto: "b00b1eaf0c9a10665f7cfc16cadbad13e804e5d453be87eeea38c2aa61fab007"
 publicacao: "DOM nº 6319 de 15/04/2015"
 data_publicacao: 2015-04-15
 codigo_identificador: "DOM-6319-LO-8765"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/7fb41160-24bf-4670-a1a5-f6b4dd2cca88_dom-6319-15-04-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW8WVQW9BYFDVVE56F7X0/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/7fb41160-24bf-4670-a1a5-f6b4dd2cca88_dom-6319-15-04-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

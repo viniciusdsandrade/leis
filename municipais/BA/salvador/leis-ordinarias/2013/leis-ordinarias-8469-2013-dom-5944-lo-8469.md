@@ -18,7 +18,8 @@ sha256_texto: "bfc90936da91b8c44ce81334551140fb479b1e0da0a161c82367665af05f99f2"
 publicacao: "DOM nº 5944 de 26/09/2013"
 data_publicacao: 2013-09-26
 codigo_identificador: "DOM-5944-LO-8469"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/62728706-c65f-49f0-9f29-ae0340dfe891_dom-5944-26-09-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJXDZC7XAWVTZN7PBTAV/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/62728706-c65f-49f0-9f29-ae0340dfe891_dom-5944-26-09-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

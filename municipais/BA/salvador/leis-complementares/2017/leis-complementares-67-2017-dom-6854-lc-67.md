@@ -18,7 +18,8 @@ sha256_texto: "75383fb8e93d02d88f581e089b88270cdda424e0aa4be94fff781ce02335ec87"
 publicacao: "DOM nº 6854 de 02/06/2017"
 data_publicacao: 2017-06-02
 codigo_identificador: "DOM-6854-LC-67"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b80bb5cc-32d4-466d-af70-86feb1c142a1_dom-6854-02-06-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTR7W3MCV3XWYNV8R3WWK/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b80bb5cc-32d4-466d-af70-86feb1c142a1_dom-6854-02-06-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

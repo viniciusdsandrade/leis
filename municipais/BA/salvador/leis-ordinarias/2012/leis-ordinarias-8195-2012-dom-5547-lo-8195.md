@@ -18,7 +18,8 @@ sha256_texto: "98269da2fe299359409c3803b6251475fbf8b75bb2d005765b7ba8f22de482e5"
 publicacao: "DOM nº 5547 de 03/02/2012"
 data_publicacao: 2012-02-03
 codigo_identificador: "DOM-5547-LO-8195"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0f268c12-ba32-469d-a080-a244a488100e_DOM-5547-03-02-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYTMHSKQH875KYM1NSVXC/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0f268c12-ba32-469d-a080-a244a488100e_DOM-5547-03-02-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

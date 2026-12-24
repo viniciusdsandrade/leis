@@ -18,7 +18,8 @@ sha256_texto: "4b9a946a51daa09cbd8a9eec20c9aab85f19858ce02020bc7dc91980bffee7a8"
 publicacao: "DOM nº 6191 de 07/10/2014"
 data_publicacao: 2014-10-07
 codigo_identificador: "DOM-6191-LO-8675"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9c9a38c6-5a1e-4801-ad10-5cfa0091ba60_dom-6191-07-10-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWEVEV763SH056ZCGWS13/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9c9a38c6-5a1e-4801-ad10-5cfa0091ba60_dom-6191-07-10-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

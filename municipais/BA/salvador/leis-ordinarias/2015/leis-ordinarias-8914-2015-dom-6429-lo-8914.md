@@ -18,7 +18,8 @@ sha256_texto: "369a885a4bac49635ed66e6a8b7e157d18060806dfefd29c82a7055e8d3e7cc9"
 publicacao: "DOM nº 6429 de 25/09/2015"
 data_publicacao: 2015-09-25
 codigo_identificador: "DOM-6429-LO-8914"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0238eba3-f7ea-4fe2-8883-a536a46cb60a_dom-6429-25-09-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWAP06NPGX7R5JBWFJSZG/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0238eba3-f7ea-4fe2-8883-a536a46cb60a_dom-6429-25-09-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

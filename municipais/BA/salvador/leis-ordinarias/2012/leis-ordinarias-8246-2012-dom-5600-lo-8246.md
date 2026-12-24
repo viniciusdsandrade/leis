@@ -18,7 +18,8 @@ sha256_texto: "e9f1c65bc2bd7d743626aceb913a8db849437c526f7f79e12fee5a7708020464"
 publicacao: "DOM nº 5600 de 26/04/2012"
 data_publicacao: 2012-04-26
 codigo_identificador: "DOM-5600-LO-8246"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/d7ec1b7a-c255-4aaf-b601-547fceb5ad7c_DOM-5600-26-04-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYVFX0AS0TG24EYAMK2B2/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/d7ec1b7a-c255-4aaf-b601-547fceb5ad7c_DOM-5600-26-04-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "4b36676a44412b39a9eed24f3a6024452749d8fc45049ab83642c6d91d6aed1e"
 publicacao: "DOM nº 7266 de 19/12/2018"
 data_publicacao: 2018-12-19
 codigo_identificador: "DOM-7266-LO-9419"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0e672b0a-a870-4456-abbd-e5d37641b78c_dom-7266-19-12-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTKKBV8GSGYG8MRTKVV6R/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0e672b0a-a870-4456-abbd-e5d37641b78c_dom-7266-19-12-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

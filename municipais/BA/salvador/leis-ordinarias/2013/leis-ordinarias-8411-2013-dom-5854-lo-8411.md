@@ -18,7 +18,8 @@ sha256_texto: "baca3cb5dc1a9f18ab4b70281a4638a0df514e643512ee749180e5c9ed177923"
 publicacao: "DOM nº 5854 de 15/05/2013"
 data_publicacao: 2013-05-15
 codigo_identificador: "DOM-5854-LO-8411"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/f630fc97-2a4e-451f-9c8e-51ea432f4142_dom-5854-15-05-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWHG4DQACVZCREVW0B5YB/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/f630fc97-2a4e-451f-9c8e-51ea432f4142_dom-5854-15-05-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

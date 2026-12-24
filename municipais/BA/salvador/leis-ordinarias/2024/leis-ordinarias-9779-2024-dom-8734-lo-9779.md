@@ -18,7 +18,8 @@ sha256_texto: "74c0afd2ab2fb0b34c80c4dfae687a4bdf1297969ed9233cc8f10b0ce1fe52fa"
 publicacao: "DOM nº 8734 de 02/03/2024"
 data_publicacao: 2024-03-02
 codigo_identificador: "DOM-8734-LO-9779"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b16d2dcc-bef6-4c33-a722-792f4c2df45b_dom-8734-02-03-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRCG72SD5A3CP3XR70R17/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b16d2dcc-bef6-4c33-a722-792f4c2df45b_dom-8734-02-03-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

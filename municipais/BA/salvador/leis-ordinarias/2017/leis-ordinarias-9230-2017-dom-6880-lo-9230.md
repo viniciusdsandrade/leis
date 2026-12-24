@@ -18,7 +18,8 @@ sha256_texto: "e88d7994015ccf68836aea430ace8d9ce28b3ffd55b7473cac1979b4dd6203e5"
 publicacao: "DOM nº 6880 de 12/07/2017"
 data_publicacao: 2017-07-12
 codigo_identificador: "DOM-6880-LO-9230"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/26b8e863-eeef-43cc-ad5e-77a8107db001_dom-6880-12-07-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTRKYGS8PDDJ4NGMMNARN/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/26b8e863-eeef-43cc-ad5e-77a8107db001_dom-6880-12-07-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

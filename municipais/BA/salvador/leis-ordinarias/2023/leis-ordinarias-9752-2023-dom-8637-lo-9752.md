@@ -18,7 +18,8 @@ sha256_texto: "5127fb32b7eda14c31bd65dbb6b79871be29ea912308b59509829b0ddf8b1e98"
 publicacao: "DOM nº 8637 de 10/10/2023"
 data_publicacao: 2023-10-10
 codigo_identificador: "DOM-8637-LO-9752"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/fdf94f38-2306-44e2-9b2a-07ca65b2de43_dom-8637-10-10-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRJR23176V7S07S2NGFNX/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/fdf94f38-2306-44e2-9b2a-07ca65b2de43_dom-8637-10-10-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "af19b571052939fb9e64740c8c4fe566fe974a18f5da83d1be6c0559a155f85c"
 publicacao: "DOM nº 6018 de 16/01/2014"
 data_publicacao: 2014-01-16
 codigo_identificador: "DOM-6018-LO-8541"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5174bd68-2ec8-452d-802f-72ee2bb3251c_dom-6018-16-01-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWC2V87VEW68YZ4DWH818/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5174bd68-2ec8-452d-802f-72ee2bb3251c_dom-6018-16-01-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

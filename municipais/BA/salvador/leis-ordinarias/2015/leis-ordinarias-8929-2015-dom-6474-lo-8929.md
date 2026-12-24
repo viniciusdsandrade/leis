@@ -18,7 +18,8 @@ sha256_texto: "e66f30416aed0c9c957944271ad0b91d4b515f84324ca52c6ceca2a2ef29ad3a"
 publicacao: "DOM nº 6474 de 02/12/2015"
 data_publicacao: 2015-12-02
 codigo_identificador: "DOM-6474-LO-8929"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/966211e1-1f93-4ac7-a17c-6267b179d2ff_dom-6474-02-12-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWBJB427X697W22NG2K97/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/966211e1-1f93-4ac7-a17c-6267b179d2ff_dom-6474-02-12-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

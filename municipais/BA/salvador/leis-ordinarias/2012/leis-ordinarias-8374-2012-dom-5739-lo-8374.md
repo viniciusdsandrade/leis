@@ -18,7 +18,8 @@ sha256_texto: "fa87e3e0417ef82d241c2ea6c1967c433d2f3d32348f45da41aa647462aea030"
 publicacao: "DOM nº 5739 de 23/11/2012"
 data_publicacao: 2012-11-23
 codigo_identificador: "DOM-5739-LO-8374"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/50d8c79d-0982-455b-a9fd-432e5082690b_DOM-5739-23-11-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXXEP4BPQFGK892H88HC/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/50d8c79d-0982-455b-a9fd-432e5082690b_DOM-5739-23-11-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

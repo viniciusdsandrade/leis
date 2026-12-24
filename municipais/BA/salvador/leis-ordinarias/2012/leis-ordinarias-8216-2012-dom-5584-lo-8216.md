@@ -18,7 +18,8 @@ sha256_texto: "f6aeceab5244279db934cf2cf5b4349e6523ede95abbbe1fcedf616714ce1ed4"
 publicacao: "DOM nº 5584 de 31/03/2012"
 data_publicacao: 2012-03-31
 codigo_identificador: "DOM-5584-LO-8216"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8bd28bb1-3a8c-4434-8e69-8f96b1b7d9dc_DOM-5584-31-03-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYV7D6M94MG9NW47EGHK5/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8bd28bb1-3a8c-4434-8e69-8f96b1b7d9dc_DOM-5584-31-03-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

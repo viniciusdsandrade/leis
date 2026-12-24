@@ -18,7 +18,8 @@ sha256_texto: "5abc988d75e1faccbf0bb00dff1ba69b0173140a1c217c990b3275af0ad174ec"
 publicacao: "DOM nº 7902 de 20/01/2021"
 data_publicacao: 2021-01-20
 codigo_identificador: "DOM-7902-LO-9559"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/1b85da37-36e2-403c-ad03-6ee215b6aaca_dom-7902-20-01-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRQNKMCDYNBCP8PBPXT8C/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/1b85da37-36e2-403c-ad03-6ee215b6aaca_dom-7902-20-01-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

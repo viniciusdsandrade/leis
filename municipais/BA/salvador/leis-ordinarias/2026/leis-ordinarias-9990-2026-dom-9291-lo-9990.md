@@ -18,7 +18,8 @@ sha256_texto: "2e97f02625d0f170252e90a403b1491ccf409af5dcda7dd5738d542f9de76b38"
 publicacao: "DOM nº 9291 de 18/06/2026"
 data_publicacao: 2026-06-18
 codigo_identificador: "DOM-9291-LO-9990"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/7de4a2f8-0942-454a-b160-43493c976a3f_dom-9291-18-06-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01M6S98DJNP7M2F5ZXTTGQPYQH/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/7de4a2f8-0942-454a-b160-43493c976a3f_dom-9291-18-06-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

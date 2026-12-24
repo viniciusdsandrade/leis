@@ -18,7 +18,8 @@ sha256_texto: "fc2ea8bd627c4269c1639134ed82412f2cbfec7cc21d6b295ba6d3f412ce4e0e"
 publicacao: "DOM nº 7416 de 26/07/2019"
 data_publicacao: 2019-07-26
 codigo_identificador: "DOM-7416-LO-9458"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b00cafbe-5624-477e-9ac1-7ca191aa82a7_dom-7416-26-07-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTGVAPPDXRGDRYV8PHT4Q/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b00cafbe-5624-477e-9ac1-7ca191aa82a7_dom-7416-26-07-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

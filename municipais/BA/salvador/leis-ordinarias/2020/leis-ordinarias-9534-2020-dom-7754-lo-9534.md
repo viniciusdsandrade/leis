@@ -18,7 +18,8 @@ sha256_texto: "c71bc09c00f4629d1fd4cdd7f3c8d98cb7778562d86b556ca5684804573301ff"
 publicacao: "DOM nº 7754 de 12/08/2020"
 data_publicacao: 2020-08-12
 codigo_identificador: "DOM-7754-LO-9534"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/da709943-8a18-4133-8116-7580d70b69f1_dom-7754-12-08-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTD1EVGGA8D54TQ91HQ5R/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/da709943-8a18-4133-8116-7580d70b69f1_dom-7754-12-08-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

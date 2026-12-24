@@ -18,7 +18,8 @@ sha256_texto: "b7f43034808430cbff25c78509398d434e35bb64fb3686d131532a21382e36b8"
 publicacao: "DOM nº 5461 de 27/09/2011"
 data_publicacao: 2011-09-27
 codigo_identificador: "DOM-5461-LC-53"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ed0ec744-5d2d-4f96-af16-b9dd4e32df9f_DOM-5461-27-09-2011.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSZ1H9XR04GCGKNBVAMJW7/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ed0ec744-5d2d-4f96-af16-b9dd4e32df9f_DOM-5461-27-09-2011.pdf"
 baixado_em: 2026-10-28
 ---
 

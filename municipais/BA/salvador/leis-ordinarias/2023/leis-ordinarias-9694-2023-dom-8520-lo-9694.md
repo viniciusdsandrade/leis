@@ -18,7 +18,8 @@ sha256_texto: "967bf8c5b095304adcc777762aeac754647aa763f1adccbe613565baa46c0b82"
 publicacao: "DOM nº 8520 de 20/04/2023"
 data_publicacao: 2023-04-20
 codigo_identificador: "DOM-8520-LO-9694"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/dc6e7538-e543-495b-8b7a-a45f8be15239_dom-8520-20-04-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRGXNXRS060K7FTK6PPNJ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/dc6e7538-e543-495b-8b7a-a45f8be15239_dom-8520-20-04-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

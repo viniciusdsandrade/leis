@@ -18,7 +18,8 @@ sha256_texto: "d89fc8239ccd7b6971496617204ae702eaffbd9132b97cc06dc2d5030ec96ba2"
 publicacao: "DOM nº 8691 de 28/12/2023"
 data_publicacao: 2023-12-28
 codigo_identificador: "DOM-8691-LO-9767"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/99d94530-d01d-49a6-bbf3-2a4906d18d4f_dom-8691-28-12-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRKJ309DJGN8VY5NC1YVZ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/99d94530-d01d-49a6-bbf3-2a4906d18d4f_dom-8691-28-12-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

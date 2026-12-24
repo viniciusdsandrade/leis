@@ -18,7 +18,8 @@ sha256_texto: "c9f298b2c543d361f685b71325ae56ab630d1ba53b92771acf184a560d8be83c"
 publicacao: "DOM nº 6003 de 20/12/2013"
 data_publicacao: 2013-12-20
 codigo_identificador: "DOM-6003-LO-8535"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9b98d1e1-2330-4ca5-a7bc-e71dcf27d097_dom-6003-20-12-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWKT39Y9DAEG1PZPY9R5P/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9b98d1e1-2330-4ca5-a7bc-e71dcf27d097_dom-6003-20-12-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "468f7ca72eff7f5eb6031ee1620fbe8d92deca2c09299f50fda2250373cbce8c"
 publicacao: "DOM nº 6393 de 05/08/2015"
 data_publicacao: 2015-08-05
 codigo_identificador: "DOM-6393-LO-8827"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/d75fb0c7-6960-4309-a23c-42ed7328246e_dom-6393-05-08-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWA21KHJEMW2TX3YW6RXC/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/d75fb0c7-6960-4309-a23c-42ed7328246e_dom-6393-05-08-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

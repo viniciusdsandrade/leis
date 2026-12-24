@@ -18,7 +18,8 @@ sha256_texto: "df464a93ee13862d8a18d1ec932430bea572a4065bb164fe11624044a1d2b9d4"
 publicacao: "DOM nº 5541 de 26/01/2012"
 data_publicacao: 2012-01-26
 codigo_identificador: "DOM-5541-LO-8186"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e60cf9ae-8d3b-4ddc-b2fe-a28aca710a0e_DOM-5541-26-01-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYTGPW31HVTG9G967DD2J/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e60cf9ae-8d3b-4ddc-b2fe-a28aca710a0e_DOM-5541-26-01-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

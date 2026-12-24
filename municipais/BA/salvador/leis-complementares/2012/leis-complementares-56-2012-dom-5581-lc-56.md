@@ -18,7 +18,8 @@ sha256_texto: "9997936e49f533eaea0c8761ea3d0379b8e44191dcaded594671eef44a15732f"
 publicacao: "DOM nº 5581 de 28/03/2012"
 data_publicacao: 2012-03-28
 codigo_identificador: "DOM-5581-LC-56"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8a2838f0-77b1-4d6e-b64f-20b9f0c9753f_DOM-5581-28-03-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYV617SWGZ22H9JMEV9G7/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8a2838f0-77b1-4d6e-b64f-20b9f0c9753f_DOM-5581-28-03-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

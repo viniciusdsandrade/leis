@@ -18,7 +18,8 @@ sha256_texto: "5f3c6d110bf4b1fefb7552e204406d0f97c63c5caf736af083e42624ab3ea78c"
 publicacao: "DOM nº 6140 de 26/07/2014"
 data_publicacao: 2014-07-26
 codigo_identificador: "DOM-6140-LO-8631"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e6c7022d-2489-4aae-89cc-15dca7151ade_dom-6140-26-07-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWE1KRVR46JQ9XTB1N4YC/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e6c7022d-2489-4aae-89cc-15dca7151ade_dom-6140-26-07-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "e69eda9300124f9bb8051b2eaf3be1d350dd95bef0edad3848270b7c73f826c9"
 publicacao: "DOM nº 5644 de 05/07/2012"
 data_publicacao: 2012-07-05
 codigo_identificador: "DOM-5644-LO-8298"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/27c8da3b-6e1d-4288-9816-6a91150ae351_DOM-5644-05-07-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYW794JSCXE83Y00TVZYX/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/27c8da3b-6e1d-4288-9816-6a91150ae351_DOM-5644-05-07-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "b3aa5a21b784189f4c2aaa3a099b22119411fbab77362e93118e0f7dffa9167d"
 publicacao: "DOM nº 6986 de 08/12/2017"
 data_publicacao: 2017-12-08
 codigo_identificador: "DOM-6986-LO-9300"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ba73d650-739d-46ea-867f-bb753a42d516_dom-6986-08-12-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTT8DX8THG13YQZWJ4J4P/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ba73d650-739d-46ea-867f-bb753a42d516_dom-6986-08-12-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

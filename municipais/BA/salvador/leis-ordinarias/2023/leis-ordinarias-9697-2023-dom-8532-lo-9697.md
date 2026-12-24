@@ -18,7 +18,8 @@ sha256_texto: "fda3d8c80ea625a8c3339b43e26de1e95f407d51b9794ebfe5f506a8254a0064"
 publicacao: "DOM nº 8532 de 10/05/2023"
 data_publicacao: 2023-05-10
 codigo_identificador: "DOM-8532-LO-9697"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/07e127f1-36f5-4775-87a3-2ab58520ca7e_dom-8532-10-05-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRH4EJXND9MBJH6T7HD6A/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/07e127f1-36f5-4775-87a3-2ab58520ca7e_dom-8532-10-05-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

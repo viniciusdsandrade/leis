@@ -18,7 +18,8 @@ sha256_texto: "e324f7ce8408aa71a1a1f24dc1313c91fca47624c5ea5dccc95977a7382dc9da"
 publicacao: "DOM nº 7208 de 25/09/2018"
 data_publicacao: 2018-09-25
 codigo_identificador: "DOM-7208-LO-9379"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0d38364a-eccf-4f8a-9e13-a7d3d1083b72_dom-7208-25-09-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTPKG4VDHZ89XV6EC8TPN/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0d38364a-eccf-4f8a-9e13-a7d3d1083b72_dom-7208-25-09-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

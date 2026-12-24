@@ -18,7 +18,8 @@ sha256_texto: "fe4f4a0af23dd26ba0f256e84e681daa83a598cad4f5feb9ff2720488ec895d9"
 publicacao: "DOM nº 5671 de 11/08/2012"
 data_publicacao: 2012-08-11
 codigo_identificador: "DOM-5671-LO-8300"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e8b5617b-16ce-4a19-a96f-b840ae8a17cf_DOM-5671-11-08-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYWMWV8S015TBK2212HPK/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e8b5617b-16ce-4a19-a96f-b840ae8a17cf_DOM-5671-11-08-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

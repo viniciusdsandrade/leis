@@ -18,7 +18,8 @@ sha256_texto: "6c90010674143e194a14635b1f5423918756d4a9f3223b1ccf5def3977c7782d"
 publicacao: "DOM nº 7484 de 19/10/2019"
 data_publicacao: 2019-10-19
 codigo_identificador: "DOM-7484-LO-9491"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/758d0dd0-46fb-4d6a-90bf-f095653015e8_dom-7484-19-10-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTHWRTXWPJDFNPFJJD0W8/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/758d0dd0-46fb-4d6a-90bf-f095653015e8_dom-7484-19-10-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

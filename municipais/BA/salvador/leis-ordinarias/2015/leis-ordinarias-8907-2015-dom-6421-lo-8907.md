@@ -18,7 +18,8 @@ sha256_texto: "ec07001b21e266abd6c2189ad0fb4aa818537f52871dd1bb499d3e93025dd98f"
 publicacao: "DOM nº 6421 de 15/09/2015"
 data_publicacao: 2015-09-15
 codigo_identificador: "DOM-6421-LO-8907"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ea23532f-01a6-4ff3-940f-35460c999046_dom-6421-15-09-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWAHCW21BKJ26BHXDMTSB/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ea23532f-01a6-4ff3-940f-35460c999046_dom-6421-15-09-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

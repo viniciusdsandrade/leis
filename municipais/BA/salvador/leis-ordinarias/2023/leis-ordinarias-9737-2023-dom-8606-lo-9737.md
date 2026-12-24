@@ -18,7 +18,8 @@ sha256_texto: "3c0b0f54d64c8bb72ba36cd036f2ab98cd6fdac00752feb486a60c8416a3215b"
 publicacao: "DOM nº 8606 de 24/08/2023"
 data_publicacao: 2023-08-24
 codigo_identificador: "DOM-8606-LO-9737"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e6be79ca-349a-49b4-9f82-82f31f5907a9_dom-8606-24-08-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRJ8094G8GSJJ281S7DA2/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e6be79ca-349a-49b4-9f82-82f31f5907a9_dom-8606-24-08-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

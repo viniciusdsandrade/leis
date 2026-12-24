@@ -18,7 +18,8 @@ sha256_texto: "0f4d85ba6659ca63265e9f55a36e055036ba7cc07529c572f514a77890eb9ff6"
 publicacao: "DOM nº 7883 de 29/12/2020"
 data_publicacao: 2020-12-29
 codigo_identificador: "DOM-7883-LO-9556"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e7d91235-a618-4ada-a969-82dd83b75436_dom-7883-29-12-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTER5Z5P1HJE5F7GF43SV/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e7d91235-a618-4ada-a969-82dd83b75436_dom-7883-29-12-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

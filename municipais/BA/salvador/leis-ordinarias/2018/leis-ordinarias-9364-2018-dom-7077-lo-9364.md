@@ -18,7 +18,8 @@ sha256_texto: "584b2986292eb2596b7180087a339ec562fb159296fb3ee201d2b787230c77a7"
 publicacao: "DOM nº 7077 de 24/03/2018"
 data_publicacao: 2018-03-24
 codigo_identificador: "DOM-7077-LO-9364"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/424b48f5-2187-4309-a81e-d6680bc6b403_dom-7077-24-03-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTNN6S8KPX2E8TRGA4F9H/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/424b48f5-2187-4309-a81e-d6680bc6b403_dom-7077-24-03-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

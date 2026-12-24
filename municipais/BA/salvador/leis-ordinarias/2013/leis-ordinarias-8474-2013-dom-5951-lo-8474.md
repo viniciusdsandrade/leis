@@ -18,7 +18,8 @@ sha256_texto: "260ef11289ebd76ca6632a036caa8602e6e18e3d01834935dde2cb3cc3c9de91"
 publicacao: "DOM nº 5951 de 05/10/2013"
 data_publicacao: 2013-10-05
 codigo_identificador: "DOM-5951-LO-8474"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b7e20c8d-108e-4f8e-b7de-f88ccb2f0515_dom-5951-05-10-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWK0H067J04KV9ASPAJQ5/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b7e20c8d-108e-4f8e-b7de-f88ccb2f0515_dom-5951-05-10-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

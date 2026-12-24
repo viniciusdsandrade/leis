@@ -18,7 +18,8 @@ sha256_texto: "e76a0a250b112eac8d98a2f1be6c5aaacef6c389e1d88bd13395d9b2d899ec3d"
 publicacao: "DOM nº 5987 de 28/11/2013"
 data_publicacao: 2013-11-28
 codigo_identificador: "DOM-5987-LO-8485"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a86ecfb1-6fdf-4265-ab0f-f55f17dcd44c_dom-5987-28-11-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWKJ65S2YT9Y8T73VRC2X/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a86ecfb1-6fdf-4265-ab0f-f55f17dcd44c_dom-5987-28-11-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

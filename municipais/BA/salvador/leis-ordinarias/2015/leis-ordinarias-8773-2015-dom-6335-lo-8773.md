@@ -18,7 +18,8 @@ sha256_texto: "6d8a1cd1bf1272179dc74ace4f1b759d336ea1badb4a8588cf22465b567f7b43"
 publicacao: "DOM nº 6335 de 08/05/2015"
 data_publicacao: 2015-05-08
 codigo_identificador: "DOM-6335-LO-8773"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/2f12d6d3-62c3-4377-9a12-043b663a80ea_dom-6335-08-05-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW9529Z23JA9QYYCBV6MF/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/2f12d6d3-62c3-4377-9a12-043b663a80ea_dom-6335-08-05-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

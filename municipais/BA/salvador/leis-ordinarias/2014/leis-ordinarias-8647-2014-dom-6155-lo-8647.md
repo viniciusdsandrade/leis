@@ -18,7 +18,8 @@ sha256_texto: "cdb6787a7acfd07dc50510a6357e5318d0034f4e1a6f8c697f3f77f452714e55"
 publicacao: "DOM nº 6155 de 16/08/2014"
 data_publicacao: 2014-08-16
 codigo_identificador: "DOM-6155-LO-8647"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/1586e799-8e79-4d16-96d7-3a37c9510c2c_dom-6155-16-08-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWE99PKE1G3160S6VXADD/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/1586e799-8e79-4d16-96d7-3a37c9510c2c_dom-6155-16-08-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

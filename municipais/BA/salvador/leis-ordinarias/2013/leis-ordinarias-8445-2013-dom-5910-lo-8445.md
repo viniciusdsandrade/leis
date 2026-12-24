@@ -18,7 +18,8 @@ sha256_texto: "0666d03fac78e2d555cc8bd319897e985d0d10617e7ce299b22579b60cc1903e"
 publicacao: "DOM nº 5910 de 09/08/2013"
 data_publicacao: 2013-08-09
 codigo_identificador: "DOM-5910-LO-8445"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8daf0628-c8ef-4b96-adc8-e4b93b6abbbb_dom-5910-09-08-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJDF78FP6W9K96CXBP63/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8daf0628-c8ef-4b96-adc8-e4b93b6abbbb_dom-5910-09-08-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

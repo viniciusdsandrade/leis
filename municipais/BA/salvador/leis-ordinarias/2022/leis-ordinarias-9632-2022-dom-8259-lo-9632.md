@@ -18,7 +18,8 @@ sha256_texto: "e10aa5e5c5ee83efe19b559e1e4719dd5e1e9effb0901b903586641ad46cce8c"
 publicacao: "DOM nº 8259 de 05/04/2022"
 data_publicacao: 2022-04-05
 codigo_identificador: "DOM-8259-LO-9632"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/7a23511d-8913-4fb3-80ed-cd9dfbbd82c9_dom-8259-05-04-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRMKXQW28FWR835TD7S7W/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/7a23511d-8913-4fb3-80ed-cd9dfbbd82c9_dom-8259-05-04-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

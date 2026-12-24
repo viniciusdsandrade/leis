@@ -18,7 +18,8 @@ sha256_texto: "0d3e51fa20fbe7e1aab803c0ed1b36d904e40ae29e7e39a6d6d576d53385260e"
 publicacao: "DOM nº 8150 de 11/11/2021"
 data_publicacao: 2021-11-11
 codigo_identificador: "DOM-8150-LO-9604"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c919889e-f5a7-4a45-802d-4cd9873f31ca_dom-8150-11-11-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRVB819EVH35D3FDCST1C/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c919889e-f5a7-4a45-802d-4cd9873f31ca_dom-8150-11-11-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

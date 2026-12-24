@@ -18,7 +18,8 @@ sha256_texto: "7933be6bf2851ee08d497c1f1dd2ffb00518e5ae7e8618b0251e879dc3dda664"
 publicacao: "DOM nº 6440 de 10/10/2015"
 data_publicacao: 2015-10-10
 codigo_identificador: "DOM-6440-LO-8918"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/34c24f35-caea-47ec-8a59-3e679e3a9f87_dom-6440-10-10-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWAWXRFXAJ758QBXYCQRQ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/34c24f35-caea-47ec-8a59-3e679e3a9f87_dom-6440-10-10-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

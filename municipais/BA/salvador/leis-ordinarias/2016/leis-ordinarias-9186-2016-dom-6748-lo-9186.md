@@ -18,7 +18,8 @@ sha256_texto: "f6e4e4bf4b2d83d2e55768b2ce122a3df4cee427c1421dd7b7570344d727152e"
 publicacao: "DOM nº 6748 de 29/12/2016"
 data_publicacao: 2016-12-29
 codigo_identificador: "DOM-6748-LO-9186"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/c8ea6ed0-d057-4aa1-866b-f6ac9168be2e_dom-6748-29-12-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGXQCFDS7GDJ0565R09140E/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/c8ea6ed0-d057-4aa1-866b-f6ac9168be2e_dom-6748-29-12-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

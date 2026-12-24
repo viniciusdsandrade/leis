@@ -18,7 +18,8 @@ sha256_texto: "5fe2b0409e1b303b56f2ec0ceaaffccf8e8afbb452b0b3849cf29f643c957974"
 publicacao: "DOM nº 9191 de 16/01/2026"
 data_publicacao: 2026-01-16
 codigo_identificador: "DOM-9191-LO-9933"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/88faeed8-90a0-472f-949d-e680ad598853_dom-9191-16-01-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGNXN497PP3Z115RNWKM873/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/88faeed8-90a0-472f-949d-e680ad598853_dom-9191-16-01-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

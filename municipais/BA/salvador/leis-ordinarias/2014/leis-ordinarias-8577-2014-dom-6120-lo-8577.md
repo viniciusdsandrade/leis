@@ -18,7 +18,8 @@ sha256_texto: "11c2f8de8216186e25956fb65b02d9d096534f865afc951d02ed9b024e312e24"
 publicacao: "DOM nº 6120 de 27/06/2014"
 data_publicacao: 2014-06-27
 codigo_identificador: "DOM-6120-LO-8577"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/2902ebf7-b40b-488b-9d19-ea2174c24644_dom-6120-27-06-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWDQ5WGEDWRHKPVA6YFAP/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/2902ebf7-b40b-488b-9d19-ea2174c24644_dom-6120-27-06-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

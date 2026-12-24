@@ -18,7 +18,8 @@ sha256_texto: "9e33d88e1f343ba48f0da58514d282e3e9bdd39785edf671e9c293855e899ae5"
 publicacao: "DOM nº 6507 de 22/01/2016"
 data_publicacao: 2016-01-22
 codigo_identificador: "DOM-6507-LO-9007"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/cce80b66-4329-4195-a180-84736a7eeb34_dom-6507-22-01-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW3YC0328VENTPSX5K5QY/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/cce80b66-4329-4195-a180-84736a7eeb34_dom-6507-22-01-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

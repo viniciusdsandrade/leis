@@ -18,7 +18,8 @@ sha256_texto: "36b18e6d9e5908a98572b08910aea971b5f307204a2151af815c2386cfa4a552"
 publicacao: "DOM nº 6977 de 28/11/2017"
 data_publicacao: 2017-11-28
 codigo_identificador: "DOM-6977-LO-9294"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/6136f3cb-b015-4f3d-8095-bdd1d520f02b_dom-6977-28-11-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTT48P6020BFS7KNW76C4/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/6136f3cb-b015-4f3d-8095-bdd1d520f02b_dom-6977-28-11-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

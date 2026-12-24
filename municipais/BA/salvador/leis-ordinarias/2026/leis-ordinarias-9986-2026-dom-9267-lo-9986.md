@@ -18,7 +18,8 @@ sha256_texto: "a686d204b2993dc4f6be4c768a3e46ccc40cbec26f11bf643bfd1180b028f7ed"
 publicacao: "DOM nº 9267 de 14/05/2026"
 data_publicacao: 2026-05-14
 codigo_identificador: "DOM-9267-LO-9986"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4927ecc5-71da-4087-a142-4b140676ceb5_dom-9267-14-05-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01M6S98CQWKG9Y2HEHA0FJ111G/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4927ecc5-71da-4087-a142-4b140676ceb5_dom-9267-14-05-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

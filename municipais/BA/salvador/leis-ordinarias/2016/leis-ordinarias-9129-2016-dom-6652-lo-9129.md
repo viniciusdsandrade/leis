@@ -18,7 +18,8 @@ sha256_texto: "c09c050bebc1a8b6fb596e319b812a005b41208e139e129d3f06ed425ab34a0d"
 publicacao: "DOM nº 6652 de 12/08/2016"
 data_publicacao: 2016-08-12
 codigo_identificador: "DOM-6652-LO-9129"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5a81cc8c-9bc2-4d6f-9b59-3cf1ee0c952c_dom-6652-12-08-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW65XC8PR636MMTNPQS17/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5a81cc8c-9bc2-4d6f-9b59-3cf1ee0c952c_dom-6652-12-08-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

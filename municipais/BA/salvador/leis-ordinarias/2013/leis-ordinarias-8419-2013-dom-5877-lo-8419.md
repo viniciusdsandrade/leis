@@ -18,7 +18,8 @@ sha256_texto: "9c7e27e0322e106f8cbd5c7f6757340b7211d5c972a8ee367f0cc847a3182cf2"
 publicacao: "DOM nº 5877 de 19/06/2013"
 data_publicacao: 2013-06-19
 codigo_identificador: "DOM-5877-LO-8419"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a17f867d-b75e-46ca-8acb-6e450822af2f_dom-5877-19-06-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWHVG24KJRSTCB35MAM44/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a17f867d-b75e-46ca-8acb-6e450822af2f_dom-5877-19-06-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

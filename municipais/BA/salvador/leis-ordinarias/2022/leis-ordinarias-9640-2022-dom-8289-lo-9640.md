@@ -18,7 +18,8 @@ sha256_texto: "1b3945b20495463be8928f9d360a59817d9a9f78544426aa0693553c2a697d20"
 publicacao: "DOM nº 8289 de 20/05/2022"
 data_publicacao: 2022-05-20
 codigo_identificador: "DOM-8289-LO-9640"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/54474bcf-135d-45bb-b8d0-8ca1548aa33b_dom-8289-20-05-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRN252R29Z4J18VRXHAMQ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/54474bcf-135d-45bb-b8d0-8ca1548aa33b_dom-8289-20-05-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

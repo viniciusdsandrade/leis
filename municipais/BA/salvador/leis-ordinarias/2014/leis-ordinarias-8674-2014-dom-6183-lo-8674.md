@@ -18,7 +18,8 @@ sha256_texto: "571c200f4863c888445c950f8cdd694f39960643dd909aa5aa267a928062c75b"
 publicacao: "DOM nº 6183 de 25/09/2014"
 data_publicacao: 2014-09-25
 codigo_identificador: "DOM-6183-LO-8674"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9abd7678-8b8a-4535-a9ad-75a9b47b36a8_dom-6183-25-09-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWEQKPS4P2C99MPW4XQSA/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9abd7678-8b8a-4535-a9ad-75a9b47b36a8_dom-6183-25-09-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

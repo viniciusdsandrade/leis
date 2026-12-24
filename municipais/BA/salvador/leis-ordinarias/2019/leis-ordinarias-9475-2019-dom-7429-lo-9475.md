@@ -18,7 +18,8 @@ sha256_texto: "01ce778f4a895e562f3b340c26ec0524280f3efe0a173e31211e0f17e75108af"
 publicacao: "DOM nº 7429 de 14/08/2019"
 data_publicacao: 2019-08-14
 codigo_identificador: "DOM-7429-LO-9475"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/f9d9e5d9-d6be-4a5c-a1c6-9ab5141e15b6_dom-7429-14-08-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTH29BKAVTEGXVY7B36DM/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/f9d9e5d9-d6be-4a5c-a1c6-9ab5141e15b6_dom-7429-14-08-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

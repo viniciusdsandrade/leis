@@ -18,7 +18,8 @@ sha256_texto: "806850acc2eef41991831bc5f4f1e34fcaabdb1966c43f6eeb4c1f0ebd7bf063"
 publicacao: "DOM nº 5459 de 23/09/2011"
 data_publicacao: 2011-09-23
 codigo_identificador: "DOM-5459-LO-8084"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/26e4beb4-e8a0-453b-a283-44939b320e4a_DOM-5459-23-09-2011.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSZ1G5E322YPB4K7SHZ7C9/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/26e4beb4-e8a0-453b-a283-44939b320e4a_DOM-5459-23-09-2011.pdf"
 baixado_em: 2026-10-28
 ---
 

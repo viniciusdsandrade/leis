@@ -18,7 +18,8 @@ sha256_texto: "8c834cad424587fdb630de54eea02291b36db9fc216e822f2c3f281d31dcde11"
 publicacao: "DOM nº 8069 de 17/07/2021"
 data_publicacao: 2021-07-17
 codigo_identificador: "DOM-8069-LO-9589"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/cf2cc0f9-5a51-4809-8313-81b0386a8578_dom-8069-17-07-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRT4D9X4SVHA9W9Y7Y2ZV/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/cf2cc0f9-5a51-4809-8313-81b0386a8578_dom-8069-17-07-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

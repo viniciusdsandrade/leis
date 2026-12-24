@@ -18,7 +18,8 @@ sha256_texto: "a4183a51ed674f2d0a0a592e06419559634e383dc2ffebf90ab9ddf570053d9d"
 publicacao: "DOM nº 8202 de 18/01/2022"
 data_publicacao: 2022-01-18
 codigo_identificador: "DOM-8202-LO-9618"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8144aed2-8f06-4b4d-a582-b9e3e2273e50_dom-8202-18-01-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRKR4N1K5BQVXG87ZDM09/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8144aed2-8f06-4b4d-a582-b9e3e2273e50_dom-8202-18-01-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

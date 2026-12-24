@@ -18,7 +18,8 @@ sha256_texto: "c581ae62ca02871602de0a5d971d2bd9f28c40f44bc57028579e1382d5b84568"
 publicacao: "DOM nº 8692 de 29/12/2023"
 data_publicacao: 2023-12-29
 codigo_identificador: "DOM-8692-LO-9776"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a5c112bf-4762-4cd5-b68c-a93bbfa2c9c6_dom-8692-29-12-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRKJGP7ZNTAYJHB4MSFAZ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a5c112bf-4762-4cd5-b68c-a93bbfa2c9c6_dom-8692-29-12-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

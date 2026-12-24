@@ -18,7 +18,8 @@ sha256_texto: "fd86c7c1c489de505ad67e29d52bae5cb2b6813a98605323d089f6b74119d175"
 publicacao: "DOM nº 8083 de 06/08/2021"
 data_publicacao: 2021-08-06
 codigo_identificador: "DOM-8083-LO-9597"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0160af56-76bb-4780-8924-34b990fbf7ec_dom-8083-06-08-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRTB5G10GEPKXA019GW21/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0160af56-76bb-4780-8924-34b990fbf7ec_dom-8083-06-08-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "def082677d838216f290e79f5974e0d0e3a3c75e04747d486defb24d055f9d8f"
 publicacao: "DOM nº 7410 de 18/07/2019"
 data_publicacao: 2019-07-18
 codigo_identificador: "DOM-7410-LO-9454"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/539bdcd4-fa18-46b5-affb-3b6489bf1c6f_dom-7410-18-07-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTGRN30QSC2PDAASB73Y5/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/539bdcd4-fa18-46b5-affb-3b6489bf1c6f_dom-7410-18-07-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

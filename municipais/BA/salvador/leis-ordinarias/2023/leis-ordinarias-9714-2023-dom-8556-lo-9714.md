@@ -18,7 +18,8 @@ sha256_texto: "21ae3adeb08341f34c5ea37ba58c323574cff40072dc6120ee4c45409b0d7ccb"
 publicacao: "DOM nº 8556 de 14/06/2023"
 data_publicacao: 2023-06-14
 codigo_identificador: "DOM-8556-LO-9714"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/75a2208e-71bd-4ac0-89d2-960eb082684d_dom-8556-14-06-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRHG10W239YPT5Q2D6A2R/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/75a2208e-71bd-4ac0-89d2-960eb082684d_dom-8556-14-06-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

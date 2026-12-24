@@ -18,7 +18,8 @@ sha256_texto: "4c19693d07c68bdf4dc81e76f0934742685de14d6be84730dd904777a1e857db"
 publicacao: "DOM nº 7260 de 12/12/2018"
 data_publicacao: 2018-12-12
 codigo_identificador: "DOM-7260-LO-9408"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/fa75e21b-a719-426f-956f-a2c8cdce9026_dom-7260-12-12-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTKGNVCDP86J9T64AKK35/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/fa75e21b-a719-426f-956f-a2c8cdce9026_dom-7260-12-12-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

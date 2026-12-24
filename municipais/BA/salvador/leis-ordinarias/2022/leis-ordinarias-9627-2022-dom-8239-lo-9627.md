@@ -18,7 +18,8 @@ sha256_texto: "1e77a35575a9658b14af4b889f80abdbaeef115a487982c26b6ae0d5022f3b38"
 publicacao: "DOM nº 8239 de 09/03/2022"
 data_publicacao: 2022-03-09
 codigo_identificador: "DOM-8239-LO-9627"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8688b78e-2249-4f4e-9fe3-560c3670f0a4_dom-8239-09-03-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRMADEDZGQA5315B760G2/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8688b78e-2249-4f4e-9fe3-560c3670f0a4_dom-8239-09-03-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

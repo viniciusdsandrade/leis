@@ -18,7 +18,8 @@ sha256_texto: "9c24f91682a903c5728c4117bbf6b845f09c5774e36c90a2d689921f50898902"
 publicacao: "DOM nº 8073 de 23/07/2021"
 data_publicacao: 2021-07-23
 codigo_identificador: "DOM-8073-LO-9590"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/87219edd-05af-44bd-a8e2-01c31d3ce00d_dom-8073-23-07-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRT669Z5R6ZVE8Q6G4979/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/87219edd-05af-44bd-a8e2-01c31d3ce00d_dom-8073-23-07-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "0591b82d236ef1a5e460ed6ce0078bc1eb6dd21d51e97192bcef63ec278f9c17"
 publicacao: "DOM nº 5970 de 02/11/2013"
 data_publicacao: 2013-11-02
 codigo_identificador: "DOM-5970-LO-8481"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/836445c9-89de-40c0-8e09-0c529d817211_dom-5970-02-11-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWK9R83GQJJ1WHV74418C/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/836445c9-89de-40c0-8e09-0c529d817211_dom-5970-02-11-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

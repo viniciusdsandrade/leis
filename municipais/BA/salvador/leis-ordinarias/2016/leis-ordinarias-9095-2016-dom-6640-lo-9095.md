@@ -18,7 +18,8 @@ sha256_texto: "aa228d4db94c869b51462f7aa24d51c716f3c4c81baf0ec0814498a65d6bec82"
 publicacao: "DOM nº 6640 de 27/07/2016"
 data_publicacao: 2016-07-27
 codigo_identificador: "DOM-6640-LO-9095"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/11bfca67-8ca9-4bd5-9874-3eac8d64d01a_dom-6640-27-07-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW6025A56YAQDP289PKVS/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/11bfca67-8ca9-4bd5-9874-3eac8d64d01a_dom-6640-27-07-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

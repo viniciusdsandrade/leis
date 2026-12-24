@@ -18,7 +18,8 @@ sha256_texto: "3f10a19f6343631c025d67284820a9b0e45eb24fe8103bb424eae13c5e303369"
 publicacao: "DOM nº 8509 de 04/04/2023"
 data_publicacao: 2023-04-04
 codigo_identificador: "DOM-8509-LO-9684"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/45302202-8b36-4088-a406-250db61f2f96_dom-8509-04-04-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRGQCSRBR3FAT2FRA48BW/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/45302202-8b36-4088-a406-250db61f2f96_dom-8509-04-04-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

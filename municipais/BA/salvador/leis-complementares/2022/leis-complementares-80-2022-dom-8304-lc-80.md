@@ -18,7 +18,8 @@ sha256_texto: "df24fd5b4fddeb5798dfa4888dffde3ef941359eeaf38c1c1d0cfd1ec344283a"
 publicacao: "DOM nº 8304 de 10/06/2022"
 data_publicacao: 2022-06-10
 codigo_identificador: "DOM-8304-LC-80"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8502401a-9393-43a0-967b-05a8f696505a_dom-8304-10-06-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRN9623VVNY3AJTX9FZM6/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8502401a-9393-43a0-967b-05a8f696505a_dom-8304-10-06-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

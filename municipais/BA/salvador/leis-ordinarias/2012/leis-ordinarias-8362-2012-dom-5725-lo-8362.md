@@ -18,7 +18,8 @@ sha256_texto: "f387a9f254e6e2f3e8c8550081216478b4d90c730a4db9711714e90ff97b6a79"
 publicacao: "DOM nº 5725 de 30/10/2012"
 data_publicacao: 2012-10-30
 codigo_identificador: "DOM-5725-LO-8362"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/913bfeb3-7daa-409a-b833-4ae08c3afdc9_DOM-5725-30-10-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXK46FSGC0687GJPRYE1/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/913bfeb3-7daa-409a-b833-4ae08c3afdc9_DOM-5725-30-10-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

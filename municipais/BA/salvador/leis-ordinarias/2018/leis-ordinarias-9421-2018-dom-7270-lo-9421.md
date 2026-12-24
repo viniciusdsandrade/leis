@@ -18,7 +18,8 @@ sha256_texto: "6c8fa24fbdf3f320e2a529bfd4f1826a4113cd360235705f4d6e42f760e0dbd7"
 publicacao: "DOM nº 7270 de 22/12/2018"
 data_publicacao: 2018-12-22
 codigo_identificador: "DOM-7270-LO-9421"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ac1b763c-e60c-420a-9f46-a8dafead3bf1_dom-7270-22-12-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTKN274BZ7AXFC3T2ZT0S/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ac1b763c-e60c-420a-9f46-a8dafead3bf1_dom-7270-22-12-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "5cbb43fd42ef01ada887a9928b28da39c4629d9f7d8fde71dcb6d718fc054f57"
 publicacao: "DOM nº 7570 de 12/02/2020"
 data_publicacao: 2020-02-12
 codigo_identificador: "DOM-7570-LO-9508"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/953db0db-b2e7-4118-95f4-d21f316dc722_dom-7570-12-02-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTA0PPE7T5ZC3AFW49HDJ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/953db0db-b2e7-4118-95f4-d21f316dc722_dom-7570-12-02-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

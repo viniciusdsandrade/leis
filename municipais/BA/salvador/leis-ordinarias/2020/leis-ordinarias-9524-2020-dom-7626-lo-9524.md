@@ -18,7 +18,8 @@ sha256_texto: "a48f5af417c614d742bff78ae3431b79d6e38f0d2e2ac93d70077198c36b651d"
 publicacao: "DOM nº 7626 de 16/04/2020"
 data_publicacao: 2020-04-16
 codigo_identificador: "DOM-7626-LO-9524"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/84388271-9022-4f5e-9aa8-7ffe4e569d63_dom-7626-16-04-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTAVPZARFQYD858TFG15F/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/84388271-9022-4f5e-9aa8-7ffe4e569d63_dom-7626-16-04-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

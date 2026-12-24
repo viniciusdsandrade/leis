@@ -18,7 +18,8 @@ sha256_texto: "9291fef3d5e02e99e554c86ef400edf714a2359c5abac4d688a3a8228e181910"
 publicacao: "DOM nº 6927 de 15/09/2017"
 data_publicacao: 2017-09-15
 codigo_identificador: "DOM-6927-LO-9275"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/053a3423-6661-460f-a504-0e3b15510e69_dom-6927-15-09-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTSBN0NHP637EC9DKGJ5Z/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/053a3423-6661-460f-a504-0e3b15510e69_dom-6927-15-09-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

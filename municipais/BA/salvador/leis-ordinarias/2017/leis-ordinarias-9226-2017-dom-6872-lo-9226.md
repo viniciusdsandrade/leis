@@ -18,7 +18,8 @@ sha256_texto: "e979206c2385cbc774398af0ce1fd797ace4827c215122bdbe6e8cae837f65c8"
 publicacao: "DOM nº 6872 de 30/06/2017"
 data_publicacao: 2017-06-30
 codigo_identificador: "DOM-6872-LO-9226"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/100c3ebc-8986-41bb-897a-2cf8275075a3_dom-6872-30-06-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTRGDFMZ1PJASFZVTV07D/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/100c3ebc-8986-41bb-897a-2cf8275075a3_dom-6872-30-06-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

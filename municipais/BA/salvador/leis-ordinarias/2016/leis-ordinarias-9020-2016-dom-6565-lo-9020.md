@@ -18,7 +18,8 @@ sha256_texto: "3325c27e23f89e487fc312984ae0b73958a94f2febed28ec76d59a2fc791fa3b"
 publicacao: "DOM nº 6565 de 14/04/2016"
 data_publicacao: 2016-04-14
 codigo_identificador: "DOM-6565-LO-9020"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/2dffef2f-aa16-4ce2-b9fc-f6f2763518dd_dom-6565-14-04-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW4WJHSGYTP660Y2AWFZ6/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/2dffef2f-aa16-4ce2-b9fc-f6f2763518dd_dom-6565-14-04-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

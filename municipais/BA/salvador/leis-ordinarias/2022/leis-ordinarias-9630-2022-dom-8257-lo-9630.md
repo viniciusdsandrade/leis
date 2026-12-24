@@ -18,7 +18,8 @@ sha256_texto: "852e77800058dbbe3db6981ec3e1ae5ce644882d4cfa2c28cc772d88cbcb773b"
 publicacao: "DOM nº 8257 de 01/04/2022"
 data_publicacao: 2022-04-01
 codigo_identificador: "DOM-8257-LO-9630"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ff37e929-552d-4cff-9b50-5858ba5a0272_dom-8257-01-04-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRMJZRABFB4FSY6NWGEWH/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ff37e929-552d-4cff-9b50-5858ba5a0272_dom-8257-01-04-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

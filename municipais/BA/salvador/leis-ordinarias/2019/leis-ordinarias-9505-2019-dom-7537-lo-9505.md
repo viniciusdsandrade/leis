@@ -18,7 +18,8 @@ sha256_texto: "ca94508cde2ed2d6a0fcc2f2fb7448835ec62b39afdff08f665c5a46a7c0d3ac"
 publicacao: "DOM nº 7537 de 24/12/2019"
 data_publicacao: 2019-12-24
 codigo_identificador: "DOM-7537-LO-9505"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/f59c6ad2-0fb0-4075-9aa1-e06aa8136a91_dom-7537-24-12-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTJPEWBATQAPJET031JBB/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/f59c6ad2-0fb0-4075-9aa1-e06aa8136a91_dom-7537-24-12-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

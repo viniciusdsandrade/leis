@@ -18,7 +18,8 @@ sha256_texto: "f1e9cb26b58e9c0b17e0dde1ce7cbf085bd9789445b398dd63fbae7178eeb256"
 publicacao: "DOM nº 8689 de 27/12/2023"
 data_publicacao: 2023-12-27
 codigo_identificador: "DOM-8689-LO-9775"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/49d360f0-82a2-4e4d-b019-d8a451921e0a_dom-8689-27-12-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRKH784WGPXD574CHWJ72/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/49d360f0-82a2-4e4d-b019-d8a451921e0a_dom-8689-27-12-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

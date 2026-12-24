@@ -18,7 +18,8 @@ sha256_texto: "5b7e750fbcb5e993ec74a127e8d89b3c6c71a165096c47593abd35c09ca73d51"
 publicacao: "DOM nº 6843 de 18/05/2017"
 data_publicacao: 2017-05-18
 codigo_identificador: "DOM-6843-LC-66"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/422a6bb2-89ee-48b6-9d90-97b1c0eb9159_dom-6843-18-05-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTR3472HQY09YYX77MCDF/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/422a6bb2-89ee-48b6-9d90-97b1c0eb9159_dom-6843-18-05-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

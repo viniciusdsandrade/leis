@@ -18,7 +18,8 @@ sha256_texto: "0fadf8a7327e17ca0c4c50c112182e36d4127614e8b15280f4483b7aaf1bda32"
 publicacao: "DOM nº 7510 de 23/11/2019"
 data_publicacao: 2019-11-23
 codigo_identificador: "DOM-7510-LO-9497"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5ea2b9c5-e589-4ace-87ec-a9cebf54756d_dom-7510-23-11-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTJ9SZ165T8BZZYP0FVR3/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5ea2b9c5-e589-4ace-87ec-a9cebf54756d_dom-7510-23-11-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

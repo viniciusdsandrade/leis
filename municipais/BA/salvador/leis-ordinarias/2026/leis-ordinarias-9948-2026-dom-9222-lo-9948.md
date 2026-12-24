@@ -18,7 +18,8 @@ sha256_texto: "5275518634abfb87bf045e4a63fcdb6cba56d8bf449fe41db4ca1819439224e5"
 publicacao: "DOM nº 9222 de 05/03/2026"
 data_publicacao: 2026-03-05
 codigo_identificador: "DOM-9222-LO-9948"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/df7770b7-7497-45f9-a979-5835321a1430_dom-9222-05-03-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGNXNN39B7BX834F63J0NJZ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/df7770b7-7497-45f9-a979-5835321a1430_dom-9222-05-03-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "6fcdbd412a2f71c6cca842ef1aac7dbd3afb669545a97690595196ab0943243c"
 publicacao: "DOM nº 6961 de 08/11/2017"
 data_publicacao: 2017-11-08
 codigo_identificador: "DOM-6961-LO-9287"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4073b3ff-277b-43d6-967a-1abb363b10ee_dom-6961-08-11-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTSWTA4JYX73ZKT02JQRG/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4073b3ff-277b-43d6-967a-1abb363b10ee_dom-6961-08-11-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

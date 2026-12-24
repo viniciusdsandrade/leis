@@ -18,7 +18,8 @@ sha256_texto: "4aab88f38c2bf527624cc9b30d243ac0cacb2cc1799b0d0437d8b15577c7cb12"
 publicacao: "DOM nº 8433 de 21/12/2022"
 data_publicacao: 2022-12-21
 codigo_identificador: "DOM-8433-LO-9655"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3cfd1819-2ac6-4759-9654-6efd1f7e8995_dom-8433-21-12-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRQ7N2TYTSNMT34KP2PDM/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3cfd1819-2ac6-4759-9654-6efd1f7e8995_dom-8433-21-12-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

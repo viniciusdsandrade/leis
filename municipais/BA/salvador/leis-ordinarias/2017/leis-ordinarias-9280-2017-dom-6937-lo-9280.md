@@ -18,7 +18,8 @@ sha256_texto: "e880a7846e62e4419fb47bdaa3133b22c47743f1cfd229128fd6edb10dc12909"
 publicacao: "DOM nº 6937 de 29/09/2017"
 data_publicacao: 2017-09-29
 codigo_identificador: "DOM-6937-LO-9280"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/37208140-32d7-475b-abed-8c8d87e2b086_dom-6937-29-09-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTSGVN57EC777GASFPN1W/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/37208140-32d7-475b-abed-8c8d87e2b086_dom-6937-29-09-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "e99a437ee2afc1c7ad9aed33681b6e580f588f370b95a3220fcd95b0fa908cab"
 publicacao: "DOM nº 9305 de 11/07/2026"
 data_publicacao: 2026-07-11
 codigo_identificador: "DOM-9305-LO-10011"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4deb8e6a-bd87-42cc-a546-20695bebcd7e_dom-9305-11-07-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01M6S98E5N4YTW7GJN1CCXKYZ4/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4deb8e6a-bd87-42cc-a546-20695bebcd7e_dom-9305-11-07-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "d1740930527c072ba8d8887bd224ab2a08da70c3e7dcef8982275da77061459e"
 publicacao: "DOM nº 6445 de 20/10/2015"
 data_publicacao: 2015-10-20
 codigo_identificador: "DOM-6445-LO-8926"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/dddee117-d358-42d2-b528-f62bdc241e6c_dom-6445-20-10-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWB0T7814GENRV9H8EZF3/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/dddee117-d358-42d2-b528-f62bdc241e6c_dom-6445-20-10-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

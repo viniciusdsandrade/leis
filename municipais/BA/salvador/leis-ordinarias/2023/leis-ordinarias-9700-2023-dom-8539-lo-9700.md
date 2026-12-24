@@ -18,7 +18,8 @@ sha256_texto: "d35a3694eaffc4a6bbf4f2a54fb9e6b6a538f2f19a86e655044b45f63c32b205"
 publicacao: "DOM nº 8539 de 19/05/2023"
 data_publicacao: 2023-05-19
 codigo_identificador: "DOM-8539-LO-9700"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8f584116-b90b-4820-8372-e3ca8a5b1b4f_dom-8539-19-05-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRH7KRETNWNNQZBZ1VFME/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8f584116-b90b-4820-8372-e3ca8a5b1b4f_dom-8539-19-05-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

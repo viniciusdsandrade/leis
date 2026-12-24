@@ -18,7 +18,8 @@ sha256_texto: "3e78e02ac47f13dc748dbcf28677efc028d8d752d84235f08f345297ce78adc1"
 publicacao: "DOM nº 5916 de 17/08/2013"
 data_publicacao: 2013-08-17
 codigo_identificador: "DOM-5916-LO-8449"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ccaec480-33af-43fc-89a5-27321da6f637_dom-5916-17-08-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJG02RRA28T7VXPAZ3PT/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ccaec480-33af-43fc-89a5-27321da6f637_dom-5916-17-08-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

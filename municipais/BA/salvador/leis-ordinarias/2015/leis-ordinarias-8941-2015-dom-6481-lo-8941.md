@@ -18,7 +18,8 @@ sha256_texto: "685ba577f12501f2eae38b25fda14fb0bc4b80eb695c2cf5e18252d76a932de0"
 publicacao: "DOM nº 6481 de 15/12/2015"
 data_publicacao: 2015-12-15
 codigo_identificador: "DOM-6481-LO-8941"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/bb2770bd-be93-477d-80be-3e6f9b298993_dom-6481-15-12-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWBP52J8561HR05HS827T/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/bb2770bd-be93-477d-80be-3e6f9b298993_dom-6481-15-12-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

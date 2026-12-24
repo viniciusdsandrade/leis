@@ -18,7 +18,8 @@ sha256_texto: "92caa3368d14eb214f191b0cf8b079f42c87c5ae3187b5912385f6e74e8ec4b8"
 publicacao: "DOM nº 9242 de 02/04/2026"
 data_publicacao: 2026-04-02
 codigo_identificador: "DOM-9242-LO-9966"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3700905c-275b-4775-a76c-c98d5cd31617_dom-9242-02-04-2026.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGNXNZAV09K5SCGVY0DE7Q4/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3700905c-275b-4775-a76c-c98d5cd31617_dom-9242-02-04-2026.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "c30476912b5190801fce68322d489531e10ed98c06bc817d2d314c93e287a2e3"
 publicacao: "DOM nº 5761 de 25/12/2012"
 data_publicacao: 2012-12-25
 codigo_identificador: "DOM-5761-LO-8376"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/be032ca4-fc19-464b-8d26-609dd92110ef_DOM-5761-25-12-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYYDC9P2WZ7FXM2FWMXEE/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/be032ca4-fc19-464b-8d26-609dd92110ef_DOM-5761-25-12-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "385e8d9e8bcf0a8b339d0841350861d17021e1a889e59f1b6e36d3d0d1e2f0cc"
 publicacao: "DOM nº 8058 de 07/07/2021"
 data_publicacao: 2021-07-07
 codigo_identificador: "DOM-8058-LO-9587"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/42427868-e045-4554-bca7-f99b25169ee2_dom-8058-07-07-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRSYQ8EWRZA6PNGR0WD6T/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/42427868-e045-4554-bca7-f99b25169ee2_dom-8058-07-07-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

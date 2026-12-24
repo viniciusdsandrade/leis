@@ -18,7 +18,8 @@ sha256_texto: "8f13831564cf279a5b8436daeb155c8a2e74ffc6e6596d33f04952c3bd485630"
 publicacao: "DOM nº 7368 de 15/05/2019"
 data_publicacao: 2019-05-15
 codigo_identificador: "DOM-7368-LO-9449"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/317891be-aae2-44be-aae6-6e58ff4f0222_dom-7368-15-05-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTG3Y7SVT71K7KPN5Q4MN/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/317891be-aae2-44be-aae6-6e58ff4f0222_dom-7368-15-05-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

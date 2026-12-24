@@ -18,7 +18,8 @@ sha256_texto: "21b9a5e20e34bc210cf7c34c4fb8eee62381eea9148d3fd0482fb4327857edeb"
 publicacao: "DOM nº 8231 de 25/02/2022"
 data_publicacao: 2022-02-25
 codigo_identificador: "DOM-8231-LC-79"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0eab0e2a-320d-4dd7-98f6-5e9a6126d77a_dom-8231-25-02-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRM6KWCZ1TZX85FPBXQZT/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0eab0e2a-320d-4dd7-98f6-5e9a6126d77a_dom-8231-25-02-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

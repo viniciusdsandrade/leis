@@ -18,7 +18,8 @@ sha256_texto: "8d00ae01275329256949771187ce46113624730ad725a0da34521a8b19c447d3"
 publicacao: "DOM nº 6126 de 08/07/2014"
 data_publicacao: 2014-07-08
 codigo_identificador: "DOM-6126-LO-8621"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/33851259-bcd6-4048-9300-f0ef604c64ca_dom-6126-08-07-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWDT5WE4CVNHNS97RHKM2/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/33851259-bcd6-4048-9300-f0ef604c64ca_dom-6126-08-07-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

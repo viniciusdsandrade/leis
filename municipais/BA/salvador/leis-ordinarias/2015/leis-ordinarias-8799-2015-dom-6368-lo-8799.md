@@ -18,7 +18,8 @@ sha256_texto: "6731271a063f090fb0845e7e3448d67f4e39dc849aace2aeb936ee77227f9db0"
 publicacao: "DOM nº 6368 de 01/07/2015"
 data_publicacao: 2015-07-01
 codigo_identificador: "DOM-6368-LO-8799"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ce3485a8-fc00-4774-9f9f-60a48b05b22f_dom-6368-01-07-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW9NH1Y63HTP2300XGWDR/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ce3485a8-fc00-4774-9f9f-60a48b05b22f_dom-6368-01-07-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

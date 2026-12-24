@@ -18,7 +18,8 @@ sha256_texto: "e5e6d849c23d94858c012d53db45c5d395c3f8f298394fbfe3691b7ead7f23e8"
 publicacao: "DOM nº 7885 de 31/12/2020"
 data_publicacao: 2020-12-31
 codigo_identificador: "DOM-7885-LO-9558"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/bab3a2bf-d2dd-453e-9b13-22db12ed76de_dom-7885-31-12-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTES5Z4TEG715ZZ02GXR2/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/bab3a2bf-d2dd-453e-9b13-22db12ed76de_dom-7885-31-12-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

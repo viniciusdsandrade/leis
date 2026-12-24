@@ -18,7 +18,8 @@ sha256_texto: "f9c71c54c69115a17db70728d438d7bfb68f76072cf07db5e5eb6ac73e650cc0"
 publicacao: "DOM nº 6587 de 17/05/2016"
 data_publicacao: 2016-05-17
 codigo_identificador: "DOM-6587-LO-9061"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/056aa7d2-50dc-4fc9-9ae7-1951794c907b_dom-6587-17-05-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW57AN7XA2QDVGDX0272Z/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/056aa7d2-50dc-4fc9-9ae7-1951794c907b_dom-6587-17-05-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

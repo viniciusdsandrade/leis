@@ -18,7 +18,8 @@ sha256_texto: "7deb6b03144dfe3c7b7d70c2d01b34977731ae14e54ed1bcd13bc826a9685c55"
 publicacao: "DOM nº 6685 de 27/09/2016"
 data_publicacao: 2016-09-27
 codigo_identificador: "DOM-6685-LO-9151"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3b4e37b8-1cd0-4377-96c8-69ab235ad736_dom-6685-27-09-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW6PKTP7S6RCRKGJNB3JH/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3b4e37b8-1cd0-4377-96c8-69ab235ad736_dom-6685-27-09-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

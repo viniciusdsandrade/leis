@@ -18,7 +18,8 @@ sha256_texto: "74d741048af06a63f79ac18309df1ffe32a4b05bd1a25c6ccdafab41e9dc9257"
 publicacao: "DOM nº 5759 de 21/12/2012"
 data_publicacao: 2012-12-21
 codigo_identificador: "DOM-5759-LO-8377"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5b8a33b1-0eae-4086-b1a9-e8c8f8a89b6a_DOM-5759-21-12-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYYC2066Q1B2AHKPCGRPZ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5b8a33b1-0eae-4086-b1a9-e8c8f8a89b6a_DOM-5759-21-12-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

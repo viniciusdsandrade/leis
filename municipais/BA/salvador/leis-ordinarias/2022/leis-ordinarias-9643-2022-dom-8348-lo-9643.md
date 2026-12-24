@@ -18,7 +18,8 @@ sha256_texto: "24977db65cd9d1e1eaa943d21f977575e7e78671dd557336b8fbbbf2cd0e706c"
 publicacao: "DOM nº 8348 de 12/08/2022"
 data_publicacao: 2022-08-12
 codigo_identificador: "DOM-8348-LO-9643"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/7969f468-e609-4615-941e-04617f6ad076_dom-8348-12-08-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRNYX3205V4Q0AHBGQ0CN/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/7969f468-e609-4615-941e-04617f6ad076_dom-8348-12-08-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

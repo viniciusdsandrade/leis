@@ -18,7 +18,8 @@ sha256_texto: "e9cb7cac004e27758adde3493bb464b81c90efa245182de2dff33bf9866c3ab0"
 publicacao: "DOM nº 6415 de 04/09/2015"
 data_publicacao: 2015-09-04
 codigo_identificador: "DOM-6415-LO-8897"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/482d42d6-09ea-402f-aa87-6fb588efc38e_dom-6415-04-09-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWADW536F7D0D19S563S7/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/482d42d6-09ea-402f-aa87-6fb588efc38e_dom-6415-04-09-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

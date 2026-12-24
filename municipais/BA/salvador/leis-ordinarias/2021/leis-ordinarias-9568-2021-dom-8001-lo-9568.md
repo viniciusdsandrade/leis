@@ -18,7 +18,8 @@ sha256_texto: "6793fbb72e9d94144de1d8edc41c2992e4599121e0e0fa9c6ea510d978ad286a"
 publicacao: "DOM nº 8001 de 28/04/2021"
 data_publicacao: 2021-04-28
 codigo_identificador: "DOM-8001-LO-9568"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/7b8bcc5a-291a-42e1-b60c-cbd405620092_dom-8001-28-04-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRS43VYZAB5ENX53ZXJN2/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/7b8bcc5a-291a-42e1-b60c-cbd405620092_dom-8001-28-04-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "9f7ca88ac8889bd07945c697f949732476b50ed75b970bb4d855879d28e3b79a"
 publicacao: "DOM nº 5857 de 18/05/2013"
 data_publicacao: 2013-05-18
 codigo_identificador: "DOM-5857-LO-8412"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/53dc6e72-906d-4798-acfd-a294e8ed35f2_dom-5857-18-05-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWHHN5WMXA9X03CZBG1CV/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/53dc6e72-906d-4798-acfd-a294e8ed35f2_dom-5857-18-05-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

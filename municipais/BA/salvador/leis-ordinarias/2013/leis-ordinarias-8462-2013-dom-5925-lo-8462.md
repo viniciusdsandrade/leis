@@ -18,7 +18,8 @@ sha256_texto: "4d2b56426bc4506c88b43df6bbb537f881bf0b6e1483b3762ca37e8bcdff9bbf"
 publicacao: "DOM nº 5925 de 30/08/2013"
 data_publicacao: 2013-08-30
 codigo_identificador: "DOM-5925-LO-8462"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/6df7c24b-e736-4950-9a61-d60d8d5e1ccb_dom-5925-30-08-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJMEZM265TNF02RBW5A1/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/6df7c24b-e736-4950-9a61-d60d8d5e1ccb_dom-5925-30-08-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

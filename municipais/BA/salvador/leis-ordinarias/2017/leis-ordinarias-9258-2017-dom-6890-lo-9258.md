@@ -18,7 +18,8 @@ sha256_texto: "2fa30f04a411d15e3c20653fd200a734a2114ab9eb16d35718ec80a7f2443ece"
 publicacao: "DOM nº 6890 de 26/07/2017"
 data_publicacao: 2017-07-26
 codigo_identificador: "DOM-6890-LO-9258"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ec7130f2-aec4-40e3-9f81-cb737d709522_dom-6890-26-07-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTRS9DP98SS189NYZFHYS/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ec7130f2-aec4-40e3-9f81-cb737d709522_dom-6890-26-07-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

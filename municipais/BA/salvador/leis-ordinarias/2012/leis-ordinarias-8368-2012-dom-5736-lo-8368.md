@@ -18,7 +18,8 @@ sha256_texto: "48c67bb7bd4dcd46d0c89026a979141726ba820d9ca1a70d94e1dd573a1780d1"
 publicacao: "DOM nº 5736 de 15/11/2012"
 data_publicacao: 2012-11-15
 codigo_identificador: "DOM-5736-LO-8368"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b1b03eca-b290-4341-8d14-98d86f68b7f3_DOM-5736-15-11-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYXVDK9BWFFVTYX0C860B/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b1b03eca-b290-4341-8d14-98d86f68b7f3_DOM-5736-15-11-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "229499a6e513898da53e22bc0ba1e7ce61c5ae23feb30ba442da4affb0e159fe"
 publicacao: "DOM nº 7372 de 21/05/2019"
 data_publicacao: 2019-05-21
 codigo_identificador: "DOM-7372-LO-9450"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/da786f3b-c346-4605-a3bd-2a3018071ba5_dom-7372-21-05-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTG5QZ42ZPHRHJPSCXPQ7/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/da786f3b-c346-4605-a3bd-2a3018071ba5_dom-7372-21-05-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "9a6f6e9664e200e6d6b48597c9ae0056acfe1f8d7a5fc1622188257a0e7329bd"
 publicacao: "DOM nº 8653 de 07/11/2023"
 data_publicacao: 2023-11-07
 codigo_identificador: "DOM-8653-LO-9761"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/069c4b6e-bc54-4313-b947-c314a4cc9239_dom-8653-07-11-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRJZHGESQK8KEF5CYEVAX/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/069c4b6e-bc54-4313-b947-c314a4cc9239_dom-8653-07-11-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "c0e46f0426f1ed5cf7b68488c904ca0493459737f901c4d0b3d64e2b6489a1ac"
 publicacao: "DOM nº 8019 de 14/05/2021"
 data_publicacao: 2021-05-14
 codigo_identificador: "DOM-8019-LO-9570"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8aa87362-b136-491e-85ff-a02aa22a891f_dom-8019-14-05-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRSCTTG315PE4NQPKDRRS/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8aa87362-b136-491e-85ff-a02aa22a891f_dom-8019-14-05-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "e6f8c236655a908a0d7e326577ddc837257d4ebdb9ed978a0fd3291d6ca334d1"
 publicacao: "DOM nº 8515 de 13/04/2023"
 data_publicacao: 2023-04-13
 codigo_identificador: "DOM-8515-LO-9691"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9dbd7c86-c262-415f-b3fd-32ef3c2240bb_dom-8515-13-04-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRGTT728TYVHQQ2ZW4NQ0/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9dbd7c86-c262-415f-b3fd-32ef3c2240bb_dom-8515-13-04-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

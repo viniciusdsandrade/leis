@@ -18,7 +18,8 @@ sha256_texto: "b0091d2f832a4a3beccaeb9d1ccec40ccccf4aa115ad7a84efafbfbf7db5cb49"
 publicacao: "DOM nº 6330 de 01/05/2015"
 data_publicacao: 2015-05-01
 codigo_identificador: "DOM-6330-LO-8772"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/824593dd-bed1-4da4-9b0b-5da5ee9d4125_dom-6330-01-05-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW92A23H15S6B42WPHRN3/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/824593dd-bed1-4da4-9b0b-5da5ee9d4125_dom-6330-01-05-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

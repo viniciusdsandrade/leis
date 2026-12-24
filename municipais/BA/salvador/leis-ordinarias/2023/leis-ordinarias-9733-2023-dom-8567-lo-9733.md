@@ -18,7 +18,8 @@ sha256_texto: "bf47d7699b57d81287676672abba562c2abd5b4d565e88db7071b9540b767bf8"
 publicacao: "DOM nº 8567 de 30/06/2023"
 data_publicacao: 2023-06-30
 codigo_identificador: "DOM-8567-LO-9733"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a0c69859-cd27-453f-a1d4-f648b4822f47_dom-8567-30-06-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRHN1NEN5FNK5B9864MN9/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a0c69859-cd27-453f-a1d4-f648b4822f47_dom-8567-30-06-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

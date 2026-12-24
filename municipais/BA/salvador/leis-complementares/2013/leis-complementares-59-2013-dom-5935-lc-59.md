@@ -18,7 +18,8 @@ sha256_texto: "3d480089777fb7dd436743d1579e0a42973d55b67a0e8526f7b28943e09a69ad"
 publicacao: "DOM nº 5935 de 13/09/2013"
 data_publicacao: 2013-09-13
 codigo_identificador: "DOM-5935-LC-59"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3068273f-70bc-4022-8b60-bd65302b51df_dom-5935-13-09-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJS3VBT01ZK0TPE51JG6/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3068273f-70bc-4022-8b60-bd65302b51df_dom-5935-13-09-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

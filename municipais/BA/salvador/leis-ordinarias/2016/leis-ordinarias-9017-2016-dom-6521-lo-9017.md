@@ -18,7 +18,8 @@ sha256_texto: "ffce6e4413220fe41aa4395b0d954f9fd2d876bd7c612970d9acaf78473a4e43"
 publicacao: "DOM nº 6521 de 12/02/2016"
 data_publicacao: 2016-02-12
 codigo_identificador: "DOM-6521-LO-9017"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b69304af-fd9b-4136-a9a6-3eec37b1612a_dom-6521-12-02-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW470ZVQ74W90N4NM2YSJ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b69304af-fd9b-4136-a9a6-3eec37b1612a_dom-6521-12-02-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

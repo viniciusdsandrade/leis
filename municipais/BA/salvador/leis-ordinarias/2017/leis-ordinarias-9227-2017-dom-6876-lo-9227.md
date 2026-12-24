@@ -18,7 +18,8 @@ sha256_texto: "67ff57ef278f42e0bb283ed59a430c619948b15d4da80ef8623ff4d7fdd81e13"
 publicacao: "DOM nº 6876 de 06/07/2017"
 data_publicacao: 2017-07-06
 codigo_identificador: "DOM-6876-LO-9227"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/eb676f09-5acb-4ede-8257-5d84b0777b63_dom-6876-06-07-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTRJ9GVJ8HD7YAWXC35ZC/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/eb676f09-5acb-4ede-8257-5d84b0777b63_dom-6876-06-07-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

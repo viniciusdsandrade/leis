@@ -18,7 +18,8 @@ sha256_texto: "45b0a15a625bc8b26f7d4271752dac34fbab475efd7416c8931a8a2b3adc1cb0"
 publicacao: "DOM nº 8228 de 22/02/2022"
 data_publicacao: 2022-02-22
 codigo_identificador: "DOM-8228-LO-9622"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/68555281-09bb-44cb-9002-a96cd638c973_dom-8228-22-02-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRM52MXTRFDDQ37Z6GB3J/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/68555281-09bb-44cb-9002-a96cd638c973_dom-8228-22-02-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

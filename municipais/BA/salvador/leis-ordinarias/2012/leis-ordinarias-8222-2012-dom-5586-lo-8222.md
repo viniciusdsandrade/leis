@@ -18,7 +18,8 @@ sha256_texto: "1320bfb3b7ee6535f9794598b495152ff5c5bfa6f1ba2efd0c8a05fdbce9fc3a"
 publicacao: "DOM nº 5586 de 04/04/2012"
 data_publicacao: 2012-04-04
 codigo_identificador: "DOM-5586-LO-8222"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3ccfbf30-3433-4b7c-a767-743415d6d347_DOM-5586-04-04-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYV8DX4T6VGEREF2F414Q/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3ccfbf30-3433-4b7c-a767-743415d6d347_DOM-5586-04-04-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

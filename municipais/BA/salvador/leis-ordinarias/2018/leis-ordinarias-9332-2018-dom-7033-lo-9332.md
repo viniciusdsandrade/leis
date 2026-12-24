@@ -18,7 +18,8 @@ sha256_texto: "400c07788029c0e5dd670f04b4c6035e4e0cfebec84a2b63b801a2ad8974e038"
 publicacao: "DOM nº 7033 de 31/01/2018"
 data_publicacao: 2018-01-31
 codigo_identificador: "DOM-7033-LO-9332"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9553670c-24e9-423a-99b1-e44f0fe205d9_dom-7033-31-01-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTMC99BNGDFJTY7C7R2FE/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9553670c-24e9-423a-99b1-e44f0fe205d9_dom-7033-31-01-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

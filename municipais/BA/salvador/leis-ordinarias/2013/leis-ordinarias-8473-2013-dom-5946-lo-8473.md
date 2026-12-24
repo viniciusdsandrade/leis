@@ -18,7 +18,8 @@ sha256_texto: "02eb2873687083c7d9bf4373f70d519a97fab9a967ad36536095ac353d9fc19c"
 publicacao: "DOM nº 5946 de 28/09/2013"
 data_publicacao: 2013-09-28
 codigo_identificador: "DOM-5946-LO-8473"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8e9b1278-1a13-4c13-adf1-c9c8abdcde9a_dom-5946-28-09-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWJYCTV5DTJY8ZYZ8JBEQ/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8e9b1278-1a13-4c13-adf1-c9c8abdcde9a_dom-5946-28-09-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

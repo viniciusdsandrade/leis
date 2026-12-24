@@ -18,7 +18,8 @@ sha256_texto: "cd415ecc1d4c3d7b72f7f3f25cd5e53ded7485af9adfa16fdc02ae7c1aacaba6"
 publicacao: "DOM nº 6747 de 29/12/2016"
 data_publicacao: 2016-12-29
 codigo_identificador: "DOM-6747-LO-9184"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4f5cb2e4-1a4a-41be-a233-e2a5e176c7da_dom-6747-29-12-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW7QBZCRNGD6RW45MXPHB/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4f5cb2e4-1a4a-41be-a233-e2a5e176c7da_dom-6747-29-12-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

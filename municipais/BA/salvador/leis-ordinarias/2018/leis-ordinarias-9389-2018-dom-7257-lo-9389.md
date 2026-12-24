@@ -18,7 +18,8 @@ sha256_texto: "18f4833c78d41bfea58e5e188998910362a0e6156d72614fef4825738637f285"
 publicacao: "DOM nº 7257 de 07/12/2018"
 data_publicacao: 2018-12-07
 codigo_identificador: "DOM-7257-LO-9389"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/833cde67-e720-4cab-bb5e-29ce356ffe7b_dom-7257-07-12-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTKF77EHRGDHCAERCBBWX/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/833cde67-e720-4cab-bb5e-29ce356ffe7b_dom-7257-07-12-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

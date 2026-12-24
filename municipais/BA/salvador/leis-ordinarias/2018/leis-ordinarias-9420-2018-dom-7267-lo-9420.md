@@ -18,7 +18,8 @@ sha256_texto: "d1e697bd238884d29b5281717be0b17042ce0571e4803d190ddeafbecc4f6182"
 publicacao: "DOM nº 7267 de 20/12/2018"
 data_publicacao: 2018-12-20
 codigo_identificador: "DOM-7267-LO-9420"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ea6d03f9-2b04-4a88-aabd-2bcbd00841f4_dom-7267-20-12-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTKKRPWMWSPKFM00J6DD8/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ea6d03f9-2b04-4a88-aabd-2bcbd00841f4_dom-7267-20-12-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

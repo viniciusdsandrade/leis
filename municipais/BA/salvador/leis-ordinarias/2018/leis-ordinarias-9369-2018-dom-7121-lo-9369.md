@@ -18,7 +18,8 @@ sha256_texto: "db1d6ee673511125d2dd898d0a27fa1aa0dabd991a14d1fa18c86bd4c6c6eedf"
 publicacao: "DOM nº 7121 de 24/05/2018"
 data_publicacao: 2018-05-24
 codigo_identificador: "DOM-7121-LO-9369"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/1020ea81-10de-467c-9800-88d363f1d76d_dom-7121-24-05-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTN9471HVD13P18N7FD8G/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/1020ea81-10de-467c-9800-88d363f1d76d_dom-7121-24-05-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

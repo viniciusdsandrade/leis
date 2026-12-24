@@ -18,7 +18,8 @@ sha256_texto: "3154320e9f8e8c3cd3cab0db3af2e44f5e0d4b9a399f85963a3ad4e2554ca39b"
 publicacao: "DOM nº 8420 de 30/11/2022"
 data_publicacao: 2022-11-30
 codigo_identificador: "DOM-8420-LO-9645"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a88ca32c-fad1-4a92-a3a2-12fce33f8be1_dom-8420-30-11-2022.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRQ1JDWME6M07YZ0JAFM6/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a88ca32c-fad1-4a92-a3a2-12fce33f8be1_dom-8420-30-11-2022.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "849433f05b6e469281edc42fc42ac340fba327aa49ce8d7f7dff5409060c6d00"
 publicacao: "DOM nº 6853 de 01/06/2017"
 data_publicacao: 2017-06-01
 codigo_identificador: "DOM-6853-LO-9216"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/93e36a97-754b-4def-8226-fa00008fd157_dom-6853-01-06-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTR7E1XSD86EFD08HVG7D/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/93e36a97-754b-4def-8226-fa00008fd157_dom-6853-01-06-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

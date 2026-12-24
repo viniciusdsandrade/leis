@@ -18,7 +18,8 @@ sha256_texto: "b18f41f20d1e3d6aec0f9287212896c89cbeb3e916e47943ee9d943b4403d159"
 publicacao: "DOM nº 8123 de 30/09/2021"
 data_publicacao: 2021-09-30
 codigo_identificador: "DOM-8123-LO-9601"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/9fefbadf-ac6e-43f4-bb1f-7d5299ae11f2_dom-8123-30-09-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRTY87P17MVBMJ1J6TPHF/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/9fefbadf-ac6e-43f4-bb1f-7d5299ae11f2_dom-8123-30-09-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

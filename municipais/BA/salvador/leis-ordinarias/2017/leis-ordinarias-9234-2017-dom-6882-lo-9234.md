@@ -18,7 +18,8 @@ sha256_texto: "0eeaaf15b6db66aadbc31b35334541370a42d6f705762004c67e3b3360780c9a"
 publicacao: "DOM nº 6882 de 14/07/2017"
 data_publicacao: 2017-07-14
 codigo_identificador: "DOM-6882-LO-9234"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/708a242d-2c51-46e3-9ae8-f17d8a2738e3_dom-6882-14-07-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTRMTV10AKWP8RSHXNFQY/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/708a242d-2c51-46e3-9ae8-f17d8a2738e3_dom-6882-14-07-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

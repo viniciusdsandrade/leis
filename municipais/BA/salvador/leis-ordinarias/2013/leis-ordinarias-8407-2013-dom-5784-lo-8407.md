@@ -18,7 +18,8 @@ sha256_texto: "7c5cc7d33389ad3e070004dc4cd9af58d269105960256ef2817cd6b8702b2bf7"
 publicacao: "DOM nº 5784 de 26/01/2013"
 data_publicacao: 2013-01-26
 codigo_identificador: "DOM-5784-LO-8407"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/724d05e4-154b-4ec5-9137-b0cd6d25efff_dom-5784-26-01-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWG9S8BGZHVG2BY2EQBRG/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/724d05e4-154b-4ec5-9137-b0cd6d25efff_dom-5784-26-01-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

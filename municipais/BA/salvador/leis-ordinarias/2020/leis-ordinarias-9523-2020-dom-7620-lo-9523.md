@@ -18,7 +18,8 @@ sha256_texto: "c632ad1f16133a751f39aa631f53d2e2bc148d4048d4be20a55bc27cdbf337b5"
 publicacao: "DOM nº 7620 de 08/04/2020"
 data_publicacao: 2020-04-08
 codigo_identificador: "DOM-7620-LO-9523"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/4bf2d95f-0449-4584-8065-7ac7b0ee522f_dom-7620-08-04-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTART3RBNZ2GFF6BR3ZWB/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/4bf2d95f-0449-4584-8065-7ac7b0ee522f_dom-7620-08-04-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

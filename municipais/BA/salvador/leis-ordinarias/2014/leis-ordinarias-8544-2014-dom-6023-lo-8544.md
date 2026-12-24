@@ -18,7 +18,8 @@ sha256_texto: "be6d9845cdd01641a2172c375bcd30b2a585950efe80817b697de61560bdfb8c"
 publicacao: "DOM nº 6023 de 23/01/2014"
 data_publicacao: 2014-01-23
 codigo_identificador: "DOM-6023-LO-8544"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/62617146-8ad7-4c1c-83cf-58913958d1ef_dom-6023-23-01-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWC5KRY0MDJ56AS3QTDMK/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/62617146-8ad7-4c1c-83cf-58913958d1ef_dom-6023-23-01-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "964b069558ae1a2ab253bbf4e89e9c5ecfdce93c17f30cc6384ec8f0dcf8518f"
 publicacao: "DOM nº 7238 de 08/11/2018"
 data_publicacao: 2018-11-08
 codigo_identificador: "DOM-7238-LO-9381"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/f044251a-764b-4e2b-91c9-ff383ed56847_dom-7238-08-11-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTNT6E65YAKGF2EH0J0S1/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/f044251a-764b-4e2b-91c9-ff383ed56847_dom-7238-08-11-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

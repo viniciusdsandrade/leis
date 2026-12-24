@@ -18,7 +18,8 @@ sha256_texto: "88ab6b599bd88b13375b29ddfa91d13bcf141a0798d2b3b559e7d5dec929aee8"
 publicacao: "DOM nº 7153 de 11/07/2018"
 data_publicacao: 2018-07-11
 codigo_identificador: "DOM-7153-LO-9376"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/f66ef38a-e392-4af7-895d-fcc2c82107c0_dom-7153-11-07-2018.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTMFSHSGADFVBXT7XNZBR/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/f66ef38a-e392-4af7-895d-fcc2c82107c0_dom-7153-11-07-2018.pdf"
 baixado_em: 2026-10-28
 ---
 

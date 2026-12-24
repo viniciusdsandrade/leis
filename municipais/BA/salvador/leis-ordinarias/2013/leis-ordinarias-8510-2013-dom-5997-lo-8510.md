@@ -18,7 +18,8 @@ sha256_texto: "64c728fddd2fdf60dc4de5b2e45630c23def9c5961e633daa4d26ca34f04eb12"
 publicacao: "DOM nº 5997 de 12/12/2013"
 data_publicacao: 2013-12-12
 codigo_identificador: "DOM-5997-LO-8510"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ebfbbca8-13ac-4044-81c1-394355555651_dom-5997-12-12-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWKQBWHW4Q5PH3FFV84XE/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ebfbbca8-13ac-4044-81c1-394355555651_dom-5997-12-12-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

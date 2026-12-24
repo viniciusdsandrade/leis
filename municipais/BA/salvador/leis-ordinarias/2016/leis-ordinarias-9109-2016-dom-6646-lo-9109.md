@@ -18,7 +18,8 @@ sha256_texto: "3049c691f6982723517f0e1e94728d8c1ba545c1fbc939b81aac348582db1562"
 publicacao: "DOM nº 6646 de 04/08/2016"
 data_publicacao: 2016-08-04
 codigo_identificador: "DOM-6646-LO-9109"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ae2abd96-05d1-467c-89b3-0d82268b09ef_dom-6646-04-08-2016.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSW62MBSAK8QBNJ8QCEY1V/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ae2abd96-05d1-467c-89b3-0d82268b09ef_dom-6646-04-08-2016.pdf"
 baixado_em: 2026-10-28
 ---
 

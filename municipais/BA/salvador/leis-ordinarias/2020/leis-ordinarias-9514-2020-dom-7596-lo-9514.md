@@ -18,7 +18,8 @@ sha256_texto: "426018cce593ecc6ca5e2ab03293078f6b62e0f46f561dee55e85151039a164a"
 publicacao: "DOM nº 7596 de 18/03/2020"
 data_publicacao: 2020-03-18
 codigo_identificador: "DOM-7596-LO-9514"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a2264080-3f9c-4484-89ac-6abfcda613c9_dom-7596-18-03-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTAD5FWGEFFWZWK10SVQR/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a2264080-3f9c-4484-89ac-6abfcda613c9_dom-7596-18-03-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

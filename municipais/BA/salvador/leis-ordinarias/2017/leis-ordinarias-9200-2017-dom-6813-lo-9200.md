@@ -18,7 +18,8 @@ sha256_texto: "d1905e3753d43c2a0a5f7aec8546fc4e28990290cf9ceb9e49d7ac685dd7ce6d"
 publicacao: "DOM nº 6813 de 31/03/2017"
 data_publicacao: 2017-03-31
 codigo_identificador: "DOM-6813-LO-9200"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/be348a9f-bed6-441d-b75a-2b96b6527465_dom-6813-31-03-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTQKQCSBEMH8DDGK0XY4P/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/be348a9f-bed6-441d-b75a-2b96b6527465_dom-6813-31-03-2017.pdf"
 baixado_em: 2026-10-28
 ---
 

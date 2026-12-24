@@ -18,7 +18,8 @@ sha256_texto: "7d6e95c7be88ef564e3969bcb187c95bb89f712a04d35721c42b49783e42db48"
 publicacao: "DOM nº 6402 de 18/08/2015"
 data_publicacao: 2015-08-18
 codigo_identificador: "DOM-6402-LO-8831"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/a3930bca-4b58-4ae6-a04b-4d963b687d1c_dom-6402-18-08-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWA6B9TVGNG3TWS99FVVH/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/a3930bca-4b58-4ae6-a04b-4d963b687d1c_dom-6402-18-08-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

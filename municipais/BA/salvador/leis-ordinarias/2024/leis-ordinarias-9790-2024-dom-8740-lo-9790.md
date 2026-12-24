@@ -18,7 +18,8 @@ sha256_texto: "066089c69e0462b519799ec921014b9fa56e572765325841edd8f41df445863f"
 publicacao: "DOM nº 8740 de 12/03/2024"
 data_publicacao: 2024-03-12
 codigo_identificador: "DOM-8740-LO-9790"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8b150dbd-cb7a-4a2e-8037-40efb436f487_dom-8740-12-03-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRCJVACBDQXKFZSWGWGHT/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8b150dbd-cb7a-4a2e-8037-40efb436f487_dom-8740-12-03-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "713acaf6d8b85d357a3960426549bb3ed2cf4160d3aa79db57ee9b591ad37ec7"
 publicacao: "DOM nº 7950 de 09/03/2021"
 data_publicacao: 2021-03-09
 codigo_identificador: "DOM-7950-LO-9560"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/d1ad5dfa-3a89-47f3-a08b-ab487db44c27_dom-7950-09-03-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRRBFSDDQJFC5H4BKP1XW/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/d1ad5dfa-3a89-47f3-a08b-ab487db44c27_dom-7950-09-03-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

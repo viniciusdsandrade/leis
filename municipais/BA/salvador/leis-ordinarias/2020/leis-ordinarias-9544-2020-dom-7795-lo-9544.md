@@ -18,7 +18,8 @@ sha256_texto: "41e1aa5ec513b4c8ac153c7c96fc2b3795ec2dbf2926ee5512c43e0070569d22"
 publicacao: "DOM nº 7795 de 24/09/2020"
 data_publicacao: 2020-09-24
 codigo_identificador: "DOM-7795-LO-9544"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/d21ed93a-4ea0-4712-a295-bcbf1a6f339a_dom-7795-24-09-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTDKN9SJPAP9MFR7J04JH/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/d21ed93a-4ea0-4712-a295-bcbf1a6f339a_dom-7795-24-09-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

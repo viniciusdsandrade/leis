@@ -18,7 +18,8 @@ sha256_texto: "c96d6631562c80afdece660d354580134b835bcb7d2b3e847d1a8c5b9b037f82"
 publicacao: "DOM nº 6000 de 17/12/2013"
 data_publicacao: 2013-12-17
 codigo_identificador: "DOM-6000-LO-8517"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/615cac6d-2d67-4fad-b36c-7096c2d89de3_dom-6000-17-12-2013.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWKRQGGD5HJBB4GGMT9E7/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/615cac6d-2d67-4fad-b36c-7096c2d89de3_dom-6000-17-12-2013.pdf"
 baixado_em: 2026-10-28
 ---
 

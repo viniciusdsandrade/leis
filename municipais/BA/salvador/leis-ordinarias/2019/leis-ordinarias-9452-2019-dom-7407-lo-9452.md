@@ -18,7 +18,8 @@ sha256_texto: "f31e969b12c794e3ed8d5a5b5d151dd4aaf3dc0234f5ec060bf98d3ef083a5c4"
 publicacao: "DOM nº 7407 de 13/07/2019"
 data_publicacao: 2019-07-13
 codigo_identificador: "DOM-7407-LO-9452"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/6be40cbc-666a-4a0b-b87a-897ec6e25e66_dom-7407-13-07-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTGQATHNZG0MM8XZXHF0D/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/6be40cbc-666a-4a0b-b87a-897ec6e25e66_dom-7407-13-07-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

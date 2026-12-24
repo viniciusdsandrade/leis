@@ -18,7 +18,8 @@ sha256_texto: "172cd231cfe8177c28bd0175574a1c15aea8cb83264e3c76da7876f64973da65"
 publicacao: "DOM nº 5605 de 05/05/2012"
 data_publicacao: 2012-05-05
 codigo_identificador: "DOM-5605-LO-8255"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/6095ce8d-8951-49c9-a7c9-f26d6abb7d91_DOM-5605-05-05-2012.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSYVJH6ZFJ6A6HYFJ9NKWP/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/6095ce8d-8951-49c9-a7c9-f26d6abb7d91_DOM-5605-05-05-2012.pdf"
 baixado_em: 2026-10-28
 ---
 

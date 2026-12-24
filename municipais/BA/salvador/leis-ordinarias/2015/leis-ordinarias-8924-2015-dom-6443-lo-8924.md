@@ -18,7 +18,8 @@ sha256_texto: "0dba18ecc6f41d4aa5d7ff963c4040d95d1103f510d8e64b19be6ff0f39eea0c"
 publicacao: "DOM nº 6443 de 16/10/2015"
 data_publicacao: 2015-10-16
 codigo_identificador: "DOM-6443-LO-8924"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/e0b5208a-9286-4d08-8aba-6cbb0dbdeb42_dom-6443-16-10-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWAZF8BNZAGX71C17HJVY/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/e0b5208a-9286-4d08-8aba-6cbb0dbdeb42_dom-6443-16-10-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

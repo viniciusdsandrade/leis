@@ -18,7 +18,8 @@ sha256_texto: "29c33d823174eb197e7013fb17f75b54db5f291cad42f2d73d2ec2261a87d663"
 publicacao: "DOM nº 6412 de 01/09/2015"
 data_publicacao: 2015-09-01
 codigo_identificador: "DOM-6412-LO-8890"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8497f951-3024-41c4-a49c-37df4f223113_dom-6412-01-09-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWAC44ZM0A5XCJWV5XDC6/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8497f951-3024-41c4-a49c-37df4f223113_dom-6412-01-09-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

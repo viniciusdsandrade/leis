@@ -18,7 +18,8 @@ sha256_texto: "236311ea389cce2dd9df33442ac2ce07c683695b2bb954677f664049a42c66a9"
 publicacao: "DOM nº 8503 de 28/03/2023"
 data_publicacao: 2023-03-28
 codigo_identificador: "DOM-8503-LO-9682"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/b5063363-2d51-4971-a992-976d617576af_dom-8503-28-03-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRGM4EHESYQHXK0M7C5MA/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/b5063363-2d51-4971-a992-976d617576af_dom-8503-28-03-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

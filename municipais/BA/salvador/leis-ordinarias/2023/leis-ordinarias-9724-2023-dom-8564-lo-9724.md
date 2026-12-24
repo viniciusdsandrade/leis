@@ -18,7 +18,8 @@ sha256_texto: "556f091202b7b7ed3f11ba91df6b58d555bddab725b2da314f1ada6587ede08f"
 publicacao: "DOM nº 8564 de 27/06/2023"
 data_publicacao: 2023-06-27
 codigo_identificador: "DOM-8564-LO-9724"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/0a4036d6-1170-4efb-99ba-e632341aa827_dom-8564-27-06-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRHKTHJGNFS62K84M5SCP/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/0a4036d6-1170-4efb-99ba-e632341aa827_dom-8564-27-06-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

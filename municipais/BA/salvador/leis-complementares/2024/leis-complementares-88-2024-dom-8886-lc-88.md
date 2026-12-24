@@ -18,7 +18,8 @@ sha256_texto: "464ddf2261ef1d0303bf77fee532f9f7739c17724491e443a86c97e5c888f3e6"
 publicacao: "DOM nº 8886 de 05/10/2024"
 data_publicacao: 2024-10-05
 codigo_identificador: "DOM-8886-LC-88"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/1c3cddb5-86a5-4a1c-b9a3-b5463e9fc604_dom-8886-05-10-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRESK8EX7JD6V6TAP884G/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/1c3cddb5-86a5-4a1c-b9a3-b5463e9fc604_dom-8886-05-10-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

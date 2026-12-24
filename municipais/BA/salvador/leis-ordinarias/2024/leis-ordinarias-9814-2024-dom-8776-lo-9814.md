@@ -18,7 +18,8 @@ sha256_texto: "43fe825aef4c29643e9ad635e6b424a0acfb13fe83b3b40734663e74a4e6a294"
 publicacao: "DOM nº 8776 de 01/05/2024"
 data_publicacao: 2024-05-01
 codigo_identificador: "DOM-8776-LO-9814"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/ed3e6cb1-c651-434a-b521-66f2f88c1546_dom-8776-01-05-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRD4A2RC1TK9446YT5B9R/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/ed3e6cb1-c651-434a-b521-66f2f88c1546_dom-8776-01-05-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

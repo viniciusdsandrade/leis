@@ -18,7 +18,8 @@ sha256_texto: "e6bffdc4b7236b72c1ffcbc8c90782ad1a3fb7aa53435ac2c3e3c5ea8cabc7ca"
 publicacao: "DOM nº 5502 de 30/11/2011"
 data_publicacao: 2011-11-30
 codigo_identificador: "DOM-5502-LO-8157"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/17189501-3a90-4183-9a75-8b49281fcc28_DOM-5502-30-11-2011.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSZ29FXM6QSN6DHVPFGK31/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/17189501-3a90-4183-9a75-8b49281fcc28_DOM-5502-30-11-2011.pdf"
 baixado_em: 2026-10-28
 ---
 

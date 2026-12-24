@@ -18,7 +18,8 @@ sha256_texto: "9d60c2daa9f00ff83b64b5699f30a13d594b2b5433cac0d33969ceb356a31b38"
 publicacao: "DOM nº 7470 de 03/10/2019"
 data_publicacao: 2019-10-03
 codigo_identificador: "DOM-7470-LO-9486"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/41386f75-42a2-4a1c-a834-82e1216e918d_dom-7470-03-10-2019.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTHP6J1WQAQT8CH9B87R4/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/41386f75-42a2-4a1c-a834-82e1216e918d_dom-7470-03-10-2019.pdf"
 baixado_em: 2026-10-28
 ---
 

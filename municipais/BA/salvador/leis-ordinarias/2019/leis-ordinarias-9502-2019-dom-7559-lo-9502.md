@@ -18,7 +18,8 @@ sha256_texto: "cd182730bd7c2ee944f45a2ab5da0bee01a45b90a256786a212366a00ab8d203"
 publicacao: "DOM nº 7559 de 29/01/2020"
 data_publicacao: 2020-01-29
 codigo_identificador: "DOM-7559-LO-9502"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/1ca8a0e7-46ba-4637-84bd-0f4cc26f9839_dom-7559-29-01-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGST9TM52T619PXHPF7E50T/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/1ca8a0e7-46ba-4637-84bd-0f4cc26f9839_dom-7559-29-01-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

@@ -18,7 +18,8 @@ sha256_texto: "6b13c138c18991400626ab2386f348b217d1a7a810a3eb9d4c0178dfbdb30325"
 publicacao: "DOM nº 7608 de 27/03/2020"
 data_publicacao: 2020-03-27
 codigo_identificador: "DOM-7608-LO-9516"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/86df947a-8373-44da-8811-21f6db5a81cb_dom-7608-27-03-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTAJVJCTHN4HH6MCPZRRM/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/86df947a-8373-44da-8811-21f6db5a81cb_dom-7608-27-03-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

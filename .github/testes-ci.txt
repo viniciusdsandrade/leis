@@ -70,6 +70,7 @@ test_dou_acesso.py
 test_dou_integralidade.py
 test_dpl_planalto_identidade.py
 test_emissores_sapl.py
+test_enderecos_dom_salvador.py
 test_epigrafe_tipo_literal_ta.py
 test_epigrafes_literais_sapl.py
 test_estatisticas.py

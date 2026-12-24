@@ -18,7 +18,8 @@ sha256_texto: "fee149e39e40d90acca32d69aebda18f4c343e7e3406b73a78fc6afc8b4496c9"
 publicacao: "DOM nº 6244 de 19/12/2014"
 data_publicacao: 2014-12-19
 codigo_identificador: "DOM-6244-LO-8710"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/5e8eb9e6-ca15-43cd-b786-299491256e92_dom-6244-19-12-2014.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWFSG76M88NAHJXTDTF0Q/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/5e8eb9e6-ca15-43cd-b786-299491256e92_dom-6244-19-12-2014.pdf"
 baixado_em: 2026-10-28
 ---
 

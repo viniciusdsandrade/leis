@@ -18,7 +18,8 @@ sha256_texto: "1ed4d1750ee02bcf4d96d1dcfb27baa612b360267dcbba22cec5765c231f5619"
 publicacao: "DOM nº 8941 de 28/12/2024"
 data_publicacao: 2024-12-28
 codigo_identificador: "DOM-8941-LO-9827"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/d6793a73-882f-4f73-b96c-c8f1f0283ee8_dom-8941-28-12-2024.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRFN1V9P0ZST7F9R3R9PE/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/d6793a73-882f-4f73-b96c-c8f1f0283ee8_dom-8941-28-12-2024.pdf"
 baixado_em: 2026-10-28
 ---
 

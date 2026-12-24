@@ -18,7 +18,8 @@ sha256_texto: "dcdff4a3659ee14335172a2cb9095c5d6c296cca2de0ea0f5ff74bdedb4d7243"
 publicacao: "DOM nº 8554 de 12/06/2023"
 data_publicacao: 2023-06-12
 codigo_identificador: "DOM-8554-LO-9712"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/aae0dde6-f751-40fd-bd69-a0725e81fb4c_dom-8554-12-06-2023.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRHF0VAPQ3EB0VWV7NX0N/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/aae0dde6-f751-40fd-bd69-a0725e81fb4c_dom-8554-12-06-2023.pdf"
 baixado_em: 2026-10-28
 ---
 

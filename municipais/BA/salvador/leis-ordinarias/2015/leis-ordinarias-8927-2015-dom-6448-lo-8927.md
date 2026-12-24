@@ -18,7 +18,8 @@ sha256_texto: "d85417f820d3027468694e67007777154fd8f56583da21f483f9bde16ce5208a"
 publicacao: "DOM nº 6448 de 23/10/2015"
 data_publicacao: 2015-10-23
 codigo_identificador: "DOM-6448-LO-8927"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/fe7aaf82-aff3-4098-8b8f-94db1a34b3aa_dom-6448-23-10-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWB2JXVTGVVQSMDCXKH0D/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/fe7aaf82-aff3-4098-8b8f-94db1a34b3aa_dom-6448-23-10-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

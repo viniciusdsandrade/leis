@@ -18,7 +18,8 @@ sha256_texto: "008ca05bdc503402c8db91e30e734152bf206a3767c46163a751f5b9884195ce"
 publicacao: "DOM nº 7611 de 30/03/2020"
 data_publicacao: 2020-03-30
 codigo_identificador: "DOM-7611-LC-75"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/8e183d0c-b479-483e-abda-2c6c4ad2ba70_dom-7611-30-03-2020.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTAM5C1P3BD9C440BE8PR/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/8e183d0c-b479-483e-abda-2c6c4ad2ba70_dom-7611-30-03-2020.pdf"
 baixado_em: 2026-10-28
 ---
 

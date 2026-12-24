@@ -18,7 +18,8 @@ sha256_texto: "cee9670d7790710c2b3c4ad3b7295efd54a63f38fc5e50a4c2f843f2e1ccd582"
 publicacao: "DOM nº 8188 de 29/12/2021"
 data_publicacao: 2021-12-29
 codigo_identificador: "DOM-8188-LO-9616"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/3f40ede0-6ec7-457f-ab1a-a508ff0ccb56_dom-8188-29-12-2021.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSRVY74DZR17F32F83WWVE/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/3f40ede0-6ec7-457f-ab1a-a508ff0ccb56_dom-8188-29-12-2021.pdf"
 baixado_em: 2026-10-28
 ---
 

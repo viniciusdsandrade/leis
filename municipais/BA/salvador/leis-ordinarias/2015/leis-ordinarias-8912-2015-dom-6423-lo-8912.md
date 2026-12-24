@@ -18,7 +18,8 @@ sha256_texto: "a6e30b88cb633c8133806011a726e56edf2bfbca77ec577bcaf998f197b01459"
 publicacao: "DOM nº 6423 de 17/09/2015"
 data_publicacao: 2015-09-17
 codigo_identificador: "DOM-6423-LO-8912"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/d5c0c18f-0219-432d-a100-6d70c3449198_dom-6423-17-09-2015.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSWAJD146ZWZME5QAV493C/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/d5c0c18f-0219-432d-a100-6d70c3449198_dom-6423-17-09-2015.pdf"
 baixado_em: 2026-10-28
 ---
 

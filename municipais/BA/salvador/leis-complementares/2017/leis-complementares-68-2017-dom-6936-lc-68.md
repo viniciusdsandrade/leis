@@ -18,7 +18,8 @@ sha256_texto: "c70a43bec66476d11cdfcd6adb745dd5fe2981de482f4fb52c0949615e5befed"
 publicacao: "DOM nº 6936 de 28/09/2017"
 data_publicacao: 2017-09-28
 codigo_identificador: "DOM-6936-LC-68"
-fonte: "https://portal-api.dioly.com.br/uploads/pdfs/226fcfd2-712f-4fe8-a832-bcd0e1073592_dom-6936-28-09-2017.pdf"
+fonte: "https://dom.salvador.ba.gov.br/diario/arquivo/01KYGSTSG8G79MBY3SCCQ0WW7H/pdf"
+fonte_original: "https://portal-api.dioly.com.br/uploads/pdfs/226fcfd2-712f-4fe8-a832-bcd0e1073592_dom-6936-28-09-2017.pdf"
 baixado_em: 2026-10-28
 ---
 
