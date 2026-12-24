@@ -21,6 +21,7 @@ from html.parser import HTMLParser
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from comum import IMAGEM_NAO_TRANSCRITA, RAIZ_ESTADUAIS, UA, Rede, caminhos, decodificar, executar, gravar, html_para_md  # noqa: E402
 from datas import numero_flexivel
+from tabela_enxuta import tabelas_enxutas
 from pe_identidade import NUMERO_ERRADO_NO_TEXTO, identidade_do_texto, numero_indice
 
 UF = "PE"
@@ -39,8 +40,11 @@ TIPOS = {
     "8": ("portarias", "Portaria", "port"),
 }
 rede = Rede(rps=1)
+# Depois do nome a lista pode trazer um aviso (<span class='update warning'>Aguardando atualização</span>) e, depois da
+# publicação, a situação da norma (<br /><span class='revogado'>Revogada </span>). A norma sem arquivo vem sem o link.
 LINHA = re.compile(
-    r"nome-norma\"><a href='texto\.aspx\?id=(\d+)[^>]*>([^<]+)</a></span>\s*<span class=\"publicacao\">([^<]*)</span>(.*?)</tr>",
+    r"class=\"nome-norma\">(?:<a href='texto\.aspx\?id=(\d+)[^>]*>)?([^<]+)(?:</a>)?((?:<span[^>]*>[^<]*</span>\s*)*)</span>\s*"
+    r"<span class=\"publicacao\">([^<]*)((?:<br\s*/?>\s*|<span[^>]*>[^<]*</span>\s*)*)</span>(.*?)</tr>",
     re.S,
 )
 
@@ -61,7 +65,16 @@ def campos_ocultos(html):
 
 
 def linhas(html, tipo):
-    for id_, nome, pub, resto in LINHA.findall(html):
+    lidas = LINHA.findall(html)
+    na_lista = html.count('class="nome-norma"')
+    if len(lidas) != na_lista:
+        # até dezembro de 2026 as revogadas e as regulamentadas ficavam de fora do índice sem aviso
+        raise ValueError(f"tipo {tipo}: a lista tem {na_lista} normas e só {len(lidas)} foram lidas")
+    limpo = lambda s: " ".join(htmllib.unescape(re.sub(r"<[^>]+>", " ", s)).split())  # noqa: E731
+    for id_, nome, aviso, pub, situacao, resto in lidas:
+        if not id_:
+            print(f"[{UF}] na lista sem arquivo: {limpo(nome)}, {limpo(pub)}", flush=True)
+            continue
         textos = re.findall(r"tipo=(TEXTO[A-Z]+)", resto)
         ementa = re.search(r'class="ementa-norma[^"]*">\s*<div class="fLeft">(.*?)</div>', resto, re.S)
         yield {
@@ -69,6 +82,8 @@ def linhas(html, tipo):
             "tipo": tipo,
             "nome": " ".join(htmllib.unescape(nome).split()),
             "publicacao": " ".join(htmllib.unescape(pub).split()),
+            "situacao": limpo(situacao),
+            "aviso": limpo(aviso),
             "textos": sorted(set(textos)),
             "ementa": " ".join(htmllib.unescape(re.sub(r"<[^>]+>", " ", ementa.group(1))).split()) if ementa else "",
         }
@@ -230,6 +245,22 @@ def imagens(trecho):
     return re.sub(r"""<img\b(?:"[^"]*"|'[^']*'|[^>"'])*>""", uma, trecho, flags=re.I), quantas
 
 
+def letras_do_mac(trecho):
+    """Texto colado do Word do Mac que a página mostra como se fosse do Windows ("Disp›e", "N¼ 18.139"): relê os mesmos bytes na
+    tabela do Mac. Só vale quando o texto não tem "ã" e tem o U+008D, o "ç" do Mac, que não é letra nenhuma no Windows."""
+    if trecho.count("\x8d") < 5 or "ã" in trecho:
+        return trecho
+
+    def uma(m):
+        c = m[0]
+        try:
+            return c.encode("cp1252").decode("mac_roman")
+        except UnicodeEncodeError:
+            return bytes([ord(c)]).decode("mac_roman") if ord(c) < 0xA0 else c
+
+    return re.sub("[^\x00-\x7f\xa0]", uma, trecho)
+
+
 def processar(it):
     pasta, nome, prefixo = TIPOS[it["tipo"]]
     num = re.search(r"n[°º]\s*([\d.]+(?:-[A-Za-z]+)?)", it["nome"])
@@ -261,8 +292,8 @@ def processar(it):
     trecho = texto_html(html)
     if not trecho:
         return "sem_texto", {"id": it["id"], "motivo": "sem divTexto"}
-    trecho, sem_transcricao = imagens(trecho)
-    corpo = html_para_md(trecho)
+    trecho, sem_transcricao = imagens(letras_do_mac(trecho))
+    corpo = tabelas_enxutas(html_para_md(trecho))
     if len(re.sub(r"\W", "", corpo)) < 40:
         return "sem_texto", {"id": it["id"], "motivo": "texto vazio"}
     if it["nome"].endswith("-C") and re.search(r"N[º°o.\s]*" + numero_flexivel(numero) + r"T\b", corpo[:400], re.I):
@@ -282,6 +313,9 @@ def processar(it):
     try:
         _, data_norma, epigrafe = identidade_do_texto(it, corpo)
     except (ValueError, KeyError) as e:
+        if tipo_txt == "TEXTOATUALIZADO" and "TEXTOORIGINAL" in it["textos"]:
+            # em dezembro de 2026 a versão atualizada das normas 22585 e 62473 trazia o texto de outro ato; a original, o certo
+            return processar(dict(it, textos=["TEXTOORIGINAL"], so_original=True))
         return "sem_texto", {"id": it["id"], "motivo": str(e), "captura": captura}
     ano_indice = it.get("ano")
     ano = data_norma[:4]
@@ -304,7 +338,9 @@ def processar(it):
         ("ementa", it["ementa"]),
         ("publicacao", it["publicacao"]),
         ("data_publicacao", data_publicacao),
-        ("revogada", None),
+        ("revogada", True if it.get("situacao") == "Revogada" else None),
+        # "Regulamentada" não diz nada da vigência
+        *([("situacao", it["situacao"].capitalize())] if it.get("situacao") in ("Revogada", "Declarada Inconstitucional") else []),
         ("versao_texto", "atualizada" if tipo_txt == "TEXTOATUALIZADO" else "original"),
         ("fonte", url),
     ]
@@ -312,6 +348,10 @@ def processar(it):
         meta.append(("ano_indice", str(ano_indice)))
     if errado := NUMERO_ERRADO_NO_TEXTO.get(str(it["id"])):
         meta.append(("observacao_fonte", f"A fonte dá o número {num[1]}; a epígrafe do texto dá {errado[:-3]}.{errado[-3:]}."))
+    elif it.get("so_original"):
+        meta.append(("observacao_fonte", "A versão atualizada na fonte não traz a epígrafe deste ato; o texto é o da versão original."))
+    elif it.get("aviso"):
+        meta.append(("observacao_fonte", f"A lista da Assembleia marca o texto com o aviso: {it['aviso']}."))
     if data and not data_publicacao:
         meta.append(("data_publicacao_na_fonte", "/".join(data.groups())))
     gravar(md, fonte, bruto, meta, f"# {titulo}\n\n{corpo}")

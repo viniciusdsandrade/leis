@@ -142,6 +142,7 @@ estados/test_pe_fidelidade_visivel.py
 estados/test_pe_identidade_retomada.py
 estados/test_pe_infralegal.py
 estados/test_pe_infralegal_cache.py
+estados/test_pe_lista_situacao.py
 estados/test_pe_recuperacao_utf8.py
 estados/test_pr_coleta.py
 estados/test_releitura.py

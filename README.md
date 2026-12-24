@@ -34,16 +34,16 @@ estado, município e órgão, e os anos sem nenhuma norma.
 
 ## O acervo
 
-Em 24/12/2026 eram **1.670.121 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 24/12/2026 eram **1.672.455 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 542.187 | 91,2% |
-| 2 | Infralegal e jurisprudência | 931.576 | 39,7% |
+| 1 | Legislação federal e leis estaduais | 543.434 | 91,4% |
+| 2 | Infralegal e jurisprudência | 932.663 | 39,8% |
 | 3 | Direito municipal | 196.358 | 1,8% |
-| | **Total** | **1.670.121** | |
+| | **Total** | **1.672.455** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -75,6 +75,7 @@ coletadas e conferidas aqui, além de 34.020 normas de colaboradores, revisadas 
 | **Manaus (AM)** | 6.305 leis do SAPL da Câmara Municipal, de fevereiro de 1948 a dezembro de 2026, entre elas 27 leis complementares, as promulgadas pela Câmara, os códigos e o plano diretor; 424 trazem a nota de que foram revogadas e 11 a de que foram declaradas inconstitucionais por inteiro; em 228 o texto riscado pela Câmara sai riscado também aqui; limite: 1.045 fichas sem texto na fonte (quase todas de leis promulgadas), 23 retidas para conferência, 198 leis com anexo em imagem ou ausente da transcrição, em [`AM.json`](scripts/dados/pendencias-integralidade-publicadas/municipais/AM.json), e os decretos, em coleta | #381 |
 | **João Pessoa (PB)** | 6.379 leis do SAPL da Câmara Municipal: 6.206 leis ordinárias (2002 a 2026) e 173 leis complementares (1990 a 2026); quase todas são folhas digitalizadas, lidas por dois leitores de OCR que se conferem; 18 trazem a nota de que foram revogadas ou declaradas inconstitucionais; limite: 40 não têm anexo e cerca de 120 estão retidas, a maior parte por falta de artigo ou de trecho que o OCR não leu | #392, #396 |
 | **Porto Alegre (RS)** | 5.757 leis ordinárias do SAPL da Procuradoria-Geral do Município, de dezembro de 1989 a dezembro de 2026, que se somam às 782 leis complementares, à Lei Orgânica, às emendas, aos códigos e ao plano diretor; em 2.451 normas o arquivo da fonte juntava palavras ("daFazenda"), separadas por programa, com aviso no alto; cerca de 70 fichas com a data ou o número diferente do texto foram conferidas; limite: 1.541 fichas de lei sem texto na fonte, as leis mais antigas ainda em coleta e cerca de 850 retidas (texto só em mapa ou imagem, folha digitalizada ilegível, anexo de outra norma) | #395 |
+| **Pernambuco: normas revogadas e regulamentadas** | 2.351 normas que a lista da Assembleia marca como revogadas, regulamentadas, declaradas inconstitucionais ou à espera de atualização e que o coletor pulava, entre elas o regulamento do ICMS (Decreto 44.650/2017), o Estatuto dos Funcionários Públicos (Lei 6.123/1968) e a lei do processo administrativo-tributário (Lei 10.654/1991); 1.960 dizem no cabeçalho que foram revogadas, quase sempre com o ato que as revogou, e 12, que foram declaradas inconstitucionais; em 17, uma imagem ficou sem transcrição | #440 |
 | **Bahia, Minas Gerais, Goiás e Mato Grosso** | 4.080 normas: 983 da Bahia (982 portarias de 2014 a 2026 e 1 instrução normativa), 2.851 de Minas Gerais pelos dados abertos da ALMG (1.357 decretos, 787 deliberações, 359 decretos não numerados, 188 resoluções, 150 portarias e 10 leis; 1947 a 2026), 159 de Goiás de 2026 e 87 de Mato Grosso (2017 a 2026) | #97, #98, #100, #103 |
 | **Atos federais recentes** | 32 normas federais e resoluções da Câmara (lote de outubro e novembro de 2026) e 331 atos recentes da Receita Federal (Sijut) | #96, #99 |
 | **CONTRAN** | Resoluções 1.032 e 1.033 de 2026, do Diário Oficial da União | #29 |
@@ -270,7 +271,7 @@ dia, não mostrava mudança nenhuma.
 | MS | Legislação da Governadoria (Lotus Notes) | HTML, com o texto revogado tachado; anexos em PDF, Word ou LibreOffice transcritos no fim do ato quando a transcrição é fiel |
 | MT | Assembleia Legislativa | redação atual, PDF gerado pelo site |
 | PA | Banco de Leis da ALEPA | PDF, com OCR quando escaneado |
-| PE | Alepe Legis | texto atualizado quando existe |
+| PE | Alepe Legis | texto atualizado quando existe; a revogação vem da lista da Assembleia e da nota no alto do texto |
 | PR | Sistema Estadual de Legislação (Casa Civil, `legislacao.pr.gov.br`) | texto compilado; Constituição, leis ordinárias (1822 a 2026), leis complementares (1972 a 2026), emendas constitucionais (1993 a 2026), decretos (1988 a 2026 e 10 de 1894 a 1987), resoluções (1995 a 2026) e portarias (1992 a 2026) no acervo; o anexo em PDF com camada textual, em Word ou em LibreOffice entra transcrito no fim do ato |
 | RJ | Legislação Estadual da ALERJ (Lotus Notes) | ver pendências |
 | RN | Assembleia Legislativa | PDF; leis ordinárias a partir de 1994 e complementares a partir de 1971 |
