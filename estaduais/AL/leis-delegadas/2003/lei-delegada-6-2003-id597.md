@@ -27,25 +27,23 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que, no uso da delegação conferi
 
 **Art. 1º** A Secretaria Coordenadora de Articulação Regional é órgão da administração direta, tendo por finalidade: (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“Art. 1o A Secretaria Coordenadora de Articulação é órgão da administração direta, tendo por finalidade:”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “Art. 1o A Secretaria Coordenadora de Articulação é órgão da administração direta, tendo por finalidade:”
 
-“Art. 1° A Secretaria Coordenadora de Articulação Regional é órgão da administração direta, tendo por finalidade:”
+REDAÇÃO ORIGINAL: “Art. 1° A Secretaria Coordenadora de Articulação Regional é órgão da administração direta, tendo por finalidade:”
 
 I – auxiliar o Governador do Estado em assuntos relacionados com a área de atuação da Célula de Articulação Regional; (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“I – auxiliar o Governador do Estado em assuntos relacionados com a área de atuação da Célula de Articulação;”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “I – auxiliar o Governador do Estado em assuntos relacionados com a área de atuação da Célula de Articulação;”
 
-“I – auxiliar o Governo do Estado em assuntos relacionados com a área de atuação da célula de Articulação Regional;”
+REDAÇÃO ORIGINAL: “I – auxiliar o Governo do Estado em assuntos relacionados com a área de atuação da célula de Articulação Regional;”
 
-II – coordenar e supervisionar a Célula, articular e integrar a atuação das Secretarias Especializadas Regionais; (Redação dada pela Lei n° 6.670, de 3.01.2006).
+II – coordenar e supervisionar a Célula, articular e integrar a atuação das Secretarias Especializadas Regionais; (Redação dada pela Lei n° 6.670, de 3.01.2006). REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “II – coordenar e supervisionar a Célula, articular e integrar a atuação das Secretarias Especializadas;”
 
-“II – coordenar e supervisionar a Célula, articular e integrar a atuação das Secretarias Especializadas;”
-
-“II – coordenar e supervisionar a Célula, articular e integrar a atuação das Secretarias Especializadas;”
+REDAÇÃO ORIGINAL: “II – coordenar e supervisionar a Célula, articular e integrar a atuação das Secretarias Especializadas;”
 
 III – formular políticas e diretrizes a serem observadas e executadas pelas Secretarias Especializadas Regionais; (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“III – formular políticas e diretrizes a serem observadas e executadas pelas Secretarias Especializadas;”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “III – formular políticas e diretrizes a serem observadas e executadas pelas Secretarias Especializadas;”
 
 REDAÇÃO ORGINAL: “III – Formular políticas e diretrizes a serem observadas e executadas pelas Secretarias Extraordinárias Regionais;”
 
@@ -59,15 +57,15 @@ VII – a liberação de recursos financeiros para as Unidades Orçamentárias a
 
 VIII – a movimentação de seus créditos orçamentários e ordenação de suas despesas, bem como das Secretarias Especializadas Regionais sob a sua coordenação; (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“VIII – a movimentação de seus créditos orçamentários e ordenação de suas despesas, bem como das Secretarias Especializadas sob a sua coordenação;”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “VIII – a movimentação de seus créditos orçamentários e ordenação de suas despesas, bem como das Secretarias Especializadas sob a sua coordenação;”
 
-“VIII – a movimentação de seus créditos orçamentários e ordenação de suas despesas, bem como das Secretarias Extraordinárias Regionais sob a sua coodenação;”
+REDAÇÃO ORIGINAL: “VIII – a movimentação de seus créditos orçamentários e ordenação de suas despesas, bem como das Secretarias Extraordinárias Regionais sob a sua coodenação;”
 
 IX – a gerência dos fundos relacionados com as competências, funções, finalidades e objetivos dos órgãos vinculados componentes da Célula de Articulação Regional; (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“IX – a gerência dos fundos relacionados com as competências, funções, finalidades e objetivos dos órgãos vinculados componentes da Célula de Articulação; e”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “IX – a gerência dos fundos relacionados com as competências, funções, finalidades e objetivos dos órgãos vinculados componentes da Célula de Articulação; e”
 
-“IX – a gerência dos fundos relacionados com as competências, funções, finalidades e objetivos dos órgãos vinculados componentes da célula de articulação regional; e”
+REDAÇÃO ORIGINAL: “IX – a gerência dos fundos relacionados com as competências, funções, finalidades e objetivos dos órgãos vinculados componentes da célula de articulação regional; e”
 
 X – executar outras atividades análogas aos objetivos e competências da Secretaria.
 
@@ -85,33 +83,29 @@ II – a articulação com as demais Secretarias Coordenadoras de Células, Secr
 
 **Art. 2º** A direção superior da Secretaria Coordenadora de Articulação Regional será exercida por um Secretário Coordenador, nomeado, em comissão, pelo Chefe do Poder Executivo. (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“Art. 2º A direção superior da Secretaria Coordenadora de Articulação será exercida por um Secretário Coordenador, nomeado, em comissão, pelo Chefe do Poder Executivo.”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “Art. 2º A direção superior da Secretaria Coordenadora de Articulação será exercida por um Secretário Coordenador, nomeado, em comissão, pelo Chefe do Poder Executivo.”
 
-“Art. 2° A direção superior da Secretaria Coordenadora de Articulação Regional será exercida por um Secretário de Estado, nomeado, em comissão, pelo chefe do poder executivo.”
+REDAÇÃO ORIGINAL: “Art. 2° A direção superior da Secretaria Coordenadora de Articulação Regional será exercida por um Secretário de Estado, nomeado, em comissão, pelo chefe do poder executivo.”
 
 **Parágrafo único.** Além das atribuições relacionadas no art. 114 da Constituição Estadual, compete ao Secretário Coordenador de Articulação Regional: (Redação dada pela
 
 Lei n° 6.670, de 3.01.2006).
 
-“Parágrafo único. Além das atribuições relacionadas no art. 114 da Constituição Estadual, compete ao Secretário Coordenador de Articulação:”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “Parágrafo único. Além das atribuições relacionadas no art. 114 da Constituição Estadual, compete ao Secretário Coordenador de Articulação:”
 
-“Parágrafo único. Além das atribuições relacionadas no art.114 da Constituição Estadual, competente ao Secretário de Articulação Regional:”
+REDAÇÃO ORIGINAL: “Parágrafo único. Além das atribuições relacionadas no art.114 da Constituição Estadual, competente ao Secretário de Articulação Regional:”
 
 I - auxiliar o Governador do Estado nos assuntos relacionados às atribuições da Célula;
 
 II – dirigir as atividades técnicas e administrativas da Secretaria, praticando todos os atos inerentes à sua gestão;
 
-III – coordenar, articular, integrar e supervisionar a atuação das Secretarias Especializadas Regionais; (Redação dada pela Lei n° 6.670, de 3.01.2006).
+III – coordenar, articular, integrar e supervisionar a atuação das Secretarias Especializadas Regionais; (Redação dada pela Lei n° 6.670, de 3.01.2006). REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “III – coordenar, articular, integrar e supervisionar a atuação das Secretarias Especializadas;”
 
-“III – coordenar, articular, integrar e supervisionar a atuação das Secretarias Especializadas;”
+REDAÇÃO ORIGINAL: “III – coordenar, articular, integrar e supervisionar a atuação das Secretarias Extraordinárias Regionais;”
 
-“III – coordenar, articular, integrar e supervisionar a atuação das Secretarias Extraordinárias Regionais;”
+IV – orientar a formulação de políticas e diretrizes a serem observadas e executadas pelas Secretarias Especializadas Regionais; (Redação dada pela Lei n° 6.670, de 3.01.2006). REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “IV – orientar a formulação de políticas e diretrizes a serem observadas e executadas pelas Secretarias Especializadas;”
 
-IV – orientar a formulação de políticas e diretrizes a serem observadas e executadas pelas Secretarias Especializadas Regionais; (Redação dada pela Lei n° 6.670, de 3.01.2006).
-
-“IV – orientar a formulação de políticas e diretrizes a serem observadas e executadas pelas Secretarias Especializadas;”
-
-“IV – orientar a formulação de políticas e diretrizes a serem observadas e executadas pelas Secretarias Extraordinárias Regionais;”
+REDAÇÃO ORIGINAL: “IV – orientar a formulação de políticas e diretrizes a serem observadas e executadas pelas Secretarias Extraordinárias Regionais;”
 
 V – adotar e observar as práticas administrativas, os padrões operacionais, os fluxos organizacionais e as tecnologias gerenciais previstos no Modelo de Gestão Celular, seus desenhos, normas e métodos de trabalho;
 
@@ -119,15 +113,13 @@ VI – presidir o Conselho Gestor dos Fundos relacionados com as competências, 
 
 Lei n° 6.670, de 3.01.2006).
 
-“VI – presidir o Conselho Gestor dos Fundos relacionados com as competências, funções, finalidades e objetos das Secretarias Especializadas;”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “VI – presidir o Conselho Gestor dos Fundos relacionados com as competências, funções, finalidades e objetos das Secretarias Especializadas;”
 
-“VI – presidir o conselho Gestor dos Fundos relacionados com as competências, funções, finalidade e objetos das Secretarias Extraordinárias Regionais;”
+REDAÇÃO ORIGINAL: “VI – presidir o conselho Gestor dos Fundos relacionados com as competências, funções, finalidade e objetos das Secretarias Extraordinárias Regionais;”
 
-VII - movimentar créditos orçamentários e ordenar despesas de sua própria Pasta e das Secretarias Especializadas Regionais; (Redação dada pela Lei n° 6.670, de 3.01.2006).
+VII - movimentar créditos orçamentários e ordenar despesas de sua própria Pasta e das Secretarias Especializadas Regionais; (Redação dada pela Lei n° 6.670, de 3.01.2006). REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “VII - movimentar créditos orçamentários e ordenar despesas de sua própria Pasta, das Secretarias Especializadas e dos órgãos componentes de sua Célula;”
 
-“VII - movimentar créditos orçamentários e ordenar despesas de sua própria Pasta, das Secretarias Especializadas e dos órgãos componentes de sua Célula;”
-
-“VII – movimentar créditos orçamentários e ordenar despesas de sua própria pasta e das Secretarias Extraordinárias Regionais sob a sua coordenação;”
+REDAÇÃO ORIGINAL: “VII – movimentar créditos orçamentários e ordenar despesas de sua própria pasta e das Secretarias Extraordinárias Regionais sob a sua coordenação;”
 
 VIII - baixar portarias e outros atos administrativos compatíveis com as atribuições da Secretaria;
 
@@ -139,9 +131,9 @@ XI - desempenhar outras atividades pertinentes aos objetivos e atribuições da 
 
 **Art. 3o** A Secretaria Coordenadora de Articulação Regional terá um cargo de Assessor de Comunicação, provido, em comissão, cujas atribuições estão definidas no artigo 12 desta Lei. (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“Art. 3o A Secretaria Coordenadora de Articulação terá um cargo de Assessor de Comunicação, provido, em comissão, cujas atribuições estão definidas no artigo 12 desta Lei.”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “Art. 3o A Secretaria Coordenadora de Articulação terá um cargo de Assessor de Comunicação, provido, em comissão, cujas atribuições estão definidas no artigo 12 desta Lei.”
 
-“Art. 3° A Secretaria Coordenadora de articulação Regional terá um cargo de Secretário Adjunto e um cargo de Assessor de Comunicação, providos, em comissão, cujas atribuições estão definidas nos artigos 6° e 12 desta Lei, respectivamente.”
+REDAÇÃO ORIGINAL: “Art. 3° A Secretaria Coordenadora de articulação Regional terá um cargo de Secretário Adjunto e um cargo de Assessor de Comunicação, providos, em comissão, cujas atribuições estão definidas nos artigos 6° e 12 desta Lei, respectivamente.”
 
 ### TÍTULO II DA ESTRUTURA E DAS ATRIBUIÇÕES
 
@@ -149,9 +141,9 @@ XI - desempenhar outras atividades pertinentes aos objetivos e atribuições da 
 
 **Art. 4º** A estrutura básica organizacional da Secretaria Coordenadora de Articulação Regional é constituída pelos seguintes órgãos: (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“Art. 4º A estrutura básica organizacional da Secretaria Coordenadora de Articulação é constituída pelos seguintes órgãos:”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “Art. 4º A estrutura básica organizacional da Secretaria Coordenadora de Articulação é constituída pelos seguintes órgãos:”
 
-“Art. 4° A estrutura básica organizacional da Secretaria Coordenadora de Articulação Regional é constituída pelos seguintes órgãos:”
+REDAÇÃO ORIGINAL: “Art. 4° A estrutura básica organizacional da Secretaria Coordenadora de Articulação Regional é constituída pelos seguintes órgãos:”
 
 I - Órgão de Direção Superior:
 
@@ -159,7 +151,7 @@ a ) Gabinete do Secretário, integrado por:
 
 1. Subsecretário; (Redação dada pela Lei n° 6.426, de 14.12.2006).
 
-“1.Secretário Adjunto;”
+REDAÇÃO ORIGINAL: “1.Secretário Adjunto;”
 
 2. Diretoria Especial de Formulação de Políticas;
 
@@ -187,7 +179,7 @@ III – Órgão de Execução:
 
 a) Secretarias Especializadas Regionais, integradas por: (Redação dada pela Lei n° 6.426, de 14.12.2006).
 
-“a) Secretaria Extraordinárias Regionais, integradas por:”
+REDAÇÃO ORIGINAL: “a) Secretaria Extraordinárias Regionais, integradas por:”
 
 1. Coordenadoria Regional;
 
@@ -225,25 +217,23 @@ REDAÇÃO ACRESCENTADA PELA LEI N° 6.426, DE 17.12.2003: “1.Divisão de Apoio
 
 **Art. 5º** Ao Gabinete do Secretário, órgão de direção superior da Secretaria Coordenadora de Articulação Regional, compete assistir ao titular da Pasta na prática de atos de gestão e na execução das demais atividades de sua esfera de competência. (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“Art. 5º Ao Gabinete do Secretário, órgão de direção superior da Secretaria Coordenadora de Articulação, compete assistir ao titular da Pasta na prática de atos de gestão e na execução das demais atividades de sua esfera de competência.”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “Art. 5º Ao Gabinete do Secretário, órgão de direção superior da Secretaria Coordenadora de Articulação, compete assistir ao titular da Pasta na prática de atos de gestão e na execução das demais atividades de sua esfera de competência.”
 
-“Art. 5° Ao Gabinete do Secretário, órgão de direção superior da Secretaria Coordenadoria de Articulação Regional, compete assistir ao titular da pasta na prática de atos de gestão e na execução das demais atividades de sua esfera de competência.”
+REDAÇÃO ORIGINAL: “Art. 5° Ao Gabinete do Secretário, órgão de direção superior da Secretaria Coordenadoria de Articulação Regional, compete assistir ao titular da pasta na prática de atos de gestão e na execução das demais atividades de sua esfera de competência.”
 
-###### Subseção I Do Subsecretário (Redação dada pela Lei n° 6.426, de 14.12.2006).
-
-“Subseção I Do Secretário Adjunto”
+###### Subseção I Do Subsecretário (Redação dada pela Lei n° 6.426, de 14.12.2006). REDAÇÃO ORIGINAL: “Subseção I Do Secretário Adjunto”
 
 **Art. 6º** Compete ao Subsecretário auxiliar direta e imediatamente o titular da Pasta no desempenho de suas atribuições, cumprindo substituí-lo em suas faltas ou impedimentos, e desempenhar outras atribuições, mediante expressa delegação de competência. (Redação dada pela Lei n° 6.426, de 14.12.2006).
 
-“Art. 6° Compete ao Secretário Adjunto auxiliar direta e imediatamente o titular da Pasta no desempenho de suas atribuições, cumprido substitui-lo em suas faltas ou impedimentos e desempenhar outras atribuições, mediante expressa delegação de competência.”
+REDAÇÃO ORIGINAL: “Art. 6° Compete ao Secretário Adjunto auxiliar direta e imediatamente o titular da Pasta no desempenho de suas atribuições, cumprido substitui-lo em suas faltas ou impedimentos e desempenhar outras atribuições, mediante expressa delegação de competência.”
 
 ###### Subseção II Da Diretoria Especial de Formulação de Políticas
 
 **Art. 7º** À Diretoria Especial de Formulação de Políticas compete formular as políticas e diretrizes a serem observadas e executadas pelas Secretarias Especializadas Regionais. (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“Art. 7º À Diretoria Especial de Formulação de Políticas compete formular as políticas e diretrizes a serem observadas e executadas pelas Secretarias Especializadas.”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “Art. 7º À Diretoria Especial de Formulação de Políticas compete formular as políticas e diretrizes a serem observadas e executadas pelas Secretarias Especializadas.”
 
-“Art. 7° Á Diretoria Especial de Formulação de Políticas compete formular as políticas e diretrizes a serem observadas e executadas pelas Secretarias Extraordinárias Regionais.”
+REDAÇÃO ORIGINAL: “Art. 7° Á Diretoria Especial de Formulação de Políticas compete formular as políticas e diretrizes a serem observadas e executadas pelas Secretarias Extraordinárias Regionais.”
 
 ###### Subseção III Da Assessoria de Gestão Celular
 
@@ -281,11 +271,13 @@ REDAÇÃO ACRESCENTADA PELA LEI N° 6.426, DE 17.12.2003: “1.Divisão de Apoio
 
 ##### Seção III Das Secretarias Especializadas Regionais (Redação dada pela Lei n° 6.426, de 14.12.2006).
 
+REDAÇÃO ORIGINAL:
+
 “Seção III Das Secretarias Extraordinárias Regionais”
 
 **Art. 14.** São finalidades, competências e funções específicas das Secretarias Especializadas Regionais: (Redação dada pela Lei n° 6.426, de 17.12.2003).
 
-“Art. 14 São finalidades, competências e funções específicas das Secretarias Extraordinárias Regionais:”
+REDAÇÃO ORIGINAL: “Art. 14 São finalidades, competências e funções específicas das Secretarias Extraordinárias Regionais:”
 
 I – o acompanhamento, a informação e a facilitação do processo de descentralização e regionalização das ações da administração estadual – direta, indireta e fundacional, sob os aspectos geo-temático-setoriais, nos municípios de sua área de abrangência;
 
@@ -303,35 +295,35 @@ b) de ações a cargo das Secretarias de Estado e dos órgãos da administraçã
 
 **Art. 15.** As Secretarias Especializadas Regionais, coordenadas pela Secretaria Coordenadora de Articulação Regional, são as seguintes: (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“Art. 15. As Secretarias Especializadas Regionais, coordenadas pela Secretaria Coordenadora de Articulação, são as seguintes:”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “Art. 15. As Secretarias Especializadas Regionais, coordenadas pela Secretaria Coordenadora de Articulação, são as seguintes:”
 
-“Art. 15 As Secretarias Extraordinárias Regionais, coordenadas pela Secretaria Coodenadora de Articulação Regional, são as seguintes:”
+REDAÇÃO ORIGINAL: “Art. 15 As Secretarias Extraordinárias Regionais, coordenadas pela Secretaria Coodenadora de Articulação Regional, são as seguintes:”
 
 I – Secretaria Especializada Regional Metropolitana, com sede no município de Maceió e área de atuação nos municípios relacionados no anexo I.1 a que se refere o art. 23 da
 
 Lei Delegada nº 1, de 2003; (Redação dada pela Lei n° 6.426, de 17.12.2003).
 
-“I – Secretaria Extraordinária Regional Metropolitana, com sede no município de Maceió e área de atuação nos municípios relacionados no anexo VII.1 a que se refere o art.23 da Lei Delegada n° 1, de 2003;”
+REDAÇÃO ORIGINAL: “I – Secretaria Extraordinária Regional Metropolitana, com sede no município de Maceió e área de atuação nos municípios relacionados no anexo VII.1 a que se refere o art.23 da Lei Delegada n° 1, de 2003;”
 
 II – Secretaria Especializada Regional Norte, com sede no município de União dos Palmares e área de atuação nos municípios relacionados no anexo I.2 a que se refere o art. 23 da Lei Delegada nº 1, de 2003; (Redação dada pela Lei n° 6.426, de 17.12.2003).
 
-“II – Secretaria Extraordinária Regional Norte, com sede no município de União dos Palmares e área de atuação nos municípios relacionados no anexo VII.2 a que se refere o art. 23 da Lei Delegada n°1, de 2003.”
+REDAÇÃO ORIGINAL: “II – Secretaria Extraordinária Regional Norte, com sede no município de União dos Palmares e área de atuação nos municípios relacionados no anexo VII.2 a que se refere o art. 23 da Lei Delegada n°1, de 2003.”
 
 III – Secretaria Especializada Regional Centro, com sede no município de São Miguel dos Campos e área de atuação nos municípios relacionados no anexo I.3 a que se refere o art. 23 da Lei Delegada nº 1, de 2003; (Redação dada pela Lei n° 6.426, de 17.12.2003).
 
-“III – Secretaria Extraordinária Regional Centro, com sede no município de São Miguel dos Campos e área de atuação nos municípios relacionados no anexo VII.3 a que se refere o art.23 da lei n°1, 2003.”
+REDAÇÃO ORIGINAL: “III – Secretaria Extraordinária Regional Centro, com sede no município de São Miguel dos Campos e área de atuação nos municípios relacionados no anexo VII.3 a que se refere o art.23 da lei n°1, 2003.”
 
 IV – Secretaria Especializada Regional Agreste e Baixo São Francisco, com sede no município de Arapiraca e área de atuação nos municípios relacionados no anexo I.4 a que se refere o art. 23 da Lei Delegada nº 1, de 2003; e (Redação dada pela Lei n° 6.426, de 17.12.2003).
 
-“IV – Secretaria Extraordinária Regional Agreste e Baixo São Francisco, com sede no município de Arapiraca e área de atuação nos municípios relacionados no anexo VII.4 a que se refere o art.23 da Lei Delegada n° 1, de 2003; e”
+REDAÇÃO ORIGINAL: “IV – Secretaria Extraordinária Regional Agreste e Baixo São Francisco, com sede no município de Arapiraca e área de atuação nos municípios relacionados no anexo VII.4 a que se refere o art.23 da Lei Delegada n° 1, de 2003; e”
 
 V – Secretaria Especializada Regional Sertão, com sede no município de Santana do Ipanema e área de atuação nos municípios relacionados no anexo I.5 a que se refere o art. 23 da Lei Delegada nº 1, de 2003. (Redação dada pela Lei n° 6.426, de 17.12.2003).
 
-“V – Secretaria Extraordinária Regional Sertão, com sede município de Santana do Ipanema e área de atuação nos municípios relacionados no anexo VII.5 a que se refere o art. 23 da Lei Delegada n° 1, de 2003.”
+REDAÇÃO ORIGINAL: “V – Secretaria Extraordinária Regional Sertão, com sede município de Santana do Ipanema e área de atuação nos municípios relacionados no anexo VII.5 a que se refere o art. 23 da Lei Delegada n° 1, de 2003.”
 
 **Art. 16.** Cada Região Administrativa contará com um Secretário Especializado Regional, nomeado, em comissão, pelo Governador do Estado, competindo-lhe auxiliar o Secretário Coordenador da Célula nos assuntos relacionados a sua área de atuação. (Redação dada pela Lei n° 6.426, de 17.12.2003).
 
-“Art. 16. Cada Região Administrativa contará com um Secretário Extraordinário Regional, nomeado, em comissão, pelo Governador do Estado, competindo-lhe auxiliar o Secretário Coordenador da Célula nos assuntos relacionados a sua área de atuação.”
+REDAÇÃO ORIGINAL: “Art. 16. Cada Região Administrativa contará com um Secretário Extraordinário Regional, nomeado, em comissão, pelo Governador do Estado, competindo-lhe auxiliar o Secretário Coordenador da Célula nos assuntos relacionados a sua área de atuação.”
 
 ###### Subseção I Das Coordenadorias Regionais
 
@@ -341,15 +333,15 @@ V – Secretaria Especializada Regional Sertão, com sede no município de Santa
 
 **Art. 18.** À Assessoria de Coordenação compete prestar assessoramento direto ao Secretário Especializado Regional, cumprindo-lhe desenvolver análise de estudos e pesquisas, além de desempenhar outras atribuições que lhe forem determinadas pelo Secretário Coordenador de Articulação Regional e pelo Secretário Especializado Regional a que estiver subordinada. (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“Art. 18. À Assessoria de Coordenação compete prestar assessoramento especializado ao Secretário Especializado Regional, cumprindo-lhe desenvolver análise de estudos e pesquisas, além de desempenhar outras atribuições que lhe forem determinadas pelo Secretário Coordenador de Articulação e pelo Secretário Especializado Regional a que estiver subordinada.”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “Art. 18. À Assessoria de Coordenação compete prestar assessoramento especializado ao Secretário Especializado Regional, cumprindo-lhe desenvolver análise de estudos e pesquisas, além de desempenhar outras atribuições que lhe forem determinadas pelo Secretário Coordenador de Articulação e pelo Secretário Especializado Regional a que estiver subordinada.”
 
-“Art. 18. Á Assessoria de Coordenação compete prestar assessoramento especializado ao Secretário Extraordinário Regional, cumprindo-lhe desenvolver análise de estudos e pesquisas, além de desempenhar outras atribuições que lhe forem determinadas pelo Secretário de Articulação Regional a que estiver subordinada.”
+REDAÇÃO ORIGINAL: “Art. 18. Á Assessoria de Coordenação compete prestar assessoramento especializado ao Secretário Extraordinário Regional, cumprindo-lhe desenvolver análise de estudos e pesquisas, além de desempenhar outras atribuições que lhe forem determinadas pelo Secretário de Articulação Regional a que estiver subordinada.”
 
 ###### Subseção III Da Divisão de Secretaria e Apoio de Coordenação
 
 **Art. 19.** À Divisão de Secretaria e Apoio de Coordenação compete receber, encaminhar e distribuir o expediente da Secretaria Especializada Regional, organizando e mantendo atualizado o arquivo de documentos e correspondências. (Redação dada pela Lei n° 6.426, de 17.12.2003).
 
-“Art. 19. Á Divisão de Secretaria e Apoio de Coordenação compete receber, encaminhar e distribuir o expediente da Secretaria Extraordinária Regional, organizando e mantendo atualizado o arquivo de documentos e correspondências.”
+REDAÇÃO ORIGINAL: “Art. 19. Á Divisão de Secretaria e Apoio de Coordenação compete receber, encaminhar e distribuir o expediente da Secretaria Extraordinária Regional, organizando e mantendo atualizado o arquivo de documentos e correspondências.”
 
 ##### Seção IV (Revogado pela Lei n° 6.670, de 3.01.2006).
 
@@ -417,21 +409,19 @@ IV – levar a arte e a cultura às camadas populares.”
 
 **Art. 20.** Além dos cargos de Secretário Coordenador de Articulação Regional, de Subsecretário, de Superintendente de Movimentos Sociais e de Assessor da Juventude, de que trata a Lei Delegada nº 1, de 2003, ficam criados os demais cargos relacionados no Anexo Único desta Lei. (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“Art. 20. Além dos cargos de Secretário Coordenador de Articulação e de Subsecretário, de que trata a Lei Delegada nº 1, de 2003, ficam criados os demais cargos relacionados no Anexo único desta Lei.”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “Art. 20. Além dos cargos de Secretário Coordenador de Articulação e de Subsecretário, de que trata a Lei Delegada nº 1, de 2003, ficam criados os demais cargos relacionados no Anexo único desta Lei.”
 
-“Art. 20 Além dos cargos e funções previstos na Lei n° 6.191, de 29 de agosto de 2000, e do cargo de Secretário Executivo de Articulação Regional, de que trata a Lei Delegada n°1, de 2003, relacionados no anexo I desta Lei, ficam criados, integrando a estrutura da Secretaria Coordenadora de Articulação Regional, os cargos de provimento em comissão e as funções gratificadas, especificados no anexo II desta Lei.”
+REDAÇÃO ORIGINAL: “Art. 20 Além dos cargos e funções previstos na Lei n° 6.191, de 29 de agosto de 2000, e do cargo de Secretário Executivo de Articulação Regional, de que trata a Lei Delegada n°1, de 2003, relacionados no anexo I desta Lei, ficam criados, integrando a estrutura da Secretaria Coordenadora de Articulação Regional, os cargos de provimento em comissão e as funções gratificadas, especificados no anexo II desta Lei.”
 
-**Art. 21.** O Chefe do Poder Executivo, mediante proposta do Secretário de Articulação Regional, regulamentará esta Lei, no prazo de 180 (cento e oitenta) dias, contados a partir de sua vigência. (Redação dada pela Lei n° 6.670, de 3.01.2006).
+**Art. 21.** O Chefe do Poder Executivo, mediante proposta do Secretário de Articulação Regional, regulamentará esta Lei, no prazo de 180 (cento e oitenta) dias, contados a partir de sua vigência. (Redação dada pela Lei n° 6.670, de 3.01.2006). REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “Art. 21. O Chefe do Poder Executivo, mediante proposta do Secretário de Articulação, regulamentará esta Lei, no prazo de 180 (cento e oitenta) dias, contados a partir de sua vigência.”
 
-“Art. 21. O Chefe do Poder Executivo, mediante proposta do Secretário de Articulação, regulamentará esta Lei, no prazo de 180 (cento e oitenta) dias, contados a partir de sua vigência.”
-
-“Art. 21 O Chefe do Poder Executivo, mediante proposta do Secretário de Articulação Regional, regulamentará esta Lei, no prazo de 180 (cento e oitenta) dias, contado a partir de sua vigência.”
+REDAÇÃO ORIGINAL: “Art. 21 O Chefe do Poder Executivo, mediante proposta do Secretário de Articulação Regional, regulamentará esta Lei, no prazo de 180 (cento e oitenta) dias, contado a partir de sua vigência.”
 
 **Art. 22.** A lotação genérica e específica dos cargos da Secretaria Coordenadora de Articulação Regional será definida por decreto do Poder Executivo mediante proposta do Titular da Pasta, encaminhada à Secretaria Executiva de Administração, Recursos Humanos e Patrimônio, observado o quantitativo geral dos cargos do Quadro do Serviço Civil do Poder Executivo. (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“Art. 22. A lotação genérica dos cargos da Secretaria Coordenadora de Articulação será definida por decreto do Poder Executivo mediante proposta do Titular da Pasta, encaminhada à Secretaria Executiva de Administração, Recursos Humanos e Patrimônio, observado o quantitativo geral dos cargos do Quadro do Serviço Civil do Poder Executivo.”
+REDAÇÃO DADA PELA LEI N° 6.426, DE 14.12.2006: “Art. 22. A lotação genérica dos cargos da Secretaria Coordenadora de Articulação será definida por decreto do Poder Executivo mediante proposta do Titular da Pasta, encaminhada à Secretaria Executiva de Administração, Recursos Humanos e Patrimônio, observado o quantitativo geral dos cargos do Quadro do Serviço Civil do Poder Executivo.”
 
-“Art. 22 A lotação genérica dos cargos da Secretaria Coordenadora de Articulação Regional será definida por decreto de Poder Executivo mediante proposta do titular da pasta, encaminhada à Secretaria Executica de Administração, Recursos Humanos e Patrimônio, observando o quantitativo geral dos cargos do Quadro do Serviço Civil do poder Executivo.”
+REDAÇÃO ORIGINAL: “Art. 22 A lotação genérica dos cargos da Secretaria Coordenadora de Articulação Regional será definida por decreto de Poder Executivo mediante proposta do titular da pasta, encaminhada à Secretaria Executica de Administração, Recursos Humanos e Patrimônio, observando o quantitativo geral dos cargos do Quadro do Serviço Civil do poder Executivo.”
 
 **Art. 23.** As despesas resultantes da aplicação desta Lei correrão à conta dos recursos constantes do Orçamento Geral do Estado para o exercício de 2003, que serão alocados em favor da Secretaria Coordenadora de Articulação Regional através de Lei Ordinária.
 

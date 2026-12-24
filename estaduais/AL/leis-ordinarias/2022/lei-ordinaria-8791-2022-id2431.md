@@ -157,9 +157,7 @@ ACRÉSCIMO Unidade Programa de Natureza da Ação Orçamentária Trabalho despes
 
 **Art. 19.** Ficam alterados os Quadros de Detalhamento de Despesa – QDD, SECRETARIA DE ESTADO DA ASSISTÊNCIA E DESENVOLVIMENTO SOCIAL, para inclusão, e do órgão sob código 11504, para anulação, conforme o seguinte quadro:
 
-ACRÉSCIMO Unidade Ação Programa de Trabalho Natureza da despesa/Fonte Orçamentária 4460 - APOIO À POPULAÇÃO EM SITUAÇÃO DE INSEGURANÇA 15024 ALIMENTAR E NUTRICIONAL E 08.306.0011.4460 3390/500 VULNERABILIDADE SOCIAL NO
-
-Região Valor atual Valor do acréscimo Valor após acréscimo 210 R$ 1.000.000,00 R$ 2.500.000,00 R$ 3.500.000,00 DECRÉSCIMO Unidade Ação Programa de Trabalho Natureza da Despesa/Fonte Orçamentária 2001 - MANUTENÇÃO DAS 11504 04.122.0004.2001 3390/500 ATIVIDADES DO ÓRGÃO Região Valor atual Valor do decréscimo Valor após decréscimo 210 R$ 9.760.000 R$ 2.500.000,00 R$ 7.260.000,00
+ACRÉSCIMO Unidade Ação Programa de Trabalho Natureza da despesa/Fonte Orçamentária 4460 - APOIO À POPULAÇÃO EM SITUAÇÃO DE INSEGURANÇA 15024 ALIMENTAR E NUTRICIONAL E 08.306.0011.4460 3390/500 VULNERABILIDADE SOCIAL NO ESTADO DE ALAGOAS Região Valor atual Valor do acréscimo Valor após acréscimo 210 R$ 1.000.000,00 R$ 2.500.000,00 R$ 3.500.000,00 DECRÉSCIMO Unidade Ação Programa de Trabalho Natureza da Despesa/Fonte Orçamentária 2001 - MANUTENÇÃO DAS 11504 04.122.0004.2001 3390/500 ATIVIDADES DO ÓRGÃO Região Valor atual Valor do decréscimo Valor após decréscimo 210 R$ 9.760.000 R$ 2.500.000,00 R$ 7.260.000,00
 
 **Art. 20.** Ficam alterados os Quadros de Detalhamento de Despesa – QDD, FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE ALAGOAS, para inclusão, e do órgão sob código 11002, para anulação, conforme o seguinte quadro:
 

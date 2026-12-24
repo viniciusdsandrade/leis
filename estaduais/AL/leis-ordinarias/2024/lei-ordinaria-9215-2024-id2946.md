@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 2º** As ações a que se refere esta Lei incluem o planejamento, a execução, o controle e a avaliação de todas as atividades relacionadas à saúde mental dos agentes públicos elencados no artigo anterior, de modo a possibilitar o pleno uso e gozo de seu potencial físico e mental.
 
-**Parágrafo único.** Fica assegurado às organizações sindicais, entidades de classe e associações representativas, legalmente constituídas, o acesso às informações de base epidemiológica referidas no art. 5º, bem como o direito à participação no planejamento, controle e avaliação da política de que trata esta Lei. (Promulgado pelo Presidente da Assembleia
+**Parágrafo único.** Fica assegurado às organizações sindicais, entidades de classe e associações representativas, legalmente constituídas, o acesso às informações de base epidemiológica referidas no art. 5º, bem como o direito à participação no planejamento, controle e avaliação da política de que trata esta Lei. (Promulgado pelo Presidente da Assembleia Legislativa Estadual e publicado no DOE do Poder Legislativo nº 1813 do dia 12.06.2024).
 
 **Art. 3º** As Ações de Saúde Mental dos Agentes de Segurança Pública tem como objetivo assegurar o bem-estar biopsicossocial dos profissionais referidos no art. 1º desta Lei, mediante:
 
@@ -35,7 +35,7 @@ I – ações preventivas, visando à manutenção de sua saúde mental; e
 
 II – assistência integral aos acometidos no transtorno mental, visando à recuperação de sua saúde e de sua reintegração ao quadro funcional da instituição a que pertencer. (Promulgado pelo Presidente da Assembleia Legislativa Estadual e publicado no DOE do Poder Legislativo nº 1813 do dia 12.06.2024).
 
-**Parágrafo único.** Para consecução dos objetivos desta Lei, o Estado de Alagoas garantirá aos profissionais abrangidos por esta Lei o acesso a ações e serviços por meio de ampla divulgação nos portais oficiais, site e outros locais. (Promulgado pelo Presidente da Assembleia
+**Parágrafo único.** Para consecução dos objetivos desta Lei, o Estado de Alagoas garantirá aos profissionais abrangidos por esta Lei o acesso a ações e serviços por meio de ampla divulgação nos portais oficiais, site e outros locais. (Promulgado pelo Presidente da Assembleia Legislativa Estadual e publicado no DOE do Poder Legislativo nº 1813 do dia 12.06.2024).
 
 **Art. 4º** O Estado, por meio de seus órgãos competentes e do Sistema Único de Saúde – SUS, através da rede de atenção em saúde mental e da rede conveniada poderá adotar e desenvolver ações e programas de educação, promoção, prevenção, tratamento e reabilitação dos agentes públicos acometidos de transtornos mentais, com ênfase na organização e manutenção da rede de serviços e cuidados assistenciais destinados a este fim especifico, na perspectiva de possibilitar o seu retorno ao convívio social, observadas, ainda, as seguintes diretrizes e princípios: (Promulgado pelo Presidente da Assembleia Legislativa Estadual e publicado no DOE do Poder Legislativo nº 1813 do dia 12.06.2024).
 

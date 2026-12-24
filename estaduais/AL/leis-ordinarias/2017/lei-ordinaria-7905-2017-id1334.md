@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 7.905, de 24 de julho de 2017
 
+LEI Nº 7.905, DE 24 DE JULHO DE 2017.
+
 CRIA O JUIZADO ESPECIAL CRIMINAL E DO TORCEDOR DA CAPITAL, E ADOTA PROVIDÊNCIAS CORRELATAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:

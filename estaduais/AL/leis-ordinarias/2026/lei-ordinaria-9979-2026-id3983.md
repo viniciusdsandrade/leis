@@ -31,6 +31,8 @@ IV – Cargo: é o encargo administrativo previsto na legislação da Corporaç�
 
 V – Função: é o exercício do cargo, através do conjunto de direitos, obrigações e atribuições do militar estadual em sua atividade profissional específica;
 
+(...)” (NR)
+
 II – o art. 3º:
 
 “Art. 3º Os oficiais de carreira serão distribuídos nos seguintes Quadros:
@@ -77,6 +79,8 @@ e) 1º Tenente PM – 150 (cento e cinquenta); e
 
 f) 2º Tenente PM – 150 (cento e cinquenta).
 
+(...)” (NR)
+
 VI – o caput, o inciso I e os §§ 1º e 2º do art. 7º:
 
 “Art. 7º Os Quadros de Oficiais Especialistas e Músicos previstos no art. 4º desta Lei possuirão a seguinte composição:
@@ -116,6 +120,8 @@ d) 3º Sargento – 1.840 (mil oitocentos e quarenta);
 e) Cabo – 2.400 (dois mil e quatrocentos); e
 
 f) Soldado – 5.000 (cinco mil).
+
+(...)” (NR)
 
 VIII – o art. 11:
 

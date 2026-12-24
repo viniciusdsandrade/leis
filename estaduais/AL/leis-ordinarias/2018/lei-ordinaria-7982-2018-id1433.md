@@ -37,9 +37,9 @@ V – promover a aproximação e a solidariedade entre os corpos discente, docen
 
 VI – assistir os estudantes carentes de recursos.
 
-**Art. 3º** Aos estudantes de ensino médio, de estabelecimentos públicos e privados, fica assegurada a organização livre de Grêmios Estudantis como entidades autônomas e
+**Art. 3º** Aos estudantes de ensino médio, de estabelecimentos públicos e privados, fica assegurada a organização livre de Grêmios Estudantis como entidades autônomas e democráticas, para representar os interesses e expressar os pleitos dos alunos.
 
-**Art. 4º** Aos estudantes universitários de estabelecimento público e privado fica assegurada a organização livre de Diretórios Centrais Estudantis como entidades autônomas e
+**Art. 4º** Aos estudantes universitários de estabelecimento público e privado fica assegurada a organização livre de Diretórios Centrais Estudantis como entidades autônomas e democráticas, para representar os interesses e expressar os pleitos dos alunos.
 
 **Parágrafo único.** São órgãos de representação dos estudantes de estabelecimentos de nível superior:
 

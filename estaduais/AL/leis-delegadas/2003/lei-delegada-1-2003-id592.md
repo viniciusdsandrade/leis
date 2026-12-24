@@ -57,13 +57,13 @@ III – Secretarias de Estado – Designação genérica para os órgãos da adm
 
 políticas e diretrizes e fornecedoras de bens, produtos e serviços ao cidadão); c) Órgãos de Assessoramento Imediato ao Governo ou instituições atípicas, com o mesmo nível e prerrogativas; (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“III - Secretarias de Estado – Designação genérica para os órgãos da administração direta diretamente ligados ao Governador do Estado, que se apresentam sob as seguintes denominações: a) Secretarias Coordenadoras de Células de Gestão (Formuladoras de Políticas Públicas e Diretrizes); b) Secretarias Executivas (Executoras de políticas e diretrizes e fornecedoras de bens, produtos e serviços ao cidadão); c) Secretarias Extraordinárias; d) Órgãos de Assessoramento Imediato ao Governo ou instituições atípicas, com o mesmo nível e prerrogativas;”
+REDAÇÃO ORIGINAL: “III - Secretarias de Estado – Designação genérica para os órgãos da administração direta diretamente ligados ao Governador do Estado, que se apresentam sob as seguintes denominações: a) Secretarias Coordenadoras de Células de Gestão (Formuladoras de Políticas Públicas e Diretrizes); b) Secretarias Executivas (Executoras de políticas e diretrizes e fornecedoras de bens, produtos e serviços ao cidadão); c) Secretarias Extraordinárias; d) Órgãos de Assessoramento Imediato ao Governo ou instituições atípicas, com o mesmo nível e prerrogativas;”
 
 IV – Secretários de Estado – Denominação genérica para os titulares das Secretarias de Estado, em quaisquer de suas denominações, do mesmo padrão remuneratório, elencados no inciso anterior, inclusive para os efeitos previstos no art. 77, I da Constituição Estadual;
 
 V – Órgãos da administração direta - Secretarias Coordenadoras de Células de Gestão, Secretarias Executivas, Secretarias Especializadas, Órgãos de Assessoramento Imediato ao Governo, órgãos e instituições atípicos, especiais, centralizados ou a eles equiparados, com suas divisões internas, assim como unidades administrativas setoriais desconcentradas, não dotados de personalidade jurídica; (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“V - Órgãos da administração direta - Secretarias Coordenadoras de Células de Gestão, Secretarias Executivas, Órgãos de Assessoramento Imediato ao Governo, órgãos e instituições atípicos, especiais, centralizados ou a eles equiparados, com suas divisões internas, assim como unidades administrativas setoriais desconcentradas, não dotados de personalidade jurídica de direito público;”
+REDAÇÃO ORIGINAL: “V - Órgãos da administração direta - Secretarias Coordenadoras de Células de Gestão, Secretarias Executivas, Órgãos de Assessoramento Imediato ao Governo, órgãos e instituições atípicos, especiais, centralizados ou a eles equiparados, com suas divisões internas, assim como unidades administrativas setoriais desconcentradas, não dotados de personalidade jurídica de direito público;”
 
 VI – Núcleos Setoriais – Grupos de composição, deliberação e operacionalização de natureza colegiada, gestores de atividades e serviços integrantes da estrutura de Secretarias de Estado;
 
@@ -121,7 +121,7 @@ VI – otimizar o tempo de interlocução do Governador, reduzindo seus encargos
 
 **Art. 7.º** Cada Célula de Gestão, através da respectiva Secretaria Coordenadora, terá a missão precípua de articular e compatibilizar a atuação das Secretarias Executivas, Secretarias Especializadas e demais Órgãos e Entidades que dela fazem parte integrante, conectando e harmonizando suas interfaces, que atuarão de forma conjunta e sob responsabilidade solidária de seus membros pelos processos de trabalho e resultados finais. (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 7º Cada Célula de Gestão, através da respectiva Secretaria Coordenadora, terá a missão precípua de articular e compatibilizar a atuação das Secretarias Executivas e demais Órgãos e Entidades que dela fazem parte integrante, conectando e harmonizando suas interfaces, que atuarão de forma conjunta e sob responsabilidade solidária de seus membros pelos processos de trabalho e resultados finais.”
+REDAÇÃO ORIGINAL: “Art. 7º Cada Célula de Gestão, através da respectiva Secretaria Coordenadora, terá a missão precípua de articular e compatibilizar a atuação das Secretarias Executivas e demais Órgãos e Entidades que dela fazem parte integrante, conectando e harmonizando suas interfaces, que atuarão de forma conjunta e sob responsabilidade solidária de seus membros pelos processos de trabalho e resultados finais.”
 
 **§ 1º** Cada Célula de Gestão será coordenada, individualmente, pela respectiva Secretaria Coordenadora de Célula, na pessoa de seu titular ou, na ausência deste, de seu substituto.
 
@@ -131,7 +131,7 @@ I – pela missão institucional de coordenação e articulação que as Secreta
 
 II – pela assinatura conjunta ou solidária de seus titulares nos atos administrativos- financeiros complexos, no que couber; (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“§ 2º A interconexão funcional entre o Secretário Coordenador de Célula de Gestão, o Secretário Executivo e os titulares dos demais órgãos e entidades que a integram caracteriza-se por dois fatores:
+REDAÇÃO ORIGINAL: “§ 2º A interconexão funcional entre o Secretário Coordenador de Célula de Gestão, o Secretário Executivo e os titulares dos demais órgãos e entidades que a integram caracteriza-se por dois fatores:
 
 I - pela missão institucional de Coordenação e Articulação que as Secretarias Coordenadoras de Células de Gestão têm em relação às Secretarias Executivas afins e demais órgãos e entidades que a compõem; e
 
@@ -143,7 +143,7 @@ I – articulação, integração e conectividade dos diversos órgãos e entida
 
 II – coordenação das ações intersetoriais de governo na esfera administrativa, compatibilizando e otimizando as atividades, funções, planos, programas, projetos e recursos das Secretarias Executivas, Secretarias Especializadas, seus órgãos, divisões, Autarquias, Fundações, Sociedades de Economia Mista e Empresas Públicas, existentes ou que venham a ser criadas; (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“II - coordenação das ações intersetoriais de governo na esfera administrativa, compatibilizando e otimizando as atividades, funções, planos, programas, projetos e recursos das Secretarias Executivas, seus órgãos, divisões, Autarquias, Fundações, Sociedades de Economia Mista e Empresas Públicas, existentes ou que venham a ser criadas;”
+REDAÇÃO ORIGINAL: “II - coordenação das ações intersetoriais de governo na esfera administrativa, compatibilizando e otimizando as atividades, funções, planos, programas, projetos e recursos das Secretarias Executivas, seus órgãos, divisões, Autarquias, Fundações, Sociedades de Economia Mista e Empresas Públicas, existentes ou que venham a ser criadas;”
 
 III – articulação permanente dos órgãos e entidades estaduais, notadamente na definição e execução de atividades, planos, programas, projetos e ações multissetoriais; e
 
@@ -199,7 +199,7 @@ b) demais órgãos da administração direta componentes da Secretaria Coordenad
 
 c) entidades da administração indireta e fundacional vinculadas à Secretaria Coordenadora da Célula ou a cada uma das Secretarias Executivas ou Especializadas que a integram; (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“a) Secretarias Executivas, Extraordinárias ou órgãos equivalentes, com suas divisões internas;
+REDAÇÃO ORIGINAL: “a) Secretarias Executivas, Extraordinárias ou órgãos equivalentes, com suas divisões internas;
 
 b) demais órgãos da administração direta componentes da Secretaria Coordenadora da Célula ou de cada uma das Secretarias Executivas que a integram, com suas divisões internas;
 
@@ -211,7 +211,7 @@ a) Núcleo da Secretaria Geral de Governo; (Redação dada pela Lei n° 6.422, d
 
 b) Núcleo da Secretaria Coordenadora de Articulação; (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“a)Núcleo da Secretaria Coordenadora de Articulação Governamental; b)Núcleo da Secretaria Coordenadora de Articulação Regional;”
+REDAÇÃO ORIGINAL: “a)Núcleo da Secretaria Coordenadora de Articulação Governamental; b)Núcleo da Secretaria Coordenadora de Articulação Regional;”
 
 c) Núcleo da Procuradoria Geral do Estado;
 
@@ -231,15 +231,15 @@ I – diretamente - pelos titulares das Secretarias de Estado, titulares de órg
 
 II – indiretamente – pelos titulares das Autarquias, Fundações, Sociedades de Economia Mista e Empresas Públicas, vinculadas às respectivas Secretarias Coordenadoras de Células de Gestão ou às Secretarias Executivas ou Especializadas. (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“II - indiretamente - pelas titulares das Autarquias, Fundações e Sociedades de Economia Mista, vinculadas às respectivas Secretarias Coordenadoras de Células de Gestão ou às Secretarias Executivas.”
+REDAÇÃO ORIGINAL: “II - indiretamente - pelas titulares das Autarquias, Fundações e Sociedades de Economia Mista, vinculadas às respectivas Secretarias Coordenadoras de Células de Gestão ou às Secretarias Executivas.”
 
 **Art. 15.** (Revogado pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 15. Os órgãos constantes das alíneas “a” usque “g” do inciso I do art. 5.º da Lei 6.145, de 13 de janeiro 2000, integrantes da Governadoria, são transformados, reposicionados na estrutura e redenominados na forma do Anexo I.”
+REDAÇÃO ORIGINAL: “Art. 15. Os órgãos constantes das alíneas “a” usque “g” do inciso I do art. 5.º da Lei 6.145, de 13 de janeiro 2000, integrantes da Governadoria, são transformados, reposicionados na estrutura e redenominados na forma do Anexo I.”
 
 **Parágrafo único.** (Revogado pela Lei n° 6.422, de 17.12.2003).
 
-“Parágrafo único. Fica mantida a estrutura do Gabinete do Vice-Governador do Estado, prevista na Lei nº 6.312, de 30 de abril de 2002, e nos demais dispositivos legais concernentes, com as alterações estabelecidas nesta Lei (Anexo I, retro).”
+REDAÇÃO ORIGINAL: “Parágrafo único. Fica mantida a estrutura do Gabinete do Vice-Governador do Estado, prevista na Lei nº 6.312, de 30 de abril de 2002, e nos demais dispositivos legais concernentes, com as alterações estabelecidas nesta Lei (Anexo I, retro).”
 
 #### CAPÍTULO IV DA ADMINISTRAÇÃO ESTADUAL
 
@@ -265,7 +265,7 @@ d) fundações instituídas pelo Poder Público ou de cujos recursos financeiros
 
 REDAÇÃO DADA PELA LEI N° 6.422, DE 17.12.2003: “Art. 18. A Governadoria é integrada pelos seguintes Órgãos de Assessoramento Imediato ao Governo: “
 
-“Art. 18. A Governadoria é integrada pelos seguintes Órgãos de Assessoramento Imediato ao Governo do Estado (Anexo II):”
+REDAÇÃO ORIGINAL: “Art. 18. A Governadoria é integrada pelos seguintes Órgãos de Assessoramento Imediato ao Governo do Estado (Anexo II):”
 
 I - Controladoria Geral do Estado;
 
@@ -285,7 +285,7 @@ VIII – Secretaria de Política e Gestão Colegiada; (Redação dada pela Lei n
 
 REDAÇÃO DADA PELA LEI 6.422, DE 17.12.2003: “VIII - Assessoria de Articulação de Gestão Colegiada, incumbida de articular Conselhos e outros colegiados deliberativos;”
 
-“VIII - Assessoria de Articulação Colegiada, incumbida de articular Conselhos e outros colegiados deliberativos; e”
+REDAÇÃO ORIGINAL: “VIII - Assessoria de Articulação Colegiada, incumbida de articular Conselhos e outros colegiados deliberativos; e”
 
 IX – Secretaria Geral de Governo; (Redação dada pela Lei n° 6.669, de 3.01.2006).
 
@@ -319,7 +319,7 @@ II – Secretaria Coordenadora de Planejamento, Gestão e Finanças; (Redação 
 
 III – Secretaria Coordenadora de Desenvolvimento Humano; (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 19. São instituídas, por transformação de outros órgãos pré-existentes, e assim redenominadas, as seguintes Secretarias Coordenadoras de Células de Gestão (Anexo III):
+REDAÇÃO ORIGINAL: “Art. 19. São instituídas, por transformação de outros órgãos pré-existentes, e assim redenominadas, as seguintes Secretarias Coordenadoras de Células de Gestão (Anexo III):
 
 I - Secretaria Coordenadora de Articulação Governamental;
 
@@ -349,7 +349,7 @@ V – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
 VI – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 20. São criadas as seguintes Secretarias Coordenadoras de Células de Gestão (Anexo IV):
+REDAÇÃO ORIGINAL: “Art. 20. São criadas as seguintes Secretarias Coordenadoras de Células de Gestão (Anexo IV):
 
 I - Secretaria Coordenadora de Articulação Regional;
 
@@ -367,7 +367,7 @@ VI - Secretaria Coordenadora de Desenvolvimento Econômico.”
 
 (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-”Seção III Das Secretarias Executivas”
+REDAÇÃO ORIGINAL: ”Seção III Das Secretarias Executivas”
 
 **Art. 21.** São Secretarias Executivas ligadas às Secretarias Coordenadoras de Célula de Gestão: (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
@@ -403,7 +403,7 @@ XIV – Secretaria Executiva de Esporte e Lazer; e (Redação dada pela Lei n° 
 
 XV – Secretaria Executiva de Administração do Sistema Penitenciário. (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 21. São instituídas, por transformação de outros órgãos pré-existentes, e assim redenominadas, as seguintes Secretarias Executivas, ligadas às Secretarias Coordenadoras de Células de Gestão (Anexo V):
+REDAÇÃO ORIGINAL: “Art. 21. São instituídas, por transformação de outros órgãos pré-existentes, e assim redenominadas, as seguintes Secretarias Executivas, ligadas às Secretarias Coordenadoras de Células de Gestão (Anexo V):
 
 I - Secretaria Executiva da Mulher;
 
@@ -445,7 +445,7 @@ Lei n° 6.422, de 17.12.2003).
 
 III – Secretaria Especializada Regional Metropolitana; (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 22. São criadas as seguintes Secretarias Executivas (Anexo VI):
+REDAÇÃO ORIGINAL: “Art. 22. São criadas as seguintes Secretarias Executivas (Anexo VI):
 
 I - Secretaria Executiva de Articulação Externa;
 
@@ -495,7 +495,7 @@ V – Secretaria Especializada Regional Sertão (Sub-anexo I-5). (Redação dada
 
 Lei n° 6.422, de 17.12.2003).
 
-“Art. 23. Com a finalidade de informar e facilitar o processo de descentralização e regionalização das ações da administração estadual, sob os aspectos geo-temático-setoriais, ficam criadas 5 (cinco) Secretarias Extraordinárias Regionais (Anexo VII), coordenadas pela Secretaria Coordenadora de Articulação Regional, com atuação na área de abrangência dos municípios das respectivas regiões, relacionados em cada um dos seguintes Sub-anexos:
+REDAÇÃO ORIGINAL: “Art. 23. Com a finalidade de informar e facilitar o processo de descentralização e regionalização das ações da administração estadual, sob os aspectos geo-temático-setoriais, ficam criadas 5 (cinco) Secretarias Extraordinárias Regionais (Anexo VII), coordenadas pela Secretaria Coordenadora de Articulação Regional, com atuação na área de abrangência dos municípios das respectivas regiões, relacionados em cada um dos seguintes Sub-anexos:
 
 I - Secretaria Extraordinária Regional Metropolitana (Sub-anexo VII-1);
 
@@ -515,7 +515,7 @@ REDAÇÃO DADA PELA LEI N° 6.422, DE 17.12.2003: “I – Unidade Executora Est
 
 II – Unidade Executora Estadual do Programa de Desenvolvimento do Turismo – PRODETUR, ligada à Secretaria Coordenadora de Desenvolvimento Econômico; (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 24. São transformados, reposicionados na estrutura organizacional e redenominados, os seguintes órgãos, com o mesmo nível e prerrogativas de Secretarias Executivas (Anexo VIII):
+REDAÇÃO ORIGINAL: “Art. 24. São transformados, reposicionados na estrutura organizacional e redenominados, os seguintes órgãos, com o mesmo nível e prerrogativas de Secretarias Executivas (Anexo VIII):
 
 I - Unidade Executora Estadual do Programa de Ajuste Fiscal; e
 
@@ -527,7 +527,7 @@ I – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
 II – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 25. São reposicionados na estrutura os seguintes órgãos e instituições, integrantes de Secretarias Executivas e Coordenadoras de Células de Gestão (Anexo IX):
+REDAÇÃO ORIGINAL: “Art. 25. São reposicionados na estrutura os seguintes órgãos e instituições, integrantes de Secretarias Executivas e Coordenadoras de Células de Gestão (Anexo IX):
 
 I - Escritório de Alagoas em Brasília; e
 
@@ -539,7 +539,7 @@ II - Ouvidoria Geral do Estado.”
 
 REDAÇÃO DADA PELA LEI DELEGADA N° 3, DE 4.02.2003: “Art. 26. Os órgãos da Administração Direta, com suas divisões, e as entidades da Administração Indireta, àqueles vinculadas, são agrupados, conforme sua natureza e afinidade, nas seguintes Células de Gestão, cada uma delas sob a coordenação da correspondente Secretaria Coordenadora (Anexo X, do Anexo Único):”
 
-“Os órgãos da Administração Direta, com suas divisões, e as entidades da Administração Indireta, àqueles vinculadas, são agrupados, conforme sua natureza e afinidade, nas seguintes Células de Gestão, cada uma delas sob a coordenação da correspondente Secretaria Coordenadora (Anexo X):”
+REDAÇÃO ORIGINAL: “Os órgãos da Administração Direta, com suas divisões, e as entidades da Administração Indireta, àqueles vinculadas, são agrupados, conforme sua natureza e afinidade, nas seguintes Células de Gestão, cada uma delas sob a coordenação da correspondente Secretaria Coordenadora (Anexo X):”
 
 I – Células Estratégicas, integradas por: (Redação acrescentada pela Lei Delegada n° 3, de 4.02.2003).
 
@@ -941,7 +941,7 @@ d) Divisão de Secretaria e Apoio;
 
 II - das Secretarias Especializadas Regionais: (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“II - das Secretarias Extraordinárias Regionais:”
+REDAÇÃO ORIGINAL: “II - das Secretarias Extraordinárias Regionais:”
 
 a) Coordenadoria Regional;
 
@@ -955,7 +955,7 @@ I – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
 II – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
-“§ 1º As Secretarias Coordenadoras de Articulação Governamental, de Justiça e Defesa Social, e de Infra-Estrutura:
+REDAÇÃO ORIGINAL: “§ 1º As Secretarias Coordenadoras de Articulação Governamental, de Justiça e Defesa Social, e de Infra-Estrutura:
 
 I - preservam a estrutura padronizada instituída para as Secretarias a que sucederam, pela Lei 6.145, de 2000 e leis específicas; e
 
@@ -965,7 +965,7 @@ II - prescindem da Diretoria Administrativo-Financeira.”
 
 **§ 3º** As Secretarias, órgãos e entidades da administração indireta e fundacional, com representações ou divisões regionais no interior, deverão adequar-se à nova estrutura geoespacial, devendo manter unidades operacionais em cada uma das 5 (cinco) regiões correspondentes à área de atuação de cada uma das Secretarias Especializadas Regionais. (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“§ 3º As Secretarias, órgãos e entidades da administração indireta e fundacional, com representações ou divisões regionais no interior, deverão adequar-se à nova estrutura geo-espacial, devendo manter unidades operacionais em cada uma das 5 (cinco) regiões correspondentes à área de atuação de cada uma das Secretarias Extraordinárias Regionais.”
+REDAÇÃO ORIGINAL: “§ 3º As Secretarias, órgãos e entidades da administração indireta e fundacional, com representações ou divisões regionais no interior, deverão adequar-se à nova estrutura geo-espacial, devendo manter unidades operacionais em cada uma das 5 (cinco) regiões correspondentes à área de atuação de cada uma das Secretarias Extraordinárias Regionais.”
 
 **§ 4º** As estruturas mínimas estabelecidas neste artigo, com o intuito de estabelecer, generalizadamente, um grau previsto de padronização, poderão ser complementadas nas leis específicas de estruturação de cada órgão, de forma a prover as dimensões, peculiaridades e complexidades operacionais de cada Secretaria Coordenadora de Célula ou de cada Secretaria Especializada Regional, dentre as quais as que dizem respeito aos seguintes aspectos: (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
@@ -989,7 +989,7 @@ V – superveniência de novas necessidades, decorrentes do aumento ou da divers
 
 REDAÇÃO DADA PELA LEI N° 6.422, DE 17.12.2003: “Art. 29. No âmbito dos Órgãos de Deliberação Colegiada, os Conselhos e demais órgãos deliberativos deixam de integrar o então Gabinete do Governador e passam a ligar-se à Assessoria de Articulação de Gestão Colegiada, que terá por missão facilitar a interlocução do Governo com esses órgãos, observado o preceito constitucional que dispõe sobre o Conselho de Estado e o Conselho de Política de Recursos Humanos como órgãos superiores de consulta do Governador.”
 
-“Art. 29. No âmbito dos Órgãos de Deliberação Colegiada, os Conselhos e demais órgãos deliberativos deixam de integrar o então Gabinete do Governador e passam a ligar-se à Assessoria de Articulação Colegiada, que terá por missão facilitar a interlocução do Governo com esses órgãos, observado o preceito constitucional que dispõe sobre o Conselho de Estado e o Conselho de Política de Recursos Humanos como órgãos superiores de consulta do Governador (Anexos I e II, retro).”
+REDAÇÃO ORIGINAL: “Art. 29. No âmbito dos Órgãos de Deliberação Colegiada, os Conselhos e demais órgãos deliberativos deixam de integrar o então Gabinete do Governador e passam a ligar-se à Assessoria de Articulação Colegiada, que terá por missão facilitar a interlocução do Governo com esses órgãos, observado o preceito constitucional que dispõe sobre o Conselho de Estado e o Conselho de Política de Recursos Humanos como órgãos superiores de consulta do Governador (Anexos I e II, retro).”
 
 **Art. 30.** No âmbito dos Órgãos de Assessoramento Imediato ao Governo do Estado:
 
@@ -1011,7 +1011,7 @@ d) Defensoria Pública do Estado; (Redação dada pela Lei n° 6.669, de 3.01.20
 
 REDAÇÃO DADA PELA LEI N° 6.422, DE 17.12.2003: “d) Defensoria Pública do Estado; e”
 
-“d) Defensoria Pública do Estado;”
+REDAÇÃO ORIGINAL: “d) Defensoria Pública do Estado;”
 
 e) Ouvidoria Geral do Estado; (Redação acrescentada pela Lei n° 6.422, de 17.12.2003).
 
@@ -1027,11 +1027,11 @@ b) Secretaria de Política e Gestão Colegiada. (Redação dada pela Lei n° 6.6
 
 REDAÇÃO DADA PELA LEI N° 6.422, DE 17.12.2003: “b) Assessoria de Articulação de Gestão Colegiada.”
 
-“b) a Assessoria de Articulação Colegiada.”
+REDAÇÃO ORIGINAL: “b) a Assessoria de Articulação Colegiada.”
 
 **§ 1º** A estrutura diretiva da Controladoria é composta das seguintes Diretorias: (Redação dada pela Lei n° 6.669, de 3.01.2006).
 
-“Parágrafo único. A estrutura diretiva da Controladoria é composta das seguintes Diretorias:”
+REDAÇÃO ORIGINAL: “Parágrafo único. A estrutura diretiva da Controladoria é composta das seguintes Diretorias:”
 
 I – Diretoria de Controle Financeiro (Ordenação, Liquidação e Autorização de Pagamento);
 
@@ -1045,23 +1045,23 @@ III – Diretoria de Auditagem.
 
 REDAÇÃO DADA PELA LEI 6.422, DE 17.12.2003: “Art. 31. No âmbito da Célula de Articulação:”
 
-“Art. 31. No âmbito da Célula de Articulação Governamental:”
+REDAÇÃO ORIGINAL: “Art. 31. No âmbito da Célula de Articulação Governamental:”
 
 I – (Revogado pela Lei n° 6.669, de 3.01.2006).
 
-“I - são criadas as seguintes Superintendências com as atribuições de gerenciamento de programas e ações especiais:”
+REDAÇÃO ORIGINAL: “I - são criadas as seguintes Superintendências com as atribuições de gerenciamento de programas e ações especiais:”
 
 a) (Revogada pela Lei n° 6.669, de 3.01.2006).
 
-“a) Superintendência de Apoio aos Movimentos Sociais;”
+REDAÇÃO ORIGINAL: “a) Superintendência de Apoio aos Movimentos Sociais;”
 
 b) (Revogada pela Lei 6.422, de 17.12.2003).
 
-“b) Superintendência do Cerimonial;
+REDAÇÃO ORIGINAL: “b) Superintendência do Cerimonial;
 
 II – (Revogado pela Lei n° 6.669, de 3.01.2006).
 
-“II - é criado o Núcleo Setorial de Apoio à Juventude.”
+REDAÇÃO ORIGINAL: “II - é criado o Núcleo Setorial de Apoio à Juventude.”
 
 **Art. 32.** Fica criada a Secretaria Executiva de Administração do Sistema Penitenciário, integrante da Célula de Justiça e Defesa Social. (Redação dada pela Lei 6.422, de 17.12.2003).
 
@@ -1069,13 +1069,13 @@ REDAÇÃO DADA PELA LEI DELEGADA N° 18, DE 2.04.2003: “Art. 32. No âmbito da
 
 **Art. 33.** No âmbito da Célula de Planejamento, Gestão e Finanças, a Unidade Executora Estadual do Programa de Ajuste Fiscal, antes integrante da Secretaria Coordenadora de Planejamento, Gestão e Finanças, passa a integrar a estrutura da Secretaria Executiva de Fazenda, com a denominação de Coordenadoria de Ajuste Fiscal. (Redação dada pela Lei n° 6.470, de 22.04.2004).
 
-“Art. 33. No âmbito da Célula de Planejamento, Gestão e Finanças, a Coordenação do Programa de Ajuste Fiscal, antes integrante do Gabinete do Governador, é redenominada Unidade Executora Estadual do Programa de Ajuste Fiscal, passando a integrar a Secretaria Coordenadora de Planejamento, Orçamento e Finanças.”
+REDAÇÃO ORIGINAL: “Art. 33. No âmbito da Célula de Planejamento, Gestão e Finanças, a Coordenação do Programa de Ajuste Fiscal, antes integrante do Gabinete do Governador, é redenominada Unidade Executora Estadual do Programa de Ajuste Fiscal, passando a integrar a Secretaria Coordenadora de Planejamento, Orçamento e Finanças.”
 
 **Art. 34.** No âmbito da Célula de Desenvolvimento Econômico, a unidade setorial de gerenciamento do Programa de Desenvolvimento do Turismo - PRODETUR -, antes integrante da Secretaria de Estado de Planejamento, é redenominada Unidade Executora Estadual do Programa de Desenvolvimento do Turismo - PRODETUR, cujo titular passa a ter o mesmo nível dos Secretários de Estado, passando a integrar a Secretaria Coordenadora de Desenvolvimento Econômico.
 
 **Art. 35.** (Revogado pela Lei Delegada n° 3, de 4.02.2003).
 
-“Art. 35. No âmbito da Célula de Educação e Desenvolvimento Humano, a Diretoria de Teatros de Alagoas – DITEAL, criada pela Lei 6.269, de 21.09.2001, é extinta enquanto “Órgão Especial da Administração Direta”, então dotado de autonomia administrativa, técnica e financeira e antes integrante da então Secretaria de Estado da Cultura, sendo que suas finalidades, competências, funções e patrimônio passam a ser absorvidos pelos seguintes órgãos e entidades:
+REDAÇÃO ORIGINAL: “Art. 35. No âmbito da Célula de Educação e Desenvolvimento Humano, a Diretoria de Teatros de Alagoas – DITEAL, criada pela Lei 6.269, de 21.09.2001, é extinta enquanto “Órgão Especial da Administração Direta”, então dotado de autonomia administrativa, técnica e financeira e antes integrante da então Secretaria de Estado da Cultura, sendo que suas finalidades, competências, funções e patrimônio passam a ser absorvidos pelos seguintes órgãos e entidades:
 
 I - a movimentação de créditos orçamentários, a ordenação de despesas e a movimentação financeira, incluindo a arrecadação de rendas proveniente de bilheterias, de promoções de eventos, de captação e permuta de patrocínios, assim como o controle de borderôs e pagamentos de cachets artísticos - na modalidade e no prazo ajustados, inclusive imediatamente após os espetáculos - despesas com produção, direção e realização de artes cênicas e formação artística, são absorvidos pela Companhia de Empreendimentos, Intermediação e Parcerias de Alagoas - CEPAL, vinculada à Secretaria de Regulação e Controle Social; e
 
@@ -1091,7 +1091,7 @@ b) Superintendência de Equipamentos Culturais.”
 
 I – com natureza autárquica: (Redação dada pela Lei 6.422, de 17.12.2003).
 
-”Art. 36. No âmbito da administração indireta:
+REDAÇÃO ORIGINAL: ”Art. 36. No âmbito da administração indireta:
 
 I - é reposicionada na Estrutura Organizacional, com modificação em sua subordinação, a Loteria Social do Estado de Alagoas – LOTEAL (Anexo XI);”
 
@@ -1153,11 +1153,11 @@ c) (Revogada pela Lei n° 6.785, de 21.12.2006).
 
 REDAÇÃO DADA PELA LEI N°6.422, DE 17.12.2003: “c) a Fundação Universidade Estadual de Alagoas – FUNESA, vinculada à Secretaria Coordenadora de Desenvolvimento Humano;”
 
-“II - têm sua vinculação modificada e/ou são transpostas para outra Secretaria Coordenadora de Célula ou Secretaria Executiva - e assim reposicionados na estrutura organizacional -, mantendo a mesma denominação, as seguintes Autarquias (Anexo XII):” a)Agência Reguladora dos Serviços Públicos do Estado de Alagoas – ARSAL; b)Departamento Estadual de Trânsito de Alagoas – DETRAN/AL; c)Instituto do Meio Ambiente do Estado de Alagoas – IMA/AL;
+REDAÇÃO ORIGINAL: “II - têm sua vinculação modificada e/ou são transpostas para outra Secretaria Coordenadora de Célula ou Secretaria Executiva - e assim reposicionados na estrutura organizacional -, mantendo a mesma denominação, as seguintes Autarquias (Anexo XII):” a)Agência Reguladora dos Serviços Públicos do Estado de Alagoas – ARSAL; b)Departamento Estadual de Trânsito de Alagoas – DETRAN/AL; c)Instituto do Meio Ambiente do Estado de Alagoas – IMA/AL;
 
 III – com natureza de sociedade de economia mista: (Redação dada pela Lei 6.422, de 17.12.2003).
 
-“III - tem sua vinculação modificada, é transposta para Secretaria Coordenadora de Célula e assim reposicionada na estrutura organizacional, mantendo a mesma denominação, a sociedade de economia mista Companhia de Empreendimentos, Intermediação e Parcerias de Alagoas - CEPAL (Anexo XIII);”
+REDAÇÃO ORIGINAL: “III - tem sua vinculação modificada, é transposta para Secretaria Coordenadora de Célula e assim reposicionada na estrutura organizacional, mantendo a mesma denominação, a sociedade de economia mista Companhia de Empreendimentos, Intermediação e Parcerias de Alagoas - CEPAL (Anexo XIII);”
 
 a) o Laboratório Industrial Farmacêutico de Alagoas S.A. - LIFAL, vinculado à Secretaria Coordenadora de Desenvolvimento Econômico; (Redação acrescentada pela Lei n° 6.422, de 17.12.2003).
 
@@ -1201,6 +1201,8 @@ a) (Revogada pela Lei 6.422, de 17.12.2003).
 
 b) (Revogada pela Lei 6.422, de 17.12.2003).
 
+REDAÇÃO ORIGINAL:
+
 IV - é mantida a mesma denominação das entidades a seguir relacionadas, que permanecem vinculadas à Secretaria Coordenadora de Infra-Estrutura, então denominada Secretaria de Estado de Infra-Estrutura: a)Agência Alagoana de Habitação e Urbanismo – AGAHU; b)Departamento de Estradas de Rodagem do Estado de Alagoas – DER/AL;
 
 c) Companhia de Abastecimento D’Água e Saneamento do Estado de Alagoas – CASAL;
@@ -1239,7 +1241,7 @@ f) Defensoria Pública do Estado; (Redação dada pela Lei n° 6.669, de 3.01.20
 
 REDAÇÃO DADA PELA LEI 6.422, DE 17.12.2003: “f) Defensoria Pública do Estado; e”
 
-“f) Defensoria Pública do Estado;”
+REDAÇÃO ORIGINAL: “f) Defensoria Pública do Estado;”
 
 g) Secretaria Geral de Governo; e (Redação dada pela Lei n° 6.669, de 3.01.2006).
 
@@ -1273,7 +1275,7 @@ REDAÇÃO DADA PELA LEI N° 6.422, DE 17.12.2003: ”a) Assessoria de Articulaç
 
 b) Assessoria Técnica do Governo; e (Redação dada pela Lei 6.422, de 17.12.2003).
 
-“§ 1º Em face de sua reduzida estrutura operacional, e com o objetivo de racionalizar o desempenho de funções similares e de otimizar a utilização de meios e recursos, a movimentação dos créditos orçamentários e a ordenação das despesas dos seguintes Órgãos serão executadas pela Secretaria Coordenadora de Articulação Governamental:
+REDAÇÃO ORIGINAL: “§ 1º Em face de sua reduzida estrutura operacional, e com o objetivo de racionalizar o desempenho de funções similares e de otimizar a utilização de meios e recursos, a movimentação dos créditos orçamentários e a ordenação das despesas dos seguintes Órgãos serão executadas pela Secretaria Coordenadora de Articulação Governamental:
 
 I - por delegação do Governador - Órgãos de Assessoramento Imediato ao Governo do Estado, diretamente ligados ao Chefe do Poder Executivo: a)Assessoria de Articulação Colegiada; b)Assessoria Técnica do Governo;”
 
@@ -1291,7 +1293,7 @@ b) à Superintendência de Apoio aos Movimentos Sociais; (Redação dada pela Le
 
 REDAÇÃO DADA PELA LEI N° 6.422, DE 17.12.2003: “b) à Superintendência de Apoio aos Movimentos Sociais; e”
 
-“II - por supervisão direta ou por delegação do titular da Secretaria Coordenadora de Articulação Governamental - Órgãos integrantes de sua estrutura:
+REDAÇÃO ORIGINAL: “II - por supervisão direta ou por delegação do titular da Secretaria Coordenadora de Articulação Governamental - Órgãos integrantes de sua estrutura:
 
 a) Núcleo Setorial de Apoio à Juventude;
 
@@ -1299,7 +1301,7 @@ b) Superintendência de Apoio aos Movimentos Sociais; e”
 
 c) (Revogada pela Lei 6.422, de 17.12.2003).
 
-“c) Superintendência do Cerimonial.”
+REDAÇÃO ORIGINAL: “c) Superintendência do Cerimonial.”
 
 d) Secretaria Especializada da Mulher; e (Redação acrescentada pela Lei n° 6.669, de 3.01.2006).
 
@@ -1333,7 +1335,7 @@ II – a Secretaria Executiva da Mulher, integrante da estrutura da Secretaria C
 
 III – a Secretaria Executiva de Defesa e Proteção das Minorias, integrante da estrutura da Secretaria Coordenadora de Articulação Governamental.”
 
-“§ 2º Constituem unidades orçamentárias próprias, com autonomia para movimentação de seus créditos e para realizar a ordenação de suas despesas, observado o disposto nesta lei, os seguintes órgãos, integrantes da estrutura da Secretaria Coordenadora de Articulação Governamental:
+REDAÇÃO ORIGINAL: “§ 2º Constituem unidades orçamentárias próprias, com autonomia para movimentação de seus créditos e para realizar a ordenação de suas despesas, observado o disposto nesta lei, os seguintes órgãos, integrantes da estrutura da Secretaria Coordenadora de Articulação Governamental:
 
 I - Secretaria Executiva de Articulação Externa;
 
@@ -1343,7 +1345,7 @@ III - Secretaria Executiva de Proteção e Defesa das Minorias.”
 
 **§ 3º** (Revogado pela Lei 6.422, de 17.12.2003).
 
-“§ 3º A unidade orçamentária das 05 (cinco) Secretarias Extraordinárias Regionais será a Secretaria de Articulação Regional, Coordenadora da respectiva Célula.”
+REDAÇÃO ORIGINAL: “§ 3º A unidade orçamentária das 05 (cinco) Secretarias Extraordinárias Regionais será a Secretaria de Articulação Regional, Coordenadora da respectiva Célula.”
 
 **§ 4º** Demais órgãos e unidades que não se constituam unidades orçamentárias ou não estejam mencionados neste artigo, seus incisos ou parágrafos, terão seus créditos orçamentários movimentados e suas despesas ordenadas pela Secretaria Coordenadora ou Executiva a que estiverem ligados.
 
@@ -1363,15 +1365,13 @@ III - Secretaria Executiva de Proteção e Defesa das Minorias.”
 
 REDAÇÃO DADA PELA LEI 6.422, DE 17.12.2003: “Art. 42. São finalidades, competências e funções específicas da Assessoria de Articulação de Gestão Colegiada promover a articulação dos órgãos de deliberação colegiada - existentes e que vierem a se constituir -, facilitando, quando for o caso, sua interlocução direta com o Governo, levando-lhes as consultas governamentais e trazendo suas proposições conclusivas.”
 
-“Art. 42. São finalidades, competências e funções específicas da Assessoria de Articulação Colegiada promover a articulação dos órgãos de deliberação colegiada - existentes e que vierem a se constituir -, facilitando, quando for o caso, sua interlocução direta com o Governo, levando-lhes as consultas governamentais e trazendo suas proposições conclusivas.”
+REDAÇÃO ORIGINAL: “Art. 42. São finalidades, competências e funções específicas da Assessoria de Articulação Colegiada promover a articulação dos órgãos de deliberação colegiada - existentes e que vierem a se constituir -, facilitando, quando for o caso, sua interlocução direta com o Governo, levando-lhes as consultas governamentais e trazendo suas proposições conclusivas.”
 
 **Art. 43.** Fica criada a Secretaria Geral de Governo, com as seguintes finalidades, competências e funções específicas, sem prejuízo de outras previstas em lei: (Redação dada pela Lei 6.422, de 17.12.2003).
 
-“Art. 43. São finalidades, competências e funções específicas da Secretaria Coordenadora de Articulação Governamental:”
+REDAÇÃO ORIGINAL: “Art. 43. São finalidades, competências e funções específicas da Secretaria Coordenadora de Articulação Governamental:”
 
-I – articular a promoção institucional do Estado de Alagoas nos demais Estados da federação e no exterior e promover articulações interinstitucionais junto a Poderes, órgãos ou entidades, públicas e privadas, agências de desenvolvimento ou organizações não-governamentais com sede, escritório e âmbito de atuação no Brasil e no exterior; (Redação dada pela Lei 6.422, de 17.12.2003).
-
-“I - formulação, promoção e realização das políticas transversais para os segmentos que mais precisam da intervenção do Governo e que se constituem prioridade e objeto preferencial das preocupações governamentais:
+I – articular a promoção institucional do Estado de Alagoas nos demais Estados da federação e no exterior e promover articulações interinstitucionais junto a Poderes, órgãos ou entidades, públicas e privadas, agências de desenvolvimento ou organizações não-governamentais com sede, escritório e âmbito de atuação no Brasil e no exterior; (Redação dada pela Lei 6.422, de 17.12.2003). REDAÇÃO ORIGINAL: “I - formulação, promoção e realização das políticas transversais para os segmentos que mais precisam da intervenção do Governo e que se constituem prioridade e objeto preferencial das preocupações governamentais:
 
 a) mulheres;
 
@@ -1385,7 +1385,7 @@ II – supervisionar as Representações de Alagoas no Distrito Federal e no Est
 
 REDAÇÃO DADA PELA LEI 6.422, DE 17.12.2003: “II – supervisionar o Escritório de Alagoas em Brasília – ESEAL;”
 
-“II - articulação com as demais Secretarias Coordenadoras de Células, Secretarias Executivas, Secretarias Extraordinárias e demais órgãos da administração direta e suas divisões, entidades da administração indireta e fundacional, buscando identificar e trabalhar as interfaces do organismo administrativo com esses públicos-alvo, de modo que todas as áreas administrativas lhes possam dispensar tratamento adequado e prioritário, implementando as políticas governamentais formuladas para a promoção desses grupos;”
+REDAÇÃO ORIGINAL: “II - articulação com as demais Secretarias Coordenadoras de Células, Secretarias Executivas, Secretarias Extraordinárias e demais órgãos da administração direta e suas divisões, entidades da administração indireta e fundacional, buscando identificar e trabalhar as interfaces do organismo administrativo com esses públicos-alvo, de modo que todas as áreas administrativas lhes possam dispensar tratamento adequado e prioritário, implementando as políticas governamentais formuladas para a promoção desses grupos;”
 
 III – organização da agenda do Governador, bem como de suas viagens, deslocamentos e transporte;
 
@@ -1395,7 +1395,7 @@ V – administração do Palácio Marechal Floriano e de seu patrimônio.
 
 **Art. 44.** São competências e funções específicas da Superintendência do Cerimonial, integrante da estrutura da Secretaria Geral de Governo: (Redação dada pela Lei 6.422, de 17.12.2003).
 
-“Art. 44. São competências e funções específicas da Superintendência do Cerimonial, integrante da estrutura da Secretaria Coordenadora de Articulação Governamental:”
+REDAÇÃO ORIGINAL: “Art. 44. São competências e funções específicas da Superintendência do Cerimonial, integrante da estrutura da Secretaria Coordenadora de Articulação Governamental:”
 
 I – organização e gerenciamento dos eventos promovidos pelo Gabinete do Governador;
 
@@ -1411,7 +1411,7 @@ V – coordenação da recepção do Palácio do Governo.
 
 I – cabe à Coordenadoria de Ajuste Fiscal, integrante da estrutura da Secretaria Executiva de Fazenda, dar prosseguimento, sob a forma de atividade continuada, ao ajuste fiscal da administração do Estado, instituído pelo art. 61 da Lei Estadual nº 6.145, de 2000, posteriormente alterado pelo art. 8º da Lei nº 6.219, de 27 de dezembro de 2000; e (Redação dada pela Lei n° 6.470, de 22.04.2004).
 
-“I - Unidade Executora Estadual do Programa de Ajuste Fiscal, integrante da estrutura da Secretaria Coordenadora de Planejamento, Gestão e Finanças - dar prosseguimento, sob forma de atividade continuada, ao ajuste fiscal da administração do Estado, instituído pelo
+REDAÇÃO ORIGINAL: “I - Unidade Executora Estadual do Programa de Ajuste Fiscal, integrante da estrutura da Secretaria Coordenadora de Planejamento, Gestão e Finanças - dar prosseguimento, sob forma de atividade continuada, ao ajuste fiscal da administração do Estado, instituído pelo
 
 art. 61 da Lei Estadual 6.145, de 2000 e posteriormente alterado pelo art. 8º da Lei 6.219, de 27 de dezembro de 2000; e”
 
@@ -1425,7 +1425,7 @@ I – coordenação das Secretarias Especializadas Regionais: Metropolitana, Nor
 
 II – articulação inter-regional, informação e facilitação do processo de descentralização e regionalização das ações da administração estadual direta e indireta, sob os aspectos geo-temático-setoriais; (Redação dada pela Lei 6.422, de 17.12.2003).
 
-“Art. 46. São finalidades, competências, funções e missões específicas da Secretaria de Articulação Regional, Coordenadora da respectiva Célula:
+REDAÇÃO ORIGINAL: “Art. 46. São finalidades, competências, funções e missões específicas da Secretaria de Articulação Regional, Coordenadora da respectiva Célula:
 
 I - coordenação das Secretarias Extraordinárias Regionais: Metropolitana, Norte, Centro, Agreste/Baixo São Francisco e Sertão;
 
@@ -1463,7 +1463,7 @@ I – acompanhamento, informação e facilitação do processo de descentraliza�
 
 I-2, I-3, I-4 e I-5, retro); (Redação dada pela Lei 6.422, de 17.12.2003).
 
-“Art. 47. São finalidades, competências e funções específicas das Secretarias Extraordinárias Regionais:
+REDAÇÃO ORIGINAL: “Art. 47. São finalidades, competências e funções específicas das Secretarias Extraordinárias Regionais:
 
 I - acompanhamento, informação e facilitação do processo de descentralização e regionalização das ações da administração estadual - direta, indireta e fundacional -, sob os aspectos geo-temático-setoriais, nos municípios de sua área de abrangência (Sub-anexos VII-1, VII-2,
 
@@ -1475,7 +1475,7 @@ III – interlocução e interface com os órgãos e entidades da administraçã
 
 IV – orientação da execução descentralizada de políticas, diretrizes, planos, programas, projetos e ações nas regiões administrativas do Estado, formulados pelas Secretarias Coordenadoras de Células de Gestão e executados pelas Secretarias Executivas e Especializadas da Mulher e a de Defesa e Proteção das Minorias; e (Redação dada pela Lei 6.422, de 17.12.2003).
 
-“IV - orientação da execução descentralizada de políticas, diretrizes, planos, programas, projetos e ações nas regiões administrativas do Estado, formulados pelas Secretarias Coordenadoras de Células de Gestão e executados pelas Secretarias Executivas; e”
+REDAÇÃO ORIGINAL: “IV - orientação da execução descentralizada de políticas, diretrizes, planos, programas, projetos e ações nas regiões administrativas do Estado, formulados pelas Secretarias Coordenadoras de Células de Gestão e executados pelas Secretarias Executivas; e”
 
 V – assessoramento regionalizado:
 
@@ -1487,19 +1487,19 @@ b) de ações a cargo das Secretarias de Estado e dos órgãos da administraçã
 
 **Art. 48.** São finalidades, competências e funções do Gabinete Civil do Governador, além das previstas em leis específicas: (Redação dada pela Lei 6.422, de 17.12.2003).
 
-“Art. 48. São acrescidas ao Gabinete Civil do Governador as seguintes finalidades, competências e funções específicas:”
+REDAÇÃO ORIGINAL: “Art. 48. São acrescidas ao Gabinete Civil do Governador as seguintes finalidades, competências e funções específicas:”
 
 I – supervisionar, com o auxílio da Procuradoria Geral do Estado, a elaboração de projetos de atos normativos de iniciativa do Poder Executivo;
 
 II – controlar o registro, protocolo e fluxo processual interno dos processos encaminhados ao Governador; (Redação dada pela Lei n° 6.669, de 3.01.2006).
 
-“II - controlar o registro, protocolo e fluxo processual interno e externo dos processos encaminhados ao Governador; e”
+REDAÇÃO ORIGINAL: “II - controlar o registro, protocolo e fluxo processual interno e externo dos processos encaminhados ao Governador; e”
 
 III – supervisionar a Imprensa Oficial Graciliano Ramos e encaminhar, com exclusividade, os atos e documentos do Governador que devam ser publicados no Diário Oficial do Estado; e (Redação dada pela Lei n° 6.669, de 3.01.2006).
 
 REDAÇÃO DADA PELA LEI DELEGADA N° 18, DE 2.94.2003: “III – supervisionar a Imprensa Oficial Graciliano Ramos e encaminhar os atos e documentos que devam ser publicados no Diário Oficial do Estado.”
 
-“III - administrar o Departamento de Imprensa Oficial Graciliano Ramos e encaminhar os atos e documentos que devam ser publicados no Diário Oficial do Estado.”
+REDAÇÃO ORIGINAL: “III - administrar o Departamento de Imprensa Oficial Graciliano Ramos e encaminhar os atos e documentos que devam ser publicados no Diário Oficial do Estado.”
 
 IV – preservar os atos oficiais, bem como administrar a base legislativa estadual disponibilizada na internet. (Redação acrescentada pela Lei n° 6.669, de 3.01.2006).
 
@@ -1507,7 +1507,7 @@ IV – preservar os atos oficiais, bem como administrar a base legislativa estad
 
 REDAÇÃO DADA PELA LEI DELEGADA N° 18, DE 2.94.2003: “Art. 49. É acrescida às finalidades, competências e funções específicas do Gabinete Militar do Governador, cometidas pela Lei Estadual 6.145, de 2000, à então Casa Militar do Palácio do Governo, a missão de promover a articulação junto à Chefia do Poder Executivo, à Secretaria Geral de Governo, à Secretaria Coordenadora de Articulação e ao Gabinete Civil do Governador:”
 
-“Art. 49. É acrescida às finalidades, competências e funções específicas do Gabinete Militar do Governador, cometidas pela Lei Estadual 6.145, de 2000, à então Casa Militar do Palácio do Governo, a missão de promover a articulação, junto à Chefia do Poder Executivo, à Secretaria Coordenadora de Articulação Governamental e ao Gabinete Civil do Governador:”
+REDAÇÃO ORIGINAL: “Art. 49. É acrescida às finalidades, competências e funções específicas do Gabinete Militar do Governador, cometidas pela Lei Estadual 6.145, de 2000, à então Casa Militar do Palácio do Governo, a missão de promover a articulação, junto à Chefia do Poder Executivo, à Secretaria Coordenadora de Articulação Governamental e ao Gabinete Civil do Governador:”
 
 I – dos órgãos e entidades estaduais integrantes da área de Defesa Social; e
 
@@ -1521,7 +1521,7 @@ Organizacional, tomadas como base do equilíbrio do organismo administrativo, na
 
 REDAÇÃO DADA PELA LEI DELEGADA N° 18, DE 2.94.2003: “Art. 51. São absorvidas pela Secretaria Especializada de Defesa e Proteção das Minorias, integrante da estrutura da Secretaria Coordenadora de Articulação, as finalidades, competências e funções da então Secretaria de Programas e Projetos Especiais – SEPES, redirecionando e focalizando sua ação em prol dos segmentos que sofrem discriminação (social, racial, econômica, cultural, sexual e outros tipos de acepção), notadamente:”
 
-“Art. 51. São absorvidas pela Secretaria Executiva de Defesa e Proteção das Minorias, integrante da estrutura da Secretaria Coordenadora de Articulação Governamental, as finalidades, competências e funções da então Secretaria de Programas e Projetos Especiais – SEPES, redirecionando e focalizando sua ação em prol dos segmentos que sofrem discriminação (social, racial, econômica, cultural, sexual e outros tipos de acepção), notadamente:”
+REDAÇÃO ORIGINAL: “Art. 51. São absorvidas pela Secretaria Executiva de Defesa e Proteção das Minorias, integrante da estrutura da Secretaria Coordenadora de Articulação Governamental, as finalidades, competências e funções da então Secretaria de Programas e Projetos Especiais – SEPES, redirecionando e focalizando sua ação em prol dos segmentos que sofrem discriminação (social, racial, econômica, cultural, sexual e outros tipos de acepção), notadamente:”
 
 I – índios;
 
@@ -1537,7 +1537,7 @@ VI – outros segmentos carentes de defesa e proteção do Estado. (Redação da
 
 Lei Delegada n° 39, de 23.04.2003).
 
-“III – idosos;
+REDAÇÃO ORIGINAL: “III – idosos;
 
 IV - vítimas de prostituição e abusos sexuais;
 
@@ -1555,7 +1555,7 @@ VI - outros segmentos carentes de atenção e proteção do Estado.”
 
 REDAÇÃO DADA PELA LEI DELEGADA N° 3, DE 4.02.2003: “Art. 55. São finalidades, competências e funções básicas da Secretaria Executiva de Articulação Externa, integrante da Governadoria do Estado.”
 
-“São finalidades, competências e funções básicas da Secretaria Executiva de Articulação Externa, integrante da estrutura da Secretaria Coordenadora de Articulação Governamental:”
+REDAÇÃO ORIGINAL: “São finalidades, competências e funções básicas da Secretaria Executiva de Articulação Externa, integrante da estrutura da Secretaria Coordenadora de Articulação Governamental:”
 
 I – promover articulações interinstitucionais junto a Poderes, Órgãos e Entidades Públicas e Privadas, Agências de Desenvolvimento e Organizações Não Governamentais com sede, escritórios e âmbito de atuação nas diversas regiões e nos diversos Estados do País, assim como no exterior; e
 
@@ -1563,7 +1563,7 @@ II – supervisionar e articular as atividades das Representações de Alagoas n
 
 REDAÇÃO DADA PELA LEI 6.422, DE 17.12.2003: “II – supervisionar e articular as atividades do Escritório de Alagoas em Brasília – ESEAL.”
 
-“II - supervisionar e articular as atividades do Escritório de Alagoas em Brasília.”
+REDAÇÃO ORIGINAL: “II - supervisionar e articular as atividades do Escritório de Alagoas em Brasília.”
 
 **Art. 56.** São absorvidas pela Secretaria Executiva de Esporte e Lazer, as finalidades, competências e funções próprias da então Secretaria de Estado de Turismo e Esportes - SETURES, com exceção das que são concernentes ao segmento de Turismo, segmento este que passa a ser objeto da atuação específica da Secretaria Executiva de Turismo, acrescentando-lhe as que dizem respeito a lazer e diversões, bem como gerenciamento do Estádio Rei Pelé.
 
@@ -1575,7 +1575,7 @@ REDAÇÃO ORIGINAL:: “Art. 58. Ficarão a cargo do Secretário Adjunto de Trib
 
 **Art. 59.** Ficarão a cargo do Secretário Adjunto do Tesouro Estadual, da Secretaria Executiva de Fazenda, as atribuições concernentes à gestão financeira, administração de disponibilidades e do fluxo de caixa, operações e aplicações financeiras, pagamentos e controle de desembolsos. (Redação dada pela Lei Delegada n° 18, de 2.04.2003).
 
-“Art. 59. Ficarão a cargo do Secretário Adjunto de Gestão Financeira, da Secretaria Executiva de Fazenda, as atribuições concernentes a gestão financeira, administração de disponibilidades e do fluxo de caixa, operações e aplicações financeiras, pagamentos e controle de desembolsos.”
+REDAÇÃO ORIGINAL: “Art. 59. Ficarão a cargo do Secretário Adjunto de Gestão Financeira, da Secretaria Executiva de Fazenda, as atribuições concernentes a gestão financeira, administração de disponibilidades e do fluxo de caixa, operações e aplicações financeiras, pagamentos e controle de desembolsos.”
 
 **Art. 59-A.** São absorvidas pela Secretaria Coordenadora de Justiça e Defesa Social as finalidades, competências e funções da extinta Secretaria Executiva de Justiça e Cidadania, com exceção das atribuições da Secretaria Executiva de Administração do Sistema Penitenciário, a qual, por sua vez, absorve as atribuições da Superintendência de Justiça e de Administração Penitenciária. (Redação acrescentada pela Lei n° 6.422, de 17.12.2003).
 
@@ -1591,9 +1591,7 @@ REDAÇÃO ACRESCENTADA PELA LEI N° 6.422, DE 17.12.2003: “Art. 59-C. A Secret
 
 I – coordenar e supervisionar suas respectivas Células, articular, integrar e supervisionar a atuação das Secretarias Executivas e Especializadas e de todos os demais órgãos e entidades que as integram; (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-II – formular políticas e diretrizes, a serem observadas e executadas pelas Secretarias Executivas e Especializadas e por todos os demais órgãos e entidades integrantes da Célula; (Redação dada pela Lei n° 6.422, de 17.12.2003).
-
-“I - coordenar e supervisionar suas respectivas Células, articular, integrar e supervisionar a atuação das Secretarias Executivas e de todos os demais órgãos e entidades que as integram;
+II – formular políticas e diretrizes, a serem observadas e executadas pelas Secretarias Executivas e Especializadas e por todos os demais órgãos e entidades integrantes da Célula; (Redação dada pela Lei n° 6.422, de 17.12.2003). REDAÇÃO ORIGINAL: “I - coordenar e supervisionar suas respectivas Células, articular, integrar e supervisionar a atuação das Secretarias Executivas e de todos os demais órgãos e entidades que as integram;
 
 II - formular políticas e diretrizes, a serem observadas e executadas pelas Secretarias Executivas e por todos os demais órgãos e entidades integrantes da Célula;”
 
@@ -1601,7 +1599,7 @@ III – adotar e fazer observar as práticas administrativas, os padrões operac
 
 IV – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
-“IV - liberar recursos financeiros para as Unidades Orçamentárias a seu cargo; e”
+REDAÇÃO ORIGINAL: “IV - liberar recursos financeiros para as Unidades Orçamentárias a seu cargo; e”
 
 V – movimentar seus créditos orçamentários e ordenar suas próprias despesas.
 
@@ -1621,7 +1619,7 @@ e) (Revogada pela Lei n° 6.422, de 17.12.2003).
 
 II – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
-“Parágrafo único. São finalidades, competências e funções especiais:
+REDAÇÃO ORIGINAL: “Parágrafo único. São finalidades, competências e funções especiais:
 
 I - da Secretaria Coordenadora de Articulação Governamental, movimentar créditos orçamentários e ordenar despesas de sua própria Pasta, dos seguintes órgãos e Fundos Especiais relacionados com suas finalidades:
 
@@ -1641,11 +1639,11 @@ III – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
 REDAÇÃO DADA PELA LEI DELEGADA N° 18, DE 2.04.2003: “III – da Secretaria Coordenadora de Regulação e Controle Social, movimentar os créditos orçamentários e ordenar despesas da Ouvidoria Geral do Estado – OUVIDORIA, e da Superintendência de Orientação e Proteção ao Consumidor de Alagoas – PROCON/AL, por não se constituírem unidades orçamentárias.”
 
-“III - da Secretaria Coordenadora de Regulação e Controle Social, movimentar os créditos orçamentários e ordenar despesas da Ouvidoria Geral do Estado e da Superintendência de Orientação e Proteção ao Consumidor, por não se constituírem unidades orçamentárias.”
+REDAÇÃO ORIGINAL: “III - da Secretaria Coordenadora de Regulação e Controle Social, movimentar os créditos orçamentários e ordenar despesas da Ouvidoria Geral do Estado e da Superintendência de Orientação e Proteção ao Consumidor, por não se constituírem unidades orçamentárias.”
 
 **Art. 61.** São finalidades, competências e funções dos Órgãos de Assessoramento Imediato ao Governo adotar as práticas administrativas, os padrões operacionais, os fluxos organizacionais e as tecnologias gerenciais previstos no Modelo de Gestão Celular, seus desenhos, normas e métodos de trabalho. (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 61. São finalidades, competências e funções dos Órgãos de Assessoramento Imediato ao Governo do Estado:”
+REDAÇÃO ORIGINAL: “Art. 61. São finalidades, competências e funções dos Órgãos de Assessoramento Imediato ao Governo do Estado:”
 
 I – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
@@ -1657,7 +1655,7 @@ I – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
 II – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
-“I - movimentar seus créditos orçamentários e ordenar suas despesas, bem como os de órgãos ou instituições que os integrem ou venham a integrá-los; e
+REDAÇÃO ORIGINAL: “I - movimentar seus créditos orçamentários e ordenar suas despesas, bem como os de órgãos ou instituições que os integrem ou venham a integrá-los; e
 
 II - adotar as práticas administrativas, os padrões operacionais, os fluxos organizacionais e as tecnologias gerenciais previstos no Modelo de Gestão Celular, seus desenhos, normas e métodos de trabalho.
 
@@ -1667,9 +1665,7 @@ I - Assessoria de Articulação Colegiada; e
 
 II - Assessoria Técnica do Governo.”
 
-**Art. 62.** São finalidades, competências e funções das Secretarias Executivas, Especializadas, órgãos e entidades que integram a respectiva Célula de Gestão: (Redação dada pela Lei n° 6.422, de 17.12.2003).
-
-“Art. 62. São finalidades, competências e funções das Secretarias Executivas, órgãos e entidades que integram a respectiva Célula de Gestão:”
+**Art. 62.** São finalidades, competências e funções das Secretarias Executivas, Especializadas, órgãos e entidades que integram a respectiva Célula de Gestão: (Redação dada pela Lei n° 6.422, de 17.12.2003). REDAÇÃO ORIGINAL: “Art. 62. São finalidades, competências e funções das Secretarias Executivas, órgãos e entidades que integram a respectiva Célula de Gestão:”
 
 I – conferir e rubricar, previamente, toda a documentação administrativo-financeira e seus anexos, com quantitativos, cálculos e valores, responsabilizando-se solidariamente por sua veracidade, quando devam ser enviados às Secretarias Coordenadoras de Células de Gestão, para a prática de atos administrativo-financeiros complexos, movimentação de créditos orçamentários e ordenação de despesas que, para sua validade, exijam assinatura conjunta e solidária; e
 
@@ -1683,25 +1679,25 @@ II – adotar as práticas administrativas, os padrões operacionais, os fluxos 
 
 I – nas Secretarias Coordenadoras de Células, pelo Subsecretário; (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“I – Secretarias Coordenadoras de Células - mediante delegação ou designação do Governador:”
+REDAÇÃO ORIGINAL: “I – Secretarias Coordenadoras de Células - mediante delegação ou designação do Governador:”
 
 a) (Revogada pela Lei n° 6.422, de 17.12.2003).
 
-“a) no caso da Secretaria Coordenadora de Regulação e Controle Social, por titular de Órgão ou Entidade que a integre;
+REDAÇÃO ORIGINAL: “a) no caso da Secretaria Coordenadora de Regulação e Controle Social, por titular de Órgão ou Entidade que a integre;
 
 b) (Revogada pela Lei n° 6.422, de 17.12.2003).
 
 REDAÇÃO DADA PELA LEI DELEGADA N°18, DE 2.04.2003: “b) no caso das Secretarias Coordenadoras de Infra-Estrutura e de Articulação Regional, pelo respectivo Secretário Adjunto ou, em sua falta, por titular de Entidade que a integre; e
 
-“b) no caso da Secretaria Coordenadora de Infra-Estrutura, pelo Secretário Adjunto ou, em sua falta, por titular de Entidade que a integre;”
+REDAÇÃO ORIGINAL: “b) no caso da Secretaria Coordenadora de Infra-Estrutura, pelo Secretário Adjunto ou, em sua falta, por titular de Entidade que a integre;”
 
 c) (Revogada pela Lei n° 6.422, de 17.12.2003).
 
-“c) no caso das demais Secretarias Coordenadoras de Célula, por titular de Secretaria Executiva ou Extraordinária que a integre;
+REDAÇÃO ORIGINAL: “c) no caso das demais Secretarias Coordenadoras de Célula, por titular de Secretaria Executiva ou Extraordinária que a integre;
 
 II – nas Secretarias Executivas ou nas Especializadas, mediante substituição automática, pelo Secretário Adjunto, quando houver, ou, em sua falta ou ausência, pelo respectivo Chefe de Gabinete; e (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“II - Secretarias Executivas – mediante substituição automática, pelo Secretário Adjunto, quando houver, ou, em sua falta ou ausência, pelo respectivo Chefe de Gabinete; e”
+REDAÇÃO ORIGINAL: “II - Secretarias Executivas – mediante substituição automática, pelo Secretário Adjunto, quando houver, ou, em sua falta ou ausência, pelo respectivo Chefe de Gabinete; e”
 
 III – demais Órgãos - pelo substituto legal ou, à falta de disposição normativa, por dirigente do órgão, mediante delegação ou designação do Governador.
 
@@ -1727,7 +1723,7 @@ II - cumprir e fazer cumprir os preceitos e as regras pertinentes à Reforma do 
 
 **Art. 69.** É atribuição específica dos Secretários Coordenadores de Células presidir, no âmbito do Estado, o Conselho Gestor dos Fundos relacionados com as competências, funções, finalidades e objetivos das Secretarias Executivas e Especializadas, demais órgãos e entidades vinculadas componentes das respectivas Células. (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 69. É atribuição específica dos Secretários Coordenadores de Células presidir, no âmbito do Estado, o Conselho Gestor dos Fundos relacionados com as competências, funções, finalidades e objetivos das Secretarias Executivas, demais órgãos e entidades vinculadas componentes das respectivas Células.”
+REDAÇÃO ORIGINAL: “Art. 69. É atribuição específica dos Secretários Coordenadores de Células presidir, no âmbito do Estado, o Conselho Gestor dos Fundos relacionados com as competências, funções, finalidades e objetivos das Secretarias Executivas, demais órgãos e entidades vinculadas componentes das respectivas Células.”
 
 #### CAPÍTULO X DOS CARGOS
 
@@ -1755,15 +1751,15 @@ V – Secretário Coordenador de Infra-Estrutura e Serviços, com simbologia SE;
 
 VI – Secretário Coordenador de Justiça e Defesa Social, com simbologia SE. (Redação acrescentada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 72. São transformados em cargos de Secretários Coordenadores de Células de Gestão, e assim redenominados, os cargos constantes do Anexo XV.”
+REDAÇÃO ORIGINAL: “Art. 72. São transformados em cargos de Secretários Coordenadores de Células de Gestão, e assim redenominados, os cargos constantes do Anexo XV.”
 
 **Art. 73.** São criados 8 (oito) cargos de Subsecretário, com simbologia SE-1, vinculados às Secretarias Coordenadoras de Células de Gestão, à Secretaria Geral de Governo e ao Gabinete Civil do Governador. (Redação dada pela Lei n° 6.669, de 3.01.2006). REDAÇÃO DADA PELA LEI N° 6.422, DE 17.12.2003: “Art. 73. São criados 7 (sete) cargos de Subsecretário, com simbologia SE-1, vinculados às Secretarias Coordenadoras de Células de Gestão e à Secretaria Geral de Governo.”
 
-“Art. 73. São criados os cargos de Secretários Coordenadores de Células de Gestão constantes do Anexo XV, retro.”
+REDAÇÃO ORIGINAL: “Art. 73. São criados os cargos de Secretários Coordenadores de Células de Gestão constantes do Anexo XV, retro.”
 
 **Art. 74.** São transformados em cargos de Secretários Executivos, e assim redenominados, os anteriores cargos de Secretário de Estado ou equivalentes enumerados abaixo: (Redação dada pela Lei 6.422, de 17.12.2003).
 
-“Art. 74. São transformados em cargos de Secretários Executivos, e assim redenominados, os anteriores cargos de Secretário e equivalentes constantes do Anexo XVI.”
+REDAÇÃO ORIGINAL: “Art. 74. São transformados em cargos de Secretários Executivos, e assim redenominados, os anteriores cargos de Secretário e equivalentes constantes do Anexo XVI.”
 
 I – Secretário Executivo de Planejamento e Orçamento, com simbologia SE; (Redação acrescentada pela Lei n° 6.422, de 17.12.2003).
 
@@ -1799,7 +1795,7 @@ XIV – Secretário Executivo de Agricultura, Irrigação, Pesca e Abastecimento
 
 REDAÇÃO DADA PELA LEI N° 6.422, DE 17.12.2003: “Art. 75. No âmbito das Secretarias Especializadas são criados 7 (sete) cargos de Secretário Especializado, a saber:”
 
-“Art. 75. No âmbito das Secretarias Extraordinárias Regionais, são criados 05 (cinco) cargos de Secretário Extraordinário Regional (Anexo XVII), a serem ocupados pelos titulares das 05 (cinco) Secretarias Extraordinárias Regionais (Anexo VII, retro).”
+REDAÇÃO ORIGINAL: “Art. 75. No âmbito das Secretarias Extraordinárias Regionais, são criados 05 (cinco) cargos de Secretário Extraordinário Regional (Anexo XVII), a serem ocupados pelos titulares das 05 (cinco) Secretarias Extraordinárias Regionais (Anexo VII, retro).”
 
 I – Secretário Especializado da Mulher, com simbologia SE; (Redação acrescentada pela Lei n° 6.422, de 17.12.2003).
 
@@ -1823,7 +1819,7 @@ VIII – Secretário Especializado de Cidadania e Direitos Humanos. (Redação a
 
 **Art. 76.** É criado o cargo de Secretário de Política e Gestão Colegiada, Simbologia SE, titular da Secretaria de Política e Gestão Colegiada. (Redação dada pela Lei n° 6.669, de 3.01.2006). REDAÇÃO DADA PELA LEI N° 6.422, DE 17.12.2003: “Art. 76. É criado o cargo de Gestor de Articulação Colegiada, simbologia SE, titular da Assessoria de Articulação de Gestão Colegiada.”
 
-“Art. 76. É criado o cargo de Gestor de Articulação Colegiada, simbologia SE-1, titular da Assessoria de Articulação Colegiada.”
+REDAÇÃO ORIGINAL: “Art. 76. É criado o cargo de Gestor de Articulação Colegiada, simbologia SE-1, titular da Assessoria de Articulação Colegiada.”
 
 **Art. 77.** No âmbito da Assessoria Técnica do Governo são criados os seguintes cargos:
 
@@ -1835,7 +1831,7 @@ II – 2 (dois) cargos de Assessor Especial do Governador, simbologia SE-2; e (R
 
 III – 3 (três) cargos de Assessor Técnico do Governador, simbologia SE-3. (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“I - 2 (dois) Secretários Extraordinários, simbologia SE-1;
+REDAÇÃO ORIGINAL: “I - 2 (dois) Secretários Extraordinários, simbologia SE-1;
 
 II - 2 (dois) Assessores Especiais do Governador, simbologia SE-2; e
 
@@ -1845,13 +1841,13 @@ III - 2 (dois) Assessores Técnicos do Governador, simbologia SE-3.”
 
 Lei n° 6.669, de 3.01.2006). REDAÇÃO DADA PELA LEI N° 6.422, DE 17.12.2003: “Art. 78. No âmbito da Secretaria Coordenadora de Articulação:”
 
-“Art. 78. No âmbito da Secretaria Coordenadora de Articulação Governamental:”
+REDAÇÃO ORIGINAL: “Art. 78. No âmbito da Secretaria Coordenadora de Articulação Governamental:”
 
 I – é criado o cargo de Superintendente de Movimentos Sociais, simbologia SE-2;
 
 II – (Revogado pela Lei n° 6.422, de 17.12.2003).
 
-“II - o cargo de Chefe do Cerimonial, simbologia DS-1, fica transformado e redenominado em Superintendente do Cerimonial, simbologia SE-2; e”
+REDAÇÃO ORIGINAL: “II - o cargo de Chefe do Cerimonial, simbologia DS-1, fica transformado e redenominado em Superintendente do Cerimonial, simbologia SE-2; e”
 
 III – no Núcleo Setorial de Apoio à Juventude, são criados 4 (quatro) cargos de Assessor da Juventude, simbologia AS-3.
 
@@ -1859,7 +1855,7 @@ III – no Núcleo Setorial de Apoio à Juventude, são criados 4 (quatro) cargo
 
 **Art. 79.** No âmbito do Gabinete do Vice-Governador: (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 79. No âmbito da Vice-Governadoria:”
+REDAÇÃO ORIGINAL: “Art. 79. No âmbito da Vice-Governadoria:”
 
 I – fica alterada a simbologia do Chefe-Adjunto do Gabinete, de DS-1 para SE-3; e
 
@@ -1873,7 +1869,7 @@ c) 1 (um) cargo de Assessor Especial, simbologia AS-1.
 
 **Art. 80.** No âmbito da Governadoria: (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 80. O cargo de Auditor Geral, simbologia SE-1, passa denominar-se Controlador Geral, com a mesma simbologia.”
+REDAÇÃO ORIGINAL: “Art. 80. O cargo de Auditor Geral, simbologia SE-1, passa denominar-se Controlador Geral, com a mesma simbologia.”
 
 I – o anterior cargo de Auditor Geral, simbologia SE-1, passa a denominar-se Controlador Geral, com simbologia SE; (Redação acrescentada pela Lei n° 6.422, de 17.12.2003).
 
@@ -1893,15 +1889,15 @@ VI – o anterior cargo de Defensor Público Geral do Estado, com simbologia SE-
 
 REDAÇÃO DADA PELA LEI DELEGADA N° 18, DE 2.04.2003: “Art. 81. O cargo de Coordenador de Orientação e Proteção ao Consumidor, simbologia DS-2, fica transformado e redenominado em Superintendente de Orientação e Proteção ao Consumidor, simbologia SE-3.”
 
-“Art. 81. O cargo de Coordenador de Orientação e Proteção do Consumidor, simbologia DS-2, fica transformado e redenominado em Superintendente de Orientação e Proteção do Consumidor – PROCON, simbologia SE-3.”
+REDAÇÃO ORIGINAL: “Art. 81. O cargo de Coordenador de Orientação e Proteção do Consumidor, simbologia DS-2, fica transformado e redenominado em Superintendente de Orientação e Proteção do Consumidor – PROCON, simbologia SE-3.”
 
 **Art. 82.** São reposicionados na estrutura ou redenominados os cargos de titulares de Órgãos de Assessoramento Imediato ao Governo, conforme disposto no art. 18 desta Lei. (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 82. São reposicionados na estrutura ou redenominados os cargos de titulares de Órgãos de Assessoramento Imediato ao Governo (Anexo XVIII).”
+REDAÇÃO ORIGINAL: “Art. 82. São reposicionados na estrutura ou redenominados os cargos de titulares de Órgãos de Assessoramento Imediato ao Governo (Anexo XVIII).”
 
 **Art. 83.** É mantido o Escritório de Alagoas em Brasília - ESEAL, com o respectivo cargo de Diretor, simbologia SE-2, e demais cargos de sua estrutura, integrante da Secretaria Geral de Governo. (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 83. É mantido o Escritório de Alagoas em Brasília, com o respectivo cargo de Diretor, simbologia SE-2, e demais cargos de sua estrutura, integrante da Secretaria Executiva de Articulação Externa.”
+REDAÇÃO ORIGINAL: “Art. 83. É mantido o Escritório de Alagoas em Brasília, com o respectivo cargo de Diretor, simbologia SE-2, e demais cargos de sua estrutura, integrante da Secretaria Executiva de Articulação Externa.”
 
 **Art. 84.** São redenominados e transformados os cargos adiante especificados, na forma seguinte:
 
@@ -1911,7 +1907,7 @@ REDAÇÃO DADA PELA LEI N° 6.422, DE 17.12.2003: “I - o anterior cargo de Coo
 
 II – o anterior cargo de Gerente Especial do PRODETUR, simbologia SE-2, é transformado e denominado Gestor da Unidade Executora Estadual do Programa de Desenvolvimento do Turismo – PRODETUR, com simbologia SE. (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“I - o cargo de Coordenador do Programa de Apoio à Reestruturação e Ajuste Fiscal, simbologia SE-1, passa a ser denominado Gestor da Unidade Executora Estadual do Programa de Ajuste Fiscal, simbologia SE-1; e
+REDAÇÃO ORIGINAL: “I - o cargo de Coordenador do Programa de Apoio à Reestruturação e Ajuste Fiscal, simbologia SE-1, passa a ser denominado Gestor da Unidade Executora Estadual do Programa de Ajuste Fiscal, simbologia SE-1; e
 
 II – o cargo de Gerente Especial do PRODETUR, simbologia SE-2, é transformado e denominado Gestor da Unidade Executora Estadual do Programa de Desenvolvimento do Turismo – PRODETUR, simbologia SE-1.”
 
@@ -1937,7 +1933,7 @@ II – o cargo de Gerente Especial do PRODETUR, simbologia SE-2, é transformado
 
 **Art. 94.** São extintas as seguintes Secretarias Coordenadoras de Célula de Gestão: (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
-“Art. 94. Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.”
+REDAÇÃO ORIGINAL: “Art. 94. Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.”
 
 I – Secretaria Coordenadora de Articulação Governamental; (Redação acrescentada pela Lei n° 6.422, de 17.12.2003).
 

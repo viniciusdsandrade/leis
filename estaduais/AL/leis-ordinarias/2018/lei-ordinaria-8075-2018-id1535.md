@@ -21,7 +21,9 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 1º** O § 3º do art. 1º da Lei Estadual nº 5.981, de 1997, passa a vigorar com a seguinte redação:
 
-creditadas segundo os critérios e prazos estabelecidos na Lei Complementar nº 63, de 11 de janeiro de 1990, consolidados nesta Lei.
+“Art. 1º Os municípios alagoanos, para efeito de repartição do produto da arrecadação dos Impostos Sobre Operações Relativas à Circulação de Mercadorias e sobre a Prestação de Serviços de Transportes, Interestadual e Intermunicipal, de Comunicação – ICMS, farão jus às parcelas apuradas e creditadas segundo os critérios e prazos estabelecidos na Lei Complementar nº 63, de 11 de janeiro de 1990, consolidados nesta Lei.
+
+(...)
 
 **§ 3º** O valor adicionado corresponderá, para cada Município:
 
@@ -35,7 +37,9 @@ III – (VETADO)” (NR)
 
 **Art. 2º** O art. 1º da Lei Estadual nº 5.981, de 1997, passa a vigorar acrescido dos §§ 4º, 5º e 6º, com a seguinte redação:
 
-creditadas segundos os critérios e prazos estabelecidos na Lei Complementar nº 63, de 11 de janeiro de 1990, consolidados nesta Lei.
+“Art. 1º Os municípios alagoanos, para efeito de repartição do produto da arrecadação dos Impostos Sobre Operações Relativas à Circulação de Mercadorias e sobre a Prestação de Serviços de Transportes, Interestadual e Intermunicipal, de Comunicação – ICMS, farão jus às parcelas apuradas e creditadas segundos os critérios e prazos estabelecidos na Lei Complementar nº 63, de 11 de janeiro de 1990, consolidados nesta Lei.
+
+(...)
 
 **§ 4º** Na hipótese de pessoa jurídica promover saídas de mercadorias por estabelecimento diverso daquele no qual as transações comerciais são realizadas, excluídas as transações comerciais não presenciais, o valor adicionado deverá ser computado em favor do Município onde ocorreu a transação comercial, desde que ambos os estabelecimentos estejam localizados neste Estado (Lei Complementar Federal nº 157, de 29 de dezembro de 2016).
 

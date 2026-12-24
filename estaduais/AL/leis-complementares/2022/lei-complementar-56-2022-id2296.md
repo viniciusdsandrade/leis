@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 1º** Os incisos I, II e III do caput do art. 8º, da Lei Complementar nº 50, de 15 de outubro de 2019, passam a vigorar com a seguinte redação:
 
-Gestor Metropolitano da RMM, será composta por:
+“Art. 8º A Assembleia Metropolitana, instância colegiada deliberativa do Sistema Gestor Metropolitano da RMM, será composta por:
 
 I – prefeitos dos 13 (treze) municípios integrantes da RMM, cujos votos terão peso conjunto de 50 (cinquenta);
 
@@ -41,7 +41,7 @@ III – 2 (dois) representantes da Sociedade Civil, indicados pelo Estado, sem d
 
 **Art. 3º** O § 7º do caput do art. 8 da Lei Complementar nº 50, de 2019, passa a vigorar com a seguinte redação:
 
-Gestor Metropolitano da RMM, será composta por: (...)
+“Art. 8º A Assembleia Metropolitana, instância colegiada deliberativa do Sistema Gestor Metropolitano da RMM, será composta por: (...)
 
 **§ 7º** A presidência da Assembleia Metropolitana, a quem compete o voto de qualidade, será eleita em reunião convocada especificamente para esse fim, com prazo de antecedência não inferior a 5 (cinco) dias, na qual a presidência caberá excepcionalmente ao Governo do Estado. (...) (NR)”
 

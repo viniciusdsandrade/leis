@@ -433,75 +433,85 @@ Parlamentar: ALEXANDRE AYRES
 
 Nº da emenda: AY 03
 
+Identificação do objeto (finalidade):
+
 DESENVOLVER POLITICA DE ATEÇÃO A PESSOA COM DEFICIÊNCIA, CUSTEAR AS DESPESAS DE MANUTENÇÃO DO PRÉDIO E CONTRATAÇÃO DE PROFISSIONAIS DA ASSOCIAÇÃO TEACOLHER PARA OPORTUNIZAR ATENDIMENTOS TERAPÊUTICOS AS PESSOAS COM DEFICIÊNCIA E SUAS FAMÍLIAS/CUIDADORES. DESENVOLVER POLÍTICAS DE ATENÇÃO À PESSOA COM DEFICIÊNCIA COM INSTÂNCIAS DO GOVERNO, ENTIDADES E EMPRESAS PRIVADAS, ATUAR COMO MULTIPLICADORA DE BOAS PRÁTICAS E FORTALECER A REDE ATENDIMENTO, PROMOÇÃO E PRESTAÇÃO DE SERVIÇOS ÀS PESSOAS COM DEFICIÊNCIA DO MUNICÍPIO DE BARRA DE SÃO MIGUEL. Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento PROJETO 14.242. 1044. 210-TODO 1 49.583.352/0001-06 24038 SAÚDE 3350 100.000,00 TEACOLHER 5014 ESTADO
 
 Nº da emenda: AY 04
+
+Identificação do objeto (finalidade):
 
 REFORMAR E AMPLIAR O PRÉDIO DA ASSOCIAÇÃO PESTALOZZI DE SÃO JOSÉ DA TAPERA PARA OPORTUNIZAR ATENDIMENTOS TERAPÊUTICOS AS PESSOAS COM DEFICIÊNCIA FÍSICA, INTELECTUAL, MÚTIPLA E TRANSTORNO DO ESPECTRO AUTISTA - TEA E SUAS FAMÍLIAS/CUIDADORES DO MUNICÍPIO DE SÃO JOSÉ DA TAPERA. Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO ASSOCIAÇÃO 3350 129.000,00 10.302. 1015. ESTADO 1 PESTALOZZI DE SÃO 35.265.564/0001-30 27524 SAÚDE 5069 210-TODO JOSÉ DA TAPERA 4450 71.000,00 ESTADO
 
 Nº da emenda: AY 05
 
+Identificação do objeto (finalidade):
+
 CONSTRUÇÃO E MANUTENÇÃO DE AMBIENTE DE ACOLHIMENTO PARA O DESENVOLVIMENTO DE SERVIÇOS VOLTADOS A AÇÕES DE CONVIVÊNCIA E FORTALECIMENTO DE VÍNCULO NA CIDADE DE ATALAIA Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO 3350 90.000,00 ASSOCIAÇÃO 08.244. 1027. ASSISTÊNCIA ESTADO 1 12.711.252/0001-08 150224 ESPÍRITA NOSSO LAR 5214 SOCIAL 210-TODO 4450 210.000,00 ESTADO
 
 Nº da emenda: AY 06
+
+Identificação do objeto (finalidade):
 
 CONSTRUÇÃO DO RESTAURANTE UNIVERSITÁRIO DA UNCISAL
 
 Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento UNIVERSIDADE ESTADUAL DE 12.122. 1013. 210-TODO 1 12.517.793/0001-08 27556 EDUCAÇÃO 4490 250.000,00 CIÊNCIAS DA SAÚDE 3661 ESTADO DE ALAGOAS Nº da AY007
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 IMPLEMENTAÇÃO ESTRATÉGIA MULTISETORIAL E MULTIPROFISSIONAL, VISANDO A PROMOÇÃO DA SAÚDE DA GESTANTE E DAS CRIANÇAS DE 0 A 6 ANOS DO MUNICÍPIO DE MARECHAL DEODORO Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento NUTRIR ASSOCIAÇÃO DE 08.306. 1043. 210-TODO 1 06.018.231/0001-09 15024 SAÚDE 3350 217.500,00 COMBATE A 5211 ESTADO DESNUTRIÇÃO
 
 AY008
 
+Identificação do objeto (finalidade):
+
 MANTER OS SERVIÇOS EXISTENTES NA ENTIDADE COMO: FISIOTERAPIA, TERAPIA OCUPACIONAL, FONOAUDIOLOGIA, PSICÓLOGO, NEUROLOGISTA E SERVIÇO SOCIAL NO CENTRO DE REABILITAÇÃO FÍSICA DA ADEFSMIC E AMPLIAR COM O SERVIÇO DE PSICOPEDAGOGIA, PROPORCIONANDO A MELHORIA DA QUALIDADE DE VIDA DE CRIANÇAS E ADOLESCENTES COM TRANSTORNO DO ESPECTRO AUTISTA - TEA, TRANSTORNO DO DÉFICIT DE ATENÇÃO COM HIPERATIVIDADE – TDAH, TRANSTORNO OPOSITIVO DESAFIADOR – TOD ENTRE OUTROS TRANSTORNOS. Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento ASSOCIAÇÃO DOS DEFICIENTES 10.302. 1015. 210-TODO 1 06.133.081/0001-84 27524 SAÚDE 3350 100.000,00 FÍSICOS DE SÃO 5070 ESTADO MIGUEL DOS CAMPOS
 
 Nº da AY009
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CONSTRUÇÃO DE UM CURRAL PARA O MANEJO DE ANIMAIS QUE IRÁ FACILITAR A REALIZAÇÃO DE TAREFAS COMO VACINAÇÕES, MARCAÇÕES, SEPARAÇÃO DE ANIMAIS PARA DIFERENTES FINALIDADES, COMO REPRODUÇÃO, ENGORDA E VENDA, QUE SERÁ DE GRANDE RELEVÂNCIA PARA A POPULAÇÃO E PEQUENOS CRIADORES DA REGIÃO. Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento PREFEITURA DE 20.605. 1025. 201-REGIÃO 1 12.247.631/0001-99 14030 AGRICULTURA 4490 350.000,00 SÃO SEBASTIÃO 3712 AGRESTE
 
 Nº da AY010
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento FUNDO MUNICIPAL DE 10.301. 1016. 210-TODO 1 SAÚDE DE 11.294.109/0001-03 27524 SAÚDE 4441 782.500,00 5065 ESTADO MARECHAL DEODORO
 
 Nº da AY011
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 GARANTIR A MANUTENÇÃO INSTITUCIONAL A 45 PESSOAS IDOSAS INSTITUCIONALIZADAS EM SITUAÇÃO DE VULNERABILIDADE SOCIAL, RESIDENTES NA CASA DO IDOSO SANTO ANTÔNIO, CNPJ: 47.897.666/0001-58, A QUAL ESTÁ INSCRITA NO CONSELHO MUNICIPAL DE ASSISTÊNCIA SOCIAL SOB N° 009/2023. A REFERIDA ENTIDADE ESTÁ SITUADA NO MUNICIPIO DE UNIÃO DOS PALMARES - AL. AS QUAIS FORAM ACOLHIDAS A PARTIR DE DEMANDAS SOCIAS POR ESTAREM EM SITUAÇÃO DE VULNERABILIDADE SOCIAL, A FIM DE PROPORCIONAR REABILITAÇÃO FÍSICA-MOTORA, SUPORTE DE ENFERMAGEM E PSICOSSOCIAL; GARANTIR PROTEÇÃO NUTRICIONAL, ATRAVÉS DE UMA ALIMENTAÇÃO MAIS EQUILIBRADA E BALANCEADA; OFERTAR TERAPIA OCUPACIONAL; PRESTAR UM MELHOR SERVIÇO DE LIMPEZA INSTITUCIONAL. Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento FUNDO MUNICIPAL DE 08.244. 1027. 210-TODO 1 14.761.041/0001-05 15526 SAÚDE 3341 100.000,00 ASSISTÊNCIA 5199 ESTADO SOCIAL
 
 Nº da AY012
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 IMPLEMENTAR ESTRATÉGIA MULTIPROFISSIONAL, VISANDO GARANTIR UMA ASSISTÊNCIA QUALIFICADA AOS ADULTOS RESPONSÁVEIS POR CUIDAR, ESTIMULAR, INTERAGIR, IMPOR LIMITES, FORTALECER A AUTONOMIA E PREPARAR A CRIANÇA PARA OS DESAFIOS E OPORTUNIDADES DA VIDA PRESENTE E ADULTA, DAS CRIANÇAS DESNUTRIDAS ASSISTIDAS PELO CENTRO DE RECUPERAÇÃO E EDUCAÇÃO NUTRICIONAL DO MUNICÍPIO DE MACEIÓ-AL. Ordem Unidad Natureza de CNPJ do e Programa de Área Região de Beneficiário da Valor prioridad beneficiário Orçame Trabalho¹ Temática Planejamento Despesa² e ntária NUTRI ASSOCIAÇÃO DE COMBATE À 06.018.231/0001 08.306. 1043. 210-TODO 1 15024 SAÚDE 3350 198.000,00 DESNUTRIÇÃO -09 5211 ESTADO
 
 Nº da AY013
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 Ordem Unidad Natureza de CNPJ do e Programa de Área Região de Beneficiário da Valor prioridad beneficiário Orçame Trabalho¹ Temática Planejamento Despesa² e ntária 12.247.631/0001 26.452. 1043. 210-TODO 1 PREFEITURA DE SÃO SEBASTIÃO 35032 URBANISMO 4490 318.543,16 -99 3629 ESTADO
 
 Nº da AY014
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 SERVIÇOS DE REABILITAÇÃO À PESSOA COM DEFICIÊNCIA, COM INCREMENTO DE AÇÕES DE MÉDIA E ALTA COMPLEXIDADE AMPLIANDO E MELHORANDO OS SERVIÇOS OFERTADOS A POPULAÇÃO Ordem Unidad Natureza de CNPJ do e Programa de Área Região de Beneficiário da Valor prioridad beneficiário Orçame Trabalho¹ Temática Planejamento Despesa² e ntária ASSOCIAÇÃO DE PAIS E AMIGOS DOS 12.321.592/0001 10.302. 1015. 210-TODO 1 27524 SAÚDE 3350 500.000,00 EXCEPCIONAIS - APAE MACEIÓ -22 5070 ESTADO
 
 Nº da AY015
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 REALIZAR ATENDIMENTOS COM EQUIPE MULTIDICIPLINAR A USUÁRIOS COM TRANSTORNO DO ESPECTRO AUTISTA- TEA, TRANSTORNO DO DÉFICIT DE ATENÇÃO COM HIPERATIVIDADE (TDAH), DENTRE OUTRAS NECESSIDADES VOLTADAS PARA A REABILITAÇÃO INTELECTUAL, ESPECIALMENTE CRIANÇAS A PARTIR DE 24 MESES ATÉ ADOLESCENTES COM 17 ANOS E 11 MESES COM TRANSTORNO DO ESPECTRO AUTISTA - TEA. Ordem Unidad Natureza de CNPJ do e Programa de Área Região de Beneficiário da Valor prioridad beneficiário Orçame Trabalho¹ Temática Planejamento Despesa² e ntária INSTITUTO 04.780.563/0001 14.242. 1044. 210-TODO 1 24038 SAÚDE 3350 120.543,17 BENEDITENSEASSOCIATIVISTA – IBA -09 5014 ESTADO
 
 Nº da AY016
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 Custeio de incremento à Atenção Primária à Saúde, visando a contratação de equipe multidisciplinar, bem como despesas com materiais de consumo e pagamento de terceiros que seja necessária para a execução dos serviços assistenciais de saúde. Ordem Unidad Natureza de CNPJ do e Programa de Área Região de Beneficiário da Valor prioridad beneficiário Orçame Trabalho¹ Temática Planejamento Despesa² e ntária CENTRO DE ATENDIMENTO ÀS 06.293.382/0001 10.301. 1016. 210-TODO 1 27524 SAÚDE 3350 300.000,00 COMUNIDADES -75 5065 ESTADO
 
@@ -511,11 +521,15 @@ Parlamentar: DEPUTADO ANDRE LUIZ PEREIRA DA SILVA FILHO
 
 Nº da emenda: AS 001
 
+Identificação do objeto (finalidade):
+
 AQUISIÇÃO DE AMBULÂNCIA PARA DESEMPENHO DE MEDIDAS DE SAÚDE DE ATENÇÃO PRIMÁRIA
 
 Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 10.301. 1016. 210-TODO 1 SAÚDE DE CAMPO 19.296.278/0001-86 27524 SAÚDE 4441 200.000,00 5065 ESTADO ALEGRE
 
 Nº da emenda: AS 002
+
+Identificação do objeto (finalidade):
 
 AQUISIÇÃO DE AMBULÂNCIA PARA DESEMPENHO DE MEDIDAS DE SAÚDE DE ATENÇÃO PRIMÁRIA
 
@@ -523,11 +537,15 @@ Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do 
 
 Nº da emenda: AS 003
 
+Identificação do objeto (finalidade):
+
 CUSTEIO DAS DESPESAS DAS MEDIDAS DE SAÚDE DE ATENÇÃO PRIMÁRIA DO MUNICÍPIO
 
 Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 10.301. 1016. 210-TODO 1 11.768.552/0001-60 27524 SAÚDE 3341 2.018.543,16 SAÚDE DE JUNQUEIRO 5065 ESTADO
 
 Nº da emenda: AS 004
+
+Identificação do objeto (finalidade):
 
 CUSTEIO DAS DESPESAS DAS MEDIDAS DE SAÚDE DE ATENÇÃO PRIMÁRIA DO MUNICÍPIO
 
@@ -535,7 +553,7 @@ Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do 
 
 Nº da AS 005
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO DAS MEDIDAS DE ASSISTENCIA SOCIAL NO MUNICÍPIO
 
@@ -543,7 +561,7 @@ Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do benefi
 
 Nº da AS 006
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO DAS ATIVIDADES DE ASSSITENCIA SOCIAL DESEMPENHADAS PELA ASSOCIAÇÃO
 
@@ -551,7 +569,7 @@ Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do benefi
 
 Nº da AS 007
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO DAS PESQUISAS E CURSOS ELABORADOS PELO INSTITUTO
 
@@ -559,7 +577,7 @@ Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do benefi
 
 Nº da AS 008
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO DAS AÇÕES DE ASSISTENCIA SOCIAL NO MUNICÍPIO
 
@@ -569,55 +587,35 @@ TOTAL 5.237.086,32
 
 Parlamentar: DEPUTADO ANTONIO ALBUQUERQUE
 
-Nº da emenda: AA 001
+Nº da emenda: AA 001 Identificação do objeto (finalidade): CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DE BARRA DE 11.347.540/0001-62 27524 10.301. 1016. 5065 SAÚDE 3341 700.000,00 ESTADO SANTO ANTÔNIO
 
-CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DE BARRA DE 11.347.540/0001-62 27524 10.301. 1016. 5065 SAÚDE 3341 700.000,00 ESTADO SANTO ANTÔNIO
+Nº da emenda: AA 002 Identificação do objeto (finalidade): CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 11.402.479/0001-09 27524 10.301. 1016. 5065 SAÚDE 3341 800.000,00 SAÚDE DE MARAVILHA ESTADO
 
-Nº da emenda: AA 002
+Nº da emenda: AA 003 Identificação do objeto (finalidade): CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 11.338.070/0001-70 27524 10.301. 1016. 5065 SAÚDE 3341 500.000,00 SAÚDE DE BELO MONTE ESTADO
 
-CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 11.402.479/0001-09 27524 10.301. 1016. 5065 SAÚDE 3341 800.000,00 SAÚDE DE MARAVILHA ESTADO
+Nº da emenda: AA 004 Identificação do objeto (finalidade): CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DE PASSO DE 11.408.429/0001-39 27524 10.301. 1016. 5065 SAÚDE 3341 500.000,00 ESTADO CAMARAGIBE
 
-Nº da emenda: AA 003
-
-CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 11.338.070/0001-70 27524 10.301. 1016. 5065 SAÚDE 3341 500.000,00 SAÚDE DE BELO MONTE ESTADO
-
-Nº da emenda: AA 004
-
-CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DE PASSO DE 11.408.429/0001-39 27524 10.301. 1016. 5065 SAÚDE 3341 500.000,00 ESTADO CAMARAGIBE
-
-Nº da emenda: AA 005
-
-CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 10.301. 1016. 210-TODO 1 11.243.983./0001-03 27524 SAÚDE 3341 400.000,00 SAÚDE DE PINDOBA 5065 ESTADO
+Nº da emenda: AA 005 Identificação do objeto (finalidade): CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 10.301. 1016. 210-TODO 1 11.243.983./0001-03 27524 SAÚDE 3341 400.000,00 SAÚDE DE PINDOBA 5065 ESTADO
 
 Nº da AA 006
 
-emenda:
-
-CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DA BARRA DE 11.259.289/0001-84 27524 10.301. 1016. 5065 SAÚDE 3341 400.000,00 ESTADO SÃO BRÁS
+emenda: Identificação do objeto (finalidade): CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DA BARRA DE 11.259.289/0001-84 27524 10.301. 1016. 5065 SAÚDE 3341 400.000,00 ESTADO SÃO BRÁS
 
 Nº da AA 007
 
-emenda:
-
-CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 11.292.555/0001-70 27524 10.301. 1016. 5065 SAÚDE 3341 500.000,00 SAÚDE DE MESSIAS ESTADO
+emenda: Identificação do objeto (finalidade): CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 11.292.555/0001-70 27524 10.301. 1016. 5065 SAÚDE 3341 500.000,00 SAÚDE DE MESSIAS ESTADO
 
 Nº da AA 008
 
-emenda:
-
-CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DE JOAQUIM 11.991.357/0001-03 27524 10.301. 1016. 5065 SAÚDE 3341 700.000,00 ESTADO GOMES
+emenda: Identificação do objeto (finalidade): CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DE JOAQUIM 11.991.357/0001-03 27524 10.301. 1016. 5065 SAÚDE 3341 700.000,00 ESTADO GOMES
 
 Nº da AA 009
 
-emenda:
-
-CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 12.584.054/0001-20 27524 10.301. 1016. 5065 SAÚDE 3341 500.000,00 SAÚDE DE JACUIPE ESTADO
+emenda: Identificação do objeto (finalidade): CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 12.584.054/0001-20 27524 10.301. 1016. 5065 SAÚDE 3341 500.000,00 SAÚDE DE JACUIPE ESTADO
 
 Nº da AA 010
 
-emenda:
-
-CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DE COITÉ DO 11.407.477/0001-02 27524 10.301. 1016. 5065 SAÚDE 3341 237.086,33 ESTADO NÓIA
+emenda: Identificação do objeto (finalidade): CUSTEIO DAS AÇÕES DE SAÚDE DA ATENÇÃO BÁSICA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DE COITÉ DO 11.407.477/0001-02 27524 10.301. 1016. 5065 SAÚDE 3341 237.086,33 ESTADO NÓIA
 
 TOTAL 5.237.086,33
 
@@ -625,25 +623,33 @@ Parlamentar: DEPUTADO BRENO ALBUQUERQUE
 
 Nº da emenda: BA 001
 
+Identificação do objeto (finalidade):
+
 EMENDA DESTINADA AO ATENDIMENTO DAS DEMANDAS DE ATENÇÃO BÁSICA DA SAÚDE PÚBLICA DO MUNICÍPIO DE SANTANA DO MUNDAÚ
 
 Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento FUNDO MUNICIPAL DE 10.301. 1016. 210-TODO 1 SAÚDE DE SANTANA DO 10.254.294/0001-31 27524 SAÚDE 3341 500.000,00 5065 ESTADO MUNDAÚ
 
 Nº da emenda: BA 002
 
+Identificação do objeto (finalidade):
+
 FORNECER MEIOS PARA GARANTIR A CONTINUIDADE DO TRABALHO DO INSTITUTO FILIAL ARAPIRACA, ASSEGURANDO AS PESSOAS MENOS FAVORECIDAS OPORTUNIDADE DE ASSISTÊNCIA EM VÁRIAS ESPECIALIDADES. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento INSTITUTO SERTANEJO 10.301. 1016. 210-TODO 1 DE APOIO AO SER 08.150.239/0002-30 27524 SAÚDE 3350 837.086,33 5065 ESTADO (FILIAL)
 
 Nº da emenda: BA 003
+
+Identificação do objeto (finalidade):
 
 FORNECER MEIOS PARA GARANTIR A CONTINUIDADE DO TRABALHO INSTITUTO FILIAL ARAPIRACA, ASSEGURANDO ÀS PESSOAS MENOS FAVORECIDAS OPORTUNIDADE DE ASSISTÊNCIA SOCIAL EM DIVERSAS SITUAÇÕES. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento INSTITUTO SERTANEJO 08.244. 1027. ASSISTÊNCIA 210-TODO 1 DE APOIO AO SER 08.150.239/0002-30 15024 3350 1.000.000,00 5214 SOCIAL ESTADO (FILIAL)
 
 Nº da emenda: BA 004
 
+Identificação do objeto (finalidade):
+
 FORNECER MEIOS PARA GARANTIR A CONTINUIDADE DO TRABALHO DESENVOLVIDO PELA AGREMIAÇÃO, ONDE SE AMBICIONA CRIAR UMA REPRESENTATIVIDADE NO CENÁRIO NACIONAL, COLOCANDO A REGIÃO DO AGRESTE E SERTÃO DO ESTADO NO CALENDÁRIO DE GRANDES COMPETIÇÕES, GERANDO, DESSA FORMA, GRANDES RETORNOS PARA O ESTADO, INCLUSIVE FINANCEIRO. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento AGREMIAÇÃO SPORTIVA 27.812. 1021. ESPORTE E 210-TODO 2 12.439.568/0001-92 36021 3350 1.000.000,00 ARAPIRAQUENSE - ASA 5163 LAZER ESTADO
 
 Nº da BA 005
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 FORNECER MEIOS PARA GARANTIR A CONTINUIDADE DO TRABALHO DA ASSOCIAÇÃO, ASSEGURANDO ÀS PESSOAS EXCEPCIONAIS OPORTUNIDADE DE ASSISTÊNCIA EM VÁRIAS ESPECIALIDADES. Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento ASSOCIAÇÃO DE PAIS E AMIGOS DOS 10.301. 1016. 210-TODO 2 12.321.592/0002-03 27524 SAÚDE 3350 1.000.000,00 EXCEPCIONAIS DE 5065 ESTADO MACEIÓ
 
@@ -651,13 +657,15 @@ Nº da BA 006
 
 emenda:
 
+Identificação do objeto (finalidade):
+
 EMENDA DESTINADA AO ATENDIMENTO DAS DEMANDAS DE ATENÇÃO BÁSICA DA SAÚDE PÚBLICA DO MUNICÍPIO DE MARIBONDO.
 
 Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 10.301. 1016. 210-TODO 2 11.264.135/0001-80 27524 SAÚDE 3341 300.000,00 SAÚDE DE MARIBONDO 5065 ESTADO
 
 Nº da BA 007
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 EMENDA DESTINADA AO ATENDIMENTO DAS DEMANDAS DE ATENÇÃO BÁSICA DA SAÚDE PÚBLICA DO MUNICÍPIO
 
@@ -665,7 +673,7 @@ Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário 
 
 Nº da BA 008
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 EMENDA DESTINADA AO ATENDIMENTO DAS DEMANDAS DE ATENÇÃO BÁSICA DA SAÚDE PÚBLICA DO MUNICÍPIO
 
@@ -677,15 +685,21 @@ Parlamentar: DEPUTADO BRUNO TOLEDO
 
 Nº da emenda: BT-03
 
+Identificação do objeto (finalidade):
+
 QUALIFICAÇÃO DA ASSISTENCIA DE MEDIA E ALTA COMPLEXIDADE NO MUNUICÍPIO
 
 Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL 10.302. 0205. 210-TODO 1 DE SAÚDE DE PÃO 09.687.192/0001-20 27524 SAÚDE 4441 300.000,00 4347 ESTADO DE AÇÚCAR
 
 Nº da emenda: BT- 04
 
+Identificação do objeto (finalidade):
+
 Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO ESTADUAL 10.302. 0205. 210-TODO 1 11.659.171/0001-43 27524 SAÚDE 4441 1.518.543,16 DE SAÚDE 4347 ESTADO
 
 Nº da emenda: BT-05
+
+Identificação do objeto (finalidade):
 
 ATENÇÃO BÁSICA
 
@@ -693,11 +707,15 @@ Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do 
 
 Nº da emenda: BT- 06
 
+Identificação do objeto (finalidade):
+
 ATENÇÃO BÁSICA
 
 Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento 10.301. 0205. 210-TODO 1 UNCISAL 12.517.793/0001-08 27524 SAÚDE 4490 150.000,00 4319 ESTADO
 
 Nº da emenda: BT-07
+
+Identificação do objeto (finalidade):
 
 Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento ASSOCIAÇÃO DE COMBATE 10.302. 0205. 210-TODO 1 06.018.231/0001-09 27524 SAÚDE 4441 350.000,00 A DESNUTRIÇÃO - NUTRIR " 4347 ESTADO
 
@@ -707,11 +725,15 @@ Parlamentar: DEPUTADO CABO BEBETO
 
 Nº da emenda: CB 001
 
+Identificação do objeto (finalidade):
+
 GUARDA-CHUVA SAÚDE
 
 Ordem de CNPJ do Unidade Área Natureza da Região de Beneficiário Programa de Trabalho¹ Valor prioridade beneficiário Orçamentária Temática Despesa² Planejamento 210-TODO 4441 784.271,59 GUARDA-CHUVA ESTADO 3 27524 01.030.102/0543-19 SAÚDE SAÚDE 210-TODO 3341 784.271,58 ESTADO
 
 Nº da emenda: CB 002
+
+Identificação do objeto (finalidade):
 
 GUARDA CHUVA SOCIEDADE CIVIL-DEMAIS AREAS
 
@@ -719,7 +741,7 @@ Ordem de CNPJ do Unidade Área Natureza da Região de Beneficiário Programa de 
 
 Nº da CB 004
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 ASSEGURAR O CONTROLE POPULACIONAL DOS ANIMAIS DE RUA
 
@@ -727,7 +749,7 @@ Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário 
 
 Nº da CB 005
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 REFORMA DA COBERTA DA QUADRA E DOS VESTIÁRIOS DO SEMINÁRIO ARQUIDIOCESANO
 
@@ -735,7 +757,7 @@ Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do benefi
 
 Nº da CB 006
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 DESENVOLVER POLÍTICAS DE ATENÇÃO À PESSOA COM DEFICIÊNCIA COM INSTÂNCIAS DO GOVERNO, ENTIDADES E EMPRESAS PRIVADAS
 
@@ -743,7 +765,7 @@ Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do benefi
 
 Nº da CB 007
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 OFERECER ATIVIDADES ESPORTIVAS E DE LAZER A POPULAÇÃO, PRINCIPALMENTE A CARENTE, PROMOVENDO SAÚDE E MELHOR QUALIDADE DE VIDA
 
@@ -751,19 +773,19 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da CB 008
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 OFERECER ATIVIDADES ESPORTIVAS E DE LAZER A POPULAÇÃO, PRINCIPALMENTE A CARENTE, PROMOVENDO SAÚDE E MELHOR QUALIDADE DE VIDA Natureza Ordem de Unidade Programa de Região de Beneficiário CNPJ do beneficiário Área Temática da Valor prioridade Orçamentária Trabalho¹ Planejamento Despesa² 210-TODO 3350 15.000,00 27.812. 1021. ESTADO 2 CT PALMEIRENSE 36.680.453/0001-53 36021 ESPORTE 5163 210-TODO 4450 15.000,00 ESTADO
 
 Nº da CB 009
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 GARANTIR O APOIO AOS PROGRAMAS E PROJETOS DE DESENVOLVIMENTO SOCIAL Natureza Ordem de CNPJ do Unidade Programa Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária de Trabalho¹ Planejamento Despesa² 210-TODO O 3350 LAR BATISTA 08.244. 1027. DESENVOLVIMENTO ESTADO 20.000,00 2 12.320.875/0001-50 15024 MARCOLINA MAGALHÃES 5214 SOCIAL 210-TODO O 4450 ESTADO 20.000,00
 
 Nº da CB 010
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 GARANTIR O APOIO AOS PROGRAMAS E PROJETOS DE DESENVOLVIMENTO SOCIAL
 
@@ -771,7 +793,7 @@ Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do benefi
 
 Nº da CB 011
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 GARANTIR APOIO AOS PROGRAMAS E PROJETOS DE DESENVOLVIMENTO SOCIAL
 
@@ -781,13 +803,15 @@ Nº da CB 017
 
 emenda:
 
+Identificação do objeto (finalidade):
+
 OBRA DE AMPLIAÇÃO DE INFRAESTRUTURA DO SINDICATO DOS TRABALHADORES DO PODER LEGISLATIVO DE ALAGOAS – STPLAL
 
 Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento SINDICATO DOS 210-TODO 3350 7.500,00 TRABALHADORES DO ESTADO 04.122. 0004. 1 PODER LEGISLATIVO 24.471.948/0001-93 26031 INFRAESTRUTURA 2200 210-TODO DE ALAGOAS - 4450 7.500,00 ESTADO STPLAL
 
 Nº da CB 020
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO E MANUTENÇÃO DAS ATIVIDADES DA SANTA CASA DE MISERICÓRDIA DE MACEIÓ
 
@@ -795,7 +819,7 @@ Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário 
 
 Nº da CB 021
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO E MANUTENÇÃO DAS ATIVIDADES DA SANTA CASA DE MISERICÓRDIA DE PENEDO
 
@@ -803,7 +827,7 @@ Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário 
 
 Nº da CB 022
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO E MANUTENÇÃO DAS ATIVIDADES DA SANTA CASA DE MISERICÓRDIA DE SÃO MIGUEL DOS CAMPOS
 
@@ -811,13 +835,13 @@ Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário 
 
 Nº da CB 023
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 ORGANIZAR O SISTEMA DE SAÚDE REGIONALIZADO COM FOCO NAS NECESSIDADES DE SAÚDE DA POPULAÇÃO, DE FORMA COORDENADA E INTEGRADA, COM CONTÍNUA MELHORIA DOS SERVIÇOS PRESTADOS, CUJO OBJETIVO FIM É A QUALIDADE E A SATISFAÇÃO DOS USUÁRIOS Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento 210-TODO ASSOCIAÇÃO DOS 3350 10.302. 1015. ESTADO 20.000,00 2 DEFICIENTES FÍSICOS DE 08.427.999/0001-61 27524 SAÚDE 5070 210-TODO ALAGOAS - ADEFAL 4450 30.000,00 ESTADO
 
 Nº da CB 026
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 GARANTIR O APOIO AOS PROGRAMAS E PROJETOS DE DESENVOLVIMENTO SOCIAL
 
@@ -827,13 +851,15 @@ Nº da CB 027
 
 emenda:
 
+Identificação do objeto (finalidade):
+
 GARANTIR O APOIO AOS PROGRAMAS E PROJETOS DE ASSISTÊNCIA SOCIAL
 
 Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO 3350 RESIDÊNCIA SÃO 08.244. 1027. ASSISTÊNCIA ESTADO 25.000,00 2 28.571.320/0001-10 15526 LUIZ PARA IDOSOS 5221 SOCIAL 210-TODO 4450 ESTADO 25.000,00
 
 Nº da CB 028
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 GARANTIR O APOIO AOS PROGRAMAS E PROJETOS DE ASSISTÊNCIA SOCIAL
 
@@ -841,7 +867,7 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da CB 031
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 GARANTIR O APOIO AOS PROGRAMAS E PROJETOS DE ASSISTÊNCIA SOCIAL Natureza Ordem de Unidade Programa de Região de Beneficiário CNPJ do beneficiário Área Temática da Valor prioridade Orçamentária Trabalho¹ Planejamento Despesa² 210-TODO ASSOCIAÇÃO 3350 08.244. 1027. ESTADO 50.000,00 2 CATÓLICA SÃO 08.585.407/0001-30 15526 ASSISTÊNCIA SOCIAL 5221 210-TODO VICENTE DE PAULO 4450 ESTADO 50.000,00
 
@@ -849,73 +875,49 @@ TOTAL 5.229.086,33
 
 Parlamentar: DEPUTADA CIBELE CORADO DE MOURA
 
-Nº da emenda: CM 004
+Nº da emenda: CM 004 Identificação do objeto (finalidade): APOIAR TECNICAMENTE E/OU FINANCEIRAMENTE OS MUNICÍPIOS, ORIENTANDO-SE PELOS PRINCÍPIOS DA UNIVERSALIDADE, DA ACESSIBILIDADE, DA COORDENAÇÃO, DO CUIDADO, DO VÍNCULO, DA CONTINUIDADE, DA INTEGRALIDADE, DA RESPONSABILIZAÇÃO, DA HUMANIZAÇÃO, DA EQUIDADE, E DA PARTICIPAÇÃO SOCIAL, PROMOVENDO A ORDENAÇÃO DA REDE DE ATENÇÃO A SAÚDE – RAS Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento FUNDO MUNICIPAL 10.301. 1016. 210-TODO 1 DE SAÚDE DE 11.203.936/0001-36 27524 SAÚDE 3341 400.000,00 5065 ESTADO CAPELA
 
-APOIAR TECNICAMENTE E/OU FINANCEIRAMENTE OS MUNICÍPIOS, ORIENTANDO-SE PELOS PRINCÍPIOS DA UNIVERSALIDADE, DA ACESSIBILIDADE, DA COORDENAÇÃO, DO CUIDADO, DO VÍNCULO, DA CONTINUIDADE, DA INTEGRALIDADE, DA RESPONSABILIZAÇÃO, DA HUMANIZAÇÃO, DA EQUIDADE, E DA PARTICIPAÇÃO SOCIAL, PROMOVENDO A ORDENAÇÃO DA REDE DE ATENÇÃO A SAÚDE – RAS Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento FUNDO MUNICIPAL 10.301. 1016. 210-TODO 1 DE SAÚDE DE 11.203.936/0001-36 27524 SAÚDE 3341 400.000,00 5065 ESTADO CAPELA
+Nº da emenda: CM 005 Identificação do objeto (finalidade): APOIAR TECNICAMENTE E/OU FINANCEIRAMENTE OS MUNICÍPIOS, ORIENTANDO-SE PELOS PRINCÍPIOS DA UNIVERSALIDADE, DA ACESSIBILIDADE, DA COORDENAÇÃO, DO CUIDADO, DO VÍNCULO, DA CONTINUIDADE, DA INTEGRALIDADE, DA RESPONSABILIZAÇÃO, DA HUMANIZAÇÃO, DA EQUIDADE, E DA PARTICIPAÇÃO SOCIAL, PROMOVENDO A ORDENAÇÃO DA REDE DE ATENÇÃO A SAÚDE – RAS Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento FUNDO MUNICIPAL 10.301. 1016. 210-TODO 1 DE SAÚDE DE CHÃ 11.401.087/0001-25 27524 SAÚDE 3341 400.000,00 5065 ESTADO PRETA
 
-Nº da emenda: CM 005
-
-APOIAR TECNICAMENTE E/OU FINANCEIRAMENTE OS MUNICÍPIOS, ORIENTANDO-SE PELOS PRINCÍPIOS DA UNIVERSALIDADE, DA ACESSIBILIDADE, DA COORDENAÇÃO, DO CUIDADO, DO VÍNCULO, DA CONTINUIDADE, DA INTEGRALIDADE, DA RESPONSABILIZAÇÃO, DA HUMANIZAÇÃO, DA EQUIDADE, E DA PARTICIPAÇÃO SOCIAL, PROMOVENDO A ORDENAÇÃO DA REDE DE ATENÇÃO A SAÚDE – RAS Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento FUNDO MUNICIPAL 10.301. 1016. 210-TODO 1 DE SAÚDE DE CHÃ 11.401.087/0001-25 27524 SAÚDE 3341 400.000,00 5065 ESTADO PRETA
-
-Nº da emenda: CM 006
-
-APOIAR TECNICAMENTE E/OU FINANCEIRAMENTE OS MUNICÍPIOS, ORIENTANDO-SE PELOS PRINCÍPIOS DA UNIVERSALIDADE, DA ACESSIBILIDADE, DA COORDENAÇÃO, DO CUIDADO, DO VÍNCULO, DA CONTINUIDADE, DA INTEGRALIDADE, DA RESPONSABILIZAÇÃO, DA HUMANIZAÇÃO, DA EQUIDADE, E DA PARTICIPAÇÃO SOCIAL, PROMOVENDO A ORDENAÇÃO DA REDE DE ATENÇÃO A SAÚDE – RAS Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento FUNDO MUNICIPAL 10.301. 1016. 210-TODO 1 DE SAÚDE DE 11.432.702/0001-60 27524 SAÚDE 3341 1.518.543,16 5065 ESTADO PARIPUEIRA
+Nº da emenda: CM 006 Identificação do objeto (finalidade): APOIAR TECNICAMENTE E/OU FINANCEIRAMENTE OS MUNICÍPIOS, ORIENTANDO-SE PELOS PRINCÍPIOS DA UNIVERSALIDADE, DA ACESSIBILIDADE, DA COORDENAÇÃO, DO CUIDADO, DO VÍNCULO, DA CONTINUIDADE, DA INTEGRALIDADE, DA RESPONSABILIZAÇÃO, DA HUMANIZAÇÃO, DA EQUIDADE, E DA PARTICIPAÇÃO SOCIAL, PROMOVENDO A ORDENAÇÃO DA REDE DE ATENÇÃO A SAÚDE – RAS Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento FUNDO MUNICIPAL 10.301. 1016. 210-TODO 1 DE SAÚDE DE 11.432.702/0001-60 27524 SAÚDE 3341 1.518.543,16 5065 ESTADO PARIPUEIRA
 
 Nº da emenda: CM 007
 
-APOIAR TECNICAMENTE E/OU FINANCEIRAMENTE OS MUNICÍPIOS, ORIENTANDO-SE PELOS PRINCÍPIOS DA UNIVERSALIDADE, DA ACESSIBILIDADE, DA COORDENAÇÃO, DO CUIDADO, DO VÍNCULO, DA CONTINUIDADE, DA INTEGRALIDADE, DA RESPONSABILIZAÇÃO, DA HUMANIZAÇÃO, DA EQUIDADE, E DA PARTICIPAÇÃO SOCIAL, PROMOVENDO A ORDENAÇÃO DA REDE DE ATENÇÃO A SAÚDE – RAS Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento FUNDO MUNICIPAL DE SAÚDE DE 10.301. 1016. 210-TODO 1 11.206.753/0001-74 27524 SAÚDE 3341 300.000,00 MINADOR DO 5065 ESTADO NEGRÃO
+Identificação do objeto (finalidade): APOIAR TECNICAMENTE E/OU FINANCEIRAMENTE OS MUNICÍPIOS, ORIENTANDO-SE PELOS PRINCÍPIOS DA UNIVERSALIDADE, DA ACESSIBILIDADE, DA COORDENAÇÃO, DO CUIDADO, DO VÍNCULO, DA CONTINUIDADE, DA INTEGRALIDADE, DA RESPONSABILIZAÇÃO, DA HUMANIZAÇÃO, DA EQUIDADE, E DA PARTICIPAÇÃO SOCIAL, PROMOVENDO A ORDENAÇÃO DA REDE DE ATENÇÃO A SAÚDE – RAS Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento FUNDO MUNICIPAL DE SAÚDE DE 10.301. 1016. 210-TODO 1 11.206.753/0001-74 27524 SAÚDE 3341 300.000,00 MINADOR DO 5065 ESTADO NEGRÃO
 
-Nº da emenda: CM 008
-
-ARTICULAR E INTEGRAR AS INSTÂNCIAS PÚBLICAS GOVERNAMENTAIS E DA SOCIEDADE CIVIL, NO ÂMBITO DA POLÍTICA DE ASSISTÊNCIA SOCIAL, NA APLICAÇÃO DE INSTRUMENTOS NORMATIVOS E NOS MECANISMOS DE PROTEÇÃO SOCIAL BÁSICA E ESPECIAL. Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento ASSOCIAÇÃO 08.244. 1027. ASSISTÊNCIA 210-TODO 2 BENEFICENTE PEDRO 21.566.077/0001-01 15024 3350 100.000,00 5214 SOCIAL ESTADO HENRIQUE
+Nº da emenda: CM 008 Identificação do objeto (finalidade): ARTICULAR E INTEGRAR AS INSTÂNCIAS PÚBLICAS GOVERNAMENTAIS E DA SOCIEDADE CIVIL, NO ÂMBITO DA POLÍTICA DE ASSISTÊNCIA SOCIAL, NA APLICAÇÃO DE INSTRUMENTOS NORMATIVOS E NOS MECANISMOS DE PROTEÇÃO SOCIAL BÁSICA E ESPECIAL. Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento ASSOCIAÇÃO 08.244. 1027. ASSISTÊNCIA 210-TODO 2 BENEFICENTE PEDRO 21.566.077/0001-01 15024 3350 100.000,00 5214 SOCIAL ESTADO HENRIQUE
 
 Nº da CM 009
 
-emenda:
-
-ARTICULAR E INTEGRAR AS INSTÂNCIAS PÚBLICAS GOVERNAMENTAIS E DA SOCIEDADE CIVIL, NO ÂMBITO DA POLÍTICA DE ASSISTÊNCIA SOCIAL, NA APLICAÇÃO DE INSTRUMENTOS NORMATIVOS E NOS MECANISMOS DE PROTEÇÃO SOCIAL BÁSICA E ESPECIAL. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento INSTITUTO ILHA DA 08.244. 1027. ASSISTÊNCIA 210-TODO 2 41.952.355/0001-68 15024 3350 300.000,00 CRÔA 5214 SOCIAL ESTADO
+emenda: Identificação do objeto (finalidade): ARTICULAR E INTEGRAR AS INSTÂNCIAS PÚBLICAS GOVERNAMENTAIS E DA SOCIEDADE CIVIL, NO ÂMBITO DA POLÍTICA DE ASSISTÊNCIA SOCIAL, NA APLICAÇÃO DE INSTRUMENTOS NORMATIVOS E NOS MECANISMOS DE PROTEÇÃO SOCIAL BÁSICA E ESPECIAL. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento INSTITUTO ILHA DA 08.244. 1027. ASSISTÊNCIA 210-TODO 2 41.952.355/0001-68 15024 3350 300.000,00 CRÔA 5214 SOCIAL ESTADO
 
 Nº da CM 010
 
-emenda:
-
-APOIAR A PRÁTICA DE ESPORTES POR MEIO DA AMPLIAÇÃO, REFORMA, REQUALIFICAÇÃO E MODERNIZAÇÃO DE EQUIPAMENTOS DE ESPORTE E LAZER, COM ÊNFASE EM MELHORIAS URBANAS NAS ÁREAS COM MAIORES ÍNDICES DE VIOLÊNCIA DO ESTADO, BEM COMO FORTALECER A CIDADANIA E A QUALIDADE DE VIDA DAS POPULAÇÕES EM SITUAÇÃO DE VULNERABILIDADE. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento FEDERAÇÃO 27.812. 1021. 210-TODO 3 ALAGOANA DE 09.315.581/0001-25 36021 ESPORTE 3350 20.000,00 5163 ESTADO HANDEBOL
+emenda: Identificação do objeto (finalidade): APOIAR A PRÁTICA DE ESPORTES POR MEIO DA AMPLIAÇÃO, REFORMA, REQUALIFICAÇÃO E MODERNIZAÇÃO DE EQUIPAMENTOS DE ESPORTE E LAZER, COM ÊNFASE EM MELHORIAS URBANAS NAS ÁREAS COM MAIORES ÍNDICES DE VIOLÊNCIA DO ESTADO, BEM COMO FORTALECER A CIDADANIA E A QUALIDADE DE VIDA DAS POPULAÇÕES EM SITUAÇÃO DE VULNERABILIDADE. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento FEDERAÇÃO 27.812. 1021. 210-TODO 3 ALAGOANA DE 09.315.581/0001-25 36021 ESPORTE 3350 20.000,00 5163 ESTADO HANDEBOL
 
 Nº da CM 011
 
-emenda:
-
-APOIAR A PRÁTICA DE ESPORTES POR MEIO DA AMPLIAÇÃO, REFORMA, REQUALIFICAÇÃO E MODERNIZAÇÃO DE EQUIPAMENTOS DE ESPORTE E LAZER, COM ÊNFASE EM MELHORIAS URBANAS NAS ÁREAS COM MAIORES ÍNDICES DE VIOLÊNCIA DO ESTADO, BEM COMO FORTALECER A CIDADANIA E A QUALIDADE DE VIDA DAS POPULAÇÕES EM SITUAÇÃO DE VULNERABILIDADE. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento FEDERAÇÃO DE 27.812. 1021. 210-TODO 3 BASKETBALL DE 08.629.727/0001-44 36021 ESPORTE 3350 20.000,00 5163 ESTADO ALAGOAS
+emenda: Identificação do objeto (finalidade): APOIAR A PRÁTICA DE ESPORTES POR MEIO DA AMPLIAÇÃO, REFORMA, REQUALIFICAÇÃO E MODERNIZAÇÃO DE EQUIPAMENTOS DE ESPORTE E LAZER, COM ÊNFASE EM MELHORIAS URBANAS NAS ÁREAS COM MAIORES ÍNDICES DE VIOLÊNCIA DO ESTADO, BEM COMO FORTALECER A CIDADANIA E A QUALIDADE DE VIDA DAS POPULAÇÕES EM SITUAÇÃO DE VULNERABILIDADE. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento FEDERAÇÃO DE 27.812. 1021. 210-TODO 3 BASKETBALL DE 08.629.727/0001-44 36021 ESPORTE 3350 20.000,00 5163 ESTADO ALAGOAS
 
 Nº da CM 012
 
-emenda:
-
-APOIAR A PRÁTICA DE ESPORTES POR MEIO DA AMPLIAÇÃO, REFORMA, REQUALIFICAÇÃO E MODERNIZAÇÃO DE EQUIPAMENTOS DE ESPORTE E LAZER, COM ÊNFASE EM MELHORIAS URBANAS NAS ÁREAS COM MAIORES ÍNDICES DE VIOLÊNCIA DO ESTADO, BEM COMO FORTALECER A CIDADANIA E A QUALIDADE DE VIDA DAS POPULAÇÕES EM SITUAÇÃO DE VULNERABILIDADE. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento ASSOCIAÇÃO CAPOEIRA 27.812. 1021. 210-TODO 3 26.939.360/0001-47 36021 ESPORTE 3350 15.000,00 CANDEIAS DE ALAGOAS 5163 ESTADO
+emenda: Identificação do objeto (finalidade): APOIAR A PRÁTICA DE ESPORTES POR MEIO DA AMPLIAÇÃO, REFORMA, REQUALIFICAÇÃO E MODERNIZAÇÃO DE EQUIPAMENTOS DE ESPORTE E LAZER, COM ÊNFASE EM MELHORIAS URBANAS NAS ÁREAS COM MAIORES ÍNDICES DE VIOLÊNCIA DO ESTADO, BEM COMO FORTALECER A CIDADANIA E A QUALIDADE DE VIDA DAS POPULAÇÕES EM SITUAÇÃO DE VULNERABILIDADE. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento ASSOCIAÇÃO CAPOEIRA 27.812. 1021. 210-TODO 3 26.939.360/0001-47 36021 ESPORTE 3350 15.000,00 CANDEIAS DE ALAGOAS 5163 ESTADO
 
 Nº da CM 013
 
-emenda:
-
-APOIAR A PRÁTICA DE ESPORTES POR MEIO DA AMPLIAÇÃO, REFORMA, REQUALIFICAÇÃO E MODERNIZAÇÃO DE EQUIPAMENTOS DE ESPORTE E LAZER, COM ÊNFASE EM MELHORIAS URBANAS NAS ÁREAS COM MAIORES ÍNDICES DE VIOLÊNCIA DO ESTADO, BEM COMO FORTALECER A CIDADANIA E A QUALIDADE DE VIDA DAS POPULAÇÕES EM SITUAÇÃO DE VULNERABILIDADE. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento ASSOCIAÇÃO DOS 27.812. 1021. 210-TODO 3 MORADORES DO 35.742.477/0001-27 36021 ESPORTE 3350 25.000,00 5163 ESTADO RESIDENCIAL
+emenda: Identificação do objeto (finalidade): APOIAR A PRÁTICA DE ESPORTES POR MEIO DA AMPLIAÇÃO, REFORMA, REQUALIFICAÇÃO E MODERNIZAÇÃO DE EQUIPAMENTOS DE ESPORTE E LAZER, COM ÊNFASE EM MELHORIAS URBANAS NAS ÁREAS COM MAIORES ÍNDICES DE VIOLÊNCIA DO ESTADO, BEM COMO FORTALECER A CIDADANIA E A QUALIDADE DE VIDA DAS POPULAÇÕES EM SITUAÇÃO DE VULNERABILIDADE. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento ASSOCIAÇÃO DOS 27.812. 1021. 210-TODO 3 MORADORES DO 35.742.477/0001-27 36021 ESPORTE 3350 25.000,00 5163 ESTADO RESIDENCIAL
 
 GRACILIANO RAMOS
 
 Nº da CM 014
 
-emenda:
+emenda: Identificação do objeto (finalidade): APOIAR E DESENVOLVER OS FESTIVAIS CULTURAIS NO ESTADO, POR MEIO DA AMPLIAÇÃO DO APOIO FINANCEIRO E LOGÍSTICO, VISANDO IMPULSIONAR A DIVERSIDADE CULTURAL, VALORIZAR ARTISTAS LOCAIS ALÉM DE FOMENTAR A ECONOMIA CRIATIVA, GARANTINDO O SUCESSO E A CONTINUIDADE DOS FESTIVAIS CULTURAIS NO ESTADO. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento ASSOCIAÇÃO TEATRAL 13.392. 1020. 210-TODO 2 05.162.686/0001-30 18021 CULTURA 3350 50.000,00 NEGA FULÔ 5104 ESTADO Nº da CM 015
 
-APOIAR E DESENVOLVER OS FESTIVAIS CULTURAIS NO ESTADO, POR MEIO DA AMPLIAÇÃO DO APOIO FINANCEIRO E LOGÍSTICO, VISANDO IMPULSIONAR A DIVERSIDADE CULTURAL, VALORIZAR ARTISTAS LOCAIS ALÉM DE FOMENTAR A ECONOMIA CRIATIVA, GARANTINDO O SUCESSO E A CONTINUIDADE DOS FESTIVAIS CULTURAIS NO ESTADO. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento ASSOCIAÇÃO TEATRAL 13.392. 1020. 210-TODO 2 05.162.686/0001-30 18021 CULTURA 3350 50.000,00 NEGA FULÔ 5104 ESTADO Nº da CM 015
-
-emenda:
-
-APOIAR E DESENVOLVER OS FESTIVAIS CULTURAIS NO ESTADO, POR MEIO DA AMPLIAÇÃO DO APOIO FINANCEIRO E LOGÍSTICO, VISANDO IMPULSIONAR A DIVERSIDADE CULTURAL, VALORIZAR ARTISTAS LOCAIS ALÉM DE FOMENTAR A ECONOMIA CRIATIVA, GARANTINDO O SUCESSO E A CONTINUIDADE DOS FESTIVAIS CULTURAIS NO ESTADO. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento COOPERATIVA DOS 13.392. 1020. 210-TODO 3 ARTESAOS DA BARRA 08.742.315/0001-16 18021 CULTURA 3350 30.000,00 5104 ESTADO NOVA – COOPERARTEBAN
+emenda: Identificação do objeto (finalidade): APOIAR E DESENVOLVER OS FESTIVAIS CULTURAIS NO ESTADO, POR MEIO DA AMPLIAÇÃO DO APOIO FINANCEIRO E LOGÍSTICO, VISANDO IMPULSIONAR A DIVERSIDADE CULTURAL, VALORIZAR ARTISTAS LOCAIS ALÉM DE FOMENTAR A ECONOMIA CRIATIVA, GARANTINDO O SUCESSO E A CONTINUIDADE DOS FESTIVAIS CULTURAIS NO ESTADO. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento COOPERATIVA DOS 13.392. 1020. 210-TODO 3 ARTESAOS DA BARRA 08.742.315/0001-16 18021 CULTURA 3350 30.000,00 5104 ESTADO NOVA – COOPERARTEBAN
 
 Nº da CM 016
 
-emenda:
-
-IMPLANTAR E PROMOVER A POLÍTICA DE EDUCAÇÃO AMBIENTAL NO ESTADO, GARANTINDO A CONSERVAÇÃO E A MANUTENÇÃO DA BIODIVERSIDADE, PROMOVENDO A CONSERVAÇÃO DOS SOLOS, A PRODUÇÃO AGRÍCOLA, A BIODIVERSIDADE E A CONVIVÊNCIA SUSTENTAVÉL COM A SEMIARIDEZ EM REGIÕES SUSCETÍVEIS À DESERTIFICAÇÃO. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento ASSOCIAÇÃO BENEFICENTE AMO OS 18.541. 1028. MEIO 210-TODO 3 37.808.019/0001-79 23032 3350 10.000,00 ANIMAIS ELISABETH 5056 AMBIENTE ESTADO PINTO – ABAAEP
+emenda: Identificação do objeto (finalidade): IMPLANTAR E PROMOVER A POLÍTICA DE EDUCAÇÃO AMBIENTAL NO ESTADO, GARANTINDO A CONSERVAÇÃO E A MANUTENÇÃO DA BIODIVERSIDADE, PROMOVENDO A CONSERVAÇÃO DOS SOLOS, A PRODUÇÃO AGRÍCOLA, A BIODIVERSIDADE E A CONVIVÊNCIA SUSTENTAVÉL COM A SEMIARIDEZ EM REGIÕES SUSCETÍVEIS À DESERTIFICAÇÃO. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento ASSOCIAÇÃO BENEFICENTE AMO OS 18.541. 1028. MEIO 210-TODO 3 37.808.019/0001-79 23032 3350 10.000,00 ANIMAIS ELISABETH 5056 AMBIENTE ESTADO PINTO – ABAAEP
 
 TOTAL 3.188.543,16
 
@@ -923,31 +925,31 @@ Parlamentar: DEPUTADO DELEGADO LEONAM
 
 Nº da DL 001
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 ATENDIMENTO DAS DEMANDAS DE CUSTEIO DA SAÚDE PÚBLICA, NO QUE DIZ RESPEITO AO CONTROLE DE EPIDEMIOLOGIA E ZOONOSE. Programa Natureza Ordem de CNPJ do Unidade Beneficiário de Área Temática da Região de Planejamento Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² FUNDO 10.305. 204-REGIÃO 1 MUNICIPAL DE 07.792.137/0001-75 27524 SAÚDE 3341 2.000.000,00 1014. 5078 METROPOLITANA SAÚDE MACEIÓ
 
 Nº da DL 002
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 AMPLIAR O ACESSO AOS MEDICAMENTOS E INSUMOS. Programa Natureza Ordem de CNPJ do Unidade Beneficiário de Área Temática da Região de Planejamento Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² SANTA CASA DE 10.303. 2 MISESICÓRDIA DE 12.307.187/0001-50 27524 SAÚDE 3350 210-TODO ESTADO 618.543,17 1015. 5075 MACEIÓ
 
 Nº da DL 003
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 APOIAR AS ORGANIZAÇÕES DA SOCIEDADE CIVIL DE FINALIDADE ESPORTIVA. Programa Natureza Ordem de CNPJ do Unidade Beneficiário de Área Temática da Região de Planejamento Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² CENTRO 27.811. 2 SPORTIVO 12.183.299/0001-46 36021 ESPORTE E LAZER 3350 210-TODO ESTADO 1.500.000,00 1021. 5170 ALAGOANO
 
 Nº da DL 004
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 REFORMA DA ESCOLA DA POLÍCIA CIVIL Programa Natureza Ordem de CNPJ do Unidade Beneficiário de Área Temática da Região de Planejamento Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² POLICIA CIVIL DO 06.122. 2 ESTADO DE 06.062.642/0001-00 19035 SEGURANÇAPÚBLICA 3390 210-TODO ESTADO 500.000,00 0004. 2200 ALAGOAS
 
 Nº da DL 005
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 APOIAR AS ORGANIZAÇÕES DA SOCIEDADE CIVIL DE FINALIDADE ESPORTIVA.
 
@@ -955,7 +957,7 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da DL 006
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 COMPRA DE EQUIPAMENTOS E BENS DURÁVEIS
 
@@ -963,7 +965,7 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da DL 007
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 AMPLIAR O ACESSO AOS MEDICAMENTOS E INSUMOS.
 
@@ -971,63 +973,61 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da DL 008
 
-emenda:
-
-FOMENTAR AS AÇÕES DAS POLITICAS DE ATENÇÃO A PESSOA COM DEFICIÊNCIA ATRAVÉS DE ORGANIZAÇÃO DA SOCIEDADE CIVIL.
+emenda: Identificação do objeto (finalidade): FOMENTAR AS AÇÕES DAS POLITICAS DE ATENÇÃO A PESSOA COM DEFICIÊNCIA ATRAVÉS DE ORGANIZAÇÃO DA SOCIEDADE CIVIL.
 
 Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento 14.242. 1044. DIREITOS DA 210-TODO 3 INSTITUTO AMOR 21 22.597.093´0001-16 24038 3350 60.000,00 5014 CIDADANIA ESTADO
 
 Nº da DL 009
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 FOMENTAR AS AÇÕES DAS POLITICAS DE ATENÇÃO A PESSOA COM DEFICIÊNCIA ATRAVÉS DE ORGANIZAÇÃO DA SOCIEDADE CIVIL. Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² 210-TODO ASSOCIAÇÃO DE 3350 40.000,00 14.242. 1044. DIREITOS DA ESTADO 3 AMIGOS DO AUTISTA 10.775.704/0001-90 24038 5014 CIDADANIA 210-TODO DE ALAGOAS - AMA 4450 20.000,00 ESTADO
 
 Nº da DL 010
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO DE ATIVIDADES DE ESPORTE EM ALAGOAS Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² INSTITUTO PROJETO 27.812. 1021. ESPORTE E 210-TODO 3 24.375.383/0001-40 36021 3350 80.000,00 VENCEDOR 5163 LAZER ESTADO
 
 Nº da DL 011
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 FOMENTAR AS AÇÕES DAS POLITICAS DE ATENÇÃO A PESSOA COM DEFICIÊNCIA ATRAVÉS DE ORGANIZAÇÃO DA SOCIEDADE CIVIL. Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² ASSOCIAÇÃO DOS 14.242. 1044. DIREITOS DA 210-TODO 3 DEFICIENTES FÍSICOS 08.427.999/0001-61 24038 3350 20.000,00 5014 CIDADANIA ESTADO DE ALAGOAS - ADEFAL
 
 Nº da DL 012
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO DE FESTIVAIS E EVENTOS DA CULTURA NERD ALAGOANA Natureza Valor Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² ASSOCIAÇÃO 13.392. 1020. 210-TODO 3 ALAGOANA DA 42.693.862/0001-97 18021 CULTURA 3350 36.000,00 5104 ESTADO CULTURA NERD
 
 Nº da DL 013
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO DO ABRIGO LAR LEAL PARA IDOSOS Unidade Natureza Valor Ordem de Programa de Beneficiário CNPJ do beneficiário Orçamentári Área Temática da Região de Planejamento prioridade Trabalho¹ a Despesa² LAR EVANGÉLICO 08.244. 1027. ASSISTÊNCIA 3 PASTOR ESPERIDIÃO DE 08.462.843/0001-11 15024 3350 210-TODO ESTADO 88.543,16 5221 SOCIAL ALMEIDA - LEAL
 
 Nº da DL 014
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO DE FESTIVAIS E EVENTOS Unidade Natureza Valor Ordem de Programa de Beneficiário CNPJ do beneficiário Orçamentári Área Temática da Região de Planejamento prioridade Trabalho¹ a Despesa² FUNDAÇÃO MUNICIPAL 13.392. 1020. 204-REGIÃO 3 DE AÇÃO CULTURAL - 01.834.835/0001-00 18021 CULTURA 3340 50.000,00 5104 METROPOLITANA FMAC
 
 Nº da DL 015
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 Unidade Natureza Ordem de Programa de Beneficiário CNPJ do beneficiário Orçamentári Área Temática da Região de Planejamento Valor prioridade Trabalho¹ a Despesa² SINDICATO DOS TRABALHADORES DO 04.122. 0004. 3 24.471.948/0001-93 26031 INFRAESTRUTURA 3350 210-TODO ESTADO 10.000,00 PODER LEGISLATIVO 2200 DE ALAGOAS - STPLAL
 
 Nº da DL 016
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 Unidade Natureza Ordem de Programa de Beneficiário CNPJ do beneficiário Orçamentári Área Temática da Região de Planejamento Valor prioridade Trabalho¹ a Despesa² ORGANIZAÇÃO DE 28.845. 0000. 3 13017 10.000,00 SOCIEDADE CIVIL 2056
 
 Nº da DL 017
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento ORGANIZAÇÃO DE 28.845. 0000. 3 13017 10.000,00 SOCIEDADE CIVIL 2056
 
@@ -1035,11 +1035,11 @@ TOTAL 5.237.086,33
 
 Parlamentar: DEPUTADO DR. JOSÉ WANDERLEY NETO
 
-Nº da emenda: DRW 001
+Nº da emenda: DRW 001 Identificação do objeto (finalidade):
 
 Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento 1 FUNDO DE SAÚDE 2.618.543,16
 
-Nº da emenda: DRW 002
+Nº da emenda: DRW 002 Identificação do objeto (finalidade):
 
 Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento ORGANIZAÇÃO DA 1 SOCIEDADE CIVIL – 2.618.543,16 SAÚDE
 
@@ -1049,11 +1049,13 @@ Parlamentar: DEPUTADO DUDU RONALSA
 
 Nº da emenda: DR 001
 
+Identificação do objeto (finalidade):
+
 DIAGNÓSTICO E ACOMPANHAMENTO DE PESSOAS HIPERTENSOS E COM PROPENSÃO A DOENÇAS CARDIOVASCULARES. POR MEIO DA REALIZAÇÃO DE AFERIÇÃO DE PRESSÃO, EXAMES LABORATORIAIS, EXAME DE ELETROCARDIOGRAMAS, DE MAPA E HOLTER. Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento INSTITUTO DIVA 210-TODO 1 12.955.134/0001-45 27524 10.301.0205.4319 SAÚDE 3390 1.618.543,17 ALVES DO BRASIL ESTADO
 
 Nº da DR 002
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO
 
@@ -1061,13 +1063,13 @@ Natureza Ordem de CNPJ do Unidade Programa de Área Região de Beneficiário da 
 
 Nº da DR 003
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO Natureza Ordem de CNPJ do Unidade Programa de Área Região de Beneficiário da Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Planejamento Despesa² IEPA-INSTITUTO 210-TODO 1 EDUCACIONALPROFISSIONALIZANTE 33.686.401/0001-04 20020 12.368.1013.3775 EDUCAÇÃO 3390 800.000,00 ESTADO DA AMERICA
 
 Nº da DR 004
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CUSTEIO Natureza Ordem de CNPJ do Unidade Programa de Área Região de Beneficiário da Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Planejamento Despesa² 210-TODO 1 CENTRO SPORTIVO ALAGOANO 12.183.299/0001-46 36021 27.812.0010.4392 ESPORTE 36021 1.818.543,16 ESTADO
 
@@ -1075,47 +1077,33 @@ TOTAL 5.237.086,33
 
 Parlamentar: DEPUTADA MARIA DE FATIMA MOREIRA CANUTO
 
-Nº da emenda: FCR 002
-
-CUSTEIO DAS DESPESAS DE SAÚDE DA ATENÇÃO PRIMÁRIA DO MUNICÍPIO Ordem de CNPJ do Unidade Programa de Área Natureza Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática da Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 2 SAÚDE MAR 11.594.727/0001-60 27524 10.301.1016.5065 SAÚDE 3341 200.000,00 ESTADO VERMELHO
+Nº da emenda: FCR 002 Identificação do objeto (finalidade): CUSTEIO DAS DESPESAS DE SAÚDE DA ATENÇÃO PRIMÁRIA DO MUNICÍPIO Ordem de CNPJ do Unidade Programa de Área Natureza Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática da Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 2 SAÚDE MAR 11.594.727/0001-60 27524 10.301.1016.5065 SAÚDE 3341 200.000,00 ESTADO VERMELHO
 
 Nº da FCR 004
 
-emenda:
-
-CUSTEIO DAS DESPESAS DE SAÚDE DA ATENÇÃO PRIMÁRIA DO MUNICÍPIO Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 11.405.124/0001-73 27524 10.301.1016.5065 SAÚDE 3341 1.718.543,17 SAÚDE PILAR ESTADO
+emenda: Identificação do objeto (finalidade): CUSTEIO DAS DESPESAS DE SAÚDE DA ATENÇÃO PRIMÁRIA DO MUNICÍPIO Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 11.405.124/0001-73 27524 10.301.1016.5065 SAÚDE 3341 1.718.543,17 SAÚDE PILAR ESTADO
 
 Nº da FCR 006
 
-emenda:
-
-OFERTA DE SERVIÇOS DE SAÚDE Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento INSTITUTO OBJETIVA 210-TODO 2 20.485.436/0001-25 27524 10.302.1015.5070 SAÚDE 3350 500.000,00 ALAGOAS ESTADO
+emenda: Identificação do objeto (finalidade): OFERTA DE SERVIÇOS DE SAÚDE Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento INSTITUTO OBJETIVA 210-TODO 2 20.485.436/0001-25 27524 10.302.1015.5070 SAÚDE 3350 500.000,00 ALAGOAS ESTADO
 
 Nº da FCR 008
 
-emenda:
-
-REFORMA E MANUTENÇÃO DAS INSTALAÇÕES FÍSICAS Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento
+emenda: Identificação do objeto (finalidade): REFORMA E MANUTENÇÃO DAS INSTALAÇÕES FÍSICAS Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento
 
 ACADEMIA 210-TODO 2 ALAGOANA DE 12.317.947/0001-00 18021 13.122.0004.2200 CULTURA 4450 10.000,00 ESTADO LETRAS Nº da FCR 009
 
-emenda:
-
-OFERTA DE SERVIÇOS DE ASSISTÊNCIA SOCIAL Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento
+emenda: Identificação do objeto (finalidade): OFERTA DE SERVIÇOS DE ASSISTÊNCIA SOCIAL Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento
 
 INSTITUTO RICARDO ASSISTÊNCIA 210-TODO 2 19.222.609/0001-33 15526 08.244.1027.5221 3350 50.000,00 CALHEIROS SOCIAL ESTADO
 
 Nº da FCR 010
 
-emenda:
-
-OFERTA DE SERVIÇOS DE ASSISTÊNCIA SOCIAL Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento ASSISTÊNCIA 210-TODO 2 INSTITUTO MEDEIROS 08.352.586/0001-65 15526 08.244.1027.5221 3350 50.000,00 SOCIAL ESTADO
+emenda: Identificação do objeto (finalidade): OFERTA DE SERVIÇOS DE ASSISTÊNCIA SOCIAL Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento ASSISTÊNCIA 210-TODO 2 INSTITUTO MEDEIROS 08.352.586/0001-65 15526 08.244.1027.5221 3350 50.000,00 SOCIAL ESTADO
 
 Nº da FCR 012
 
-emenda:
-
-OFERTA DE SERVIÇOS DE SAÚDE Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento REDE FEMININA DE 210-TODO 2 12.212.544/0001-04 27524 10.302.1015.5070 SAÚDE 3350 200.000,00 COMBATE AO CÂNCER ESTADO
+emenda: Identificação do objeto (finalidade): OFERTA DE SERVIÇOS DE SAÚDE Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento REDE FEMININA DE 210-TODO 2 12.212.544/0001-04 27524 10.302.1015.5070 SAÚDE 3350 200.000,00 COMBATE AO CÂNCER ESTADO
 
 TOTAL 2.728.543,17
 
@@ -1123,11 +1111,15 @@ Parlamentar: DEPUTADO FERNANDO SOARES PEREIRA
 
 Nº da emenda: FP 001
 
+Identificação do objeto (finalidade):
+
 Transferência Definida
 
 Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento ASSOCIAÇÃO COMUNITARIA E 08.244. 1027. ASSISTÊNCIA 210-TODO 1 CULTURAL DOS 02.604.628/0001-21 15024 4450 2.618.543,16 5214 SOCIAL ESTADO ROMEIROS DE JUNQUEIRO
 
 Nº da emenda: FP 002
+
+Identificação do objeto (finalidade):
 
 Transferência Definida - Guarda Chuva
 
@@ -1139,31 +1131,39 @@ Parlamentar: DEPUTADA FLÁVIA CAVALCANTE
 
 Nº da emenda: FC 001
 
+Identificação do objeto (finalidade):
+
 AÇÃO / CUSTEIO DA SAÚDE
 
 Natureza Ordem de Unidade Programa de Região de Beneficiário CNPJ do beneficiário Área Temática da Valor prioridade Orçamentária Trabalho¹ Planejamento Despesa² FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DE 13.164.739/0001-80 27524 10.302.0205.4347 SÁUDE 3341 1.500.000,00 ESTADO MATRIZ DE CAMARAGIBE
 
 Nº da emenda: FC 002
 
+Identificação do objeto (finalidade):
+
 AÇÃO / CUSTEIO DA SAÚDE Natureza Ordem de Unidade Programa de Região de Beneficiário CNPJ do beneficiário Área Temática da Valor prioridade Orçamentária Trabalho¹ Planejamento Despesa² FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DE SÃO 11.940.419/0001-40 27524 10.302.0205.4347 SÁUDE 3341 1.500.000,00 ESTADO LÚIS DO QUITUNDE
 
 Nº da emenda: FC 003
+
+Identificação do objeto (finalidade):
 
 CUSTEIO DAS DEMANDAS DE INFRAESTRUTURA Natureza Ordem de Unidade Programa de Região de Beneficiário CNPJ do beneficiário Área Temática da Valor prioridade Orçamentária Trabalho¹ Planejamento Despesa² MUNICÍPIO DE 210-TODO 2 MATRIZ DE 12.342.663/0001-73 13017 28.845.0000.2056 INFRAESTRUTURA 4440 500.000,00 ESTADO CAMARAGIBE
 
 Nº da emenda: FC 004
 
+Identificação do objeto (finalidade):
+
 CUSTEIO DAS DEMANDAS DE INFRAESTRUTURA Natureza Ordem de Unidade Programa de Região de Beneficiário CNPJ do beneficiário Área Temática da Valor prioridade Orçamentária Trabalho¹ Planejamento Despesa² MUNICÍPIO DE 210-TODO 2 SÃO LUÍS DO 12.342.671/0001-10 13017 28.845.0000.2056 INFRAESTRUTURA 4440 500.000,00 ESTADO QUITUNDE
 
 Nº da FC 005
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 AQUISIÇÃO DE RECURSOS MATERIAIS Natureza Ordem de Unidade Programa de Área Região de Beneficiário CNPJ do beneficiário da Valor prioridade Orçamentária Trabalho¹ Temática Planejamento Despesa² AGREMIAÇÃO SPORTIVA 210-TODO 2 12.439.568/0001-92 36021 27.122.0004.2001 ESPORTE 3350 237.086,33 ARAPIRAQUENSE – ASA ESTADO
 
 Nº da FC 006
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 DESENVOLVER ATIVIDADES DE ESPORTE, LAZER E JUVENTUDE Natureza Ordem de Unidade Programa de Área Região de Beneficiário CNPJ do beneficiário da Valor prioridade Orçamentária Trabalho¹ Temática Planejamento Despesa² CLUBE REGATAS DO 210-TODO 1 12.159.281/0001-09 36021 27.812.0010.4392 ESPORTE 3350 1.000.000,00 BRASIL – CRB ESTADO
 
@@ -1179,7 +1179,7 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da FT002
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 MANUTENÇÃO DOS SERVIÇOS NA ÁREA DE SAÚDE
 
@@ -1187,7 +1187,7 @@ Ordem de CNPJ do Unidade Programa de Área Natureza Região de Beneficiário Val
 
 Nº da FT 003
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 Ordem de CNPJ do Unidade Programa de Área Natureza Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática da Despesa² Planejamento ORGANIZAÇÃO DA 210-TODO 1 SOCIEDADE CIVIL-DEMAIS 13017 28.845. 0000. 2056 3350 618.543,16 ESTADO ÁREAS
 
@@ -1196,6 +1196,8 @@ TOTAL 5.237.086,33
 Parlamentar: DEPUTADA GABI GONÇALVES
 
 Nº da emenda: GG 002
+
+Identificação do objeto (finalidade):
 
 CONSTRUÇÃO DE UM CENTRO ESPECIALIZADO DE REABILITAÇÃO - CER II DE MODALIDADE FÍSICA E INTELECTUAL
 
@@ -1207,9 +1209,13 @@ Parlamentar: DEPUTADO GALBA NOVAES DE CASTRO JUNIOR
 
 Nº da emenda: GN 001
 
+Identificação do objeto (finalidade):
+
 DESENVOLVIMENTO DE ATIVIDADES VOLTADAS À SAÚDE Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² INSTITUTO IRMA 210-TODO 1 06.308.989/0001-81 27524 10.301.0205.4319 SAUDE 3350 2.000.000,00 SUZANA ESTADO
 
 Nº da emenda: GN 002
+
+Identificação do objeto (finalidade):
 
 DESENVOLVIMENTO DE ATIVIDADES VOLTADAS À SAÚDE
 
@@ -1217,11 +1223,15 @@ Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Tem
 
 Nº da emenda: GN 003
 
+Identificação do objeto (finalidade):
+
 GARANTIR A MANUTENÇÃO DE PROGRAMAS ESPORTIVOS
 
 Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento CLUBE DE REGATAS 210-TODO 2 12.159.281/0001-09 36021 27.812.0010.4392 ESPORTE 3350 2.200.000,00 CRB ESTADO
 
 Nº da emenda: GN 004
+
+Identificação do objeto (finalidade):
 
 APRIMORAMENTO DAS ATIVIDADES DE SAÚDE DESENVOLVIDAS PELA INSTITUIÇÃO
 
@@ -1229,13 +1239,15 @@ Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Tem
 
 Nº da emenda: GN 005
 
+Identificação do objeto (finalidade):
+
 INCENTIVO AS ATIVIDADES DESENVOLVIDAS PELA AGRICULTURA FAMILIAR
 
 Ordem de CNPJ do Unidade Programa de Natureza Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ da Despesa² Planejamento ASSOCIAÇÃO DE EMPREENDORES E 210-TODO 3 EMPREENDEDORAS 08.989.383/0001-84 14030 20.605.1043.3580 AGRICULTURA 4450 100.000,00 ESTADO RURAIS BRILHO DO SOL II
 
 Nº da GN 008
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 A PRESENTE EMENDA POSSUI A FINALIDADE DE AUXILIAR O REFERIDO MUNICÍPIO A APRIMORAR A REDE MUNICIPAL DE SAUDE
 
@@ -1243,7 +1255,7 @@ Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do 
 
 Nº da GN 009
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 A PRESENTE EMENDA POSSUI A FINALIDADE DE AUXILIAR O REFERIDO MUNICÍPIO A APRIMORAR A REDE MUNICIPAL DE SAUDE
 
@@ -1253,61 +1265,43 @@ TOTAL 4.937.086,33
 
 Parlamentar: DEPUTADO GILVAN BARROS FILHO
 
-Nº da emenda: GBF 001
-
-QUALIFICAÇÃO DA ASSISTÊNCIA DE MÉDIA E ALTA COMPLEXIBILIDADE NO ESTADO Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO DE SAÚDE - 210-TODO 1 12.207.536/0001-61 27524 10.302.0205.4347 SAÚDE 3341 118.543,17 GIRAU DO PONCIANO ESTADO
+Nº da emenda: GBF 001 Identificação do objeto (finalidade): QUALIFICAÇÃO DA ASSISTÊNCIA DE MÉDIA E ALTA COMPLEXIBILIDADE NO ESTADO Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO DE SAÚDE - 210-TODO 1 12.207.536/0001-61 27524 10.302.0205.4347 SAÚDE 3341 118.543,17 GIRAU DO PONCIANO ESTADO
 
 Nº da emenda: GBF 005
 
-PROMOVER AÇÕES PARA INCLUSÃO DAS MINORIAS NA ARTE E NA CULTURA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento CENTRO ESPÍRITA 210-TODO 1 21.505.655/0001-91 18021 13.392.1020.5108 CULTURA 3350 20.000,00 CAMINHO DA LUZ ESTADO
+Identificação do objeto (finalidade): PROMOVER AÇÕES PARA INCLUSÃO DAS MINORIAS NA ARTE E NA CULTURA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento CENTRO ESPÍRITA 210-TODO 1 21.505.655/0001-91 18021 13.392.1020.5108 CULTURA 3350 20.000,00 CAMINHO DA LUZ ESTADO
 
-Nº da emenda: GBF 006
-
-PROMOVER AÇÕES PARA INCLUSÃO DAS MINORIAS NA ARTE E NA CULTURA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento ASSOCIAÇÃO TEATRAL E 210-TODO 1 CULTURAL DOS 10.667.107/0001-41 18021 13.392.1020.5108 CULTURA 3350 30.000,00 ESTADO ARTISTAS DE GIRAU DO PONCIANO
+Nº da emenda: GBF 006 Identificação do objeto (finalidade): PROMOVER AÇÕES PARA INCLUSÃO DAS MINORIAS NA ARTE E NA CULTURA Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento ASSOCIAÇÃO TEATRAL E 210-TODO 1 CULTURAL DOS 10.667.107/0001-41 18021 13.392.1020.5108 CULTURA 3350 30.000,00 ESTADO ARTISTAS DE GIRAU DO PONCIANO
 
 Nº da GBF 007
 
-emenda:
-
-PROMOVER AÇÕES PARA INCLUSÃO DAS MINORIAS NA ARTE E NA CULTURA Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² SOCIEDADE COMUNITÁRIA, 210-TODO 1 24.177.677/0001-68 18021 13.392.1020.5108 CULTURA 3350 30.000,00 RELIGIOSA E CULTURAL ESTADO DE GIRAU DO PONCIANO
+emenda: Identificação do objeto (finalidade): PROMOVER AÇÕES PARA INCLUSÃO DAS MINORIAS NA ARTE E NA CULTURA Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² SOCIEDADE COMUNITÁRIA, 210-TODO 1 24.177.677/0001-68 18021 13.392.1020.5108 CULTURA 3350 30.000,00 RELIGIOSA E CULTURAL ESTADO DE GIRAU DO PONCIANO
 
 Nº da GBF 008
 
-emenda:
-
-PROMOVER AÇÕES PARA INCLUSÃO DAS MINORIAS NA ARTE E NA CULTURA Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² ACADEMIA ALAGOANA 210-TODO 1 12.317.946/0001-00 18021 00.001.3392.1021 CULTURA 3350 20.000,00 DE LETRAS ESTADO
+emenda: Identificação do objeto (finalidade): PROMOVER AÇÕES PARA INCLUSÃO DAS MINORIAS NA ARTE E NA CULTURA Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² ACADEMIA ALAGOANA 210-TODO 1 12.317.946/0001-00 18021 00.001.3392.1021 CULTURA 3350 20.000,00 DE LETRAS ESTADO
 
 Nº da GBF 009
 
-emenda:
-
-APOIAR A REALIZAÇÃO DE EVENTOS Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² ONG PEDRO 210-TODO 1 26.953.531/0001-92 18021 13.392.1020.5108 CULTURA 3350 20.000,00 CAVALCANTE NETTO ESTADO
+emenda: Identificação do objeto (finalidade): APOIAR A REALIZAÇÃO DE EVENTOS Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² ONG PEDRO 210-TODO 1 26.953.531/0001-92 18021 13.392.1020.5108 CULTURA 3350 20.000,00 CAVALCANTE NETTO ESTADO
 
 Nº da GBF 010
 
-emenda:
-
-APOIAR A REALIZAÇÃO DE EVENTOS Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² ASSOCIAÇÃO CULTURAL 210-TODO 1 10.967.789/0001-08 18021 13.392.1020.5108 CULTURA 3350 40.000,00 E MUSICAL SONS E DONS ESTADO
+emenda: Identificação do objeto (finalidade): APOIAR A REALIZAÇÃO DE EVENTOS Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² ASSOCIAÇÃO CULTURAL 210-TODO 1 10.967.789/0001-08 18021 13.392.1020.5108 CULTURA 3350 40.000,00 E MUSICAL SONS E DONS ESTADO
 
 Nº da GBF 011
 
-emenda:
-
-IMPLEMETAÇÃO DA REDE DE ATENÇÃO À SAÚDE NO ESTADO Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² INSTITUTO DIVA ALVES 210-TODO 1 12.955.135/0001-45 27524 10.302.1015.5069 SAÚDE 4450 1.140.000,00 DO BRASIL ESTADO
+emenda: Identificação do objeto (finalidade): IMPLEMETAÇÃO DA REDE DE ATENÇÃO À SAÚDE NO ESTADO Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² INSTITUTO DIVA ALVES 210-TODO 1 12.955.135/0001-45 27524 10.302.1015.5069 SAÚDE 4450 1.140.000,00 DO BRASIL ESTADO
 
 Nº da GBF 012
 
-emenda:
-
-REFORMA E PADRONIZAÇAO DAS ESTRUTURAS FÍSICAS
+emenda: Identificação do objeto (finalidade): REFORMA E PADRONIZAÇAO DAS ESTRUTURAS FÍSICAS
 
 Natureza Ordem de CNPJ do Unidade Programa de Região de Beneficiário Área Temática da Valor prioridade beneficiário Orçamentária Trabalho¹ Planejamento Despesa² SINDICATO DOS TRABALHADORES DO 210-TODO 1 24.471.948/0001-93 26031 04.122.0004.2200 INFRAESTRUTURA 3350 10.000,00 PODER LEGISLATIVO DE ESTADO ALAGOAS-STPLAL
 
 Nº da GBF 013
 
-emenda:
-
-IMPLEMENTÇÃO DA REDE DE ATENÇÃO À SAÚDE NO ESTADO Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento INSTITUTO BRASILEIRO 210-TODO 1 DE SAÚDE E PESQUISA 48.976.924/0001-54 27524 10.302.1015.5070 SAÚDE 4450 1.360.000,00 ESTADO CIENTÍFICA
+emenda: Identificação do objeto (finalidade): IMPLEMENTÇÃO DA REDE DE ATENÇÃO À SAÚDE NO ESTADO Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento INSTITUTO BRASILEIRO 210-TODO 1 DE SAÚDE E PESQUISA 48.976.924/0001-54 27524 10.302.1015.5070 SAÚDE 4450 1.360.000,00 ESTADO CIENTÍFICA
 
 TOTAL 2.788.543,17
 
@@ -1315,37 +1309,43 @@ Parlamentar: DEPUTADO INÁCIO LOIOLA DAMASCENO FREITAS
 
 Nº da emenda: IL 01
 
+Identificação do objeto (finalidade):
+
 Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DE SENADOR 11.348.088/0001-53 27524 10.302.1015.5070 SAÚDE 4441 420.000,00 ESTADO RUI PALMEIRA
 
 Nº da emenda: IL 02
+
+Identificação do objeto (finalidade):
 
 Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE DE 13.079.412/0001-00 27524 10.302.1015.5070 SAÚDE 4441 335.000,00 ESTADO MONTEIROPOLIS
 
 Nº da emenda: IL 03
 
+Identificação do objeto (finalidade):
+
 Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 12.092.124/0001-23 27524 10.302.1015.5070 SAÚDE 4441 345.000,00 SAÚDE DE PARICONHA ESTADO
 
 Nº da IL 07
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento ACADEMIA ALAGOANA DE 210-TODO 1 12.317.947/0001-00 18021 12.122.0004.2200 CULTURA 4490 50.000,00 LETRAS ESTADO
 
 Nº da IL 08
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento INSTITUTO HISTÓRICO E 210-TODO 1 GEOGRÁFICO DE 12.317.467/0001-49 18021 12.122.0004.2200 CULTURA 4490 50.000,00 ESTADO ALAGOAS
 
 Nº da IL 09
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento ASSOCIAÇÃO DOS 210-TODO 1 FORROZEIROS DE 20.389.46/0001-44 18021 12.122.0004.2200 CULTURA 4490 20.000,00 ESTADO ALAGOAS
 
 Nº da IL 10
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 REFORMA E PADRONIZAÇÃO DAS ESTRUTURAS FÍSICAS
 
@@ -1353,13 +1353,13 @@ Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário 
 
 Nº da IL 11
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento 210-TODO 1 FUNDO DE SAÚDE 27524 10.302.0205.4347 SAÚDE 4441 2.300.000,00 ESTADO
 
 Nº da IL 12
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento ORGANIZAÇÃO DA ESPORTE E 210-TODO 1 SOCIEDADE CIVIL - 12.159.281/0001-09 36021 27.812.0010.4392 3350 607.086,33 LAZER ESTADO DEMAIS ARÉAS
 
@@ -1367,29 +1367,19 @@ TOTAL 4.137.086,33
 
 Parlamentar: DEPUTADO GEORGE RAPOSO MAIA NETO (LELO MAIA)
 
-Nº da emenda: LM 001
+Nº da emenda: LM 001 Identificação do objeto (finalidade): OFERTAR À POPULAÇÃO ALAGOANA AMBIENTE ADEQUADO, COM AMPLIAÇÃO DA OFERTA DOS SERVIÇOS DE SAÚDE, PRESTANDO ASSISTÊNCIA PRIMÁRIA, COM CONSULTAS OFTAMOLÓGICAS, GINECOLÓGICAS, CARDIOLÓGIAS, PEDRIÁTRICAS, OTORRINOS, CLÍNICO GERAL, NUTRICIONISTAS, PSICOLÓGICAS, EXAMES ELETROCARDIOGRAMAS, EXAMES LABORATORIAIS DE BIOQUÍMICA (SANGUE, FEZES, URINA), CITOLOGIAS. Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento 210-TODO 3350 3.200.000,00 ESTADO 1 INSTITUTO MACEIO 07.209.485/0001-77 27524 10.301.1016.5065 SAUDE 210-TODO 4450 1.232.086,32 ESTADO
 
-OFERTAR À POPULAÇÃO ALAGOANA AMBIENTE ADEQUADO, COM AMPLIAÇÃO DA OFERTA DOS SERVIÇOS DE SAÚDE, PRESTANDO ASSISTÊNCIA PRIMÁRIA, COM CONSULTAS OFTAMOLÓGICAS, GINECOLÓGICAS, CARDIOLÓGIAS, PEDRIÁTRICAS, OTORRINOS, CLÍNICO GERAL, NUTRICIONISTAS, PSICOLÓGICAS, EXAMES ELETROCARDIOGRAMAS, EXAMES LABORATORIAIS DE BIOQUÍMICA (SANGUE, FEZES, URINA), CITOLOGIAS. Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento 210-TODO 3350 3.200.000,00 ESTADO 1 INSTITUTO MACEIO 07.209.485/0001-77 27524 10.301.1016.5065 SAUDE 210-TODO 4450 1.232.086,32 ESTADO
+Nº da emenda: LM 002 Identificação do objeto (finalidade): PROMOVER O RECONHECIMENTO, VALORIZAÇÃO E PRESERVAÇÃO DAS EXPRESSÕES CULTURAIS IMATERIAIS PRESENTES NO ESTADO, BUSCANDO IDENTIFICAR E REGISTRAR PRÁTICAS, SABERES, CELEBRAÇÕES, MANIFESTAÇÕES ARTÍSTICAS, FESTIVIDADES E DEMAIS ELEMENTOS CULTURAIS INTANGÍVEIS QUE SEJAM IMPORTANTES PARA A IDENTIDADE E MEMÓRIA DA SOCIEDADE ALAGOANA, SALVAGUARDANDO AS EXPRESSÕES, GARANTINDO SUA TRANSMISSÃO, PROMOVENDO E FORTALECENDO A DIVERSIDADE CULTURAL, E CONTRIBUINDO PARA O ENRIQUECIMENTO DA VIDA CULTURAL NA SOCIEDADE. Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento 210-TODO SOCIEDADE MUSICAL 3350 50.000,00 ESTADO 2 FILARMONICA SANTA 40.937.690/0001-24 18557 13.391.1020.3716 CULTURA 210-TODO CECÍLIA 4450 50.000,00 ESTADO
 
-Nº da emenda: LM 002
-
-PROMOVER O RECONHECIMENTO, VALORIZAÇÃO E PRESERVAÇÃO DAS EXPRESSÕES CULTURAIS IMATERIAIS PRESENTES NO ESTADO, BUSCANDO IDENTIFICAR E REGISTRAR PRÁTICAS, SABERES, CELEBRAÇÕES, MANIFESTAÇÕES ARTÍSTICAS, FESTIVIDADES E DEMAIS ELEMENTOS CULTURAIS INTANGÍVEIS QUE SEJAM IMPORTANTES PARA A IDENTIDADE E MEMÓRIA DA SOCIEDADE ALAGOANA, SALVAGUARDANDO AS EXPRESSÕES, GARANTINDO SUA TRANSMISSÃO, PROMOVENDO E FORTALECENDO A DIVERSIDADE CULTURAL, E CONTRIBUINDO PARA O ENRIQUECIMENTO DA VIDA CULTURAL NA SOCIEDADE. Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento 210-TODO SOCIEDADE MUSICAL 3350 50.000,00 ESTADO 2 FILARMONICA SANTA 40.937.690/0001-24 18557 13.391.1020.3716 CULTURA 210-TODO CECÍLIA 4450 50.000,00 ESTADO
-
-Nº da emenda: LM 003
-
-OFERTAR À POPULAÇÃO ALAGOANA AMBIENTE ADEQUADO, COM AMPLIAÇÃO DA OFERTA DOS SERVIÇOS DE SAÚDE, PRESTANDO ASSISTÊNCIA PRIMÁRIA, COM CONSULTAS OFTAMOLÓGICAS, GINECOLÓGICAS, CARDIOLÓGICAS, PEDIÁTRICAS, OTORRINOS, NUTRICIONISTAS, PSICOLÓGICAS, ENTRE OUTRAS ATIVIDADES VOLTADAS A ÁREA DE ASSISTÊNCIA PRIMÁRIA. Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento 210-TODO INSTITUTO INFA EM 3350 50.000,00 ESTADO 2 PROL DE SÃO MIGUEL 46.672.146/0001-23 27524 10.121.1015.5045 SAUDE 210-TODO DOS CAMPOS 4450 50.000,00 ESTADO
+Nº da emenda: LM 003 Identificação do objeto (finalidade): OFERTAR À POPULAÇÃO ALAGOANA AMBIENTE ADEQUADO, COM AMPLIAÇÃO DA OFERTA DOS SERVIÇOS DE SAÚDE, PRESTANDO ASSISTÊNCIA PRIMÁRIA, COM CONSULTAS OFTAMOLÓGICAS, GINECOLÓGICAS, CARDIOLÓGICAS, PEDIÁTRICAS, OTORRINOS, NUTRICIONISTAS, PSICOLÓGICAS, ENTRE OUTRAS ATIVIDADES VOLTADAS A ÁREA DE ASSISTÊNCIA PRIMÁRIA. Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento 210-TODO INSTITUTO INFA EM 3350 50.000,00 ESTADO 2 PROL DE SÃO MIGUEL 46.672.146/0001-23 27524 10.121.1015.5045 SAUDE 210-TODO DOS CAMPOS 4450 50.000,00 ESTADO
 
 Nº da LM 004
 
-emenda:
-
-OPORTUNIZAR A PROFISSIONALIZAÇÃO DO TRABALHADOR, MELHORANDO A QUALIDADE DE MÃO-DE-OBRA, POSSIBILITANDO O DESENVOLVIMENTO PESSOAL E COLETIVO, CAPACITANDO OS JOVENS, ADULTOS E IDOSOS NA ALFABETIZAÇÃO E EDUCAÇÃO BÁSICA PROFISSIONAL. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento ADELISCO - AGENCIA DE 210-TODO 3350 15.000,00 DESENVOLVIMENTO ESTADO 2 LOCAL INTEGRAL E 07.194.218/0001-73 20020 12.366.1012.3792 EDUCAÇÃO 210-TODO SUSTENTÁVEL DE 4450 15.000,00 ESTADO CORURIPE
+emenda: Identificação do objeto (finalidade): OPORTUNIZAR A PROFISSIONALIZAÇÃO DO TRABALHADOR, MELHORANDO A QUALIDADE DE MÃO-DE-OBRA, POSSIBILITANDO O DESENVOLVIMENTO PESSOAL E COLETIVO, CAPACITANDO OS JOVENS, ADULTOS E IDOSOS NA ALFABETIZAÇÃO E EDUCAÇÃO BÁSICA PROFISSIONAL. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento ADELISCO - AGENCIA DE 210-TODO 3350 15.000,00 DESENVOLVIMENTO ESTADO 2 LOCAL INTEGRAL E 07.194.218/0001-73 20020 12.366.1012.3792 EDUCAÇÃO 210-TODO SUSTENTÁVEL DE 4450 15.000,00 ESTADO CORURIPE
 
 Nº da LM 005
 
-emenda:
-
-CONTRIBUIR COM O DESENVOLVIMENTO DO ESPORTE ALAGOANO, APOIANDO ATLETAS, PARATLETAS E TÉCNICOS, POR MEIO DA EXECUÇÃO DE PROGRAMAS E PROJETOS, PROMOVER ATIVIDADES ESPORTIVAS E DE LAZER À POPULAÇÃO, PRINCIPALMENTE A PARCELA QUE VIVE EM SITUAÇÃO DE VULNERABILIDADE SOCIAL, PROMOVENDO SAÚDE E MELHOR QUALIDADE DE VIDA. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO FEDERAÇÃO ALAGOANA 3350 12.500,00 ESPORTE E ESTADO 2 DE BEACH SOCCER - 08.814.081/0001-75 36521 27.812.1021.5163 LAZER 210-TODO FALABS 4450 12.500,00 ESTADO
+emenda: Identificação do objeto (finalidade): CONTRIBUIR COM O DESENVOLVIMENTO DO ESPORTE ALAGOANO, APOIANDO ATLETAS, PARATLETAS E TÉCNICOS, POR MEIO DA EXECUÇÃO DE PROGRAMAS E PROJETOS, PROMOVER ATIVIDADES ESPORTIVAS E DE LAZER À POPULAÇÃO, PRINCIPALMENTE A PARCELA QUE VIVE EM SITUAÇÃO DE VULNERABILIDADE SOCIAL, PROMOVENDO SAÚDE E MELHOR QUALIDADE DE VIDA. Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO FEDERAÇÃO ALAGOANA 3350 12.500,00 ESPORTE E ESTADO 2 DE BEACH SOCCER - 08.814.081/0001-75 36521 27.812.1021.5163 LAZER 210-TODO FALABS 4450 12.500,00 ESTADO
 
 TOTAL 4.687.086,32
 
@@ -1397,45 +1387,33 @@ Parlamentar: DEPUTADO MARCELO VICTOR
 
 Nº da emenda: MV 001
 
+Identificação do objeto (finalidade):
+
 DESTINAR RECURSO A COMPLEMENTAR O CUSTEIO DOS SERVIÇOS DE ASSISTÊNCIA À MÉDIA E ALTA COMPLEXIDADE – MAC, COM O OBJETIVO DE MELHORAR O ATENDIMENTO À POPULAÇÃO, INCREMENTANDO O FINANCIAMENTO DA REDE DE ATENDIMENTO E/OU, AINDA, ATUANDO NA AMPLIAÇÃO DO CUSTEIO, PROPORCIONANDO A REDUÇÃO DE FILAS DE ATENDIMENTO. Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO ESTADUAL DE 210-TODO 1 122.002.159/0001-65 27524 10.302.1015.5069 SAÚDE 3341 5.237.086,33 SAÚDE ESTADO
 
 TOTAL 5.237.086,33
 
 Parlamentar: DEPUTADO MARCOS BARBOSA
 
-Nº da emenda: MB 001
-
-SAÚDE Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO 1 GUARDA CHUVA 3350 2.618.543,17 ESTADO
+Nº da emenda: MB 001 Identificação do objeto (finalidade): SAÚDE Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO 1 GUARDA CHUVA 3350 2.618.543,17 ESTADO
 
 Nº da MB 002
 
-emenda:
-
-LIVRE Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO 1 GUARDA CHUVA 3350 2.618.543,16 ESTADO
+emenda: Identificação do objeto (finalidade): LIVRE Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO 1 GUARDA CHUVA 3350 2.618.543,16 ESTADO
 
 TOTAL 5.237.086,33
 
 Parlamentar: MESAQUE DA SILVA PADILHA
 
-Nº da emenda: MP 005
+Nº da emenda: MP 005 Identificação do objeto (finalidade): AMPLIAR A REALIZAÇÃO DE CONSULTAS E EXAMES ESSENCIALIZADOS DE MÉDIA E ALTA COMPLEXIDADE PARA A POPULAÇÃO DA CAPITAL ALAGOANA E TODO ESTADO Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento INTITUTO 210-TODO 1 07.214.986/0001-41 27524 10.302.1015.5069 SAÚDE 3350 4.137.086,33 DESENVOLVE/AL ESTADO
 
-AMPLIAR A REALIZAÇÃO DE CONSULTAS E EXAMES ESSENCIALIZADOS DE MÉDIA E ALTA COMPLEXIDADE PARA A POPULAÇÃO DA CAPITAL ALAGOANA E TODO ESTADO Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento INTITUTO 210-TODO 1 07.214.986/0001-41 27524 10.302.1015.5069 SAÚDE 3350 4.137.086,33 DESENVOLVE/AL ESTADO
+Nº da emenda: MP 001 Identificação do objeto (finalidade): CONTRUÇÃO DE UNIDADE DE SAÚDE, O NOVO LEAL, LAR EVANGÉLICO PASTOR ESPERIDIÃO DE ALMEIDA Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento 1 LEAL 08.462.843/0001-11 27524 10.302.1015.3768 SAÚDE 4450 204 500.000,00
 
-Nº da emenda: MP 001
+Nº da emenda: MP 003 Identificação do objeto (finalidade): FORTALECER O SERVIÇO DE ASSISTENCIA BASICA SOCIAL ATRAVÉS DA INSTITUIÇÃO ZAPT SAÚDE Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento ASSISTÊNCI 210-TODO 2 ZAPT SAÚDE 08.378.385/0001-37 15526 08.244.1027.5200 3350 200.000,00 SOCIAL ESTADO
 
-CONTRUÇÃO DE UNIDADE DE SAÚDE, O NOVO LEAL, LAR EVANGÉLICO PASTOR ESPERIDIÃO DE ALMEIDA Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento 1 LEAL 08.462.843/0001-11 27524 10.302.1015.3768 SAÚDE 4450 204 500.000,00
+Nº da emenda: MP 002 Identificação do objeto (finalidade): MANUTENÇÃO DAS ATIVIDADES DA INSTITUIÇÃO CAEMON Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO 1 CAEMON 08.447.351/0001-57 27524 10.122.0004.2001 SAÚDE 3350 200.000,00 ESTADO
 
-Nº da emenda: MP 003
-
-FORTALECER O SERVIÇO DE ASSISTENCIA BASICA SOCIAL ATRAVÉS DA INSTITUIÇÃO ZAPT SAÚDE Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento ASSISTÊNCI 210-TODO 2 ZAPT SAÚDE 08.378.385/0001-37 15526 08.244.1027.5200 3350 200.000,00 SOCIAL ESTADO
-
-Nº da emenda: MP 002
-
-MANUTENÇÃO DAS ATIVIDADES DA INSTITUIÇÃO CAEMON Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO 1 CAEMON 08.447.351/0001-57 27524 10.122.0004.2001 SAÚDE 3350 200.000,00 ESTADO
-
-Nº da emenda: MP 006
-
-FORTALECER O SERVIÇO DE ASSISTENCIA BASICA SOCIAL ATRAVÉS DA ASSOCIAÇÃO EVANGÉLICA QUEDES Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento ASSOCIAÇÃO ASSISTÊNCI 2 43.252.944/001-69 15526 08.244.1027.5200 3350 210 100.000,00 EVANGELICA QUEDES SOCIAL
+Nº da emenda: MP 006 Identificação do objeto (finalidade): FORTALECER O SERVIÇO DE ASSISTENCIA BASICA SOCIAL ATRAVÉS DA ASSOCIAÇÃO EVANGÉLICA QUEDES Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do beneficiário Área Temática Valor prioridade Orçamentária Trabalho¹ Despesa² Planejamento ASSOCIAÇÃO ASSISTÊNCI 2 43.252.944/001-69 15526 08.244.1027.5200 3350 210 100.000,00 EVANGELICA QUEDES SOCIAL
 
 TOTAL 5.137.086,33
 
@@ -1443,7 +1421,7 @@ Parlamentar: REMI CALHEIROS
 
 Nº da RC 002
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 IMPLANTAÇÃO DA REDE DE ATENÇÃO À SAÚDE DO ESTADO
 
@@ -1451,7 +1429,7 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da RC 004
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 IMPLANTAÇÃO DA REDE DE ATENÇÃO À SAÚDE DO ESTADO
 
@@ -1459,7 +1437,7 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da RC 006
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 IMPLANTAÇÃO DA REDE DE ATENÇÃO À SAÚDE DO ESTADO
 
@@ -1467,7 +1445,7 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da RC 008
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 IMPLANTAÇÃO DA REDE DE ATENÇÃO À SAÚDE DO ESTADO
 
@@ -1475,7 +1453,7 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da RC 010
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 IMPLANTAÇÃO DA REDE DE ATENÇÃO À SAÚDE DO ESTADO
 
@@ -1485,13 +1463,15 @@ Nº da RC 012
 
 emenda:
 
+Identificação do objeto (finalidade):
+
 IMPLANTAÇÃO DA REDE DE ATENÇÃO À SAÚDE DO ESTADO
 
 Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 11.120.699/0001-40 27524 10.302.0205.4348 SAÚDE 3341 1.893.543,17 SAÚDE DE MURICI ESTADO
 
 Nº da RC 014
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 IMPLANTAÇÃO DA REDE DE ATENÇÃO À SAÚDE DO ESTADO
 
@@ -1499,7 +1479,7 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da RC 016
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 IMPLANTAÇÃO DA REDE DE ATENÇÃO À SAÚDE DO ESTADO
 
@@ -1507,7 +1487,7 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da RC 018
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 IMPLANTAÇÃO DA REDE DE ATENÇÃO À SAÚDE DO ESTADO
 
@@ -1515,7 +1495,7 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da RC 019
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 PROGRAMAS E PROJETOS DE ASSISTÊNCIA SOCIAL
 
@@ -1523,7 +1503,7 @@ Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área 
 
 Nº da RC 020
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 CENTRO DE CAPACITAÇÃO PROFISSIONALIZANTE - PROJETO CONSTRUINDO MEU FUTURO
 
@@ -1531,7 +1511,7 @@ Ordem de Unidade Programa de Natureza da Região de Beneficiário CNPJ do benefi
 
 Nº da RC 021
 
-emenda:
+emenda: Identificação do objeto (finalidade):
 
 PROGRAMAS E PROJETOS DE ASSISTÊNCIA SOCIAL
 
@@ -1541,6 +1521,8 @@ TOTAL 3.318.543,17 Parlamentar: DEPUTADO RICARDO NEZINHO
 
 Nº da emenda: RN 01
 
+Identificação do objeto (finalidade):
+
 SAÚDE
 
 Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento FUNDO ESTADUAL DE 10.302. 0205. 210-TODO 1 27524 SAÚDE 4441 5.237.086,33 SAÚDE 4347 ESTADO
@@ -1549,27 +1531,25 @@ TOTAL 5.237.086,33
 
 Parlamentar: DEPUTADO JOSÉ RONALDO MEDEIROS
 
-Nº da emenda: RM 001
-
-SERVIÇOS DE ATENÇÃO PRIMÁRIA À SAÚDE PARA PESSOAS EM SITUAÇÃO DE VULNERABILIDADE SOCIAL Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO 3350 1.571.125,89 INSTITUTO DE BEM ESTADO 1 17.630.105/0001-27 27524 10.301.0205.4319 SAÚDE ESTAR SOCIAL 210-TODO 4450 3.665.960,44 ESTADO
+Nº da emenda: RM 001 Identificação do objeto (finalidade): SERVIÇOS DE ATENÇÃO PRIMÁRIA À SAÚDE PARA PESSOAS EM SITUAÇÃO DE VULNERABILIDADE SOCIAL Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento 210-TODO 3350 1.571.125,89 INSTITUTO DE BEM ESTADO 1 17.630.105/0001-27 27524 10.301.0205.4319 SAÚDE ESTAR SOCIAL 210-TODO 4450 3.665.960,44 ESTADO
 
 TOTAL 5.237.086,33
 
 Parlamentar: DEPUTADA ROSE DAVINO
 
-Nº da emenda: RD 001
+Nº da emenda: RD 001 Identificação do objeto (finalidade):
 
 OBRAS DE CONSTRUÇÃO DE CLÍNICA OFTALMOLOGICO, AMPLIAÇÃO DO ATENDIMENTO DE MÉDIA COMPLEXIDADE Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento FUNDAÇÃO BRASIL DE 210-TODO 1 APOIO AO IDOSO - 09.412.836/0001-78 27524 10.302.0205.347 SAÚDE 4450 2.000.000,00 ESTADO FUNBRASIL
 
-Nº da emenda: RD 002
+Nº da emenda: RD 002 Identificação do objeto (finalidade):
 
 CONSTRUÇÃO DO AMBULATÓRIO DE OFTALMOLOGIA NO MUNICÍPIO DE PORTO DE PEDRAS ALAGOAS Ordem de CNPJ do Unidade Programa de Natureza da Região de Beneficiário Área Temática Valor prioridade beneficiário Orçamentária Trabalho¹ Despesa² Planejamento FUNDAÇÃO BRASIL DE 210-TODO 1 APOIO AO IDOSO - 09.412.836/0001-78 27524 10.302.0205.4347 SAÚDE 4450 500.000,00 ESTADO FUNBRASIL
 
-Nº da emenda: RD 004
+Nº da emenda: RD 004 Identificação do objeto (finalidade):
 
 Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 2 07.792.137/0001-75 27524 10.302.0205.4347 SAÚDE 4441 1.650.000,00 SAUDE DE MACEIÓ ESTADO
 
-Nº da emenda: RD 006
+Nº da emenda: RD 006 Identificação do objeto (finalidade):
 
 Ordem de CNPJ do Unidade Programa de Área Natureza da Região de Beneficiário Valor prioridade beneficiário Orçamentária Trabalho¹ Temática Despesa² Planejamento ORGANIZAÇÃO DA 210-TODO 1 SOCIEDADE CIVIL - 27524 10.301.0205.4319 SAÚDE 3350 1.087.086,33 ESTADO SAÚDE
 
@@ -1577,11 +1557,15 @@ TOTAL 5.237.086,33 Parlamentar: DEPUTADO SILVIO ROGÉRIO DIAS CAMELO
 
 Nº da emenda: SC 002
 
+Identificação do objeto (finalidade):
+
 QUALIFICAÇÃO DA ATENÇÃO PRIMÁRIA COMO ORDENADORA DAS REDES DE ATENÇÃO Á SAÚDE - RAS
 
 Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento FUNDO MUNICIPAL DE 210-TODO 1 SAÚDE - UNIÃO DOS 11.120.612/0001-34 27524 10.301.1016.5065 SAÚDE 4441 2.618.543,17 ESTADO PALMARES
 
 Nº da emenda: SC 003
+
+Identificação do objeto (finalidade):
 
 Ordem de Unidade Programa de Área Natureza da Região de Beneficiário CNPJ do beneficiário Valor prioridade Orçamentária Trabalho¹ Temática Despesa² Planejamento ORGANIZAÇÃO DA 210-TOTO 0 SOCIEDADE CIVIL - DEMAIS 13017 28.845.0000.2056 4440 237.086,33 ESTADO ÁREAS
 

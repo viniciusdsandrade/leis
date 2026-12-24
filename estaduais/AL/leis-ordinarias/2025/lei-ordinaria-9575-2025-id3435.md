@@ -33,7 +33,7 @@ III – operar equipamentos específicos de segurança no desempenho das ativida
 
 IV – realizar a segurança do Presidente do Tribunal quando do exercício de funções institucionais, em qualquer localidade do território nacional e no exterior;
 
-V – realizar a segurança dos Conselheiros e servidores, nas dependências das unidades de trabalho e em qualquer localidade do território nacional e no exterior, em situações de exercício de funções institucionais e mediante deliberação do Presidente do
+V – realizar a segurança dos Conselheiros e servidores, nas dependências das unidades de trabalho e em qualquer localidade do território nacional e no exterior, em situações de exercício de funções institucionais e mediante deliberação do Presidente do TCE/AL;
 
 VI – assessorar o Presidente do Tribunal no trato dos assuntos relativos aos órgãos responsáveis pela segurança pública;
 
@@ -59,7 +59,7 @@ XVI – planejar e adotar programas de formação de servidores do TCE/AL sobre 
 
 XVII – realizar cadastro e controle dos veículos particulares autorizados a acessar e estacionar na área interna do TCE/AL;
 
-XVIII – monitorar e gerir as imagens captadas pelo circuito fechado de TV do
+XVIII – monitorar e gerir as imagens captadas pelo circuito fechado de TV do TCE/AL;
 
 XIX – promover planejamento de segurança das solenidades que se realizem no âmbito do Tribunal de Contas;
 

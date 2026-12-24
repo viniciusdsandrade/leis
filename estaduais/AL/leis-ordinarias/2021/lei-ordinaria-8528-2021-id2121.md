@@ -19,7 +19,7 @@ ALTERA A LEI 6.035, DE 02 DE JULHO DE 1998, QUE ASSEGURA O PAGAMENTO DE COMPENSA
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 6º do art. 89 da Constituição Estadual, promulga a seguinte Lei:
 
-**Art. 1º** o Art. 1º da Lei Estadual 6.035, de 02 de julho de 1998, passa a viger com a
+**Art. 1º** o Art. 1º da Lei Estadual 6.035, de 02 de julho de 1998, passa a viger com a seguinte redação:
 
 “Art.1º Serão compensados pecuniariamente no valor de R$ 100.000,00 (cem mil reais), em caso de incapacidade definitiva para o serviço militar ou para a atividade policial, em razão de acidente, lesão ou moléstia relacionados à execução do serviço:
 
@@ -55,7 +55,7 @@ b) os fatos ocorridos no percurso da residência para o local de serviço ou des
 
 **§3º** As disposições deste artigo, aplicam-se aos militares e policiais ativos e inativos".
 
-**Art. 2º** O art. 2º da Lei Estadual 6.035, de 02 de julho de 1998, passa a viger com a
+**Art. 2º** O art. 2º da Lei Estadual 6.035, de 02 de julho de 1998, passa a viger com a seguinte redação:
 
 “Art. 2º O valor da compensação será atualizado:
 
@@ -63,9 +63,7 @@ I – ano a ano, desde a data de publicação da presente lei até a data da con
 
 II – com base no Índice Geral de Preços do Mercado (IGPM), apurado pela Fundação Getúlio Vargas, ou de outro que venha a sucedê-lo.”
 
-**Art. 3º** O art. 3º da Lei Estadual 6.035, de 02 de julho de 1998, passa a viger com a
-
-“Art.3º O valor da compensação será pago em parcela única, no prazo de até 30 dias, a contar da conclusão de processo administrativo que comprove a ocorrência das hipóteses do caput do art. 1º”.
+**Art. 3º** O art. 3º da Lei Estadual 6.035, de 02 de julho de 1998, passa a viger com a seguinte redação: “Art.3º O valor da compensação será pago em parcela única, no prazo de até 30 dias, a contar da conclusão de processo administrativo que comprove a ocorrência das hipóteses do caput do art. 1º”.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 

@@ -25,7 +25,7 @@ I - 1,0% (um por cento) em 1º de maio de 2015, tendo como base os valores pagos
 
 II - 2,0% (dois por cento) em 1º de outubro de 2015, tendo como base os valores pagos em abril de 2015; e
 
-III - 2,0% (dois por cento) em 1º de dezembro de 2015, tendo como base os valores
+III - 2,0% (dois por cento) em 1º de dezembro de 2015, tendo como base os valores pagos em abril de 2015.
 
 **Art. 2º** Os subsídios dos Militares, integrantes da Polícia Militar e do Corpo de Bombeiros Militar do Estado de Alagoas, ficam revisados, na forma do art. 37, X da Constituição Federal, no percentual de 5,0% (cinco por cento) extensivo aos proventos de inativação e às pensões, tomando como base os valores pagos em julho de 2015, a ser implantando, em parcela única, em 1º de dezembro de 2015.
 
@@ -35,7 +35,7 @@ I - 2,0% (dois por cento) em 1º de maio de 2015, tomando como base os valores p
 
 II - 2,0% (dois por cento) em 1º de setembro de 2015, tomando como base os valores pagos em abril de 2015; e
 
-III - 1,0% (um por cento) em 1º de novembro de 2015, tomando como base os valores
+III - 1,0% (um por cento) em 1º de novembro de 2015, tomando como base os valores pagos em abril de 2015.
 
 **Art. 4º** Estão excluídos da Revisão Geral Anual de que trata esta Lei:
 

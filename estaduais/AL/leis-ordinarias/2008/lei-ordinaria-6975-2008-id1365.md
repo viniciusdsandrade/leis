@@ -29,13 +29,13 @@ A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS decreta:
 
 **§ 2º** Para concessão desta gratificação serão considerados objetivamente: (Redação dada pela Lei n° 7.406, de 23.08.2012).
 
-I – se o servidor for submetido a regime de tempo integral e dedicação exclusiva;
+I – se o servidor for submetido a regime de tempo integral e dedicação exclusiva; (Redação dada pela Lei n° 7.406, de 23.08.2012).
 
 II – se o servidor for submetido ao exercício de funções institucionais fora da sede do Parlamento, notadamente para assistir ao Parlamentar no acompanhamento e fiscalização da atuação estatal nas mais variadas localidades do Estado; (Redação dada pela Lei n° 7.406, de 23.08.2012).
 
 III – se o servidor for designado para o exercício de funções de chefia; (Redação dada pela Lei n° 7.406, de 23.08.2012).
 
-IV – se o servidor for designado para compor comissão disciplinar ou sindicante; e
+IV – se o servidor for designado para compor comissão disciplinar ou sindicante; e (Redação dada pela Lei n° 7.406, de 23.08.2012).
 
 V – se o servidor for designado para o exercício da função de pregoeiro ou de membro de comissão licitante. (Redação dada pela Lei n° 7.406, de 23.08.2012).
 

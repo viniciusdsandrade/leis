@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 1º** Fica instituída a Política Estadual de Atenção, Cuidados e Proteção da Saúde Mental.
 
-**Art. 2º** São diretrizes da Política Estadual de Atenção, Cuidados e Proteção da Saúde
+**Art. 2º** São diretrizes da Política Estadual de Atenção, Cuidados e Proteção da Saúde Mental, especialmente:
 
 I – prevenir e conscientizar a população sobre os problemas causados pelos transtornos mentais e emocionais;
 
@@ -41,7 +41,7 @@ VIII – estimular o atendimento às pessoas com transtornos mentais próximo à
 
 IX – estimular a implantação de atendimento multiprofissional, com projeto terapêutico, buscando a reinserção do paciente.
 
-**Art. 3º** São objetivos da Política Estadual de Atenção, Cuidados e Proteção da Saúde
+**Art. 3º** São objetivos da Política Estadual de Atenção, Cuidados e Proteção da Saúde Mental, especialmente:
 
 I – incentivar a realização de palestras, rodas de conversa, dinâmicas de grupo, intervenções urbanas, seminários, oficinas, com educadores e especialistas em saúde mental, que esclareçam a questão da violência psicológica, saúde emocional, adoecimento mental e cuidados;
 

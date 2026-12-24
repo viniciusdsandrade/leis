@@ -33,7 +33,7 @@ III – o direito à universalização do acesso a todas as mulheres a absorvent
 
 I – desenvolvimento de programas, ações e articulação entre órgãos públicos, sociedade civil e a iniciativa privada, que visem ao desenvolvimento do pensamento livre de preconceito, em torno da menstruação;
 
-II – incentivo a palestras e cursos em todas as escolas a partir do Ensino Fundamental II, nos quais abordem a menstruação como um processo natural do corpo feminino, com vistas
+II – incentivo a palestras e cursos em todas as escolas a partir do Ensino Fundamental II, nos quais abordem a menstruação como um processo natural do corpo feminino, com vistas a evitar e combater a evasão escolar em decorrência dessa questão;
 
 III – elaboração e distribuição de cartilhas e folhetos explicativos que abordem o tema de que trata esta Lei, voltado a todos os públicos, sexos e idades, objetivando desmistificar a questão e combater o preconceito;
 
@@ -43,7 +43,7 @@ V – incentivo e fomento à criação de cooperativas, microempreendedores indi
 
 VI – possibilidade de disponibilização e distribuição gratuita de absorventes, pelo Poder Público, por meio de aquisição por compra, doação, fabricação ou outras formas, inclusive mediante parcerias com a iniciativa privada ou organizações não governamentais:
 
-a) às alunas das escolas, a partir do Ensino Fundamental II da Rede Pública, com vistas
+a) às alunas das escolas, a partir do Ensino Fundamental II da Rede Pública, com vistas a evitar e combater a evasão escolar em decorrência dessa questão;
 
 b) às adolescentes, em regime de semiliberdade ou internação em estabelecimentos educacionais de gestão Estadual, pela prática de atos infracionais;
 

@@ -13,6 +13,8 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 7.468, de 09 de abril de 2013
 
+LEI Nº 7.468, DE 9 DE ABRIL DE 2013.
+
 ALTERA A LEI ESTADUAL Nº 7.333, DE 5 DE JANEIRO DE 2012, QUE DISPÕE, NOS TERMOS DO ARTIGO 176, § 1º, DA CONSTITUIÇÃO ESTADUAL, SOBRE O PLANO PLURIANUAL PARA O PERÍODO DE 2012-2015, E DÁ OUTRAS PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:
@@ -41,7 +43,7 @@ Este texto não substitui o publicado no DOE do dia 10.04.2013.
 
 ANEXO I – REPROGRAMAÇÃO DE AÇÃO
 
-Estratégia/Ação/Finalidade/ (Em R$ Produto/Unidade de Medida/Fonte de Recurso/Categoria Econômica 1,00)
+Valor Estratégia/Ação/Finalidade/ (Em R$ Produto/Unidade de Medida/Fonte de Recurso/Categoria Econômica 1,00) 2013
 
 U.O.: TRIBUNAL DE CONTAS DO ESTADO
 
@@ -52,6 +54,10 @@ FINALIDADE: Contribuir para efetiva e regular aplicação dos recursos públicos
 PRODUTO/UNIDADE DE MEDIDA: 1301 - Tribunal modernizado Unidade 1
 
 REGIÃO: Todo Estado
+
+FONTE DE RECURSO/CATEGORIA ECONÔMICA
+
+0100 - Recursos Ordinários 286.356
 
 3 - Despesas Correntes 45.824
 
@@ -67,11 +73,15 @@ TOTAL 846.011
 
 ANEXO II – ANULAÇÃO DE AÇÃO
 
-Estratégia/Ação (Em R$ 1,00)
+Valor Estratégia/Ação (Em R$ 1,00) 2013
 
 U.O: TRIBUNAL DE CONTAS DO ESTADO
 
 ATIVIDADE: 0103000223640000 - DINAMIZAÇÃO DA FISCALIZAÇÃO 286.356 MUNICIPAL
+
+FONTE DE RECURSO/CATEGORIA ECONÔMICA
+
+0100 - Recursos Ordinários 286.356
 
 3 - Despesas Correntes 240.532
 

@@ -29,6 +29,8 @@ I – o § 2º do art. 1º:
 
 **§ 2º** O Serviço Voluntário Remunerado tem caráter eventual, respeitando o quantitativo fixo de 6 (seis) horas diárias e o máximo de 8 (oito) jornadas mensais por militar estadual.
 
+(...)” (NR)
+
 II – o art. 2º:
 
 “Art. 2º O Serviço Voluntário Remunerado ocorrerá em eventos previsíveis, que exijam reforço às escalas, inclusive em praças desportivas, assim como em pontos e locais de elevado índice de ocorrências.” (NR)
@@ -44,6 +46,8 @@ V – ter usufruído folga correspondente a:
 a) mesma quantidade de horas trabalhadas em atividade operacional e não estar escalado para qualquer atividade no período de 12 (doze) horas seguintes à execução do Serviço Voluntário Remunerado; ou
 
 b) 1/3 (um terço) da quantidade de horas trabalhadas em atividade administrativa e não estar escalado para qualquer atividade no período de 6 (seis) horas seguintes à execução do Serviço Voluntário Remunerado;
+
+(...)” (NR)
 
 IV – o art. 6º:
 

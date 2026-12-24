@@ -1,9 +1,10 @@
 ---
-titulo: "LEI ORDINARIA nº 7.823, de 28 de setembro de 2016"
+titulo: "LEI ORDINARIA nº 7.823, de 27 de setembro de 2016"
 uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7823"
-data: 2016-09-28
+data: 2016-09-27
+data_da_ficha: 2016-09-28
 ementa: "FIXA OS SUBSÍDIOS DOS INTEGRANTES DA CARREIRA ATIVIADES DE TRANSITO DO DEPARTAMENTO ESTADUAL DE TRANSITO DE ALAGOAS - DETRAN/AL"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE-AL"
@@ -11,7 +12,9 @@ fonte: "https://sapl.al.al.leg.br/norma/1222"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2016/1222/1222_texto_integral.pdf"
 baixado_em: 2026-10-13
 ---
-# LEI ORDINARIA nº 7.823, de 28 de setembro de 2016
+# LEI ORDINARIA nº 7.823, de 27 de setembro de 2016
+
+LEI Nº 7.823, DE 27 DE SETEMBRO DE 2016.
 
 FIXA OS SUBSÍDIOS DOS INTEGRANTES DA CARREIRA ATIVIDADES DE TRÂNSITO, DO DEPARTAMENTO ESTADUAL DE TRÂNSITO DE ALAGOAS – DETRAN/AL.
 

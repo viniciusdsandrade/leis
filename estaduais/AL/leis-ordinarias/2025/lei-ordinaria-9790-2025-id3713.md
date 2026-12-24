@@ -45,7 +45,7 @@ VIII – Comprovante de dedetização do ambiente; e
 
 IX – Parecer jurídico para prática em menores de 18 anos considerando a Lei Federal nº 8.078, de 11 de setembro de 1990.” (AC)
 
-**Art. 3º** O art. 5º da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte
+**Art. 3º** O art. 5º da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte redação:
 
 “Art. 5º Os estabelecimentos deverão possuir anamnese de atendimento ao cliente, no qual constarão os seguintes dados:
 
@@ -71,7 +71,7 @@ g) nome do profissional que realizou o procedimento.
 
 **§ 4º** O Termo de que trata o parágrafo segundo deve ser preenchido em 2 (duas) vias, ficando a 1ª via anexada à ficha cadastral, devidamente assinada previamente à realização do procedimento, conforme documento de identificação apresentado e a 2ª via entregue ao cliente.” (NR)
 
-**Art. 4º** O art. 6º da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte
+**Art. 4º** O art. 6º da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte redação:
 
 “Art. 6º Os estabelecimentos objeto desta Lei deverão ser instalados em locais próprios, não sendo permitida a sua localização em residências, ao ar livre, em locais insalubres ou em locais públicos e deverão ser dotados de áreas de procedimento com piso e paredes laváveis, área de esterilização e área de recepção.
 
@@ -101,13 +101,13 @@ c) uso correto dos EPIS.
 
 **Parágrafo único.** É proibido fumar, comer, beber, manter plantas, alimentos, bebidas, animais, medicamentos de uso pessoal, bem como pessoas alheias às atividades, nas áreas de procedimento e esterilização.” (NR)
 
-**Art. 5º** O art. 7º da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte
+**Art. 5º** O art. 7º da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte redação:
 
 “Art. 7º É proibida a realização dos procedimentos de que trata essa Lei em menores de 18 (dezoito) anos de idade, nos termos da legislação vigente (Artigos 5º, 17º e 18º da Lei Federal nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e Adolescente e art. 129 do Código Penal Brasileiro), salvo com autorização por escrito do responsável legal pelo menor, por meio da assinatura do Termo de Consentimento Livre e Esclarecido.
 
 **Parágrafo único.** Deverá ser apresentado e anexado ao referido documento, cópia da carteira de identidade do responsável legal pelo menor e cópia da certidão de nascimento ou carteira de identidade do menor.” (NR)
 
-**Art. 6º** O art. 8º da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte
+**Art. 6º** O art. 8º da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte redação:
 
 “Art. 8º No que se refere à estrutura física, os estabelecimentos destinados à realização de procedimentos de pigmentação artificial permanente da pele e inserção de piercing deverão observar as seguintes condições mínimas:
 
@@ -155,7 +155,7 @@ i) sistema adequado de proteção contra incêndios, conforme preconizado em leg
 
 j) os resíduos gerados devem atender a legislação sanitária sobre resíduos de serviços de saúde em vigor.” (NR)
 
-**Art. 7º** O art. 8º da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte
+**Art. 7º** O art. 8º da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte redação:
 
 “Art. 10. Os piercing devem ser constituídos de materiais biocompatíveis, reconhecidamente aptos para inserção subcutânea, que possuam qualidade, a fim de evitar riscos de reações alérgicas ou outros agravos à saúde.
 
@@ -169,7 +169,7 @@ j) os resíduos gerados devem atender a legislação sanitária sobre resíduos 
 
 (...)” (NR)
 
-**Art. 9º** O art. 16 da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte
+**Art. 9º** O art. 16 da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte redação:
 
 “Art. 16. É vedada aos profissionais tatuadores e piercers que realizam os procedimentos a prescrição e administração de quaisquer medicamentos (anestésicos, antibióticos, anti-inlamatórios e outras vias) por qualquer via de administração (tópica, oral, injetável e outras) aos seus clientes.” (NR)
 
@@ -189,11 +189,11 @@ j) os resíduos gerados devem atender a legislação sanitária sobre resíduos 
 
 “Art. 19. O não cumprimento do estabelecido nesta Lei constituirá infração à legislação sanitária vigente, à Lei Federal nº 6.437, de 20 de agosto de 1977, às Leis Federais nº 8.078, de 11 de setembro de 1990 e nº 8.069, de 13 de julho de 1990 ou outras que vierem a substituí-las, sujeitando-se o infrator à suspensão imediata de suas atividades, sem prejuízo das demais penalidades previstas em lei.” (NR)
 
-**Art. 12.** O art. 21 da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte
+**Art. 12.** O art. 21 da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte redação:
 
 “Art. 21. Os profissionais que realizam procedimentos de pigmentação artificial permanente da pele e colocação de piercing devem ser vacinados contra hepatite B e tétano sem prejuízo de outras que forem necessárias.” (NR)
 
-**Art. 13.** O art. 22 da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte
+**Art. 13.** O art. 22 da Lei Estadual nº 8.040, de 2018, passa a vigorar com a seguinte redação:
 
 “Art. 22. Os profissionais obrigatoriamente devem fazer uso de Equipamento de Proteção Individual – EPI.” (NR)
 

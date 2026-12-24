@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo do Estado 
 
 **Parágrafo único.** Parágrafo único. A presidência do Fundo Estadual de Políticas sobre Álcool e outras Drogas - FEPAD é competência específica do Secretário de Estado da Promoção da Paz, atribuída pelo art. 54 da Lei Delegada nº 44, de 08 de abril de 2011. (Redação dada pelo Decreto Autônomo nº 19.108, de 27.3.2012)
 
-“Parágrafo único. A presidência do Fundo Estadual de Políticas sobre Álcool e outras Drogas - FEPAD é competência específica do Secretário de Estado da Saúde, atribuída pelo art. 53 da Lei Delegada nº 43, de 28 de junho de 2007.”
+REDAÇÃO ORIGINAL: “Parágrafo único. A presidência do Fundo Estadual de Políticas sobre Álcool e outras Drogas - FEPAD é competência específica do Secretário de Estado da Saúde, atribuída pelo art. 53 da Lei Delegada nº 43, de 28 de junho de 2007.”
 
 **Art. 2º** São objetivos do Fundo Estadual de Políticas sobre Álcool e outras Drogas – FEPAD:
 
@@ -65,7 +65,7 @@ VI – outras receitas que, por sua natureza, passem a ser destinadas ao Fundo E
 
 **Parágrafo único.** Fica autorizada a abertura de crédito especial que se fizer necessária para os fins desta Lei, que se dará nos termos da Lei Federal nº 4.320, de 17 de março de 1964. (Redação dada pela Lei nº 7.658, de 4.11.2014).
 
-“Art. 8º Fica autorizado o Poder Executivo a adequar o Plano Plurianual 2008/2011, bem como incluir no Orçamento Geral do Estado, para o exercício de 2010, Dotações Orçamentárias ao funcionamento do FEPAD.”
+REDAÇÃO ORIGINAL: “Art. 8º Fica autorizado o Poder Executivo a adequar o Plano Plurianual 2008/2011, bem como incluir no Orçamento Geral do Estado, para o exercício de 2010, Dotações Orçamentárias ao funcionamento do FEPAD.”
 
 **Art. 9º** Esta Lei entra em vigor na data de sua publicação.
 

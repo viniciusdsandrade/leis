@@ -51,7 +51,7 @@ III – os §§ 4º e 5º do art. 5º:
 
 (...)
 
-**§ 4º** É dever dos servidores públicos estaduais civis e militares colaborar com a
+**§ 4º** É dever dos servidores públicos estaduais civis e militares colaborar com a Comissão Estadual da Memória e Verdade Jayme Miranda.
 
 **§ 5º** Qualquer pessoa que demonstre interesse em esclarecer situação de fato revelada ou declarada para Comissão Estadual da Memória e Verdade Jayme Miranda poderá solicitar ou prestar informações para fins de estabelecimento da verdade.” (AC)
 
@@ -91,7 +91,7 @@ V – o art. 8º:
 
 **Art. 4º** Deve ser encaminhada ao Arquivo Público do Estado de Alagoas e ao Arquivo Nacional cópia de todo o acervo documental e de multimídia resultante dos trabalhos da Comissão Estadual da Memória e Verdade Jayme Miranda.
 
-**Art. 5º** A Secretaria de Estado da Mulher, da Cidadania e dos Direitos Humanos dará suporte técnico, administrativo e financeiro necessário ao desenvolvimento das atividades da
+**Art. 5º** A Secretaria de Estado da Mulher, da Cidadania e dos Direitos Humanos dará suporte técnico, administrativo e financeiro necessário ao desenvolvimento das atividades da Comissão Estadual da Memória e Verdade Jayme Miranda.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
 

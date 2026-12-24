@@ -25,7 +25,11 @@ I – o inciso V do art. 3º:
 
 “Art. 3º Integram o Plano de Cargos, Carreira e Vencimentos dos Servidores do Poder Judiciário do Estado de Alagoas:
 
+(...)
+
 V – Tabela de Cargos de Diretor de Secretaria (Anexo V);
+
+(...)” (NR)
 
 II – a Subseção VI:
 
@@ -59,7 +63,11 @@ VII – o inciso I e o § 2º do art. 62:
 
 I – 01 (um) oficial para o desempenho de atribuições compatíveis com aquelas de Diretor de Secretaria;
 
+(...)
+
 **§ 2º** O oficial que exercer as atribuições de Diretor de Secretaria do Juízo Militar perceberá, exclusivamente, a vantagem de Diretor de Secretaria, acrescida de seus correspondentes vencimentos.
+
+(...)” (NR)
 
 **Art. 2º** Ficam revogados os arts. 52 e 54 da Lei Estadual no 7.889, de 2017, restando validadas as atuais designações para as outrora funções de confiança FCCS1 e FCCS2 em Diretor de Secretaria DSEPG1 e Diretor de Secretaria DSEPG2, respectivamente, o que se procederá por meio de apostilamento pela Diretoria Adjunta de Gestão de Pessoas – DAGP, caso não ocorra mudança por parte da autoridade designante.
 

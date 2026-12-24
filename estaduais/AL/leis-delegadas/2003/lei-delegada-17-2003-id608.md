@@ -27,11 +27,11 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que, no uso da delegação conferi
 
 **Art. 1º** A Secretaria Coordenadora de Desenvolvimento Humano é órgão da administração direta, tendo por finalidade: (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“Art. 1º A Secretaria Coordenadora de Educação e Desenvolvimento Humano é órgão da administração direta, tendo por finalidade:”
+REDAÇÃO ORIGINAL: “Art. 1º A Secretaria Coordenadora de Educação e Desenvolvimento Humano é órgão da administração direta, tendo por finalidade:”
 
 I – auxiliar o Governador do Estado em assuntos relacionados com a área de atuação da Célula de Desenvolvimento Humano; (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“I – auxiliar o Governador do Estado em assuntos relacionados com a área de atuação da Célula de Educação e Desenvolvimento Humano;”
+REDAÇÃO ORIGINAL: “I – auxiliar o Governador do Estado em assuntos relacionados com a área de atuação da Célula de Educação e Desenvolvimento Humano;”
 
 II – o planejamento, a coordenação, o controle e a supervisão da Célula, a aglutinação, a articulação, a compatibilização, a integração e a supervisão da atuação das Secretarias Executivas e de todos os demais órgãos e entidades que a integram;
 
@@ -39,15 +39,15 @@ III – a adoção e observância das práticas administrativas, dos padrões op
 
 IV – a formulação, coordenação e execução da política de desenvolvimento da Educação Superior; (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“IV – a liberação de recursos financeiros para as Unidades Orçamentárias a seu cargo;”
+REDAÇÃO ORIGINAL: “IV – a liberação de recursos financeiros para as Unidades Orçamentárias a seu cargo;”
 
 V – a movimentação de seus créditos orçamentários e ordenação de suas despesas, bem como dos demais órgãos sob a sua coordenação que não constituam unidades orçamentárias; (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“V – a movimentação de seus créditos orçamentários e ordenação de suas despesas, bem como das Secretarias Executivas e demais órgãos sob a sua coordenação;”
+REDAÇÃO ORIGINAL: “V – a movimentação de seus créditos orçamentários e ordenação de suas despesas, bem como das Secretarias Executivas e demais órgãos sob a sua coordenação;”
 
 VI – a gerência dos fundos relacionados com as competências, funções, finalidades e objetivos dos órgãos e das entidades vinculadas componentes da Célula de Desenvolvimento Humano; (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“VI – a gerência dos fundos relacionados com as competências, funções, finalidades e objetivos dos órgãos e das entidades vinculadas componentes da Célula de Educação e Desenvolvimento Humano;”
+REDAÇÃO ORIGINAL: “VI – a gerência dos fundos relacionados com as competências, funções, finalidades e objetivos dos órgãos e das entidades vinculadas componentes da Célula de Educação e Desenvolvimento Humano;”
 
 VII – orientar a formulação de políticas e diretrizes a serem observadas e executadas pelas Secretarias Executivas e por todos os demais órgãos e entidades integrantes da Célula;
 
@@ -57,11 +57,11 @@ IX – executar outras atividades análogas aos objetivos e competências da Sec
 
 **Art. 2º** A direção superior da Secretaria Coordenadora de Desenvolvimento Humano será exercida por um Secretário de Estado, nomeado, em comissão, pelo Chefe do Poder Executivo. (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“Art. 2º A direção superior da Secretaria Coordenadora de Educação e Desenvolvimento Humano será exercida por um Secretário de Estado, nomeado, em comissão, pelo Chefe do Poder Executivo.”
+REDAÇÃO ORIGINAL: “Art. 2º A direção superior da Secretaria Coordenadora de Educação e Desenvolvimento Humano será exercida por um Secretário de Estado, nomeado, em comissão, pelo Chefe do Poder Executivo.”
 
 **Parágrafo único.** Além das atribuições relacionadas no art. 114 da Constituição Estadual, compete ao Secretário Coordenador de Desenvolvimento Humano: (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“Parágrafo único. Além das atribuições relacionadas no art. 114 da Constituição Estadual, compete ao Secretário de Educação e Desenvolvimento Humano:”
+REDAÇÃO ORIGINAL: “Parágrafo único. Além das atribuições relacionadas no art. 114 da Constituição Estadual, compete ao Secretário de Educação e Desenvolvimento Humano:”
 
 I - auxiliar o Governador do Estado nos assuntos relacionados às atribuições da Célula;
 
@@ -87,13 +87,13 @@ IX – presidir o Conselho Gestor dos Fundos relacionados com as competências, 
 
 **Art. 3º** A Secretaria Coordenadora de Desenvolvimento Humano é constituída pelas seguintes secretarias executivas, órgãos e entidades vinculadas: (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“Art. 3º A Secretaria Coordenadora de Educação e Desenvolvimento Humano é constituída pelas seguintes secretarias executivas, órgãos e entidades vinculadas:”
+REDAÇÃO ORIGINAL: “Art. 3º A Secretaria Coordenadora de Educação e Desenvolvimento Humano é constituída pelas seguintes secretarias executivas, órgãos e entidades vinculadas:”
 
 I – Secretarias Executivas:
 
 a) Secretaria Executiva de Cultura, integrada por: (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“a) Secretaria Executiva de Cultura;”
+REDAÇÃO ORIGINAL: “a) Secretaria Executiva de Cultura;”
 
 1. Diretoria de Teatros do Estado de Alagoas – DITEAL;
 
@@ -105,11 +105,11 @@ b) Secretaria Executiva de Educação;
 
 c) Secretaria Executiva de Educação, integrada por: (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“c) Secretaria Executiva de Ciência, Tecnologia e Educação Superior;”
+REDAÇÃO ORIGINAL: “c) Secretaria Executiva de Ciência, Tecnologia e Educação Superior;”
 
 1. Centro de Formação de Profissionais de Educação Professor Ib Gato Falcão; (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“1. Laboratório Industrial Farmacêutico de Alagoas S.A. - LIFAL;”
+REDAÇÃO ORIGINAL: “1. Laboratório Industrial Farmacêutico de Alagoas S.A. - LIFAL;”
 
 d) Secretaria Executiva de Saúde; e (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
@@ -119,59 +119,59 @@ e) Secretaria de Inserção e Assistência Social; (Redação dada pela Lei n° 
 
 II – Entidades Vinculadas, a saber: (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“II – Entidades Vinculadas:”
+REDAÇÃO ORIGINAL: “II – Entidades Vinculadas:”
 
 **§1.º** (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“§ 1° São vinculadas diretamente à Secretaria Coordenadora de Educação e Desenvolvimento Humano, para fins de controle finalístico, as seguintes entidades:”
+REDAÇÃO ORIGINAL: “§ 1° São vinculadas diretamente à Secretaria Coordenadora de Educação e Desenvolvimento Humano, para fins de controle finalístico, as seguintes entidades:”
 
 I – (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“I – Fundação Universidade Estadual de Alagoas – FUNESA;”
+REDAÇÃO ORIGINAL: “I – Fundação Universidade Estadual de Alagoas – FUNESA;”
 
 II – (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“II – Fundação Universitária de Ciências da Saúde de Alagoas Governador Lamenha Filho – UNCISAL;”
+REDAÇÃO ORIGINAL: “II – Fundação Universitária de Ciências da Saúde de Alagoas Governador Lamenha Filho – UNCISAL;”
 
 III – (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“III – Instituto Zumbi dos Palmares – IZP;”
+REDAÇÃO ORIGINAL: “III – Instituto Zumbi dos Palmares – IZP;”
 
 **§2.º** (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“§ 2° A vinculação referida no § 1° objetiva assegurar, essencialmente:”
+REDAÇÃO ORIGINAL: “§ 2° A vinculação referida no § 1° objetiva assegurar, essencialmente:”
 
 I – (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“I – a realização dos objetivos fixados nos atos de constituição das entidades;”
+REDAÇÃO ORIGINAL: “I – a realização dos objetivos fixados nos atos de constituição das entidades;”
 
 II – (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“II – a harmonia com a política e a programação do Governo no setor de atuação das entidades;”
+REDAÇÃO ORIGINAL: “II – a harmonia com a política e a programação do Governo no setor de atuação das entidades;”
 
 III – (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“III – a eficiência administrativa; e”
+REDAÇÃO ORIGINAL: “III – a eficiência administrativa; e”
 
 IV – (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“IV – a autonomia administrativa, operacional e financeira das entidades.”
+REDAÇÃO ORIGINAL: “IV – a autonomia administrativa, operacional e financeira das entidades.”
 
 **§3.º** (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“§ 3° A supervisão exercer-se-á mediante adoção das seguintes medidas, além de outras estabelecidas em regulamento:”
+REDAÇÃO ORIGINAL: “§ 3° A supervisão exercer-se-á mediante adoção das seguintes medidas, além de outras estabelecidas em regulamento:”
 
 a) (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“a) participação do Secretário nos conselhos superiores, quando for o caso;”
+REDAÇÃO ORIGINAL: “a) participação do Secretário nos conselhos superiores, quando for o caso;”
 
 b) (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“b) recebimento sistemático de relatórios, boletins, balancetes, balanços e informações que permitam ao Secretário acompanhar as atividades da entidade; e”
+REDAÇÃO ORIGINAL: “b) recebimento sistemático de relatórios, boletins, balancetes, balanços e informações que permitam ao Secretário acompanhar as atividades da entidade; e”
 
 c) (Revogado pela Lei n° 6.428, de 17.12.2003).
 
-“c) intervenção, por motivo de interesse público.”
+REDAÇÃO ORIGINAL: “c) intervenção, por motivo de interesse público.”
 
 a) Fundação Universidade Estadual de Alagoas – FUNESA; (Redação acrescentada pela Lei n° 6.428, de 17.12.2003).
 
@@ -205,7 +205,7 @@ III – intervenção, por motivo de interesse público. (Redação acrescentada
 
 **Art. 4º** A estrutura básica organizacional da Secretaria Coordenadora de Desenvolvimento Humano é constituída pelos seguintes órgãos: (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“Art. 4º A estrutura básica organizacional da Secretaria Coordenadora de Educação e Desenvolvimento Humano é constituída pelos seguintes órgãos:”
+REDAÇÃO ORIGINAL: “Art. 4º A estrutura básica organizacional da Secretaria Coordenadora de Educação e Desenvolvimento Humano é constituída pelos seguintes órgãos:”
 
 I – Órgão de Direção Superior:
 
@@ -241,7 +241,7 @@ a) Coordenadoria de Educação Superior e Ensino Profissionalizante. (Redação 
 
 **Art. 5º** Ao Gabinete do Secretário, órgão de direção superior da Secretaria Coordenadora de Desenvolvimento Humano, compete assistir o titular da Pasta na prática de atos de gestão e na execução das demais atividades de sua esfera de competência. (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“Art. 5º Ao Gabinete do Secretário, órgão de direção superior da Secretaria Coordenadora de Educação e Desenvolvimento Humano, compete assistir o titular da Pasta na prática de atos de gestão e na execução das demais atividades de sua esfera de competência.”
+REDAÇÃO ORIGINAL: “Art. 5º Ao Gabinete do Secretário, órgão de direção superior da Secretaria Coordenadora de Educação e Desenvolvimento Humano, compete assistir o titular da Pasta na prática de atos de gestão e na execução das demais atividades de sua esfera de competência.”
 
 ###### Subseção I Da Diretoria Especial de Formulação de Políticas
 
@@ -283,15 +283,15 @@ a) Coordenadoria de Educação Superior e Ensino Profissionalizante. (Redação 
 
 Anexo Único desta Lei, ficam criados, integrando a estrutura da Secretaria Coordenadora de Desenvolvimento Humano, os cargos de provimento em comissão e as funções gratificadas no citado anexo. (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“Art. 12. Além do cargo de Secretário de Educação e Desenvolvimento Humano, de que trata a Lei Delegada nº 1, de 8 de janeiro de 2003, relacionado no Anexo I desta Lei, ficam criados, integrando a estrutura da Secretaria Coordenadora de Educação e Desenvolvimento Humano, os cargos de provimento em comissão e as funções gratificadas, especificados no Anexo II.”
+REDAÇÃO ORIGINAL: “Art. 12. Além do cargo de Secretário de Educação e Desenvolvimento Humano, de que trata a Lei Delegada nº 1, de 8 de janeiro de 2003, relacionado no Anexo I desta Lei, ficam criados, integrando a estrutura da Secretaria Coordenadora de Educação e Desenvolvimento Humano, os cargos de provimento em comissão e as funções gratificadas, especificados no Anexo II.”
 
 **Art. 13.** O Chefe do Poder Executivo, mediante proposta do Secretário de Desenvolvimento Humano, regulamentará esta Lei, no prazo de 180 (cento e oitenta) dias, contado a partir do início de sua vigência. (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“Art. 13. O Chefe do Poder Executivo, mediante proposta do Secretário de Educação e Desenvolvimento Humano, regulamentará esta Lei, no prazo de 180 (cento e oitenta) dias, contado a partir do início de sua vigência.”
+REDAÇÃO ORIGINAL: “Art. 13. O Chefe do Poder Executivo, mediante proposta do Secretário de Educação e Desenvolvimento Humano, regulamentará esta Lei, no prazo de 180 (cento e oitenta) dias, contado a partir do início de sua vigência.”
 
 **Art. 14.** A lotação genérica e específica dos cargos da Secretaria Coordenadora de Desenvolvimento Humano será definida por Decreto do Chefe do Poder Executivo, mediante proposta do titular da Pasta, encaminhada à Secretaria Executiva de Administração, Recursos Humanos e Patrimônio, observado o quantitativo geral dos cargos do Quadro do Serviço Civil do Poder Executivo. (Redação dada pela Lei n° 6.428, de 17.12.2003).
 
-“Art. 14. A lotação genérica e específica dos cargos da Secretaria Coordenadora de Educação e Desenvolvimento Humano será definida por Decreto do Chefe do Poder Executivo, mediante proposta do titular da Pasta, encaminhada à Secretaria Executiva de Administração, Recursos Humanos e Patrimônio, observado o quantitativo geral dos cargos do Quadro do Serviço Civil do Poder Executivo.”
+REDAÇÃO ORIGINAL: “Art. 14. A lotação genérica e específica dos cargos da Secretaria Coordenadora de Educação e Desenvolvimento Humano será definida por Decreto do Chefe do Poder Executivo, mediante proposta do titular da Pasta, encaminhada à Secretaria Executiva de Administração, Recursos Humanos e Patrimônio, observado o quantitativo geral dos cargos do Quadro do Serviço Civil do Poder Executivo.”
 
 **Art. 15.** As despesas resultantes da aplicação desta Lei correrão à conta dos recursos constantes do Orçamento Geral do Estado para o exercício de 2003, que serão alocados em favor da Secretaria Coordenadora de Educação e Desenvolvimento Humano através de Lei Ordinária.
 

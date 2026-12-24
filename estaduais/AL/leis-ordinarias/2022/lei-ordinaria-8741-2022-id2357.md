@@ -27,6 +27,8 @@ I – §1º do art. 2º:
 
 **§1º** Os créditos previstos no caput deste artigo somente serão concedidos se o tipo de documento relativo à aquisição, emitido por fornecedor localizado no Estado de Alagoas, integrar relação a ser divulgada pela Secretaria de Estado da Fazenda – SEFAZ.
 
+(...)” (NR)
+
 II – o caput e o §1º do art. 3º:
 
 “Art. 3º A pessoa natural, de que trata o art. 2º desta Lei, terá direito ao recebimento de crédito correspondente a 0,001 (um milésimo) do valor da operação ou prestação indicada em cada documento fiscal a ela destinado.
@@ -36,6 +38,8 @@ II – o caput e o §1º do art. 3º:
 I – reduzir o índice previsto no caput deste artigo, para fins de cálculo do crédito;
 
 II – fixar um valor mínimo de crédito, em real, para cada documento fiscal de valor de operação ou prestação inferior a R$ 100,00 (cem reais), podendo este limite ser aumentado ou reduzido; e
+
+(...)” (NR)
 
 III – os incisos I, III e IV do art. 4º:
 
@@ -48,6 +52,8 @@ I – estabelecerá cronograma para implementação e realizará atividades de e
 III – poderá instituir sistema de sorteio de prêmios para os consumidores finais, pessoas naturais ou entidades a que se refere o inciso IV deste artigo, identificados em documento fiscal de que trata o §1º do art. 2º desta Lei, observado o disposto na legislação federal;
 
 IV – poderá permitir que entidades alagoanas de assistência social, sem fins lucrativos, e organizações da sociedade civil que atuem na defesa e proteção dos animais, participem da campanha, nos termos que dispuser; e
+
+(...)” (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

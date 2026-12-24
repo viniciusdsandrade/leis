@@ -23,6 +23,8 @@ I – os incisos II e III do caput do art. 4º:
 
 “Art. 4º Para os fins do disposto nesta Lei, considera-se:
 
+(...)
+
 II – Concessão Comum: a delegação da prestação de serviços públicos, precedida ou não da realização de obra, mediante licitação na modalidade de concorrência ou diálogo competitivo, à pessoa jurídica ou consórcio de empresas, por sua conta e risco e por prazo determinado, sendo que a remuneração do concessionário advém das tarifas cobradas dos usuários e/ou de receitas alternativas, complementares ou acessórias;
 
 III – Parceria Público-Privada: a delegação da prestação de serviços públicos, precedida ou não da realização de obra, na forma de concessão patrocinada ou administrativa, mediante licitação na modalidade de concorrência ou diálogo competitivo, com valor mínimo de R$ 10.000.000,00 (dez milhões de reais) e vigência de 5 (cinco) a 35 (trinta e cinco) anos, sendo que a remuneração do concessionário envolve contraprestação pecuniária paga pelo poder concedente;
@@ -33,13 +35,19 @@ II – o art. 5º:
 
 “Art. 5º As Concessões Comuns, precedidas ou não da execução de obra pública, serão regidas por esta Lei, bem como pela Lei Federal nº 8.987, de 1995, e pelas leis que lhe são correlatas, com aplicação da Lei Federal nº 14.133, de 1º de abril de 2021, no que couber.”
 
+(NR)
+
 III – o art. 6º:
 
 “Art. 6º As Concessões Patrocinadas serão regidas por esta Lei e pela Lei Federal nº 11.079, de 30 de dezembro de 2004, com aplicação adicional da Lei Federal nº 8.987, de 1995, e da Lei Federal nº 14.133, de 2021, no que couber.”
 
+(NR)
+
 IV – o art. 7º:
 
 “Art. 7º As Concessões Administrativas serão regidas por esta Lei e pela Lei Federal nº 11.079, de 2004, com aplicação adicional do disposto nos arts. 21, 23, 25 e 27 a 39 da Lei Federal nº 8.987, de 1995, aplicando também a Lei Federal nº 14.133, de 2021, no que couber.”
+
+(NR)
 
 V – o art. 8º:
 
@@ -47,11 +55,17 @@ V – o art. 8º:
 
 Decreto-Lei nº 271, de 28 de fevereiro de 1967, pela Lei Federal nº 14.133, de 2021, e pelas demais Leis Federais correlatas.”
 
+(NR)
+
 VI – o inciso II do art. 9º:
 
 “Art. 9º A governança do Programa de Concessões e Parcerias Público- Privadas do Estado de Alagoas compreenderá em sua estrutura básica:
 
+(...)
+
 II – a Secretaria Especial de Concessões, Parcerias e Governança Corporativa, como instância técnico-executiva.”
+
+(NR)
 
 VII – os incisos I, II, III, IV, V e VI do art. 10:
 
@@ -75,6 +89,8 @@ VIII – o inciso VI do art. 11:
 
 “Art. 11. Ao CGP compete:
 
+(...)
+
 VI – manifestar-se quanto aos pareceres técnicos elaborados pela Secretaria Especial de Concessões, Parcerias e Governança Corporativa;
 
 (...)” (NR)
@@ -82,6 +98,8 @@ VI – manifestar-se quanto aos pareceres técnicos elaborados pela Secretaria E
 IX – a Seção III do Capítulo II e o art. 14:
 
 “Seção III Da Secretaria Especial de Concessões, Parcerias e Governança Corporativa
+
+(...)
 
 **Art. 14.** A Secretaria Especial de Concessões, Parcerias e Governança Corporativa desempenhará funções técnico-executivas e terá as seguintes atribuições:
 
@@ -92,6 +110,8 @@ X - o caput e o parágrafo único do art. 24:
 “Art. 24. A licitação da Concessão ou da Parceria Público-Privada será conduzida pela Secretaria de Estado de Governo – SEGOV, por meio da Secretaria Especial de Concessões, Parcerias e Governança Corporativa.
 
 **Parágrafo único.** O Secretário de Estado do Governo instituirá Comissão Especial de Licitação, que seguirá o disposto na Lei Federal nº 14.133, de 2021, e terá pelo menos 2 (dois) membros da SEGOV, previamente capacitados, e pelo menos 1 (um) membro da Secretaria de Estado diretamente relacionada ao objeto da Concessão ou da Parceria Público-Privada.”
+
+(NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

@@ -99,6 +99,8 @@ I. CÉLULAS ESTRATÉGICAS:
 
 CÉLULA 1 - CÉLULA DE ARTICULAÇÃO GOVERNAMENTAL
 
+COORDENAÇÃO:
+
 1. Secretaria Coordenadora de Articulação Governamental:
 
 a) Superintendência de Apoio aos Movimentos Sociais;
@@ -113,6 +115,8 @@ SECRETARIAS EXECUTIVAS:
 
 CÉLULA 2 - CÉLULA DE ARTICULAÇÃO REGIONAL
 
+COORDENAÇÃO:
+
 1. Secretaria Coordenadora de Articulação Regional;
 
 SECRETARIAS EXTRAORDINÁRIAS:
@@ -122,6 +126,8 @@ SECRETARIAS EXTRAORDINÁRIAS:
 II. CÉLULAS INSTRUMENTAIS:
 
 CÉLULA 3 - CÉLULA DE PLANEJAMENTO, GESTÃO E FINANÇAS
+
+COORDENAÇÃO:
 
 1. Secretaria Coordenadora de Planejamento, Gestão e Finanças:
 
@@ -143,6 +149,8 @@ b) Companhia Alagoana de Recursos Humanos e Patrimoniais – CARHP;
 
 CÉLULA 4 - CÉLULA DE REGULAÇÃO E CONTROLE SOCIAL
 
+COORDENAÇÃO:
+
 1. Secretaria Coordenadora de Regulação e Controle Social:
 
 a) Superintendência de Orientação e Proteção ao Consumidor de Alagoas – PROCON/AL; (NR)
@@ -160,6 +168,8 @@ f) Companhia de Empreendimentos, Intermediação e Parcerias de Alagoas – CEPA
 III. CÉLULAS PROGRAMÁTICAS OU FINALÍSTICAS:
 
 CÉLULA 5 - CÉLULA DE EDUCAÇÃO E DESENVOLVIMENTO HUMANO
+
+COORDENAÇÃO:
 
 1. Secretaria Coordenadora de Educação e Desenvolvimento Humano:
 
@@ -183,6 +193,8 @@ b) Fundação de Amparo à Pesquisa do Estado de Alagoas – FAPEAL.
 
 CÉLULA 6 - CÉLULA DE SAÚDE E BEM-ESTAR SOCIAL
 
+COORDENAÇÃO:
+
 1. Secretaria Coordenadora de Saúde e Bem-Estar Social;
 
 SECRETARIAS EXECUTIVAS:
@@ -192,6 +204,8 @@ SECRETARIAS EXECUTIVAS:
 a) Instituto do Meio Ambiente do Estado de Alagoas – IMA/AL.
 
 CÉLULA 7 - CÉLULA DE DESENVOLVIMENTO ECONÔMICO
+
+COORDENAÇÃO:
 
 1. Secretaria Coordenadora de Desenvolvimento Econômico:
 
@@ -211,6 +225,8 @@ b) Instituto de Desenvolvimento Rural e Abastecimento de Alagoas – IDERAL.
 
 CÉLULA 8 - CÉLULA DE JUSTIÇA E DEFESA SOCIAL
 
+COORDENAÇÃO:
+
 1. Secretaria Coordenadora de Justiça e Defesa Social;
 
 SECRETARIAS EXECUTIVAS, ÓRGÃOS E INSTITUIÇÕES COMPONENTES:
@@ -218,6 +234,8 @@ SECRETARIAS EXECUTIVAS, ÓRGÃOS E INSTITUIÇÕES COMPONENTES:
 1.1. Secretaria Executiva de Justiça e Cidadania; 1.2. Polícia Militar do Estado de Alagoas; 1.3. Polícia Civil do Estado de Alagoas; 1.4. Corpo de Bombeiros Militar do Estado de Alagoas.
 
 CÉLULA 9 - CÉLULA DE INFRA-ESTRUTURA
+
+COORDENAÇÃO:
 
 1. Secretaria Coordenadora de Infra-Estrutura – SEINFRA;
 
